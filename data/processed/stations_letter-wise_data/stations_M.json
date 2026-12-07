@@ -1,0 +1,6526 @@
+[
+    {
+        "code": "MA",
+        "name": "Madha",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 6
+    },
+    {
+        "code": "MAA",
+        "name": "Maval",
+        "district": "Sirohi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAAR",
+        "name": "Malhar",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "MABA",
+        "name": "Mandi Bamora",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 23
+    },
+    {
+        "code": "MABB",
+        "name": "Mabbi Halt",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MABD",
+        "name": "Mahbubabad",
+        "district": "Mahabubabad",
+        "state": "Telangana",
+        "trains_passing": 49
+    },
+    {
+        "code": "MABG",
+        "name": "Matana Buzurg",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MABN",
+        "name": "Maban",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAC",
+        "name": "Machiyala",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MACR",
+        "name": "Manguli Chowdwar",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAD",
+        "name": "Maddur",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 27
+    },
+    {
+        "code": "MADA",
+        "name": "Maonda",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MADM",
+        "name": "Matradham Halt",
+        "district": "Seoni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MADP",
+        "name": "Madhapur Road",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MADR",
+        "name": "Madure",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "trains_passing": 14
+    },
+    {
+        "code": "MADU",
+        "name": "Madduru",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAE",
+        "name": "Matheran",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAEL",
+        "name": "Mael",
+        "district": "Ramgarh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAF",
+        "name": "Manur",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAG",
+        "name": "Mangalagiri",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "MAGH",
+        "name": "Manikgarh",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "MAH",
+        "name": "Madhoganj",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAHD",
+        "name": "Mohadi Praganel",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAHE",
+        "name": "Mahe",
+        "district": "Mahe",
+        "state": "Puduchery",
+        "trains_passing": 22
+    },
+    {
+        "code": "MAHO",
+        "name": "Maholi",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MAI",
+        "name": "Mehsi",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 17
+    },
+    {
+        "code": "MAJ",
+        "name": "Majhergram",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAJN",
+        "name": "Mangalore Jn",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 87
+    },
+    {
+        "code": "MAK",
+        "name": "Mallikpur",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAKH",
+        "name": "Mokhampura",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAKM",
+        "name": "Mararikulam",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 8
+    },
+    {
+        "code": "MAKP",
+        "name": "Manikpura Halt",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAKR",
+        "name": "Malkheri",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 24
+    },
+    {
+        "code": "MAL",
+        "name": "Mal Jn",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MALA",
+        "name": "Mala",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MALB",
+        "name": "Maliya Miyana",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 14
+    },
+    {
+        "code": "MALK",
+        "name": "Malkapur Road",
+        "district": "Betul",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MALM",
+        "name": "Manthralayam Rd",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 60
+    },
+    {
+        "code": "MALR",
+        "name": "Mallur",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "MALX",
+        "name": "Maliya",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAM",
+        "name": "Mangal Mahudi",
+        "district": "Dahod",
+        "state": "Gujarat",
+        "trains_passing": 1
+    },
+    {
+        "code": "MAN",
+        "name": "Mani Nagar",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 36
+    },
+    {
+        "code": "MANA",
+        "name": "Mana",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAND",
+        "name": "Mandurai",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MANE",
+        "name": "Maneswar",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "MANG",
+        "name": "Mahanagar",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "MANI",
+        "name": "Mani Halt",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MANK",
+        "name": "Manki",
+        "district": "Uttara Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MANR",
+        "name": "Mansarovar",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MANS",
+        "name": "Mansar",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MANU",
+        "name": "Manu",
+        "district": "Dhalai",
+        "state": "Tripura",
+        "trains_passing": 2
+    },
+    {
+        "code": "MANW",
+        "name": "Manwa",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAO",
+        "name": "Madgaon",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 109
+    },
+    {
+        "code": "MAP",
+        "name": "Morappur",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "trains_passing": 16
+    },
+    {
+        "code": "MAQ",
+        "name": "Mangalore Cntl",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 46
+    },
+    {
+        "code": "MAR",
+        "name": "Mulanur",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "MARD",
+        "name": "Mavur Road",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "MAS",
+        "name": "Mgr Chennai Central",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 179
+    },
+    {
+        "code": "MASK",
+        "name": "Maisar Khana",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "MASS",
+        "name": "Mass",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MATK",
+        "name": "Matyakheri",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAU",
+        "name": "Mau Jn",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 48
+    },
+    {
+        "code": "MAUL",
+        "name": "Maula Ali",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAUR",
+        "name": "Maur",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 12
+    },
+    {
+        "code": "MAV",
+        "name": "Mariammankovil",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAW",
+        "name": "Machai Siding",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAX",
+        "name": "Mangudi",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "MAY",
+        "name": "Mariahu",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "MAYA",
+        "name": "Makakhad",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAYP",
+        "name": "Mayapur",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAYR",
+        "name": "Mayar",
+        "district": "Hisar",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MAZ",
+        "name": "Mangra",
+        "district": "Latehar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MB",
+        "name": "Moradabad",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 208
+    },
+    {
+        "code": "MBA",
+        "name": "Mahoba",
+        "district": "Mahoba",
+        "state": "Uttar Pradesh",
+        "trains_passing": 20
+    },
+    {
+        "code": "MBB",
+        "name": "Murshidabad",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "MBC",
+        "name": "Mahananda Bridge",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MBCA",
+        "name": "Mahananda A Cabin",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MBCB",
+        "name": "Mahananda B Cabin",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MBCT",
+        "name": "Moradabad City",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MBD",
+        "name": "Mustabada",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MBE",
+        "name": "Mirzapur Bankipur",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MBF",
+        "name": "Munabao",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "MBG",
+        "name": "Maibang",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "MBGA",
+        "name": "Marwar Bagra",
+        "district": "Jalore",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MBH",
+        "name": "Mobha Road",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MBI",
+        "name": "Madhubani",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 24
+    },
+    {
+        "code": "MBL",
+        "name": "Manubolu",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MBM",
+        "name": "Mambalam",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 23
+    },
+    {
+        "code": "MBNL",
+        "name": "Marwar Bhinmal",
+        "district": "Jalore",
+        "state": "Rajasthan",
+        "trains_passing": 10
+    },
+    {
+        "code": "MBNR",
+        "name": "Mahbubnagar",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 46
+    },
+    {
+        "code": "MBO",
+        "name": "Mairabari",
+        "district": "Morigaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "MBP",
+        "name": "Mohibullapur",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MBQ",
+        "name": "Mumbra",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MBS",
+        "name": "Madhosingh",
+        "district": "Bhadohi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 5
+    },
+    {
+        "code": "MBSK",
+        "name": "Marwar Balia",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "MBT",
+        "name": "Marwar Birthi",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MBU",
+        "name": "Melpattam Bakkam",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MBV",
+        "name": "Mirzapur Bachhaud",
+        "district": "Mahendragarh",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MBW",
+        "name": "Malwara",
+        "district": "Jalore",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MBWC",
+        "name": "Moradabad West",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MBY",
+        "name": "Mandi Dabwali",
+        "district": "Sirsa",
+        "state": "Haryana",
+        "trains_passing": 16
+    },
+    {
+        "code": "MC",
+        "name": "Mandapam Camp",
+        "district": "Ramanathapuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MCA",
+        "name": "Mecheda",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 21
+    },
+    {
+        "code": "MCC",
+        "name": "Mumbai Central",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MCE",
+        "name": "Mochia",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MCF",
+        "name": "Manik Chauree Halt",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MCI",
+        "name": "Manchiryal",
+        "district": "Mancherial",
+        "state": "Telangana",
+        "trains_passing": 61
+    },
+    {
+        "code": "MCJ",
+        "name": "Manjattidal",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MCL",
+        "name": "Madimangalam",
+        "district": "Tiruvannamalai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MCLA",
+        "name": "Macherla",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MCLE",
+        "name": "Manchili",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MCN",
+        "name": "Mukundarayapurm",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 10
+    },
+    {
+        "code": "MCO",
+        "name": "Motihari Court",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MCPE",
+        "name": "Marwar Chapri",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MCPK",
+        "name": "Chepauk",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MCPT",
+        "name": "Chintadripet",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MCQ",
+        "name": "Mirchadhori",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "MCRD",
+        "name": "Mecheri Road",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 1
+    },
+    {
+        "code": "MCS",
+        "name": "Mancheswar",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 16
+    },
+    {
+        "code": "MCSC",
+        "name": "Chhatarpur",
+        "district": "Chhatarpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "MCSK",
+        "name": "Maheshpur Halt",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MCU",
+        "name": "Mulacalacheruvu",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 7
+    },
+    {
+        "code": "MCV",
+        "name": "Macharya",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MCVM",
+        "name": "Machavaram",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MCY",
+        "name": "Machriawan",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MCZ",
+        "name": "Mahabuang",
+        "district": "Simdega",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MD",
+        "name": "Madar",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDA",
+        "name": "Mandhana Jn",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDB",
+        "name": "Mandor",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "MDBP",
+        "name": "Madhabpur",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDC",
+        "name": "Makardaha",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDCR",
+        "name": "Masaudhi Court Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDD",
+        "name": "Malad",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDDG",
+        "name": "Malad Gaon",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDDP",
+        "name": "Mandi Dip",
+        "district": "Raisen",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "MDE",
+        "name": "Makhdumpur Gaya",
+        "district": "Jehanabad",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "MDF",
+        "name": "Muradi",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "MDG",
+        "name": "Mandal Ghat",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDGB",
+        "name": "Madhabnagar Halt",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDGR",
+        "name": "Manendragarh",
+        "district": "Koriya",
+        "state": "Chhatisgarh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MDH",
+        "name": "Mandhar",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDHA",
+        "name": "Madhada",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDJ",
+        "name": "Muhammadganj",
+        "district": "Palamu",
+        "state": "Jharkhand",
+        "trains_passing": 10
+    },
+    {
+        "code": "MDJN",
+        "name": "Madar Jn",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "MDKD",
+        "name": "Madhukunda",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "MDKI",
+        "name": "Madukarai",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDKL",
+        "name": "Mandiyai Kalan(",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDKM",
+        "name": "Madattukulam",
+        "district": "Tiruppur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "MDKU",
+        "name": "Modukuru",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDL",
+        "name": "Mandal",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "MDLA",
+        "name": "Mundlana",
+        "district": "Sonipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDLE",
+        "name": "Mandar Hill",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "MDLL",
+        "name": "Muddalingahalli",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDLM",
+        "name": "Mundalaram",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDN",
+        "name": "Midnapore",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 43
+    },
+    {
+        "code": "MDNP",
+        "name": "Madanpur Halt",
+        "district": "Dumka",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDNR",
+        "name": "Modinagar",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "MDP",
+        "name": "Madhupur Jn",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 110
+    },
+    {
+        "code": "MDPA",
+        "name": "Mandpiya",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDPB",
+        "name": "Madhopur Punjab",
+        "district": "Pathankot",
+        "state": "Punjab",
+        "trains_passing": 3
+    },
+    {
+        "code": "MDPD",
+        "name": "Mandapadu",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDPI",
+        "name": "Madugulapalli",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDPJ",
+        "name": "Madanapur Halt",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDPLI",
+        "name": "Medipalli",
+        "district": "Jagtial",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDPR",
+        "name": "Modpur",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDR",
+        "name": "Madhira",
+        "district": "Khammam",
+        "state": "Telangana",
+        "trains_passing": 31
+    },
+    {
+        "code": "MDRA",
+        "name": "Medra",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDRR",
+        "name": "Madhavnagar Roa",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MDRW",
+        "name": "Murdeshwar",
+        "district": "Uttara Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDS",
+        "name": "Mandasor",
+        "district": "Mandsaur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 33
+    },
+    {
+        "code": "MDSA",
+        "name": "Modasa",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDSE",
+        "name": "Madhu Sudanpur",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDT",
+        "name": "Madarihat",
+        "district": "Alipurduar",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "MDU",
+        "name": "Madurai Jn",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 93
+    },
+    {
+        "code": "MDUN",
+        "name": "Madhura Nagar",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDVB",
+        "name": "Mandar Vidyapith Halt",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDVE",
+        "name": "Mahendra Vadi",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDVH",
+        "name": "Mandar Vidyapith Halt",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDVK",
+        "name": "Mahadeokhedi",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MDVL",
+        "name": "Mandavalli",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MDVR",
+        "name": "Madhavnagar",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MDW",
+        "name": "Marwar Mundwa",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "MDXR",
+        "name": "Mudaria",
+        "district": "Shahdol",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ME",
+        "name": "Masaipet",
+        "district": "Medak",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MEC",
+        "name": "Merta City",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MED",
+        "name": "Medchal",
+        "district": "Medchal Malkajgiri",
+        "state": "Telangana",
+        "trains_passing": 12
+    },
+    {
+        "code": "MEE",
+        "name": "Methai",
+        "district": "Madhepura",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MEG",
+        "name": "Meleng",
+        "district": "Jorhat",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "MEGN",
+        "name": "Mehgaon",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MEH",
+        "name": "Melalathur",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "MEI",
+        "name": "Milakpur Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MEJ",
+        "name": "Vanchimaniyachi",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 35
+    },
+    {
+        "code": "MEKM",
+        "name": "Melakkonnakkulm",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MEL",
+        "name": "Mumbai Marine Lines",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MELH",
+        "name": "Melusar",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MEM",
+        "name": "Mau Aimma",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "MENP",
+        "name": "Meenapur",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MEP",
+        "name": "Mahidpur Road",
+        "district": "Nagda",
+        "state": "Madhya Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "MEQ",
+        "name": "Malethu Kanak",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MER",
+        "name": "Metpanjra",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MES",
+        "name": "Madurai East",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MESR",
+        "name": "Mesra",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MET",
+        "name": "Malerkotla",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 17
+    },
+    {
+        "code": "METR",
+        "name": "Methi Tikur",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MEU",
+        "name": "Mendu",
+        "district": "Hathras",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MEW",
+        "name": "Marhaura",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "MEX",
+        "name": "Mukerian",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 25
+    },
+    {
+        "code": "MFA",
+        "name": "Makuria",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MFB",
+        "name": "Mustafabad",
+        "district": "Yamunanagar",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "MFC",
+        "name": "Monabari",
+        "district": "Biswanath",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "MFCK",
+        "name": "Mustapha Chak",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MFH",
+        "name": "Mahrauli",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MFJ",
+        "name": "Muftiganj",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MFKA",
+        "name": "Musafir Khana",
+        "district": "Amethi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 24
+    },
+    {
+        "code": "MFL",
+        "name": "Misrauli",
+        "district": "Amethi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "MFM",
+        "name": "Mahalam",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "MFP",
+        "name": "Muzaffarpur Jn",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 126
+    },
+    {
+        "code": "MFQ",
+        "name": "Mahroi",
+        "district": "Umaria",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MFR",
+        "name": "Mandla Fort",
+        "district": "Mandla",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MFX",
+        "name": "Madaraha",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MFZ",
+        "name": "Malahar",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MG",
+        "name": "Modelgram",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "MGAE",
+        "name": "Morgram",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "MGB",
+        "name": "Mudigubba",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 5
+    },
+    {
+        "code": "MGC",
+        "name": "Mugat",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGD",
+        "name": "Mugad",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGDR",
+        "name": "Magardharra Ph",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGE",
+        "name": "Migrendisa",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGF",
+        "name": "Mandagere",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 4
+    },
+    {
+        "code": "MGG",
+        "name": "Mangliya Gaon",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MGHP",
+        "name": "Meghpur",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGI",
+        "name": "Manigachi",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGK",
+        "name": "Mulangunnathukavu",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGKM",
+        "name": "Mungaiakami",
+        "district": "Khowai",
+        "state": "Tripura",
+        "trains_passing": 2
+    },
+    {
+        "code": "MGKP",
+        "name": "Mansingh Ka Pura Halt",
+        "district": "Etawah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGL",
+        "name": "Mangela",
+        "district": "Bagalkot",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "MGLE",
+        "name": "Manigram",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "MGLI",
+        "name": "Mangli",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGLP",
+        "name": "Mangolpuri",
+        "district": "North West",
+        "state": "Delhi",
+        "trains_passing": 1
+    },
+    {
+        "code": "MGM",
+        "name": "Muragacha",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "MGME",
+        "name": "Mccluskieganj",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 6
+    },
+    {
+        "code": "MGMY",
+        "name": "Mughal Sarai Marshaling Yard",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGN",
+        "name": "Meghnagar",
+        "district": "Jhabua",
+        "state": "Madhya Pradesh",
+        "trains_passing": 41
+    },
+    {
+        "code": "MGO",
+        "name": "Mahisgaon",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGP",
+        "name": "Mahadeopur Ghat",
+        "district": "Jayashankar Bhupapally",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGPA",
+        "name": "Munda Gopal Ashram",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGPI",
+        "name": "Mangarpatti Halt",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGPM",
+        "name": "Mangapuram",
+        "district": "Khammam",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGR",
+        "name": "Munger",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 7
+    },
+    {
+        "code": "MGRD",
+        "name": "Magardoh",
+        "district": "Betul",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGRL",
+        "name": "Mangrolla",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGRP",
+        "name": "Megh Raj Pura",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGRR",
+        "name": "Magarpur",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MGS",
+        "name": "Mughal Sarai Jn",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MGSJ",
+        "name": "Magnesite Jn",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGSO",
+        "name": "Mughal Sarai Outer",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGT",
+        "name": "Magra Hat",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGTD",
+        "name": "Meghpur Titodi",
+        "district": "Devbhoomi Dwarka",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGV",
+        "name": "Molagavalli",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGVK",
+        "name": "Malegaon Vyenku",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGW",
+        "name": "Magarwara",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGWD",
+        "name": "Mahngarwal Doaba",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGWN",
+        "name": "Mahgawan Halt",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MGX",
+        "name": "Mailongdisa",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "MGZ",
+        "name": "Maharajganj",
+        "district": "Siwan",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MH",
+        "name": "Mahuri Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHA",
+        "name": "Marahra",
+        "district": "Kasganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MHAD",
+        "name": "Mohadi Progane Laling",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "MHBA",
+        "name": "Mathabhanga",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "MHBG",
+        "name": "Mahadeva Buzrug",
+        "district": "Siddharthnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHBT",
+        "name": "Mahbubnagar Town Halt",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 1
+    },
+    {
+        "code": "MHBZ",
+        "name": "Mahtha Bazar",
+        "district": "Siddharthnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHC",
+        "name": "Masrakh",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "MHD",
+        "name": "Mahemdavad Kheda Rd",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 26
+    },
+    {
+        "code": "MHDA",
+        "name": "Mahdeiya",
+        "district": "Singrauli",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHDB",
+        "name": "Mahadia Ph",
+        "district": "Dhenkanal",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHDP",
+        "name": "Mahadevpara",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHE",
+        "name": "Mayen",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHF",
+        "name": "Mohari Junction",
+        "district": "Dholpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHH",
+        "name": "Maghar",
+        "district": "Sant Kabir Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "MHHR",
+        "name": "Mahesra",
+        "district": "Amroha",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHI",
+        "name": "Manihari",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "MHJ",
+        "name": "Mahajan",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 12
+    },
+    {
+        "code": "MHKT",
+        "name": "Mohkhuti",
+        "district": "Sivasagar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHL",
+        "name": "Mahwal",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHLC",
+        "name": "Monkey Hill",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHLN",
+        "name": "Mahendralal Nagar",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHLT",
+        "name": "Mahesh Leta Halt",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHMB",
+        "name": "Mahimba",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHN",
+        "name": "Mahanadi",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "MHND",
+        "name": "Mohandi",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHO",
+        "name": "Mahpur",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "MHOW",
+        "name": "Mhow",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MHP",
+        "name": "Muhammadpur",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHPE",
+        "name": "Mhope",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "MHPR",
+        "name": "Mahiyarpur",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "MHQ",
+        "name": "Mahuda",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 7
+    },
+    {
+        "code": "MHRA",
+        "name": "Mohera",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHRG",
+        "name": "Mahendragarh",
+        "district": "Mahendragarh",
+        "state": "Haryana",
+        "trains_passing": 16
+    },
+    {
+        "code": "MHRI",
+        "name": "Machhrauli",
+        "district": "Jhajjar",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHRL",
+        "name": "Mahrail",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHRN",
+        "name": "Mahendranath",
+        "district": "Siwan",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHSA",
+        "name": "Maheshpur A Cabin",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHSP",
+        "name": "Mahespur",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHT",
+        "name": "Manjhi",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "MHTR",
+        "name": "Malihati Talibpur Road",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHU",
+        "name": "Manheru",
+        "district": "Bhiwani",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHUA",
+        "name": "Mahudha",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHUL",
+        "name": "Mehuwala Halt",
+        "district": "Fatehabad",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHUR",
+        "name": "Mohanpur",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MHV",
+        "name": "Mahuva Jn",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "MHWL",
+        "name": "Machrowar",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "MIA",
+        "name": "Mania",
+        "district": "Dholpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MIAL",
+        "name": "Milaoli",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MIAN",
+        "name": "Miangram",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MIB",
+        "name": "Nagpur Moti Bagh",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MID",
+        "name": "Madhi",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "MIDP",
+        "name": "Mamidipalle",
+        "district": "Nizamabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MIG",
+        "name": "Midghat",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MIH",
+        "name": "Mihrawan",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MIJ",
+        "name": "Majhdia",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MIK",
+        "name": "Manikul",
+        "district": "Saraikela Kharsawan",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MIL",
+        "name": "Milak",
+        "district": "Rampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "MILA",
+        "name": "Milakpur Halt",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MILE",
+        "name": "Mile Fiveb",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MIM",
+        "name": "Maniram",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MIN",
+        "name": "Mihinpurwa",
+        "district": "Bahraich",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MINA",
+        "name": "Miyana",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MINJ",
+        "name": "Maikalganj",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "MIO",
+        "name": "Molisar",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "MIP",
+        "name": "Mirpur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MIPM",
+        "name": "Marripalem",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MIQ",
+        "name": "Mirhakur",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MIR",
+        "name": "Maijapur",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MIRA",
+        "name": "Mira Road",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MITA",
+        "name": "Mitha",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MIU",
+        "name": "Maripat",
+        "district": "Gautam Buddha Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MIW",
+        "name": "Mighauna",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MIX",
+        "name": "Manipuram Cabin",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MIYN",
+        "name": "Maniyan",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MJ",
+        "name": "Marwar Jn",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 89
+    },
+    {
+        "code": "MJA",
+        "name": "Meja Road",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "MJBK",
+        "name": "Manjari Budruk",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 3
+    },
+    {
+        "code": "MJBT",
+        "name": "Majbat",
+        "district": "Darrang",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "MJE",
+        "name": "Mujnal",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MJF",
+        "name": "Malkajgiri",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 30
+    },
+    {
+        "code": "MJG",
+        "name": "Majhagawan",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "MJGP",
+        "name": "Majhgawan Phata",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MJH",
+        "name": "Maju Ph",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MJHL",
+        "name": "Majada Halt",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MJHR",
+        "name": "Majhiari",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MJKN",
+        "name": "Majri Khadan",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "MJL",
+        "name": "Majhowlia",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "MJM",
+        "name": "Manjhauligram H",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MJN",
+        "name": "Makum Jn",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "MJNL",
+        "name": "Majri Nangal",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MJO",
+        "name": "Majorda",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 0
+    },
+    {
+        "code": "MJP",
+        "name": "Moharajpur",
+        "district": "Sahibganj",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MJPB",
+        "name": "Manjhara Purab",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MJR",
+        "name": "Minjur",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MJRI",
+        "name": "Majri Jn",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 12
+    },
+    {
+        "code": "MJS",
+        "name": "Manjeshwar",
+        "district": "Kasaragod",
+        "state": "Kerala",
+        "trains_passing": 7
+    },
+    {
+        "code": "MJT",
+        "name": "Majerhat",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "MJTA",
+        "name": "Majitha",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "MJV",
+        "name": "Manjhagarh",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MJY",
+        "name": "Maramjhiri",
+        "district": "Betul",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MJZ",
+        "name": "Majhola Pakarya",
+        "district": "Udham Singh Nagar",
+        "state": "Uttarakhand",
+        "trains_passing": 5
+    },
+    {
+        "code": "MK",
+        "name": "Miranpur Katra",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MKA",
+        "name": "Mokameh Jn",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 101
+    },
+    {
+        "code": "MKAK",
+        "name": "Mundaka K A Koil",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKB",
+        "name": "Mankatha",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 10
+    },
+    {
+        "code": "MKBH",
+        "name": "Manwala Kot Bakhtu",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKC",
+        "name": "Maksi",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 56
+    },
+    {
+        "code": "MKCA",
+        "name": "Maksi",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKD",
+        "name": "Markundi",
+        "district": "Banda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MKDD",
+        "name": "Mukundwadi Halt",
+        "district": "Aurangabad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "MKDI",
+        "name": "Makudi",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "MKDN",
+        "name": "Morkadhana",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKG",
+        "name": "Manak Nagar",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKH",
+        "name": "Malakhera",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 8
+    },
+    {
+        "code": "MKHI",
+        "name": "Makhi",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKHR",
+        "name": "Marwar Khara",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKHS",
+        "name": "Mokar Halt",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKI",
+        "name": "Bapudham Motihari",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 1
+    },
+    {
+        "code": "MKJ",
+        "name": "Makkajipalli",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKK",
+        "name": "Kodambakam",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKL",
+        "name": "Maklidrug",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKLI",
+        "name": "Makrauli",
+        "district": "Rohtak",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKM",
+        "name": "Marikuppam",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "MKMP",
+        "name": "Mokhampura",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKN",
+        "name": "Makrana Jn",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 53
+    },
+    {
+        "code": "MKO",
+        "name": "Markona",
+        "district": "Balasore",
+        "state": "Odisha",
+        "trains_passing": 6
+    },
+    {
+        "code": "MKP",
+        "name": "Manikpur Jn",
+        "district": "Chitrakoot",
+        "state": "Uttar Pradesh",
+        "trains_passing": 73
+    },
+    {
+        "code": "MKPR",
+        "name": "Muktapur",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKPT",
+        "name": "Malikpeth",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKR",
+        "name": "Maddikera",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "MKRA",
+        "name": "Makrera",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKRD",
+        "name": "Machhakunda",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKRH",
+        "name": "Mallickpur Hat",
+        "district": "Dakshin Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "MKRL",
+        "name": "Moti Koral",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKRN",
+        "name": "Makronia",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "MKS",
+        "name": "Muktsar",
+        "district": "Sri Muktsar Sahib",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "MKSP",
+        "name": "Mukhasa Parur",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKSR",
+        "name": "Mokalsar",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 10
+    },
+    {
+        "code": "MKT",
+        "name": "Mukhtiar Balwar",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKTP",
+        "name": "Muketashwar",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "MKU",
+        "name": "Malkapur",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "trains_passing": 65
+    },
+    {
+        "code": "MKWI",
+        "name": "Makadwali",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "MKX",
+        "name": "Morak",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 8
+    },
+    {
+        "code": "MKY",
+        "name": "Mekkudi",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MKZ",
+        "name": "Mahkepar Road",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ML",
+        "name": "Malhour",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MLAR",
+        "name": "Malanpur",
+        "district": "Bhind",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "MLB",
+        "name": "Modnimb",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 6
+    },
+    {
+        "code": "MLBN",
+        "name": "Mohalboni",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLBZ",
+        "name": "Malbazar",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "MLC",
+        "name": "Malkisar",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLD",
+        "name": "Malihabad",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "MLDA",
+        "name": "Maldatown",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLDE",
+        "name": "Madlauda",
+        "district": "Panipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLDR",
+        "name": "Melamarudur",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLDT",
+        "name": "Malda Town",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 118
+    },
+    {
+        "code": "MLFC",
+        "name": "Malda Court",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLG",
+        "name": "Malhargarh",
+        "district": "Mandsaur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "MLGH",
+        "name": "Mandalgarh",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "MLGT",
+        "name": "Mallappa Gate",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLH",
+        "name": "Manaklao",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLHA",
+        "name": "Maliya Hatina",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 12
+    },
+    {
+        "code": "MLHL",
+        "name": "Mallenahalli",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLHS",
+        "name": "Light House",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLI",
+        "name": "Mangaliyawas",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLIH",
+        "name": "Mauli Halt",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLJ",
+        "name": "Mohanlalganj",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MLK",
+        "name": "Malkapuram",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLKA",
+        "name": "Maluka",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLKH",
+        "name": "Mulewal Khaihra",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLKP",
+        "name": "Malikpur",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLM",
+        "name": "Malthan",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLMG",
+        "name": "Mallemadugu",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MLMR",
+        "name": "Melmaruvattur",
+        "district": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 42
+    },
+    {
+        "code": "MLN",
+        "name": "Mailani",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MLND",
+        "name": "Mulund",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLNH",
+        "name": "Malancha",
+        "district": "Dakshin Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "MLNR",
+        "name": "Gawada Malosan",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLO",
+        "name": "Malur",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 15
+    },
+    {
+        "code": "MLP",
+        "name": "Mallapur",
+        "district": "Gadag",
+        "state": "Karnataka",
+        "trains_passing": 4
+    },
+    {
+        "code": "MLPM",
+        "name": "Melpakkam",
+        "district": "Ranipet",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLPR",
+        "name": "Malipur",
+        "district": "Ambedkar Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "MLQ",
+        "name": "Malkhera Jn",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLQR",
+        "name": "Milkapur Halt",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLR",
+        "name": "Malkhed",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLS",
+        "name": "Malasa",
+        "district": "Kanpur Dehat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MLSA",
+        "name": "Mallasandra",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLSR",
+        "name": "Malsar",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLSU",
+        "name": "Malsailu",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLT",
+        "name": "Malatipatpur",
+        "district": "Puri",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "MLTR",
+        "name": "Melattur",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "MLU",
+        "name": "Malugur",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLV",
+        "name": "Mallarpur",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 8
+    },
+    {
+        "code": "MLW",
+        "name": "Mallanwan",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLX",
+        "name": "Mullanpur",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "MLY",
+        "name": "Maula Ali",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 13
+    },
+    {
+        "code": "MLYA",
+        "name": "Maliya",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLYC",
+        "name": "Maula Ali",
+        "district": "Medchal Malkajgiri",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLYG",
+        "name": "Mlyg",
+        "district": "Medchal Malkajgiri",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLYR",
+        "name": "Melnariyapanur",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MLZ",
+        "name": "Malarna",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "MM",
+        "name": "Mumbai Mahim Jn",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MMA",
+        "name": "Muhammadabad",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "MMB",
+        "name": "Mahmudabad Avadh",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "MMC",
+        "name": "Mahamandir",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MMCC",
+        "name": "Moore Market",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 1
+    },
+    {
+        "code": "MMCT",
+        "name": "Mumbai Central",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 43
+    },
+    {
+        "code": "MMD",
+        "name": "Maheshmunda",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MMDA",
+        "name": "Muthalamada",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 4
+    },
+    {
+        "code": "MMDL",
+        "name": "Mohini Mandal(H",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MMDP",
+        "name": "Mohamadpur",
+        "district": "Nawada",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MME",
+        "name": "Mul Marora",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "MMG",
+        "name": "Madhyamgram",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MMH",
+        "name": "Mahadanapuram",
+        "district": "Karur",
+        "state": "Tamil Nadu",
+        "trains_passing": 1
+    },
+    {
+        "code": "MMI",
+        "name": "Mariyamanahalli",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MMK",
+        "name": "Madurantakam",
+        "district": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "MMKB",
+        "name": "Memrakhabad",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 3
+    },
+    {
+        "code": "MML",
+        "name": "Madan Mahal",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 28
+    },
+    {
+        "code": "MMLN",
+        "name": "Mahuamilan",
+        "district": "Latehar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MMM",
+        "name": "Mandapam",
+        "district": "Ramanathapuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 12
+    },
+    {
+        "code": "MMNK",
+        "name": "Maraimalam Nagar",
+        "district": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MMP",
+        "name": "Mambalappattu Jn",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MMPL",
+        "name": "Mantapampalle",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MMPR",
+        "name": "Mamdapur",
+        "district": "Yadadri Bhuvanagiri",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MMR",
+        "name": "Manmad Jn",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 203
+    },
+    {
+        "code": "MMRB",
+        "name": "Manmad B Cabin",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MMS",
+        "name": "Mandasa Road",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "MMU",
+        "name": "Mugma",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "MMV",
+        "name": "Mahali Marup",
+        "district": "Saraikela Kharsawan",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "MMVR",
+        "name": "Murga Mahadev Road",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "MMY",
+        "name": "Marwar Mathanya",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "MMZ",
+        "name": "Mandamari",
+        "district": "Mancherial",
+        "state": "Telangana",
+        "trains_passing": 4
+    },
+    {
+        "code": "MN",
+        "name": "Minambakkam",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNAE",
+        "name": "Mankar",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "MNBD",
+        "name": "Moinar Bond",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNC",
+        "name": "Madankata",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "MNCR",
+        "name": "Monacherra",
+        "district": "Hailakandi",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "MND",
+        "name": "Munderwa",
+        "district": "Basti",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "MNDA",
+        "name": "Mandura",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNDH",
+        "name": "Mandir Hasaud",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNDP",
+        "name": "Mendi Pathar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNDR",
+        "name": "Mandi Dhanaura",
+        "district": "Amroha",
+        "state": "Uttar Pradesh",
+        "trains_passing": 7
+    },
+    {
+        "code": "MNDU",
+        "name": "Mandu",
+        "district": "Ramgarh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNDV",
+        "name": "Mandawariya",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "MNDY",
+        "name": "Mandaveli",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNE",
+        "name": "Mansi Jn",
+        "district": "Khagaria",
+        "state": "Bihar",
+        "trains_passing": 49
+    },
+    {
+        "code": "MNF",
+        "name": "Manda Road",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 5
+    },
+    {
+        "code": "MNG",
+        "name": "Manihari Ghat",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNGD",
+        "name": "Muniguda",
+        "district": "Rayagada",
+        "state": "Odisha",
+        "trains_passing": 38
+    },
+    {
+        "code": "MNGP",
+        "name": "Manhgupur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNGR",
+        "name": "Mohan Nagar",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "MNGT",
+        "name": "Mysore New Good",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNGV",
+        "name": "Mota Miya Mangrol",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNH",
+        "name": "Munsirhat Ph",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNHA",
+        "name": "Mindha",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNHL",
+        "name": "Majhairan Himachal",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNI",
+        "name": "Mangaon",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 51
+    },
+    {
+        "code": "MNJ",
+        "name": "Manoharganj",
+        "district": "Kaushambi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "MNJR",
+        "name": "Manjhlepur",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNKB",
+        "name": "Miyonka Bara",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNKD",
+        "name": "Mankhurd",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNKN",
+        "name": "Manikalan Halt",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MNKR",
+        "name": "Mallankinar",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNL",
+        "name": "Minchnal",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNLI",
+        "name": "Manali Halt",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "MNM",
+        "name": "Manamadurai Jn",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 32
+    },
+    {
+        "code": "MNMA",
+        "name": "Mandan Mishra H",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNME",
+        "name": "Manamadurai East",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNMU",
+        "name": "Mani Mau",
+        "district": "Kannauj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNO",
+        "name": "Mehnar Road",
+        "district": "Vaishali",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "MNP",
+        "name": "Mananpur",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 19
+    },
+    {
+        "code": "MNPR",
+        "name": "Minapur",
+        "district": "Rupnagar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNPT",
+        "name": "Mungilipattu",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNQ",
+        "name": "Mainpuri",
+        "district": "Mainpuri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "MNR",
+        "name": "Makkhanpur",
+        "district": "Firozabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNS",
+        "name": "Manshahi",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "MNSR",
+        "name": "Manaksar",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "MNTT",
+        "name": "Mulanturutti",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 4
+    },
+    {
+        "code": "MNU",
+        "name": "Mundikota",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNUR",
+        "name": "Mannanur",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNV",
+        "name": "Mungaoli",
+        "district": "Ashoknagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 24
+    },
+    {
+        "code": "MNVG",
+        "name": "Navbharat",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNVL",
+        "name": "Manwal",
+        "district": "Udhampur",
+        "state": "Jammu And Kashmir",
+        "trains_passing": 6
+    },
+    {
+        "code": "MNWL",
+        "name": "Manwal",
+        "district": "Udhampur",
+        "state": "Jammu And Kashmir",
+        "trains_passing": 2
+    },
+    {
+        "code": "MNX",
+        "name": "Manganallur",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNY",
+        "name": "Mankarai",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "MNZ",
+        "name": "Manani",
+        "district": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MO",
+        "name": "Mohol",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 7
+    },
+    {
+        "code": "MOA",
+        "name": "Manopad",
+        "district": "Jogulamba Gadwal",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MOAR",
+        "name": "Manipur Bagan",
+        "district": "Hailakandi",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "MOB",
+        "name": "Manoharabad",
+        "district": "Medak",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MOBD",
+        "name": "Moabund",
+        "district": "Jorhat",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "MOCK",
+        "name": "Mauchak",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MOD",
+        "name": "Morampudi",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MODI",
+        "name": "Muladuli",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MOF",
+        "name": "Mondh",
+        "district": "Bhadohi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 5
+    },
+    {
+        "code": "MOG",
+        "name": "Mohiuddinnagar",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "MOGA",
+        "name": "Moga",
+        "district": "Moga",
+        "state": "Punjab",
+        "trains_passing": 8
+    },
+    {
+        "code": "MOH",
+        "name": "Mohana",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MOHR",
+        "name": "Mohana",
+        "district": "Sonipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MOI",
+        "name": "Mori Bera",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "MOJ",
+        "name": "Mohana",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "MOL",
+        "name": "Muli Road",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "MOLK",
+        "name": "Molakarampatti",
+        "district": "Tirupattur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MOM",
+        "name": "Maman",
+        "district": "Bulandshahr",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MOMU",
+        "name": "Molakalmuru",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "MON",
+        "name": "Modran",
+        "district": "Jalore",
+        "state": "Rajasthan",
+        "trains_passing": 10
+    },
+    {
+        "code": "MONE",
+        "name": "Mone",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MONJ",
+        "name": "Monglajhora",
+        "district": "Kokrajhar",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "MONR",
+        "name": "Mohanur",
+        "district": "Namakkal",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "MOO",
+        "name": "Muddanuru",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "MOP",
+        "name": "Mohitnagar",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "MOPR",
+        "name": "Mohanpura",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MOR",
+        "name": "Mor",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 12
+    },
+    {
+        "code": "MORA",
+        "name": "Moraiya",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MOT",
+        "name": "Malout",
+        "district": "Sri Muktsar Sahib",
+        "state": "Punjab",
+        "trains_passing": 14
+    },
+    {
+        "code": "MOTA",
+        "name": "Mota",
+        "district": "Mainpuri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MOTC",
+        "name": "Motichur",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 5
+    },
+    {
+        "code": "MOTG",
+        "name": "Motiganj",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MOTH",
+        "name": "Moth",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "MOU",
+        "name": "Manoharpur",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 14
+    },
+    {
+        "code": "MOW",
+        "name": "Mananwala",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "MOX",
+        "name": "Moran",
+        "district": "Sivasagar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "MOY",
+        "name": "Mohri",
+        "district": "Ambala",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MOZ",
+        "name": "Muzaffarnagar",
+        "district": "Muzaffarnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 41
+    },
+    {
+        "code": "MP",
+        "name": "Melappalaiyam",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPA",
+        "name": "Manaparai",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 10
+    },
+    {
+        "code": "MPC",
+        "name": "Muttampatti",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPD",
+        "name": "Madpur",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPE",
+        "name": "Malatipur",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPF",
+        "name": "Muirpur Road",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPG",
+        "name": "Manpur Nagaria",
+        "district": "Kasganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MPH",
+        "name": "Mundha Pande",
+        "district": "Rampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPI",
+        "name": "Melpatti",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "MPJ",
+        "name": "Madanpur",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPK",
+        "name": "Chennai Park",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPKT",
+        "name": "Chennai Park Town",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPL",
+        "name": "Madanapalle Rd",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 11
+    },
+    {
+        "code": "MPLE",
+        "name": "Mahipal",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPLI",
+        "name": "Minnampalli",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPLM",
+        "name": "Marthipalayam",
+        "district": "Karur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "MPLR",
+        "name": "Mahipal Road",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "MPLY",
+        "name": "Meppuliyur",
+        "district": "Kallakurichi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPM",
+        "name": "Muktapuram",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPML",
+        "name": "Mohapani Mal",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPN",
+        "name": "Madhyampur",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPNH",
+        "name": "Majnupur Nawada",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPO",
+        "name": "Manpur Jn",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPR",
+        "name": "Makarpura",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPRA",
+        "name": "Muhamadpur",
+        "district": "Hailakandi",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPRD",
+        "name": "Mathurapur Road",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPT",
+        "name": "Mangalampeta",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPU",
+        "name": "Medapadu",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MPUE",
+        "name": "Mainpuri Kachri",
+        "district": "Mainpuri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPUR",
+        "name": "New Madanpur",
+        "district": "Dumka",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPX",
+        "name": "Merpanaikkadu",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MPY",
+        "name": "Murarpur",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "MQ",
+        "name": "Mannargudi",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 10
+    },
+    {
+        "code": "MQA",
+        "name": "Matoda",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MQC",
+        "name": "Mundka",
+        "district": "West",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "MQE",
+        "name": "Mohammadkhera",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MQG",
+        "name": "Milangarh",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MQJ",
+        "name": "Maradam Halt",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MQL",
+        "name": "Mirkhal",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MQN",
+        "name": "Manyamkonda",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 1
+    },
+    {
+        "code": "MQO",
+        "name": "Munroturuttu",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 4
+    },
+    {
+        "code": "MQP",
+        "name": "Makrandpur",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MQQ",
+        "name": "Markahandi U Halt",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MQR",
+        "name": "Malkhaid Road",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 14
+    },
+    {
+        "code": "MQS",
+        "name": "Malsian Shahkot",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "MQTS",
+        "name": "Moradabad Qts",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MQU",
+        "name": "Murukkampuzha",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "MQW",
+        "name": "Mallannagar",
+        "district": "Budaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MQX",
+        "name": "Meralgram",
+        "district": "Garhwa",
+        "state": "Jharkhand",
+        "trains_passing": 5
+    },
+    {
+        "code": "MQZ",
+        "name": "Mota Jadra",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MR",
+        "name": "Martur",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "MRA",
+        "name": "Morena",
+        "district": "Morena",
+        "state": "Madhya Pradesh",
+        "trains_passing": 55
+    },
+    {
+        "code": "MRAJ",
+        "name": "Marwar Jn",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRB",
+        "name": "Munirabad",
+        "district": "Koppal",
+        "state": "Karnataka",
+        "trains_passing": 10
+    },
+    {
+        "code": "MRBD",
+        "name": "Moinarband",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRBL",
+        "name": "Muribahal",
+        "district": "Balangir",
+        "state": "Odisha",
+        "trains_passing": 4
+    },
+    {
+        "code": "MRC",
+        "name": "Marichethal",
+        "district": "Raichur",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRD",
+        "name": "Manund",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRDA",
+        "name": "Maroda",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRDD",
+        "name": "Mordar",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRDG",
+        "name": "Maradanga",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "MRDL",
+        "name": "Meramandolil",
+        "district": "Dhenkanal",
+        "state": "Odisha",
+        "trains_passing": 4
+    },
+    {
+        "code": "MRDP",
+        "name": "Muradpur Halt",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRDW",
+        "name": "Murdeshwar",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 14
+    },
+    {
+        "code": "MRE",
+        "name": "Manauri",
+        "district": "Kaushambi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MRF",
+        "name": "Marpalli",
+        "district": "Sangareddy",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRG",
+        "name": "Margherita",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "MRGA",
+        "name": "Miryalaguda",
+        "district": "Nalgonda",
+        "state": "Telangana",
+        "trains_passing": 45
+    },
+    {
+        "code": "MRGM",
+        "name": "Maurigram",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRH",
+        "name": "Marmagao",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRHA",
+        "name": "Murahara",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "MRHT",
+        "name": "Moranhat",
+        "district": "Sivasagar",
+        "state": "Assam",
+        "trains_passing": 10
+    },
+    {
+        "code": "MRIJ",
+        "name": "Murliganj",
+        "district": "Madhepura",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "MRJ",
+        "name": "Miraj Jn",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 68
+    },
+    {
+        "code": "MRJD",
+        "name": "Marajdwa",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRK",
+        "name": "Markapur Road",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "MRKL",
+        "name": "Marikal",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRL",
+        "name": "Maroli",
+        "district": "Navsari",
+        "state": "Gujarat",
+        "trains_passing": 12
+    },
+    {
+        "code": "MRLA",
+        "name": "Mariyal Gangava",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 1
+    },
+    {
+        "code": "MRLI",
+        "name": "Murli Halt",
+        "district": "Sahibganj",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRLM",
+        "name": "Marudalam",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRM",
+        "name": "Mamanduru",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRN",
+        "name": "Morwani",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MRND",
+        "name": "Morinda",
+        "district": "Rupnagar",
+        "state": "Punjab",
+        "trains_passing": 8
+    },
+    {
+        "code": "MROA",
+        "name": "Mora",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MRPL",
+        "name": "Marampalli",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MRPM",
+        "name": "Mathurapur Mor Halt",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRPR",
+        "name": "Mau Ranipur",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 15
+    },
+    {
+        "code": "MRQ",
+        "name": "Matari",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRR",
+        "name": "Murarai",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 17
+    },
+    {
+        "code": "MRSH",
+        "name": "Morshi",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "MRT",
+        "name": "Mathura Cant",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "MRTA",
+        "name": "Muraitha",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRTD",
+        "name": "Morthad",
+        "district": "Nizamabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRTL",
+        "name": "Mirthal",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "trains_passing": 1
+    },
+    {
+        "code": "MRTY",
+        "name": "Murti",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRU",
+        "name": "Mumbai Matunga Road",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRV",
+        "name": "Marsul",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRWS",
+        "name": "Marwar Ranawas",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "MRX",
+        "name": "Murud",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "MRYA",
+        "name": "Meriyana",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MRZA",
+        "name": "Mirza",
+        "district": "Kamrup",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "MRZP",
+        "name": "Mirzapur Bangladesh",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MS",
+        "name": "Chennai Egmore",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 107
+    },
+    {
+        "code": "MSAE",
+        "name": "Masagram",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSB",
+        "name": "Chennai Beach",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "MSBR",
+        "name": "Musahibpur",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSC",
+        "name": "Chennai Chetpat",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSD",
+        "name": "Bombay Masjid",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSDG",
+        "name": "Masoba Dongargaon",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "MSDH",
+        "name": "Masnadih",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "MSDL",
+        "name": "Mahisadal",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSDN",
+        "name": "Masudan",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "MSDR",
+        "name": "Murshadpur",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSE",
+        "name": "Masani",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSF",
+        "name": "Chennai Fort",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSG",
+        "name": "Munshiganj",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSGJ",
+        "name": "Maheshganj",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSH",
+        "name": "Mahesana Jn",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 101
+    },
+    {
+        "code": "MSHF",
+        "name": "Mahesana",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSHM",
+        "name": "Mahesana",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSHW",
+        "name": "Musharwa Halt",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSK",
+        "name": "Mahes Khunt",
+        "district": "Khagaria",
+        "state": "Bihar",
+        "trains_passing": 11
+    },
+    {
+        "code": "MSL",
+        "name": "Machhalandapur",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSMD",
+        "name": "Mahasamund",
+        "district": "Mahasamund",
+        "state": "Chhatisgarh",
+        "trains_passing": 26
+    },
+    {
+        "code": "MSMI",
+        "name": "Misamari",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 5
+    },
+    {
+        "code": "MSN",
+        "name": "Mursan",
+        "district": "Hathras",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MSO",
+        "name": "Misrod",
+        "district": "Bhopal",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSOD",
+        "name": "Masodha",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MSP",
+        "name": "Mansurpur",
+        "district": "Muzaffarnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MSQ",
+        "name": "Marwar Ratanpara",
+        "district": "Jalore",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSR",
+        "name": "Masur",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "MSRP",
+        "name": "Murhesi Rampur",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSS",
+        "name": "Masarahalli",
+        "district": "Shivamogga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSSD",
+        "name": "Maheshari Sndhn",
+        "district": "Moga",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSSN",
+        "name": "Maishashan",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "MST",
+        "name": "Masit",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MSTH",
+        "name": "Misrikh Tirath",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSU",
+        "name": "Mosur",
+        "district": "Ranipet",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSV",
+        "name": "Mustara",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSVN",
+        "name": "Meswan",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MSW",
+        "name": "Maskanwa",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "MSWA",
+        "name": "Masaniwala",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "MSZ",
+        "name": "Mansa",
+        "district": "Mansa",
+        "state": "Punjab",
+        "trains_passing": 16
+    },
+    {
+        "code": "MT",
+        "name": "Matera",
+        "district": "Bahraich",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTA",
+        "name": "Mathela",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTAP",
+        "name": "Matania Anantapur",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTB",
+        "name": "Matlabpur",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTBG",
+        "name": "Matia Barghat Halt",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTBH",
+        "name": "Mahatbania Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTC",
+        "name": "Meerut City",
+        "district": "Meerut",
+        "state": "Uttar Pradesh",
+        "trains_passing": 51
+    },
+    {
+        "code": "MTCN",
+        "name": "Triplicane",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTD",
+        "name": "Merta Road Jn",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 74
+    },
+    {
+        "code": "MTDI",
+        "name": "Maltekdi",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTDM",
+        "name": "Metur Dam",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 1
+    },
+    {
+        "code": "MTE",
+        "name": "Mettur",
+        "district": "Tenkasi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTF",
+        "name": "Masulipatam Port",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTFA",
+        "name": "Mertala Phaleya",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTGE",
+        "name": "Muthani",
+        "district": "Kaimur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTH",
+        "name": "Mataundh",
+        "district": "Banda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "MTHH",
+        "name": "Mothala Halt",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTHP",
+        "name": "Mithapur",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 4
+    },
+    {
+        "code": "MTI",
+        "name": "Mitawal",
+        "district": "Firozabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MTIP",
+        "name": "Math Nashipur",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTJ",
+        "name": "Mathura Jn",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 189
+    },
+    {
+        "code": "MTJL",
+        "name": "Motijheel",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTJR",
+        "name": "Moterjhar",
+        "district": "Dhubri",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "MTKD",
+        "name": "Moti Khawdi",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTKN",
+        "name": "Motasar Khuni",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTL",
+        "name": "Mailam",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTLA",
+        "name": "Mothala",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTLP",
+        "name": "Mithila Deep",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTM",
+        "name": "Machelipatnam",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "MTMI",
+        "name": "Motimari",
+        "district": "Khammam",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTMY",
+        "name": "Thirumayilai",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTN",
+        "name": "Mumbai Matunga",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTNC",
+        "name": "Mattancheri Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTND",
+        "name": "Mattagajpur",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "MTNL",
+        "name": "Muttarasanallur",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTO",
+        "name": "Maitha",
+        "district": "Kanpur Dehat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTP",
+        "name": "Metupalaiyam",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "MTPC",
+        "name": "Motipura Chauki",
+        "district": "Baran",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "MTPI",
+        "name": "Metpally",
+        "district": "Jagtial",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTPLY",
+        "name": "Metpally",
+        "district": "Jagtial",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTPR",
+        "name": "Raimehatpur",
+        "district": "Una",
+        "state": "Himachal Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MTR",
+        "name": "Motipur",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 17
+    },
+    {
+        "code": "MTRA",
+        "name": "Matigara",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTSK",
+        "name": "Mota Surka",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTT",
+        "name": "Mutupet",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "MTU",
+        "name": "Matmari",
+        "district": "Raichur",
+        "state": "Karnataka",
+        "trains_passing": 4
+    },
+    {
+        "code": "MTUJ",
+        "name": "Mathura Jn",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTUR",
+        "name": "Mathur",
+        "district": "Ariyalur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTV",
+        "name": "Matalkunta",
+        "district": "Sangareddy",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTWN",
+        "name": "Mitewani",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MTY",
+        "name": "Multai",
+        "district": "Betul",
+        "state": "Madhya Pradesh",
+        "trains_passing": 25
+    },
+    {
+        "code": "MTZ",
+        "name": "Muttanendal",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MU",
+        "name": "Makansar",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUA",
+        "name": "Musra",
+        "district": "Rajnandgaon",
+        "state": "Chhatisgarh",
+        "trains_passing": 3
+    },
+    {
+        "code": "MUBR",
+        "name": "Manu Bazar",
+        "district": "South Tripura",
+        "state": "Tripura",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUC",
+        "name": "Mullurkara",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUD",
+        "name": "Muradnagar",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 7
+    },
+    {
+        "code": "MUDI",
+        "name": "Mududi",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUE",
+        "name": "Mudkhed",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 48
+    },
+    {
+        "code": "MUG",
+        "name": "Magra",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUGA",
+        "name": "Mahugarha",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "MUGN",
+        "name": "Mahutgaon",
+        "district": "Sivasagar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUGR",
+        "name": "Manuguru",
+        "district": "Bhadradri Kothagudem",
+        "state": "Telangana",
+        "trains_passing": 4
+    },
+    {
+        "code": "MUH",
+        "name": "Murthiha",
+        "district": "Bahraich",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUHI",
+        "name": "Murhari Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUK",
+        "name": "Munumaka",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUKE",
+        "name": "Mukkali",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "MULK",
+        "name": "Mulki",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 18
+    },
+    {
+        "code": "MUM",
+        "name": "Mangapatnam",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUO",
+        "name": "Masangaon",
+        "district": "Harda",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUP",
+        "name": "Murhipar",
+        "district": "Rajnandgaon",
+        "state": "Chhatisgarh",
+        "trains_passing": 3
+    },
+    {
+        "code": "MUPA",
+        "name": "Mupa",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUQ",
+        "name": "Marudur",
+        "district": "Karur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUR",
+        "name": "Mankapur Jn",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 66
+    },
+    {
+        "code": "MURD",
+        "name": "Mandawar Mahua Rd",
+        "district": "Dausa",
+        "state": "Rajasthan",
+        "trains_passing": 9
+    },
+    {
+        "code": "MURI",
+        "name": "Muri",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 76
+    },
+    {
+        "code": "MUT",
+        "name": "Meerut Cant",
+        "district": "Meerut",
+        "state": "Uttar Pradesh",
+        "trains_passing": 17
+    },
+    {
+        "code": "MUU",
+        "name": "Mankundu",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUUA",
+        "name": "Mahuawa Khurd",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUV",
+        "name": "Manduadih",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 32
+    },
+    {
+        "code": "MUVL",
+        "name": "Muval Tank",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUW",
+        "name": "Mathurapur",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 8
+    },
+    {
+        "code": "MUY",
+        "name": "Mugaiyur",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MUZ",
+        "name": "Mohiuddinpur",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MV",
+        "name": "Mayiladuturai Jn",
+        "district": "Mayiladuthurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 53
+    },
+    {
+        "code": "MVA",
+        "name": "Malaka Vemala",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MVC",
+        "name": "Mavinkere",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MVD",
+        "name": "Mulvad",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "MVE",
+        "name": "Mundhewadi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MVF",
+        "name": "Manabar",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "MVG",
+        "name": "Maligura",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "MVH",
+        "name": "Mantatti",
+        "district": "Vikarabad",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "MVHL",
+        "name": "Mavinahalli Halt",
+        "district": "Bidar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MVI",
+        "name": "Morbi",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 4
+    },
+    {
+        "code": "MVJ",
+        "name": "Mavli Jn",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 36
+    },
+    {
+        "code": "MVKR",
+        "name": "Mahawan Khor Halt",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MVL",
+        "name": "Malavli",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MVLI",
+        "name": "Mevli",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MVLK",
+        "name": "Mavelikara",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 42
+    },
+    {
+        "code": "MVM",
+        "name": "Mayuram Town",
+        "district": "Mayiladuthurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MVN",
+        "name": "Milavittan",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 8
+    },
+    {
+        "code": "MVO",
+        "name": "Manwath Road",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 22
+    },
+    {
+        "code": "MVP",
+        "name": "Mokhasa Kalvpdi",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MVPM",
+        "name": "Mavelipalaiyam",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MVRD",
+        "name": "Maivadi Road",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "MVRM",
+        "name": "Mallavaram",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MVS",
+        "name": "Manavasi",
+        "district": "Karur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MVV",
+        "name": "Maheshi",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MVW",
+        "name": "Mallividu",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MVY",
+        "name": "Malavi",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MW",
+        "name": "Mairwa",
+        "district": "Siwan",
+        "state": "Bihar",
+        "trains_passing": 22
+    },
+    {
+        "code": "MWA",
+        "name": "Mandwa",
+        "district": "Burhanpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MWAD",
+        "name": "Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "MWAI",
+        "name": "Mavai",
+        "district": "Tikamgarh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MWC",
+        "name": "Mandawali Chander Vihar",
+        "district": "North East",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "MWD",
+        "name": "Mhasavad",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MWE",
+        "name": "Mewa Nawada",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MWF",
+        "name": "Magardaha",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MWG",
+        "name": "Mindala",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MWH",
+        "name": "Malwan",
+        "district": "Fatehpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MWJ",
+        "name": "Marwasgram",
+        "district": "Sidhi",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "MWK",
+        "name": "Mordad Tanda",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "MWL",
+        "name": "Muthirevula Halt",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MWM",
+        "name": "Malleswaram",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 9
+    },
+    {
+        "code": "MWP",
+        "name": "Mahrani Pachhim",
+        "district": "Sultanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MWQ",
+        "name": "Motari Halt",
+        "district": "Puri",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "MWR",
+        "name": "Mahansar",
+        "district": "Jhunjhunu",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "MWRN",
+        "name": "Madwarani",
+        "district": "Korba",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MWT",
+        "name": "Marwar Lohwat",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 7
+    },
+    {
+        "code": "MWUE",
+        "name": "Mahrawal",
+        "district": "Aligarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "MWW",
+        "name": "Mahwa",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MWX",
+        "name": "Mallanwala Khas",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 5
+    },
+    {
+        "code": "MWY",
+        "name": "Mailaram",
+        "district": "Vikarabad",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "MWZ",
+        "name": "Mahishadahari",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MX",
+        "name": "Mumbai Mahalakshmi",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MXA",
+        "name": "Marauda",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 3
+    },
+    {
+        "code": "MXD",
+        "name": "Masor Road",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MXH",
+        "name": "Makhu",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 6
+    },
+    {
+        "code": "MXJ",
+        "name": "Mangurjan",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MXK",
+        "name": "Mandrak",
+        "district": "Aligarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "MXL",
+        "name": "Mokholi",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MXM",
+        "name": "Minatchipuram",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "MXN",
+        "name": "Mariani Jn",
+        "district": "Jorhat",
+        "state": "Assam",
+        "trains_passing": 45
+    },
+    {
+        "code": "MXO",
+        "name": "Morthala",
+        "district": "Sirohi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "MXP",
+        "name": "Malupota",
+        "district": "Shahid Bhagat Singh Nagar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "MXR",
+        "name": "Mahur",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "MXS",
+        "name": "Mohasa",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MXT",
+        "name": "Malakpet Kacheguda",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "MXW",
+        "name": "Mahadev Sal",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "MXX",
+        "name": "Meerut City Mandi Si",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MXY",
+        "name": "Mahuariya",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MXZ",
+        "name": "Mohdara Halt",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MY",
+        "name": "Malliyam",
+        "district": "Mayiladuthurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "MYA",
+        "name": "Mandya",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 52
+    },
+    {
+        "code": "MYD",
+        "name": "Manderdisa",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "MYE",
+        "name": "Mandhali",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "MYG",
+        "name": "Miyagam Karjan",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 20
+    },
+    {
+        "code": "MYGD",
+        "name": "Maynaguri Road",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "MYGL",
+        "name": "Miyagam Karjan Junction Ng",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "MYHT",
+        "name": "Mayurhat",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MYJ",
+        "name": "Maheji",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MYK",
+        "name": "Mayakonda",
+        "district": "Davanagere",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "MYKR",
+        "name": "Matyakheri Halt",
+        "district": "Mandsaur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MYL",
+        "name": "Malliyala",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MYM",
+        "name": "Memari",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MYN",
+        "name": "Miyana",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MYO",
+        "name": "Moridhal",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "MYP",
+        "name": "Mundilyampakkam",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MYPR",
+        "name": "Maynapur",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MYR",
+        "name": "Maihar",
+        "district": "Maihar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 64
+    },
+    {
+        "code": "MYS",
+        "name": "Mysore Jn",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 66
+    },
+    {
+        "code": "MYU",
+        "name": "Mayanoor",
+        "district": "Karur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MYX",
+        "name": "Metyal Sohar",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "MYY",
+        "name": "Mayyanad",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 6
+    },
+    {
+        "code": "MZA",
+        "name": "Mezenga S",
+        "district": "Sivasagar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "MZB",
+        "name": "Mahuli Halt",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MZC",
+        "name": "Mirza Cheuki",
+        "district": "Sahibganj",
+        "state": "Jharkhand",
+        "trains_passing": 10
+    },
+    {
+        "code": "MZGI",
+        "name": "Manzurgarhi",
+        "district": "Aligarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MZH",
+        "name": "Mauhari",
+        "district": "Anuppur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "MZHL",
+        "name": "Majhaoli",
+        "district": "Sidhi",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MZL",
+        "name": "Mirzapali",
+        "district": "Medak",
+        "state": "Telangana",
+        "trains_passing": 8
+    },
+    {
+        "code": "MZM",
+        "name": "Muzzampur Narain",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "MZMA",
+        "name": "Mazhom",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MZN",
+        "name": "Mahmudpur Saraiyan",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MZNC",
+        "name": "Mznc",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MZP",
+        "name": "Mirzapur",
+        "district": "Mirzapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 83
+    },
+    {
+        "code": "MZQ",
+        "name": "Majgaon Assam",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "MZR",
+        "name": "Murtajapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 31
+    },
+    {
+        "code": "MZRA",
+        "name": "Majhgram",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "MZRT",
+        "name": "Murtajapur Town",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "MZS",
+        "name": "Murkeongselek",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "MZU",
+        "name": "Marandahalli",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "MZV",
+        "name": "Maralahalli",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "MZW",
+        "name": "Manjhwe",
+        "district": "Nawada",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "MZX",
+        "name": "Matatila",
+        "district": "Lalitpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "MZY",
+        "name": "Machapur",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "MZZ",
+        "name": "Manjuri Road",
+        "district": "Jajpur",
+        "state": "Odisha",
+        "trains_passing": 0
+    }
+]

@@ -1,0 +1,4524 @@
+[
+    {
+        "code": "D",
+        "name": "Deula",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAA",
+        "name": "Datia",
+        "district": "Datia",
+        "state": "Madhya Pradesh",
+        "trains_passing": 38
+    },
+    {
+        "code": "DAB",
+        "name": "Dharmabad",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 22
+    },
+    {
+        "code": "DABB",
+        "name": "Dhaka Bimanbandar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DABN",
+        "name": "Dhaban",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 8
+    },
+    {
+        "code": "DAC",
+        "name": "Dahinsara Jn",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DACT",
+        "name": "Dhaka Cantt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAD",
+        "name": "Devargudda",
+        "district": "Haveri",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "DADN",
+        "name": "Dr Ambedkar Nagar   Mhow",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "DAE",
+        "name": "Dahegaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAG",
+        "name": "Dhang",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAH",
+        "name": "Dehare",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAJ",
+        "name": "Duroji",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "DAKA",
+        "name": "Dhaka",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 4
+    },
+    {
+        "code": "DAKE",
+        "name": "Dakshineswar",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 16
+    },
+    {
+        "code": "DAL",
+        "name": "Daliganj",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "DALF",
+        "name": "Dali Ganj",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "DAM",
+        "name": "Dhamora",
+        "district": "Rampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAN",
+        "name": "Dhaneta",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DANE",
+        "name": "Danre",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAO",
+        "name": "Daghora",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAP",
+        "name": "Dagmagpur",
+        "district": "Mirzapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "DAPD",
+        "name": "Dapodi",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAQ",
+        "name": "Daud Khan",
+        "district": "Aligarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAR",
+        "name": "Danwar",
+        "district": "Bulandshahr",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "DARA",
+        "name": "Dara",
+        "district": "Baran",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "DARI",
+        "name": "Dhari Jn",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAS",
+        "name": "Dhasa Jn",
+        "district": "Botad",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "DASF",
+        "name": "Dhasa Jn",
+        "district": "Botad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DATR",
+        "name": "Daitari",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAU",
+        "name": "Dagru",
+        "district": "Moga",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAV",
+        "name": "Devalgaon Avchar",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAVC",
+        "name": "Jalalabad Dav College",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAVJ",
+        "name": "Davch Jalandhar",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAVM",
+        "name": "Dhanuvachapuram",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 1
+    },
+    {
+        "code": "DAY",
+        "name": "Dayadara",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAYG",
+        "name": "Dariyaganj",
+        "district": "Chhatarpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DAZ",
+        "name": "Delhi Azadpur",
+        "district": "North East",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "DB",
+        "name": "Dabhoi Jn",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBA",
+        "name": "Dabra",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 44
+    },
+    {
+        "code": "DBB",
+        "name": "Dhubri",
+        "district": "Dhubri",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "DBD",
+        "name": "Deoband",
+        "district": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 27
+    },
+    {
+        "code": "DBEC",
+        "name": "Devbaloda Charoda",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "DBF",
+        "name": "Dabpal",
+        "district": "Dakshin Bastar Dantewada",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBG",
+        "name": "Darbhanga Jn",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 67
+    },
+    {
+        "code": "DBHL",
+        "name": "Dobh Bahali",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBI",
+        "name": "Dabli Rathan",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "DBJ",
+        "name": "Sarai Banjara",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBK",
+        "name": "Darbari",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBKA",
+        "name": "Dabka",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBL",
+        "name": "Dodbele",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 4
+    },
+    {
+        "code": "DBLA",
+        "name": "Dabla",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "DBLC",
+        "name": "Dabla Jn Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBLG",
+        "name": "Dibolong",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBLI",
+        "name": "Debrabandhauli Halt",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBM",
+        "name": "Dabolim",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBN",
+        "name": "Dhablan",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBNK",
+        "name": "Derababa Nanak",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBNR",
+        "name": "Dibnapur",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBO",
+        "name": "Dabhoda",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBOU",
+        "name": "Dabhau",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBP",
+        "name": "Debipur",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBQ",
+        "name": "Dhulabari",
+        "district": "Kishanganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBR",
+        "name": "Dabhaura",
+        "district": "Rewa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "DBRG",
+        "name": "Dibrugarh",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 38
+    },
+    {
+        "code": "DBRT",
+        "name": "Dibrugarh Town",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "DBS",
+        "name": "Dobbspet",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBSC",
+        "name": "Daya Basti Flyover",
+        "district": "North",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBSI",
+        "name": "Daya Basti",
+        "district": "North",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBT",
+        "name": "Dakshin Barasat",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBU",
+        "name": "Dodballapur",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 12
+    },
+    {
+        "code": "DBV",
+        "name": "Dabilpur",
+        "district": "Medchal Malkajgiri",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DBW",
+        "name": "Dubia",
+        "district": "Biswanath",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "DBY",
+        "name": "Digboi",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "DBZ",
+        "name": "Dhing Bazar",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DC",
+        "name": "Magudanchavadi",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "DCA",
+        "name": "Damchara",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DCAB",
+        "name": "Bhilai D Cabin",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DCCS",
+        "name": "Daulatabad Siding",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DCH",
+        "name": "Dinhatta College Halt",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DCK",
+        "name": "Dhandhuka",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DCOP",
+        "name": "Durgapur Coke Oven Plant Exchange Yard Sdg Waria",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DCP",
+        "name": "Dal Chapra",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DCTL",
+        "name": "Dombivli Ctl",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DCU",
+        "name": "Damalcheruvu",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DCX",
+        "name": "Dhanichha",
+        "district": "Kaimur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DD",
+        "name": "Daund Jn",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 125
+    },
+    {
+        "code": "DDA",
+        "name": "Duraundha Jn",
+        "district": "Siwan",
+        "state": "Bihar",
+        "trains_passing": 12
+    },
+    {
+        "code": "DDAC",
+        "name": "Daund A Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDAM",
+        "name": "Daund A Mmr",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDAP",
+        "name": "Daund Patas Road",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDBC",
+        "name": "Daund Block Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDC",
+        "name": "Dum Dum Cant",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDCE",
+        "name": "Dundi",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "DDCL",
+        "name": "Dombivli Control Cabin",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDD",
+        "name": "Dhondha Dih",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDDM",
+        "name": "Deen Dayal Dham",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "DDE",
+        "name": "Dondaicha",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "trains_passing": 19
+    },
+    {
+        "code": "DDG",
+        "name": "Digha Ghat",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDGA",
+        "name": "Dugda",
+        "district": "Bokaro",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDGJ",
+        "name": "Deedarganj",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDJ",
+        "name": "Dum Dum",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "DDJA",
+        "name": "Daund Goods Yard",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDK",
+        "name": "Dhindsa",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDL",
+        "name": "Dhandari Kalan",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 8
+    },
+    {
+        "code": "DDM",
+        "name": "Dam Dim",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "DDMT",
+        "name": "Darimeta",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDN",
+        "name": "Dehradun",
+        "district": "Dehradun",
+        "state": "Uttarakhand",
+        "trains_passing": 38
+    },
+    {
+        "code": "DDNA",
+        "name": "Dudhaunda",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDNI",
+        "name": "Dudhnoi",
+        "district": "Goalpara",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "DDP",
+        "name": "Daudpur",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "DDQ",
+        "name": "Dhan Dhuka City",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDR",
+        "name": "Mumbai Dadar West",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 21
+    },
+    {
+        "code": "DDS",
+        "name": "Dudh Sagar",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 1
+    },
+    {
+        "code": "DDU",
+        "name": "Pt Deen Dayal Upadhyaya Jn",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 278
+    },
+    {
+        "code": "DDV",
+        "name": "Dadhdevi",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "DDW",
+        "name": "Dudwa",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDX",
+        "name": "Dhamdhamia",
+        "district": "Sahibganj",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDY",
+        "name": "Dudwindi",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDYX",
+        "name": "Daund Yard",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DDZ",
+        "name": "Dadgaon",
+        "district": "Washim",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DE",
+        "name": "Delhi Mg",
+        "district": "New Delhi",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "DEA",
+        "name": "Diara",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DEB",
+        "name": "Debagram",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "DEBS",
+        "name": "Delhi Cantt Siding",
+        "district": "New Delhi",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "DEC",
+        "name": "Delhi Cantt",
+        "district": "New Delhi",
+        "state": "Delhi",
+        "trains_passing": 76
+    },
+    {
+        "code": "DEE",
+        "name": "Delhi Sarai Rohilla",
+        "district": "North West",
+        "state": "Delhi",
+        "trains_passing": 68
+    },
+    {
+        "code": "DEEG",
+        "name": "Deeg",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "DEG",
+        "name": "Delang",
+        "district": "Puri",
+        "state": "Odisha",
+        "trains_passing": 6
+    },
+    {
+        "code": "DEH",
+        "name": "Diara",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DEHR",
+        "name": "Dehu Road",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "DEIT",
+        "name": "Dehit",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DEL",
+        "name": "Denduluru",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "DELO",
+        "name": "Deorakot",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DEMU",
+        "name": "Demu",
+        "district": "Latehar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "DEO",
+        "name": "Deokali",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DEOR",
+        "name": "Diyodar",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "DEOS",
+        "name": "Deoria Sadar",
+        "district": "Deoria",
+        "state": "Uttar Pradesh",
+        "trains_passing": 82
+    },
+    {
+        "code": "DEP",
+        "name": "Depalsar",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "DEPI",
+        "name": "Deenapatti",
+        "district": "Madhepura",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DER",
+        "name": "Dadri",
+        "district": "Gautam Buddha Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "DES",
+        "name": "Desari",
+        "district": "Vaishali",
+        "state": "Bihar",
+        "trains_passing": 10
+    },
+    {
+        "code": "DET",
+        "name": "Det",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DEU",
+        "name": "Devsana",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DEV",
+        "name": "Devarayi",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "DEW",
+        "name": "Dewalgaon",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DEWA",
+        "name": "Dewa",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DFR",
+        "name": "Deogan Road",
+        "district": "Balangir",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "DFSD",
+        "name": "Fci Sliding Dankuni",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DG",
+        "name": "Dindigul Jn",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 89
+    },
+    {
+        "code": "DGA",
+        "name": "Dighwara",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 32
+    },
+    {
+        "code": "DGB",
+        "name": "Dindu Gopala Puram Halt",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGBH",
+        "name": "Digha Bridge Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGBZ",
+        "name": "Dongri Buzurg",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGD",
+        "name": "Dangidhar",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGDG",
+        "name": "Durgada Gate",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGF",
+        "name": "Dhagaria",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGG",
+        "name": "Dongargarh",
+        "district": "Rajnandgaon",
+        "state": "Chhatisgarh",
+        "trains_passing": 35
+    },
+    {
+        "code": "DGHA",
+        "name": "Digha Flag Stn",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 16
+    },
+    {
+        "code": "DGHL",
+        "name": "Dighal",
+        "district": "Jhajjar",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGHR",
+        "name": "Deoghar",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 6
+    },
+    {
+        "code": "DGHT",
+        "name": "Digha Ghat",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGI",
+        "name": "Dungri",
+        "district": "Valsad",
+        "state": "Gujarat",
+        "trains_passing": 4
+    },
+    {
+        "code": "DGJ",
+        "name": "Dungar Jn",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGLE",
+        "name": "Dhulian Ganga",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 13
+    },
+    {
+        "code": "DGN",
+        "name": "Dongargaon",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGNH",
+        "name": "Dergaon Halt",
+        "district": "Sheikhpura",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGNR",
+        "name": "Durganagar",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGO",
+        "name": "Durgauti",
+        "district": "Kaimur",
+        "state": "Bihar",
+        "trains_passing": 10
+    },
+    {
+        "code": "DGPI",
+        "name": "Durgapuri",
+        "district": "Sheopur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGPP",
+        "name": "Dhengli Pp Goan",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGQ",
+        "name": "Dugdol",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGR",
+        "name": "Durgapur",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 130
+    },
+    {
+        "code": "DGS",
+        "name": "Dagori",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGT",
+        "name": "Dhulghat",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGTB",
+        "name": "Dekargaon",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGU",
+        "name": "Digaru",
+        "district": "Kamrup",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "DGW",
+        "name": "Dhigawara",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGX",
+        "name": "Dagaon",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGY",
+        "name": "Dighori Buzurg",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DGZ",
+        "name": "Deviganj",
+        "district": "Araria",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DH",
+        "name": "Diamond Harbour",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHA",
+        "name": "Dheena",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "DHAE",
+        "name": "Dainhat",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHBI",
+        "name": "Dhabauli Halt",
+        "district": "Vaishali",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHCA",
+        "name": "Dhaka Cantt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHD",
+        "name": "Dahod",
+        "district": "Dahod",
+        "state": "Gujarat",
+        "trains_passing": 86
+    },
+    {
+        "code": "DHE",
+        "name": "Dodhi Halt",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "DHF",
+        "name": "Dahej",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHG",
+        "name": "Dhrangdhra",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 23
+    },
+    {
+        "code": "DHH",
+        "name": "Dinhata",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "DHI",
+        "name": "Dhule",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "DHJ",
+        "name": "Dhinoj",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHK",
+        "name": "Dhakuria",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHKR",
+        "name": "Dhoda Khedi",
+        "district": "Kurukshetra",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHL",
+        "name": "Devanhalli",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "DHLI",
+        "name": "Dethli",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHM",
+        "name": "Dadhal Inam",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHMA",
+        "name": "Dhamarda",
+        "district": "Dahod",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHMZ",
+        "name": "Dhola Mazra",
+        "district": "Kurukshetra",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHN",
+        "name": "Dhanbad Jn",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 108
+    },
+    {
+        "code": "DHNA",
+        "name": "Dhachana",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHND",
+        "name": "Dhinda",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "DHNE",
+        "name": "Dhone",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 54
+    },
+    {
+        "code": "DHNL",
+        "name": "Dhanala",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHNR",
+        "name": "Dhanora Deccan",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "DHO",
+        "name": "Dhaulpur",
+        "district": "Dholpur",
+        "state": "Rajasthan",
+        "trains_passing": 40
+    },
+    {
+        "code": "DHOA",
+        "name": "Dhaulpur",
+        "district": "Dholpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHP",
+        "name": "Dichpalli",
+        "district": "Nizamabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHPD",
+        "name": "Dhapara Dham",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHPR",
+        "name": "Dappar",
+        "district": "S.A.S. Nagar",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "DHQ",
+        "name": "Dharakhoh",
+        "district": "Betul",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "DHR",
+        "name": "Dharnaoda",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "DHRJ",
+        "name": "Dhirganj",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "DHRN",
+        "name": "Dhurana",
+        "district": "Panipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHRR",
+        "name": "Dhirera",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "DHRY",
+        "name": "Dhalpukhuri",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHS",
+        "name": "Dhavalas",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHT",
+        "name": "Dhamara Ghat",
+        "district": "Khagaria",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "DHU",
+        "name": "Dhubulia",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "DHVR",
+        "name": "Dhanvala Wada",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHW",
+        "name": "Dhariwal",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "trains_passing": 10
+    },
+    {
+        "code": "DHWN",
+        "name": "Dhaniyawan",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 1
+    },
+    {
+        "code": "DHWS",
+        "name": "Dhosawas",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHY",
+        "name": "Dharodi",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DHZM",
+        "name": "Dhola Mazra",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DI",
+        "name": "Dombivili",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DIA",
+        "name": "Didwana",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 12
+    },
+    {
+        "code": "DIB",
+        "name": "Dibai",
+        "district": "Bulandshahr",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "DIBL",
+        "name": "Dholi Bhal",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DIC",
+        "name": "Dahisar",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DIE",
+        "name": "Demai",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DIG",
+        "name": "Duggirala",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "DIH",
+        "name": "Dharuadihi",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "DIL",
+        "name": "Dilawarnagar",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "DIM",
+        "name": "Dhansimla",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DING",
+        "name": "Ding",
+        "district": "Sirsa",
+        "state": "Haryana",
+        "trains_passing": 4
+    },
+    {
+        "code": "DINR",
+        "name": "Divine Nagar",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "trains_passing": 8
+    },
+    {
+        "code": "DIP",
+        "name": "Dipore",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DIPA",
+        "name": "Dipa",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "DIQ",
+        "name": "Dinagaon",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DIR",
+        "name": "Dhanapur Orissa",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "DIS",
+        "name": "Dilpasar Road",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DISA",
+        "name": "Disa",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 10
+    },
+    {
+        "code": "DIT",
+        "name": "Dohrighat",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DIU",
+        "name": "Dhing",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DIVA",
+        "name": "Diva",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "DIW",
+        "name": "Dhilwan",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DIWR",
+        "name": "Digwar Halt",
+        "district": "Ramgarh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "DJ",
+        "name": "Darjeeling",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 3
+    },
+    {
+        "code": "DJA",
+        "name": "Daotuhaja",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DJB",
+        "name": "Dijaobra",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DJD",
+        "name": "Didarganj Road",
+        "district": "Azamgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DJG",
+        "name": "Duliajan",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 8
+    },
+    {
+        "code": "DJHR",
+        "name": "Deojhar",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "DJI",
+        "name": "Dhoraji",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "DJJ",
+        "name": "Daijar",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DJKR",
+        "name": "Dolaji Ka Khera",
+        "district": "Rajsamand",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "DJL",
+        "name": "Dodajala Lake",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "DJR",
+        "name": "Domjur",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DJRZ",
+        "name": "Darjeeling Joy Ride",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 3
+    },
+    {
+        "code": "DJS",
+        "name": "Dhurant Jwas Halt",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DJX",
+        "name": "Dungripadi",
+        "district": "Subarnapur",
+        "state": "Odisha",
+        "trains_passing": 4
+    },
+    {
+        "code": "DK",
+        "name": "Dakor",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "DKAE",
+        "name": "Dankuni",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "DKB",
+        "name": "Dakshin Bari",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKBJ",
+        "name": "Dahar Ka Balaji",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "DKC",
+        "name": "Devarkadre",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 1
+    },
+    {
+        "code": "DKCH",
+        "name": "Dakacha",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKD",
+        "name": "Donakonda",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "DKDE",
+        "name": "Dankaur",
+        "district": "Gautam Buddha Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "DKDP",
+        "name": "Dakshin Durgapur",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKE",
+        "name": "Dihakho",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKGN",
+        "name": "Dekargaon",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "DKGS",
+        "name": "Simaria",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "DKI",
+        "name": "Dharmkundi",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKJ",
+        "name": "Dornakal Jn",
+        "district": "Mahabubabad",
+        "state": "Telangana",
+        "trains_passing": 31
+    },
+    {
+        "code": "DKJB",
+        "name": "Dornakal Bye Pass",
+        "district": "Mahabubabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKJC",
+        "name": "Dornakal Cabin",
+        "district": "Mahabubabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKJR",
+        "name": "Dhekiajili Road",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "DKLU",
+        "name": "Doikallu",
+        "district": "Rayagada",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKM",
+        "name": "Dikom",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKN",
+        "name": "Devangonthi",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 3
+    },
+    {
+        "code": "DKNT",
+        "name": "Dakaniya Talav",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 12
+    },
+    {
+        "code": "DKO",
+        "name": "Devakottai Road",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 16
+    },
+    {
+        "code": "DKPM",
+        "name": "Dekapam",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKQ",
+        "name": "Dhani Kasar",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKR",
+        "name": "Dekpura Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKRA",
+        "name": "Dhuankheri",
+        "district": "Mandsaur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKRD",
+        "name": "Mumbai Dockyard Road",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKS",
+        "name": "Darekasa",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 3
+    },
+    {
+        "code": "DKSA",
+        "name": "Draksharama",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKT",
+        "name": "Dhulkot",
+        "district": "Ambala",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "DKU",
+        "name": "Dumri Khurd",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKUR",
+        "name": "Dokur",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKW",
+        "name": "Dhanakwada",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKWA",
+        "name": "Dokwa",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKX",
+        "name": "Dudhwakhara",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DKY",
+        "name": "Dhoki",
+        "district": "Osmanabad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "DKZ",
+        "name": "Delhi Kishanganj",
+        "district": "North East",
+        "state": "Delhi",
+        "trains_passing": 18
+    },
+    {
+        "code": "DL",
+        "name": "Daladi",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "DLA",
+        "name": "Doulta",
+        "district": "Lalitpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLB",
+        "name": "Daulatabad",
+        "district": "Aurangabad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "DLBS",
+        "name": "Durg Link Block",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLC",
+        "name": "Dalmera",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLCB",
+        "name": "Durg Link Cabin",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLCR",
+        "name": "Dullabcherra",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLD",
+        "name": "Dalauda",
+        "district": "Mandsaur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "DLDE",
+        "name": "Daldali",
+        "district": "Karbi Anglong",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLF",
+        "name": "Dalan",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLGN",
+        "name": "Dhalgaon",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 6
+    },
+    {
+        "code": "DLGS",
+        "name": "Duklangia",
+        "district": "Jorhat",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLI",
+        "name": "Old Delhi",
+        "district": "Central",
+        "state": "Delhi",
+        "trains_passing": 105
+    },
+    {
+        "code": "DLJ",
+        "name": "Dhola Jn",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 20
+    },
+    {
+        "code": "DLK",
+        "name": "Dalkhola",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 33
+    },
+    {
+        "code": "DLM",
+        "name": "Daskalgram",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLMH",
+        "name": "Dhaulimuhan",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "DLN",
+        "name": "Dildarnagar Jn",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 49
+    },
+    {
+        "code": "DLNA",
+        "name": "Dhelana",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLO",
+        "name": "Dalgaon",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 12
+    },
+    {
+        "code": "DLP",
+        "name": "Dalpatpur",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLPC",
+        "name": "Daulatpur Chowk",
+        "district": "Una",
+        "state": "Himachal Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "DLPH",
+        "name": "Daulatpur Hat",
+        "district": "Dakshin Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "DLPI",
+        "name": "Indrapuri",
+        "district": "Central",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLPR",
+        "name": "Dayalpur",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLPT",
+        "name": "Dulakhapatna",
+        "district": "Jajpur",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLQ",
+        "name": "Dalelnagar",
+        "district": "Auraiya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "DLR",
+        "name": "Dullahapur",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "DLS-ERS",
+        "name": "Ernakulam Diesel Loco Shed",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLSR",
+        "name": "Dalhogi Road",
+        "district": "Pathankot",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLTR",
+        "name": "Daulatpur Halt",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLV",
+        "name": "Dolavali",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLW",
+        "name": "Dilwa",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "DLWS",
+        "name": "Varanasi Diesel Loco Works",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLX",
+        "name": "Dalimgaon",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DLZ",
+        "name": "Dholbaja",
+        "district": "Araria",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DM",
+        "name": "Dimow",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DMA",
+        "name": "Damodar Junction",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "DMBR",
+        "name": "Dumri Bihar",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "DMC",
+        "name": "Dhemaji",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 8
+    },
+    {
+        "code": "DMCA",
+        "name": "Damaracherla",
+        "district": "Nalgonda",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DMD",
+        "name": "Dharmadam",
+        "district": "Kannur",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "DME",
+        "name": "Damnagar",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DMF",
+        "name": "Dumerta",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "DMFS",
+        "name": "Dimapur Sliding Fs",
+        "district": "Dimapur",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DMG",
+        "name": "Domingarh",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "DMGN",
+        "name": "Dhamalgaon",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 8
+    },
+    {
+        "code": "DMH",
+        "name": "Dauram Madhpura",
+        "district": "Madhepura",
+        "state": "Bihar",
+        "trains_passing": 10
+    },
+    {
+        "code": "DMJ",
+        "name": "Dharmaj",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DMJR",
+        "name": "Domjur Road",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DMK",
+        "name": "Dilmili",
+        "district": "Bastar",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "DML",
+        "name": "Dharamtul",
+        "district": "Morigaon",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "DMLE",
+        "name": "Dumurdaha",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "DMLI",
+        "name": "Damlai",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DMM",
+        "name": "Dharmavaram Jn",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 87
+    },
+    {
+        "code": "DMN",
+        "name": "Dhamangaon",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 33
+    },
+    {
+        "code": "DMNJ",
+        "name": "Damanjodi",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 8
+    },
+    {
+        "code": "DMO",
+        "name": "Damoh",
+        "district": "Damoh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 77
+    },
+    {
+        "code": "DMP",
+        "name": "Dharmpur Hmchl",
+        "district": "Solan",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DMPR",
+        "name": "Dharampur",
+        "district": "Bulandshahr",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DMR",
+        "name": "Dharmanagar",
+        "district": "North Tripura",
+        "state": "Tripura",
+        "trains_passing": 12
+    },
+    {
+        "code": "DMRT",
+        "name": "Dumuriput",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "DMRX",
+        "name": "Dumri Halt",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 9
+    },
+    {
+        "code": "DMSR",
+        "name": "Dhimsiri Halt",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DMT",
+        "name": "Diguvametta",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "DMU",
+        "name": "Dhamua",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DMV",
+        "name": "Dimapur",
+        "district": "Dimapur",
+        "state": "Nagaland",
+        "trains_passing": 49
+    },
+    {
+        "code": "DMW",
+        "name": "Dalmau Jn",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "DMWP",
+        "name": "Dmw Patiala Halt",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DMYA",
+        "name": "Damoy",
+        "district": "Umaria",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DMZ",
+        "name": "Dumdangi",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DN",
+        "name": "Dhanari",
+        "district": "Budaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNA",
+        "name": "Degana Jn",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 63
+    },
+    {
+        "code": "DNC",
+        "name": "Dhone",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DND",
+        "name": "Dandupur",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "DNDI",
+        "name": "Dhondi",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNDL",
+        "name": "Dandi Mal",
+        "district": "Dhenkanal",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNE",
+        "name": "Dhamni",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNEA",
+        "name": "Danea",
+        "district": "Bokaro",
+        "state": "Jharkhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "DNGD",
+        "name": "Dungarda",
+        "district": "Dang",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNGI",
+        "name": "Dangari",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNH",
+        "name": "Deonagar",
+        "district": "Bokaro",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNHK",
+        "name": "Dhindhora Hkmkd",
+        "district": "Karauli",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "DNHL",
+        "name": "Dhaniakhali",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNI",
+        "name": "Dansi",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNJ",
+        "name": "Daundaj",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNK",
+        "name": "Dhanakya",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 5
+    },
+    {
+        "code": "DNKL",
+        "name": "Dhenkanal",
+        "district": "Dhenkanal",
+        "state": "Odisha",
+        "trains_passing": 46
+    },
+    {
+        "code": "DNL",
+        "name": "Dhanoli",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 3
+    },
+    {
+        "code": "DNM",
+        "name": "Dhanmandal",
+        "district": "Jajpur",
+        "state": "Odisha",
+        "trains_passing": 6
+    },
+    {
+        "code": "DNN",
+        "name": "Dina Nagar",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "trains_passing": 8
+    },
+    {
+        "code": "DNPR",
+        "name": "Dhanpura",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNQ",
+        "name": "Dandkhora",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNR",
+        "name": "Danapur",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 97
+    },
+    {
+        "code": "DNRA",
+        "name": "Dhandhera",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "DNRE",
+        "name": "Dhanauri",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "DNRP",
+        "name": "Dungarpur",
+        "district": "Dungarpur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "DNT",
+        "name": "Dantan",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "DNU",
+        "name": "Dalsanur",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNUA",
+        "name": "Dhansura",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNV",
+        "name": "Donkinavalasa",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "DNW",
+        "name": "Dangarwa",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNWF",
+        "name": "Dangarwa",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNWH",
+        "name": "Daniyawan Bazar Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "DNWR",
+        "name": "Raj Dhanwar",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNX",
+        "name": "Dhansu",
+        "district": "Hisar",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DNZ",
+        "name": "Dhanori",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DO",
+        "name": "Dausa",
+        "district": "Dausa",
+        "state": "Rajasthan",
+        "trains_passing": 56
+    },
+    {
+        "code": "DOA",
+        "name": "Doraha",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 9
+    },
+    {
+        "code": "DOB",
+        "name": "Dundlod Mukundgrah",
+        "district": "Jhunjhunu",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "DOBH",
+        "name": "Deobahal",
+        "district": "Bargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "DOC",
+        "name": "Daun Kalan",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DOD",
+        "name": "Dhodhar",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "DODH",
+        "name": "Dodh",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DOE",
+        "name": "Deori",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "DOG",
+        "name": "Donigal",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 1
+    },
+    {
+        "code": "DOGL",
+        "name": "Donigal",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "DOH",
+        "name": "Dhodra Mohar",
+        "district": "Betul",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DOHM",
+        "name": "Devgarh Madriya",
+        "district": "Rajsamand",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "DOI",
+        "name": "Domohani",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "DOK",
+        "name": "Dholka",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DOKA",
+        "name": "Dokra Block Hut",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DOKM",
+        "name": "Dokra Halt",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "DOKY",
+        "name": "Dukheri",
+        "district": "Ambala",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "DOL",
+        "name": "Dholi",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 24
+    },
+    {
+        "code": "DOLK",
+        "name": "Dholikua",
+        "district": "Navsari",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DON",
+        "name": "Derawan Halt",
+        "district": "Dewas",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DOR",
+        "name": "Dundara",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "DORD",
+        "name": "Deo Road",
+        "district": "Aurangabad",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DOS",
+        "name": "Dehri On Sone",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 67
+    },
+    {
+        "code": "DOT",
+        "name": "Dhakia Tiwari",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DOTL",
+        "name": "Deotala",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "DOW",
+        "name": "Davol",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DOX",
+        "name": "Dohna",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DOY",
+        "name": "Dornahalli",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "DOZ",
+        "name": "Daurai",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "DPA",
+        "name": "Durgapura",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 56
+    },
+    {
+        "code": "DPC",
+        "name": "Darliput",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "DPD",
+        "name": "Dosapadu",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "DPDP",
+        "name": "Dhapdhapi",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DPE",
+        "name": "Devarapalle",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DPF",
+        "name": "Dabpal",
+        "district": "Dakshin Bastar Dantewada",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DPH",
+        "name": "Dadhapara",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DPI",
+        "name": "Doddampatti",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "DPJ",
+        "name": "Dharmapuri",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "trains_passing": 20
+    },
+    {
+        "code": "DPK",
+        "name": "Dholipal",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "DPL",
+        "name": "Danauli Phlwria",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "DPLN",
+        "name": "Diplana",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "DPNR",
+        "name": "Deepnagar Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DPO",
+        "name": "Damanpur",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DPP",
+        "name": "Dhirpur",
+        "district": "Kurukshetra",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DPR",
+        "name": "Dhampur",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "DPRA",
+        "name": "Dhup Dhara",
+        "district": "Goalpara",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "DPS",
+        "name": "Dangoaposi",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 10
+    },
+    {
+        "code": "DPSR",
+        "name": "Dapsaura",
+        "district": "Hamirpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DPT",
+        "name": "Dalpat Singhpur",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "DPU",
+        "name": "Diphu",
+        "district": "Karbi Anglong",
+        "state": "Assam",
+        "trains_passing": 45
+    },
+    {
+        "code": "DPUR",
+        "name": "Dadpur",
+        "district": "Kalahandi",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "DPW",
+        "name": "Dhapewara",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DPX",
+        "name": "Dadpur",
+        "district": "Jamui",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "DPZ",
+        "name": "Devpura",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "DQG",
+        "name": "Dhupguri",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 35
+    },
+    {
+        "code": "DQH",
+        "name": "Daula Kot Bhai",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DQL",
+        "name": "Dhalaibil",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "DQN",
+        "name": "Dhanera",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 10
+    },
+    {
+        "code": "DQR",
+        "name": "Kacheguda Dbr",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DQS",
+        "name": "Dhansar",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "DQV",
+        "name": "Daula Kot Bhai",
+        "district": "Sri Muktsar Sahib",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DR",
+        "name": "Mumbai Dadar Central",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 109
+    },
+    {
+        "code": "DRA",
+        "name": "Dularia",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRB",
+        "name": "Debari",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRBR",
+        "name": "Deoraha Baba Rd",
+        "district": "Deoria",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRD",
+        "name": "Dahanu Road",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "trains_passing": 34
+    },
+    {
+        "code": "DRE",
+        "name": "Dhogri",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRG",
+        "name": "Darshannagar",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "DRGD",
+        "name": "Dharangadhra Jn",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRGJ",
+        "name": "Daraganj",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRGM",
+        "name": "Deoragram",
+        "district": "Sidhi",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRGU",
+        "name": "Damru Ghutu",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRH",
+        "name": "Dharhara",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 18
+    },
+    {
+        "code": "DRHI",
+        "name": "Dagarhkeri",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRI",
+        "name": "Dumri Juara",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "DRJ",
+        "name": "Dadar Jn",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRL",
+        "name": "Derol",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 16
+    },
+    {
+        "code": "DRLA",
+        "name": "Daurala",
+        "district": "Meerut",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "DRM",
+        "name": "Dhirasram",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRMT",
+        "name": "Dhrumath",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRN",
+        "name": "Deoranian",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRO",
+        "name": "Daryaogonj",
+        "district": "Kasganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "DRPH",
+        "name": "Devri Ph",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "DRQ",
+        "name": "Dharminiya",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "DRR",
+        "name": "Dharur",
+        "district": "Vikarabad",
+        "state": "Telangana",
+        "trains_passing": 4
+    },
+    {
+        "code": "DRRN",
+        "name": "Dr R K Nagar",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRS",
+        "name": "Dhareshwar",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRSA",
+        "name": "Darsana",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRSN",
+        "name": "Dhurwasin",
+        "district": "Anuppur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "DRTP",
+        "name": "Dasharathpur",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "DRU",
+        "name": "Kadur",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "trains_passing": 31
+    },
+    {
+        "code": "DRV",
+        "name": "Darauli",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "DRW",
+        "name": "Dharewada",
+        "district": "Patan",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRWN",
+        "name": "Derowan P Halt",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "DRZ",
+        "name": "Dalli Rajhara",
+        "district": "Balod",
+        "state": "Chhatisgarh",
+        "trains_passing": 3
+    },
+    {
+        "code": "DS",
+        "name": "Dasna",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSA",
+        "name": "Delhi Shahdara",
+        "district": "East",
+        "state": "Delhi",
+        "trains_passing": 24
+    },
+    {
+        "code": "DSAP",
+        "name": "Delhi Shahdara A Panel",
+        "district": "East",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSB",
+        "name": "Delhi Sadar Bazar",
+        "district": "North",
+        "state": "Delhi",
+        "trains_passing": 2
+    },
+    {
+        "code": "DSBC",
+        "name": "Delhi Shahdara Block Cabin",
+        "district": "East",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSBP",
+        "name": "Delhi Shahdara B Panel",
+        "district": "East",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSD",
+        "name": "Dosvada",
+        "district": "Tapi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSEY",
+        "name": "Durgapur Steel",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSHI",
+        "name": "Doddasiddavanha",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSJ",
+        "name": "Delhi Safdarjung",
+        "district": "South West",
+        "state": "Delhi",
+        "trains_passing": 12
+    },
+    {
+        "code": "DSK",
+        "name": "Duskheda",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSKG",
+        "name": "Dsks Nagar Garhpura",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "DSL",
+        "name": "Deswal",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSLP",
+        "name": "Deshalpur",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSM",
+        "name": "Darasuram",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSME",
+        "name": "Dasara",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSN",
+        "name": "Darsana",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 4
+    },
+    {
+        "code": "DSNB",
+        "name": "Darsana Border",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSNI",
+        "name": "Dausni",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "DSNJ",
+        "name": "Darsana Jn Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSNR",
+        "name": "Dashnagar",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSO",
+        "name": "Deshnok",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 18
+    },
+    {
+        "code": "DSPN",
+        "name": "Deshpran Ph",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "DSPT",
+        "name": "Danishpet",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSR",
+        "name": "Dhansiri",
+        "district": "Golaghat",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "DSRD",
+        "name": "Desar Road",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSRP",
+        "name": "Raipur Diesel Loco Shed",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSS",
+        "name": "Dalsingh Sarai",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 35
+    },
+    {
+        "code": "DST",
+        "name": "Dasampatti",
+        "district": "Krishnagiri",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSVS",
+        "name": "Samudravalli",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "DSX",
+        "name": "Desang",
+        "district": "Sivasagar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DT",
+        "name": "Daulatpur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTAE",
+        "name": "Dhatrigram",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "DTAP",
+        "name": "Dhatura Alipur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTC",
+        "name": "Ditokcherra",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTCC",
+        "name": "Dativli Chord Cabin",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTD",
+        "name": "Dasalwada A Rd",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTE",
+        "name": "Deulti",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTF",
+        "name": "Dantla",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTG",
+        "name": "Dignagar",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTJ",
+        "name": "Detroj",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTK",
+        "name": "Dattapukur",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTL",
+        "name": "Darritola",
+        "district": "Koriya",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "DTN",
+        "name": "Dhamtan Sahib",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTO",
+        "name": "Daltonganj",
+        "district": "Palamu",
+        "state": "Jharkhand",
+        "trains_passing": 33
+    },
+    {
+        "code": "DTP",
+        "name": "Diviti Palli",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTQ",
+        "name": "Dantarda Kalan",
+        "district": "Sheopur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTR",
+        "name": "Dhamtari",
+        "district": "Dhamtari",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTRA",
+        "name": "Dantra",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "DTRD",
+        "name": "Diyatara Road",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "DTT",
+        "name": "Doddanatta Halt",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTV",
+        "name": "Dhutra",
+        "district": "Jharsuguda",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTVL",
+        "name": "Dativli",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTW",
+        "name": "Datewas",
+        "district": "Mansa",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DTX",
+        "name": "Dangtal",
+        "district": "Bongaigaon",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "DTZ",
+        "name": "Daulatpur College",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUA",
+        "name": "Dhaura",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "DUAN",
+        "name": "Duan",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUB",
+        "name": "Dabtara",
+        "district": "Budaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "DUBH",
+        "name": "Dubaha",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "DUD",
+        "name": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 10
+    },
+    {
+        "code": "DUE",
+        "name": "Dudahi",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "DUF",
+        "name": "Dubalvel",
+        "district": "Washim",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUGD",
+        "name": "Dugda",
+        "district": "Bokaro",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUH",
+        "name": "Dudda",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUI",
+        "name": "Dhuri Jn",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 43
+    },
+    {
+        "code": "DUJ",
+        "name": "Dubrajpur",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "DUK",
+        "name": "Dudia",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DULP",
+        "name": "Daulatpur Haryana",
+        "district": "Hisar",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUM",
+        "name": "Dhaurmui Jaghna",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUMK",
+        "name": "Dumka",
+        "district": "Dumka",
+        "state": "Jharkhand",
+        "trains_passing": 4
+    },
+    {
+        "code": "DUMR",
+        "name": "Dumra",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "DUN",
+        "name": "Duganpur",
+        "district": "Rampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUO",
+        "name": "Dhaursalar",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUP",
+        "name": "Dhulipalla Halt",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUQ",
+        "name": "Dukhnawaran",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUR",
+        "name": "Desur",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "DURE",
+        "name": "Dumraon",
+        "district": "Buxar",
+        "state": "Bihar",
+        "trains_passing": 34
+    },
+    {
+        "code": "DURG",
+        "name": "Durg",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 135
+    },
+    {
+        "code": "DURP",
+        "name": "Durgapuri",
+        "district": "Sheopur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUS",
+        "name": "Dulrasar",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUSI",
+        "name": "Dusi",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "DUT",
+        "name": "Dum Duma Town",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUTR",
+        "name": "Duriatanr Halt",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUU",
+        "name": "Dupadu",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUV",
+        "name": "Dunggarpur Qury",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DUY",
+        "name": "Dumiyani",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DV",
+        "name": "Dhuva",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DVA",
+        "name": "Delvada",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DVBH",
+        "name": "Makudan Virapandi Block Hut",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "DVD",
+        "name": "Duvvada",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 110
+    },
+    {
+        "code": "DVG",
+        "name": "Davangere",
+        "district": "Davanagere",
+        "state": "Karnataka",
+        "trains_passing": 57
+    },
+    {
+        "code": "DVGM",
+        "name": "Devgam",
+        "district": "Patan",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DVH",
+        "name": "Devi Halt",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DVJ",
+        "name": "Dilli Dewan Ganj",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DVL",
+        "name": "Devlali",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 38
+    },
+    {
+        "code": "DVM",
+        "name": "Dalbhumgarh",
+        "district": "Purbi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "DVN",
+        "name": "Devthana",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DVR",
+        "name": "Doravari Chatram",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DVY",
+        "name": "Devaliya",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DW",
+        "name": "Dw",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "DWA",
+        "name": "Dailwara",
+        "district": "Lalitpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DWD",
+        "name": "Dhekvad",
+        "district": "Nandurbar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DWDI",
+        "name": "Dighwa Dubauli",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "DWF",
+        "name": "Dudh Sagar Water Falls",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 0
+    },
+    {
+        "code": "DWG",
+        "name": "Dewanganj",
+        "district": "Bhopal",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "DWI",
+        "name": "Dingwahi",
+        "district": "Banda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "DWJ",
+        "name": "Dwarkaganj",
+        "district": "Sultanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "DWJN",
+        "name": "Diva Jn Cabin",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DWK",
+        "name": "Dwarka",
+        "district": "Devbhoomi Dwarka",
+        "state": "Gujarat",
+        "trains_passing": 26
+    },
+    {
+        "code": "DWL",
+        "name": "Dhuwala",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "DWLE",
+        "name": "Dhauni",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "DWM",
+        "name": "Darwha Moti Bagh Jn",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "DWNA",
+        "name": "Diwana",
+        "district": "Panipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DWO",
+        "name": "Doiwala",
+        "district": "Dehradun",
+        "state": "Uttarakhand",
+        "trains_passing": 10
+    },
+    {
+        "code": "DWP",
+        "name": "Dwarapudi",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 24
+    },
+    {
+        "code": "DWR",
+        "name": "Dharwar",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 59
+    },
+    {
+        "code": "DWRK",
+        "name": "Dewri Rukhara",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DWT",
+        "name": "Dewan Hut",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DWV",
+        "name": "Diwankhavati",
+        "district": "Ratnagiri",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "DWX",
+        "name": "Dewas",
+        "district": "Dewas",
+        "state": "Madhya Pradesh",
+        "trains_passing": 74
+    },
+    {
+        "code": "DWZ",
+        "name": "Dantewara",
+        "district": "Dakshin Bastar Dantewada",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "DXD",
+        "name": "Digod",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "DXG",
+        "name": "Dharangaon",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 10
+    },
+    {
+        "code": "DXH",
+        "name": "Duhai",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "DXK",
+        "name": "Dhana Kherli",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "DXN",
+        "name": "Duddhinagar",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 13
+    },
+    {
+        "code": "DXR",
+        "name": "Digsar",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "DXU",
+        "name": "Duhru",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DY",
+        "name": "Dumariya",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "DYD",
+        "name": "Daryabad",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "trains_passing": 20
+    },
+    {
+        "code": "DYE",
+        "name": "Dayanand Nagar",
+        "district": "Medchal Malkajgiri",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DYG",
+        "name": "Dhubri Ghat",
+        "district": "Dhubri",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "DYK",
+        "name": "Dudhia Khurd",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DYP",
+        "name": "Daryapur",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "DYS",
+        "name": "Dalapathy Samudram",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "DYU",
+        "name": "Diyuri",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "DYW",
+        "name": "Diyawan Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "DZA",
+        "name": "Dasuya",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 29
+    },
+    {
+        "code": "DZB",
+        "name": "Dahina Zainabad",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 4
+    },
+    {
+        "code": "DZK",
+        "name": "Durgachak",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "DZKT",
+        "name": "Durga Chak Town",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "DZL",
+        "name": "Dhana Ladanpur",
+        "district": "Bhiwani",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "DZP",
+        "name": "Darazpur",
+        "district": "Yamunanagar",
+        "state": "Haryana",
+        "trains_passing": 2
+    }
+]

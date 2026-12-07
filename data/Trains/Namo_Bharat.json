@@ -1,0 +1,446 @@
+{
+  "94801": {
+    "train_number": "94801",
+    "train_name": "NAMO BHARAT RAPID RAIL",
+    "origin": "AHMEDABAD JN",
+    "destination": "BHUJ",
+    "total_stations": 13,
+    "route": [
+      {
+        "station_code": "ADI",
+        "station_name": "AHMEDABAD JN",
+        "arrival": "-",
+        "departure": "17:25 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "SBT",
+        "station_name": "SABARMATI JN",
+        "arrival": "17:36 (Day 1)",
+        "departure": "17:37 (Day 1)",
+        "halt": "-",
+        "distance_km": 5,
+        "day": "1"
+      },
+      {
+        "station_code": "CLDY",
+        "station_name": "CHANDLODIYA",
+        "arrival": "17:41 (Day 1)",
+        "departure": "17:42 (Day 1)",
+        "halt": "-",
+        "distance_km": 11,
+        "day": "1"
+      },
+      {
+        "station_code": "ABD",
+        "station_name": "AMBLI ROAD",
+        "arrival": "17:48 (Day 1)",
+        "departure": "17:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 17,
+        "day": "1"
+      },
+      {
+        "station_code": "SAU",
+        "station_name": "SANAND",
+        "arrival": "17:58 (Day 1)",
+        "departure": "18:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 28,
+        "day": "1"
+      },
+      {
+        "station_code": "VG",
+        "station_name": "VIRAMGAM JN",
+        "arrival": "18:25 (Day 1)",
+        "departure": "18:27 (Day 1)",
+        "halt": "-",
+        "distance_km": 65,
+        "day": "1"
+      },
+      {
+        "station_code": "DHG",
+        "station_name": "DHRANGADHRA",
+        "arrival": "19:12 (Day 1)",
+        "departure": "19:14 (Day 1)",
+        "halt": "-",
+        "distance_km": 131,
+        "day": "1"
+      },
+      {
+        "station_code": "HVD",
+        "station_name": "HALVAD",
+        "arrival": "19:38 (Day 1)",
+        "departure": "19:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 162,
+        "day": "1"
+      },
+      {
+        "station_code": "SIOB",
+        "station_name": "SAMAKHIALI B G",
+        "arrival": "20:50 (Day 1)",
+        "departure": "20:52 (Day 1)",
+        "halt": "-",
+        "distance_km": 248,
+        "day": "1"
+      },
+      {
+        "station_code": "BCOB",
+        "station_name": "BHACHAU BG",
+        "arrival": "21:05 (Day 1)",
+        "departure": "21:07 (Day 1)",
+        "halt": "-",
+        "distance_km": 264,
+        "day": "1"
+      },
+      {
+        "station_code": "GIMB",
+        "station_name": "GANDHIDHAM BG",
+        "arrival": "21:45 (Day 1)",
+        "departure": "21:55 (Day 1)",
+        "halt": "-",
+        "distance_km": 301,
+        "day": "1"
+      },
+      {
+        "station_code": "AJE",
+        "station_name": "ANJAR",
+        "arrival": "22:13 (Day 1)",
+        "departure": "22:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 317,
+        "day": "1"
+      },
+      {
+        "station_code": "BHUJ",
+        "station_name": "BHUJ",
+        "arrival": "23:15 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 359,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "GS"
+    ]
+  },
+  "94802": {
+    "train_number": "94802",
+    "train_name": "NAMO BHARAT RAPID RAIL",
+    "origin": "BHUJ",
+    "destination": "AHMEDABAD JN",
+    "total_stations": 13,
+    "route": [
+      {
+        "station_code": "BHUJ",
+        "station_name": "BHUJ",
+        "arrival": "-",
+        "departure": "05:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "AJE",
+        "station_name": "ANJAR",
+        "arrival": "05:40 (Day 1)",
+        "departure": "05:42 (Day 1)",
+        "halt": "-",
+        "distance_km": 42,
+        "day": "1"
+      },
+      {
+        "station_code": "GIMB",
+        "station_name": "GANDHIDHAM BG",
+        "arrival": "05:55 (Day 1)",
+        "departure": "06:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 58,
+        "day": "1"
+      },
+      {
+        "station_code": "BCOB",
+        "station_name": "BHACHAU BG",
+        "arrival": "06:36 (Day 1)",
+        "departure": "06:38 (Day 1)",
+        "halt": "-",
+        "distance_km": 95,
+        "day": "1"
+      },
+      {
+        "station_code": "SIOB",
+        "station_name": "SAMAKHIALI B G",
+        "arrival": "06:56 (Day 1)",
+        "departure": "06:58 (Day 1)",
+        "halt": "-",
+        "distance_km": 111,
+        "day": "1"
+      },
+      {
+        "station_code": "HVD",
+        "station_name": "HALVAD",
+        "arrival": "07:55 (Day 1)",
+        "departure": "07:57 (Day 1)",
+        "halt": "-",
+        "distance_km": 196,
+        "day": "1"
+      },
+      {
+        "station_code": "DHG",
+        "station_name": "DHRANGADHRA",
+        "arrival": "08:25 (Day 1)",
+        "departure": "08:27 (Day 1)",
+        "halt": "-",
+        "distance_km": 227,
+        "day": "1"
+      },
+      {
+        "station_code": "VG",
+        "station_name": "VIRAMGAM JN",
+        "arrival": "09:21 (Day 1)",
+        "departure": "09:23 (Day 1)",
+        "halt": "-",
+        "distance_km": 293,
+        "day": "1"
+      },
+      {
+        "station_code": "SAU",
+        "station_name": "SANAND",
+        "arrival": "09:49 (Day 1)",
+        "departure": "09:51 (Day 1)",
+        "halt": "-",
+        "distance_km": 330,
+        "day": "1"
+      },
+      {
+        "station_code": "ABD",
+        "station_name": "AMBLI ROAD",
+        "arrival": "10:00 (Day 1)",
+        "departure": "10:02 (Day 1)",
+        "halt": "-",
+        "distance_km": 342,
+        "day": "1"
+      },
+      {
+        "station_code": "CLDY",
+        "station_name": "CHANDLODIYA",
+        "arrival": "10:09 (Day 1)",
+        "departure": "10:11 (Day 1)",
+        "halt": "-",
+        "distance_km": 347,
+        "day": "1"
+      },
+      {
+        "station_code": "SBT",
+        "station_name": "SABARMATI JN",
+        "arrival": "10:18 (Day 1)",
+        "departure": "10:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 353,
+        "day": "1"
+      },
+      {
+        "station_code": "ADI",
+        "station_name": "AHMEDABAD JN",
+        "arrival": "10:50 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 359,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "GS"
+    ]
+  },
+  "94803": {
+    "train_number": "94803",
+    "train_name": "NAMO BHARAT RAPID RAIL",
+    "origin": "JAYNAGAR",
+    "destination": "PATNA JN",
+    "total_stations": 9,
+    "route": [
+      {
+        "station_code": "JYG",
+        "station_name": "JAYNAGAR",
+        "arrival": "-",
+        "departure": "05:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "MBI",
+        "station_name": "MADHUBANI",
+        "arrival": "05:28 (Day 1)",
+        "departure": "05:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 32,
+        "day": "1"
+      },
+      {
+        "station_code": "SKI",
+        "station_name": "SAKRI JN",
+        "arrival": "05:43 (Day 1)",
+        "departure": "05:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 49,
+        "day": "1"
+      },
+      {
+        "station_code": "DBG",
+        "station_name": "DARBHANGA JN",
+        "arrival": "06:15 (Day 1)",
+        "departure": "06:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 68,
+        "day": "1"
+      },
+      {
+        "station_code": "SPJ",
+        "station_name": "SAMASTIPUR JN",
+        "arrival": "07:25 (Day 1)",
+        "departure": "07:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 105,
+        "day": "1"
+      },
+      {
+        "station_code": "BJU",
+        "station_name": "BARAUNI JN",
+        "arrival": "08:45 (Day 1)",
+        "departure": "08:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 156,
+        "day": "1"
+      },
+      {
+        "station_code": "MKA",
+        "station_name": "MOKAMEH JN",
+        "arrival": "09:24 (Day 1)",
+        "departure": "09:26 (Day 1)",
+        "halt": "-",
+        "distance_km": 175,
+        "day": "1"
+      },
+      {
+        "station_code": "BARH",
+        "station_name": "BARH",
+        "arrival": "09:41 (Day 1)",
+        "departure": "09:43 (Day 1)",
+        "halt": "-",
+        "distance_km": 201,
+        "day": "1"
+      },
+      {
+        "station_code": "PNBE",
+        "station_name": "PATNA JN",
+        "arrival": "10:30 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 264,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "GS"
+    ]
+  },
+  "94804": {
+    "train_number": "94804",
+    "train_name": "NAMO BHARAT RAPID RAIL",
+    "origin": "PATNA JN",
+    "destination": "JAYNAGAR",
+    "total_stations": 9,
+    "route": [
+      {
+        "station_code": "PNBE",
+        "station_name": "PATNA JN",
+        "arrival": "-",
+        "departure": "18:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "BARH",
+        "station_name": "BARH",
+        "arrival": "18:42 (Day 1)",
+        "departure": "18:44 (Day 1)",
+        "halt": "-",
+        "distance_km": 63,
+        "day": "1"
+      },
+      {
+        "station_code": "MKA",
+        "station_name": "MOKAMEH JN",
+        "arrival": "18:58 (Day 1)",
+        "departure": "19:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 89,
+        "day": "1"
+      },
+      {
+        "station_code": "BJU",
+        "station_name": "BARAUNI JN",
+        "arrival": "20:00 (Day 1)",
+        "departure": "20:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 108,
+        "day": "1"
+      },
+      {
+        "station_code": "SPJ",
+        "station_name": "SAMASTIPUR JN",
+        "arrival": "21:00 (Day 1)",
+        "departure": "21:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 159,
+        "day": "1"
+      },
+      {
+        "station_code": "DBG",
+        "station_name": "DARBHANGA JN",
+        "arrival": "22:08 (Day 1)",
+        "departure": "22:13 (Day 1)",
+        "halt": "-",
+        "distance_km": 196,
+        "day": "1"
+      },
+      {
+        "station_code": "SKI",
+        "station_name": "SAKRI JN",
+        "arrival": "22:38 (Day 1)",
+        "departure": "22:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 215,
+        "day": "1"
+      },
+      {
+        "station_code": "MBI",
+        "station_name": "MADHUBANI",
+        "arrival": "23:00 (Day 1)",
+        "departure": "23:02 (Day 1)",
+        "halt": "-",
+        "distance_km": 232,
+        "day": "1"
+      },
+      {
+        "station_code": "JYG",
+        "station_name": "JAYNAGAR",
+        "arrival": "23:45 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 264,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "GS"
+    ]
+  }
+}

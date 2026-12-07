@@ -1,0 +1,4825 @@
+[
+    {
+        "code": "PA-DLS",
+        "name": "Pune Diesel Loco Shed",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAA",
+        "name": "Patas",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 3
+    },
+    {
+        "code": "PAAL",
+        "name": "Pala",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAB",
+        "name": "Pattabiram",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAC",
+        "name": "Paliyard Road",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAD",
+        "name": "Pardi",
+        "district": "Valsad",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "PADH",
+        "name": "Pipradih",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "PADL",
+        "name": "Padil",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAE",
+        "name": "Palana",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAGM",
+        "name": "Pennada Agraharam",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAHB",
+        "name": "Pura Halt",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAI",
+        "name": "Pabai",
+        "district": "Vidisha",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PAIL",
+        "name": "Pali A",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "PAJ",
+        "name": "Paraj",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAK",
+        "name": "Pakala Jn",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 31
+    },
+    {
+        "code": "PAKM",
+        "name": "Panahkulam",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAL",
+        "name": "Palasner",
+        "district": "Harda",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PALI",
+        "name": "Pali",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PALM",
+        "name": "Palaiyam",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "PALR",
+        "name": "Palur",
+        "district": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAM",
+        "name": "Panapakam",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PAN",
+        "name": "Panagarh",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 22
+    },
+    {
+        "code": "PANP",
+        "name": "Pandavapura",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 25
+    },
+    {
+        "code": "PAO",
+        "name": "Panoli",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 5
+    },
+    {
+        "code": "PAP",
+        "name": "Pithapuram",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 22
+    },
+    {
+        "code": "PAPM",
+        "name": "Palat Potaram",
+        "district": "Medak",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAQ",
+        "name": "Padiya Naqla",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAR",
+        "name": "Pandhurna",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 63
+    },
+    {
+        "code": "PARD",
+        "name": "Pathrad",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PARH",
+        "name": "Parakheda",
+        "district": "Shivpuri",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAS",
+        "name": "Pasur",
+        "district": "Erode",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PASA",
+        "name": "Parashshala",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 10
+    },
+    {
+        "code": "PASG",
+        "name": "Panisagar",
+        "district": "North Tripura",
+        "state": "Tripura",
+        "trains_passing": 2
+    },
+    {
+        "code": "PASR",
+        "name": "Panduranga Swamy Rd",
+        "district": "Jogulamba Gadwal",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PATA",
+        "name": "Pata",
+        "district": "Auraiya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PATI",
+        "name": "Parsa Tewari",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PATL",
+        "name": "Patel Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PATM",
+        "name": "Patam Halt",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PATR",
+        "name": "Paramjeevar Tarajeevar",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "PAU",
+        "name": "Purna Jn",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 82
+    },
+    {
+        "code": "PAV",
+        "name": "Pedana",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "PAVI",
+        "name": "Pavijetpur",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAVP",
+        "name": "Pedda Avutapale",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PAW",
+        "name": "Pandabeswar",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "PAX",
+        "name": "Patti",
+        "district": "Tarn Taran",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "PAY",
+        "name": "Payyanur",
+        "district": "Kannur",
+        "state": "Kerala",
+        "trains_passing": 48
+    },
+    {
+        "code": "PAZ",
+        "name": "Payangadi",
+        "district": "Kannur",
+        "state": "Kerala",
+        "trains_passing": 14
+    },
+    {
+        "code": "PB",
+        "name": "Puntamba",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 19
+    },
+    {
+        "code": "PBA",
+        "name": "Piardoba",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 3
+    },
+    {
+        "code": "PBAP",
+        "name": "Pabbapuram Halt",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PBB",
+        "name": "Parbatonia",
+        "district": "Simdega",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "PBC",
+        "name": "Parbatsar City",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "PBD",
+        "name": "Pedabramadvam",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PBE",
+        "name": "Pilibhit Jn",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 7
+    },
+    {
+        "code": "PBH",
+        "name": "Partapgarh Jn",
+        "district": "Pratapgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 58
+    },
+    {
+        "code": "PBHD",
+        "name": "Prabhadevi",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PBJM",
+        "name": "Pabnawa Jasmahinder Halt",
+        "district": "Kaithal",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PBKS",
+        "name": "Pamba Kovil Shandy",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "PBL",
+        "name": "Pathsala",
+        "district": "Barpeta",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "PBM",
+        "name": "Pamban Jn",
+        "district": "Ramanathapuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "PBN",
+        "name": "Parbhani Jn",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 64
+    },
+    {
+        "code": "PBP",
+        "name": "Pembarti",
+        "district": "Jangaon",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "PBQ",
+        "name": "Pathardih Bazar",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "PBR",
+        "name": "Porbandar",
+        "district": "Porbandar",
+        "state": "Gujarat",
+        "trains_passing": 16
+    },
+    {
+        "code": "PBS",
+        "name": "Purab Sarai",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PBV",
+        "name": "Paliba",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "PBW",
+        "name": "Pantnagar",
+        "district": "Udham Singh Nagar",
+        "state": "Uttarakhand",
+        "trains_passing": 4
+    },
+    {
+        "code": "PBZ",
+        "name": "Porabazar",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PC",
+        "name": "Pachora Jn",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 24
+    },
+    {
+        "code": "PCAB",
+        "name": "Pcab",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCC",
+        "name": "Prachi Road Jn",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCDR",
+        "name": "Panchdeori Halt",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCF",
+        "name": "Penchi",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCG",
+        "name": "Pench",
+        "district": "Rajgarh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCGN",
+        "name": "Pachagaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCH",
+        "name": "Pachhapur",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "PCHT",
+        "name": "Punaichak Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCK",
+        "name": "Pachrukhi",
+        "district": "Siwan",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCKM",
+        "name": "Pachachakupam",
+        "district": "Tirupattur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCL",
+        "name": "Pulicherla",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCLI",
+        "name": "Palachauri",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCLM",
+        "name": "Panchalam",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCLS",
+        "name": "Pirpainti Siding",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCM",
+        "name": "Pavurchutram",
+        "district": "Tenkasi",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "PCMK",
+        "name": "Pacharmalikpura",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCMN",
+        "name": "Chandrapur Maha",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCN",
+        "name": "Panch Pipila",
+        "district": "Jhabua",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PCO",
+        "name": "Palayankottai",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCOI",
+        "name": "Prayagraj Chheoki Jn",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCP",
+        "name": "Palsap",
+        "district": "Osmanabad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCQ",
+        "name": "Pichkurirdhal",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCR",
+        "name": "Panchra",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCT",
+        "name": "Panchtalavda Road",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCTM",
+        "name": "Puduchatram",
+        "district": "Namakkal",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "PCU",
+        "name": "Putlacheruvu",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCV",
+        "name": "Palakkodu",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "PCW",
+        "name": "Perambur Carriage Works",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCX",
+        "name": "Pagla Chandi",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCY",
+        "name": "Pipar City",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PCZ",
+        "name": "Pocharam",
+        "district": "Medchal Malkajgiri",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "PD",
+        "name": "Pharadahan",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDA",
+        "name": "Pundooah",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "PDB",
+        "name": "Poradoho Jn",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDD",
+        "name": "Padubidri",
+        "district": "Udupi",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "PDE",
+        "name": "Pindrai",
+        "district": "Mandla",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PDF",
+        "name": "Padampur",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "PDG",
+        "name": "Paradgaon",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDGL",
+        "name": "Pondugula",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDGM",
+        "name": "Pudunagaram",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 4
+    },
+    {
+        "code": "PDGN",
+        "name": "Padhegaon",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDGP",
+        "name": "Pudgam Ganeshpura",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDGR",
+        "name": "Bombay Gr",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDH",
+        "name": "Padadhari",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 8
+    },
+    {
+        "code": "PDI",
+        "name": "Palasdari",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDJ",
+        "name": "Phiding",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDKM",
+        "name": "Pedanayakanpalayam",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDKN",
+        "name": "Pedakakani Halt",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "PDKT",
+        "name": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "trains_passing": 20
+    },
+    {
+        "code": "PDL",
+        "name": "Pendekallu",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PDM",
+        "name": "Pandikanmoi",
+        "district": "Ramanathapuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDMA",
+        "name": "Padma",
+        "district": "Hazaribagh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDMI",
+        "name": "Pendlimarri",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDNA",
+        "name": "Peddadinne",
+        "district": "Jogulamba Gadwal",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDNR",
+        "name": "Padnur",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDO",
+        "name": "Puduru",
+        "district": "Jogulamba Gadwal",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDP",
+        "name": "Padse",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDPH",
+        "name": "Padapahar Jn",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDPK",
+        "name": "Padmapukar",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDPL",
+        "name": "Peddapalli",
+        "district": "Peddapalli",
+        "state": "Telangana",
+        "trains_passing": 31
+    },
+    {
+        "code": "PDPR",
+        "name": "Purandarpur",
+        "district": "Maharajganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDQ",
+        "name": "Padla",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDR",
+        "name": "Payagpur",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PDRA",
+        "name": "Padra",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDRD",
+        "name": "Pindra Road",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PDS",
+        "name": "Pindarsi",
+        "district": "Kurukshetra",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDSN",
+        "name": "Peddasana",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDT",
+        "name": "Pendurti",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PDU",
+        "name": "Ponduru",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "PDUR",
+        "name": "Pudur",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDV",
+        "name": "Pandaravadai",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDW",
+        "name": "Pandaul",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "PDWA",
+        "name": "Pindwara",
+        "district": "Sirohi",
+        "state": "Rajasthan",
+        "trains_passing": 35
+    },
+    {
+        "code": "PDX",
+        "name": "Payradanga",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PDY",
+        "name": "Puducherry",
+        "district": "Puducherry",
+        "state": "Puduchery",
+        "trains_passing": 22
+    },
+    {
+        "code": "PDZ",
+        "name": "Pilioda",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "PEA",
+        "name": "Pettai",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PEC",
+        "name": "Pencharthal",
+        "district": "North Tripura",
+        "state": "Tripura",
+        "trains_passing": 2
+    },
+    {
+        "code": "PED",
+        "name": "Pipardahi",
+        "district": "Seoni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PEE",
+        "name": "Paterhi",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PEH",
+        "name": "Pathardih Jn",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "PEI",
+        "name": "Perani",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PEL",
+        "name": "Polireddipalem",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PEM",
+        "name": "Peralam Jn",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "PEN",
+        "name": "Pen",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "PEP",
+        "name": "Phephna Jn",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 5
+    },
+    {
+        "code": "PER",
+        "name": "Perambur",
+        "district": "Perambalur",
+        "state": "Tamil Nadu",
+        "trains_passing": 58
+    },
+    {
+        "code": "PERN",
+        "name": "Pernem",
+        "district": "North Goa",
+        "state": "Goa",
+        "trains_passing": 12
+    },
+    {
+        "code": "PES",
+        "name": "Phesar",
+        "district": "Aurangabad",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "PETA",
+        "name": "Pandetola",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PEU",
+        "name": "Perssannur",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "PEW",
+        "name": "Perambur Locomotive Works",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PEY",
+        "name": "Pakshi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PFL",
+        "name": "Piprala",
+        "district": "Patan",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "PFM",
+        "name": "Phaphamau Jn",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 24
+    },
+    {
+        "code": "PFMA",
+        "name": "Pfm Cabin A",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PFMB",
+        "name": "Pfm Cabin B",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PFR",
+        "name": "Pachor Road",
+        "district": "Rajgarh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "PFT",
+        "name": "Pothahi",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "PFU",
+        "name": "Padua",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "PG",
+        "name": "Pergaon",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PGA",
+        "name": "Pagara",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "PGC",
+        "name": "Panchgachia",
+        "district": "Saharsa",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PGDI",
+        "name": "Pagidirai Halt",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PGDP",
+        "name": "Pagidipalli",
+        "district": "Yadadri Bhuvanagiri",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PGG",
+        "name": "Penganga",
+        "district": "Washim",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PGI",
+        "name": "Parpanangadi",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "trains_passing": 30
+    },
+    {
+        "code": "PGK",
+        "name": "Pili Bangan",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 20
+    },
+    {
+        "code": "PGL",
+        "name": "Pagdhal",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PGMD",
+        "name": "Pragati Maidan",
+        "district": "Central",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "PGN",
+        "name": "Perugamani",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PGP",
+        "name": "Panduranga Pura",
+        "district": "Bhadradri Kothagudem",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PGR",
+        "name": "Pugalur",
+        "district": "Karur",
+        "state": "Tamil Nadu",
+        "trains_passing": 12
+    },
+    {
+        "code": "PGRL",
+        "name": "Piduguralla",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 41
+    },
+    {
+        "code": "PGT",
+        "name": "Palakkad",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 126
+    },
+    {
+        "code": "PGTN",
+        "name": "Palghat Town",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 8
+    },
+    {
+        "code": "PGU",
+        "name": "Padugupadu",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PGW",
+        "name": "Phagwara Jn",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 81
+    },
+    {
+        "code": "PGZ",
+        "name": "Perunguzhi",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "PH",
+        "name": "Panoh",
+        "district": "Una",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PHA",
+        "name": "Patharia",
+        "district": "Damoh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 26
+    },
+    {
+        "code": "PHC",
+        "name": "Panchot",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PHD",
+        "name": "Phaphund",
+        "district": "Auraiya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 23
+    },
+    {
+        "code": "PHE",
+        "name": "Pahaleja Halt",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PHI",
+        "name": "Panikhaiti",
+        "district": "Morigaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "PHK",
+        "name": "Punarakh",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 16
+    },
+    {
+        "code": "PHLG",
+        "name": "Pahlejaghat",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 3
+    },
+    {
+        "code": "PHM",
+        "name": "Patapatnam",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PHN",
+        "name": "Pokhrayan",
+        "district": "Kanpur Dehat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 28
+    },
+    {
+        "code": "PHOP",
+        "name": "Phoop",
+        "district": "Bhind",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PHPH",
+        "name": "Phooph",
+        "district": "Bhind",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PHQ",
+        "name": "Pardhande",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PHR",
+        "name": "Phillaur Jn",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 39
+    },
+    {
+        "code": "PHRH",
+        "name": "Panch Rukhi",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PHS",
+        "name": "Ferozeshah",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "PHU",
+        "name": "Pahur",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PHV",
+        "name": "Pirthiganj",
+        "district": "Pratapgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PHVP",
+        "name": "Paschima Vahini Point",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "PHWR",
+        "name": "Pehowa Road",
+        "district": "Kaithal",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PHX",
+        "name": "Pathakpur",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PHY",
+        "name": "Phariha",
+        "district": "Azamgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PI",
+        "name": "Padli",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PIA",
+        "name": "Pipraigaon",
+        "district": "Ashoknagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "PIC",
+        "name": "Paricha",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PID",
+        "name": "Pipardi",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PIGT",
+        "name": "Pilighat",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PIH",
+        "name": "Parhihara",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "PIJ",
+        "name": "Pij",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PIL",
+        "name": "Piler",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 11
+    },
+    {
+        "code": "PIO",
+        "name": "Pilol",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "PIP",
+        "name": "Piplia",
+        "district": "Mandsaur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "PIRO",
+        "name": "Piro",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "PIS",
+        "name": "Piska",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "PIT",
+        "name": "Palitana",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "PIZ",
+        "name": "Pingli",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PJ",
+        "name": "Peppeganj",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "PJA",
+        "name": "Pajian",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "PJB",
+        "name": "Paniajob",
+        "district": "Rajnandgaon",
+        "state": "Chhatisgarh",
+        "trains_passing": 3
+    },
+    {
+        "code": "PJGM",
+        "name": "Panjgam",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PJH",
+        "name": "Pirjhalar",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PJK",
+        "name": "Panj Kosi",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "PJLE",
+        "name": "Panjwara Road",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PJN",
+        "name": "Panjhan",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PJP",
+        "name": "Panjipara",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PJPI",
+        "name": "Prajapati Halt",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PJPR",
+        "name": "Pjp Road Halt",
+        "district": "Jogulamba Gadwal",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PJPT",
+        "name": "Prajapati Halt",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PJR",
+        "name": "Pangri",
+        "district": "Osmanabad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "PJW",
+        "name": "Phaujuwala",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PJY",
+        "name": "Para Jani Halt",
+        "district": "Auraiya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PK",
+        "name": "Pakni",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKA",
+        "name": "Pradhankhunta",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "PKB",
+        "name": "Patharkhola S",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKBS",
+        "name": "Peeplee Ka Bas",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKC",
+        "name": "Pakra",
+        "district": "Gumla",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKCI",
+        "name": "Pkci",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKD",
+        "name": "Penukonda",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "PKDE",
+        "name": "Pilu Khera",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKE",
+        "name": "Pimpar Khed",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKEO",
+        "name": "Panskura East Outer",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKF",
+        "name": "Pokla",
+        "district": "Gumla",
+        "state": "Jharkhand",
+        "trains_passing": 6
+    },
+    {
+        "code": "PKGM",
+        "name": "Phakhoagram",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKJ",
+        "name": "Pakhajan",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKK",
+        "name": "Pakki",
+        "district": "Sri Muktsar Sahib",
+        "state": "Punjab",
+        "trains_passing": 1
+    },
+    {
+        "code": "PKL",
+        "name": "Papinayaknahali",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKM",
+        "name": "Periyanaikanpalayam",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "PKNA",
+        "name": "Pakhna",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKNS",
+        "name": "Pokharni Narasimha",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKO",
+        "name": "Palakollu",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 11
+    },
+    {
+        "code": "PKP",
+        "name": "Pallikere",
+        "district": "Kasaragod",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKPU",
+        "name": "Peddakurapadu",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PKQ",
+        "name": "Pattikkad",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "PKR",
+        "name": "Pakur",
+        "district": "Pakur",
+        "state": "Jharkhand",
+        "trains_passing": 49
+    },
+    {
+        "code": "PKRA",
+        "name": "Parsa Khera",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKRD",
+        "name": "Pakara Road",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PKRH",
+        "name": "Parsa Kerwan Halt",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKT",
+        "name": "Pattukottai",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "PKU",
+        "name": "Panskura",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 25
+    },
+    {
+        "code": "PKW",
+        "name": "Pilkhua",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 29
+    },
+    {
+        "code": "PKX",
+        "name": "Pakhruli",
+        "district": "Sultanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PKY",
+        "name": "Pilkhani",
+        "district": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PKZ",
+        "name": "Pipli Pakhi Kalan",
+        "district": "Faridkot",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "PL",
+        "name": "Mumbai Lower Parel",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLA",
+        "name": "Palia",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLAE",
+        "name": "Palsit",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLC",
+        "name": "Phalodi",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLCJ",
+        "name": "Phalodi Jn",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 17
+    },
+    {
+        "code": "PLD",
+        "name": "Paldhi",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLDR",
+        "name": "Piludra",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLE",
+        "name": "Piplee",
+        "district": "Patan",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLF",
+        "name": "Piali",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLG",
+        "name": "Palghar",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "trains_passing": 34
+    },
+    {
+        "code": "PLGH",
+        "name": "Paligarh",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLH",
+        "name": "Parlakhemundi",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PLHL",
+        "name": "Pallahalli Halt",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLHW",
+        "name": "Palhawas",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLI",
+        "name": "Pettaivayatalai",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 1
+    },
+    {
+        "code": "PLJ",
+        "name": "Palej",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 15
+    },
+    {
+        "code": "PLJE",
+        "name": "Phulwartanr",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 6
+    },
+    {
+        "code": "PLK",
+        "name": "Palia Kalan",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PLKN",
+        "name": "Palakkanuthu",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLKR",
+        "name": "Pulankinar",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLL",
+        "name": "Parli",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLLD",
+        "name": "Phaltan",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLM",
+        "name": "Paneli Moti",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "PLMD",
+        "name": "Pilamedu",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "PLMG",
+        "name": "Puliyamangalam",
+        "district": "Ranipet",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLMX",
+        "name": "Palampur Himachal",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLN",
+        "name": "Piplani",
+        "district": "Bhopal",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLNI",
+        "name": "Palani",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 8
+    },
+    {
+        "code": "PLO",
+        "name": "Pulgaon Jn",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 30
+    },
+    {
+        "code": "PLP",
+        "name": "Phulpur",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "PLPM",
+        "name": "Palappuram",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLQ",
+        "name": "Pulakurthi",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLS",
+        "name": "Pipalsana",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "PLSG",
+        "name": "Palasingi",
+        "district": "Gajapati",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLSN",
+        "name": "Palsana",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "PLSV",
+        "name": "Palasava",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLT",
+        "name": "Pirthala Llauda",
+        "district": "Fatehabad",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLU",
+        "name": "Patakottacheru",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLV",
+        "name": "Palsi",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLVA",
+        "name": "Pallevada",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PLVI",
+        "name": "Paluvayi Halt",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLVR",
+        "name": "Palam Vihar Halt",
+        "district": "South West",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLW",
+        "name": "Pingleshwar",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLWR",
+        "name": "Phulwaria",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLWS",
+        "name": "Loco Works Per Compl",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLY",
+        "name": "Plassey",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "PLYM",
+        "name": "Palaiyam Ii",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PLZ",
+        "name": "Phultala",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PM",
+        "name": "Palam",
+        "district": "South West",
+        "state": "Delhi",
+        "trains_passing": 12
+    },
+    {
+        "code": "PMB",
+        "name": "Pullambadi",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PMD",
+        "name": "Pamidi",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PMDB",
+        "name": "Pamidi",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PME",
+        "name": "Pandu Mawas",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PMGN",
+        "name": "Pimpalgaon",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PMH",
+        "name": "Parao Mahna",
+        "district": "Moga",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "PMI",
+        "name": "Paimar",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PMK",
+        "name": "Paramakkudi",
+        "district": "Ramanathapuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 18
+    },
+    {
+        "code": "PMKT",
+        "name": "Pimpalkhuti",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "trains_passing": 6
+    },
+    {
+        "code": "PML",
+        "name": "Papanasam",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 14
+    },
+    {
+        "code": "PMM",
+        "name": "Parsehra Mal",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PMN",
+        "name": "Paman",
+        "district": "Kanpur Dehat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PMO",
+        "name": "Pandoli",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PMP",
+        "name": "Pimpri",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "PMPE",
+        "name": "Pampur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PMPR",
+        "name": "Prempur",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PMQ",
+        "name": "Parna Nand",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "PMR",
+        "name": "Pitambarpur",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 13
+    },
+    {
+        "code": "PMS",
+        "name": "Parmalkasa",
+        "district": "Rajnandgaon",
+        "state": "Chhatisgarh",
+        "trains_passing": 3
+    },
+    {
+        "code": "PMT",
+        "name": "Pullampet",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "PMU",
+        "name": "Parmanandpur",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "PMY",
+        "name": "Pali Marwar",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 41
+    },
+    {
+        "code": "PMYA",
+        "name": "Parminiya Halt",
+        "district": "Saharsa",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PN",
+        "name": "Pansar",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNB",
+        "name": "Panbari",
+        "district": "Kamrup",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "PNBE",
+        "name": "Patna Jn",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 179
+    },
+    {
+        "code": "PNBG",
+        "name": "Patna Rajendra Nagar",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNC",
+        "name": "Patna Saheb",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 72
+    },
+    {
+        "code": "PNCB",
+        "name": "Pancheberia",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PND",
+        "name": "Pendra Road",
+        "district": "Gaurela Pendra Marwahi",
+        "state": "Chhatisgarh",
+        "trains_passing": 49
+    },
+    {
+        "code": "PNDI",
+        "name": "Pachandi",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNDM",
+        "name": "Pennadam",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 5
+    },
+    {
+        "code": "PNDP",
+        "name": "Pandillapalli",
+        "district": "Khammam",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNDR",
+        "name": "Pandori",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNE",
+        "name": "Prantik",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 20
+    },
+    {
+        "code": "PNF",
+        "name": "Pangaon",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 6
+    },
+    {
+        "code": "PNGI",
+        "name": "Panangudi",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNGM",
+        "name": "Panchgram",
+        "district": "Hailakandi",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "PNGR",
+        "name": "Pingora",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNHI",
+        "name": "Panhai",
+        "district": "Chitrakoot",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PNHR",
+        "name": "Panihar",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNI",
+        "name": "Puraini",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNJ",
+        "name": "Padriganj",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNK",
+        "name": "Panki",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PNKD",
+        "name": "Panki Dham",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 17
+    },
+    {
+        "code": "PNM",
+        "name": "Panyam",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNMB",
+        "name": "Panamburu",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNME",
+        "name": "Parasnath",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 49
+    },
+    {
+        "code": "PNN",
+        "name": "Pani Mines",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNO",
+        "name": "Pandu",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNP",
+        "name": "Panipat Jn",
+        "district": "Panipat",
+        "state": "Haryana",
+        "trains_passing": 85
+    },
+    {
+        "code": "PNPL",
+        "name": "Panpali",
+        "district": "Jharsuguda",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNPN",
+        "name": "Panpana",
+        "district": "Balasore",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNPR",
+        "name": "Punnapura",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNQ",
+        "name": "Punkunnam",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "trains_passing": 6
+    },
+    {
+        "code": "PNRA",
+        "name": "Paniara",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNRD",
+        "name": "Pauni Road",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNS",
+        "name": "Pillamshat",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNSA",
+        "name": "Punsia",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "PNSD",
+        "name": "Pangarshinde Halt",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNSR",
+        "name": "Pansar Bg",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNT",
+        "name": "Panitola",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNTR",
+        "name": "Pennathur Halt",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNU",
+        "name": "Palanpur Jn",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 104
+    },
+    {
+        "code": "PNUG",
+        "name": "Punpun Ghat Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNV",
+        "name": "Panevadi",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNVL",
+        "name": "Panvel",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 147
+    },
+    {
+        "code": "PNVT",
+        "name": "Pancharatna",
+        "district": "Goalpara",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "PNW",
+        "name": "Pundhag",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 8
+    },
+    {
+        "code": "PNWN",
+        "name": "Pachwan",
+        "district": "Sehore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNY",
+        "name": "Pandi",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PNYA",
+        "name": "Paniahwa",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "PO",
+        "name": "Parangipettai",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "POA",
+        "name": "Palikona",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "POE",
+        "name": "Pawapuri Road Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "POF",
+        "name": "Piparsand",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "POHE",
+        "name": "Pohe",
+        "district": "Washim",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "POI",
+        "name": "Ponpadi",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "POJ",
+        "name": "Punoti",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "POK",
+        "name": "Pokran",
+        "district": "Jaisalmer",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "POKL",
+        "name": "Peokol",
+        "district": "Deoria",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "POL",
+        "name": "Pinjrapol",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "POM",
+        "name": "Punthottam",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PON",
+        "name": "Ponneri",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "POO",
+        "name": "Potlapadu",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "POR",
+        "name": "Pipalda Road",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "PORA",
+        "name": "Pora",
+        "district": "Hathras",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "POT",
+        "name": "Pothia",
+        "district": "Kishanganj",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "POTI",
+        "name": "Potheri Halt",
+        "district": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "POU",
+        "name": "Padrauna",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "POX",
+        "name": "Pola Patthar",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "POY",
+        "name": "Pollachi Jn",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 14
+    },
+    {
+        "code": "POZ",
+        "name": "Potul",
+        "district": "Aurangabad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "PP",
+        "name": "Puranpur",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "PPA",
+        "name": "Pipra",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 7
+    },
+    {
+        "code": "PPB",
+        "name": "Partabpura",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPC",
+        "name": "Pipraich",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "PPCK",
+        "name": "Pipalwali Chowk",
+        "district": "Morena",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPD",
+        "name": "Piplod Jn",
+        "district": "Dahod",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "PPDA",
+        "name": "Panchpatia Deoria Halt",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "PPDE",
+        "name": "Pandu Pindara",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPDI",
+        "name": "Pipradih",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPE",
+        "name": "Paintepur",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPEA",
+        "name": "Paprera",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPF",
+        "name": "Piplaj",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPG",
+        "name": "Piploda Bagla",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPGT",
+        "name": "Princep Ghat",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPH",
+        "name": "Pipri Dih",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPI",
+        "name": "Pipariya",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 98
+    },
+    {
+        "code": "PPJ",
+        "name": "Pophlaj",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPK",
+        "name": "Pachpokharia",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPKD",
+        "name": "Paprakund",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPLC",
+        "name": "Pimpla Chaure Halt",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPLI",
+        "name": "Pipli",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPM",
+        "name": "Phirangipuram",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPN",
+        "name": "Punpun",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 9
+    },
+    {
+        "code": "PPNI",
+        "name": "Paras Pani",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPNS",
+        "name": "Pappinissery",
+        "district": "Kannur",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "PPO",
+        "name": "Panposh",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "PPQ",
+        "name": "Pach Pahar",
+        "district": "Jhalawar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPR",
+        "name": "Pipar Road Jn",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 10
+    },
+    {
+        "code": "PPRH",
+        "name": "Piparahan Halt",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPRN",
+        "name": "Pipran",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPS",
+        "name": "Pipiliya Road",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPT",
+        "name": "Pirpainti",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 18
+    },
+    {
+        "code": "PPTA",
+        "name": "Patliputra",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 38
+    },
+    {
+        "code": "PPTN",
+        "name": "Piprithan",
+        "district": "Kishanganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPTR",
+        "name": "Pushpattur",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "PPU",
+        "name": "Piparpur",
+        "district": "Sultanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PPV",
+        "name": "Pratapganj",
+        "district": "Supaul",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPVL",
+        "name": "Pirappanvalasai",
+        "district": "Ramanathapuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPVS",
+        "name": "Pipavav",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PPW",
+        "name": "Pachperwa",
+        "district": "Balrampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "PPY",
+        "name": "Papatapalli",
+        "district": "Khammam",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "PPZ",
+        "name": "Peddempet",
+        "district": "Peddapalli",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "PQA",
+        "name": "Pipla Halt",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PQD",
+        "name": "Pranpur Road",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PQE",
+        "name": "Pawapuri Road",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PQH",
+        "name": "Pindkepar Halt",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PQK",
+        "name": "Pratap Khata",
+        "district": "Kokrajhar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "PQL",
+        "name": "Pindlai",
+        "district": "Warangal Urban",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "PQM",
+        "name": "Pakkam",
+        "district": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PQN",
+        "name": "Pariawan Kalakanker Rd",
+        "district": "Pratapgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "PQS",
+        "name": "Park Circus",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PQT",
+        "name": "Puniyavant",
+        "district": "Chhota Udaipur",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PQTS",
+        "name": "Pabli Khas Qts",
+        "district": "Meerut",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PQU",
+        "name": "Parhana Mau",
+        "district": "Rajgarh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PQY",
+        "name": "Pabli Khas",
+        "district": "Meerut",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PQZ",
+        "name": "Pundibari",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PR",
+        "name": "Mumbai Parel",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRA",
+        "name": "Pora",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRAE",
+        "name": "Palla Road",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRAR",
+        "name": "Paror",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRB",
+        "name": "Parbati",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "PRBG",
+        "name": "Pratap Bagh",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRBZ",
+        "name": "Parsa Bazar",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "PRCA",
+        "name": "Perecherla",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRCY",
+        "name": "Parvatsar Mela",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRDG",
+        "name": "Poradanga Halt",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRDH",
+        "name": "Pir Dulhe Shah Halt",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRDL",
+        "name": "Paradol",
+        "district": "Koriya",
+        "state": "Chhatisgarh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PRDP",
+        "name": "Paradeep",
+        "district": "Jagatsinghapur",
+        "state": "Odisha",
+        "trains_passing": 6
+    },
+    {
+        "code": "PRDT",
+        "name": "Proddatur",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PRE",
+        "name": "Pahara",
+        "district": "Mirzapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PRES",
+        "name": "Pattabiram East",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRF",
+        "name": "Parsipur",
+        "district": "Bhadohi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 9
+    },
+    {
+        "code": "PRG",
+        "name": "Prayag",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 29
+    },
+    {
+        "code": "PRGA",
+        "name": "Paharjagangau",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRGD",
+        "name": "Perungudi",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRGL",
+        "name": "Perungulattur",
+        "district": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRGR",
+        "name": "Pinargaria",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "PRGT",
+        "name": "Pargothan",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRH",
+        "name": "Powerpet",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PRI",
+        "name": "Pathri",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "PRJ",
+        "name": "Prantij",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRK",
+        "name": "Parkham",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRKA",
+        "name": "Parikha",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRKD",
+        "name": "Powerkheda",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRKE",
+        "name": "Purua Khera",
+        "district": "Budaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRKH",
+        "name": "Parkanhatti",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRKL",
+        "name": "Parikkal",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRL",
+        "name": "Polur",
+        "district": "Tiruvannamalai",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "PRLI",
+        "name": "Parli Vaijnath",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "trains_passing": 24
+    },
+    {
+        "code": "PRLW",
+        "name": "Parel Workshop",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRM",
+        "name": "Pirumadara",
+        "district": "Nainital",
+        "state": "Uttarakhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRN",
+        "name": "Parauna",
+        "district": "Jalaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRNA",
+        "name": "Purnia Jn",
+        "district": "Purnia",
+        "state": "Bihar",
+        "trains_passing": 10
+    },
+    {
+        "code": "PRNC",
+        "name": "Purnia Court",
+        "district": "Purnia",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "PRND",
+        "name": "Perinad",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "PRNG",
+        "name": "Pritam Nagar",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRNL",
+        "name": "Parsanavroli",
+        "district": "Supaul",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRNR",
+        "name": "Porjanpur",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "PRNT",
+        "name": "Periyanagathunai",
+        "district": "Krishnagiri",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRP",
+        "name": "Paharpur",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 12
+    },
+    {
+        "code": "PRPI",
+        "name": "Pandhar Pavani",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRPM",
+        "name": "Pt Ram Prasad Bismil",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRPT",
+        "name": "Prshtampatnam",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRR",
+        "name": "Purulia Jn",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 47
+    },
+    {
+        "code": "PRRB",
+        "name": "Prayagraj Rambag",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRSK",
+        "name": "Pargaon Sudrik",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRSL",
+        "name": "Pandrasali",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "PRSN",
+        "name": "Parsa Nagar",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRSP",
+        "name": "Prasadpur",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRSR",
+        "name": "Paharsar",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "PRT",
+        "name": "Panruti",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "PRTL",
+        "name": "Pirtala",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRTN",
+        "name": "Pratapnagar",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRTP",
+        "name": "Partapur",
+        "district": "Meerut",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PRTR",
+        "name": "Putarra",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRU",
+        "name": "Parlu",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRUR",
+        "name": "Prithwirajpur",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "PRV",
+        "name": "Pukkirivari",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRWA",
+        "name": "Parwakhurd Halt",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRWD",
+        "name": "Parewadi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "PRWS",
+        "name": "Pattabiram West",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRY",
+        "name": "Paraiya",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "PRYJ",
+        "name": "Prayagraj Jn",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PRZ",
+        "name": "Parsa",
+        "district": "Siddharthnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PS",
+        "name": "Paras",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "PSA",
+        "name": "Palasa",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 107
+    },
+    {
+        "code": "PSAE",
+        "name": "Purbasthali",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "PSB",
+        "name": "Parsabad",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 10
+    },
+    {
+        "code": "PSD",
+        "name": "Parsoda",
+        "district": "Aurangabad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "PSDA",
+        "name": "Pasivedala",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PSE",
+        "name": "Pusauli",
+        "district": "Kaimur",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "PSF",
+        "name": "Patrasayer",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PSJ",
+        "name": "Patasahi",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "PSK",
+        "name": "Paradsinga Halt",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PSKT",
+        "name": "Parsik Tunnel",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PSL",
+        "name": "Parisal",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "PSLI",
+        "name": "Parsoli",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "PSLP",
+        "name": "Pasalapudi",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PSME",
+        "name": "Palasthali",
+        "district": "Dumka",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "PSN",
+        "name": "Parsendi",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PSO",
+        "name": "Palsora Makrawa",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PSPH",
+        "name": "Purushottampur Halt",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PSPY",
+        "name": "Prasannaya Palli",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PSR",
+        "name": "Pasraha",
+        "district": "Khagaria",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "PSRY",
+        "name": "Pashwashraya",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PSS",
+        "name": "Padsali",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PST",
+        "name": "Posotia",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "PSV",
+        "name": "Parsneu",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PSX",
+        "name": "Patansaongi Town Halt",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PSZ",
+        "name": "Parsauni",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PT",
+        "name": "Patli",
+        "district": "Gurugram",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTA",
+        "name": "Patiala",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 14
+    },
+    {
+        "code": "PTAB",
+        "name": "Patia Halt",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "PTAE",
+        "name": "Patuli",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTAG",
+        "name": "Panotiya",
+        "district": "Rajsamand",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTB",
+        "name": "Pattambi",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 22
+    },
+    {
+        "code": "PTBY",
+        "name": "Puttaparthi Oa",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTCR",
+        "name": "Patan Cheru",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTD",
+        "name": "Petlad Jn",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTE",
+        "name": "Patiala Cant",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTF",
+        "name": "Palta",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTG",
+        "name": "Patna Ghat",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 11
+    },
+    {
+        "code": "PTH",
+        "name": "Patranga",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PTHD",
+        "name": "Patohan",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PTHL",
+        "name": "Pantihal",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTI",
+        "name": "Patiali",
+        "district": "Kasganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "PTJ",
+        "name": "Podanur Jn",
+        "district": "Namakkal",
+        "state": "Tamil Nadu",
+        "trains_passing": 30
+    },
+    {
+        "code": "PTK",
+        "name": "Pathankot",
+        "district": "Pathankot",
+        "state": "Punjab",
+        "trains_passing": 18
+    },
+    {
+        "code": "PTKC",
+        "name": "Pathankot Cantt",
+        "district": "Pathankot",
+        "state": "Punjab",
+        "trains_passing": 89
+    },
+    {
+        "code": "PTKD",
+        "name": "Patharkandi",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "PTKN",
+        "name": "Pathankot Junction Ng",
+        "district": "Pathankot",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTKP",
+        "name": "Potkapalli",
+        "district": "Karimnagar",
+        "state": "Telangana",
+        "trains_passing": 4
+    },
+    {
+        "code": "PTKR",
+        "name": "Patipukur",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTLD",
+        "name": "Patiladaha",
+        "district": "Bongaigaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTLI",
+        "name": "Pathauli",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PTLR",
+        "name": "Putlur Halt",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTM",
+        "name": "Padalam",
+        "district": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTMS",
+        "name": "Pattabiram Military",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTN",
+        "name": "Patan",
+        "district": "Patan",
+        "state": "Gujarat",
+        "trains_passing": 1
+    },
+    {
+        "code": "PTNR",
+        "name": "Patel Nagar",
+        "district": "West",
+        "state": "Delhi",
+        "trains_passing": 2
+    },
+    {
+        "code": "PTP",
+        "name": "Patal Pani",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTPL",
+        "name": "Petrapol",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTPR",
+        "name": "Pratabpur Halt",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTPU",
+        "name": "Prattiapadu",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTQT",
+        "name": "Panipat Qts",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTR",
+        "name": "Patdi",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTRA",
+        "name": "Patra",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTRD",
+        "name": "Pataudi Road",
+        "district": "Gurugram",
+        "state": "Haryana",
+        "trains_passing": 23
+    },
+    {
+        "code": "PTRE",
+        "name": "Patara",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "PTRJ",
+        "name": "Patti Rajpura Halt",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTRL",
+        "name": "Pathrala",
+        "district": "Sri Muktsar Sahib",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTRT",
+        "name": "Pathrot",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTRU",
+        "name": "Patratu",
+        "district": "Ramgarh",
+        "state": "Jharkhand",
+        "trains_passing": 20
+    },
+    {
+        "code": "PTS",
+        "name": "Patansaongi",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTSC",
+        "name": "Parichaa Therma",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTT",
+        "name": "Putalapattu",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PTTN",
+        "name": "Pattan",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTU",
+        "name": "Partur",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "trains_passing": 30
+    },
+    {
+        "code": "PTWA",
+        "name": "Patwara",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PTX",
+        "name": "Pata",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTYR",
+        "name": "Patiyara",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PTZ",
+        "name": "Patsul",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "PU",
+        "name": "Patchur",
+        "district": "Tirupattur",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "PUA",
+        "name": "Pulla",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PUC",
+        "name": "Puduchatiram",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PUD",
+        "name": "Phanda",
+        "district": "Sehore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PUDI",
+        "name": "Pudi",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PUDR",
+        "name": "Podur",
+        "district": "Jagtial",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PUE",
+        "name": "Palari",
+        "district": "Seoni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PUF",
+        "name": "Pauta",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PUG",
+        "name": "Punggudi",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PUHT",
+        "name": "Pushkar Terminus",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "PUK",
+        "name": "Pudukad",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "trains_passing": 6
+    },
+    {
+        "code": "PUL",
+        "name": "Rampura Phul",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 20
+    },
+    {
+        "code": "PUM",
+        "name": "Pallippuram",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "PUMU",
+        "name": "Penumarru",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PUN",
+        "name": "Pundi",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PUNE",
+        "name": "Pune Jn",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 234
+    },
+    {
+        "code": "PUO",
+        "name": "Pir Umrod",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "PUPR",
+        "name": "Punnapra",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "PUQ",
+        "name": "Puranigudam",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "PURA",
+        "name": "Pura Halt",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PURI",
+        "name": "Puri",
+        "district": "Puri",
+        "state": "Odisha",
+        "trains_passing": 86
+    },
+    {
+        "code": "PUS",
+        "name": "Phusro",
+        "district": "Bokaro",
+        "state": "Jharkhand",
+        "trains_passing": 8
+    },
+    {
+        "code": "PUSA",
+        "name": "Pusla",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "PUT",
+        "name": "Puttur",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "PUU",
+        "name": "Punalur",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 6
+    },
+    {
+        "code": "PUV",
+        "name": "Khudiram B Pusa",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PUW",
+        "name": "Patuwas Mehrana",
+        "district": "Jhajjar",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PUWA",
+        "name": "Pauwara Halt",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PUX",
+        "name": "Parasia",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PUY",
+        "name": "Phulaguri",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "PV",
+        "name": "Pallavaram",
+        "district": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PVD",
+        "name": "Peddavadiapudi",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "PVG",
+        "name": "Pavagarh",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PVI",
+        "name": "Peravurani",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "PVL",
+        "name": "Pasupatikovil",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PVM",
+        "name": "Pattaravkkam",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PVN",
+        "name": "Pavunur",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PVP",
+        "name": "Parvatipuram",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 32
+    },
+    {
+        "code": "PVPT",
+        "name": "Parvatipuram Tn",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 24
+    },
+    {
+        "code": "PVR",
+        "name": "Pandharpur",
+        "district": "Aurangabad",
+        "state": "Maharashtra",
+        "trains_passing": 14
+    },
+    {
+        "code": "PVRD",
+        "name": "Piravam Road",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 14
+    },
+    {
+        "code": "PVU",
+        "name": "Paravur",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 22
+    },
+    {
+        "code": "PVZ",
+        "name": "Parvezpur",
+        "district": "Bhiwani",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PW",
+        "name": "Pirwa",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "PWA",
+        "name": "Powai",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "PWBN",
+        "name": "Pawai Brohmasthan Halt",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PWI",
+        "name": "Padwaniya",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PWK",
+        "name": "Pipariya Kalan",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PWKP",
+        "name": "Pawani Kamarpur",
+        "district": "Buxar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PWL",
+        "name": "Palwal",
+        "district": "Palwal",
+        "state": "Haryana",
+        "trains_passing": 20
+    },
+    {
+        "code": "PWO",
+        "name": "Perambur Works",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PWR",
+        "name": "Pilwal Road",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PWS",
+        "name": "Phulwari Sharif",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "PWU",
+        "name": "Paranur",
+        "district": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PWXP",
+        "name": "Pawani Kumarpur Halt",
+        "district": "Buxar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "PXR",
+        "name": "Palpara",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "PXX",
+        "name": "Bombay Parel Jn",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "PY",
+        "name": "Perundurai",
+        "district": "Erode",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PYA",
+        "name": "Pedapariya",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PYD",
+        "name": "Palliyadi",
+        "district": "Kanyakumari",
+        "state": "Tamil Nadu",
+        "trains_passing": 1
+    },
+    {
+        "code": "PYG",
+        "name": "Prayag Ghat",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 19
+    },
+    {
+        "code": "PYGS",
+        "name": "Prayagraj Sangam",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PYHT",
+        "name": "Poreyahat",
+        "district": "Godda",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "PYI",
+        "name": "Payli Halt",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "PYK",
+        "name": "Periyakottai",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "PYLA",
+        "name": "Piyala Block Hut",
+        "district": "Faridabad",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "PYM",
+        "name": "Pandiyapuram",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PYN",
+        "name": "Pallinelianur",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PYOL",
+        "name": "Payyoli",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 4
+    },
+    {
+        "code": "PYQ",
+        "name": "Prayagpura",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "PYV",
+        "name": "Pazhaya Seevaram",
+        "district": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "PYX",
+        "name": "Peyanapalli",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "PZA",
+        "name": "Palavanthangal",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    }
+]

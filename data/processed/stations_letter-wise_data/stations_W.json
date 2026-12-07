@@ -1,0 +1,597 @@
+[
+    {
+        "code": "WAB",
+        "name": "Balwa",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "WAD",
+        "name": "Wadali",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "WADI",
+        "name": "Wadi",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 75
+    },
+    {
+        "code": "WADO",
+        "name": "Wadoda",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WAIR",
+        "name": "Wair",
+        "district": "Gautam Buddha Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "WANI",
+        "name": "Wani",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "trains_passing": 10
+    },
+    {
+        "code": "WAT",
+        "name": "Waltair",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "WATW",
+        "name": "Waltair Wagon S",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "WB",
+        "name": "Mumbai (Wadi Bandar)",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "WC",
+        "name": "Wadhwan City",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "WCB",
+        "name": "West Cabin Gaya",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "WCN",
+        "name": "Wimco Nagar",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "WD",
+        "name": "Wadi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "WDA",
+        "name": "Wadrengdisa",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "WDC",
+        "name": "Wadi Chord Cabin",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "WDG",
+        "name": "Wadegaon",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WDHR",
+        "name": "Wadharva",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "WDJ",
+        "name": "Wander Jatana",
+        "district": "Faridkot",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "WDL",
+        "name": "Wandal",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "WDLN",
+        "name": "Wadwal Nagnath",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WDM",
+        "name": "Wyndhamganj",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 11
+    },
+    {
+        "code": "WDN",
+        "name": "Vadgaon Nila",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WDR",
+        "name": "Wadiaram",
+        "district": "Medak",
+        "state": "Telangana",
+        "trains_passing": 6
+    },
+    {
+        "code": "WDS",
+        "name": "Wadsinge",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WDY",
+        "name": "Wadi Goods Yard",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "WEL",
+        "name": "Wellington",
+        "district": "Nilgiris",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "WEN",
+        "name": "Wena",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "WENA",
+        "name": "Wena",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "WFD",
+        "name": "Whitefield",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 30
+    },
+    {
+        "code": "WG",
+        "name": "Wagholi",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WGA",
+        "name": "Waghoda",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WGI",
+        "name": "Waghai",
+        "district": "Dang",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "WGJ",
+        "name": "Waris Ganj Halt",
+        "district": "Sultanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "WGN",
+        "name": "Waghaniya",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "WGR",
+        "name": "Waghoriya",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "WH",
+        "name": "West Hill",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "WHM",
+        "name": "Washim",
+        "district": "Washim",
+        "state": "Maharashtra",
+        "trains_passing": 34
+    },
+    {
+        "code": "WHPC",
+        "name": "Whitefield Panel Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 1
+    },
+    {
+        "code": "WIDO",
+        "name": "Wadoda",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WIR",
+        "name": "Wair",
+        "district": "Gautam Buddha Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "WIRR",
+        "name": "Wirur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "WJ",
+        "name": "Walajabad",
+        "district": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "WJP",
+        "name": "Vejpur",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "WJR",
+        "name": "Walajah Road Jn",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 22
+    },
+    {
+        "code": "WKA",
+        "name": "Vakav",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WKI",
+        "name": "Wadakancheri",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "trains_passing": 27
+    },
+    {
+        "code": "WKR",
+        "name": "Wankaner Jn",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 55
+    },
+    {
+        "code": "WKRC",
+        "name": "Wankaner City",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "WL",
+        "name": "Warangal",
+        "district": "Warangal Urban",
+        "state": "Telangana",
+        "trains_passing": 158
+    },
+    {
+        "code": "WLA",
+        "name": "Valtoha",
+        "district": "Tarn Taran",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "WLGN",
+        "name": "Walgaon",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "WLH",
+        "name": "Valha",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WML",
+        "name": "Bedeshwar   Windmill",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "WMP",
+        "name": "Vishrampura",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "WND",
+        "name": "Wan Road",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WNG",
+        "name": "Wanegaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WOC",
+        "name": "Warud Orange City",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "WP",
+        "name": "Wangapalli",
+        "district": "Yadadri Bhuvanagiri",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "WPH",
+        "name": "West Point Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "WPR",
+        "name": "Wanparti Road",
+        "district": "Wanaparthy",
+        "state": "Telangana",
+        "trains_passing": 6
+    },
+    {
+        "code": "WR",
+        "name": "Wardha Jn",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 79
+    },
+    {
+        "code": "WRA",
+        "name": "Walayar",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "WRC",
+        "name": "W R S Colony Ph",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "WRD",
+        "name": "Warudkhed",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WRE",
+        "name": "Wardha East",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WRGN",
+        "name": "Warigaon Newada",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "WRI",
+        "name": "Waraseoni",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "WRR",
+        "name": "Warora",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 19
+    },
+    {
+        "code": "WRS",
+        "name": "Waris Aleganj",
+        "district": "Nawada",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "WRSC",
+        "name": "Wrs Colony Halt",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "WSA",
+        "name": "Wadsa",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "WSB",
+        "name": "Washimbe",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WSC",
+        "name": "Shivarampur",
+        "district": "Firozabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "WSD",
+        "name": "Wasud",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WSE",
+        "name": "Vasan Iyawa",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "WSJ",
+        "name": "Wansjaliya",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 12
+    },
+    {
+        "code": "WSR",
+        "name": "Wa Sojintra",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "WST",
+        "name": "Washermanpet",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "WTJ",
+        "name": "Jam Wanthali",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 4
+    },
+    {
+        "code": "WTP",
+        "name": "Water Pipe",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "WTR",
+        "name": "Wathar",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "trains_passing": 6
+    },
+    {
+        "code": "WTS",
+        "name": "Sorath Vanthil",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "WW",
+        "name": "Wanabar Halt",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "WWA",
+        "name": "Vavaniya",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "WZJ",
+        "name": "Wazerganj",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 2
+    }
+]

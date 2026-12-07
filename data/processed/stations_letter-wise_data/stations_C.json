@@ -1,0 +1,3453 @@
+[
+    {
+        "code": "C",
+        "name": "Kidderpore Dock",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CAA",
+        "name": "Chakia",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 27
+    },
+    {
+        "code": "CABN",
+        "name": "Bhilai Cabin",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 4
+    },
+    {
+        "code": "CAE",
+        "name": "Chandameta",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CAER",
+        "name": "Chhanera",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "CAF",
+        "name": "Chanda Fort",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "CAG",
+        "name": "Chhabra Gugor",
+        "district": "Baran",
+        "state": "Rajasthan",
+        "trains_passing": 14
+    },
+    {
+        "code": "CAI",
+        "name": "Chanpatia",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 10
+    },
+    {
+        "code": "CAIR",
+        "name": "Ajaibpur",
+        "district": "Gautam Buddha Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CAJ",
+        "name": "Chakraj Mal",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CAL",
+        "name": "Howrah Jn",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CAM",
+        "name": "Chhota Ambana",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "CAMU",
+        "name": "Chamua",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CAN",
+        "name": "Kannur",
+        "district": "Kannur",
+        "state": "Kerala",
+        "trains_passing": 103
+    },
+    {
+        "code": "CAO",
+        "name": "Chauradano",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 1
+    },
+    {
+        "code": "CAP",
+        "name": "Chatrapur",
+        "district": "Ganjam",
+        "state": "Odisha",
+        "trains_passing": 44
+    },
+    {
+        "code": "CAPA",
+        "name": "Chhapra Jn",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CAPC",
+        "name": "Chatrapur Court",
+        "district": "Ganjam",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "CAPE",
+        "name": "Kanyakumari",
+        "district": "Kanyakumari",
+        "state": "Tamil Nadu",
+        "trains_passing": 18
+    },
+    {
+        "code": "CAPG",
+        "name": "Chapaguri",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "CAR",
+        "name": "Chunar",
+        "district": "Mirzapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 37
+    },
+    {
+        "code": "CARD",
+        "name": "Charudu",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CAS",
+        "name": "Chas Road",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CASA",
+        "name": "Chhansara",
+        "district": "Patan",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CAT",
+        "name": "Chattar Hat",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CATA",
+        "name": "Chhata Aschaura",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CATD",
+        "name": "Chataud",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CAZ",
+        "name": "Chauhani",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CBD",
+        "name": "Changrabandha",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CBE",
+        "name": "Coimbatore Jn",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 148
+    },
+    {
+        "code": "CBEE",
+        "name": "Coimbatore",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "CBF",
+        "name": "Coimbatore North",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 11
+    },
+    {
+        "code": "CBG",
+        "name": "Charbhuja Road",
+        "district": "Rajsamand",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "CBH",
+        "name": "Chaube",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "CBJ",
+        "name": "Clutter Buck Ganj",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "CBK",
+        "name": "Chachaura Binaganj",
+        "district": "Chachoda",
+        "state": "Madhya Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "CBKB",
+        "name": "Concor Siding Bgkt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CBM",
+        "name": "Cumbum",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "CBN",
+        "name": "Chit Baragaon",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "CBP",
+        "name": "Chik Ballapur",
+        "district": "Chikkaballapura",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "CBR",
+        "name": "Chaubepur",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CBS",
+        "name": "Chunbhati",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CBSA",
+        "name": "Chaibasa",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 8
+    },
+    {
+        "code": "CBT",
+        "name": "Charbatia",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "CBU",
+        "name": "Chinna Babu Samudram",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "CBX",
+        "name": "Chand Bhan",
+        "district": "Faridkot",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "CBY",
+        "name": "Khambhat",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CBZ",
+        "name": "Churaibari",
+        "district": "North Tripura",
+        "state": "Tripura",
+        "trains_passing": 1
+    },
+    {
+        "code": "CC",
+        "name": "Chauri Chaura",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 15
+    },
+    {
+        "code": "CCA",
+        "name": "Chigicherla",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CCAB",
+        "name": "Bmy C Cabin",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CCB",
+        "name": "Mumbai Carnac Bundar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CCBG",
+        "name": "Chicholi Buzurg",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CCD",
+        "name": "Chichonda",
+        "district": "Betul",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "CCG",
+        "name": "Mumbai Church Gate",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CCH",
+        "name": "Chinchvad",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 14
+    },
+    {
+        "code": "CCHR",
+        "name": "Chhachhar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CCI",
+        "name": "Chinnekuntapali",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CCK",
+        "name": "Chichaki",
+        "district": "Palamu",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "CCL",
+        "name": "Chanchelav",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 1
+    },
+    {
+        "code": "CCLW",
+        "name": "Cclink West",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CCO",
+        "name": "Chicholi",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CCP",
+        "name": "Chhuchhapura Jn",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CCR",
+        "name": "Chinchuria",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CCRL",
+        "name": "Cc Rly Link Cab",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CCSJ",
+        "name": "Jamtara Siding",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CCT",
+        "name": "Kakinada Town",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 27
+    },
+    {
+        "code": "CCTA",
+        "name": "Concor Container Terminal",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CD",
+        "name": "Chandrapur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 91
+    },
+    {
+        "code": "CDA",
+        "name": "Chuda",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDAE",
+        "name": "Chandanpur",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDB",
+        "name": "Chaudhribandh",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDBH",
+        "name": "Chandrabanda Halt",
+        "district": "Raichur",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDBN",
+        "name": "Chedhabanni Halt",
+        "district": "Khagaria",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDD",
+        "name": "Chandod",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDG",
+        "name": "Chandigarh",
+        "district": "Chandigarh",
+        "state": "Chandigarh",
+        "trains_passing": 66
+    },
+    {
+        "code": "CDGR",
+        "name": "Chandrakona Rd",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 17
+    },
+    {
+        "code": "CDH",
+        "name": "Chakdaha",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDI",
+        "name": "Chandni",
+        "district": "Burhanpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDK",
+        "name": "Chandkhera Road",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDL",
+        "name": "Chodiala",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "CDLD",
+        "name": "Chandlodiya",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDM",
+        "name": "Chidambaram",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 45
+    },
+    {
+        "code": "CDMA",
+        "name": "Chandeshwar Sth",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDMR",
+        "name": "Chandauli Mjhwr",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "CDNR",
+        "name": "Chandanagar",
+        "district": "Ranga Reddy",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDO",
+        "name": "Chandipur Bh",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDP",
+        "name": "Chandpara",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDQ",
+        "name": "Chadotar",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDRA",
+        "name": "Chandera",
+        "district": "Kasaragod",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDRL",
+        "name": "Chhandrauli",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDS",
+        "name": "Chandisar",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CDSL",
+        "name": "Chandresal",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "CDV",
+        "name": "Chandarwa",
+        "district": "Botad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CE",
+        "name": "Chharodi",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "CED",
+        "name": "Cossipore Road",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CEL",
+        "name": "Chebrol",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "CEM",
+        "name": "Cheekateegalplm",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CEME",
+        "name": "Chegro",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "CEU",
+        "name": "Chiheru",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "CFG",
+        "name": "Chakiting",
+        "district": "Golaghat",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "CG",
+        "name": "Canning",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CGA",
+        "name": "Chengel",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CGE",
+        "name": "Charghat Pipari",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CGF",
+        "name": "Charali",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "CGH",
+        "name": "Cholang",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "CGHD",
+        "name": "Chinnadagudi",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "CGI",
+        "name": "Chandragiri",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "CGKP",
+        "name": "Chandagirikopal",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "CGKR",
+        "name": "Chandagirikopal",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "CGL",
+        "name": "Chengalpattu",
+        "district": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "trains_passing": 97
+    },
+    {
+        "code": "CGLA",
+        "name": "Changotola",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CGN",
+        "name": "Chirgaon",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "CGO",
+        "name": "Chhidgaon",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CGON",
+        "name": "Chaygaon",
+        "district": "Kamrup",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "CGR",
+        "name": "Chandan Nagar",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "CGS",
+        "name": "Changsari",
+        "district": "Kamrup",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "CGT",
+        "name": "Chengutia",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CGTA",
+        "name": "Chegunta",
+        "district": "Yadgir",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "CGV",
+        "name": "Chingavanam",
+        "district": "Kottayam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "CGX",
+        "name": "Chargola",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "CGY",
+        "name": "Changanaseri",
+        "district": "Kottayam",
+        "state": "Kerala",
+        "trains_passing": 34
+    },
+    {
+        "code": "CH",
+        "name": "Chandausi Jn",
+        "district": "Sambhal",
+        "state": "Uttar Pradesh",
+        "trains_passing": 27
+    },
+    {
+        "code": "CHA",
+        "name": "Chawapall",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 1
+    },
+    {
+        "code": "CHAF",
+        "name": "Chaf Halt",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHAH",
+        "name": "Chailaha Halt",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHAR",
+        "name": "Charmal",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "CHAS",
+        "name": "Chass",
+        "district": "Bokaro",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHB",
+        "name": "Chabua",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "CHBJ",
+        "name": "Channai Brijala",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHBN",
+        "name": "Chandkhira Bagn",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "CHBR",
+        "name": "Chaure Bazar",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "CHBS",
+        "name": "Chaubisi",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHBT",
+        "name": "Chakarbhatha",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHC",
+        "name": "Chanchai",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHCR",
+        "name": "Chacher",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHD",
+        "name": "Chandia Road",
+        "district": "Umaria",
+        "state": "Madhya Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "CHDA",
+        "name": "Chanda (Halt)",
+        "district": "Sultanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHDN",
+        "name": "Chandan",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHDX",
+        "name": "Chhada",
+        "district": "Shahdol",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "CHE",
+        "name": "Srikakulam Road",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 97
+    },
+    {
+        "code": "CHF",
+        "name": "Chunnabhatti",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHG",
+        "name": "Mumbai Chinchpokli",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHGA",
+        "name": "Chirugoda",
+        "district": "Purbi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHH",
+        "name": "Chaukhandi",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "CHHU",
+        "name": "Chhanva",
+        "district": "Mayurbhanj",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHI",
+        "name": "Chiplun",
+        "district": "Ratnagiri",
+        "state": "Maharashtra",
+        "trains_passing": 84
+    },
+    {
+        "code": "CHIB",
+        "name": "Chirai Bg",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHII",
+        "name": "Chirai",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHIT",
+        "name": "Chithari Halt",
+        "district": "Mahoba",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHJ",
+        "name": "Chata",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "CHJC",
+        "name": "Chitoda",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHK",
+        "name": "Chakeri",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHKB",
+        "name": "Chakki Bank",
+        "district": "Pathankot",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHKE",
+        "name": "Challakere",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "CHL",
+        "name": "Chola",
+        "district": "Bulandshahr",
+        "state": "Uttar Pradesh",
+        "trains_passing": 5
+    },
+    {
+        "code": "CHLD",
+        "name": "Chitalda",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHLK",
+        "name": "Chavalkhede",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHLR",
+        "name": "Chhalesar",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHM",
+        "name": "Chalthan",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHMG",
+        "name": "Chintpurni Marg",
+        "district": "Una",
+        "state": "Himachal Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "CHN",
+        "name": "Chhina",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHNH",
+        "name": "Channi Halt",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHNN",
+        "name": "Channani",
+        "district": "Tonk",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "CHNR",
+        "name": "Chhan Arorian",
+        "district": "Kathua",
+        "state": "Jammu And Kashmir",
+        "trains_passing": 4
+    },
+    {
+        "code": "CHNU",
+        "name": "Chhanva",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHO",
+        "name": "Cho",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHOD",
+        "name": "Charduar",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHOK",
+        "name": "Chowk",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "CHP",
+        "name": "Chhapi",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 4
+    },
+    {
+        "code": "CHPD",
+        "name": "Cheppad Halt",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHPG",
+        "name": "Chhapra Gramin Jn",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHPT",
+        "name": "Chatrappatti",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "CHPU",
+        "name": "Chuttakpuri",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHQ",
+        "name": "Choka",
+        "district": "Sehore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHR",
+        "name": "Chilkahar",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "CHRA",
+        "name": "Chharra",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHRD",
+        "name": "Charodiya",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHRG",
+        "name": "Chorgi",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHRI",
+        "name": "Charhi",
+        "district": "Hazaribagh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHRK",
+        "name": "Churki",
+        "district": "Singrauli",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHRM",
+        "name": "Chirmiri",
+        "district": "Koriya",
+        "state": "Chhatisgarh",
+        "trains_passing": 1
+    },
+    {
+        "code": "CHRU",
+        "name": "Chamrua",
+        "district": "Rampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHSM",
+        "name": "Chinna Salem",
+        "district": "Kallakurichi",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "CHT",
+        "name": "Champahati",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHTI",
+        "name": "Chaneti",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHTL",
+        "name": "Churaru Takrala",
+        "district": "Una",
+        "state": "Himachal Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "CHTS",
+        "name": "Cochin Hrbr Tms",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHTT",
+        "name": "Chitta Halt",
+        "district": "Bidar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHTX",
+        "name": "Kochi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHU",
+        "name": "Champion",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "CHUA",
+        "name": "Chourai",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHV",
+        "name": "Charvattur",
+        "district": "Kasaragod",
+        "state": "Kerala",
+        "trains_passing": 16
+    },
+    {
+        "code": "CHWT",
+        "name": "Chhaprawat",
+        "district": "Bulandshahr",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CHZ",
+        "name": "Charlapalli",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 12
+    },
+    {
+        "code": "CI",
+        "name": "Chhapra Kacheri",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "CIA",
+        "name": "Chheharta",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "CID",
+        "name": "Chiraidongri",
+        "district": "Mandla",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CIF",
+        "name": "Chhapra Kacheri Jn",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CIH",
+        "name": "Chilhia",
+        "district": "Siddharthnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CII",
+        "name": "Chettiyapatti",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "CIK",
+        "name": "Chiksana",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "CIKA",
+        "name": "Chikana",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CIL",
+        "name": "Chilbila Jn",
+        "district": "Pratapgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "CIN",
+        "name": "Chintakunta",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CIO",
+        "name": "Chikhli Road",
+        "district": "Navsari",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CIP",
+        "name": "Chichpalli",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CIRL",
+        "name": "Chirula",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CIT",
+        "name": "Chitali",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CIV",
+        "name": "Chinnaravuru",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "CJ",
+        "name": "Kanchipuram",
+        "district": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "CJA",
+        "name": "Chongajan",
+        "district": "Golaghat",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "CJE",
+        "name": "Kanchipuram East",
+        "district": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "CJL",
+        "name": "Chajli",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "CJM",
+        "name": "Chinna Ganjam",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "CJN",
+        "name": "Chhatna",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "CJQ",
+        "name": "Champajharam",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "CJR",
+        "name": "Chamaraj",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CJS",
+        "name": "Charamula Kusum",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "CJW",
+        "name": "Chajawa",
+        "district": "Baran",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "CK",
+        "name": "Chiksugar",
+        "district": "Raichur",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKA",
+        "name": "Chak Pakhhewala",
+        "district": "Fazilka",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKB",
+        "name": "Chauth Ka Barwara",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 12
+    },
+    {
+        "code": "CKBK",
+        "name": "Chikkabenakal",
+        "district": "Koppal",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "CKC",
+        "name": "Chakicherla",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKD",
+        "name": "Charkhi Dadri",
+        "district": "Charkhi Dadri",
+        "state": "Haryana",
+        "trains_passing": 4
+    },
+    {
+        "code": "CKDL",
+        "name": "Chakdayala",
+        "district": "Kathua",
+        "state": "Jammu And Kashmir",
+        "trains_passing": 6
+    },
+    {
+        "code": "CKE",
+        "name": "Choki Sorath",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "CKG",
+        "name": "Chowka Ghat",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKH",
+        "name": "Chakand",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "CKHS",
+        "name": "Chikhale",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "CKHT",
+        "name": "Chanka Halt",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKI",
+        "name": "Chalakudi",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "trains_passing": 34
+    },
+    {
+        "code": "CKK",
+        "name": "Chakarpur",
+        "district": "Udham Singh Nagar",
+        "state": "Uttarakhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKKD",
+        "name": "Charkhera Khurd",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKKN",
+        "name": "Chak Kalan",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKLA",
+        "name": "Chak Banwala",
+        "district": "Fazilka",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKLI",
+        "name": "Chak Kali Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKLT",
+        "name": "Chak Kali Lait",
+        "district": "Amroha",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKM",
+        "name": "Chauki Man",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKMI",
+        "name": "Chhotaki Masaudhi Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKN",
+        "name": "Chinta Kani",
+        "district": "Khammam",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKNA",
+        "name": "Chikna",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKNI",
+        "name": "Chikni Road",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKOD",
+        "name": "Chakrod",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKP",
+        "name": "Chakradharpur",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 63
+    },
+    {
+        "code": "CKR",
+        "name": "Chikodi Road",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "CKRD",
+        "name": "Chakmakrand",
+        "district": "Vaishali",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "CKS",
+        "name": "Chaksu",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "CKSR",
+        "name": "Chak Safaura Halt",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKTD",
+        "name": "Chitrakutdham Karwi",
+        "district": "Chitrakoot",
+        "state": "Uttar Pradesh",
+        "trains_passing": 28
+    },
+    {
+        "code": "CKU",
+        "name": "Chakulia",
+        "district": "Purbi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 16
+    },
+    {
+        "code": "CKV",
+        "name": "Cherukuvada",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKVD",
+        "name": "Chikkandawadi",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKW",
+        "name": "Chalkhoa",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKX",
+        "name": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKY",
+        "name": "Chakra",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CKYD",
+        "name": "Chakra Road",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "CLA",
+        "name": "Kurla Jn",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CLAS",
+        "name": "Kurla Emu Carshed",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CLAT",
+        "name": "Lokmanya Tilak T",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CLC",
+        "name": "Chalala",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CLD",
+        "name": "Chalsa Jn",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "CLDB",
+        "name": "Chandlodiya (B)",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CLDR",
+        "name": "Chilikidara",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "CLDY",
+        "name": "Chandlodiya",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 12
+    },
+    {
+        "code": "CLE",
+        "name": "Chintalpalli",
+        "district": "Warangal Rural",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "CLF",
+        "name": "Chhulha",
+        "district": "Anuppur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "CLG",
+        "name": "Kahalgaon",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 24
+    },
+    {
+        "code": "CLHT",
+        "name": "Chulheta",
+        "district": "Vidisha",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CLI",
+        "name": "Chalgeri",
+        "district": "Haveri",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "CLJ",
+        "name": "Colonelganj",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "CLKA",
+        "name": "Chilka",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 10
+    },
+    {
+        "code": "CLKN",
+        "name": "Chuchela Kalan",
+        "district": "Amroha",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CLMD",
+        "name": "Chullimada",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "CLN",
+        "name": "Kollidam",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "CLO",
+        "name": "Chilo",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "CLPE",
+        "name": "Challavaripalli",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CLR",
+        "name": "Castle Rock",
+        "district": "Uttara Kannada",
+        "state": "Karnataka",
+        "trains_passing": 18
+    },
+    {
+        "code": "CLT",
+        "name": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 107
+    },
+    {
+        "code": "CLU",
+        "name": "Chilakalapudi",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "CLVR",
+        "name": "Chiluvur",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CLW",
+        "name": "Chilwariya",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "CLWS",
+        "name": "Chitranjan Loco Works",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CLX",
+        "name": "Chirala",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 73
+    },
+    {
+        "code": "CM",
+        "name": "Campierganj",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "CMA",
+        "name": "Cinnamara",
+        "district": "Jorhat",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "CMBR",
+        "name": "Chembur",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CMC",
+        "name": "Chemancheri",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "CMDG",
+        "name": "Chamardighi",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CMDP",
+        "name": "Chimidipalli",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "CMGR",
+        "name": "Chikkamanglur",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "CMJ",
+        "name": "Chamarajapuram",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "CMK",
+        "name": "Chamak",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CMM",
+        "name": "Chaka Maharajka",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CMMG",
+        "name": "Chamunda Marg",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CMNR",
+        "name": "Chamarajanagar",
+        "district": "Chamarajanagara",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "CMO",
+        "name": "Chatmohar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CMP",
+        "name": "Chromepet",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "CMR",
+        "name": "Chamrola",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CMU",
+        "name": "Chau Mahla",
+        "district": "Jhalawar",
+        "state": "Rajasthan",
+        "trains_passing": 16
+    },
+    {
+        "code": "CMW",
+        "name": "Chima Pahad",
+        "district": "Bhadradri Kothagudem",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "CMX",
+        "name": "Chamagram",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "CMY",
+        "name": "Chintamani",
+        "district": "Chikkaballapura",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "CMZ",
+        "name": "Chalama",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNA",
+        "name": "Chanderiya",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 17
+    },
+    {
+        "code": "CNB",
+        "name": "Kanpur Central",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 343
+    },
+    {
+        "code": "CNBI",
+        "name": "Chandari",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNC",
+        "name": "Chinchli",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 4
+    },
+    {
+        "code": "CND",
+        "name": "Chandur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 17
+    },
+    {
+        "code": "CNDB",
+        "name": "Chandur Bazar",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 6
+    },
+    {
+        "code": "CNDI",
+        "name": "Chandi",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNDM",
+        "name": "Chandi Mandir",
+        "district": "Panchkula",
+        "state": "Haryana",
+        "trains_passing": 8
+    },
+    {
+        "code": "CNDN",
+        "name": "Chandan",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNE",
+        "name": "Chandranathpur",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNF",
+        "name": "Chianki",
+        "district": "Palamu",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNGR",
+        "name": "Chengannur",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 70
+    },
+    {
+        "code": "CNH",
+        "name": "Chaunrah",
+        "district": "Kanpur Dehat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNHL",
+        "name": "Chink Hill",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNI",
+        "name": "Chandil Jn",
+        "district": "Saraikela Kharsawan",
+        "state": "Jharkhand",
+        "trains_passing": 23
+    },
+    {
+        "code": "CNJ",
+        "name": "Chander Nagar",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNJO",
+        "name": "Juhi Outer Cabin",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNJW",
+        "name": "Cnjw",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "CNK",
+        "name": "Chandok",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "CNKH",
+        "name": "Chinnakote Halt",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNKP",
+        "name": "Chanakyapuri",
+        "district": "New Delhi",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNL",
+        "name": "Chandawal",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNM",
+        "name": "Chengmari",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNN",
+        "name": "Chintaman Ganes",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNO",
+        "name": "Cancona",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 8
+    },
+    {
+        "code": "CNP",
+        "name": "Cavery North Point",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNPA",
+        "name": "Channarayapatna",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 12
+    },
+    {
+        "code": "CNPI",
+        "name": "Chandanpahari",
+        "district": "Dumka",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNPR",
+        "name": "Chainpur",
+        "district": "Ramgarh",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "CNR",
+        "name": "Chandar",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNRF",
+        "name": "Chander Ph",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNS",
+        "name": "Chuchura",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "CNT",
+        "name": "Contai Road",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNV",
+        "name": "Kinattukkadavu",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "CNX",
+        "name": "Chandauna Halt",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CNY",
+        "name": "Kolanalli",
+        "district": "Erode",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "CO",
+        "name": "Chuadanga",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "COA",
+        "name": "Kakinada Port",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "COAC",
+        "name": "Coac",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "COB",
+        "name": "Cooch Behar",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "COD",
+        "name": "Chhota Gudha",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "COE",
+        "name": "Chitrod",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "COI",
+        "name": "Cheoki",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "COL",
+        "name": "Coromandel",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "COM",
+        "name": "Chomun Samod",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "COO",
+        "name": "Chhoti Odai",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "COP",
+        "name": "Kanpur M G Goods",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "COR",
+        "name": "Chittaurgarh",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 58
+    },
+    {
+        "code": "CORD",
+        "name": "Bilaspur Chord Cabin",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "COT",
+        "name": "Cuddalore Jn",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "CP",
+        "name": "Kolkata",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPA",
+        "name": "Kanpur Anwarganj",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 30
+    },
+    {
+        "code": "CPB",
+        "name": "Kanpur Bridge Left Bank",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPBH",
+        "name": "Chiraila",
+        "district": "Aurangabad",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPC",
+        "name": "Kanpur Central",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPD",
+        "name": "Chinchpada",
+        "district": "Nandurbar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPDR",
+        "name": "Chhipadohar",
+        "district": "Latehar",
+        "state": "Jharkhand",
+        "trains_passing": 4
+    },
+    {
+        "code": "CPE",
+        "name": "Chandiposi",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPH",
+        "name": "Champa",
+        "district": "Janjgir Champa",
+        "state": "Chhatisgarh",
+        "trains_passing": 51
+    },
+    {
+        "code": "CPHT",
+        "name": "Coopers Halt",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPJ",
+        "name": "Kaptanganj Jn",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 25
+    },
+    {
+        "code": "CPK",
+        "name": "Chaparmukh Jn",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 47
+    },
+    {
+        "code": "CPL",
+        "name": "Chakarlapalli",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPLE",
+        "name": "Chinpai",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPM",
+        "name": "Cholapuram",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPMR",
+        "name": "Chapramari",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPN",
+        "name": "Champaner Rd Jn",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "CPNL",
+        "name": "Kanpur C Panel",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPP",
+        "name": "Chipurupalle",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 20
+    },
+    {
+        "code": "CPPR",
+        "name": "Champapur Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPQ",
+        "name": "Chaprakata",
+        "district": "Bongaigaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPR",
+        "name": "Chhapra",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 136
+    },
+    {
+        "code": "CPS",
+        "name": "Chandpur Siau Halt",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 7
+    },
+    {
+        "code": "CPT",
+        "name": "Channapatna",
+        "district": "Ramanagara",
+        "state": "Karnataka",
+        "trains_passing": 30
+    },
+    {
+        "code": "CPU",
+        "name": "Chopan",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 31
+    },
+    {
+        "code": "CPW",
+        "name": "Chotipadoli",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPY",
+        "name": "Chapramari",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CPYZ",
+        "name": "Chipyana Buzurg",
+        "district": "Gautam Buddha Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CQA",
+        "name": "Cherukara",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "CQL",
+        "name": "Chirakkal",
+        "district": "Kannur",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "CQR",
+        "name": "Champapukur",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CQS",
+        "name": "Capper Quarry",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "CRA",
+        "name": "Churulia",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CRAE",
+        "name": "Cheragram Bh",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CRC",
+        "name": "Charkhari Road",
+        "district": "Mahoba",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "CRD",
+        "name": "Mumbai Currey Road",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CRDA",
+        "name": "Chakardaha Halt",
+        "district": "Araria",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CRE",
+        "name": "Charghat Piparia",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "CRG",
+        "name": "Churaman Nagri",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CRJ",
+        "name": "Chittaranjan",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 87
+    },
+    {
+        "code": "CRK",
+        "name": "Charkhera",
+        "district": "Harda",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CRKR",
+        "name": "Chaurakheri",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "CRL",
+        "name": "Choral",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CRLM",
+        "name": "Carmelaram",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 14
+    },
+    {
+        "code": "CRN",
+        "name": "Charegaon",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "CRND",
+        "name": "Choranda Jn",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CRNM",
+        "name": "Crnm",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CROA",
+        "name": "Chautara",
+        "district": "Kokrajhar",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "CRP",
+        "name": "Chandrapura",
+        "district": "Bokaro",
+        "state": "Jharkhand",
+        "trains_passing": 48
+    },
+    {
+        "code": "CRPM",
+        "name": "Chandrampalem",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CRQ",
+        "name": "Charpokhari Halt",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CRR",
+        "name": "Karagola Road",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 18
+    },
+    {
+        "code": "CRS",
+        "name": "Chaurashi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CRU",
+        "name": "Chudawa",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CRV",
+        "name": "Chureb",
+        "district": "Sant Kabir Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CRW",
+        "name": "Charaud",
+        "district": "Hisar",
+        "state": "Haryana",
+        "trains_passing": 1
+    },
+    {
+        "code": "CRWA",
+        "name": "Chirawa",
+        "district": "Jhunjhunu",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "CRWL",
+        "name": "Chak Rakhwal",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 1
+    },
+    {
+        "code": "CRX",
+        "name": "Carron",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CRY",
+        "name": "Chirayinkil",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 14
+    },
+    {
+        "code": "CRZ",
+        "name": "Caranzol",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 0
+    },
+    {
+        "code": "CS",
+        "name": "Kannur South",
+        "district": "Kannur",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "CSA",
+        "name": "Chausa",
+        "district": "Buxar",
+        "state": "Bihar",
+        "trains_passing": 14
+    },
+    {
+        "code": "CSB",
+        "name": "Shivaji Bridge",
+        "district": "New Delhi",
+        "state": "Delhi",
+        "trains_passing": 4
+    },
+    {
+        "code": "CSDR",
+        "name": "Channasandra",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "CSM",
+        "name": "Cansaulim",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 0
+    },
+    {
+        "code": "CSMA",
+        "name": "Chanasma Junction",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CSMT",
+        "name": "Mumbai Csmt",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 103
+    },
+    {
+        "code": "CSN",
+        "name": "Chalisgaon Jn",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 42
+    },
+    {
+        "code": "CSR",
+        "name": "Chak Sikandar",
+        "district": "Vaishali",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "CSRR",
+        "name": "Ravatha Rd Siding",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "CSTM",
+        "name": "Mumbai Cst",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 3
+    },
+    {
+        "code": "CSTN",
+        "name": "Sanatnagar Siding",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "CSY",
+        "name": "Cossye",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CSZ",
+        "name": "Cossimbazar",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "CT",
+        "name": "Chittapur",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 26
+    },
+    {
+        "code": "CTA",
+        "name": "Chitradurg",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 4
+    },
+    {
+        "code": "CTC",
+        "name": "Cuttack",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 157
+    },
+    {
+        "code": "CTD",
+        "name": "Chhota Udepur",
+        "district": "Chhota Udaipur",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTF",
+        "name": "Chitgidda",
+        "district": "Vikarabad",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "CTGN",
+        "name": "Mumbai Cotton Green",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTH",
+        "name": "Chikalthana",
+        "district": "Aurangabad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTHR",
+        "name": "Chitahra",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "CTHT",
+        "name": "Chatar Halt",
+        "district": "Nawada",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTJ",
+        "name": "Chhataini",
+        "district": "Shahdol",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTKT",
+        "name": "Choti Khatu",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 10
+    },
+    {
+        "code": "CTL",
+        "name": "Chital",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTLI",
+        "name": "Chatouli",
+        "district": "Rupnagar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTM",
+        "name": "Kattangulattur",
+        "district": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTMP",
+        "name": "Chhit Makhanpur",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTND",
+        "name": "Chettinad",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "CTO",
+        "name": "Chittoor",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 48
+    },
+    {
+        "code": "CTPE",
+        "name": "Chandanattop Halt",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTPR",
+        "name": "Chinta Parru Ha",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTQ",
+        "name": "Chetar",
+        "district": "Latehar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTR",
+        "name": "Chatra",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "CTRD",
+        "name": "Chitrawad",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTRE",
+        "name": "Chitteri",
+        "district": "Ranipet",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "CTRL",
+        "name": "Chhatral",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTRP",
+        "name": "Chhatrapura",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTS",
+        "name": "Chattriput",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTT",
+        "name": "Chitrasani",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTTP",
+        "name": "Chitrapur Halt",
+        "district": "Uttara Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTU",
+        "name": "Chhatapur Road",
+        "district": "Supaul",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTW",
+        "name": "Chhintanwala",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTY",
+        "name": "Chintaparti",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CTYL",
+        "name": "Chityala",
+        "district": "Jayashankar Bhupapally",
+        "state": "Telangana",
+        "trains_passing": 5
+    },
+    {
+        "code": "CTZ",
+        "name": "Chauntra Bhaterh",
+        "district": "Mandi",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CU",
+        "name": "Chagallu",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "CUD",
+        "name": "Tiruppappuliyur",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "CUE",
+        "name": "Choupale",
+        "district": "Nandurbar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CUK",
+        "name": "Churk",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 13
+    },
+    {
+        "code": "CUKI",
+        "name": "Churki",
+        "district": "Singrauli",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CUL",
+        "name": "Chuli",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CUPJ",
+        "name": "Cuddalore Port",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 18
+    },
+    {
+        "code": "CUR",
+        "name": "Churu",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 30
+    },
+    {
+        "code": "CUX",
+        "name": "Chaura",
+        "district": "Jamui",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "CV",
+        "name": "Kaveri",
+        "district": "Namakkal",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "CVB",
+        "name": "Cavalry Barrcks",
+        "district": "Medchal Malkajgiri",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "CVD",
+        "name": "Chavadipalaiyam",
+        "district": "Erode",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "CVJ",
+        "name": "Chavaj",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CVP",
+        "name": "Kovilpatti",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 60
+    },
+    {
+        "code": "CVR",
+        "name": "Chorvad Road",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "CVV",
+        "name": "Cheruvu Madhavaram",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CW",
+        "name": "Chainwa",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "CWA",
+        "name": "Chhindwara Jn",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "CWDA",
+        "name": "Chuhriwala Dhanna",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "CWI",
+        "name": "Chondi",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CWLE",
+        "name": "Chowrigacha",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CWN",
+        "name": "Charawan",
+        "district": "Sri Muktsar Sahib",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "CWR",
+        "name": "Chovvara",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 1
+    },
+    {
+        "code": "CWT",
+        "name": "Chowhatta",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "CX",
+        "name": "Chanol",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "CXA",
+        "name": "Chandsara",
+        "district": "Meerut",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "CYI",
+        "name": "Chhayapuri",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "CYN",
+        "name": "Cheriyanad",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 4
+    },
+    {
+        "code": "CYR",
+        "name": "Mumbai Charni Road",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "CYZ",
+        "name": "Chipyana Buzurg",
+        "district": "Gautam Buddha Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    }
+]

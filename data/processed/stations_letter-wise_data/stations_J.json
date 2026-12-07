@@ -1,0 +1,2893 @@
+[
+    {
+        "code": "J",
+        "name": "Jalna",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "trains_passing": 52
+    },
+    {
+        "code": "JA",
+        "name": "Jaliya",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JAA",
+        "name": "Jhalida",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 22
+    },
+    {
+        "code": "JAB",
+        "name": "Yamuna Bridge Agra",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "JAC",
+        "name": "Jalsu",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "JACN",
+        "name": "Jalsu Nanak",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "JADR",
+        "name": "Jadar",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JAG",
+        "name": "Jalargarh",
+        "district": "Purnia",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JAHR",
+        "name": "Jageshwar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JAIS",
+        "name": "Jais",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 19
+    },
+    {
+        "code": "JAJ",
+        "name": "Jhajha",
+        "district": "Jamui",
+        "state": "Bihar",
+        "trains_passing": 107
+    },
+    {
+        "code": "JAK",
+        "name": "Jakanur",
+        "district": "Bagalkot",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "JAL",
+        "name": "Jawali",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "JALD",
+        "name": "Jaliya Devani",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JAM",
+        "name": "Jamnagar",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 48
+    },
+    {
+        "code": "JAMA",
+        "name": "Jama",
+        "district": "Dumka",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "JAN",
+        "name": "Jarangdih",
+        "district": "Bokaro",
+        "state": "Jharkhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "JAO",
+        "name": "Jaora",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "JAQ",
+        "name": "Jandrapeta",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JAR",
+        "name": "Junair Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JARI",
+        "name": "Jari",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JAS",
+        "name": "Jasdan",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JASH",
+        "name": "Jorashankh Halt",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "JASR",
+        "name": "Jaloda Shajapur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JAT",
+        "name": "Jammu Tawi",
+        "district": "Jammu",
+        "state": "Jammu And Kashmir",
+        "trains_passing": 107
+    },
+    {
+        "code": "JATP",
+        "name": "Jaitpura Halt",
+        "district": "Etawah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JAU",
+        "name": "Jhaua",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JAUA",
+        "name": "Jamua",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "JAW",
+        "name": "Jarwa",
+        "district": "Balrampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JBB",
+        "name": "Jambur",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JBC",
+        "name": "Jambrung",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "JBCN",
+        "name": "Joda Block Cabin",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "JBD",
+        "name": "Jalalabad",
+        "district": "Fazilka",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "JBG",
+        "name": "Jung Bahadurgnj",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JBGD",
+        "name": "Jabbalgudda",
+        "district": "Koppal",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "JBH",
+        "name": "Jiabharali",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "JBK",
+        "name": "Jaggambotla Krishnapuram",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JBL",
+        "name": "Jabli",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JBN",
+        "name": "Jogbani",
+        "district": "Araria",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "JBO",
+        "name": "Jamadobu",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "JBP",
+        "name": "Jabalpur",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 191
+    },
+    {
+        "code": "JBPN",
+        "name": "Jabalpur Jn (Ng)",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JBR",
+        "name": "Jahangirabad Road",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JBS",
+        "name": "Jadoli Ka Bas",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "JBSR",
+        "name": "Jambusar Road",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JBU",
+        "name": "Jaabugam",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JBW",
+        "name": "Jhabelwali",
+        "district": "Sri Muktsar Sahib",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JBX",
+        "name": "Jabri",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "JBY",
+        "name": "Jore Bunglow",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JCG",
+        "name": "Jhikargaccha",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JCH",
+        "name": "Jetha Chandan",
+        "district": "Jaisalmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JCL",
+        "name": "Jadcherla",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 16
+    },
+    {
+        "code": "JCN",
+        "name": "Junichavand",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JCNR",
+        "name": "Juchandra",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "JCO",
+        "name": "Jhansi C Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JCU",
+        "name": "Jaicholi",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JCY",
+        "name": "Jind City",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "JCZ",
+        "name": "Jhingurdah",
+        "district": "Singrauli",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JD",
+        "name": "Jarod",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDA",
+        "name": "Jasoda",
+        "district": "Kannauj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDB",
+        "name": "Jagdalpur",
+        "district": "Bastar",
+        "state": "Chhatisgarh",
+        "trains_passing": 10
+    },
+    {
+        "code": "JDD",
+        "name": "Jerthi Dadhia",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDDA",
+        "name": "Jatha",
+        "district": "Janjgir Champa",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDGP",
+        "name": "Jamaldah Gopalpur",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "JDH",
+        "name": "Jam Jodhpur Jn",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 4
+    },
+    {
+        "code": "JDI",
+        "name": "Jharradih",
+        "district": "Raigarh",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDK",
+        "name": "Jandoke",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDL",
+        "name": "Jagdevwala",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDN",
+        "name": "Jagudan",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDNF",
+        "name": "Jagudan",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDNM",
+        "name": "Jagudan",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDNX",
+        "name": "Joginder Nagar",
+        "district": "Mandi",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDP",
+        "name": "Jadavpur",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDPR",
+        "name": "Jagdishpur",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDPT",
+        "name": "Jagdishpur",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDQ",
+        "name": "Jibdharpur",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDR",
+        "name": "Jiwdhara",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JDW",
+        "name": "Jarauda Nara",
+        "district": "Muzaffarnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "JEA",
+        "name": "Nakaha Jungle",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JEN",
+        "name": "Jenapur",
+        "district": "Jajpur",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "JEO",
+        "name": "Jitoda",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JEP",
+        "name": "Jeonathpur",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "JER",
+        "name": "Jaleswar",
+        "district": "Balasore",
+        "state": "Odisha",
+        "trains_passing": 36
+    },
+    {
+        "code": "JERD",
+        "name": "Jenapur Ph",
+        "district": "Puri",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "JES",
+        "name": "Jaitsar",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 5
+    },
+    {
+        "code": "JESR",
+        "name": "Jessore",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JET",
+        "name": "James Street",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "JEUR",
+        "name": "Jeur",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 13
+    },
+    {
+        "code": "JEV",
+        "name": "Jeeva",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "JFD",
+        "name": "Jiadhal",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "JFG",
+        "name": "Jafarganj",
+        "district": "Ambedkar Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "JGA",
+        "name": "Jogiara",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "JGBR",
+        "name": "Jogeshwar Bihar",
+        "district": "Ramgarh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "JGD",
+        "name": "Jagadishpur",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "JGDL",
+        "name": "Jagadal",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "JGE",
+        "name": "Jagannath Temple Gate",
+        "district": "Kannur",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "JGF",
+        "name": "Jogidih",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JGG",
+        "name": "Jangiganj",
+        "district": "Bhadohi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "JGI",
+        "name": "Jhagadiya Jn",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JGJ",
+        "name": "Jagesharganj",
+        "district": "Pratapgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "JGJN",
+        "name": "Jugijan",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "JGKS",
+        "name": "Jigni Khas",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JGLP",
+        "name": "Jatinga Lumpur",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "JGM",
+        "name": "Jhargram",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 22
+    },
+    {
+        "code": "JGN",
+        "name": "Jagraon",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 8
+    },
+    {
+        "code": "JGNR",
+        "name": "Jogendranagar",
+        "district": "West Tripura",
+        "state": "Tripura",
+        "trains_passing": 2
+    },
+    {
+        "code": "JGP",
+        "name": "Jalalpur",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JGPM",
+        "name": "Jaggayapalem",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JGR",
+        "name": "Jaswantnagar",
+        "district": "Etawah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "JGT",
+        "name": "Jagaduri Town O",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JGW",
+        "name": "Jogiwala",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JGWL",
+        "name": "Jagjivan Halt",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JGX",
+        "name": "Jariagarh",
+        "district": "Khunti",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "JGZ",
+        "name": "Jamgoaon Halt",
+        "district": "Mandla",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JHA",
+        "name": "Jakhaura",
+        "district": "Lalitpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JHAR",
+        "name": "Jhar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JHBN",
+        "name": "Jhamatpur Baharan",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JHD",
+        "name": "Jehanabad",
+        "district": "Jehanabad",
+        "state": "Bihar",
+        "trains_passing": 18
+    },
+    {
+        "code": "JHDC",
+        "name": "Jehanabad Court",
+        "district": "Jehanabad",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JHG",
+        "name": "Jhingura",
+        "district": "Mirzapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "JHH",
+        "name": "Jhalra Halt",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JHIR",
+        "name": "Jhir",
+        "district": "Dausa",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JHJ",
+        "name": "Jhajjar",
+        "district": "Jhajjar",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "JHK",
+        "name": "Jethuke",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JHL",
+        "name": "Jakhal Jn",
+        "district": "Fatehabad",
+        "state": "Haryana",
+        "trains_passing": 39
+    },
+    {
+        "code": "JHMR",
+        "name": "Jhimri",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JHN",
+        "name": "Jakhim",
+        "district": "Aurangabad",
+        "state": "Bihar",
+        "trains_passing": 10
+    },
+    {
+        "code": "JHP",
+        "name": "Juhjarpur",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JHS",
+        "name": "Jhansi Jn",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 259
+    },
+    {
+        "code": "JHSA",
+        "name": "Jhansi A Cabin",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JHT",
+        "name": "Junehta",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "JHW",
+        "name": "Jhalawar Road",
+        "district": "Jhalawar",
+        "state": "Rajasthan",
+        "trains_passing": 8
+    },
+    {
+        "code": "JHWR",
+        "name": "Jhawar",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JI",
+        "name": "Jhusi",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "JIA",
+        "name": "Jigna",
+        "district": "Mirzapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "JIBI",
+        "name": "Jolaibari",
+        "district": "South Tripura",
+        "state": "Tripura",
+        "trains_passing": 0
+    },
+    {
+        "code": "JID",
+        "name": "Jagi Road",
+        "district": "Morigaon",
+        "state": "Assam",
+        "trains_passing": 37
+    },
+    {
+        "code": "JIGT",
+        "name": "Jirighat",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "JIL",
+        "name": "Jalila Road",
+        "district": "Botad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JIND",
+        "name": "Jind Jn",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 40
+    },
+    {
+        "code": "JIR",
+        "name": "Jira Road",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JIT",
+        "name": "Jirat",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "JITE",
+        "name": "Jite",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "JJ",
+        "name": "Jajau",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JJA",
+        "name": "Jajan Patti",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JJBR",
+        "name": "Jhanjharpur Bazar Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JJG",
+        "name": "Jiaganj",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "JJJ",
+        "name": "Jaijon Doaba",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JJK",
+        "name": "Jhinjhak",
+        "district": "Kanpur Dehat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 15
+    },
+    {
+        "code": "JJKR",
+        "name": "Jajpur Keonjhar Road",
+        "district": "Jajpur",
+        "state": "Odisha",
+        "trains_passing": 97
+    },
+    {
+        "code": "JJN",
+        "name": "Jhunjhunun",
+        "district": "Jhunjhunu",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "JJP",
+        "name": "Jhanjharpur",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JJPR",
+        "name": "Jhanjharpur Bazar Halt",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JJR",
+        "name": "Jejuri",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 6
+    },
+    {
+        "code": "JJT",
+        "name": "Jai Jai Wanti",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "JJTI",
+        "name": "Jhanjhitoli Halt",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "JJW",
+        "name": "Jojwa",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JK",
+        "name": "Jakolari",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JKA",
+        "name": "Jakhvada",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "JKAR",
+        "name": "Jaklair",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "JKB",
+        "name": "Jakhalabandha",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "JKDP",
+        "name": "Jankidaipur",
+        "district": "Puri",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "JKE",
+        "name": "Jukehi",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "JKH",
+        "name": "Jahanikhera",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JKHI",
+        "name": "Jakhod Khera",
+        "district": "Hisar",
+        "state": "Haryana",
+        "trains_passing": 1
+    },
+    {
+        "code": "JKI",
+        "name": "Kauriaa Jungle",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JKL",
+        "name": "Jalal Khali",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JKM",
+        "name": "Jankampet Jn",
+        "district": "Nizamabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "JKMH",
+        "name": "Jharjhand Mahadev Halt",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JKN",
+        "name": "Jakhanian",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "JKNI",
+        "name": "Jharkhandi",
+        "district": "Balrampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "JKO",
+        "name": "Jakkalacheruvu",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JKP",
+        "name": "Jharekapur",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JKPR",
+        "name": "Jakhapura",
+        "district": "Jajpur",
+        "state": "Odisha",
+        "trains_passing": 4
+    },
+    {
+        "code": "JKR",
+        "name": "Jaulkhera",
+        "district": "Betul",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JKS",
+        "name": "Jaksi",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JKT",
+        "name": "Jekot",
+        "district": "Dahod",
+        "state": "Gujarat",
+        "trains_passing": 1
+    },
+    {
+        "code": "JKZ",
+        "name": "Jitakheri",
+        "district": "Bhiwani",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "JL",
+        "name": "Jalgaon Jn",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 141
+    },
+    {
+        "code": "JLBR",
+        "name": "Jhaluarbar",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JLD",
+        "name": "Jarwal Road",
+        "district": "Bahraich",
+        "state": "Uttar Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "JLF",
+        "name": "Julmi",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "JLG",
+        "name": "Julgaon Deccan",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "JLHI",
+        "name": "Jhilahi",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "JLI",
+        "name": "Jalalsi Ph",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JLL",
+        "name": "Jalalganj",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 13
+    },
+    {
+        "code": "JLLO",
+        "name": "Jhilo",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JLM",
+        "name": "Jaliya Math",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JLN",
+        "name": "Jakhalaun",
+        "district": "Lalitpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "JLQ",
+        "name": "Jalpur",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JLR",
+        "name": "Jetalsar Jn",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 18
+    },
+    {
+        "code": "JLRF",
+        "name": "Jetalsar Jn",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JLS",
+        "name": "Jalesar Road",
+        "district": "Etah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "JLT",
+        "name": "Jhamat Halt",
+        "district": "Maharajganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JLW",
+        "name": "Jhalwara",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "JLWC",
+        "name": "Jhalawar City",
+        "district": "Jhalawar",
+        "state": "Rajasthan",
+        "trains_passing": 5
+    },
+    {
+        "code": "JLY",
+        "name": "Jhilmili",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JM",
+        "name": "Jalamb Jn",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "trains_passing": 13
+    },
+    {
+        "code": "JMA",
+        "name": "Jamuria",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMB",
+        "name": "Jambusar Jn",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMBC",
+        "name": "Jambusar City",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMBL",
+        "name": "Jambhali Halt",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMD",
+        "name": "Jamdha",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "JMDG",
+        "name": "Jammalamadugu",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "JME",
+        "name": "Jamsher Khas",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMG",
+        "name": "Jamgaon",
+        "district": "Raigarh",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMI",
+        "name": "Jamguri",
+        "district": "Golaghat",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMIR",
+        "name": "Jamira Halt",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMK",
+        "name": "Jamunamukh",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "JMKL",
+        "name": "Jamunia Kalan",
+        "district": "Neemuch",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMKR",
+        "name": "Jawlmukhi Road",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMKT",
+        "name": "Jamikunta",
+        "district": "Karimnagar",
+        "state": "Telangana",
+        "trains_passing": 23
+    },
+    {
+        "code": "JML",
+        "name": "Jumnal",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "JMM",
+        "name": "Jaimurtinagar F",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMN",
+        "name": "Jamuawan",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMNR",
+        "name": "Jamner",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMP",
+        "name": "Jamalpur Jn",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 56
+    },
+    {
+        "code": "JMPT",
+        "name": "Jimidipeta",
+        "district": "Rayagada",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "JMQ",
+        "name": "Jamirghata",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "JMRA",
+        "name": "Jamira",
+        "district": "Hailakandi",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMS",
+        "name": "Jamsar",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMSY",
+        "name": "Jamalpur Store Yard",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMT",
+        "name": "Jamtara",
+        "district": "Jamtara",
+        "state": "Jharkhand",
+        "trains_passing": 24
+    },
+    {
+        "code": "JMU",
+        "name": "Jamui",
+        "district": "Jamui",
+        "state": "Bihar",
+        "trains_passing": 40
+    },
+    {
+        "code": "JMV",
+        "name": "Jambara",
+        "district": "Betul",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JMX",
+        "name": "Jamuni",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "JN",
+        "name": "Jhund",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JNA",
+        "name": "Julana",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 9
+    },
+    {
+        "code": "JNCB",
+        "name": "Junction Cabin",
+        "district": "Rupnagar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JNCV",
+        "name": "Morinda Bypass Cabin",
+        "district": "Rupnagar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JND",
+        "name": "Junagadh Jn",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 20
+    },
+    {
+        "code": "JNDO",
+        "name": "Jehanabad Court",
+        "district": "Jehanabad",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JNE",
+        "name": "Janiyana",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JNH",
+        "name": "Janghai Jn",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 44
+    },
+    {
+        "code": "JNJ",
+        "name": "Juinagar",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "JNK",
+        "name": "Jhinkpani",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "JNKR",
+        "name": "Janakinagar",
+        "district": "Purnia",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "JNL",
+        "name": "Jandiala",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 9
+    },
+    {
+        "code": "JNM",
+        "name": "Jayanagar Majlipur Halt",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JNN",
+        "name": "Januniatna",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "JNNA",
+        "name": "Jamuniatanr Halt",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "JNO",
+        "name": "Junnor Deo",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "JNP",
+        "name": "Jagan Nathapur",
+        "district": "Ganjam",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "JNQS",
+        "name": "Jamalpur New Quarry Siding",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JNR",
+        "name": "Janakpur Road",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "trains_passing": 12
+    },
+    {
+        "code": "JNRD",
+        "name": "Junagarh Road",
+        "district": "Kalahandi",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "JNRI",
+        "name": "Jalandari",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JNT",
+        "name": "Jaintipura",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JNTR",
+        "name": "Jinti Road",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "JNU",
+        "name": "Jaunpur Jn",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 52
+    },
+    {
+        "code": "JNUK",
+        "name": "Jaunpur Kutcherry",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JNX",
+        "name": "Jagnathji Road",
+        "district": "Jalore",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JNZ",
+        "name": "Jenal",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JO",
+        "name": "Jo Jagabor",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JOA",
+        "name": "Janwal",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "JOB",
+        "name": "Asalpur Jobner",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 22
+    },
+    {
+        "code": "JOBA",
+        "name": "Joba",
+        "district": "Sidhi",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "JOC",
+        "name": "Joychandi Pahar",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 20
+    },
+    {
+        "code": "JOH",
+        "name": "Juharpura",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "JOI",
+        "name": "Jamtoil Jn",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JOK",
+        "name": "Jodhka",
+        "district": "Sirsa",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "JOKT",
+        "name": "Jokatte",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JOL",
+        "name": "Jogal",
+        "district": "Mayurbhanj",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "JOM",
+        "name": "Jogi Magra",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "JON",
+        "name": "Jonha",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "JONA",
+        "name": "Jonha",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "JONR",
+        "name": "Jeonara Ph",
+        "district": "Mandla",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "JOO",
+        "name": "Kacheguda Jamia Osmania",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "JOP",
+        "name": "Jaunpur City",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 32
+    },
+    {
+        "code": "JOQ",
+        "name": "Jorai",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "JOR",
+        "name": "Jalore",
+        "district": "Jalore",
+        "state": "Rajasthan",
+        "trains_passing": 10
+    },
+    {
+        "code": "JOS",
+        "name": "Jogeshwari",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "JOX",
+        "name": "Janai Road",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JP",
+        "name": "Jaipur",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 190
+    },
+    {
+        "code": "JPAH",
+        "name": "Jagdishpur Halt",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JPD",
+        "name": "Jalalpur Dhai",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "JPE",
+        "name": "Jalpaiguri Road",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 23
+    },
+    {
+        "code": "JPF",
+        "name": "Jaipur Jn Mg",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JPG",
+        "name": "Jalpaiguri",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 5
+    },
+    {
+        "code": "JPH",
+        "name": "Jhantipahari",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "JPI",
+        "name": "Jhadupudi",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JPL",
+        "name": "Japla",
+        "district": "Palamu",
+        "state": "Jharkhand",
+        "trains_passing": 12
+    },
+    {
+        "code": "JPM",
+        "name": "Jiyapuram",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "JPML",
+        "name": "Jai Prakash Mahuli",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JPO",
+        "name": "Jora Alapur",
+        "district": "Morena",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JPP",
+        "name": "Jalalpur Panwara",
+        "district": "Kannauj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JPQ",
+        "name": "Jhapandanga",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JPR",
+        "name": "Jakpur",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JPRD",
+        "name": "Jenapur Road",
+        "district": "Puri",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "JPS",
+        "name": "Jamalpur Shaikhan",
+        "district": "Fatehabad",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "JPV",
+        "name": "Jamtara Paraswara",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "JPZ",
+        "name": "Jogighopa",
+        "district": "Bongaigaon",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "JRA",
+        "name": "Jaraikela",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "JRAE",
+        "name": "Jaugram",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JRBM",
+        "name": "Jiribam",
+        "district": "Jiribam",
+        "state": "Manipur",
+        "trains_passing": 0
+    },
+    {
+        "code": "JRC",
+        "name": "Jalandhar Cant",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 113
+    },
+    {
+        "code": "JREA",
+        "name": "Jhareda",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "JRG",
+        "name": "Jugpura",
+        "district": "Mayurbhanj",
+        "state": "Odisha",
+        "trains_passing": 4
+    },
+    {
+        "code": "JRI",
+        "name": "Jharia",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "JRJ",
+        "name": "Jargaon",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JRJE",
+        "name": "Garjee",
+        "district": "South Tripura",
+        "state": "Tripura",
+        "trains_passing": 0
+    },
+    {
+        "code": "JRK",
+        "name": "Jeruwa Khera",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "JRKN",
+        "name": "Jorkian",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "JRKT",
+        "name": "Jadarama Kunte",
+        "district": "Bagalkot",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "JRL",
+        "name": "Jharili",
+        "district": "Jhajjar",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "JRLE",
+        "name": "Jangipur Road",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 17
+    },
+    {
+        "code": "JRLI",
+        "name": "Jaroli",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 4
+    },
+    {
+        "code": "JRMG",
+        "name": "Jairamnagar",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 4
+    },
+    {
+        "code": "JRNA",
+        "name": "Jirania",
+        "district": "West Tripura",
+        "state": "Tripura",
+        "trains_passing": 2
+    },
+    {
+        "code": "JRO",
+        "name": "Jiron",
+        "district": "Lalitpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JRP",
+        "name": "Joyrampur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JRPD",
+        "name": "Jarapada",
+        "district": "Angul",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "JRQ",
+        "name": "Jharokhas",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JRR",
+        "name": "Jugaur",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "JRRI",
+        "name": "Jrri",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JRS",
+        "name": "Joravasan",
+        "district": "Navsari",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "JRT",
+        "name": "Jarti",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "JRTR",
+        "name": "Jurtara",
+        "district": "Seoni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JRU",
+        "name": "Chikjajur Jn",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 12
+    },
+    {
+        "code": "JRV",
+        "name": "Juna Rajuvadiya",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JRW",
+        "name": "Joramow",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "JRWN",
+        "name": "Jirwan",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JRX",
+        "name": "Juriagaon",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "JRZ",
+        "name": "Joranda Road",
+        "district": "Dhenkanal",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "JS",
+        "name": "Jessore Jn",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 2
+    },
+    {
+        "code": "JSA",
+        "name": "Jasai",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JSB",
+        "name": "Yamuna South Bank",
+        "district": "Hamirpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "JSC",
+        "name": "Jalesar City",
+        "district": "Etah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "JSD",
+        "name": "Jaisingder",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JSE",
+        "name": "Jamsole",
+        "district": "Mayurbhanj",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "JSG",
+        "name": "Jharsuguda Jn",
+        "district": "Jharsuguda",
+        "state": "Odisha",
+        "trains_passing": 105
+    },
+    {
+        "code": "JSGR",
+        "name": "Jharsuguda Road",
+        "district": "Jharsuguda",
+        "state": "Odisha",
+        "trains_passing": 8
+    },
+    {
+        "code": "JSH",
+        "name": "Jaswantgarh",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "JSI",
+        "name": "Jasali",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JSKA",
+        "name": "Jataula Samphka",
+        "district": "Gurugram",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "JSL",
+        "name": "Jassowal Halt",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JSLE",
+        "name": "Jasai Shirle",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "JSM",
+        "name": "Jaisalmer",
+        "district": "Jaisalmer",
+        "state": "Rajasthan",
+        "trains_passing": 15
+    },
+    {
+        "code": "JSME",
+        "name": "Jasidih Jn",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 119
+    },
+    {
+        "code": "JSOR",
+        "name": "Jessore Road",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JSP",
+        "name": "Jayasingpur",
+        "district": "Kolhapur",
+        "state": "Maharashtra",
+        "trains_passing": 8
+    },
+    {
+        "code": "JSPN",
+        "name": "Jaspalon",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JSPR",
+        "name": "Jashapar",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JSR",
+        "name": "Jasra",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "JSRD",
+        "name": "Jhankad Sarala Road",
+        "district": "Jagatsinghapur",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "JSRY",
+        "name": "Jharsuguda R Yard",
+        "district": "Jharsuguda",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "JSS",
+        "name": "Jasia",
+        "district": "Rohtak",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "JSV",
+        "name": "Jarandeshwar",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "JT",
+        "name": "Jorhat",
+        "district": "Jorhat",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTB",
+        "name": "Jagatbela",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "JTDM",
+        "name": "Jatdumri Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTG",
+        "name": "Jatinga",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTH",
+        "name": "Jhoktahal Singh",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTHT",
+        "name": "Mughalsarai Jn Hut",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTI",
+        "name": "Jaithari",
+        "district": "Anuppur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 11
+    },
+    {
+        "code": "JTIN",
+        "name": "Jethian",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTJ",
+        "name": "Jolarpettai",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 174
+    },
+    {
+        "code": "JTJA",
+        "name": "Jolarpettai A",
+        "district": "Tirupattur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTJB",
+        "name": "Jolarpettai B Cabin",
+        "district": "Tirupattur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTK",
+        "name": "Jhitkia",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTKN",
+        "name": "Jaitpur Kalan Halt",
+        "district": "Etawah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTL",
+        "name": "Jhapater Dhal",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTN",
+        "name": "Jotana",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTO",
+        "name": "Jutogh",
+        "district": "Shimla",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTP",
+        "name": "Jetpur",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTR",
+        "name": "Jatkanhar",
+        "district": "Rajnandgaon",
+        "state": "Chhatisgarh",
+        "trains_passing": 3
+    },
+    {
+        "code": "JTRD",
+        "name": "Jath Road",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "JTS",
+        "name": "Jatusana",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTSR",
+        "name": "Jyotisar Halt",
+        "district": "Kurukshetra",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTT",
+        "name": "Jumapatti",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTTN",
+        "name": "Jorhat Town",
+        "district": "Jorhat",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "JTU",
+        "name": "Jaitipur",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTV",
+        "name": "Jetalvad",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTW",
+        "name": "Jaitwar",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "JTX",
+        "name": "Jatpipli",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JTY",
+        "name": "Jethi",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JU",
+        "name": "Jodhpur Jn",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 93
+    },
+    {
+        "code": "JUA",
+        "name": "Jarauna",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "JUBS",
+        "name": "Jubbasahani",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "JUC",
+        "name": "Jalandhar City",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 108
+    },
+    {
+        "code": "JUCT",
+        "name": "Jodhpur Cantt",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "JUD",
+        "name": "Yamunanagar Jagadhri",
+        "district": "Yamunanagar",
+        "state": "Haryana",
+        "trains_passing": 1
+    },
+    {
+        "code": "JUDW",
+        "name": "Jagadhri Workshop",
+        "district": "Yamunanagar",
+        "state": "Haryana",
+        "trains_passing": 20
+    },
+    {
+        "code": "JUH",
+        "name": "Jujharpur",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "JUJA",
+        "name": "Jujumura",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "JUK",
+        "name": "Jaulka",
+        "district": "Washim",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "JUL",
+        "name": "Jhulasan",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JULF",
+        "name": "Jhulasan",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JUNX",
+        "name": "Junona Halt",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "JUP",
+        "name": "Jhunpa",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "JUR",
+        "name": "Jutturu",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JUYA",
+        "name": "Jodhpuriya",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JVA",
+        "name": "Javale",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "JVL",
+        "name": "Jamwala",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "JVN",
+        "name": "Jorawarnagar Jn",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 12
+    },
+    {
+        "code": "JVT",
+        "name": "Jivanti Halt",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "JW",
+        "name": "Jatwara",
+        "district": "Dausa",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JWB",
+        "name": "Jawai Bandh",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 20
+    },
+    {
+        "code": "JWK",
+        "name": "Jawaharpur Kamsan",
+        "district": "Etah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JWKA",
+        "name": "Jandwala Kharta",
+        "district": "Fazilka",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JWL",
+        "name": "Jajiwal",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "JWLS",
+        "name": "Jawan Wala Shehar",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "JWN",
+        "name": "Jiwa Arain",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "JWNR",
+        "name": "Jawaharnagar",
+        "district": "Dhalai",
+        "state": "Tripura",
+        "trains_passing": 2
+    },
+    {
+        "code": "JWO",
+        "name": "Jawad Road",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "JWP",
+        "name": "Jwalapur",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 12
+    },
+    {
+        "code": "JWS",
+        "name": "Jharwasaa",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "JXN",
+        "name": "Jirona",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "JYG",
+        "name": "Jaynagar",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 26
+    },
+    {
+        "code": "JYK",
+        "name": "Jone Karrang",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "JYM",
+        "name": "Jai Samand Road",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "JYP",
+        "name": "Jeypore",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 10
+    },
+    {
+        "code": "JYR",
+        "name": "Joydebpur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    }
+]

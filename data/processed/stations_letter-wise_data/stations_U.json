@@ -1,0 +1,1045 @@
+[
+    {
+        "code": "UA",
+        "name": "Upleta",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 4
+    },
+    {
+        "code": "UAA",
+        "name": "Uppala",
+        "district": "Kasaragod",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "UAL",
+        "name": "Upariyala",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "UAM",
+        "name": "Udagamandalam",
+        "district": "Nilgiris",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "UAR",
+        "name": "Unawa Aithor",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "UB",
+        "name": "Uska Bazar",
+        "district": "Siddharthnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "UBC",
+        "name": "Ambala City",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 42
+    },
+    {
+        "code": "UBCN",
+        "name": "Ulhas Bridge Cabin",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "UBL",
+        "name": "Hubli Jn",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 91
+    },
+    {
+        "code": "UBN",
+        "name": "Ubarni",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UBR",
+        "name": "Umbargam Road",
+        "district": "Valsad",
+        "state": "Gujarat",
+        "trains_passing": 8
+    },
+    {
+        "code": "UCA",
+        "name": "Uchana",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 7
+    },
+    {
+        "code": "UCB",
+        "name": "Unchi Bassi",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "UCH",
+        "name": "Unchaulia",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UCP",
+        "name": "Uchippuli",
+        "district": "Ramanathapuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "UCR",
+        "name": "Unchahar Jn",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "UD",
+        "name": "Udupi",
+        "district": "Udupi",
+        "state": "Karnataka",
+        "trains_passing": 75
+    },
+    {
+        "code": "UDA",
+        "name": "Ultadanga Jn",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "UDGR",
+        "name": "Udgir",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 22
+    },
+    {
+        "code": "UDK",
+        "name": "Udyan Kheri",
+        "district": "Rajgarh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UDKN",
+        "name": "Udaypur Khurd",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UDL",
+        "name": "Andal Jn",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 35
+    },
+    {
+        "code": "UDLE",
+        "name": "Andal East Cabin",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "UDLW",
+        "name": "Andal West Cabin",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "UDM",
+        "name": "Undasa Madhawpu",
+        "district": "Dewas",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "UDMR",
+        "name": "Udi Morh",
+        "district": "Etawah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UDN",
+        "name": "Udhna Jn",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 34
+    },
+    {
+        "code": "UDP",
+        "name": "Uadiyanpatti",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "UDPR",
+        "name": "Udaipura",
+        "district": "Raisen",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "UDPU",
+        "name": "Udaipur Tripura",
+        "district": "Gomati",
+        "state": "Tripura",
+        "trains_passing": 2
+    },
+    {
+        "code": "UDR",
+        "name": "Amdara Road",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "UDS",
+        "name": "Udasar",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "UDT",
+        "name": "Udumalaippettai",
+        "district": "Tiruppur",
+        "state": "Tamil Nadu",
+        "trains_passing": 8
+    },
+    {
+        "code": "UDV",
+        "name": "Undavalli Halt",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UDX",
+        "name": "Urdauli",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UDZ",
+        "name": "Udaipur City",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 34
+    },
+    {
+        "code": "UGD",
+        "name": "Uppugunduru",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UGN",
+        "name": "Ugaon",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "UGNA",
+        "name": "Ugna Halt",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "UGNC",
+        "name": "Ujjain C Cabin",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UGP",
+        "name": "Ugarpur",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UGR",
+        "name": "Ugar Khurd",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 4
+    },
+    {
+        "code": "UGU",
+        "name": "Ugu",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UGWE",
+        "name": "Ugwe",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "UHL",
+        "name": "Una Himachal",
+        "district": "Una",
+        "state": "Himachal Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "UHM",
+        "name": "Udhampur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "UHP",
+        "name": "Udhampur",
+        "district": "Udhampur",
+        "state": "Jammu And Kashmir",
+        "trains_passing": 43
+    },
+    {
+        "code": "UHR",
+        "name": "Unchhera",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "UIH",
+        "name": "Umaria Ispa Halt",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UJ",
+        "name": "Ujalvav",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "UJA",
+        "name": "Unjha",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 24
+    },
+    {
+        "code": "UJH",
+        "name": "Ujhani",
+        "district": "Budaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "UJJN",
+        "name": "Ujjain Jn",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "UJN",
+        "name": "Ujjain Jn",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 122
+    },
+    {
+        "code": "UJNC",
+        "name": "Ujn C Cabin",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UJP",
+        "name": "Ujiarpur",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 7
+    },
+    {
+        "code": "UKA",
+        "name": "Ukhra",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "UKC",
+        "name": "Ukshi",
+        "district": "Ratnagiri",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "UKD",
+        "name": "Ulindakonda",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UKE",
+        "name": "Uttarkathani",
+        "district": "Lakhimpur",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "UKEC",
+        "name": "Urkura East Cabin",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UKH",
+        "name": "Ukhali",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "UKL",
+        "name": "Uttukuli",
+        "district": "Tiruppur",
+        "state": "Tamil Nadu",
+        "trains_passing": 3
+    },
+    {
+        "code": "UKLR",
+        "name": "Ukilerhat Halt",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "UKN",
+        "name": "Uklana",
+        "district": "Hisar",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "UKR",
+        "name": "Udalkachar",
+        "district": "Koriya",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "UKV",
+        "name": "Uttamarkovil",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "UKWC",
+        "name": "Urkura West Cabin",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ULA",
+        "name": "Umra Nala",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ULB",
+        "name": "Ulubaria",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 10
+    },
+    {
+        "code": "ULD",
+        "name": "Achalda",
+        "district": "Auraiya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "ULG",
+        "name": "Udalguri",
+        "district": "Udalguri",
+        "state": "Assam",
+        "trains_passing": 10
+    },
+    {
+        "code": "ULL",
+        "name": "Ullal",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "ULM",
+        "name": "Urlam",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ULN",
+        "name": "Ulna Bhari",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "ULNR",
+        "name": "Ulhasnagar",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ULP",
+        "name": "Ullapara",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ULR",
+        "name": "Ultadanga Road",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ULT",
+        "name": "Kulti",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 14
+    },
+    {
+        "code": "ULTL",
+        "name": "Kulti Link Cabin",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ULU",
+        "name": "Ulundurpet",
+        "district": "Kallakurichi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "UM",
+        "name": "Umardashi",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "UMB",
+        "name": "Ambala Cant Jn",
+        "district": "Ambala",
+        "state": "Haryana",
+        "trains_passing": 230
+    },
+    {
+        "code": "UMD",
+        "name": "Usmanabad",
+        "district": "Osmanabad",
+        "state": "Maharashtra",
+        "trains_passing": 22
+    },
+    {
+        "code": "UMED",
+        "name": "Umed",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "UMG",
+        "name": "Uttangal Mangalam",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "UMH",
+        "name": "Umreth",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "UML",
+        "name": "Umalla",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "UMM",
+        "name": "Umram",
+        "district": "Adilabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "UMN",
+        "name": "Ambliyasan",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "UMNF",
+        "name": "Ambliyasan Jn",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "UMNR",
+        "name": "Umeshnagar",
+        "district": "Khagaria",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "UMPD",
+        "name": "Umarpada",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "UMR",
+        "name": "Umaria",
+        "district": "Umaria",
+        "state": "Madhya Pradesh",
+        "trains_passing": 36
+    },
+    {
+        "code": "UMRA",
+        "name": "Umra",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "UMRI",
+        "name": "Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 14
+    },
+    {
+        "code": "UMS",
+        "name": "Udramsar",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "UNA",
+        "name": "Una",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "UNCT",
+        "name": "Uran City",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "UND",
+        "name": "Unchdih",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "UNDI",
+        "name": "Undi",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "UNI",
+        "name": "Unai Vansada Rd",
+        "district": "Navsari",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "UNIC",
+        "name": "Vijayawada North",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "UNK",
+        "name": "Unkal",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "UNL",
+        "name": "Unhel",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UNLA",
+        "name": "Unaula",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UNWC",
+        "name": "Vijayawada New",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "UOI",
+        "name": "Umroli",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "UPA",
+        "name": "Uttarpara",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "UPD",
+        "name": "Ulavapadu",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UPI",
+        "name": "Uplai",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "UPL",
+        "name": "Uppalur",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UPM",
+        "name": "Urappakkam",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "UPR",
+        "name": "Usmanpur",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "UPW",
+        "name": "Uppalavai",
+        "district": "Kamareddy",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "UQTS",
+        "name": "Unnao Quick Transit Service",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "UR",
+        "name": "Umdanagar",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 6
+    },
+    {
+        "code": "URD",
+        "name": "Untare Road",
+        "district": "Palamu",
+        "state": "Jharkhand",
+        "trains_passing": 10
+    },
+    {
+        "code": "UREN",
+        "name": "Uren",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "URG",
+        "name": "Usargaon",
+        "district": "Jalaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "URGA",
+        "name": "Urga",
+        "district": "Korba",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "URH",
+        "name": "Umarha",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "URI",
+        "name": "Uruli",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 12
+    },
+    {
+        "code": "URK",
+        "name": "Urkura",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "URKC",
+        "name": "Urkura Chord Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "URKM",
+        "name": "Urkura Main Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "URL",
+        "name": "Unjalur",
+        "district": "Erode",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "URMA",
+        "name": "Urma",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "URML",
+        "name": "Upramal",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "URN",
+        "name": "Utran",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "URP",
+        "name": "Udairampur",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "URPR",
+        "name": "Ugrasenpur",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "URR",
+        "name": "Umred",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "URT",
+        "name": "Umrala",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "USD",
+        "name": "Ukai Songadh",
+        "district": "Tapi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "USK",
+        "name": "Usia Khas",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "USL",
+        "name": "Usalapur",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 33
+    },
+    {
+        "code": "USLP",
+        "name": "Usilampatti",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "USRA",
+        "name": "Usra",
+        "district": "Dahod",
+        "state": "Gujarat",
+        "trains_passing": 1
+    },
+    {
+        "code": "UTA",
+        "name": "Umar Tali",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "UTD",
+        "name": "Utarsanda",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "UTL",
+        "name": "Utarlai",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "UTN",
+        "name": "Uttar Radhanagar Halt",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "UTP",
+        "name": "Utripura",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "UTR",
+        "name": "Utrahtia",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "UVD",
+        "name": "Udvada",
+        "district": "Valsad",
+        "state": "Gujarat",
+        "trains_passing": 8
+    },
+    {
+        "code": "UVSN",
+        "name": "Unawa Vasan",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "UWAN",
+        "name": "Urwan",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "UWNR",
+        "name": "Udwant Nagar Halt",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    }
+]

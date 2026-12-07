@@ -1,0 +1,2060 @@
+[
+    {
+        "code": "VAA",
+        "name": "Bhaga Jn",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "VAD",
+        "name": "Velavadar",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VADR",
+        "name": "Warud",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VAE",
+        "name": "Vadali",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VAH",
+        "name": "Valluru Halt",
+        "district": "Jogulamba Gadwal",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "VAI",
+        "name": "Bani",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VAJ",
+        "name": "Vadapalanji Halt",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VAK",
+        "name": "Varkala",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 44
+    },
+    {
+        "code": "VAL",
+        "name": "Vadal",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "VAN",
+        "name": "Vadhvana",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VAPI",
+        "name": "Vapi",
+        "district": "Valsad",
+        "state": "Gujarat",
+        "trains_passing": 171
+    },
+    {
+        "code": "VAPM",
+        "name": "Valapattanam",
+        "district": "Kannur",
+        "state": "Kerala",
+        "trains_passing": 4
+    },
+    {
+        "code": "VAR",
+        "name": "Vidyanagar",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "VARD",
+        "name": "Vaikam Road",
+        "district": "Kottayam",
+        "state": "Kerala",
+        "trains_passing": 4
+    },
+    {
+        "code": "VAS",
+        "name": "Vasai Dabhla",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VASO",
+        "name": "Vaso",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VAT",
+        "name": "Vatlur",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "VAU",
+        "name": "Vadarilapadu",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VAY",
+        "name": "Vayalar",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "VB",
+        "name": "Villiyambakkam",
+        "district": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VBC",
+        "name": "Vijayawada Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "VBH",
+        "name": "Vishnupur Bathua Halt",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "VBL",
+        "name": "Bobbili",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 34
+    },
+    {
+        "code": "VBM",
+        "name": "Vemvaditalam",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VBN",
+        "name": "Vallabhnagar",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "VBR",
+        "name": "Vambori",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VBU",
+        "name": "Vembur",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VBW",
+        "name": "Vaibhavwadi Rd",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "trains_passing": 40
+    },
+    {
+        "code": "VC",
+        "name": "Vyasa Colony",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "VCA",
+        "name": "Vinchiya",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VCH",
+        "name": "Vachhnad",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VCN",
+        "name": "Virochannagar",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VCSV",
+        "name": "Virar Carshed",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VCT",
+        "name": "Victor",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VD",
+        "name": "Vagdiya",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDA",
+        "name": "Vasad Jn",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "VDD",
+        "name": "Vendodu",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 11
+    },
+    {
+        "code": "VDE",
+        "name": "Vedayapalem",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "VDG",
+        "name": "Vadnagar",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDGN",
+        "name": "Vadgaon Nila",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDGT",
+        "name": "Vadala Granthin",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDH",
+        "name": "Vedchha",
+        "district": "Navsari",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "VDI",
+        "name": "Veldurti",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDK",
+        "name": "Vadakannikapurm",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDKS",
+        "name": "Vadanam Kurussi Halt",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDL",
+        "name": "Vithisvarankol",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "VDLR",
+        "name": "Mumbai Vadala Road",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDM",
+        "name": "Vadamadura",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDN",
+        "name": "Vadgaon",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDNP",
+        "name": "Baijnath Andoli",
+        "district": "Supaul",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDP",
+        "name": "Vadippatti",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDPD",
+        "name": "Vadla Pudi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDR",
+        "name": "Vandalur",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDS",
+        "name": "Vidyasagar",
+        "district": "Jamtara",
+        "state": "Jharkhand",
+        "trains_passing": 24
+    },
+    {
+        "code": "VDU",
+        "name": "Vadavaru",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDV",
+        "name": "Vadiya Devli",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VDY",
+        "name": "Vedaranniyam",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VED",
+        "name": "Verad",
+        "district": "Devbhoomi Dwarka",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VEER",
+        "name": "Veer",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 32
+    },
+    {
+        "code": "VEI",
+        "name": "Velliyani",
+        "district": "Karur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VEK",
+        "name": "Vellarakkad",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "VEL",
+        "name": "Vellanur",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VELI",
+        "name": "Veli",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "VEM",
+        "name": "Vempalli",
+        "district": "Komaram Bheem",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "VEN",
+        "name": "Verna",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 0
+    },
+    {
+        "code": "VEP",
+        "name": "Velpuru Road",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VER",
+        "name": "Vellur Halt",
+        "district": "Ariyalur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VEU",
+        "name": "Veppampattu",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VG",
+        "name": "Viramgam Jn",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 114
+    },
+    {
+        "code": "VGA",
+        "name": "Vepagunta",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VGDC",
+        "name": "Viramgam D Cabin",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VGE",
+        "name": "Valappadi G Hlt",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "VGH",
+        "name": "Velangi",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VGI",
+        "name": "Vangani",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VGL",
+        "name": "Vaghli",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VGM",
+        "name": "Vinnamangalam",
+        "district": "Tirupattur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VGN",
+        "name": "Vangaon",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "VGP",
+        "name": "Veganpur",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VGR",
+        "name": "Vagra",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VGT",
+        "name": "Unguturu",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "VH",
+        "name": "Vakada",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VHCH",
+        "name": "Block Cabin Chakki",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "VHGN",
+        "name": "Wihirgaon",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "VHK",
+        "name": "Vhk",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "VHL",
+        "name": "Vahlyal",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VHU",
+        "name": "Vhu",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "VI",
+        "name": "Villianur",
+        "district": "Puducherry",
+        "state": "Puduchery",
+        "trains_passing": 2
+    },
+    {
+        "code": "VID",
+        "name": "Vilavade",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "trains_passing": 16
+    },
+    {
+        "code": "VINA",
+        "name": "Vina",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VINH",
+        "name": "Vinhere",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "VJ",
+        "name": "Virinchipuram",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VJA",
+        "name": "Vejandla",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "VJBA",
+        "name": "Brijbehra",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "VJC",
+        "name": "Vijayanagara Co",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "VJD",
+        "name": "Vijpadi Road",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VJF",
+        "name": "Vijapur",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VJK",
+        "name": "Vejalka",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VJM",
+        "name": "Vyasarpadi Jeeva",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VJP",
+        "name": "Vijay Pur",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "VJPJ",
+        "name": "Vijaypur Jammu",
+        "district": "Samba",
+        "state": "Jammu And Kashmir",
+        "trains_passing": 12
+    },
+    {
+        "code": "VJR",
+        "name": "Vijayanagar",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "VJRD",
+        "name": "Vajirabad",
+        "district": "Nalgonda",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "VK",
+        "name": "Vikhroli",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VKA",
+        "name": "Verka Jn",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 4
+    },
+    {
+        "code": "VKB",
+        "name": "Vikarabad Jn",
+        "district": "Vikarabad",
+        "state": "Telangana",
+        "trains_passing": 50
+    },
+    {
+        "code": "VKBH",
+        "name": "Ibh Between Vm",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "VKD",
+        "name": "Bakhrabad",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "VKDH",
+        "name": "Veer Kunwar Halt",
+        "district": "Buxar",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "VKG",
+        "name": "Vavadi Khurd",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VKH",
+        "name": "Vikhran Road",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VKI",
+        "name": "Venkatagiri",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 15
+    },
+    {
+        "code": "VKL",
+        "name": "Vankal",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VKM",
+        "name": "Venkatesapuram",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VKN",
+        "name": "Vinukonda",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "VKNR",
+        "name": "Valmikinagar Rd",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "VKP",
+        "name": "Varakalpattu",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VKR",
+        "name": "Venkatnagra",
+        "district": "Anuppur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "VKT",
+        "name": "Venkatachalam",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "VKZ",
+        "name": "Venkata Narasimha Raju Vari Peta",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VL",
+        "name": "Vilad",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLA",
+        "name": "Bavla",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLC",
+        "name": "Velachha",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLCA",
+        "name": "Vellalcheruvu H",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLCY",
+        "name": "Velachery",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLD",
+        "name": "Vayalpad",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "VLDE",
+        "name": "Valadi",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLDI",
+        "name": "Vithalwadi",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLDR",
+        "name": "Valadar",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLE",
+        "name": "Vellalcheruvu H",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLG",
+        "name": "Vanigonda",
+        "district": "Yadadri Bhuvanagiri",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLI",
+        "name": "Vallikunnu",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "trains_passing": 6
+    },
+    {
+        "code": "VLK",
+        "name": "Villivakkam",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLKN",
+        "name": "Velankanni",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLL",
+        "name": "Vellayil",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLN",
+        "name": "Vilegaon",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLNK",
+        "name": "Velankanni",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 22
+    },
+    {
+        "code": "VLP",
+        "name": "Vile Parle",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLR",
+        "name": "Vellore Cant",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 25
+    },
+    {
+        "code": "VLT",
+        "name": "Valathoor",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "VLTR",
+        "name": "Vadali Luter Road",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLU",
+        "name": "Vadalur",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLV",
+        "name": "Vallivedu",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VLY",
+        "name": "Valliyur",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 32
+    },
+    {
+        "code": "VLYN",
+        "name": "Vallabh Vdyangr",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VM",
+        "name": "Villupuram Jn",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 131
+    },
+    {
+        "code": "VMA",
+        "name": "Vikramgarh Alot",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 34
+    },
+    {
+        "code": "VMC",
+        "name": "Villupuram Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "VMD",
+        "name": "Vadlamannadu",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "VML",
+        "name": "Vemulapadu",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VMLD",
+        "name": "Vemuluripadu",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VMM",
+        "name": "Valaramanikkam",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "VMN",
+        "name": "Vimana Pura",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "VMP",
+        "name": "Vallampadugai",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VMR",
+        "name": "Vemar",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VMU",
+        "name": "Vemuru",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "VN",
+        "name": "Vaniyambadi",
+        "district": "Tirupattur",
+        "state": "Tamil Nadu",
+        "trains_passing": 31
+    },
+    {
+        "code": "VNA",
+        "name": "Varangaon",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 6
+    },
+    {
+        "code": "VNB",
+        "name": "Vaniyambalam",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "VNC",
+        "name": "Vijayawada North",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 1
+    },
+    {
+        "code": "VNCW",
+        "name": "Vishakhapatnam",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VND",
+        "name": "Vendra",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VNE",
+        "name": "Viswanath Charali",
+        "district": "Biswanath",
+        "state": "Assam",
+        "trains_passing": 8
+    },
+    {
+        "code": "VNEC",
+        "name": "Vijayawada North East",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VNG",
+        "name": "Visnagar",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VNGL",
+        "name": "Vangal",
+        "district": "Karur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "VNGP",
+        "name": "Vangaichungpao",
+        "district": "Imphal East",
+        "state": "Manipur",
+        "trains_passing": 0
+    },
+    {
+        "code": "VNGR",
+        "name": "Vanchanagiri",
+        "district": "Warangal Rural",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "VNJ",
+        "name": "Tiruppur Vanjipalayam",
+        "district": "Tiruppur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VNK",
+        "name": "Binaiki",
+        "district": "Seoni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "VNKA",
+        "name": "Vankiya",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VNL",
+        "name": "Velanandal",
+        "district": "Tiruvannamalai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VNM",
+        "name": "Ontimitta",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VNN",
+        "name": "Bhanaur",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "VNP",
+        "name": "Venpura",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VNR",
+        "name": "Devanur",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "VNRD",
+        "name": "Vani Road",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VNT",
+        "name": "Vyankatpura",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VNUP",
+        "name": "Vishnupuram",
+        "district": "Nalgonda",
+        "state": "Telangana",
+        "trains_passing": 10
+    },
+    {
+        "code": "VO",
+        "name": "Vellodu",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VOC",
+        "name": "Voc Nagar",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VOL",
+        "name": "Virol",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VON",
+        "name": "Vondh",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VONB",
+        "name": "Vondh",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VP",
+        "name": "Virapur",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "VPC",
+        "name": "Veppilaipatti C",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VPD",
+        "name": "Valappadi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "VPDA",
+        "name": "Vidyapatidham",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "VPG",
+        "name": "Ventrapragada",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VPH",
+        "name": "Vachaspati Nagar",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "VPJ",
+        "name": "Valyampatti",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VPL",
+        "name": "Venkatampalle",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VPM",
+        "name": "Vaithillngapuram",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "VPN",
+        "name": "Vidyapatinagar",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 1
+    },
+    {
+        "code": "VPO",
+        "name": "Bhupia Mau",
+        "district": "Pratapgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "VPP",
+        "name": "Vadamalapuram",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VPR",
+        "name": "Visapur",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VPT",
+        "name": "Virudunagar Jn",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 72
+    },
+    {
+        "code": "VPTB",
+        "name": "Virdhunagar Jn",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VPTN",
+        "name": "Virdhunagar Jn",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VPTS",
+        "name": "Virdhunagar Jn",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VPU",
+        "name": "Velpuru",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VPY",
+        "name": "Vyasarpadi",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VPZ",
+        "name": "Vailapuzha",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "VQD",
+        "name": "Viramdad",
+        "district": "Devbhoomi Dwarka",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VQTS",
+        "name": "Varanasi Quick",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "VR",
+        "name": "Virar",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "trains_passing": 10
+    },
+    {
+        "code": "VRA",
+        "name": "Valavanur",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRB",
+        "name": "Vishrambag",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "VRBD",
+        "name": "Vrindaban Road",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRD",
+        "name": "Virdel Road",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRDP",
+        "name": "Varadapur",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRE",
+        "name": "Varediya",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRG",
+        "name": "Vikramnagar",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "VRH",
+        "name": "Virbhadra",
+        "district": "Dehradun",
+        "state": "Uttarakhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "VRI",
+        "name": "Vridhachalam Jn",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 63
+    },
+    {
+        "code": "VRJ",
+        "name": "Vadaj",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRK",
+        "name": "Virkudi",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRKD",
+        "name": "Varkhedi",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRL",
+        "name": "Veraval",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 20
+    },
+    {
+        "code": "VRLB",
+        "name": "Veraval Docks",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRLF",
+        "name": "Veraval Mg",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRLI",
+        "name": "Veravali",
+        "district": "Ratnagiri",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRLR",
+        "name": "Virani Alur",
+        "district": "Kanyakumari",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRM",
+        "name": "Varnama",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRN",
+        "name": "Vanganur",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRO",
+        "name": "Vajdi Road",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRPD",
+        "name": "Virapandy Road",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRQ",
+        "name": "Virarakkiyam",
+        "district": "Karur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRR",
+        "name": "Virpur",
+        "district": "Mahisagar",
+        "state": "Gujarat",
+        "trains_passing": 14
+    },
+    {
+        "code": "VRS",
+        "name": "Virsad",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRT",
+        "name": "Vriddhachalm Tn",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRU",
+        "name": "Valiveru",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRV",
+        "name": "Viravada",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VRVL",
+        "name": "Viravalli",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "VRX",
+        "name": "Varahi",
+        "district": "Patan",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "VS",
+        "name": "Vishvamitri",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 7
+    },
+    {
+        "code": "VSD",
+        "name": "Vasind",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VSG",
+        "name": "Vasco Da Gama",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 20
+    },
+    {
+        "code": "VSH",
+        "name": "Vashi",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VSI",
+        "name": "Vishvamitri",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VSKP",
+        "name": "Visakhapatnam",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 201
+    },
+    {
+        "code": "VSP",
+        "name": "Wasanapura",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VSPR",
+        "name": "Bishnupriya",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "VSR",
+        "name": "Vasundhara",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "VST",
+        "name": "Bijaysota",
+        "district": "Shahdol",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "VSU",
+        "name": "Bishnupur",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 35
+    },
+    {
+        "code": "VSV",
+        "name": "Vasadva",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VSW",
+        "name": "Visavadar",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VT",
+        "name": "Vellore Town",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VTA",
+        "name": "Vatva",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 1
+    },
+    {
+        "code": "VTDI",
+        "name": "Varetha",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VTE",
+        "name": "Venkatagiri Kote Halt",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "VTG",
+        "name": "Bhetaguri",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "VTJ",
+        "name": "Vartej",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VTK",
+        "name": "Vallathol Nagar",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "VTL",
+        "name": "Vadtal Swaminarayan",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VTM",
+        "name": "Vetapalemu",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "VTN",
+        "name": "Vaitarna",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VTP",
+        "name": "Vastrapur",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VTV",
+        "name": "Valantaraval",
+        "district": "Ramanathapuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VU",
+        "name": "Vaghpura",
+        "district": "Patan",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VUL",
+        "name": "Virul",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VV",
+        "name": "Valivade",
+        "district": "Kolhapur",
+        "state": "Maharashtra",
+        "trains_passing": 8
+    },
+    {
+        "code": "VVA",
+        "name": "Varvala",
+        "district": "Devbhoomi Dwarka",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VVB",
+        "name": "Viveka Vihar",
+        "district": "Shahadra",
+        "state": "Delhi",
+        "trains_passing": 1
+    },
+    {
+        "code": "VVBH",
+        "name": "Ibh Between Vgm",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "VVD",
+        "name": "Vavdi",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VVE",
+        "name": "Valivade",
+        "district": "Kolhapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VVG",
+        "name": "Vv Giri Halt",
+        "district": "Buxar",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "VVH",
+        "name": "Vidyavihar",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VVKN",
+        "name": "Vivekananda Nagar",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "VVKP",
+        "name": "Vivekanand Puri Halt",
+        "district": "North East",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "VVL",
+        "name": "Vadviyala",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VVM",
+        "name": "Viravasaram",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 9
+    },
+    {
+        "code": "VVN",
+        "name": "Vikravandi",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VVR",
+        "name": "Viravanallur",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VVV",
+        "name": "Vavera",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VWA",
+        "name": "Viduraswattha",
+        "district": "Chikkaballapura",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "VWG",
+        "name": "Viswanathganj",
+        "district": "Pratapgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VWP",
+        "name": "Vishwanath Puri",
+        "district": "Mirzapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VXD",
+        "name": "Vadod",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VXM",
+        "name": "Vellipalayam",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VY",
+        "name": "Vatva Yard",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "VYA",
+        "name": "Vyara",
+        "district": "Tapi",
+        "state": "Gujarat",
+        "trains_passing": 12
+    },
+    {
+        "code": "VYK",
+        "name": "Vilayatkalan Rd",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "VYN",
+        "name": "Vyasnagar",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "VYP",
+        "name": "Virapandiynpatnam",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VYS",
+        "name": "Vyasanakeri",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "VZ",
+        "name": "Vijayamangalam",
+        "district": "Erode",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "VZM",
+        "name": "Vizianagram Jn",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 179
+    },
+    {
+        "code": "VZP",
+        "name": "Vishakhapatnam Port",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VZPH",
+        "name": "Vazeerpur Halt",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "VZR",
+        "name": "Bhanjpur",
+        "district": "Mayurbhanj",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "VZT",
+        "name": "Vishakhapatinam",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    }
+]

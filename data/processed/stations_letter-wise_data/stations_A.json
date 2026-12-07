@@ -1,0 +1,3488 @@
+[
+    {
+        "code": "AA",
+        "name": "Ataria",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "AABH",
+        "name": "Ambika Bhawani Halt",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "AADR",
+        "name": "Amb Andaura",
+        "district": "Una",
+        "state": "Himachal Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "AAG",
+        "name": "Angar",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AAH",
+        "name": "Itehar",
+        "district": "Bhind",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AAK",
+        "name": "Ankai Kila",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AAL",
+        "name": "Amlai",
+        "district": "Shahdol",
+        "state": "Madhya Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "AAM",
+        "name": "Angadippuram",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "AAP",
+        "name": "Ambiapur",
+        "district": "Kanpur Dehat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AAR",
+        "name": "Adesar",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 4
+    },
+    {
+        "code": "AAS",
+        "name": "Asranada",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "AAU",
+        "name": "Alapadu",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AAV",
+        "name": "Ambav",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "AAY",
+        "name": "Aralvaymozhi",
+        "district": "Kanyakumari",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "AB",
+        "name": "Ambur",
+        "district": "Tirupattur",
+        "state": "Tamil Nadu",
+        "trains_passing": 31
+    },
+    {
+        "code": "ABB",
+        "name": "Abada",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ABD",
+        "name": "Ambli Road",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "ABE",
+        "name": "Ambikeshwar",
+        "district": "Morena",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ABEO",
+        "name": "Pattaravakkam",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ABFC",
+        "name": "Ambari Falakata",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "ABGM",
+        "name": "Ambalgram",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ABGT",
+        "name": "Arbagatta Halt",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "ABH",
+        "name": "Ambarnath",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ABI",
+        "name": "Ambaturai",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "ABKA",
+        "name": "Ambika Kalna",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 17
+    },
+    {
+        "code": "ABKP",
+        "name": "Ambikapur",
+        "district": "Surguja",
+        "state": "Chhatisgarh",
+        "trains_passing": 4
+    },
+    {
+        "code": "ABLE",
+        "name": "Ambale",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "ABM",
+        "name": "Ambapuram",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ABO",
+        "name": "Asthal Bohar",
+        "district": "Rohtak",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "ABP",
+        "name": "Akbarpur",
+        "district": "Kanpur Dehat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 42
+    },
+    {
+        "code": "ABR",
+        "name": "Abu Road",
+        "district": "Sirohi",
+        "state": "Rajasthan",
+        "trains_passing": 98
+    },
+    {
+        "code": "ABS",
+        "name": "Abohar",
+        "district": "Fazilka",
+        "state": "Punjab",
+        "trains_passing": 16
+    },
+    {
+        "code": "ABSA",
+        "name": "Ambasa",
+        "district": "Dhalai",
+        "state": "Tripura",
+        "trains_passing": 11
+    },
+    {
+        "code": "ABU",
+        "name": "Ambattur",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "ABV",
+        "name": "Ambuga",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ABW",
+        "name": "Abutara Halt",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ABX",
+        "name": "Ambari",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ABY",
+        "name": "Ambivli",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ABZ",
+        "name": "Adgaon Buzurg",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AC",
+        "name": "Armemian Ghat C",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ACAB",
+        "name": "A Cabin Bondamunda",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "ACCI",
+        "name": "Adichunchanagiri Halt",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "ACDA",
+        "name": "Ajni Container Depot",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ACG",
+        "name": "Achegaon",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ACH",
+        "name": "Achalganj",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ACK",
+        "name": "Acharapakkam",
+        "district": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ACL",
+        "name": "Ancheli",
+        "district": "Navsari",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "ACLE",
+        "name": "Azimganj City",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "ACN",
+        "name": "Adhichchanur",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ACND",
+        "name": "Acharya Narendra Dev Nagar",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "ACOI",
+        "name": "Alahabad Chheoki Jn",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 65
+    },
+    {
+        "code": "ACPR",
+        "name": "Archipathar Halt",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "ACT",
+        "name": "Asakalattur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ACU",
+        "name": "Achuara Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "ACV",
+        "name": "Achchuntanvayal",
+        "district": "Ramanathapuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AD",
+        "name": "Adoni",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 67
+    },
+    {
+        "code": "ADB",
+        "name": "Adilabad",
+        "district": "Adilabad",
+        "state": "Telangana",
+        "trains_passing": 14
+    },
+    {
+        "code": "ADD",
+        "name": "Adas Road",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "ADE",
+        "name": "Adari Road",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 1
+    },
+    {
+        "code": "ADF",
+        "name": "Adina",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "ADG",
+        "name": "Alamdanga",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ADH",
+        "name": "Andheri",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 22
+    },
+    {
+        "code": "ADHL",
+        "name": "Adihalli",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "ADI",
+        "name": "Ahmedabad Jn",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 281
+    },
+    {
+        "code": "ADL",
+        "name": "Andul",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "ADLP",
+        "name": "Adalpur Halt",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "ADP",
+        "name": "Ahmadpur Jn",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ADPT",
+        "name": "Andipatti",
+        "district": "Theni",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ADQ",
+        "name": "Adhikari",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "ADR",
+        "name": "Mandi Adampur",
+        "district": "Hisar",
+        "state": "Haryana",
+        "trains_passing": 4
+    },
+    {
+        "code": "ADRA",
+        "name": "Adra Jn",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 48
+    },
+    {
+        "code": "ADRE",
+        "name": "Adra East Cabin",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ADRL",
+        "name": "Adderley",
+        "district": "Nilgiris",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ADSR",
+        "name": "Adsr",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "ADST",
+        "name": "Adi Saptagram",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ADT",
+        "name": "Aduturai",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 10
+    },
+    {
+        "code": "ADTL",
+        "name": "Adhartal",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "ADTP",
+        "name": "Adityapur",
+        "district": "Saraikela Kharsawan",
+        "state": "Jharkhand",
+        "trains_passing": 6
+    },
+    {
+        "code": "ADVI",
+        "name": "Adavali",
+        "district": "Ratnagiri",
+        "state": "Maharashtra",
+        "trains_passing": 14
+    },
+    {
+        "code": "ADX",
+        "name": "Adapur",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "AE",
+        "name": "Amreli",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "AED",
+        "name": "Aulenda",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "AEE",
+        "name": "Allachour",
+        "district": "Shahid Bhagat Singh Nagar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "AEH",
+        "name": "Anant Paith",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AEJ",
+        "name": "Arnej",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "AEK",
+        "name": "Anekal Road",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 6
+    },
+    {
+        "code": "AEL",
+        "name": "Ateli",
+        "district": "Mahendragarh",
+        "state": "Haryana",
+        "trains_passing": 1
+    },
+    {
+        "code": "AEP",
+        "name": "Amreli Para",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "AERH",
+        "name": "Agrer Halt",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "AEX",
+        "name": "Adderi",
+        "district": "Shivamogga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "AF",
+        "name": "Agra Fort",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 54
+    },
+    {
+        "code": "AFK",
+        "name": "Angamali",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 34
+    },
+    {
+        "code": "AFR",
+        "name": "Asafpur",
+        "district": "Budaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "AG",
+        "name": "Aranghata",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "AGA",
+        "name": "Agra City",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "AGAE",
+        "name": "Agradwip",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "AGAS",
+        "name": "Agas",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "AGB",
+        "name": "Ambagaon",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "AGC",
+        "name": "Agra Cantt",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 177
+    },
+    {
+        "code": "AGCI",
+        "name": "Angadi",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "AGD",
+        "name": "Agasod",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AGDL",
+        "name": "Agran Dhulgaon",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AGE",
+        "name": "Angai",
+        "district": "Dholpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "AGI",
+        "name": "Amguri",
+        "district": "Sivasagar",
+        "state": "Assam",
+        "trains_passing": 10
+    },
+    {
+        "code": "AGL",
+        "name": "Amargol",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "AGM",
+        "name": "Agaram Sibbandi",
+        "district": "Tiruvannamalai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AGMN",
+        "name": "Agomoni",
+        "district": "Dhubri",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "AGN",
+        "name": "Amgaon",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 15
+    },
+    {
+        "code": "AGP",
+        "name": "Agarpara",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "AGQ",
+        "name": "Asirgarh Road",
+        "district": "Burhanpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AGR",
+        "name": "Amargarh",
+        "district": "Jhabua",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "AGT",
+        "name": "Agthori",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "AGTL",
+        "name": "Agartala",
+        "district": "West Tripura",
+        "state": "Tripura",
+        "trains_passing": 12
+    },
+    {
+        "code": "AGTR",
+        "name": "Agauthar Halt",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "AGV",
+        "name": "Angua",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "AGX",
+        "name": "Agastiyampalli",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AGY",
+        "name": "Agori Khas",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 5
+    },
+    {
+        "code": "AGZ",
+        "name": "Amagura",
+        "district": "Bastar",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AH",
+        "name": "Achhnera Jn",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 47
+    },
+    {
+        "code": "AHA",
+        "name": "Abhaipur",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 47
+    },
+    {
+        "code": "AHD",
+        "name": "Aherwadi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AHH",
+        "name": "Ahmadgarh",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 7
+    },
+    {
+        "code": "AHI",
+        "name": "Ashti",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AHJU",
+        "name": "Ahju",
+        "district": "Mandi",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AHL",
+        "name": "Ajharail",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "AHLR",
+        "name": "Ahalyapur",
+        "district": "Deoria",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "AHM",
+        "name": "Ahimanpur",
+        "district": "Bhadohi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "AHMP",
+        "name": "Adarsh Manpur",
+        "district": "Sheikhpura",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "AHN",
+        "name": "Ahiran",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "AHO",
+        "name": "Adarshnagar",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "AHQ",
+        "name": "Ahera Halt",
+        "district": "Baghpat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "AHT",
+        "name": "Amghata",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "AHU",
+        "name": "Ahirauli",
+        "district": "Siddharthnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AHZ",
+        "name": "Adhinpur",
+        "district": "Amethi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AI",
+        "name": "Adipur",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 14
+    },
+    {
+        "code": "AIA",
+        "name": "Ajaraka",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "AIG",
+        "name": "Algawan",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "AIH",
+        "name": "Alawalpur I Pur",
+        "district": "Baghpat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AII",
+        "name": "Ajmer Jn",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 139
+    },
+    {
+        "code": "AILM",
+        "name": "Ailam",
+        "district": "Shamli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AIP",
+        "name": "Attippattu",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AIPP",
+        "name": "Attippattu Pudu Nagar",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AIR",
+        "name": "Alindra Road",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "AIRL",
+        "name": "Airoli",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AIT",
+        "name": "Ait",
+        "district": "Jalaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "AJ",
+        "name": "Ajgain",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AJE",
+        "name": "Anjar",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 12
+    },
+    {
+        "code": "AJH",
+        "name": "Ajhai",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AJI",
+        "name": "Anjhi Shahabad",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "AJIT",
+        "name": "Ajit",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "AJJ",
+        "name": "Arakkonam",
+        "district": "Ranipet",
+        "state": "Tamil Nadu",
+        "trains_passing": 105
+    },
+    {
+        "code": "AJJN",
+        "name": "Arakkonam Jn North",
+        "district": "Ranipet",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AJK",
+        "name": "Ajakollu",
+        "district": "Wanaparthy",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "AJKI",
+        "name": "Ajitkheri",
+        "district": "Dewas",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AJL",
+        "name": "Ajitwal",
+        "district": "Moga",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "AJLE",
+        "name": "Azimganj Jn Cabin",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "AJLS",
+        "name": "Arakkonam Loco Shed",
+        "district": "Ranipet",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AJM",
+        "name": "Adraj Moti",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "AJN",
+        "name": "Ajnod",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AJNI",
+        "name": "Ajni",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 29
+    },
+    {
+        "code": "AJP",
+        "name": "Ajjampur",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "trains_passing": 6
+    },
+    {
+        "code": "AJR",
+        "name": "Ajaibpur",
+        "district": "Gautam Buddha Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "AJRE",
+        "name": "Aujari",
+        "district": "Morigaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "AJT",
+        "name": "Anji Shahabad",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "AJTM",
+        "name": "Ajitgill Matta",
+        "district": "Faridkot",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "AJU",
+        "name": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "AJUG",
+        "name": "Abjuganj",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "AJWA",
+        "name": "Ajwa",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "AK",
+        "name": "Akola Jn",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 126
+    },
+    {
+        "code": "AKAH",
+        "name": "Artalakatta",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKAT",
+        "name": "Akkampet",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKB",
+        "name": "Akola B Cabin",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKD",
+        "name": "Akodia",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "AKE",
+        "name": "Akanapet",
+        "district": "Medak",
+        "state": "Telangana",
+        "trains_passing": 8
+    },
+    {
+        "code": "AKI",
+        "name": "Adarki",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKIP",
+        "name": "Akaipur Halt",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKJ",
+        "name": "Akbarganj",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "AKK",
+        "name": "Akkihebbalu",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKL",
+        "name": "Anakhol",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKM",
+        "name": "Arambakkam",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKN",
+        "name": "Akbarnagar",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 16
+    },
+    {
+        "code": "AKNR",
+        "name": "Adhyatmik Nagar",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKOR",
+        "name": "Akalkot Road",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "AKOT",
+        "name": "Akot",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKP",
+        "name": "Anakapalle",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 72
+    },
+    {
+        "code": "AKR",
+        "name": "Akolner",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKRA",
+        "name": "Akra",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKRD",
+        "name": "Akurdi",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKS",
+        "name": "Ankuspur",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKSP",
+        "name": "Anksapur",
+        "district": "Nizamabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKT",
+        "name": "Akaltara",
+        "district": "Janjgir Champa",
+        "state": "Chhatisgarh",
+        "trains_passing": 28
+    },
+    {
+        "code": "AKU",
+        "name": "Angalakuduru",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKV",
+        "name": "Ankleshwar Jn",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 73
+    },
+    {
+        "code": "AKVD",
+        "name": "Akividu",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 25
+    },
+    {
+        "code": "AKVU",
+        "name": "Ankleshwar Udhy",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKW",
+        "name": "Akora",
+        "district": "Hamirpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKY",
+        "name": "Akkurti",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AKZ",
+        "name": "Akashi",
+        "district": "Lohardaga",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "AL",
+        "name": "Attili",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "ALAI",
+        "name": "Alai",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALAL",
+        "name": "Alal",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALAT",
+        "name": "Avuladatla",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALAU",
+        "name": "Alau",
+        "district": "Botad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALB",
+        "name": "Alia Bada",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "ALD",
+        "name": "Allahabad Jn",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 206
+    },
+    {
+        "code": "ALE",
+        "name": "Amletha",
+        "district": "Narmada",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALER",
+        "name": "Aler",
+        "district": "Yadadri Bhuvanagiri",
+        "state": "Telangana",
+        "trains_passing": 16
+    },
+    {
+        "code": "ALGP",
+        "name": "Algapur",
+        "district": "Hailakandi",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALH",
+        "name": "Lucknow Wesh",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALI",
+        "name": "Alai",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALJ",
+        "name": "Alai",
+        "district": "Rampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALJN",
+        "name": "Aligarh Jn",
+        "district": "Aligarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 77
+    },
+    {
+        "code": "ALK",
+        "name": "Alakkudi",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALL",
+        "name": "Alal",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALLP",
+        "name": "Alleppey",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 55
+    },
+    {
+        "code": "ALM",
+        "name": "Alamanda",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "ALMR",
+        "name": "Alampur",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALMW",
+        "name": "Almaw",
+        "district": "Bhadohi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "ALN",
+        "name": "Alandi",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALNI",
+        "name": "Alniya",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "ALNP",
+        "name": "Akelahanspur Halt",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALP",
+        "name": "Alapakam",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALPD",
+        "name": "Adalpahari",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALPR",
+        "name": "Alampur Road",
+        "district": "Jogulamba Gadwal",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALQ",
+        "name": "Aulant",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALS",
+        "name": "Amlori Sarsar",
+        "district": "Siwan",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALSR",
+        "name": "Alisagar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALU",
+        "name": "Ariyalur",
+        "district": "Ariyalur",
+        "state": "Tamil Nadu",
+        "trains_passing": 33
+    },
+    {
+        "code": "ALUR",
+        "name": "Alur Halt",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALV",
+        "name": "Anklav",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALW",
+        "name": "Alwal",
+        "district": "Medchal Malkajgiri",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "ALY",
+        "name": "Allahabad City",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 24
+    },
+    {
+        "code": "AMA",
+        "name": "Atamanda",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMAN",
+        "name": "Aman Lodge",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMB",
+        "name": "Ambodala",
+        "district": "Rayagada",
+        "state": "Odisha",
+        "trains_passing": 18
+    },
+    {
+        "code": "AMBG",
+        "name": "Arambagh P C Sen",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMBR",
+        "name": "Ambika Rohina",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMBT",
+        "name": "Ambaltek",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMC",
+        "name": "Amritapura",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMD",
+        "name": "Amila",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMDI",
+        "name": "Amdi Halt",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AME",
+        "name": "Amethi",
+        "district": "Amethi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 49
+    },
+    {
+        "code": "AMG",
+        "name": "Alamnagar",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "AMGA",
+        "name": "Amjonga",
+        "district": "Goalpara",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "AMH",
+        "name": "Azamgarh",
+        "district": "Azamgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 26
+    },
+    {
+        "code": "AMI",
+        "name": "Amravati",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 14
+    },
+    {
+        "code": "AMIC",
+        "name": "Amravati Coach Yard",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMIN",
+        "name": "Amin",
+        "district": "Kurukshetra",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMJ",
+        "name": "Amin Gaon",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "AML",
+        "name": "Amalsad",
+        "district": "Navsari",
+        "state": "Gujarat",
+        "trains_passing": 12
+    },
+    {
+        "code": "AMLA",
+        "name": "Amla Jn",
+        "district": "Betul",
+        "state": "Madhya Pradesh",
+        "trains_passing": 45
+    },
+    {
+        "code": "AMLI",
+        "name": "Amli",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "AMLO",
+        "name": "Amlo",
+        "district": "Bokaro",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMLP",
+        "name": "Amalpur",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMLR",
+        "name": "Amala Nagar",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMLX",
+        "name": "Amla Yard",
+        "district": "Betul",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMM",
+        "name": "Atirampattinam",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "AMN",
+        "name": "Amin",
+        "district": "Kurukshetra",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMNA",
+        "name": "Aman Lodge",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMNR",
+        "name": "Ammanur",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "AMO",
+        "name": "Amolwa",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMOD",
+        "name": "Amod",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMP",
+        "name": "Ahmadpur Jn",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 25
+    },
+    {
+        "code": "AMPA",
+        "name": "Ambalapuzha",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 20
+    },
+    {
+        "code": "AMPL",
+        "name": "Ammapalli Halt",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMPR",
+        "name": "Amarpura Rathan",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMQ",
+        "name": "Ammuguda",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMRI",
+        "name": "Anaj Mandi",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMRO",
+        "name": "Amroha",
+        "district": "Amroha",
+        "state": "Uttar Pradesh",
+        "trains_passing": 42
+    },
+    {
+        "code": "AMS",
+        "name": "Amausi",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMSA",
+        "name": "Ammasandra",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 3
+    },
+    {
+        "code": "AMT",
+        "name": "Ammapet",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMV",
+        "name": "Lucknow Alambagh",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMVA",
+        "name": "Amaravila Halt",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMW",
+        "name": "Aman Vadi",
+        "district": "Washim",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMX",
+        "name": "Amlakhurd",
+        "district": "Burhanpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMY",
+        "name": "Akathumuri",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "AMZ",
+        "name": "Amta",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "AN",
+        "name": "Amalner",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 44
+    },
+    {
+        "code": "ANA",
+        "name": "Aslana",
+        "district": "Damoh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "ANAH",
+        "name": "Aunta Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 1
+    },
+    {
+        "code": "ANAS",
+        "name": "Anas",
+        "district": "Dahod",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "ANB",
+        "name": "Ammanabrolu",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "ANC",
+        "name": "Annechakanahali",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANCR",
+        "name": "Anchuri",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "AND",
+        "name": "Andampaliam",
+        "district": "Tiruvannamalai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANDI",
+        "name": "Adarsh Nagar Delhi",
+        "district": "North West",
+        "state": "Delhi",
+        "trains_passing": 3
+    },
+    {
+        "code": "ANDN",
+        "name": "Anand Nagar",
+        "district": "Maharajganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 22
+    },
+    {
+        "code": "ANE",
+        "name": "Anantarajupet",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANF",
+        "name": "Anandapuram",
+        "district": "Shivamogga",
+        "state": "Karnataka",
+        "trains_passing": 8
+    },
+    {
+        "code": "ANG",
+        "name": "Ahmednagar",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 60
+    },
+    {
+        "code": "ANGL",
+        "name": "Angul",
+        "district": "Angul",
+        "state": "Odisha",
+        "trains_passing": 48
+    },
+    {
+        "code": "ANGM",
+        "name": "Aungari Dham",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANGR",
+        "name": "Angadgeri Halt",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "ANH",
+        "name": "Ankorah Akorha",
+        "district": "Aurangabad",
+        "state": "Bihar",
+        "trains_passing": 10
+    },
+    {
+        "code": "ANI",
+        "name": "Ajanti",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANJ",
+        "name": "Anjangaon",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANJE",
+        "name": "Angarpathra Halt",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANK",
+        "name": "Ankai",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "ANKI",
+        "name": "Anakhi",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANKL",
+        "name": "Ankola",
+        "district": "Uttara Kannada",
+        "state": "Karnataka",
+        "trains_passing": 10
+    },
+    {
+        "code": "ANKX",
+        "name": "Ank Mmr Direct",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANKY",
+        "name": "Ankai",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANL",
+        "name": "Antroli",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANM",
+        "name": "Anaimalai Road",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANMD",
+        "name": "Arang Mahanadi",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANND",
+        "name": "Anand Jn",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 183
+    },
+    {
+        "code": "ANNR",
+        "name": "Annanur",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANO",
+        "name": "Anjani",
+        "district": "Ratnagiri",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "ANP",
+        "name": "Anandtandavpur",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANPM",
+        "name": "Anupalem",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANPR",
+        "name": "Anpara",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "ANQ",
+        "name": "Amnapur",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANR",
+        "name": "Anara",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 17
+    },
+    {
+        "code": "ANSB",
+        "name": "Anandpur Sahib",
+        "district": "Rupnagar",
+        "state": "Punjab",
+        "trains_passing": 12
+    },
+    {
+        "code": "ANT",
+        "name": "Anantnag",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANTU",
+        "name": "Antu",
+        "district": "Pratapgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "ANU",
+        "name": "Anangur",
+        "district": "Namakkal",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANV",
+        "name": "Annavaram",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 36
+    },
+    {
+        "code": "ANVR",
+        "name": "Anand Vihar",
+        "district": "East",
+        "state": "Delhi",
+        "trains_passing": 2
+    },
+    {
+        "code": "ANVT",
+        "name": "Anand Vihar Trm",
+        "district": "East",
+        "state": "Delhi",
+        "trains_passing": 102
+    },
+    {
+        "code": "ANW",
+        "name": "Anawal",
+        "district": "Navsari",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "ANY",
+        "name": "Arumuganeri",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "ANZ",
+        "name": "Anattidal",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "AO",
+        "name": "Aonla",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "AON",
+        "name": "Araon",
+        "district": "Firozabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AONI",
+        "name": "Amoni",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "AOR",
+        "name": "Argora",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "AP",
+        "name": "Ashokapuram",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 4
+    },
+    {
+        "code": "APA",
+        "name": "Amarpura",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "APB",
+        "name": "Anuppambattu",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "APCH",
+        "name": "Alipurduar College",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "APD",
+        "name": "Alipur Duar",
+        "district": "Alipurduar",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "APDC",
+        "name": "Alipur Duar Court",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "APDJ",
+        "name": "Alipur Duar Jn",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 34
+    },
+    {
+        "code": "APE",
+        "name": "Andanappettai",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "APG",
+        "name": "Anupganj",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "APH",
+        "name": "Anupgarh",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "API",
+        "name": "Akkaraippatti",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "APJ",
+        "name": "Amarpur Jorasi",
+        "district": "Mahendragarh",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "APK",
+        "name": "Aruppukkottai",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 10
+    },
+    {
+        "code": "APL",
+        "name": "Appikatla",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "APN",
+        "name": "Ayodhyapattanam",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "APP",
+        "name": "Ambapendarpur Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "APQ",
+        "name": "Aditpara",
+        "district": "Porbandar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "APR",
+        "name": "Anuppur Jn",
+        "district": "Anuppur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 59
+    },
+    {
+        "code": "APRD",
+        "name": "Ashapurna Devi",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "APRH",
+        "name": "Alehpur Halt",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "APT",
+        "name": "Anaparti",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 22
+    },
+    {
+        "code": "APTA",
+        "name": "Apta",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "APU",
+        "name": "Anipur",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "AQ",
+        "name": "Ajni Electric Loco Shed",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AQG",
+        "name": "Ashapura Gomat",
+        "district": "Jaisalmer",
+        "state": "Rajasthan",
+        "trains_passing": 11
+    },
+    {
+        "code": "AQM",
+        "name": "Adaikalapuram",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AQX",
+        "name": "Ajni Yard",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARA",
+        "name": "Ara",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 105
+    },
+    {
+        "code": "ARAG",
+        "name": "Arag",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "ARCL",
+        "name": "Arunachal",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "ARD",
+        "name": "Amarda Road",
+        "district": "Mayurbhanj",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "ARE",
+        "name": "Arnetha",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARG",
+        "name": "Angar Ghat",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "ARGD",
+        "name": "Arigada",
+        "district": "Ramgarh",
+        "state": "Jharkhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "ARGI",
+        "name": "Arangi",
+        "district": "Gumla",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARGL",
+        "name": "Argul",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "ARGP",
+        "name": "Aralaguppe",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARH",
+        "name": "Amhera",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARI",
+        "name": "Antri",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARJ",
+        "name": "Aunrihar Jn",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 48
+    },
+    {
+        "code": "ARK",
+        "name": "Arakku",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "ARKA",
+        "name": "Arkha",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "ARL",
+        "name": "Aroul",
+        "district": "Kanpur Dehat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "ARMU",
+        "name": "Armur",
+        "district": "Nizamabad",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "ARN",
+        "name": "Arand",
+        "district": "Mahasamund",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARNA",
+        "name": "Arnia",
+        "district": "Dausa",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARNB",
+        "name": "Amarun",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARNG",
+        "name": "Arunnagar",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARNH",
+        "name": "Arjunahalli",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "AROR",
+        "name": "Aroor Halt",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARP",
+        "name": "Atrampur",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "ARPL",
+        "name": "Arepalli Halt",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARQ",
+        "name": "Arariya Court",
+        "district": "Araria",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "ARR",
+        "name": "Arariya",
+        "district": "Araria",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARS",
+        "name": "Arasur",
+        "district": "Mayiladuthurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARU",
+        "name": "Arasalu",
+        "district": "Shivamogga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARV",
+        "name": "Arni Road",
+        "district": "Tiruvannamalai",
+        "state": "Tamil Nadu",
+        "trains_passing": 10
+    },
+    {
+        "code": "ARVI",
+        "name": "Arvi",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ARW",
+        "name": "Ahraura Road",
+        "district": "Mirzapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "ARX",
+        "name": "Areli",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AS",
+        "name": "Arjansar",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASAF",
+        "name": "Asifabad Road",
+        "district": "Komaram Bheem",
+        "state": "Telangana",
+        "trains_passing": 4
+    },
+    {
+        "code": "ASAN",
+        "name": "Asan",
+        "district": "Panipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASAR",
+        "name": "Asra Halt",
+        "district": "Baghpat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASB",
+        "name": "Asanboni",
+        "district": "Purbi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASCE",
+        "name": "Athsarai",
+        "district": "Kaushambi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASD",
+        "name": "Ambasamudram",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "ASE",
+        "name": "Asaudah",
+        "district": "Jhajjar",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASH",
+        "name": "Aishbagh",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 38
+    },
+    {
+        "code": "ASI",
+        "name": "Arseni",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASJP",
+        "name": "Amar Saheed Jagdev P Halt",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASK",
+        "name": "Arsikere Jn",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 71
+    },
+    {
+        "code": "ASKN",
+        "name": "Ashok Nagar",
+        "district": "Ashoknagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 34
+    },
+    {
+        "code": "ASKR",
+        "name": "Ashok Nagar Road",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASL",
+        "name": "Aslaoda",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASLU",
+        "name": "Aslu",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASM",
+        "name": "Asarma",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASN",
+        "name": "Asansol Jn",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 200
+    },
+    {
+        "code": "ASNE",
+        "name": "Asansol East",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASO",
+        "name": "Asangaon",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASP",
+        "name": "Aspari",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASR",
+        "name": "Amritsar Jn",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 100
+    },
+    {
+        "code": "ASSH",
+        "name": "Aishbagh",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "AST",
+        "name": "Asaoti",
+        "district": "Palwal",
+        "state": "Haryana",
+        "trains_passing": 5
+    },
+    {
+        "code": "ASTG",
+        "name": "Astegaon",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "ASV",
+        "name": "Asarva Jn",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "ASVL",
+        "name": "Aranmansi Srvyl",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ASW",
+        "name": "Harsawa",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "AT",
+        "name": "Asnoti",
+        "district": "Uttara Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "ATA",
+        "name": "Ata",
+        "district": "Jalaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ATB",
+        "name": "Alattambadi",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "ATC",
+        "name": "Arts College",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "ATDA",
+        "name": "Atladara",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "ATE",
+        "name": "Atarra",
+        "district": "Banda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 20
+    },
+    {
+        "code": "ATG",
+        "name": "Atgaon",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ATH",
+        "name": "Antah",
+        "district": "Baran",
+        "state": "Rajasthan",
+        "trains_passing": 10
+    },
+    {
+        "code": "ATKS",
+        "name": "Atwa Kursath",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ATL",
+        "name": "Athmal Gola",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 16
+    },
+    {
+        "code": "ATM",
+        "name": "Altagram",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ATMO",
+        "name": "Aithal",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 4
+    },
+    {
+        "code": "ATNR",
+        "name": "Awatar Nagar",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "ATP",
+        "name": "Anantapur",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 73
+    },
+    {
+        "code": "ATPA",
+        "name": "Awantipura",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ATQ",
+        "name": "Arantangi",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "ATR",
+        "name": "Attar",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ATRR",
+        "name": "Atraura",
+        "district": "Bhadohi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "ATRU",
+        "name": "Atru",
+        "district": "Baran",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "ATS",
+        "name": "Attabira",
+        "district": "Bargarh",
+        "state": "Odisha",
+        "trains_passing": 6
+    },
+    {
+        "code": "ATT",
+        "name": "Atari",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 6
+    },
+    {
+        "code": "ATU",
+        "name": "Attur",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "ATUL",
+        "name": "Atul",
+        "district": "Valsad",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "ATW",
+        "name": "Atwa Muthia Halt",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ATX",
+        "name": "Alinagar Tola",
+        "district": "Purnia",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "AUB",
+        "name": "Aluabari Road",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 26
+    },
+    {
+        "code": "AUBR",
+        "name": "Anugraha Narayan Road",
+        "district": "Aurangabad",
+        "state": "Bihar",
+        "trains_passing": 43
+    },
+    {
+        "code": "AUI",
+        "name": "Aurahi",
+        "district": "Purnia",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "AUL",
+        "name": "Agsauli",
+        "district": "Hathras",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "AUN",
+        "name": "Aurang Nagar",
+        "district": "Bhiwani",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "AUNG",
+        "name": "Aung",
+        "district": "Fatehpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "AUR",
+        "name": "Atrauli Road",
+        "district": "Aligarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AUS",
+        "name": "Anupshahr",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "AUWA",
+        "name": "Auwa",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "AV",
+        "name": "Asvali",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AVA",
+        "name": "Ambewadi",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "AVBH",
+        "name": "Ibh Between Ab",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "AVC",
+        "name": "Amravathi Colony",
+        "district": "Davanagere",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "AVCD",
+        "name": "Avcd",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "AVD",
+        "name": "Avadi",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 3
+    },
+    {
+        "code": "AVH",
+        "name": "Avidha",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "AVK",
+        "name": "Aravankadu",
+        "district": "Nilgiris",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "AVL",
+        "name": "Amritvel",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "AVLI",
+        "name": "Aravalli",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AVN",
+        "name": "Anavardikhanpet",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "AVP",
+        "name": "Abhanpur Junction",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AVRD",
+        "name": "Aravali Road",
+        "district": "Ratnagiri",
+        "state": "Maharashtra",
+        "trains_passing": 16
+    },
+    {
+        "code": "AVS",
+        "name": "Auvaneswsarem",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 4
+    },
+    {
+        "code": "AVT",
+        "name": "Avati",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "AWB",
+        "name": "Aurangabad",
+        "district": "Aurangabad",
+        "state": "Maharashtra",
+        "trains_passing": 52
+    },
+    {
+        "code": "AWG",
+        "name": "Awa Garh",
+        "district": "Etah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AWH",
+        "name": "Alewahi",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "AWL",
+        "name": "Alawalpur",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "AWM",
+        "name": "Aswapuram",
+        "district": "Bhadradri Kothagudem",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "AWP",
+        "name": "Aghwanpur",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AWPR",
+        "name": "Awapur",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "AWR",
+        "name": "Alwar",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 68
+    },
+    {
+        "code": "AWS",
+        "name": "Aswani Halt",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "AWT",
+        "name": "Alwar Tirunagri",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AWY",
+        "name": "Aluva",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 124
+    },
+    {
+        "code": "AWZ",
+        "name": "Ahiwara",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AXA",
+        "name": "Amarsar",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "AXK",
+        "name": "Asokhar",
+        "district": "Bhind",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AXM",
+        "name": "Xxx",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "AXR",
+        "name": "Alluru Road",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "AY",
+        "name": "Ayodhya",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 46
+    },
+    {
+        "code": "AYB",
+        "name": "Aliyabad",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "AYD",
+        "name": "Ayandur",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AYI",
+        "name": "Ayingudi",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "AYM",
+        "name": "Adiyakkamangalam",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AYN",
+        "name": "Aiyanapuram",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AYR",
+        "name": "Ayyalur",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AYRN",
+        "name": "Akshaywat Rai Nagar",
+        "district": "Vaishali",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "AYS",
+        "name": "Adharsatra",
+        "district": "Golaghat",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "AYU",
+        "name": "Abhayapuri Assam",
+        "district": "Bongaigaon",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "AYV",
+        "name": "Aryankavu",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "AYVN",
+        "name": "New Aryankavu",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "AZ",
+        "name": "Azimganj Jn",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 35
+    },
+    {
+        "code": "AZA",
+        "name": "Azara",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "AZK",
+        "name": "Azhwarkurichi",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AZP",
+        "name": "Ayyampet",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "AZR",
+        "name": "Azamnagar Road",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 16
+    }
+]

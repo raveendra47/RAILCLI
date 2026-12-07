@@ -1,0 +1,401 @@
+[
+    {
+        "code": "OBAC",
+        "name": "Obra A Cabin",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "OBM",
+        "name": "Obalapuram",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "OBR",
+        "name": "Obra Dam",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "OBVP",
+        "name": "Obulavaripalli",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "OCH",
+        "name": "Odhaniya Chacha",
+        "district": "Jaisalmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "OCR",
+        "name": "Ochira",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "OD",
+        "name": "Od",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "ODB",
+        "name": "Oodlabari",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "ODC",
+        "name": "Oddam Hatram",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "ODG",
+        "name": "Obaidulla Ganj",
+        "district": "Raisen",
+        "state": "Madhya Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "ODHA",
+        "name": "Odha",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ODM",
+        "name": "Ondagram",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 11
+    },
+    {
+        "code": "ODUR",
+        "name": "Odur",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "OEA",
+        "name": "Odela",
+        "district": "Karimnagar",
+        "state": "Telangana",
+        "trains_passing": 6
+    },
+    {
+        "code": "OEL",
+        "name": "Oel",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "OGL",
+        "name": "Ongole",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 188
+    },
+    {
+        "code": "OGM",
+        "name": "Oorgaum",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "OHAN",
+        "name": "Ohancabin",
+        "district": "Chitrakoot",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "OKA",
+        "name": "Okhla",
+        "district": "East",
+        "state": "Delhi",
+        "trains_passing": 8
+    },
+    {
+        "code": "OKAC",
+        "name": "Okhla Cabin",
+        "district": "East",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "OKD",
+        "name": "Okha Madhi",
+        "district": "Devbhoomi Dwarka",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "OKHA",
+        "name": "Okha",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 26
+    },
+    {
+        "code": "OKL",
+        "name": "Ottakkal",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "OLA",
+        "name": "Olakur",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "OLP",
+        "name": "Olapur",
+        "district": "Khagaria",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "OLR",
+        "name": "Thrissur Ollur Halt",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "OM",
+        "name": "Omkareshwar Rd",
+        "district": "Khargone",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "OMB",
+        "name": "Oombermali",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "OML",
+        "name": "Omalur",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "OMLF",
+        "name": "Old Malda",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "ON",
+        "name": "Unnao Jn",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 71
+    },
+    {
+        "code": "OND",
+        "name": "Aunlajori Jn",
+        "district": "Mayurbhanj",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "ONR",
+        "name": "Coonoor",
+        "district": "Nilgiris",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "OPL",
+        "name": "Uppal",
+        "district": "Karimnagar",
+        "state": "Telangana",
+        "trains_passing": 6
+    },
+    {
+        "code": "OPN",
+        "name": "Onnupuram Halt",
+        "district": "Tiruvannamalai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ORAI",
+        "name": "Orai",
+        "district": "Jalaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 68
+    },
+    {
+        "code": "ORC",
+        "name": "Orchha",
+        "district": "Tikamgarh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "ORD",
+        "name": "Orcha Dham",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ORDI",
+        "name": "Ordi",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "OREH",
+        "name": "Ore Halt",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "ORGA",
+        "name": "Orga",
+        "district": "Simdega",
+        "state": "Jharkhand",
+        "trains_passing": 4
+    },
+    {
+        "code": "ORH",
+        "name": "Oddarahalli",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "ORKI",
+        "name": "Orki",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "ORR",
+        "name": "Orr",
+        "district": "Ashoknagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "ORW",
+        "name": "Orwara",
+        "district": "Basti",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "OSA",
+        "name": "Ausa Road",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "OSH",
+        "name": "Old Sachdeva Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "OSHI",
+        "name": "Oshiwara",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "OSN",
+        "name": "Osiyan",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 9
+    },
+    {
+        "code": "OSRA",
+        "name": "Osra",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "OTD",
+        "name": "Ootwar",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "OTK",
+        "name": "Ottakovil",
+        "district": "Ariyalur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "OTN",
+        "name": "Oating",
+        "district": "Golaghat",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "OTP",
+        "name": "Ottappalam",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 47
+    },
+    {
+        "code": "OTR",
+        "name": "Moturu",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "OV",
+        "name": "Otivakkam",
+        "district": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "OYR",
+        "name": "Waria",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 9
+    }
+]

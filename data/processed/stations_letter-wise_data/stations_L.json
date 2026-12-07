@@ -1,0 +1,1836 @@
+[
+    {
+        "code": "LAA",
+        "name": "Lakhpat",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LAC",
+        "name": "Lachhipura",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "LAD",
+        "name": "Lohardaga",
+        "district": "Lohardaga",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "LAE",
+        "name": "Lakholi",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LAG",
+        "name": "Lalaghat",
+        "district": "Hailakandi",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "LAK",
+        "name": "Lakho",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "LAL",
+        "name": "Lushala",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 1
+    },
+    {
+        "code": "LAN",
+        "name": "Lotana",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "LAP",
+        "name": "Lohapur",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "LAR",
+        "name": "Lalitpur",
+        "district": "Lalitpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 74
+    },
+    {
+        "code": "LAT",
+        "name": "Lathi",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LATH",
+        "name": "Lath",
+        "district": "Sonipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "LATI",
+        "name": "Latia Cabin",
+        "district": "Janjgir Champa",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LAU",
+        "name": "Ladnun",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 12
+    },
+    {
+        "code": "LAUL",
+        "name": "Laul",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "LAV",
+        "name": "Labha",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 14
+    },
+    {
+        "code": "LB",
+        "name": "Lain Bazar",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "LBA",
+        "name": "Lambhua",
+        "district": "Sultanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "LBD",
+        "name": "Limbodra",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LBG",
+        "name": "Limbgaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "LBGN",
+        "name": "Lakshmipur Bhor",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "LBH",
+        "name": "Dilkusha Cabin",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LBI",
+        "name": "Lilabari",
+        "district": "Lakhimpur",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "LBN",
+        "name": "Laban",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "LBNG",
+        "name": "Laxmipur Bhoran",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "LBO",
+        "name": "Latabor",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "LBP",
+        "name": "Labpur",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "LBT",
+        "name": "Lalgarh Bihar Halt",
+        "district": "Palamu",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "LBTL",
+        "name": "Lebutala",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "LBW",
+        "name": "Laiburwa Halt",
+        "district": "Balrampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "LBZ",
+        "name": "Lalbag Bh",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "LC",
+        "name": "Lucknow City",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "LCAB",
+        "name": "Andal Link Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "LCAE",
+        "name": "Lalbagh Court Road",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "LCH",
+        "name": "Linch",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LCK",
+        "name": "Lakhochak Halt",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "LCME",
+        "name": "Lachmanpur Road",
+        "district": "Dumka",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "LCN",
+        "name": "Lalpur Chandra",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LCNC",
+        "name": "Lucknow City",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "LCR",
+        "name": "Lokur",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "LCT",
+        "name": "Langcholiet",
+        "district": "Karbi Anglong",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "LD",
+        "name": "Londa Jn",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 47
+    },
+    {
+        "code": "LDA",
+        "name": "Lidhora Khurd",
+        "district": "Damoh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "LDCY",
+        "name": "Lodi Colony",
+        "district": "South",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "LDD",
+        "name": "Ladkhed",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "LDE",
+        "name": "Lokdhikhera",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LDH",
+        "name": "Ludhiana Jn",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 205
+    },
+    {
+        "code": "LDJE",
+        "name": "Lodna",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "LDK",
+        "name": "Ladhuka",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "LDM",
+        "name": "Ledarmer",
+        "district": "Jalore",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "LDP",
+        "name": "Lodipur Bishanpur",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LDR",
+        "name": "Landaura",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "LDU",
+        "name": "Lunidhar",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LDVD",
+        "name": "Laddivadi",
+        "district": "Namakkal",
+        "state": "Tamil Nadu",
+        "trains_passing": 1
+    },
+    {
+        "code": "LDW",
+        "name": "Ladhowal",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "LDX",
+        "name": "Ladda",
+        "district": "Rayagada",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "LDY",
+        "name": "Lakkiti",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "LEB",
+        "name": "Lemuabad",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "LEDO",
+        "name": "Ledo",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "LEK",
+        "name": "Lakhakhera",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LER",
+        "name": "Lehra",
+        "district": "Maharajganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LFG",
+        "name": "Lower Haflong",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "LGB",
+        "name": "Lohgarh Abub",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "LGCE",
+        "name": "Lagargawan",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "LGD",
+        "name": "Lallaguda",
+        "district": "Medchal Malkajgiri",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "LGDH",
+        "name": "Lalaguda Gate",
+        "district": "Medchal Malkajgiri",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "LGH",
+        "name": "Lalgarh Jn",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 20
+    },
+    {
+        "code": "LGI",
+        "name": "Langal",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "LGL",
+        "name": "Lalgola",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "LGN",
+        "name": "Lehgaon",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "LGO",
+        "name": "Lalgopalganj",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "LGP",
+        "name": "Lingojipallie",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "LGRE",
+        "name": "Lingiri",
+        "district": "Yadgir",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "LGT",
+        "name": "Langting",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "LGTR",
+        "name": "Lingaraj Temple Road",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "LH",
+        "name": "Lahing",
+        "district": "Jorhat",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "LHA",
+        "name": "Lehra Gaga",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 7
+    },
+    {
+        "code": "LHB",
+        "name": "Lahabon",
+        "district": "Jamui",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "LHBK",
+        "name": "Lothal Bhurki",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LHD",
+        "name": "Lohogad",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "LHK",
+        "name": "Laihra Khana",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "LHL",
+        "name": "Lahoal",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "LHLL",
+        "name": "Lahli",
+        "district": "Rohtak",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "LHM",
+        "name": "Lehra Muhabbat",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "LHN",
+        "name": "Lachyan",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "LHNA",
+        "name": "Lohanda",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "LHNR",
+        "name": "Lakshmanpur Halt",
+        "district": "Balrampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "LHU",
+        "name": "Loharu",
+        "district": "Bhiwani",
+        "state": "Haryana",
+        "trains_passing": 15
+    },
+    {
+        "code": "LHW",
+        "name": "Loharwara",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "LIG",
+        "name": "Linga",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LIJ",
+        "name": "Lakshmiganj",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LIL",
+        "name": "Lilma",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "LIM",
+        "name": "Sonalium",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 1
+    },
+    {
+        "code": "LIN",
+        "name": "Lingamguntla",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LING",
+        "name": "Ling",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "LIR",
+        "name": "Lachmipur",
+        "district": "Maharajganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "LJKR",
+        "name": "Lajkura Cabin",
+        "district": "Jharsuguda",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "LJN",
+        "name": "Lucknow Jn",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 58
+    },
+    {
+        "code": "LJO",
+        "name": "Longrangajao",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "LJR",
+        "name": "Lanjigarh Road",
+        "district": "Kalahandi",
+        "state": "Odisha",
+        "trains_passing": 4
+    },
+    {
+        "code": "LKA",
+        "name": "Lanka",
+        "district": "Hojai",
+        "state": "Assam",
+        "trains_passing": 28
+    },
+    {
+        "code": "LKB",
+        "name": "Lakshmipur Bhorang",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKBL",
+        "name": "Lakhabawal",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKBR",
+        "name": "Lakshmi Bai Nagar",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKCB",
+        "name": "Lakjura Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKD",
+        "name": "Lakodara",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKDU",
+        "name": "Lankalakoderu",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKE",
+        "name": "Lakheri",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 20
+    },
+    {
+        "code": "LKF",
+        "name": "Lake Gardens",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKG",
+        "name": "Lamsakhang",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "LKJN",
+        "name": "Link Jn Cabin",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "LKK",
+        "name": "Lyalpur Khalsa Halt",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKKA",
+        "name": "Lal Kuan",
+        "district": "Nainital",
+        "state": "Uttarakhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKKD",
+        "name": "Lakkadkot",
+        "district": "Nandurbar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKMN",
+        "name": "Lokmanya Nagar",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKMR",
+        "name": "Laxmipur Road",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 8
+    },
+    {
+        "code": "LKN",
+        "name": "Lakhminia",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 13
+    },
+    {
+        "code": "LKNA",
+        "name": "Lakhna",
+        "district": "Nuapada",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKNR",
+        "name": "Lakhpat Nagar",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKO",
+        "name": "Lucknow",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 255
+    },
+    {
+        "code": "LKOY",
+        "name": "Lucknow Yard",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKPE",
+        "name": "Lekhapani",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKPL",
+        "name": "Lakdikapul",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKPR",
+        "name": "Lakshmikantpur",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "LKQ",
+        "name": "Laukaha Bazar",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKR",
+        "name": "Luckeesarai Jn",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 46
+    },
+    {
+        "code": "LKS",
+        "name": "Lunkaransar",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 14
+    },
+    {
+        "code": "LKSH",
+        "name": "Lakshminarayanapuram",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKT",
+        "name": "Hulkoti",
+        "district": "Gadag",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "LKU",
+        "name": "Lal Kuan",
+        "district": "Nainital",
+        "state": "Uttarakhand",
+        "trains_passing": 30
+    },
+    {
+        "code": "LKW",
+        "name": "Lakhewali",
+        "district": "Sri Muktsar Sahib",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "LKX",
+        "name": "Lakshmipur",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "LKY",
+        "name": "Lakhmapur",
+        "district": "Bagalkot",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "LKZ",
+        "name": "Lakadiya",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "LLBR",
+        "name": "Lalabazar",
+        "district": "Hailakandi",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "LLD",
+        "name": "Lalavadi",
+        "district": "Betul",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LLG",
+        "name": "Lalganj",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LLGM",
+        "name": "Leliguma",
+        "district": "Rayagada",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "LLH",
+        "name": "Liluah",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "LLHW",
+        "name": "Liluah Workshop",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "LLI",
+        "name": "Lalgudi",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 5
+    },
+    {
+        "code": "LLJ",
+        "name": "Lalganj",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "LLKN",
+        "name": "Lal Kalan",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 1
+    },
+    {
+        "code": "LLP",
+        "name": "Lalitgram",
+        "district": "Supaul",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "LLPR",
+        "name": "Lalit Lakshmipr",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "LLR",
+        "name": "Lalpur",
+        "district": "Kanpur Dehat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "LLU",
+        "name": "Lalru",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "LM",
+        "name": "Limbdi",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 4
+    },
+    {
+        "code": "LMA",
+        "name": "Lambiya",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "LMB",
+        "name": "Limbara",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LMC",
+        "name": "Lakhamanchi",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LMD",
+        "name": "Linganenidoddi",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LMG",
+        "name": "Lumding Jn",
+        "district": "Hojai",
+        "state": "Assam",
+        "trains_passing": 67
+    },
+    {
+        "code": "LMGF",
+        "name": "Lumding Jn",
+        "district": "Hojai",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "LMGS",
+        "name": "Lumding South",
+        "district": "Hojai",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "LMK",
+        "name": "Limkheda",
+        "district": "Dahod",
+        "state": "Gujarat",
+        "trains_passing": 8
+    },
+    {
+        "code": "LMM",
+        "name": "Lailakh Mamlkha",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "LMN",
+        "name": "Lachhmanpur",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "LMNR",
+        "name": "Lakshmibai Nagar",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 5
+    },
+    {
+        "code": "LMO",
+        "name": "Liliya Mota",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "LMP",
+        "name": "Lakhimpur",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "LMR",
+        "name": "Lahari Mohanpur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "LMT",
+        "name": "Almatti",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "trains_passing": 14
+    },
+    {
+        "code": "LMTD",
+        "name": "Latemda",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "LMU",
+        "name": "Limarua",
+        "district": "Mandla",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LMY",
+        "name": "Laimekuri",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "LNA",
+        "name": "Lamana",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "LNH",
+        "name": "Lachhmangarh Sk",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "LNJ",
+        "name": "Langhna",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LNK",
+        "name": "Lohian Khas Jn",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 6
+    },
+    {
+        "code": "LNKB",
+        "name": "Link B Cabin",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "LNKC",
+        "name": "Link C Cabin",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "LNL",
+        "name": "Lonavala",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 130
+    },
+    {
+        "code": "LNLX",
+        "name": "Lonavala Yard",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "LNMA",
+        "name": "Lakhan Majra",
+        "district": "Rohtak",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "LNN",
+        "name": "Lonand",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "trains_passing": 6
+    },
+    {
+        "code": "LNO",
+        "name": "Lohna Road",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "LNP",
+        "name": "Langarpeth",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "LNQ",
+        "name": "Lakhnauria",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LNR",
+        "name": "Luni Richha",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "LNS",
+        "name": "Lunsu Halt",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LNT",
+        "name": "Lingti",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "LNV",
+        "name": "Lunavada",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LNW",
+        "name": "Lakhanwara",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LNWT",
+        "name": "Lucknow West (Alh)",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LO",
+        "name": "Loliya",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LOA",
+        "name": "Lorha",
+        "district": "Umaria",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "LOD",
+        "name": "Lekoda",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LOG",
+        "name": "Lohgara",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "LOGH",
+        "name": "Lottegollahalli",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 4
+    },
+    {
+        "code": "LOHA",
+        "name": "Loha Halt",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "LOK",
+        "name": "Loknath",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "LOL",
+        "name": "Loliem",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 0
+    },
+    {
+        "code": "LOM",
+        "name": "Lodhma",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "LONI",
+        "name": "Loni",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 3
+    },
+    {
+        "code": "LOT",
+        "name": "Lohra",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LOV",
+        "name": "Lovedale",
+        "district": "Nilgiris",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "LP",
+        "name": "Lalapet",
+        "district": "Karur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "LPA",
+        "name": "Latipura",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LPB",
+        "name": "Lodipur Bishanp",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LPG",
+        "name": "Lapanga",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "LPH",
+        "name": "Lotapahar",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "LPI",
+        "name": "Lingampalli",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 50
+    },
+    {
+        "code": "LPJ",
+        "name": "Lalpur Jam",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "LPJL",
+        "name": "Jagityal Lingampet",
+        "district": "Jagtial",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "LPK",
+        "name": "Lepekata",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "LPN",
+        "name": "Laopani",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "LPNR",
+        "name": "Lajpat Nagar",
+        "district": "South",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "LPR",
+        "name": "Lilapur Road",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LPTA",
+        "name": "Longpatia",
+        "district": "Sivasagar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "LPU",
+        "name": "Lakhpuri",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "LPW",
+        "name": "Loharpurwa",
+        "district": "Maharajganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LQTS",
+        "name": "Ludhiana Quick",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "LR",
+        "name": "Ladpura",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "LRA",
+        "name": "Lodra",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LRB",
+        "name": "Larabad",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "LRD",
+        "name": "Lar Road",
+        "district": "Deoria",
+        "state": "Uttar Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "LRI",
+        "name": "Lihuri Halt",
+        "district": "Gajapati",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "LRJ",
+        "name": "Laksar Jn",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 70
+    },
+    {
+        "code": "LRJC",
+        "name": "Laksar North Cabin",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "LRNC",
+        "name": "Laksar North Cabin",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "LRU",
+        "name": "Lalpur Umri",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "LS",
+        "name": "Lasalgaon",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 22
+    },
+    {
+        "code": "LSD",
+        "name": "Lusadiya",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LSE",
+        "name": "Laseri",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "LSG",
+        "name": "Lawa Sardargarh",
+        "district": "Rajsamand",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "LSGS",
+        "name": "Lavan Satyagraha Smarak Ph",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "LSI",
+        "name": "Laheria Sarai",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 27
+    },
+    {
+        "code": "LSN",
+        "name": "Lasina",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "LSR",
+        "name": "Lasur",
+        "district": "Aurangabad",
+        "state": "Maharashtra",
+        "trains_passing": 22
+    },
+    {
+        "code": "LSX",
+        "name": "Loisingha",
+        "district": "Balangir",
+        "state": "Odisha",
+        "trains_passing": 6
+    },
+    {
+        "code": "LT",
+        "name": "Lahavit",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "LTA",
+        "name": "Lamta",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "LTD",
+        "name": "Lathidad",
+        "district": "Botad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LTG",
+        "name": "Lataguri Jn",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "LTHR",
+        "name": "Latehar",
+        "district": "Latehar",
+        "state": "Jharkhand",
+        "trains_passing": 24
+    },
+    {
+        "code": "LTI",
+        "name": "Latteri",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "LTK",
+        "name": "Lathikata",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "LTKR",
+        "name": "Lalat Khera",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "LTMD",
+        "name": "Latemda",
+        "district": "Saraikela Kharsawan",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "LTP",
+        "name": "Lattipur",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "LTR",
+        "name": "Lakhtar",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 5
+    },
+    {
+        "code": "LTRR",
+        "name": "Latur Road",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 34
+    },
+    {
+        "code": "LTT",
+        "name": "Lokmanya Tilak Term",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 153
+    },
+    {
+        "code": "LTV",
+        "name": "Lotarva",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LU",
+        "name": "Lavara",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "LUA",
+        "name": "Laluri Khera",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LUBA",
+        "name": "Lachhu Bigha",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "LUN",
+        "name": "Lavanpur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "LUNI",
+        "name": "Luni Jn",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 49
+    },
+    {
+        "code": "LUR",
+        "name": "Latur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 24
+    },
+    {
+        "code": "LUSA",
+        "name": "Lusa",
+        "district": "Mirzapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 13
+    },
+    {
+        "code": "LVK",
+        "name": "Lakkavarapukota",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "LVR",
+        "name": "Lokvidyapth Nagar",
+        "district": "Maharajganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LW",
+        "name": "Lorwada",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LWJ",
+        "name": "Lowjee",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "LWR",
+        "name": "Alnavar Jn",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 25
+    },
+    {
+        "code": "LWS",
+        "name": "Lukwasa",
+        "district": "Shivpuri",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "LXA",
+        "name": "Lakswa",
+        "district": "Sivasagar",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "LXD",
+        "name": "Lakshannath Road",
+        "district": "Balasore",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "LXR",
+        "name": "Lunseriya",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "LYD",
+        "name": "Layabad",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    }
+]

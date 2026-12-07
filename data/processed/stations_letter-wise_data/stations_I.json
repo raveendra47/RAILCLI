@@ -1,0 +1,737 @@
+[
+    {
+        "code": "IAA",
+        "name": "Indara Jn",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "IAM",
+        "name": "Mai Halt",
+        "district": "Jehanabad",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "IB",
+        "name": "Ib",
+        "district": "Jharsuguda",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "IBH1",
+        "name": "Ibh1",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "IBH2",
+        "name": "Ibh2",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "IBH3",
+        "name": "Ibh3",
+        "district": "Janjgir Champa",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IBH4",
+        "name": "Ibh4",
+        "district": "Janjgir Champa",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IBH5",
+        "name": "Ibh5",
+        "district": "Janjgir Champa",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IBH6",
+        "name": "Ibh6",
+        "district": "Janjgir Champa",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IBHA",
+        "name": "Ibha",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IBHC",
+        "name": "Ibhc",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IBHD",
+        "name": "Ibhd",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IBHE",
+        "name": "Ibhe",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IBHF",
+        "name": "Ibhf",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IBHG",
+        "name": "Ibhg",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IBHH",
+        "name": "Ibhh",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IBL",
+        "name": "Indrabil",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ICBN",
+        "name": "Icbn",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ICG",
+        "name": "Ichchangadu",
+        "district": "Ariyalur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ICGH",
+        "name": "Ichchangadu Halt",
+        "district": "Ariyalur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ICL",
+        "name": "Ichauli",
+        "district": "Banda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "ICP",
+        "name": "Ichchiputtur",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "IDAR",
+        "name": "Idar",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "IDG",
+        "name": "Indargarh",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 36
+    },
+    {
+        "code": "IDGH",
+        "name": "Indargarh",
+        "district": "Shivpuri",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IDGJ",
+        "name": "Iradatganj",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "IDH",
+        "name": "Idgah Agra Jn",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "IDJ",
+        "name": "Idalhond",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "IDL",
+        "name": "Indalvai",
+        "district": "Nizamabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "IDM",
+        "name": "Indemau",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IDP",
+        "name": "Indupalli",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IDR",
+        "name": "Indi Road",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "trains_passing": 8
+    },
+    {
+        "code": "IDS",
+        "name": "Ishardaspur",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IDT",
+        "name": "Sidlaghatta",
+        "district": "Chikkaballapura",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "IFCO",
+        "name": "Iffco Cabin",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "IFFC",
+        "name": "Iffco Cabin",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "IGCS",
+        "name": "Irugur Siding",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "IGL",
+        "name": "Iringal",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "IGP",
+        "name": "Igatpuri",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 102
+    },
+    {
+        "code": "IGPX",
+        "name": "Igatpuri Yard",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "IGR",
+        "name": "Ingur",
+        "district": "Erode",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "IGRL",
+        "name": "Ingorala",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "IGTA",
+        "name": "Ingohta",
+        "district": "Hamirpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IGU",
+        "name": "Irugur",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "IHP",
+        "name": "Inchhapuri",
+        "district": "Gurugram",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "IJ",
+        "name": "Itaunja",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "IJK",
+        "name": "Irinjalakuda",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "trains_passing": 32
+    },
+    {
+        "code": "IK",
+        "name": "Ikran",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "IKC",
+        "name": "Ikarchala",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "IKD",
+        "name": "Ikdori",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "IKI",
+        "name": "Itkyala",
+        "district": "Jogulamba Gadwal",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "IKK",
+        "name": "Ikkar",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "IKR",
+        "name": "Iklehra",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IKRA",
+        "name": "Ikra Jn",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ILA",
+        "name": "Silsiman",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ILO",
+        "name": "Illoo",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "IMAM",
+        "name": "Imampuram",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IMBG",
+        "name": "Imlibigha Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "IMGE",
+        "name": "Ismailpur",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "IMLI",
+        "name": "Imli",
+        "district": "Khagaria",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "IMR",
+        "name": "Ibrahimpur",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "INCI",
+        "name": "Ishan Chandi Halt",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "IND",
+        "name": "Indor",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "INDB",
+        "name": "Indore Jn Bg",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 84
+    },
+    {
+        "code": "INDM",
+        "name": "Indore Jn Mg",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "INDR",
+        "name": "Indira Nagar",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "INDRG",
+        "name": "Indra Nagar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "INJ",
+        "name": "Innanje",
+        "district": "Udupi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "INK",
+        "name": "Intakanne",
+        "district": "Mahabubabad",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "INP",
+        "name": "Indapur",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "INS",
+        "name": "Indas",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "INTY",
+        "name": "Andal Inter Yard Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "IP",
+        "name": "Ichhapur",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "IPG",
+        "name": "Ippuguda",
+        "district": "Jangaon",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "IPL",
+        "name": "Edappally",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 7
+    },
+    {
+        "code": "IPM",
+        "name": "Ichchpuram",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 30
+    },
+    {
+        "code": "IPN",
+        "name": "Irimbanam",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "IPPM",
+        "name": "Ipurupalem",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IPPN",
+        "name": "Ipurupalem Halt",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IPR",
+        "name": "Islampur",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "IPRA",
+        "name": "Hazi Md Mohsin Halt",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "IPT",
+        "name": "Ichchiputtur",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "IPTN",
+        "name": "Ispat Nagar",
+        "district": "Bokaro",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "IQB",
+        "name": "Iqbalpur",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "IQG",
+        "name": "Iqbal Gadh",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "IRA",
+        "name": "Israna",
+        "district": "Panipat",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "IRN",
+        "name": "Irgaon",
+        "district": "Lohardaga",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "IRP",
+        "name": "Iravipuram",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "ISA",
+        "name": "Isarda",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 10
+    },
+    {
+        "code": "ISD",
+        "name": "Ishwardi Jn",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 1
+    },
+    {
+        "code": "ISH",
+        "name": "Isarwara",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "ISHN",
+        "name": "Ishanagar",
+        "district": "Chhatarpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "ISM",
+        "name": "Ismaila Haryana",
+        "district": "Rohtak",
+        "state": "Haryana",
+        "trains_passing": 1
+    },
+    {
+        "code": "ISRI",
+        "name": "Isapur Kheri",
+        "district": "Sonipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "ITA",
+        "name": "Itola",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "ITE",
+        "name": "Intiyathok",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "ITKL",
+        "name": "Itayakalan",
+        "district": "Raisen",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ITKY",
+        "name": "Itky",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "ITMA",
+        "name": "Itarsi Marshaling Yard",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ITR",
+        "name": "Itwari",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 9
+    },
+    {
+        "code": "ITRN",
+        "name": "Itwari Jn (Ng)",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ITU",
+        "name": "Jaitipur",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "IVI",
+        "name": "Itlamvaripalli",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "IVL",
+        "name": "Ilavelangal",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "IZN",
+        "name": "Izzatnagar",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 19
+    }
+]

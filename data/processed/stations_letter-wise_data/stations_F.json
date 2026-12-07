@@ -1,0 +1,471 @@
+[
+    {
+        "code": "FA",
+        "name": "Falna",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 78
+    },
+    {
+        "code": "FAB",
+        "name": "Fatehabad",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "FAH",
+        "name": "Fateha Halt",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "FAN",
+        "name": "Fatehnagar",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 14
+    },
+    {
+        "code": "FAP",
+        "name": "Fakharpur Halt",
+        "district": "Baghpat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "FAR",
+        "name": "Farah",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "FBD",
+        "name": "Farrukhabad",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 37
+    },
+    {
+        "code": "FBG",
+        "name": "Forbesganj",
+        "district": "Araria",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "FBGA",
+        "name": "Forbebganj",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "FD",
+        "name": "Faizabad Jn",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 70
+    },
+    {
+        "code": "FDB",
+        "name": "Faridabad",
+        "district": "Faridabad",
+        "state": "Haryana",
+        "trains_passing": 73
+    },
+    {
+        "code": "FDK",
+        "name": "Faridkot",
+        "district": "Faridkot",
+        "state": "Punjab",
+        "trains_passing": 18
+    },
+    {
+        "code": "FDN",
+        "name": "Faridabad New Town",
+        "district": "Faridabad",
+        "state": "Haryana",
+        "trains_passing": 3
+    },
+    {
+        "code": "FGCN",
+        "name": "Fategarh Churian",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "FGH",
+        "name": "Fatehgarh Haryana",
+        "district": "Charkhi Dadri",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "FGJ",
+        "name": "Fatehgarh Jodhe",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "FGN",
+        "name": "Fagunagaon",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "FGR",
+        "name": "Fatehgarh",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "FGS",
+        "name": "Fort Gloster",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "FGSB",
+        "name": "Fatehgarh Sahib",
+        "district": "Fatehgarh Sahib",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "FHT",
+        "name": "Farah Town",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "FK",
+        "name": "Ferok",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 23
+    },
+    {
+        "code": "FKA",
+        "name": "Fazilka",
+        "district": "Fazilka",
+        "state": "Punjab",
+        "trains_passing": 4
+    },
+    {
+        "code": "FKB",
+        "name": "Fakhrabad",
+        "district": "Nizamabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "FKD",
+        "name": "Farrukhabad",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "FKG",
+        "name": "Furkating Jn",
+        "district": "Golaghat",
+        "state": "Assam",
+        "trains_passing": 33
+    },
+    {
+        "code": "FKK",
+        "name": "Farakka",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "FKM",
+        "name": "Fakiragram Jn",
+        "district": "Kokrajhar",
+        "state": "Assam",
+        "trains_passing": 27
+    },
+    {
+        "code": "FL",
+        "name": "Phulera Jn",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 102
+    },
+    {
+        "code": "FLD",
+        "name": "Phulad",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "FLK",
+        "name": "Falakata",
+        "district": "Alipurduar",
+        "state": "West Bengal",
+        "trains_passing": 12
+    },
+    {
+        "code": "FLM",
+        "name": "Falimari",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "FLR",
+        "name": "Phuleswar",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "FLU",
+        "name": "Phulia",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "FM",
+        "name": "Kacheguda Falaknuma",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 4
+    },
+    {
+        "code": "FN",
+        "name": "Farukhnagar",
+        "district": "Gurugram",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "FNB",
+        "name": "Fatehnagar",
+        "district": "Medchal Malkajgiri",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "FNG",
+        "name": "Faridnagar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "FNHL",
+        "name": "Fernhill",
+        "district": "Nilgiris",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "FNO",
+        "name": "Fungo Halt",
+        "district": "Khagaria",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "FOCM",
+        "name": "Flyover Cabin Mughalsarai",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "FOCS",
+        "name": "Flyover Cabin Sonenagar",
+        "district": "Aurangabad",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "FPAW",
+        "name": "Fatehpur Atwa Halt",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "FPS",
+        "name": "Fatehpur Shekhawati",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "FRD",
+        "name": "Farhedi",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "FRDH",
+        "name": "Faridaha Halt",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "FRG",
+        "name": "Faringapete Halt",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "FRH",
+        "name": "Farhatnagar",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "FRK",
+        "name": "Phaphara Kund",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "FRN",
+        "name": "Fareni",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "FRTK",
+        "name": "Fartikui",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "FSG",
+        "name": "Phursungi",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "FSP",
+        "name": "Fateh Singhpura",
+        "district": "Karauli",
+        "state": "Rajasthan",
+        "trains_passing": 5
+    },
+    {
+        "code": "FSR",
+        "name": "Faqarsar",
+        "district": "Sri Muktsar Sahib",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "FSW",
+        "name": "Fateh Singhwala",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "FTC",
+        "name": "Fatehpur Chursi",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "FTD",
+        "name": "Fatehabad Chjn",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "FTG",
+        "name": "Fursatganj",
+        "district": "Amethi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "FTH",
+        "name": "Fatuhi",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "FTP",
+        "name": "Fatehpur",
+        "district": "Fatehpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 34
+    },
+    {
+        "code": "FTS",
+        "name": "Fatehpur Sikri",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "FUT",
+        "name": "Fatuha",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 56
+    },
+    {
+        "code": "FYZ",
+        "name": "Faizullapur",
+        "district": "Fatehpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "FZD",
+        "name": "Firozabad",
+        "district": "Firozabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 39
+    },
+    {
+        "code": "FZL",
+        "name": "Fazalpur",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "FZP",
+        "name": "Firozpur City",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "FZR",
+        "name": "Firozpur Cant",
+        "district": "Fatehgarh Sahib",
+        "state": "Punjab",
+        "trains_passing": 28
+    }
+]

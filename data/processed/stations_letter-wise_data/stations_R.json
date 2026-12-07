@@ -1,0 +1,3180 @@
+[
+    {
+        "code": "R",
+        "name": "Raipur Jn",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 150
+    },
+    {
+        "code": "RA",
+        "name": "Ramparda",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RAA",
+        "name": "Barara",
+        "district": "Ambala",
+        "state": "Haryana",
+        "trains_passing": 10
+    },
+    {
+        "code": "RABE",
+        "name": "Rabale",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RAG",
+        "name": "Raigir",
+        "district": "Yadadri Bhuvanagiri",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "RAGM",
+        "name": "Rajagambiram",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "RAH",
+        "name": "Ramgarh",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "RAHA",
+        "name": "Raha",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "RAI",
+        "name": "Raibha",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RAIR",
+        "name": "Rairakhol",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 26
+    },
+    {
+        "code": "RAJ",
+        "name": "Rajpipla",
+        "district": "Narmada",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RAJP",
+        "name": "Rajapur Road",
+        "district": "Ratnagiri",
+        "state": "Maharashtra",
+        "trains_passing": 42
+    },
+    {
+        "code": "RAJR",
+        "name": "Rajur",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RAK",
+        "name": "Ramkot",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RAKD",
+        "name": "Radha Kund",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "RAKL",
+        "name": "Rethorakalan",
+        "district": "Bhind",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RAL",
+        "name": "Repalle",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "RAM",
+        "name": "Ramapuram",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RAMA",
+        "name": "Ramva",
+        "district": "Fatehpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RAMP",
+        "name": "Rampuri",
+        "district": "Mandla",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RAMR",
+        "name": "Ramaipur Halt",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RANG",
+        "name": "Ramling",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RANI",
+        "name": "Rani",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 26
+    },
+    {
+        "code": "RAPN",
+        "name": "Rajpura Pipran",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "RAPU",
+        "name": "Rampur",
+        "district": "Chhatarpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RAS",
+        "name": "Ras",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RASP",
+        "name": "Rasipuram",
+        "district": "Namakkal",
+        "state": "Tamil Nadu",
+        "trains_passing": 12
+    },
+    {
+        "code": "RAU",
+        "name": "Rau",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RAWS",
+        "name": "Rahatwas",
+        "district": "Ashoknagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RAY",
+        "name": "Ray",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 9
+    },
+    {
+        "code": "RAYA",
+        "name": "Raya",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "RBA",
+        "name": "Rambha",
+        "district": "Ganjam",
+        "state": "Odisha",
+        "trains_passing": 4
+    },
+    {
+        "code": "RBCS",
+        "name": "Ramachandrapuram",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RBD",
+        "name": "Rahimabad",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "RBG",
+        "name": "Raybag",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 10
+    },
+    {
+        "code": "RBGJ",
+        "name": "Roberts Ganj",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "RBH",
+        "name": "Rajbandh",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RBHR",
+        "name": "Rabrah",
+        "district": "Sonipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "RBHT",
+        "name": "R Block",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RBJ",
+        "name": "Raibojha",
+        "district": "Bahraich",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RBK",
+        "name": "Reoti Bahora Khera",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "RBL",
+        "name": "Rae Bareli Jn",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 62
+    },
+    {
+        "code": "RBN",
+        "name": "Raghubans Nagar",
+        "district": "Madhepura",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RBQ",
+        "name": "Ram Bishanpur",
+        "district": "Supaul",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RBR",
+        "name": "Ribada",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "RBS",
+        "name": "Rupbas",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "RBZ",
+        "name": "Rambhaddarpur",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 3
+    },
+    {
+        "code": "RC",
+        "name": "Raichur",
+        "district": "Raichur",
+        "state": "Karnataka",
+        "trains_passing": 81
+    },
+    {
+        "code": "RCA",
+        "name": "Rentachintala",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RCD",
+        "name": "Rajchandrapur",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RCF",
+        "name": "Kapurthala Rail Coach Factory",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 1
+    },
+    {
+        "code": "RCG",
+        "name": "Rachagunnari",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RCGT",
+        "name": "Richughutu",
+        "district": "Latehar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "RCJ",
+        "name": "Ranyal Jasmiya",
+        "district": "Dewas",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RCP",
+        "name": "Ramachandrapur",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "RCPH",
+        "name": "Ram Chandra Pur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RCR",
+        "name": "Ratar Chattar",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "RCRA",
+        "name": "Ramchaura",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RCT",
+        "name": "Raipur City",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RCTC",
+        "name": "Raghunathpur",
+        "district": "Jagatsinghapur",
+        "state": "Odisha",
+        "trains_passing": 4
+    },
+    {
+        "code": "RD",
+        "name": "Ram Dayalu Nagar",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "RDA",
+        "name": "Rupdia",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RDD",
+        "name": "Rikhabdev Road",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "RDDE",
+        "name": "Rathdhana",
+        "district": "Sonipat",
+        "state": "Haryana",
+        "trains_passing": 1
+    },
+    {
+        "code": "RDE",
+        "name": "Rundhi",
+        "district": "Palwal",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "RDF",
+        "name": "Radhagaon",
+        "district": "Bokaro",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "RDG",
+        "name": "Rayadurg",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "RDHP",
+        "name": "Radhanpur",
+        "district": "Patan",
+        "state": "Gujarat",
+        "trains_passing": 8
+    },
+    {
+        "code": "RDI",
+        "name": "Kardi",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "RDJ",
+        "name": "Randheja",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RDK",
+        "name": "Rashodpura Khri",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "RDL",
+        "name": "Rudauli",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 27
+    },
+    {
+        "code": "RDM",
+        "name": "Ramagundam",
+        "district": "Peddapalli",
+        "state": "Telangana",
+        "trains_passing": 83
+    },
+    {
+        "code": "RDN",
+        "name": "Rudain",
+        "district": "Budaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "RDP",
+        "name": "Radhikapur",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "RDR",
+        "name": "Radhanagar",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RDRA",
+        "name": "Ramdevra",
+        "district": "Jaisalmer",
+        "state": "Rajasthan",
+        "trains_passing": 15
+    },
+    {
+        "code": "RDS",
+        "name": "Ramdas",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "RDT",
+        "name": "Ravtha Road",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "RDU",
+        "name": "Radhamohanpur",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RDUM",
+        "name": "Rampur Dumra",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "RDV",
+        "name": "Radha Balampur",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RDY",
+        "name": "Redipalayam",
+        "district": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "RE",
+        "name": "Rewari",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 81
+    },
+    {
+        "code": "RECH",
+        "name": "Rechni Road",
+        "district": "Adilabad",
+        "state": "Telangana",
+        "trains_passing": 4
+    },
+    {
+        "code": "RED",
+        "name": "Reddlarchatram",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "REG",
+        "name": "Regupalem",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "REI",
+        "name": "Rithi",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "REJ",
+        "name": "Rejinagar",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "REM",
+        "name": "Reddigudem",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "REMA",
+        "name": "Rema",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "REN",
+        "name": "Ren",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 10
+    },
+    {
+        "code": "RENH",
+        "name": "Renhat",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "REP",
+        "name": "Resauli",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "REPI",
+        "name": "Rangepalli",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RES",
+        "name": "Rasull",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RET",
+        "name": "Rentia",
+        "district": "Dahod",
+        "state": "Gujarat",
+        "trains_passing": 1
+    },
+    {
+        "code": "REW",
+        "name": "Rewa",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "REWA",
+        "name": "Rewa",
+        "district": "Rewa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 21
+    },
+    {
+        "code": "RF",
+        "name": "Rafaleshwar",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RFJ",
+        "name": "Rafiganj",
+        "district": "Aurangabad",
+        "state": "Bihar",
+        "trains_passing": 22
+    },
+    {
+        "code": "RFR",
+        "name": "Rafinagar",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RG",
+        "name": "Rajghat Narora",
+        "district": "Bulandshahr",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "RGA",
+        "name": "Rajgoda",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RGB",
+        "name": "Ramganga",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "RGBD",
+        "name": "Ramganga",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RGCR",
+        "name": "Ratanagarh Jn Cabin",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "RGD",
+        "name": "Rajgir",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "RGDA",
+        "name": "Rayagada",
+        "district": "Rayagada",
+        "state": "Odisha",
+        "trains_passing": 50
+    },
+    {
+        "code": "RGG",
+        "name": "Radogarh",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RGH",
+        "name": "Ramgarhwa",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "RGI",
+        "name": "Ramgiri",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "RGJ",
+        "name": "Raiganj",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "RGJI",
+        "name": "Rangjuli",
+        "district": "Goalpara",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "RGJN",
+        "name": "Ramganga Jn",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RGL",
+        "name": "Rengali",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 16
+    },
+    {
+        "code": "RGLI",
+        "name": "Rangauli",
+        "district": "Chhatarpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RGM",
+        "name": "Rangapuram",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RGNH",
+        "name": "Raghunathgarh",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "RGO",
+        "name": "Rotegaon",
+        "district": "Aurangabad",
+        "state": "Maharashtra",
+        "trains_passing": 20
+    },
+    {
+        "code": "RGP",
+        "name": "Raghunathpalli",
+        "district": "Jangaon",
+        "state": "Telangana",
+        "trains_passing": 4
+    },
+    {
+        "code": "RGPM",
+        "name": "Raghavapuram",
+        "district": "Peddapalli",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "RGQ",
+        "name": "Raigadh Road",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RGS",
+        "name": "Ringas Jn",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 12
+    },
+    {
+        "code": "RGT",
+        "name": "Rajghat Halt",
+        "district": "Balasore",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "RGU",
+        "name": "Ragaul",
+        "district": "Hamirpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "RGV",
+        "name": "Raghopur",
+        "district": "Supaul",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RGX",
+        "name": "Raghunathbari",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RGZ",
+        "name": "Rangra",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "RHA",
+        "name": "Ranaghat Jn",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "RHBH",
+        "name": "Rakesh Bagh Halt",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "RHE",
+        "name": "Rakha Mines",
+        "district": "Purbi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 8
+    },
+    {
+        "code": "RHG",
+        "name": "Rajgarh",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 24
+    },
+    {
+        "code": "RHI",
+        "name": "Rakhi",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "RHMA",
+        "name": "Rahama",
+        "district": "Jagatsinghapur",
+        "state": "Odisha",
+        "trains_passing": 6
+    },
+    {
+        "code": "RHN",
+        "name": "Roshanpur",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "RHNE",
+        "name": "Rohini",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RHO",
+        "name": "Rohna Halt",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RHOT",
+        "name": "Rohna Town",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RHR",
+        "name": "Rajhura",
+        "district": "Palamu",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "RHU",
+        "name": "Rahon",
+        "district": "Shahid Bhagat Singh Nagar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "RHW",
+        "name": "Rohira Ghalughra",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "RIBP",
+        "name": "Ramakunda Halt",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "RID",
+        "name": "Ridhore",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RIG",
+        "name": "Raigarh",
+        "district": "Raigarh",
+        "state": "Chhatisgarh",
+        "trains_passing": 53
+    },
+    {
+        "code": "RIGA",
+        "name": "Riga",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RIKA",
+        "name": "Ratikheda",
+        "district": "Ashoknagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RIKD",
+        "name": "Rishikund",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RIM",
+        "name": "Rajim",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RIP",
+        "name": "Rohanpur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RIS",
+        "name": "Rishra",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJ",
+        "name": "Rawat Ganj",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJA",
+        "name": "Rajanagar",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "RJAK",
+        "name": "Rajnagar",
+        "district": "Chhatarpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJAP",
+        "name": "Rajapur",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJB",
+        "name": "Rajabera",
+        "district": "Bokaro",
+        "state": "Jharkhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "RJC",
+        "name": "Rajsitapur",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJD",
+        "name": "Raj Pardi",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJG",
+        "name": "Rajgram",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 8
+    },
+    {
+        "code": "RJGR",
+        "name": "Rajthagarh",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "RJI",
+        "name": "Rajawari",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJJN",
+        "name": "Rajajan Halt",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJK",
+        "name": "Raja Ka Sahaspur",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 7
+    },
+    {
+        "code": "RJL",
+        "name": "Rajmahal",
+        "district": "Sahibganj",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJLA",
+        "name": "Rajla",
+        "district": "Jamui",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJLK",
+        "name": "Rajalukah",
+        "district": "Mayurbhanj",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJMA",
+        "name": "Rajomajra",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJMP",
+        "name": "Rajmalpur Road",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJN",
+        "name": "Raj Nandgaon",
+        "district": "Rajnandgaon",
+        "state": "Chhatisgarh",
+        "trains_passing": 64
+    },
+    {
+        "code": "RJO",
+        "name": "Rajendra Pul",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "RJP",
+        "name": "Razampeta",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 45
+    },
+    {
+        "code": "RJPB",
+        "name": "Rajendra Nagar Patna",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 67
+    },
+    {
+        "code": "RJPM",
+        "name": "Rajapalayam",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 10
+    },
+    {
+        "code": "RJQ",
+        "name": "Rajendranagar",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJR",
+        "name": "Rajaldesar",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 8
+    },
+    {
+        "code": "RJS",
+        "name": "Rajiyasar",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJT",
+        "name": "Rajkot Jn",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 87
+    },
+    {
+        "code": "RJU",
+        "name": "Rajula City",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJW",
+        "name": "Rajevadi",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RJY",
+        "name": "Rajamundry",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 210
+    },
+    {
+        "code": "RK",
+        "name": "Roorkee",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 76
+    },
+    {
+        "code": "RKAE",
+        "name": "Ramkistopore",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RKB",
+        "name": "Raika Bagh",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 23
+    },
+    {
+        "code": "RKD",
+        "name": "Rukadi",
+        "district": "Kolhapur",
+        "state": "Maharashtra",
+        "trains_passing": 8
+    },
+    {
+        "code": "RKDI",
+        "name": "Raukheri",
+        "district": "Vidisha",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RKG",
+        "name": "Rattoke Gudwara",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "RKH",
+        "name": "Rakhiyal",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RKI",
+        "name": "Ramkanali Jn",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RKJE",
+        "name": "Rakhitpur",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "RKK",
+        "name": "Ratangarh Kanakwal",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "RKL",
+        "name": "Ramkola",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "RKM",
+        "name": "Raja Ki Mandi",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 48
+    },
+    {
+        "code": "RKN",
+        "name": "Rati Ka Nagla",
+        "district": "Hathras",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "RKO",
+        "name": "Ramakrishnapuram Gate",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "RKR",
+        "name": "Ranikund Rarah",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "RKRI",
+        "name": "Rao Khedi",
+        "district": "Vidisha",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RKS",
+        "name": "Sarai Rani",
+        "district": "Azamgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RKSH",
+        "name": "Rishikesh",
+        "district": "Dehradun",
+        "state": "Uttarakhand",
+        "trains_passing": 4
+    },
+    {
+        "code": "RKSI",
+        "name": "Rakshi",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "RKSN",
+        "name": "Rajkharsawan Jn",
+        "district": "Saraikela Kharsawan",
+        "state": "Jharkhand",
+        "trains_passing": 14
+    },
+    {
+        "code": "RKX",
+        "name": "Rukhi",
+        "district": "Sonipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "RKY",
+        "name": "Kothariya",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "RKZ",
+        "name": "Rajkiawas",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "RLA",
+        "name": "Rajula Jn",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "RLD",
+        "name": "Randala",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RLE",
+        "name": "Railey English Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RLG",
+        "name": "Relangi",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RLJC",
+        "name": "Ranital Link Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RLK",
+        "name": "Rohal Khurd",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RLL",
+        "name": "Regadipalli",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RLO",
+        "name": "Rayalcheruvu",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "RLP",
+        "name": "Harlapur",
+        "district": "Gadag",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "RLR",
+        "name": "Raila Road",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "RLS",
+        "name": "Romana Albel Singh",
+        "district": "Faridkot",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "RLT",
+        "name": "Ralapet",
+        "district": "Komaram Bheem",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "RLW",
+        "name": "Repalliwada",
+        "district": "Komaram Bheem",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "RLX",
+        "name": "Ramanujampalli",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RM",
+        "name": "Rajmane",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "RMA",
+        "name": "Ramganj Mandi",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 55
+    },
+    {
+        "code": "RMAR",
+        "name": "Ram Mandir Oshiwara",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RMB",
+        "name": "Rampura Beri",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "RMBG",
+        "name": "Ramghat Halt",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "RMC",
+        "name": "Ram Chaura Road",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 5
+    },
+    {
+        "code": "RMD",
+        "name": "Ramanathapuram",
+        "district": "Ramanathapuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 18
+    },
+    {
+        "code": "RMF",
+        "name": "Ramna",
+        "district": "Garhwa",
+        "state": "Jharkhand",
+        "trains_passing": 5
+    },
+    {
+        "code": "RMGD",
+        "name": "Ramgad",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "RMGJ",
+        "name": "Ramganj",
+        "district": "Amethi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "RMGM",
+        "name": "Ramanagaram",
+        "district": "Ramanagara",
+        "state": "Karnataka",
+        "trains_passing": 33
+    },
+    {
+        "code": "RMH",
+        "name": "Rangmahal",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "RMJ",
+        "name": "Ramrajatala",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RMJK",
+        "name": "Ram Nagar J K",
+        "district": "Udhampur",
+        "state": "Jammu And Kashmir",
+        "trains_passing": 4
+    },
+    {
+        "code": "RML",
+        "name": "Rompalle",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RMM",
+        "name": "Rameswaram",
+        "district": "Ramanathapuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 22
+    },
+    {
+        "code": "RMN",
+        "name": "Raman",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "RMNP",
+        "name": "Ramannapet",
+        "district": "Yadadri Bhuvanagiri",
+        "state": "Telangana",
+        "trains_passing": 6
+    },
+    {
+        "code": "RMNR",
+        "name": "Rahmat Nagar",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RMO",
+        "name": "Ramakona",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RMP",
+        "name": "Rahimatpur",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "RMPB",
+        "name": "Rampur Bazar",
+        "district": "Dakshin Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "RMPH",
+        "name": "Rampahari",
+        "district": "Morena",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RMPR",
+        "name": "Rampur Halt",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "RMQ",
+        "name": "Ramri",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RMR",
+        "name": "Ramnagar",
+        "district": "Nainital",
+        "state": "Uttarakhand",
+        "trains_passing": 12
+    },
+    {
+        "code": "RMRB",
+        "name": "Ramnagar Bengal",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "RMS",
+        "name": "Ramshai",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RMSR",
+        "name": "Ramsinghpur",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "RMT",
+        "name": "Ramgarh Cant",
+        "district": "Ramgarh",
+        "state": "Jharkhand",
+        "trains_passing": 14
+    },
+    {
+        "code": "RMTR",
+        "name": "Remount Road",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RMU",
+        "name": "Rampur",
+        "district": "Rampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 59
+    },
+    {
+        "code": "RMUA",
+        "name": "Rampur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RMUL",
+        "name": "Ramgarh Ujalbas",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "RMV",
+        "name": "Ramavarappadu",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "RMW",
+        "name": "Roshan Mau",
+        "district": "Kanpur Dehat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RMX",
+        "name": "Ramsar",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "RMY",
+        "name": "Rukmapur",
+        "district": "Vikarabad",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "RMZ",
+        "name": "Routhpuram Halt",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RN",
+        "name": "Ratnagiri",
+        "district": "Ratnagiri",
+        "state": "Maharashtra",
+        "trains_passing": 122
+    },
+    {
+        "code": "RNA",
+        "name": "Rohana Kalan",
+        "district": "Muzaffarnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "RNB",
+        "name": "Ranpura",
+        "district": "Dholpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNBD",
+        "name": "Rana Bordi",
+        "district": "Porbandar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNBT",
+        "name": "Rahenbata",
+        "district": "Balangir",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNC",
+        "name": "Ranchi",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 72
+    },
+    {
+        "code": "RNE",
+        "name": "Ranjani",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "RNG",
+        "name": "Raniganj",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 45
+    },
+    {
+        "code": "RNGG",
+        "name": "Rangaliting",
+        "district": "Golaghat",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "RNGN",
+        "name": "Ranigaon",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNGR",
+        "name": "Rainagar",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNH",
+        "name": "Runkhera",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "RNI",
+        "name": "Rangapani",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNIR",
+        "name": "Rajnarainpur",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNIS",
+        "name": "Ranolishishu",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "RNJ",
+        "name": "Runija",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNJD",
+        "name": "Ranjangaon Rd",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNJP",
+        "name": "Ranajitpura",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNKA",
+        "name": "Runkuta",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNL",
+        "name": "Ranala",
+        "district": "Nandurbar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNMD",
+        "name": "Runnymede",
+        "district": "Nilgiris",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNN",
+        "name": "Rajankunti",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNO",
+        "name": "Ranoli",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 1
+    },
+    {
+        "code": "RNPO",
+        "name": "Ranigaon (Ranipur)",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNPR",
+        "name": "Rupnarayanpur",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "RNQ",
+        "name": "Renukut",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 19
+    },
+    {
+        "code": "RNR",
+        "name": "Ranibennur",
+        "district": "Haveri",
+        "state": "Karnataka",
+        "trains_passing": 37
+    },
+    {
+        "code": "RNRD",
+        "name": "Ranipur Road",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "RNT",
+        "name": "Ranthambhore",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNTE",
+        "name": "Ramanand",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNTL",
+        "name": "Ranital",
+        "district": "Balasore",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNU",
+        "name": "Ratnapur",
+        "district": "Burhanpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNV",
+        "name": "Raniwara",
+        "district": "Jalore",
+        "state": "Rajasthan",
+        "trains_passing": 10
+    },
+    {
+        "code": "RNW",
+        "name": "Renwal",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "RNX",
+        "name": "Ranipatra",
+        "district": "Purnia",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RNY",
+        "name": "Rangiya Jn",
+        "district": "Kamrup",
+        "state": "Assam",
+        "trains_passing": 76
+    },
+    {
+        "code": "RNZ",
+        "name": "Ramnagar Road",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ROA",
+        "name": "Rusera Ghat",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 7
+    },
+    {
+        "code": "ROB",
+        "name": "Robertson",
+        "district": "Raigarh",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ROH",
+        "name": "Roha",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "ROHA",
+        "name": "Roha",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 54
+    },
+    {
+        "code": "ROHE",
+        "name": "Rohe Road",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ROHN",
+        "name": "Rohednagar Halt",
+        "district": "Jhajjar",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "ROI",
+        "name": "Reoti",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "ROK",
+        "name": "Rohtak Jn",
+        "district": "Rohtak",
+        "state": "Haryana",
+        "trains_passing": 59
+    },
+    {
+        "code": "ROL",
+        "name": "Rajuli",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ROP",
+        "name": "Rupsa Jn",
+        "district": "Balasore",
+        "state": "Odisha",
+        "trains_passing": 8
+    },
+    {
+        "code": "RORA",
+        "name": "Rora",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "ROS",
+        "name": "Rajosi",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "ROU",
+        "name": "Rourkela",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 97
+    },
+    {
+        "code": "ROZA",
+        "name": "Roza Jn",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "RPAN",
+        "name": "Rangapara North",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 12
+    },
+    {
+        "code": "RPAR",
+        "name": "Rupnagar",
+        "district": "Rupnagar",
+        "state": "Punjab",
+        "trains_passing": 12
+    },
+    {
+        "code": "RPB",
+        "name": "Rupasibari",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "RPBC",
+        "name": "Rayanapadu B Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RPD",
+        "name": "Rupaund",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "RPGU",
+        "name": "Rasulpurgogamau",
+        "district": "Kanpur Dehat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RPH",
+        "name": "Rampur Hat",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 93
+    },
+    {
+        "code": "RPHR",
+        "name": "Raipur Hariyana",
+        "district": "Hisar",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "RPI",
+        "name": "Rupaheli",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "RPJ",
+        "name": "Rajpura Jn",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 64
+    },
+    {
+        "code": "RPK",
+        "name": "Ravalpalli Kala",
+        "district": "Ranga Reddy",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "RPL",
+        "name": "Reddipalle",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RPLY",
+        "name": "Rupauli",
+        "district": "Madhepura",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RPM",
+        "name": "Royapuram",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "RPM-ELS",
+        "name": "Royapuram Electric Loco Shed",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "RPMN",
+        "name": "Rampurmani Hara",
+        "district": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "RPMY",
+        "name": "Royapuram Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RPO",
+        "name": "Rawatpur",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "RPP",
+        "name": "Ranu Pipri",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RPR",
+        "name": "Raghunathpur",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 16
+    },
+    {
+        "code": "RPRD",
+        "name": "Rupra Road",
+        "district": "Kalahandi",
+        "state": "Odisha",
+        "trains_passing": 16
+    },
+    {
+        "code": "RPRL",
+        "name": "Raparla Halt",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RPSC",
+        "name": "Rudrapur Sidcul Halt",
+        "district": "Udham Singh Nagar",
+        "state": "Uttarakhand",
+        "trains_passing": 1
+    },
+    {
+        "code": "RPT",
+        "name": "Ranippettai",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "RPUR",
+        "name": "Ratanpur",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "RPV",
+        "name": "Rajapatti",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RPWN",
+        "name": "Rambhawan Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RPY",
+        "name": "Rupai",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "RPZ",
+        "name": "Ranapratapnagar",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 28
+    },
+    {
+        "code": "RQJ",
+        "name": "Raninagar Jalpaigiri",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 5
+    },
+    {
+        "code": "RQP",
+        "name": "Radhakishorepur",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "RQTS",
+        "name": "Rae Bareli Qt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RR",
+        "name": "Richha Road",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RRAL",
+        "name": "Rure Asal",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "RRB",
+        "name": "Birur Jn",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "trains_passing": 53
+    },
+    {
+        "code": "RRD",
+        "name": "Mumbai Reay Road",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RRE",
+        "name": "Rahui Road",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RRGA",
+        "name": "Rangareddy Guda",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "RRH",
+        "name": "Rura",
+        "district": "Kanpur Dehat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RRI",
+        "name": "Rahuri",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RRJ",
+        "name": "Ramaraju Palli",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RRL",
+        "name": "Rewral",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RRME",
+        "name": "Ranchi Road",
+        "district": "Ramgarh",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "RRNH",
+        "name": "Ramrupnagar",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RRP",
+        "name": "Rairangpur",
+        "district": "Mayurbhanj",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "RRR",
+        "name": "Rajarampur Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RRS",
+        "name": "Raghuraj Singh",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "RRU",
+        "name": "Rayaru",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RRW",
+        "name": "Roranwala",
+        "district": "Fazilka",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "RS",
+        "name": "Risia",
+        "district": "Bahraich",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "RSA",
+        "name": "Risama",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 3
+    },
+    {
+        "code": "RSC",
+        "name": "Ramganga South",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RSG",
+        "name": "Ramsagar",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 5
+    },
+    {
+        "code": "RSH",
+        "name": "Ratan Shahr",
+        "district": "Jhunjhunu",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "RSI",
+        "name": "Raisi",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 4
+    },
+    {
+        "code": "RSJ",
+        "name": "Rayser",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RSKA",
+        "name": "Rajsunakhala",
+        "district": "Nayagarh",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "RSLR",
+        "name": "Rasulpur",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RSM",
+        "name": "Rasmara",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 3
+    },
+    {
+        "code": "RSME",
+        "name": "Raswan",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RSMN",
+        "name": "Ramgovindsingh Mahuli Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RSNA",
+        "name": "Rasana Halt",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RSNR",
+        "name": "Rai Singh Nagar",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 9
+    },
+    {
+        "code": "RSR",
+        "name": "Rasra",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 13
+    },
+    {
+        "code": "RSRI",
+        "name": "Raishree",
+        "district": "Shivpuri",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RSWN",
+        "name": "Rameshwar Nagar",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RSWT",
+        "name": "Ramgrah Shekhawati",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "RSY",
+        "name": "Rusha Bhdev Upa",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RSYI",
+        "name": "Rasayani",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RT",
+        "name": "Rohat",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "RTA",
+        "name": "Ruthiyai",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 36
+    },
+    {
+        "code": "RTB",
+        "name": "Raja Talab",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "RTBR",
+        "name": "Ratabari",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "RTD",
+        "name": "Ratlam A Cabin",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RTG",
+        "name": "Rangtong",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "RTGH",
+        "name": "Ratangarh Jn",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 30
+    },
+    {
+        "code": "RTGN",
+        "name": "Ratangaon",
+        "district": "Panna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RTI",
+        "name": "Raoti",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "RTJ",
+        "name": "Rantej",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RTK",
+        "name": "Ramtek",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RTLM",
+        "name": "Ratlam Jn",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RTM",
+        "name": "Ratlam Jn",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 164
+    },
+    {
+        "code": "RTMC",
+        "name": "Ratlam Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RTME",
+        "name": "Ratlam East Cabin",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RTMN",
+        "name": "Ratlam New",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "RTN",
+        "name": "Retang",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "RTP",
+        "name": "Ratanpura",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "RTR",
+        "name": "Ramnathpur",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "RTRA",
+        "name": "Ramnathpur   Assam",
+        "district": "Hailakandi",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "RTS",
+        "name": "Rehta",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RTU",
+        "name": "Ratan Sarai",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RTW",
+        "name": "Rahatwas",
+        "district": "Ashoknagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RTWS",
+        "name": "Rahatwas",
+        "district": "Ashoknagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RTZ",
+        "name": "Ratona",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RU",
+        "name": "Renigunta Jn",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 177
+    },
+    {
+        "code": "RUB",
+        "name": "Rasulabad",
+        "district": "Fatehpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "RUG",
+        "name": "Rajlu Garhi",
+        "district": "Sonipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "RUI",
+        "name": "Rukni",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "RUJ",
+        "name": "Ranuj",
+        "district": "Patan",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RUKH",
+        "name": "Rukhai Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RUL",
+        "name": "Rauli",
+        "district": "Rayagada",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "RUM",
+        "name": "Rupamau",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "RUP",
+        "name": "Rupahigaon",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "RUPC",
+        "name": "Rudrapur City",
+        "district": "Udham Singh Nagar",
+        "state": "Uttarakhand",
+        "trains_passing": 14
+    },
+    {
+        "code": "RUR",
+        "name": "Ranpur",
+        "district": "Botad",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "RURA",
+        "name": "Rura",
+        "district": "Kanpur Dehat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 15
+    },
+    {
+        "code": "RUSD",
+        "name": "Runni Saidpur",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "RUT",
+        "name": "Ratnal",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "RV",
+        "name": "Raver",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 13
+    },
+    {
+        "code": "RVD",
+        "name": "Ravikampadu",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RVG",
+        "name": "Revelganj Ghat Halt",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RVH",
+        "name": "Raipur R V Block",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RVJ",
+        "name": "Mumbai Ravli Jn",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RVK",
+        "name": "Raja Bhat Khawa",
+        "district": "Alipurduar",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "RVKH",
+        "name": "Ravindrakhani",
+        "district": "Mancherial",
+        "state": "Telangana",
+        "trains_passing": 6
+    },
+    {
+        "code": "RVN",
+        "name": "Rajiv Nagar Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RVS",
+        "name": "Ravanasamudram",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "RVSD",
+        "name": "Rvsd",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RVSN",
+        "name": "Rvs Nagar",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RVT",
+        "name": "Revelganj Ghat",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RW",
+        "name": "Rankua",
+        "district": "Navsari",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RWA",
+        "name": "Rautara",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RWH",
+        "name": "Rowriah Sdg",
+        "district": "Jorhat",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "RWJ",
+        "name": "Rawania Dungar",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "RWL",
+        "name": "Raiwala",
+        "district": "Dehradun",
+        "state": "Uttarakhand",
+        "trains_passing": 14
+    },
+    {
+        "code": "RWO",
+        "name": "Ranavav",
+        "district": "Porbandar",
+        "state": "Gujarat",
+        "trains_passing": 4
+    },
+    {
+        "code": "RWSR",
+        "name": "Mazhama Rajwansher",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RWTB",
+        "name": "Rowta Bagan",
+        "district": "Udalguri",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "RXL",
+        "name": "Raxaul Jn",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 26
+    },
+    {
+        "code": "RXM",
+        "name": "Rooma",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "RXN",
+        "name": "Ramsan",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RXR",
+        "name": "Rangapahar",
+        "district": "Dimapur",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RXRX",
+        "name": "Rangapahar Crs",
+        "district": "Dimapur",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "RXUL",
+        "name": "Raxaul Jn (Mg)",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "RXW",
+        "name": "Ratangarh West",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "RY",
+        "name": "Rayaka",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RYC",
+        "name": "Rayakkottai",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "RYGA",
+        "name": "Rayanguda",
+        "district": "Suryapet",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "RYL",
+        "name": "Rahiiyol",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "RYM",
+        "name": "Ramidi Halt",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "RYP",
+        "name": "Rayanapadu",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 22
+    },
+    {
+        "code": "RYPS",
+        "name": "Rayanapadu Shop",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RYS",
+        "name": "Rasuriya",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "RYSI",
+        "name": "Xxx",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "RYT",
+        "name": "Rayat Pura",
+        "district": "Bhind",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RZJ",
+        "name": "Razaganj",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "RZN",
+        "name": "Rauzagaon",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    }
+]

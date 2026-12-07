@@ -1,0 +1,303 @@
+[
+    {
+        "code": "Y",
+        "name": "Yeliyur",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 3
+    },
+    {
+        "code": "YA",
+        "name": "Yerraguntla",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 51
+    },
+    {
+        "code": "YAD",
+        "name": "Yeulkhed",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "YADA",
+        "name": "Yadavalli",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "YAG",
+        "name": "Yaqutganj",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "YAL",
+        "name": "Yataluru",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "YDD",
+        "name": "Yadudih",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "YDK",
+        "name": "Yedekumeri",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "YDLP",
+        "name": "Yadalapur",
+        "district": "Raichur",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "YDM",
+        "name": "Yedamangala",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 7
+    },
+    {
+        "code": "YDP",
+        "name": "Yedapalli",
+        "district": "Nizamabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "YDV",
+        "name": "Yadvendranagar",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "YEAM",
+        "name": "Yogendra Dham Halt",
+        "district": "Bahraich",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "YFP",
+        "name": "Yusufpur",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "YG",
+        "name": "Yadgir",
+        "district": "Yadgir",
+        "state": "Karnataka",
+        "trains_passing": 59
+    },
+    {
+        "code": "YGA",
+        "name": "Yerra Goppa Halt",
+        "district": "Bagalkot",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "YGD",
+        "name": "Yerragudipad",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "YGL",
+        "name": "Yelgur",
+        "district": "Warangal Rural",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "YGM",
+        "name": "Yadugram Bh",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "YJUD",
+        "name": "Yamunanagar Jagadhari",
+        "district": "Yamunanagar",
+        "state": "Haryana",
+        "trains_passing": 61
+    },
+    {
+        "code": "YKA",
+        "name": "Yakutpura Kacheguda",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "YL",
+        "name": "Yeola",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 3
+    },
+    {
+        "code": "YLG",
+        "name": "Yalvigi",
+        "district": "Haveri",
+        "state": "Karnataka",
+        "trains_passing": 6
+    },
+    {
+        "code": "YLK",
+        "name": "Yellakaru",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "YLM",
+        "name": "Ellamanchili",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 26
+    },
+    {
+        "code": "YLSC",
+        "name": "Teesta Bridge Cabin",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "YMP",
+        "name": "Yerrampalli",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "YNA",
+        "name": "Yenor",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "YNG",
+        "name": "Yenugonda",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "YNK",
+        "name": "Yelhanka Jn",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 43
+    },
+    {
+        "code": "YP",
+        "name": "Errupalem",
+        "district": "Khammam",
+        "state": "Telangana",
+        "trains_passing": 5
+    },
+    {
+        "code": "YPD",
+        "name": "Yerpedu",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "YPR",
+        "name": "Yesvantpur Jn",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 162
+    },
+    {
+        "code": "YPRA",
+        "name": "Yesvantpur Cabin",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "YS",
+        "name": "Yermaras",
+        "district": "Raichur",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "YSI",
+        "name": "Yedeshi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "YSPM",
+        "name": "Yasantapur",
+        "district": "Jangaon",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "YT",
+        "name": "Yevat",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 3
+    },
+    {
+        "code": "YTG",
+        "name": "Yeshwant Nagar",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "YTL",
+        "name": "Yavatmal",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "YVP",
+        "name": "Yawarpura",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "YY",
+        "name": "Yediyuru",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 10
+    },
+    {
+        "code": "YYNGPI",
+        "name": "Itwari Bypass Cabin",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    }
+]

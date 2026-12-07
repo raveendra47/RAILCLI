@@ -1,0 +1,114 @@
+[
+    {
+        "code": "QBW",
+        "name": "Qubarwala",
+        "district": "Sri Muktsar Sahib",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "QCAB",
+        "name": "Qcab",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "QDN",
+        "name": "Qadian",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "QG",
+        "name": "Quaziand",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "QGT",
+        "name": "Kolaghat",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "QLD",
+        "name": "Quilandi",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 28
+    },
+    {
+        "code": "QLM",
+        "name": "Kulem",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 18
+    },
+    {
+        "code": "QLN",
+        "name": "Kollam Jn",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 125
+    },
+    {
+        "code": "QLR",
+        "name": "Kallar",
+        "district": "Nilgiris",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "QMRS",
+        "name": "Kayamsar",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "QRP",
+        "name": "Kila Raipur",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 7
+    },
+    {
+        "code": "QRS",
+        "name": "Quarry Sdg",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "QSR",
+        "name": "Kansrao",
+        "district": "Dehradun",
+        "state": "Uttarakhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "QTP",
+        "name": "Quatabpur",
+        "district": "Kaithal",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "QTR",
+        "name": "Kothara",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "QXR",
+        "name": "Kuchesar Road",
+        "district": "Bulandshahr",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    }
+]

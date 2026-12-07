@@ -1,0 +1,3810 @@
+[
+    {
+        "code": "G",
+        "name": "Gondia Jn",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 109
+    },
+    {
+        "code": "GA",
+        "name": "Gudha",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "GAA",
+        "name": "Galan",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GAD",
+        "name": "Gevra Road",
+        "district": "Korba",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "GADG",
+        "name": "Gandhinagar Jai",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GADH",
+        "name": "Goaldih",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "GADJ",
+        "name": "Gandhinagar Jaipur",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 59
+    },
+    {
+        "code": "GADM",
+        "name": "Ganga Dham",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GAE",
+        "name": "Gaipura",
+        "district": "Mirzapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GAG",
+        "name": "Gangaghat",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "GAGA",
+        "name": "Galgalia",
+        "district": "Kishanganj",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "GAH",
+        "name": "Gawnaha",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GAHT",
+        "name": "Ghusia Halt",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GAI",
+        "name": "Gouchhari",
+        "district": "Khagaria",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GAJ",
+        "name": "Ganeshganj",
+        "district": "Damoh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "GAJB",
+        "name": "Gajara Bahara",
+        "district": "Singrauli",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "GAJU",
+        "name": "Gaju Halt",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GAK",
+        "name": "Guakhra",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GAL",
+        "name": "Ghatla",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GALA",
+        "name": "Gunadala",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GALE",
+        "name": "Gankar",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "GAM",
+        "name": "Ganjam",
+        "district": "Ganjam",
+        "state": "Odisha",
+        "trains_passing": 8
+    },
+    {
+        "code": "GAMI",
+        "name": "Gogameri",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "GAMN",
+        "name": "Gamani",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GANG",
+        "name": "Gangaganj",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "GANI",
+        "name": "Gharni",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GANL",
+        "name": "Ghanauli",
+        "district": "Rupnagar",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "GAO",
+        "name": "Gaigaon",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GAP",
+        "name": "Gurpa",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "GAQ",
+        "name": "Ganj Khawaja",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GAR",
+        "name": "Gadarwara",
+        "district": "Narsinghpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 40
+    },
+    {
+        "code": "GARA",
+        "name": "Garha",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "GATD",
+        "name": "Gautamdhara",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "GAU",
+        "name": "Gaur",
+        "district": "Basti",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GAUR",
+        "name": "Gaur",
+        "district": "Basti",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "GAV",
+        "name": "Gavadaka",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GAW",
+        "name": "Gainjahwa",
+        "district": "Balrampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GAX",
+        "name": "Gaganaposh",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GAYA",
+        "name": "Gaya Jn",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 119
+    },
+    {
+        "code": "GB",
+        "name": "Gauri Bazar",
+        "district": "Deoria",
+        "state": "Uttar Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "GBA",
+        "name": "Garhbeta",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 15
+    },
+    {
+        "code": "GBB",
+        "name": "Gubbi",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "GBC",
+        "name": "Godawari Bridge",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GBD",
+        "name": "Gauribidanur",
+        "district": "Chikkaballapura",
+        "state": "Karnataka",
+        "trains_passing": 22
+    },
+    {
+        "code": "GBE",
+        "name": "Gayabari",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "GBG",
+        "name": "Gobardanga",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GBH",
+        "name": "Gurrah Bridge",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GBHA",
+        "name": "Garobigha Halt",
+        "district": "Nawada",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GBJ",
+        "name": "Golbathan",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GBK",
+        "name": "Gopalpur Balkda",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "GBN",
+        "name": "Garh Banaili",
+        "district": "Purnia",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GBP",
+        "name": "Gulabpura",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "GBQ",
+        "name": "Godbhaga",
+        "district": "Bargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "GBRA",
+        "name": "Gobra",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GBRI",
+        "name": "Gobarwahi",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GBRS",
+        "name": "Gobarsanda Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GBX",
+        "name": "Govindpur Road",
+        "district": "Khunti",
+        "state": "Jharkhand",
+        "trains_passing": 6
+    },
+    {
+        "code": "GBY",
+        "name": "Guabari",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GC",
+        "name": "Ghatkopar",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GCAB",
+        "name": "Bhilai G Cabin",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GCCN",
+        "name": "Gurla C Cabin",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GCH",
+        "name": "Gachhipura",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "GCN",
+        "name": "Gocharan",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GCT",
+        "name": "Ghazipur City",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 50
+    },
+    {
+        "code": "GD",
+        "name": "Gonda Jn",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 131
+    },
+    {
+        "code": "GDA",
+        "name": "Godhra Jn",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 70
+    },
+    {
+        "code": "GDB",
+        "name": "Giddarbaha",
+        "district": "Sri Muktsar Sahib",
+        "state": "Punjab",
+        "trains_passing": 12
+    },
+    {
+        "code": "GDBR",
+        "name": "Goonda Bihar",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDCR",
+        "name": "Gadchandur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDD",
+        "name": "Gadra Road",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDE",
+        "name": "Garladinne",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDF",
+        "name": "Ganidham",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDG",
+        "name": "Gadag Jn",
+        "district": "Gadag",
+        "state": "Karnataka",
+        "trains_passing": 40
+    },
+    {
+        "code": "GDGN",
+        "name": "Gaudgaon",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "GDH",
+        "name": "Gidnahali",
+        "district": "Chikkaballapura",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDHA",
+        "name": "Godha",
+        "district": "Aligarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDI",
+        "name": "Gudgeri",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDJ",
+        "name": "Gunda Road Jn",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDK",
+        "name": "Gonda Kachahri",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDKP",
+        "name": "Ghundankhapa",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDL",
+        "name": "Gondal",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 20
+    },
+    {
+        "code": "GDM",
+        "name": "Gudma",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 3
+    },
+    {
+        "code": "GDN",
+        "name": "Gangaikondan",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDO",
+        "name": "Goverdhan",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "GDP",
+        "name": "Gudupulli",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "GDPL",
+        "name": "Gundla Pochampalli",
+        "district": "Medchal Malkajgiri",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDPT",
+        "name": "Gudaparti",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GDQ",
+        "name": "Godamgura",
+        "district": "Vikarabad",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "GDR",
+        "name": "Gudur Jn",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 193
+    },
+    {
+        "code": "GDRA",
+        "name": "Gangadhara",
+        "district": "Karimnagar",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDS",
+        "name": "Giddapahar Siding",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDU",
+        "name": "Gudru Halt",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDV",
+        "name": "Gudivada Jn",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 35
+    },
+    {
+        "code": "GDW",
+        "name": "Gadhwala",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDX",
+        "name": "Ghoksadanga",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "GDY",
+        "name": "Guindy",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "GDYA",
+        "name": "Ghoradongri",
+        "district": "Betul",
+        "state": "Madhya Pradesh",
+        "trains_passing": 41
+    },
+    {
+        "code": "GDZ",
+        "name": "Gundardehi",
+        "district": "Balod",
+        "state": "Chhatisgarh",
+        "trains_passing": 3
+    },
+    {
+        "code": "GEA",
+        "name": "Ghatera",
+        "district": "Damoh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "GEB",
+        "name": "Garh Baruari",
+        "district": "Saharsa",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GED",
+        "name": "Guledagudda Rd",
+        "district": "Bagalkot",
+        "state": "Karnataka",
+        "trains_passing": 6
+    },
+    {
+        "code": "GEDE",
+        "name": "Gede",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "GEG",
+        "name": "Gir Gadhara",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GEK",
+        "name": "Gegal Akhri",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "GELA",
+        "name": "Ghadela",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GEOR",
+        "name": "Gunjaria",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GER",
+        "name": "Geratpur",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 1
+    },
+    {
+        "code": "GFAE",
+        "name": "Garifa",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "GFB",
+        "name": "Gofurabad",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GG",
+        "name": "Gandhigram",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GGA",
+        "name": "Ghoga",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 12
+    },
+    {
+        "code": "GGAR",
+        "name": "Gangadhara",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GGB",
+        "name": "Garhmuktesar Br",
+        "district": "Hapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GGC",
+        "name": "Gangapur City",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 50
+    },
+    {
+        "code": "GGD",
+        "name": "Gullaguda",
+        "district": "Ranga Reddy",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "GGG",
+        "name": "Gangagarh Halt",
+        "district": "Kasganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "GGGS",
+        "name": "Garha",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GGH",
+        "name": "Ghogardiha",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GGJ",
+        "name": "Goshainganj",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 24
+    },
+    {
+        "code": "GGKR",
+        "name": "Govindgarh Khokhar",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GGLE",
+        "name": "Gangatikuri",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "GGM",
+        "name": "Gora Ghuma",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GGN",
+        "name": "Gurgaon",
+        "district": "Gurugram",
+        "state": "Haryana",
+        "trains_passing": 71
+    },
+    {
+        "code": "GGNC",
+        "name": "Ganapur City Gd",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GGNP",
+        "name": "Ganganapalle",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GGO",
+        "name": "Goram Ghat",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "GGP",
+        "name": "Gangnapur",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GGR",
+        "name": "Gangrar",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "GGS",
+        "name": "Ghugus",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GGSY",
+        "name": "Ganga Sahai",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GGT",
+        "name": "Ghunghuti",
+        "district": "Umaria",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "GGTA",
+        "name": "Ghoraghata",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GGV",
+        "name": "Ghovarash Ghona",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GGVT",
+        "name": "Gangavathi",
+        "district": "Koppal",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "GGWA",
+        "name": "Gangwara",
+        "district": "Godda",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "GGY",
+        "name": "Gagariya",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GH",
+        "name": "Ghughuli",
+        "district": "Maharajganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "GHA",
+        "name": "Golehwala",
+        "district": "Faridkot",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHAA",
+        "name": "Ghaghra",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHAI",
+        "name": "Ghatigaon",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHAT",
+        "name": "Ghatingaon",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GHB",
+        "name": "Gahri Bhagi",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHD",
+        "name": "Garwa Road",
+        "district": "Garhwa",
+        "state": "Jharkhand",
+        "trains_passing": 35
+    },
+    {
+        "code": "GHE",
+        "name": "Ghevra",
+        "district": "North West",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHER",
+        "name": "Gher",
+        "district": "Dholpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHG",
+        "name": "Ghagghar",
+        "district": "S.A.S. Nagar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHGL",
+        "name": "Ghagwal",
+        "district": "Samba",
+        "state": "Jammu And Kashmir",
+        "trains_passing": 6
+    },
+    {
+        "code": "GHH",
+        "name": "Garhi Harsaru",
+        "district": "Gurugram",
+        "state": "Haryana",
+        "trains_passing": 14
+    },
+    {
+        "code": "GHI",
+        "name": "Gambhirpura",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHJ",
+        "name": "Gursahaiganj",
+        "district": "Kannauj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "GHL",
+        "name": "Golhalli",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHLE",
+        "name": "Gadadharpur",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHLU",
+        "name": "Ghallu",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHN",
+        "name": "Ghorparan",
+        "district": "Jamui",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHNA",
+        "name": "Gohana",
+        "district": "Sonipat",
+        "state": "Haryana",
+        "trains_passing": 6
+    },
+    {
+        "code": "GHNH",
+        "name": "Ghantikhal Nidhipur",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "GHPU",
+        "name": "Gandhipuram Halt",
+        "district": "Khammam",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "GHQ",
+        "name": "Garhwa",
+        "district": "Garhwa",
+        "state": "Jharkhand",
+        "trains_passing": 15
+    },
+    {
+        "code": "GHR",
+        "name": "Gidhaur",
+        "district": "Jamui",
+        "state": "Bihar",
+        "trains_passing": 19
+    },
+    {
+        "code": "GHRI",
+        "name": "Ghori Halt",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHS",
+        "name": "Guru Harsahai",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "GHSR",
+        "name": "Ghasara Halt",
+        "district": "Auraiya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHT",
+        "name": "Ghaghara Ghat",
+        "district": "Bahraich",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHTI",
+        "name": "Ghantoli",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GHUM",
+        "name": "Ghum",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 3
+    },
+    {
+        "code": "GHX",
+        "name": "Garhara",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 3
+    },
+    {
+        "code": "GHY",
+        "name": "Guwahati",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "trains_passing": 106
+    },
+    {
+        "code": "GHZ",
+        "name": "Garhara Goods M",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GI",
+        "name": "Guduvancheri",
+        "district": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "GIA",
+        "name": "Garia",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GIBP",
+        "name": "Ghoghi Bariarpur",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GID",
+        "name": "Giddalur",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "GIF",
+        "name": "Gani Dham Halt",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GIG",
+        "name": "Gohari Gram Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GIHT",
+        "name": "Gaighat Halt",
+        "district": "Bahraich",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GII",
+        "name": "Gidni",
+        "district": "Jhargram",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "GIL",
+        "name": "Gaisal",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GILA",
+        "name": "Ghiala",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GILL",
+        "name": "Gill",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GIM",
+        "name": "Gandhidham Jn",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GIMB",
+        "name": "Gandhidham Bg",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 43
+    },
+    {
+        "code": "GIMC",
+        "name": "Gandhidham Cabin",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GIN",
+        "name": "Ginigera",
+        "district": "Koppal",
+        "state": "Karnataka",
+        "trains_passing": 4
+    },
+    {
+        "code": "GIO",
+        "name": "Goriyan",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "GIR",
+        "name": "Gainsari Jn",
+        "district": "Balrampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "GIS",
+        "name": "Garhi Sandra",
+        "district": "Dholpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GIT",
+        "name": "Ghorpuri Transh",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GIW",
+        "name": "Girdharpur",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GIZ",
+        "name": "Gidam",
+        "district": "Dakshin Bastar Dantewada",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GJ",
+        "name": "Gangajhari",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GJD",
+        "name": "Gujhandi",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 6
+    },
+    {
+        "code": "GJH",
+        "name": "Goldinganj",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "GJJ",
+        "name": "Gajjelakonda",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GJL",
+        "name": "Gajraula Jn",
+        "district": "Amroha",
+        "state": "Uttar Pradesh",
+        "trains_passing": 22
+    },
+    {
+        "code": "GJMB",
+        "name": "Ganjmuradabad",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GJN",
+        "name": "Gajner",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "GJR",
+        "name": "Gojhariya",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GJS",
+        "name": "Gajsinghpur",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 5
+    },
+    {
+        "code": "GJT",
+        "name": "Gannaghatta",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "GJTA",
+        "name": "Garudijhatia",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "GJUT",
+        "name": "Gangsar Jaitu",
+        "district": "Faridkot",
+        "state": "Punjab",
+        "trains_passing": 14
+    },
+    {
+        "code": "GJW",
+        "name": "Gajuwala",
+        "district": "Fatehabad",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "GK",
+        "name": "Gola Gokaranath",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "GKA",
+        "name": "Gokhula",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GKB",
+        "name": "Ghataka Varana",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GKC",
+        "name": "Gorakhpur Cant",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "GKD",
+        "name": "Gadhakda",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GKG",
+        "name": "Gokalgarh",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "GKH",
+        "name": "Guskara",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 20
+    },
+    {
+        "code": "GKHT",
+        "name": "Gram Kharika",
+        "district": "Vaishali",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "GKJ",
+        "name": "Golakganj",
+        "district": "Dhubri",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "GKJ2",
+        "name": "Gkj2",
+        "district": "0",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "GKK",
+        "name": "Gokak Road",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "GKL",
+        "name": "Gokulpur",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 3
+    },
+    {
+        "code": "GKM",
+        "name": "Gundalukamma",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GKP",
+        "name": "Gorakhpur Jn",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 177
+    },
+    {
+        "code": "GKPE",
+        "name": "Gorakhpur East",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GKPI",
+        "name": "Gate Karepalli",
+        "district": "Khammam",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "GKT",
+        "name": "Gankhera Halt",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GKV",
+        "name": "Gottihalli Halt",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "GKX",
+        "name": "Ghai Kalan",
+        "district": "Moga",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GKY",
+        "name": "Gorakhpur City",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GLA",
+        "name": "Garla",
+        "district": "Mahabubabad",
+        "state": "Telangana",
+        "trains_passing": 4
+    },
+    {
+        "code": "GLBA",
+        "name": "Golabai",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "GLBN",
+        "name": "Gujran Balwa",
+        "district": "Muzaffarnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GLD",
+        "name": "Ghelda",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GLE",
+        "name": "Gajulagudem",
+        "district": "Bhadradri Kothagudem",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "GLG",
+        "name": "Gulabhganj",
+        "district": "Vidisha",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "GLGT",
+        "name": "Golaghat",
+        "district": "Golaghat",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "GLH",
+        "name": "Gulaothi",
+        "district": "Bulandshahr",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GLI",
+        "name": "Galsi",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GLK",
+        "name": "Gola Ka Mandir",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GLKN",
+        "name": "Gugalwa Kirtan",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GLL",
+        "name": "Gill",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GLMA",
+        "name": "Gulma",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "GLNA",
+        "name": "Gulana",
+        "district": "Dausa",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GLP",
+        "name": "Gollaprolu",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GLPT",
+        "name": "Goalpara Town",
+        "district": "Goalpara",
+        "state": "Assam",
+        "trains_passing": 38
+    },
+    {
+        "code": "GLTA",
+        "name": "Gahlota",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "GLU",
+        "name": "Gullipadu",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GLV",
+        "name": "Gulvanchi",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GLY",
+        "name": "Gollapally",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "GM",
+        "name": "Garmadi",
+        "district": "Patan",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GMA",
+        "name": "Gudimetta",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GMAN",
+        "name": "Gumani",
+        "district": "Sahibganj",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "GMC",
+        "name": "Kanpur Goods Marshal",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GMD",
+        "name": "Guramkhedi",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "GMDA",
+        "name": "Gumada",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "GMDN",
+        "name": "Giri Maidan",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 5
+    },
+    {
+        "code": "GMDP",
+        "name": "Gramdadpur",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GME",
+        "name": "Gummandev",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GMG",
+        "name": "Gumgaon",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GMGM",
+        "name": "Gomangalam",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "GMH",
+        "name": "Gamharia",
+        "district": "Saraikela Kharsawan",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "GMI",
+        "name": "Gond Umri",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GMIA",
+        "name": "Gumia",
+        "district": "Bokaro",
+        "state": "Jharkhand",
+        "trains_passing": 4
+    },
+    {
+        "code": "GMK",
+        "name": "Gulma Khola",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GMM",
+        "name": "Gumman",
+        "district": "Solan",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GMMG",
+        "name": "Gram Masagram",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GMN",
+        "name": "Goregaon",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GMO",
+        "name": "Gomoh Jn",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 62
+    },
+    {
+        "code": "GMP",
+        "name": "Garh Madhupur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GMR",
+        "name": "Gahmar",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 26
+    },
+    {
+        "code": "GMS",
+        "name": "Garhmuktesar",
+        "district": "Hapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 13
+    },
+    {
+        "code": "GMTO",
+        "name": "Gumto",
+        "district": "Papum Pare",
+        "state": "Arunachal Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "GMU",
+        "name": "Gauriyamau",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GMX",
+        "name": "Gurmura",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GMZ",
+        "name": "Gumani Hat",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GN",
+        "name": "Gopal Nagar",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNA",
+        "name": "Goneana",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 6
+    },
+    {
+        "code": "GNAN",
+        "name": "Gonda Jn",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNB",
+        "name": "Jnana Bharti Halt",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "GNC",
+        "name": "Gandhinagar Capital",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 10
+    },
+    {
+        "code": "GNCN",
+        "name": "Gurla N Cabin",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GND",
+        "name": "Govindgarh Malk",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "GNDI",
+        "name": "Gondwali",
+        "district": "Sidhi",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNDM",
+        "name": "Gunrajpur Dhama",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNG",
+        "name": "Gauriganj",
+        "district": "Amethi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 30
+    },
+    {
+        "code": "GNGD",
+        "name": "Gangadharpur",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 4
+    },
+    {
+        "code": "GNGL",
+        "name": "Gangauli",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNGR",
+        "name": "Gungrana",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNGT",
+        "name": "Gangatolia",
+        "district": "Seoni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNH",
+        "name": "Gangakher",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 19
+    },
+    {
+        "code": "GNHI",
+        "name": "Gandhi Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNI",
+        "name": "Gourandi",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNJ",
+        "name": "Gunji",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNJB",
+        "name": "Gopinathjew Banikund",
+        "district": "Jagatsinghapur",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "GNJP",
+        "name": "Gokulnagar Joypur",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNK",
+        "name": "Garnokha",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "GNL",
+        "name": "Gongle",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNN",
+        "name": "Gangineni",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNNA",
+        "name": "Gangani",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNND",
+        "name": "Jnandas Kandra",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNO",
+        "name": "Goregaon Road",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "GNP",
+        "name": "Ghanpur",
+        "district": "Jangaon",
+        "state": "Telangana",
+        "trains_passing": 12
+    },
+    {
+        "code": "GNPR",
+        "name": "Gunupur",
+        "district": "Rayagada",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "GNPT",
+        "name": "Ganpatpura",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNQ",
+        "name": "Godhani",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNR",
+        "name": "Gadiganuru",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNRD",
+        "name": "Genoli Road",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNRL",
+        "name": "Gangraul",
+        "district": "Bulandshahr",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "GNS",
+        "name": "Ghonsor",
+        "district": "Seoni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GNSL",
+        "name": "Ghansoli",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNST",
+        "name": "Gandhi Smriti",
+        "district": "Navsari",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "GNT",
+        "name": "Guntur Jn",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 79
+    },
+    {
+        "code": "GNTP",
+        "name": "Gntp",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNTR",
+        "name": "Gauntra Halt",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNU",
+        "name": "Ganaur",
+        "district": "Sonipat",
+        "state": "Haryana",
+        "trains_passing": 15
+    },
+    {
+        "code": "GNV",
+        "name": "Gandevi",
+        "district": "Navsari",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNVR",
+        "name": "Gondwanavisapur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNW",
+        "name": "Gangiwara",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GNZ",
+        "name": "Gahndran",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GO",
+        "name": "Ghoti",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOA",
+        "name": "Gohad Road",
+        "district": "Bhind",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "GOC",
+        "name": "Ponmalai Golden Rock",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 3
+    },
+    {
+        "code": "GOD",
+        "name": "Gidarpindi",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOE",
+        "name": "Ghograpur",
+        "district": "Nalbari",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "GOEP",
+        "name": "Goethals Siding",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOF",
+        "name": "Ghutiari Sharif",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOG",
+        "name": "Ghorghat",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOGH",
+        "name": "Gossaigaon Hat",
+        "district": "Kokrajhar",
+        "state": "Assam",
+        "trains_passing": 12
+    },
+    {
+        "code": "GOGT",
+        "name": "Goghat",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOH",
+        "name": "Garot",
+        "district": "Mandsaur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "GOI",
+        "name": "Gevrai",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOIND",
+        "name": "Goindwal Sahib",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOK",
+        "name": "Gokarna Road",
+        "district": "Uttara Kannada",
+        "state": "Karnataka",
+        "trains_passing": 10
+    },
+    {
+        "code": "GOL",
+        "name": "Goilkera",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 9
+    },
+    {
+        "code": "GOLE",
+        "name": "Gole",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOM",
+        "name": "Gogamukh",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 8
+    },
+    {
+        "code": "GON",
+        "name": "Gotegaon",
+        "district": "Narsinghpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GONR",
+        "name": "Goner Road",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOP",
+        "name": "Gop Jam",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "GOPA",
+        "name": "Ghosipura",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOPG",
+        "name": "Gopalganj",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "GOPL",
+        "name": "Gundla Pochampalli",
+        "district": "Ranga Reddy",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOR",
+        "name": "Gopinathpur",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOS",
+        "name": "Ghosrana",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOT",
+        "name": "Got",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOTD",
+        "name": "Gorintada",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOTN",
+        "name": "Gotan",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 34
+    },
+    {
+        "code": "GOV",
+        "name": "Govindpuri",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOVR",
+        "name": "Govindnagar",
+        "district": "Basti",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GOX",
+        "name": "Gobindpur Dugli",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GOY",
+        "name": "Govindpuri",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "GOZ",
+        "name": "Golsar",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GP",
+        "name": "Raj Gangpur",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 30
+    },
+    {
+        "code": "GPAE",
+        "name": "Guptipara",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "GPB",
+        "name": "Ghatprabha",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 24
+    },
+    {
+        "code": "GPBN",
+        "name": "Gandhi Park Halt",
+        "district": "Nizamabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPC",
+        "name": "Ghatpindrai",
+        "district": "Narsinghpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GPD",
+        "name": "Gummidipundi",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "GPDE",
+        "name": "Gudipudi",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPE",
+        "name": "Gogipothia Halt",
+        "district": "Araria",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPF",
+        "name": "Gauri Phanta",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPH",
+        "name": "Garpos",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 8
+    },
+    {
+        "code": "GPI",
+        "name": "Gajapatinagaram",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "GPJ",
+        "name": "Gorapur",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPK",
+        "name": "Gopalapatnam Ca",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPL",
+        "name": "Gopalpur",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "GPLG",
+        "name": "Gopalpurgram",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPMA",
+        "name": "Gop Mota",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPPR",
+        "name": "Gopalpur",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPR",
+        "name": "Ghorpuri",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 5
+    },
+    {
+        "code": "GPRW",
+        "name": "Ghorpuri West",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPS",
+        "name": "Gojapur Sankheda",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPSA",
+        "name": "Ghatparsia Halt",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPSL",
+        "name": "Gokulpur Saboli Halt",
+        "district": "North East",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPT",
+        "name": "Gopalapatnam",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPU",
+        "name": "Gulapalyamu",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPW",
+        "name": "Ghaunspur",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPX",
+        "name": "Gautampura Road",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPY",
+        "name": "Gangayaplle",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GPZ",
+        "name": "Gohpur",
+        "district": "Biswanath",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "GQD",
+        "name": "Gourdaha (Halt)",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GQL",
+        "name": "Gurla",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "GQLC",
+        "name": "Gurla C Cabin",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GQLD",
+        "name": "Gurla D Cabin",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GQLN",
+        "name": "Gurla N",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GQLW",
+        "name": "Gurla W",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GQN",
+        "name": "Garhani",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "GQR",
+        "name": "Gopal Road",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GR",
+        "name": "Gulbarga",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "GRA",
+        "name": "Gharaunda",
+        "district": "Karnal",
+        "state": "Haryana",
+        "trains_passing": 10
+    },
+    {
+        "code": "GRAE",
+        "name": "Gurap",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRAK",
+        "name": "Garkha",
+        "district": "Kasganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRB",
+        "name": "Garhdhrubeswar",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRBH",
+        "name": "Garea Bihar",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRBL",
+        "name": "Garudubilli",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "GRCP",
+        "name": "G Ramchandrapur",
+        "district": "Kalahandi",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "GRD",
+        "name": "Giridih",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRE",
+        "name": "Gola Road",
+        "district": "Ramgarh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRF",
+        "name": "Gambhiri Road",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRFB",
+        "name": "Gambhir Br",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRG",
+        "name": "Guwarighat",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GRH",
+        "name": "Ghorasahan",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "GRHM",
+        "name": "Gir Hadmatiya",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRHX",
+        "name": "Garra",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRI",
+        "name": "Guriya",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRJ",
+        "name": "Gatra Halt",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRJA",
+        "name": "Gorinja",
+        "district": "Devbhoomi Dwarka",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRKA",
+        "name": "Gurha Kemla",
+        "district": "Mahendragarh",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRKN",
+        "name": "Gorakhnath",
+        "district": "Jagatsinghapur",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "GRL",
+        "name": "Goraul",
+        "district": "Vaishali",
+        "state": "Bihar",
+        "trains_passing": 11
+    },
+    {
+        "code": "GRM",
+        "name": "Garhmau",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRMA",
+        "name": "Ghormara",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "GRMP",
+        "name": "Gangarampur",
+        "district": "Dakshin Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 7
+    },
+    {
+        "code": "GRMR",
+        "name": "Garhi Manikpur",
+        "district": "Pratapgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "GRMT",
+        "name": "Gur Market",
+        "district": "Kolhapur",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "GRN",
+        "name": "Gurnay",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRNA",
+        "name": "Gurhanwa",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRO",
+        "name": "Gurra",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "GRP",
+        "name": "Gangpur",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRPA",
+        "name": "Garhpura",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRR",
+        "name": "Gorphar",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRRG",
+        "name": "Gurli Ramgarhwa",
+        "district": "Maharajganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRRU",
+        "name": "Guraru",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 16
+    },
+    {
+        "code": "GRS",
+        "name": "Gurusar Sutlani",
+        "district": "Sri Muktsar Sahib",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRTA",
+        "name": "Goratiya",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRU",
+        "name": "Garopara",
+        "district": "Alipurduar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRV",
+        "name": "Gohlwar Varpal",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRW",
+        "name": "Ghorawadi",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRWD",
+        "name": "Ghorawadi",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GRX",
+        "name": "Gaura",
+        "district": "Pratapgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GRY",
+        "name": "Goraya",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 5
+    },
+    {
+        "code": "GRZ",
+        "name": "Gurthuri",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "GS",
+        "name": "Godhaneshwar",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GSA",
+        "name": "Guagachha",
+        "district": "Barpeta",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "GSB",
+        "name": "Garna Sahib",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GSD",
+        "name": "Ghosunda",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "GSDH",
+        "name": "Garsanda Halt",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GSGB",
+        "name": "Gosaingram",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "GSGJ",
+        "name": "Ghausganj",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GSI",
+        "name": "Ghosi",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GSK",
+        "name": "Ghusia Kalan Halt",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "GSL",
+        "name": "Godapiasal",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 3
+    },
+    {
+        "code": "GSNG",
+        "name": "Gosain Gram",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GSO",
+        "name": "Ghaso",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "GSP",
+        "name": "Gurdaspur",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "trains_passing": 12
+    },
+    {
+        "code": "GSPR",
+        "name": "Gosalpur",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "GSQ",
+        "name": "Guir Saranga",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GSR",
+        "name": "Garhshankar",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GSRM",
+        "name": "Gauri Sriram",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GSW",
+        "name": "Gursar Shnewala",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GSX",
+        "name": "Gandhi Smrak Rd",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GSY",
+        "name": "Ghanshyamgadh",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GT",
+        "name": "Ghatkesar",
+        "district": "Medchal Malkajgiri",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "GTA",
+        "name": "Golanthra",
+        "district": "Ganjam",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTBN",
+        "name": "Guru Tegh Bahadur Nagar",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTD",
+        "name": "Gourinathdham",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTE",
+        "name": "Gothaj",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTF",
+        "name": "Gumthal",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTG",
+        "name": "Gitaldaha",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTH",
+        "name": "Ghanta",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTI",
+        "name": "Ghutai",
+        "district": "Mahoba",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GTJT",
+        "name": "Getor Jagatpura",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 19
+    },
+    {
+        "code": "GTK",
+        "name": "Ghutku",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 6
+    },
+    {
+        "code": "GTKD",
+        "name": "Gerita Kolvada",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTL",
+        "name": "Guntakal Jn",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 109
+    },
+    {
+        "code": "GTLJ",
+        "name": "Guntakal Jn",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTLM",
+        "name": "Gotlam",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTLW",
+        "name": "Guntakal West",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTM",
+        "name": "Ghatampur",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "GTNR",
+        "name": "Gomati Nagar",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 11
+    },
+    {
+        "code": "GTP",
+        "name": "Ghat Puri",
+        "district": "Budaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "GTQ",
+        "name": "Gumtali Halt",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTR",
+        "name": "Mumbai Grant Road",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTRA",
+        "name": "Gotra Halt",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "GTS",
+        "name": "Ghatsila",
+        "district": "Purbi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 22
+    },
+    {
+        "code": "GTST",
+        "name": "Gautamsthan",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 1
+    },
+    {
+        "code": "GTT",
+        "name": "Gomta",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "GTU",
+        "name": "Ghat Nandur",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "GTW",
+        "name": "Gatora",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTWD",
+        "name": "Ghatwad",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTX",
+        "name": "Gothangam",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GTY",
+        "name": "Gola Pati",
+        "district": "Damoh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GUA",
+        "name": "Gua",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "GUB",
+        "name": "Gularbhoj",
+        "district": "Udham Singh Nagar",
+        "state": "Uttarakhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "GUD",
+        "name": "Galudih",
+        "district": "Purbi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 4
+    },
+    {
+        "code": "GUDM",
+        "name": "Gudum",
+        "district": "Uttar Bastar Kanker",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GUG",
+        "name": "Garh Jaipur",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "GUH",
+        "name": "Guldhar",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GUJ",
+        "name": "Gunja",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GUK",
+        "name": "Guntakonduru",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GUL",
+        "name": "Gujjangivalasa",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GULR",
+        "name": "Guler",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GUMA",
+        "name": "Guma",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GUMI",
+        "name": "Gorumahisani",
+        "district": "Mayurbhanj",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "GUNA",
+        "name": "Guna",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 56
+    },
+    {
+        "code": "GUNS",
+        "name": "Ghunas",
+        "district": "Barnala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GUP",
+        "name": "Gauripur",
+        "district": "Dhubri",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "GUP2",
+        "name": "Gup2",
+        "district": "0",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "GUR",
+        "name": "Ganagapur Road",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 12
+    },
+    {
+        "code": "GURN",
+        "name": "Gurudas Nagar",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GUS",
+        "name": "Ghumasan",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GUSB",
+        "name": "Ghumasan Bg",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GUU",
+        "name": "Gundratimadugu",
+        "district": "Mahabubabad",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "GUV",
+        "name": "Guruvayur",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "trains_passing": 4
+    },
+    {
+        "code": "GUX",
+        "name": "Gurhi",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GUZ",
+        "name": "Gumani Hat",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "GV",
+        "name": "Mumbai Govandi",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "GVA",
+        "name": "Ganguwada",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GVB",
+        "name": "Guneru Bamori",
+        "district": "Ashoknagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "GVD",
+        "name": "Gholvad",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "GVDP",
+        "name": "Govindpur Ph",
+        "district": "Purbi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "GVG",
+        "name": "Govindgarh",
+        "district": "Fatehgarh Sahib",
+        "state": "Punjab",
+        "trains_passing": 10
+    },
+    {
+        "code": "GVH",
+        "name": "Govind Garh",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "GVI",
+        "name": "Garividi",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "GVL",
+        "name": "Gudlavalleru",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "GVMH",
+        "name": "Gangavaram",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GVMR",
+        "name": "Govindi Marwar",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "GVN",
+        "name": "Godavari",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "GVP",
+        "name": "Gate Vanampalli",
+        "district": "Vikarabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "GVR",
+        "name": "Goresuar",
+        "district": "Baksa",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "GVV",
+        "name": "Galvav",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "GW",
+        "name": "Girwar",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "GWA",
+        "name": "Ganj Dundwara",
+        "district": "Kasganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "GWD",
+        "name": "Gadwal",
+        "district": "Jogulamba Gadwal",
+        "state": "Telangana",
+        "trains_passing": 38
+    },
+    {
+        "code": "GWE",
+        "name": "Ghotgewadi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GWH",
+        "name": "Ghoshawar",
+        "district": "Vaishali",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "GWL",
+        "name": "Gwalior Jn",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 167
+    },
+    {
+        "code": "GWM",
+        "name": "Gannavaram",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "GWO",
+        "name": "Gwalior",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GWP",
+        "name": "Gangawapur Halt",
+        "district": "Kannauj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GWS",
+        "name": "Gaushala",
+        "district": "Udham Singh Nagar",
+        "state": "Uttarakhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "GWSB",
+        "name": "Goindwal Sahib",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GWV",
+        "name": "Gowdavalli",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 4
+    },
+    {
+        "code": "GWYR",
+        "name": "Greenways Road",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "GXG",
+        "name": "Geong",
+        "district": "Kaithal",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "GY",
+        "name": "Gooty Jn",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 85
+    },
+    {
+        "code": "GYJ",
+        "name": "Gooty Junction Cabin",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GYL",
+        "name": "Gharyala",
+        "district": "Tarn Taran",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GYM",
+        "name": "Gudiyattam",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 20
+    },
+    {
+        "code": "GYN",
+        "name": "Gyanpur Road",
+        "district": "Bhadohi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 38
+    },
+    {
+        "code": "GYT",
+        "name": "Gypsum Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "GZA",
+        "name": "Gurujalas",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GZB",
+        "name": "Ghaziabad",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 176
+    },
+    {
+        "code": "GZH",
+        "name": "Gulzarbagh",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 10
+    },
+    {
+        "code": "GZKA",
+        "name": "Gzka",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "GZL",
+        "name": "Gazulapalli",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "GZM",
+        "name": "Gour Malda",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "GZN",
+        "name": "New Ghaziabad",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 7
+    },
+    {
+        "code": "GZO",
+        "name": "Gazole",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 7
+    },
+    {
+        "code": "GZS",
+        "name": "Giani Zail Singh Sandhwan",
+        "district": "Faridkot",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "GZT",
+        "name": "Ghazipur Ghat",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    }
+]

@@ -1,0 +1,478 @@
+[
+    {
+        "code": "EC28",
+        "name": "Pura Halt",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "EC31",
+        "name": "Kharuara Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "EC32",
+        "name": "Imlibhaga Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "ED",
+        "name": "Erode Jn",
+        "district": "Erode",
+        "state": "Tamil Nadu",
+        "trains_passing": 169
+    },
+    {
+        "code": "ED-DLS",
+        "name": "Erode Diesel Loco Shed",
+        "district": "Erode",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "EDA",
+        "name": "Itwan Dundaila",
+        "district": "Banda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "EDD",
+        "name": "Edduladoddi",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "EDG",
+        "name": "Eden Gardens",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "EDN",
+        "name": "Edamann",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "EDP",
+        "name": "Edapalayam Halt",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "EDU",
+        "name": "Eriodu",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "EE",
+        "name": "Eluru",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 149
+    },
+    {
+        "code": "EGT",
+        "name": "Egattur Halt",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "EGU",
+        "name": "Iranagallu",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "EGW",
+        "name": "Magarwara",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "EKC",
+        "name": "Ekchari",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 10
+    },
+    {
+        "code": "EKH",
+        "name": "Eksari Halt",
+        "district": "Sheikhpura",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "EKI",
+        "name": "Eklakhi",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 11
+    },
+    {
+        "code": "EKL",
+        "name": "Ekdil",
+        "district": "Etawah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "EKM",
+        "name": "Ekambarakuppam",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "EKMA",
+        "name": "Ekma",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 14
+    },
+    {
+        "code": "EKN",
+        "name": "Ezhukone",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "EKR",
+        "name": "Ekangarsarai",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "EL",
+        "name": "Elamanur",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ELG",
+        "name": "Elangakurichi",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ELL",
+        "name": "Eraligu",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "ELM",
+        "name": "Elimala",
+        "district": "Kannur",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "ELP",
+        "name": "Achalpur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ELR",
+        "name": "Elavur",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "EM",
+        "name": "Ekma",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "EN",
+        "name": "Isand",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "ENB",
+        "name": "Ellenabad",
+        "district": "Sirsa",
+        "state": "Haryana",
+        "trains_passing": 6
+    },
+    {
+        "code": "ENBG",
+        "name": "Isand Bg",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "ENR",
+        "name": "Ennore",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "EOC",
+        "name": "Udl East Outer Cabin",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "EOCM",
+        "name": "Eocm",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "EPR",
+        "name": "Mumbai Elphinstone Road",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "ER08",
+        "name": "Kalinagar",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ERC",
+        "name": "Erich Road",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "ERG",
+        "name": "Ernakulam (Goods)",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "ERL",
+        "name": "Eraniel",
+        "district": "Kanyakumari",
+        "state": "Tamil Nadu",
+        "trains_passing": 10
+    },
+    {
+        "code": "ERM",
+        "name": "Ernakulam Marsh",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ERMC",
+        "name": "Ernakulam Marsh",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ERMD",
+        "name": "Ernakulam Marsh",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ERN",
+        "name": "Ernakulam Town",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 84
+    },
+    {
+        "code": "ERNC",
+        "name": "Ernakulam Town",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "ERS",
+        "name": "Ernakulam Jn",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 107
+    },
+    {
+        "code": "ERSC",
+        "name": "Ernakulam Jn C",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "ERSD",
+        "name": "Ernakulam D Cabin",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "ERSS",
+        "name": "Ernakulam",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ESC",
+        "name": "Central",
+        "district": "Firozabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ESDS",
+        "name": "Er Store Depot",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "ESV",
+        "name": "Isivi",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ET",
+        "name": "Itarsi Jn",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 320
+    },
+    {
+        "code": "ETAH",
+        "name": "Etah",
+        "district": "Etah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "ETB",
+        "name": "Itarsi B Cabin",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ETBC",
+        "name": "Itarsi B Cabin",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ETF",
+        "name": "Itarsi F Cabin",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ETK",
+        "name": "Etakkot",
+        "district": "Kannur",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "ETM",
+        "name": "Ettumanur",
+        "district": "Kottayam",
+        "state": "Kerala",
+        "trains_passing": 4
+    },
+    {
+        "code": "ETMD",
+        "name": "Ettimadai",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "ETP",
+        "name": "Ettapur Road",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "ETR",
+        "name": "Elattur",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "ETUE",
+        "name": "Etmadpur",
+        "district": "Firozabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "ETW",
+        "name": "Etawah",
+        "district": "Etawah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 64
+    },
+    {
+        "code": "ETYD",
+        "name": "Empty Yard",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "EVA",
+        "name": "Edavai",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "EZP",
+        "name": "Ezhuppunna",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 0
+    }
+]

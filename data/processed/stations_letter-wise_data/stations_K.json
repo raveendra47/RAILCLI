@@ -1,0 +1,8479 @@
+[
+    {
+        "code": "K",
+        "name": "Block Hut K",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAA",
+        "name": "Kaurara",
+        "district": "Firozabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAD",
+        "name": "Khandala",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 11
+    },
+    {
+        "code": "KADH",
+        "name": "Khairadih Halt",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KADI",
+        "name": "Kadi",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KADL",
+        "name": "Kumradol",
+        "district": "Godda",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KADM",
+        "name": "Kukkadam",
+        "district": "Nalgonda",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KADR",
+        "name": "Kadiyadra",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAG",
+        "name": "Kodaganur",
+        "district": "Davanagere",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAGA",
+        "name": "Kurhagada",
+        "district": "Hazaribagh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAGR",
+        "name": "Kagangarh",
+        "district": "Mansa",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAH",
+        "name": "Kalhar",
+        "district": "Vidisha",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "KAI",
+        "name": "Kairla",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "KAJ",
+        "name": "Kaliyanganj",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "KAJG",
+        "name": "Karanjgaon",
+        "district": "Aurangabad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "KAK",
+        "name": "Khakhi Jaliya",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAKN",
+        "name": "Kaimarkalan",
+        "district": "Sheopur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAL",
+        "name": "Kallal",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "KALD",
+        "name": "Kalanad",
+        "district": "Kasaragod",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KALE",
+        "name": "Kalay",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 0
+    },
+    {
+        "code": "KALI",
+        "name": "Kaili",
+        "district": "Hapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KALN",
+        "name": "Kalana",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "KALS",
+        "name": "Kalas Halt",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAMA",
+        "name": "Kamta Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAMG",
+        "name": "Kamakhyaguri",
+        "district": "Alipurduar",
+        "state": "West Bengal",
+        "trains_passing": 8
+    },
+    {
+        "code": "KAMP",
+        "name": "Kamalpur",
+        "district": "Bulandshahr",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KAMR",
+        "name": "Khurrampur",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAMU",
+        "name": "Karumathur Halt",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAN",
+        "name": "Khana Jn",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "KAND",
+        "name": "Kandla",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KANG",
+        "name": "Karan Nagar",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KANJ",
+        "name": "Kanil",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KANL",
+        "name": "Khana Link Cabin",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KANO",
+        "name": "Kanoh",
+        "district": "Hamirpur",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KANS",
+        "name": "Kansiya Nes",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAO",
+        "name": "Kalubathan",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "KAOT",
+        "name": "Kaotha",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAP",
+        "name": "Kalianpur",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 7
+    },
+    {
+        "code": "KAPE",
+        "name": "Kakapore",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAPG",
+        "name": "Kalupara Ghat",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 14
+    },
+    {
+        "code": "KAPP",
+        "name": "Khariapipra Halt",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAQ",
+        "name": "Kolanukonda",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAR",
+        "name": "Karna",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KARD",
+        "name": "Kaman Road",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KARH",
+        "name": "Kakraha Rest House",
+        "district": "Bahraich",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KARJ",
+        "name": "Karjhausa",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KARK",
+        "name": "Karaikkurichi",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KARO",
+        "name": "Khario Ph",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KARR",
+        "name": "Kharar",
+        "district": "S.A.S. Nagar",
+        "state": "Punjab",
+        "trains_passing": 4
+    },
+    {
+        "code": "KART",
+        "name": "Kiratpur Sahib",
+        "district": "Rupnagar",
+        "state": "Punjab",
+        "trains_passing": 6
+    },
+    {
+        "code": "KAS",
+        "name": "Kankret",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KASH",
+        "name": "Kulthamabdullashah Halt",
+        "district": "Shahid Bhagat Singh Nagar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KASR",
+        "name": "Kanas Road",
+        "district": "Puri",
+        "state": "Odisha",
+        "trains_passing": 5
+    },
+    {
+        "code": "KASU",
+        "name": "Kasu",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAT",
+        "name": "Khatauli",
+        "district": "Muzaffarnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 11
+    },
+    {
+        "code": "KATA",
+        "name": "Katili",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KATB",
+        "name": "Khatkura",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KATI",
+        "name": "Kanthi P H",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 16
+    },
+    {
+        "code": "KATL",
+        "name": "Katol",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 26
+    },
+    {
+        "code": "KATR",
+        "name": "Katariya",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAU",
+        "name": "Kachna",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAUA",
+        "name": "Kathautia",
+        "district": "Hazaribagh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAV",
+        "name": "Kalamna",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAVI",
+        "name": "Kavi",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAVM",
+        "name": "Kathivakkam",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAVR",
+        "name": "Kalavur Halt",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAW",
+        "name": "Khajri",
+        "district": "Shivpuri",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAWL",
+        "name": "Kandwal Halt",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAWR",
+        "name": "Karwar",
+        "district": "Uttara Kannada",
+        "state": "Karnataka",
+        "trains_passing": 69
+    },
+    {
+        "code": "KAWT",
+        "name": "Kanwat",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "KAY",
+        "name": "Karaimadai",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "KAYI",
+        "name": "Kaydi Halt",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KAYR",
+        "name": "Kayar",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "KB",
+        "name": "Khairabad Awadh",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KBA",
+        "name": "Kurabalakota",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KBC",
+        "name": "Kiul Bridge",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KBE",
+        "name": "Kurebhar",
+        "district": "Sultanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KBGB",
+        "name": "Komagata Maru Budge Budge",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KBGH",
+        "name": "Karea Kadambagachi",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KBGN",
+        "name": "Khubagaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KBH",
+        "name": "Khandbaara",
+        "district": "Nandurbar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KBI",
+        "name": "Kambrganvi",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KBJ",
+        "name": "Kantabanji",
+        "district": "Balangir",
+        "state": "Odisha",
+        "trains_passing": 30
+    },
+    {
+        "code": "KBK",
+        "name": "Khamil Ghat",
+        "district": "Rajsamand",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "KBKN",
+        "name": "Khabra Kalan",
+        "district": "Fatehabad",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KBL",
+        "name": "Koppal",
+        "district": "Koppal",
+        "state": "Karnataka",
+        "trains_passing": 22
+    },
+    {
+        "code": "KBM",
+        "name": "Kotabommali",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "KBN",
+        "name": "Karbigwan",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KBP",
+        "name": "Kuberpur",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KBPR",
+        "name": "Kabakaputtur",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 14
+    },
+    {
+        "code": "KBQ",
+        "name": "Kumrabad Rohini",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 3
+    },
+    {
+        "code": "KBR",
+        "name": "Kabrai",
+        "district": "Mahoba",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KBRV",
+        "name": "Kanjari Boriyav",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 8
+    },
+    {
+        "code": "KBS",
+        "name": "Kusmuda Block Station",
+        "district": "Korba",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KBSH",
+        "name": "Krishna Ballabh",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KBSN",
+        "name": "Kasbe Sukene",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KBT",
+        "name": "Kadambattur",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KBU",
+        "name": "Kasu Begu",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KBV",
+        "name": "Khan Bhankri",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KBY",
+        "name": "Khoirabari",
+        "district": "Udalguri",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "KCA",
+        "name": "Kuchman",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "KCAB",
+        "name": "K Cabin Bondamunda",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KCB",
+        "name": "Kuslamb",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KCC",
+        "name": "Krishna Canal",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "KCCN",
+        "name": "Kccn",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KCD",
+        "name": "Kurichedu",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KCE",
+        "name": "Mumbai Kings Circle",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KCF",
+        "name": "Kalchini",
+        "district": "Alipurduar",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "KCG",
+        "name": "Kacheguda",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 63
+    },
+    {
+        "code": "KCH",
+        "name": "Kasim Kota Halt",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KCHA",
+        "name": "Karchiya",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KCHV",
+        "name": "Kachchanvilai",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KCI",
+        "name": "Kallkiri",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 7
+    },
+    {
+        "code": "KCJ",
+        "name": "Kasimpur",
+        "district": "Amethi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "KCKI",
+        "name": "Keckhi",
+        "district": "Palamu",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "KCLA",
+        "name": "Kenchanalu Halt",
+        "district": "Shivamogga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KCM",
+        "name": "Kalasumudram",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KCN",
+        "name": "Karchana",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KCNR",
+        "name": "Kachnara Road",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KCO",
+        "name": "Kachhia Bridge",
+        "district": "Budaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KCP",
+        "name": "Kalgupur",
+        "district": "Bidar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KCR",
+        "name": "Khonker",
+        "district": "Shivpuri",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KCT",
+        "name": "Kirakat",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KCU",
+        "name": "Kachhiaa",
+        "district": "Budaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KCV",
+        "name": "Krishnachandrapur",
+        "district": "Mayurbhanj",
+        "state": "Odisha",
+        "trains_passing": 4
+    },
+    {
+        "code": "KCVL",
+        "name": "Kochuveli",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 34
+    },
+    {
+        "code": "KCY",
+        "name": "Koichor",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "KCYN",
+        "name": "Kachhiyana Halt",
+        "district": "Sheikhpura",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KCZ",
+        "name": "Kairon",
+        "district": "Tarn Taran",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KD",
+        "name": "Kundarkhi",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDAG",
+        "name": "Kyatsandra Goods Terminal",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDBA",
+        "name": "Kodimbala Halt",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDBM",
+        "name": "Khed Brahma",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDBR",
+        "name": "Khadki Bazar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDBS",
+        "name": "Kotda Bavishi",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDCR",
+        "name": "Sanvardam Crchm",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDE",
+        "name": "Koradacheri",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDER",
+        "name": "Kunder Halt",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDF",
+        "name": "Khundaur",
+        "district": "Pratapgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KDG",
+        "name": "Kedgaon",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "KDGH",
+        "name": "Kodigehalli",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "KDGI",
+        "name": "Kudgi",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "KDGL",
+        "name": "Kondrapol",
+        "district": "Nalgonda",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDH",
+        "name": "Khardaha",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDHA",
+        "name": "Karchha",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KDHI",
+        "name": "Kaladehi",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KDHL",
+        "name": "Kundhela",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDHN",
+        "name": "Kandharan Halt",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDI",
+        "name": "Kundli",
+        "district": "Botad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDJ",
+        "name": "Khudaganj",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDJR",
+        "name": "Kendujhargarh",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 6
+    },
+    {
+        "code": "KDK",
+        "name": "Kohdad",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDKC",
+        "name": "Kandivli Emu Shed",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDKN",
+        "name": "Kendukana",
+        "district": "Kamrup",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "KDL",
+        "name": "Kankroli",
+        "district": "Rajsamand",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "KDLG",
+        "name": "Kundalgarh",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDLP",
+        "name": "Kandla Port",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDLR",
+        "name": "Kandel Road",
+        "district": "Kalahandi",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDM",
+        "name": "Kesamudram",
+        "district": "Mahabubabad",
+        "state": "Telangana",
+        "trains_passing": 20
+    },
+    {
+        "code": "KDMD",
+        "name": "Kandambakkam",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDMR",
+        "name": "Kodiyar Mandir",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDN",
+        "name": "Kudatini",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDNL",
+        "name": "Kadaynallur",
+        "district": "Tenkasi",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "KDO",
+        "name": "Kadakola",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "KDP",
+        "name": "Kondapuram",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "KDPA",
+        "name": "Khadapa",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDPR",
+        "name": "Kumedpur",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 19
+    },
+    {
+        "code": "KDPS",
+        "name": "Kadipur Sani Ha",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDQ",
+        "name": "Kadipur",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDRA",
+        "name": "Kadampura",
+        "district": "Supaul",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDRD",
+        "name": "Khuldil Road",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDRI",
+        "name": "Kendri",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDRK",
+        "name": "Kondrapole",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDRL",
+        "name": "Kondrapol",
+        "district": "Nalgonda",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDRP",
+        "name": "Kandarpur",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "KDS",
+        "name": "Kasunda Jn",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "KDSB",
+        "name": "Khadur Sahib",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDSD",
+        "name": "Kudsad",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDT",
+        "name": "Khadarpet",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDTN",
+        "name": "Kadethan",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "KDTR",
+        "name": "Kirodimalnagar",
+        "district": "Raigarh",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDTY",
+        "name": "Kaduturutti Halt",
+        "district": "Kottayam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDU",
+        "name": "Kadambur",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 8
+    },
+    {
+        "code": "KDUH",
+        "name": "Kunduru",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDV",
+        "name": "Khadavli",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDX",
+        "name": "Kadabari Hat",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDY",
+        "name": "Kettandapatti",
+        "district": "Tirupattur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDYA",
+        "name": "Kadarpur",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KDZ",
+        "name": "Kandaghat",
+        "district": "Solan",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KE",
+        "name": "Khardi",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KEA",
+        "name": "Katra Up",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "KEB",
+        "name": "Karambeli",
+        "district": "Valsad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KEC",
+        "name": "Kesimpa",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KED",
+        "name": "Kenduapada",
+        "district": "Bhadrak",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "KEE",
+        "name": "Kaseetar",
+        "district": "Jamtara",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KEF",
+        "name": "Krishnama Kona",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KEG",
+        "name": "Karengi",
+        "district": "Budaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KEH",
+        "name": "Kapseti",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "KEI",
+        "name": "Kashi",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 24
+    },
+    {
+        "code": "KEJ",
+        "name": "Kathleeghat",
+        "district": "Shimla",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KEK",
+        "name": "Karkheli",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "KEM",
+        "name": "Kem",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 7
+    },
+    {
+        "code": "KEMA",
+        "name": "Kukma",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "KEMK",
+        "name": "Khem Karan",
+        "district": "Tarn Taran",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KEMP",
+        "name": "Kempalsad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KEMR",
+        "name": "Kemri",
+        "district": "Rampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KEN",
+        "name": "Kotala",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KEP",
+        "name": "Kelanpur",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KEPR",
+        "name": "Koiripur",
+        "district": "Sultanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "KEQ",
+        "name": "Kachhpura",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KER",
+        "name": "Kirihrapur",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KERD",
+        "name": "Kujang Erasama",
+        "district": "Jagatsinghapur",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KES",
+        "name": "Kesri",
+        "district": "Ambala",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "KESR",
+        "name": "Kesri Singhpur",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 5
+    },
+    {
+        "code": "KETI",
+        "name": "Keoti",
+        "district": "Uttar Bastar Kanker",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KEV",
+        "name": "Kela Devi",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KEX",
+        "name": "Khekra",
+        "district": "Baghpat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KEY",
+        "name": "Kagankarai",
+        "district": "Tirupattur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KEZ",
+        "name": "Kelzar",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KFA",
+        "name": "Koparia",
+        "district": "Saharsa",
+        "state": "Bihar",
+        "trains_passing": 12
+    },
+    {
+        "code": "KFC",
+        "name": "Kalpattichatram",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KFD",
+        "name": "Karanjadi",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "KFE",
+        "name": "Kurikad",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 4
+    },
+    {
+        "code": "KFF",
+        "name": "Kolda",
+        "district": "Nandurbar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KFG",
+        "name": "Khorabar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KFH",
+        "name": "Katphal",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KFI",
+        "name": "Kappil",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KFK",
+        "name": "Katka",
+        "district": "Mirzapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KFN",
+        "name": "Kanor",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KFP",
+        "name": "Kukra Khapa",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KFPR",
+        "name": "Kafurpur",
+        "district": "Amroha",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KFQ",
+        "name": "Kumaranallur",
+        "district": "Kottayam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KFT",
+        "name": "Kajri",
+        "district": "Palamu",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KFU",
+        "name": "Kohand",
+        "district": "Karnal",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KFV",
+        "name": "Kundara East",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KFX",
+        "name": "Kochewahi",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KFY",
+        "name": "Karapgaon",
+        "district": "Narsinghpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KGA",
+        "name": "Khaga",
+        "district": "Fatehpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 13
+    },
+    {
+        "code": "KGB",
+        "name": "Kargi Road",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 15
+    },
+    {
+        "code": "KGBC",
+        "name": "Karimganj Bypass Cabin",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGBS",
+        "name": "Kishangarh Balawas",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGD",
+        "name": "Kalligudi",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGE",
+        "name": "Katangi",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGF",
+        "name": "Kathghar",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGFE",
+        "name": "Kathghar East",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGFL",
+        "name": "Kathghar Left",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGFR",
+        "name": "Kathghar Right Bank",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGG",
+        "name": "Khagaria Jn",
+        "district": "Khagaria",
+        "state": "Bihar",
+        "trains_passing": 93
+    },
+    {
+        "code": "KGH",
+        "name": "Kotegangur",
+        "district": "Shivamogga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGI",
+        "name": "Kengeri",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 44
+    },
+    {
+        "code": "KGIH",
+        "name": "Kalgurki Halt",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "KGK",
+        "name": "Kankurgachhi Road",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGKD",
+        "name": "Kang Khurd",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGL",
+        "name": "Kupgal",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "KGLE",
+        "name": "Khagraghat Road",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 21
+    },
+    {
+        "code": "KGM",
+        "name": "Kathgodam",
+        "district": "Nainital",
+        "state": "Uttarakhand",
+        "trains_passing": 18
+    },
+    {
+        "code": "KGMR",
+        "name": "Kangra Mandir",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGN",
+        "name": "Kurseong",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "KGNH",
+        "name": "Kargaon Halt",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGP",
+        "name": "Kharagpur Jn",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 201
+    },
+    {
+        "code": "KGPW",
+        "name": "Kharagpur Workshop",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGQ",
+        "name": "Kasaragod",
+        "district": "Kasaragod",
+        "state": "Kerala",
+        "trains_passing": 87
+    },
+    {
+        "code": "KGRA",
+        "name": "Kangra",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGS",
+        "name": "Khongsara",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 6
+    },
+    {
+        "code": "KGT",
+        "name": "Kauriyalaghat Halt",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGV",
+        "name": "Konagayalli",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGVE",
+        "name": "Konagavalli Halt",
+        "district": "Shivamogga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGVL",
+        "name": "Kadagaravalli",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "KGW",
+        "name": "Kariganuru",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGWD",
+        "name": "Kagwad",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGX",
+        "name": "Kanginhal",
+        "district": "Gadag",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "KGY",
+        "name": "Kulgachia",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KGZ",
+        "name": "Karunguzhi",
+        "district": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KH",
+        "name": "Kahiliya",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KHA",
+        "name": "Khaigaon",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KHAG",
+        "name": "Kharghar",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHAI",
+        "name": "Khirai",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHAR",
+        "name": "Khar",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHAT",
+        "name": "Khat",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHBJ",
+        "name": "Khanna Banjari",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "KHBV",
+        "name": "Kharbao",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHC",
+        "name": "Khorana",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHCN",
+        "name": "Khinchan",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHD",
+        "name": "Khodiyar",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHDA",
+        "name": "Khandia",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHDB",
+        "name": "Khodiyar",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "KHDH",
+        "name": "Karahdih Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHDI",
+        "name": "Khanderi",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHDP",
+        "name": "Khudlapur",
+        "district": "Kannauj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHDR",
+        "name": "Khandrai",
+        "district": "Sonipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHE",
+        "name": "Kankather",
+        "district": "Amroha",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHED",
+        "name": "Khed",
+        "district": "Ratnagiri",
+        "state": "Maharashtra",
+        "trains_passing": 57
+    },
+    {
+        "code": "KHF",
+        "name": "Khantapara",
+        "district": "Balasore",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHGP",
+        "name": "Khargapur",
+        "district": "Tikamgarh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "KHGR",
+        "name": "Kashinagar Halt",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHH",
+        "name": "Kichha",
+        "district": "Udham Singh Nagar",
+        "state": "Uttarakhand",
+        "trains_passing": 12
+    },
+    {
+        "code": "KHHJ",
+        "name": "Khatkar Kalan",
+        "district": "Shahid Bhagat Singh Nagar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHI",
+        "name": "Kurhani",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "KHJ",
+        "name": "Khajraha",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHJA",
+        "name": "Khanja Halt",
+        "district": "Azamgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHKN",
+        "name": "Khera Kalan",
+        "district": "North West",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHKT",
+        "name": "Khotkhoti",
+        "district": "Karbi Anglong",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHLL",
+        "name": "Ketohalli",
+        "district": "Ramanagara",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "KHM",
+        "name": "Kusmhi",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KHMA",
+        "name": "Khatima",
+        "district": "Udham Singh Nagar",
+        "state": "Uttarakhand",
+        "trains_passing": 6
+    },
+    {
+        "code": "KHMP",
+        "name": "Khempur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHN",
+        "name": "Khanyan",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHNM",
+        "name": "Kunda Harnamgnj",
+        "district": "Pratapgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "KHNP",
+        "name": "Khanapur Deccan",
+        "district": "Bidar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHNR",
+        "name": "Kachnara",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHOH",
+        "name": "Khoh",
+        "district": "Chitrakoot",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KHPA",
+        "name": "Khapa",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHPI",
+        "name": "Khopoli",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHPL",
+        "name": "Khalipali",
+        "district": "Balangir",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHQ",
+        "name": "Kharik",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHR",
+        "name": "Khairee Halt",
+        "district": "Seoni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHRA",
+        "name": "Khachera",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHRI",
+        "name": "Kharkhari",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHRJ",
+        "name": "Kumbhraj",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "KHRK",
+        "name": "Kharak",
+        "district": "Bhiwani",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "KHRS",
+        "name": "Khareshwar Road",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHRT",
+        "name": "Karhauta",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHRY",
+        "name": "Khairahi",
+        "district": "Mirzapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KHS",
+        "name": "Kharsia",
+        "district": "Raigarh",
+        "state": "Chhatisgarh",
+        "trains_passing": 16
+    },
+    {
+        "code": "KHSN",
+        "name": "Khera Sandhan Halt",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHST",
+        "name": "Kashanatti",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHT",
+        "name": "Sri Kalahasti",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 34
+    },
+    {
+        "code": "KHTG",
+        "name": "Khatgaon",
+        "district": "Nandurbar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHTN",
+        "name": "Khutauna",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHTU",
+        "name": "Khatu",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "KHTX",
+        "name": "Khed Temple Halt",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHU",
+        "name": "Khurhand",
+        "district": "Banda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "KHV",
+        "name": "Karainthi",
+        "district": "Rohtak",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHW",
+        "name": "Kheroda",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KHXB",
+        "name": "Khakhrechi",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KI",
+        "name": "Kondapalli",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "KIA",
+        "name": "Khari Amrapur",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIAT",
+        "name": "Kyatsandra",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIB",
+        "name": "Kizha Ambur",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIBH",
+        "name": "Koshi Block Hut",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIC",
+        "name": "Kallidaikurichi",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KID",
+        "name": "Khairar Jn",
+        "district": "Banda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KIE",
+        "name": "Khiria Khurd",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIF",
+        "name": "Kuri",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIG",
+        "name": "Kolaghat Goods",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIGL",
+        "name": "Kunigal",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 12
+    },
+    {
+        "code": "KII",
+        "name": "Kille",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIJ",
+        "name": "Kuldiha",
+        "district": "Mayurbhanj",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIK",
+        "name": "Karaikal",
+        "district": "Karaikal",
+        "state": "Puduchery",
+        "trains_passing": 8
+    },
+    {
+        "code": "KIKA",
+        "name": "Kurwai Kethora",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KILE",
+        "name": "Kandivli",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIM",
+        "name": "Kim",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 16
+    },
+    {
+        "code": "KIN",
+        "name": "Kapasan",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 16
+    },
+    {
+        "code": "KIP",
+        "name": "Khalilpur",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "KIQ",
+        "name": "Khai Phemeki",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIR",
+        "name": "Katihar Jn",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 102
+    },
+    {
+        "code": "KIRB",
+        "name": "Katihar Cbo Mb",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIRO",
+        "name": "Katihar Outer",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIRP",
+        "name": "Khidirpur",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIRW",
+        "name": "Katihar Cabin",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIS",
+        "name": "Kapilas Road",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "KISN",
+        "name": "Kalisen",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 5
+    },
+    {
+        "code": "KIT",
+        "name": "Khallikot",
+        "district": "Ganjam",
+        "state": "Odisha",
+        "trains_passing": 15
+    },
+    {
+        "code": "KITA",
+        "name": "Kita",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KITN",
+        "name": "Khiri Town",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KIU",
+        "name": "Kinana",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIUL",
+        "name": "Kiul Jn",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 129
+    },
+    {
+        "code": "KIV",
+        "name": "Kaialsa",
+        "district": "Amroha",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIW",
+        "name": "Kanwalpura",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "KIY",
+        "name": "Kalayat",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KIZ",
+        "name": "Kansudhi",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 1
+    },
+    {
+        "code": "KJ",
+        "name": "Kajgaon",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "KJA",
+        "name": "Khajurhat",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KJC",
+        "name": "Kasganj City",
+        "district": "Kasganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KJG",
+        "name": "Karajgi",
+        "district": "Haveri",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "KJGY",
+        "name": "Khanalampura Gy",
+        "district": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJH",
+        "name": "Kajra",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 24
+    },
+    {
+        "code": "KJI",
+        "name": "Khajauli",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "KJJ",
+        "name": "Kodavaluru",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJKD",
+        "name": "Kanjikode",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJL",
+        "name": "Khumgaon Burti",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJLU",
+        "name": "Khari Jhalu",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJM",
+        "name": "Krishnarajapuram",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 98
+    },
+    {
+        "code": "KJME",
+        "name": "Kajoragram",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJMG",
+        "name": "Kanjur Marg",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJN",
+        "name": "Kannauj",
+        "district": "Kannauj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 26
+    },
+    {
+        "code": "KJNC",
+        "name": "Kannauj City",
+        "district": "Kannauj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJNY",
+        "name": "Khajpur Naya",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJP",
+        "name": "Khojeepura",
+        "district": "Sheopur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJPD",
+        "name": "Kurinijipadi",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJR",
+        "name": "Kalajhari",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJRA",
+        "name": "Karjana",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJRD",
+        "name": "Kanjur Marg",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJRM",
+        "name": "Karjanagram",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJS",
+        "name": "Krishnarajasgra",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJT",
+        "name": "Karjat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 68
+    },
+    {
+        "code": "KJTW",
+        "name": "Kajgaon Terhwan",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KJU",
+        "name": "Kuntighat",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "KJV",
+        "name": "Khijadiya Jn",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJW",
+        "name": "Khajwana",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KJY",
+        "name": "Khurja City",
+        "district": "Bulandshahr",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KJZ",
+        "name": "Karonji",
+        "district": "Surguja",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KK",
+        "name": "Khadki",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 11
+    },
+    {
+        "code": "KKA",
+        "name": "Kanki",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "KKAE",
+        "name": "Kaikala",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKAH",
+        "name": "Kankaha",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KKAS",
+        "name": "Katkamasandi",
+        "district": "Hazaribagh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKB",
+        "name": "Karak Bel",
+        "district": "Narsinghpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "KKBA",
+        "name": "Kakbara",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKD",
+        "name": "Kalkund",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKDE",
+        "name": "Kurukshetra Jn",
+        "district": "Kurukshetra",
+        "state": "Haryana",
+        "trains_passing": 56
+    },
+    {
+        "code": "KKDI",
+        "name": "Karaikkudi Jn",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 24
+    },
+    {
+        "code": "KKDN",
+        "name": "Khapri Kheda",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKEC",
+        "name": "Kankaria South",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKET",
+        "name": "Kamrup Khetri",
+        "district": "Morigaon",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "KKF",
+        "name": "Kankaria",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKG",
+        "name": "Kekatumar",
+        "district": "Washim",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKGM",
+        "name": "Kakirigumma",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "KKGT",
+        "name": "Kalkalighat",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "KKHT",
+        "name": "Kakarghatti",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "KKI",
+        "name": "Karkeli",
+        "district": "Umaria",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "KKJ",
+        "name": "Kakori",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "KKK",
+        "name": "Khakharia",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKL",
+        "name": "Kala Bakra",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKLR",
+        "name": "Kaikolur",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 27
+    },
+    {
+        "code": "KKLU",
+        "name": "Kaklur",
+        "district": "Bastar",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KKM",
+        "name": "Kamalapuram",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "KKMA",
+        "name": "Kukurmara",
+        "district": "Kamrup",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKMB",
+        "name": "Kastla Kasambad",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKN",
+        "name": "Khirkiya",
+        "district": "Harda",
+        "state": "Madhya Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "KKNA",
+        "name": "Khunkhuna",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "KKNH",
+        "name": "Karukhirhar Nagar Halt",
+        "district": "Saharsa",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKP",
+        "name": "Kot Kapura",
+        "district": "Faridkot",
+        "state": "Punjab",
+        "trains_passing": 16
+    },
+    {
+        "code": "KKPM",
+        "name": "Kallakkudi Plgh",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "KKPR",
+        "name": "Kokpara",
+        "district": "Purbi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKQ",
+        "name": "Kalaikunda",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 3
+    },
+    {
+        "code": "KKR",
+        "name": "Khakhrala Road",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKRD",
+        "name": "Kikakui Road",
+        "district": "Tapi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKRH",
+        "name": "Karahia",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KKRL",
+        "name": "Kakrala",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKRM",
+        "name": "Kaikoram",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KKRV",
+        "name": "Kukarvada",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKS",
+        "name": "Kurasti Kalan",
+        "district": "Fatehpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKT",
+        "name": "Kath Kuiyan",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKTA",
+        "name": "Kollikhutaha",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "KKTI",
+        "name": "Kuttakudi",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKU",
+        "name": "Kanakpura",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 8
+    },
+    {
+        "code": "KKUR",
+        "name": "Kakkalur H",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKV",
+        "name": "Kunkavav Jn",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KKW",
+        "name": "Kankavali",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "trains_passing": 64
+    },
+    {
+        "code": "KKY",
+        "name": "Kila Kadaiyam",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "KKZ",
+        "name": "Kottarakara",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 6
+    },
+    {
+        "code": "KL",
+        "name": "Kherli",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 14
+    },
+    {
+        "code": "KLA",
+        "name": "Kulwa",
+        "district": "Aligarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KLAD",
+        "name": "Kalanad Halt",
+        "district": "Kasaragod",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLAR",
+        "name": "Kulpahar",
+        "district": "Mahoba",
+        "state": "Uttar Pradesh",
+        "trains_passing": 11
+    },
+    {
+        "code": "KLAT",
+        "name": "Khelpatta",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLB",
+        "name": "Kiraoli",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "KLBA",
+        "name": "Kalambha",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLBG",
+        "name": "Kalaburagi Junction",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 75
+    },
+    {
+        "code": "KLBR",
+        "name": "Kolida Beri",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLCR",
+        "name": "Katlicherra",
+        "district": "Hailakandi",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLD",
+        "name": "Khalilabad",
+        "district": "Sant Kabir Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 64
+    },
+    {
+        "code": "KLDA",
+        "name": "Kalediya",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLDI",
+        "name": "Kaldhari",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLDK",
+        "name": "Kalladaka",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLE",
+        "name": "Kaithal",
+        "district": "Kaithal",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "KLG",
+        "name": "Kalunga",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 4
+    },
+    {
+        "code": "KLGD",
+        "name": "Kollengode",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 6
+    },
+    {
+        "code": "KLGM",
+        "name": "Kallagam",
+        "district": "Ariyalur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLGN",
+        "name": "Kalangani",
+        "district": "Namakkal",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "KLGR",
+        "name": "Khalaigram",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "KLH",
+        "name": "Khemli",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLHD",
+        "name": "Kolhadi",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLI",
+        "name": "Kauli",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLJ",
+        "name": "Kamalganj",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "KLJI",
+        "name": "Kalijai",
+        "district": "Ganjam",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "KLK",
+        "name": "Kalka",
+        "district": "Panchkula",
+        "state": "Haryana",
+        "trains_passing": 18
+    },
+    {
+        "code": "KLKA",
+        "name": "Koilkuntla",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KLKD",
+        "name": "Kalladaka",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLKH",
+        "name": "Kalladaka",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLKR",
+        "name": "Kalikapur",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLL",
+        "name": "Kalol Jn",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "KLLF",
+        "name": "Kalol Jn",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLM",
+        "name": "Kadlimatti",
+        "district": "Bagalkot",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "KLMC",
+        "name": "Kalamboli",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLMD",
+        "name": "Kollumangudi",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLMG",
+        "name": "Kalamboli Goods",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLMI",
+        "name": "Kalamboli Exchange",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLMJ",
+        "name": "Kalhe Majra",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLMR",
+        "name": "Kalamassery",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 1
+    },
+    {
+        "code": "KLN",
+        "name": "Kanalus Jn",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLNA",
+        "name": "Kolhana Halt",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLNB",
+        "name": "Khulna Jn",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 2
+    },
+    {
+        "code": "KLNC",
+        "name": "Kullanchavadi",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLNG",
+        "name": "Klng",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLNJ",
+        "name": "Khulna Jn Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLNK",
+        "name": "Kalanaur Kalan",
+        "district": "Rohtak",
+        "state": "Haryana",
+        "trains_passing": 8
+    },
+    {
+        "code": "KLNP",
+        "name": "Kalinarynpur Jn",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLNT",
+        "name": "Kalinagar",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLOD",
+        "name": "Kelod",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLP",
+        "name": "Kotalpukur",
+        "district": "Sahibganj",
+        "state": "Jharkhand",
+        "trains_passing": 4
+    },
+    {
+        "code": "KLPG",
+        "name": "Kamalpurgram",
+        "district": "Surguja",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KLPM",
+        "name": "Kailasapuram",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "KLQ",
+        "name": "Kilikollur",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "KLRD",
+        "name": "Kali Road",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLRE",
+        "name": "Khalari",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 16
+    },
+    {
+        "code": "KLRS",
+        "name": "Kolaras",
+        "district": "Shivpuri",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "KLS",
+        "name": "Kolatur",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 1
+    },
+    {
+        "code": "KLSP",
+        "name": "Kushal Pura",
+        "district": "Bhiwani",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLSR",
+        "name": "Kalasar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLSX",
+        "name": "Kaulseri",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLT",
+        "name": "Kulitalai",
+        "district": "Karur",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "KLTR",
+        "name": "Kalmitar",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 6
+    },
+    {
+        "code": "KLU",
+        "name": "Kalluru",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KLV",
+        "name": "Kelva Road",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLVA",
+        "name": "Kalva",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLVD",
+        "name": "Kalavad",
+        "district": "Devbhoomi Dwarka",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLVR",
+        "name": "Kolvihir",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLW",
+        "name": "Kalwan Halt",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLWD",
+        "name": "Kalitalavdi",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLWL",
+        "name": "Kilanwali Punjab",
+        "district": "Fazilka",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLWN",
+        "name": "Kalwan",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLX",
+        "name": "Kolakalur",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLY",
+        "name": "Kelavli",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLYG",
+        "name": "Kalyani Ghoshpara",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLYH",
+        "name": "Kallur Yedahli",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLYM",
+        "name": "Kalyani Simanta",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLYN",
+        "name": "Khileriyan",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLYS",
+        "name": "Kalyani Silpanchal",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KLYT",
+        "name": "Kolayat",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "KLZ",
+        "name": "Keolari",
+        "district": "Seoni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KM",
+        "name": "Kaleem",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMA",
+        "name": "Kaima",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KMAE",
+        "name": "Khamargachhi",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "KMAH",
+        "name": "Kamathe",
+        "district": "Ratnagiri",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMB",
+        "name": "Kalv Amba",
+        "district": "Dang",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMBH",
+        "name": "Kamlabad Barhau",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMBK",
+        "name": "Kadambankulam",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMBL",
+        "name": "Khambhaliya",
+        "district": "Devbhoomi Dwarka",
+        "state": "Gujarat",
+        "trains_passing": 26
+    },
+    {
+        "code": "KMC",
+        "name": "Kamareddi",
+        "district": "Kamareddy",
+        "state": "Telangana",
+        "trains_passing": 42
+    },
+    {
+        "code": "KMD",
+        "name": "Kodumudi",
+        "district": "Erode",
+        "state": "Tamil Nadu",
+        "trains_passing": 8
+    },
+    {
+        "code": "KMDC",
+        "name": "Kurmadanga Halt",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMDG",
+        "name": "Kurmadanga",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMDH",
+        "name": "Kamardanga Halt",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMDR",
+        "name": "Karimuddin Pur",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "KMEZ",
+        "name": "Kumar Maranga",
+        "district": "Bastar",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMGE",
+        "name": "Kumahu",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "KMGH",
+        "name": "Kamarganj",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMH",
+        "name": "Kalamalia",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMHT",
+        "name": "Karmahat",
+        "district": "Ramgarh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMI",
+        "name": "Kumhari",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMJ",
+        "name": "Kaimganj",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "KMK",
+        "name": "Komakhan",
+        "district": "Mahasamund",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMKD",
+        "name": "Khamkhed",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KML",
+        "name": "Kamtaul",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 12
+    },
+    {
+        "code": "KMLI",
+        "name": "Kamli",
+        "district": "Patan",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMLM",
+        "name": "Kelamangalam",
+        "district": "Krishnagiri",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMLP",
+        "name": "Kommarapudi",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMLR",
+        "name": "Kamalur",
+        "district": "Dakshin Bastar Dantewada",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMM",
+        "name": "Kannamangalam",
+        "district": "Tiruvannamalai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMMD",
+        "name": "Kirmiti Mendha",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMME",
+        "name": "Kumardubi",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 20
+    },
+    {
+        "code": "KMN",
+        "name": "Khamgaon",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "KMNC",
+        "name": "Kuchaman City",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 28
+    },
+    {
+        "code": "KMND",
+        "name": "Kumendi",
+        "district": "Latehar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMNG",
+        "name": "Kamranga",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMNN",
+        "name": "Khamanon",
+        "district": "Rupnagar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMNP",
+        "name": "Kishan Manpura",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMNR",
+        "name": "Kamalnagar",
+        "district": "Bidar",
+        "state": "Karnataka",
+        "trains_passing": 10
+    },
+    {
+        "code": "KMP",
+        "name": "Kamlapur",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KMPD",
+        "name": "Karampadu",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMPH",
+        "name": "Kamalpur Halt",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMPR",
+        "name": "Komarpur",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMPS",
+        "name": "Kumara Patnam Bg Sdg",
+        "district": "Davanagere",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMPT",
+        "name": "Komatipalli",
+        "district": "Warangal Urban",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMPU",
+        "name": "Kamalapur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMQ",
+        "name": "Kumbla",
+        "district": "Kasaragod",
+        "state": "Kerala",
+        "trains_passing": 8
+    },
+    {
+        "code": "KMQA",
+        "name": "Komali",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMRA",
+        "name": "Kamnara",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMRD",
+        "name": "Kalamb Road",
+        "district": "Osmanabad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMRJ",
+        "name": "Kumarganj",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMRL",
+        "name": "Kumrul",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMS",
+        "name": "Karamnasa",
+        "district": "Kaimur",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "KMSD",
+        "name": "Kumar Sadra",
+        "district": "Bastar",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMSI",
+        "name": "Kumsi",
+        "district": "Shivamogga",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "KMST",
+        "name": "Kamshet",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMT",
+        "name": "Khammam",
+        "district": "Khammam",
+        "state": "Telangana",
+        "trains_passing": 107
+    },
+    {
+        "code": "KMTI",
+        "name": "Kumarhatti",
+        "district": "Solan",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMU",
+        "name": "Kumbakonam",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 31
+    },
+    {
+        "code": "KMV",
+        "name": "Karmad",
+        "district": "Aurangabad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMX",
+        "name": "Komatipalli",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KMY",
+        "name": "Kamudakkudi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KMZ",
+        "name": "Katni Murwara",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 75
+    },
+    {
+        "code": "KMZA",
+        "name": "Kankara Mirzanagar",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KN",
+        "name": "Kadalundi",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "KNAD",
+        "name": "Kanad",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNAG",
+        "name": "Kanaji",
+        "district": "Bidar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNAR",
+        "name": "Khanpur Ahir",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNB",
+        "name": "Kaniyambadi",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNBR",
+        "name": "Kanaibazar",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "KNC",
+        "name": "Kanchanpur Road",
+        "district": "Sidhi",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNCN",
+        "name": "Kanalus North Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KND",
+        "name": "Kandra",
+        "district": "Saraikela Kharsawan",
+        "state": "Jharkhand",
+        "trains_passing": 11
+    },
+    {
+        "code": "KNDG",
+        "name": "Kanhad Gaon",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNDI",
+        "name": "Kandrori",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNDL",
+        "name": "Khandel",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "KNDP",
+        "name": "Khandip",
+        "district": "Karauli",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "KNDR",
+        "name": "Kandari",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNDS",
+        "name": "Khandeshwar",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNDV",
+        "name": "Krishnadevaraya Halt",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "KNDX",
+        "name": "Khandi Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNE",
+        "name": "Kishanganj",
+        "district": "Kishanganj",
+        "state": "Bihar",
+        "trains_passing": 130
+    },
+    {
+        "code": "KNF",
+        "name": "Khanudih",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 3
+    },
+    {
+        "code": "KNG",
+        "name": "Kathunangal",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNGM",
+        "name": "Kangam",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNGN",
+        "name": "Kanhegaon",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNGR",
+        "name": "Kashinagar",
+        "district": "Gajapati",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNGT",
+        "name": "Karnawas",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNH",
+        "name": "Konch",
+        "district": "Jalaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNHE",
+        "name": "Kanhe",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNHL",
+        "name": "Kantenahalli",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNHN",
+        "name": "Kanthan Jn",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNHP",
+        "name": "Kanhaipur",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "KNHR",
+        "name": "Kirnahar",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNJ",
+        "name": "Krishnanagar City Jn",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "KNJI",
+        "name": "Karanjali",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNJJ",
+        "name": "Kannjara Halt",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNKD",
+        "name": "Kankanadi",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNKP",
+        "name": "Kondikoppa",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNKT",
+        "name": "Kanakot",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNL",
+        "name": "Kalanwali",
+        "district": "Sirsa",
+        "state": "Haryana",
+        "trains_passing": 4
+    },
+    {
+        "code": "KNLE",
+        "name": "Kanale",
+        "district": "Shivamogga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNLI",
+        "name": "Kangali Halt",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNLP",
+        "name": "Kanamalo Palle",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNLS",
+        "name": "Kanalas Jn",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "KNM",
+        "name": "Kanimahuli",
+        "district": "Purbi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNN",
+        "name": "Khanna",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 32
+    },
+    {
+        "code": "KNNA",
+        "name": "Khinaniyan",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "KNNK",
+        "name": "Kanina Khas",
+        "district": "Mahendragarh",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "KNNT",
+        "name": "Kunnathur",
+        "district": "Tirupattur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNO",
+        "name": "Kundgol",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNP",
+        "name": "Khanapur",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 8
+    },
+    {
+        "code": "KNPL",
+        "name": "Kandanur P Vaya",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "KNPR",
+        "name": "Kendrapara Road",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "KNPS",
+        "name": "Kendposi",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "KNR",
+        "name": "Kankinara",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "KNRA",
+        "name": "Kachnaria",
+        "district": "Rajgarh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNRG",
+        "name": "Kanhargaon Naka",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNRI",
+        "name": "Kunuri",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNRN",
+        "name": "Kanaroan",
+        "district": "Simdega",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNRT",
+        "name": "Kuneru",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KNRU",
+        "name": "Konanur",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNS",
+        "name": "Kanchausi",
+        "district": "Auraiya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KNSN",
+        "name": "Karna Subarna",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNSR",
+        "name": "Kanasar",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNT",
+        "name": "Kanth",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "KNTR",
+        "name": "Kanthariya",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNU",
+        "name": "Kanjh",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNVH",
+        "name": "Kanivehalli",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNVT",
+        "name": "Kinwat",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 14
+    },
+    {
+        "code": "KNW",
+        "name": "Khandwa",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 146
+    },
+    {
+        "code": "KNWA",
+        "name": "Khandwa (Sc)",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNWB",
+        "name": "Khandwa (Wr)",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNWF",
+        "name": "Khandwa Jn",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNWS",
+        "name": "Karanwas",
+        "district": "Rajgarh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNWX",
+        "name": "Khandwa Yard",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNYR",
+        "name": "Kaniuru Halt",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KNZ",
+        "name": "Kalanour",
+        "district": "Rohtak",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "KO",
+        "name": "Kosgi",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "KOA",
+        "name": "Karonda",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOAA",
+        "name": "Kolkata Chitpur",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 72
+    },
+    {
+        "code": "KOD",
+        "name": "Kharaghoda",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KODI",
+        "name": "Kodi",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KODN",
+        "name": "Kodumunda",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KODR",
+        "name": "Kodinar",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOF",
+        "name": "Marwar Kori",
+        "district": "Jalore",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOG",
+        "name": "Konnagar",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOH",
+        "name": "Koteshwar",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOHA",
+        "name": "Kottakota",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOHL",
+        "name": "Kohli",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOHR",
+        "name": "Kohir Deccan",
+        "district": "Sangareddy",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "KOI",
+        "name": "Khodri",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 6
+    },
+    {
+        "code": "KOJ",
+        "name": "Kokrajhar",
+        "district": "Kokrajhar",
+        "state": "Assam",
+        "trains_passing": 69
+    },
+    {
+        "code": "KOK",
+        "name": "Korukkupet Jn",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOKA",
+        "name": "Koka",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOKG",
+        "name": "Korukkupet Good",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOL",
+        "name": "Kolad",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "KOLA",
+        "name": "Kotla",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOLE",
+        "name": "Kole",
+        "district": "Hazaribagh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOLG",
+        "name": "Kaushal Ganj",
+        "district": "Rampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOLI",
+        "name": "Kesholi",
+        "district": "Baran",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "KOLR",
+        "name": "Kolnur",
+        "district": "Karimnagar",
+        "state": "Telangana",
+        "trains_passing": 4
+    },
+    {
+        "code": "KOM",
+        "name": "Kodikkalpalaiym",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KON",
+        "name": "Kudalnagar",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "KONA",
+        "name": "Kona",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KONC",
+        "name": "Concor Term Kudalnagar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KONN",
+        "name": "Konnur",
+        "district": "Wanaparthy",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KONY",
+        "name": "Kisoni",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KOO",
+        "name": "Khusropur",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 36
+    },
+    {
+        "code": "KOP",
+        "name": "C Shahu M Raj Kolhapur Term",
+        "district": "Kolhapur",
+        "state": "Maharashtra",
+        "trains_passing": 26
+    },
+    {
+        "code": "KOPR",
+        "name": "Kopar Road",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOQ",
+        "name": "Kuthur",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KORA",
+        "name": "Kora",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KORI",
+        "name": "Khori",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 1
+    },
+    {
+        "code": "KORL",
+        "name": "Kural",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOTA",
+        "name": "Kota Jn",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 183
+    },
+    {
+        "code": "KOTI",
+        "name": "Koti",
+        "district": "Solan",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOTR",
+        "name": "Korattur",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOTT",
+        "name": "Kottur",
+        "district": "Ranga Reddy",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOU",
+        "name": "Koduru",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 29
+    },
+    {
+        "code": "KOV",
+        "name": "Kirloskarvadi",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 13
+    },
+    {
+        "code": "KOVD",
+        "name": "Kolvada",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOVH",
+        "name": "Kovvada",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOWN",
+        "name": "Khowang",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOX",
+        "name": "Kachujor",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOY",
+        "name": "Kherol",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KOZ",
+        "name": "Kosma",
+        "district": "Mainpuri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KP",
+        "name": "Kamptee",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 15
+    },
+    {
+        "code": "KPA",
+        "name": "Kanchrapara",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPAW",
+        "name": "Kanchrapara Workshop Gate",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPB",
+        "name": "Kharpokhra",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPCM",
+        "name": "Kuwarchintawa",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPD",
+        "name": "Katpadi Jn",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 217
+    },
+    {
+        "code": "KPDH",
+        "name": "Kapurdha Halt",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPE",
+        "name": "Kauwapur",
+        "district": "Balrampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KPET",
+        "name": "Kidderpore East",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPG",
+        "name": "Kopargaon",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 76
+    },
+    {
+        "code": "KPGM",
+        "name": "Karpurigram",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 12
+    },
+    {
+        "code": "KPGS",
+        "name": "Kapa Goods Shed",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPH",
+        "name": "Kamepalli",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPHH",
+        "name": "Kushalpura Harnaha Halt",
+        "district": "Buxar",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "KPHI",
+        "name": "Kothapalli",
+        "district": "Karimnagar",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPHN",
+        "name": "Kopar Khairane",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPHR",
+        "name": "Khallipur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPI",
+        "name": "Kalpi",
+        "district": "Jalaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "KPJ",
+        "name": "Kopaganj",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPJG",
+        "name": "Kerejanga",
+        "district": "Angul",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "KPK",
+        "name": "Kalipahari",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPKD",
+        "name": "Khapri Kheda",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPKI",
+        "name": "Qasimpur Kheri",
+        "district": "Baghpat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KPL",
+        "name": "Kantakapalle",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KPLD",
+        "name": "Kapali Road",
+        "district": "Bhadrak",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPLE",
+        "name": "Kopai",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPLH",
+        "name": "Kotipalli",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPLL",
+        "name": "Kotta Pandila Palli",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPLR",
+        "name": "Koparlahar",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPM",
+        "name": "Kumarapuram",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPN",
+        "name": "Kuppam",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 33
+    },
+    {
+        "code": "KPNA",
+        "name": "Kapan",
+        "district": "Janjgir Champa",
+        "state": "Chhatisgarh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KPO",
+        "name": "Karanpura",
+        "district": "Dausa",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "KPP",
+        "name": "Kalapipal",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "KPPH",
+        "name": "Kushalpura Harnaha Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPPR",
+        "name": "Karuppur",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPQ",
+        "name": "Kannapuram",
+        "district": "Kannur",
+        "state": "Kerala",
+        "trains_passing": 18
+    },
+    {
+        "code": "KPRD",
+        "name": "Kalyanpur Road",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "KPRR",
+        "name": "Kotapar Road",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 6
+    },
+    {
+        "code": "KPS",
+        "name": "Kopa Samhota",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPT",
+        "name": "Kambarasampetai",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPTM",
+        "name": "Kanjiramittam",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 4
+    },
+    {
+        "code": "KPTN",
+        "name": "Keshorai Patan",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 12
+    },
+    {
+        "code": "KPTO",
+        "name": "Karanpur Ato",
+        "district": "Sahibganj",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KPU",
+        "name": "Krishnapuram",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KPV",
+        "name": "Kashipur",
+        "district": "Udham Singh Nagar",
+        "state": "Uttarakhand",
+        "trains_passing": 16
+    },
+    {
+        "code": "KPXR",
+        "name": "Kaipada Road",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "KPY",
+        "name": "Karunagapalli",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 32
+    },
+    {
+        "code": "KPZ",
+        "name": "Kapren",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "KQA",
+        "name": "Kondagunta",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KQD",
+        "name": "Khairatabad Dcn",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KQE",
+        "name": "Kala Akhar",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KQF",
+        "name": "Khadeen",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KQG",
+        "name": "Kolagallu",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KQI",
+        "name": "Kalachand",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "KQK",
+        "name": "Kotikulam",
+        "district": "Kasaragod",
+        "state": "Kerala",
+        "trains_passing": 6
+    },
+    {
+        "code": "KQL",
+        "name": "Kandhla",
+        "district": "Shamli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KQLS",
+        "name": "Kamarkundu",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KQN",
+        "name": "Kodaikanal Road",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 35
+    },
+    {
+        "code": "KQQ",
+        "name": "Kaukuntla",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KQR",
+        "name": "Koderma",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 73
+    },
+    {
+        "code": "KQRT",
+        "name": "Koderma Town",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KQS",
+        "name": "Kailaras",
+        "district": "Morena",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KQT",
+        "name": "Kurgunta",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 6
+    },
+    {
+        "code": "KQU",
+        "name": "Kamarkundu",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 8
+    },
+    {
+        "code": "KQUF",
+        "name": "Kamarkundu Flag",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KQV",
+        "name": "Kinkhed",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KQW",
+        "name": "Kheduli",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "KQX",
+        "name": "Kachujor",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KQY",
+        "name": "Kharikatia",
+        "district": "Jorhat",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "KQZ",
+        "name": "Kolar",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "KR",
+        "name": "Kevdi",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRA",
+        "name": "Karepalli",
+        "district": "Khammam",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "KRAI",
+        "name": "Kahet",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRAN",
+        "name": "Koratti Angadi",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRAP",
+        "name": "Karapa",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRAR",
+        "name": "Khariar Road",
+        "district": "Nuapada",
+        "state": "Odisha",
+        "trains_passing": 26
+    },
+    {
+        "code": "KRBA",
+        "name": "Korba",
+        "district": "Korba",
+        "state": "Chhatisgarh",
+        "trains_passing": 14
+    },
+    {
+        "code": "KRBO",
+        "name": "Karaboh",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRBP",
+        "name": "Khudiram B Pusa",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 18
+    },
+    {
+        "code": "KRBR",
+        "name": "Kerkhabari",
+        "district": "Bongaigaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRBU",
+        "name": "Kiriburu",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRC",
+        "name": "Kiroda",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "KRCA",
+        "name": "Karachiya Yard",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRCD",
+        "name": "Kharwa Chanda",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "KRD",
+        "name": "Karad",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "trains_passing": 34
+    },
+    {
+        "code": "KRDH",
+        "name": "Koradih",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRDL",
+        "name": "Kirandul",
+        "district": "Dakshin Bastar Dantewada",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KRDN",
+        "name": "Karaundhna Kalan Halt",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRE",
+        "name": "Kartarpur",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 10
+    },
+    {
+        "code": "KRG",
+        "name": "Koregaon",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "trains_passing": 6
+    },
+    {
+        "code": "KRGA",
+        "name": "Kuranga",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRGN",
+        "name": "Kargaon Halt",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRH",
+        "name": "Khairthal",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 34
+    },
+    {
+        "code": "KRHA",
+        "name": "Korahia",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRHR",
+        "name": "Kharar",
+        "district": "S.A.S. Nagar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRHT",
+        "name": "Kharahat",
+        "district": "Sivasagar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRI",
+        "name": "Khapti",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRIH",
+        "name": "Korai Halt",
+        "district": "Jajpur",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "KRIR",
+        "name": "Khari Rohar Road",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRJ",
+        "name": "Khurja Jn",
+        "district": "Bulandshahr",
+        "state": "Uttar Pradesh",
+        "trains_passing": 30
+    },
+    {
+        "code": "KRJA",
+        "name": "Karanja",
+        "district": "Washim",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRJD",
+        "name": "Karjoda",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRJN",
+        "name": "Karanjali Halt",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRJR",
+        "name": "Karjara",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRJT",
+        "name": "Karanja Town",
+        "district": "Washim",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRKD",
+        "name": "Karakkad",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRKM",
+        "name": "Khara Kameri",
+        "district": "Rajsamand",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "KRKN",
+        "name": "Karkend",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRKP",
+        "name": "Kyarkop",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRKR",
+        "name": "Kurkura",
+        "district": "Khunti",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRKT",
+        "name": "Kshirarkot",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRL",
+        "name": "Kotarlia",
+        "district": "Raigarh",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRLA",
+        "name": "Korutla",
+        "district": "Jagtial",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRLI",
+        "name": "Kurali",
+        "district": "S.A.S. Nagar",
+        "state": "Punjab",
+        "trains_passing": 4
+    },
+    {
+        "code": "KRLR",
+        "name": "Karaila Road Jn",
+        "district": "Singrauli",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "KRLS",
+        "name": "Kurlas",
+        "district": "Mandsaur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRMA",
+        "name": "Karamtola",
+        "district": "Sahibganj",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRMB",
+        "name": "Karmabad Bh",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRMD",
+        "name": "Kuarmunda",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRMG",
+        "name": "Kumaramangalam",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRMI",
+        "name": "Karmali",
+        "district": "North Goa",
+        "state": "Goa",
+        "trains_passing": 30
+    },
+    {
+        "code": "KRML",
+        "name": "Kurumalai",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRMP",
+        "name": "Kumaripur Halt",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "KRMR",
+        "name": "Karimnagar",
+        "district": "Karimnagar",
+        "state": "Telangana",
+        "trains_passing": 6
+    },
+    {
+        "code": "KRMY",
+        "name": "Karmaliyapura",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRND",
+        "name": "Khorason Road",
+        "district": "Azamgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "KRNG",
+        "name": "Kargaon Halt",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRNH",
+        "name": "Karanahalli",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRNI",
+        "name": "Krishnai",
+        "district": "Goalpara",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "KRNN",
+        "name": "Karnauti Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRNR",
+        "name": "Krishnarajanagar",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 12
+    },
+    {
+        "code": "KRNT",
+        "name": "Kurnool Town",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 50
+    },
+    {
+        "code": "KRNU",
+        "name": "Konanur",
+        "district": "Chamarajanagara",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "KRO",
+        "name": "Kurawan",
+        "district": "Harda",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRON",
+        "name": "Karona Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRP",
+        "name": "Krishnapur",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "KRPA",
+        "name": "Khariapipra Halt",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRPB",
+        "name": "Koraput B Cabin Bh",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRPC",
+        "name": "Kharia Pipra Halt",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRPP",
+        "name": "Kuruppanthara",
+        "district": "Kottayam",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "KRPR",
+        "name": "Karepur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRPU",
+        "name": "Koraput",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 12
+    },
+    {
+        "code": "KRQ",
+        "name": "Karari",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRQT",
+        "name": "Kartarpur Qts",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRR",
+        "name": "Karur",
+        "district": "Karur",
+        "state": "Tamil Nadu",
+        "trains_passing": 59
+    },
+    {
+        "code": "KRRA",
+        "name": "Karra",
+        "district": "Khunti",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRRH",
+        "name": "Kharuara Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRRI",
+        "name": "Khairranji",
+        "district": "Seoni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRS",
+        "name": "Karisath",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "KRSA",
+        "name": "Kharsaliya",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "KRSH",
+        "name": "Karamgarh Sdrgh",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRSL",
+        "name": "Krishnashilla",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "KRSW",
+        "name": "Kohar Singhwala",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRT",
+        "name": "Khurahat",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRTA",
+        "name": "Karkata",
+        "district": "Garhwa",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRTH",
+        "name": "Kiratgarh",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRTL",
+        "name": "Kartauli",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KRTLA",
+        "name": "Korutla",
+        "district": "Jagtial",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRTN",
+        "name": "Kirti Nagar",
+        "district": "West",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRTR",
+        "name": "Karota Patri Halt",
+        "district": "Lakhisarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRU",
+        "name": "Kheralu",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRUR",
+        "name": "Keeranur",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRV",
+        "name": "Karavadi",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRVL",
+        "name": "Koravangala",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRW",
+        "name": "Kharwa",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRX",
+        "name": "Kurud",
+        "district": "Dhamtari",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRXA",
+        "name": "Khara Mp",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRXM",
+        "name": "Krishnamohan Halt",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRY",
+        "name": "Kadiri",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 11
+    },
+    {
+        "code": "KRYA",
+        "name": "Kurraiya",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRYP",
+        "name": "Kadiridevarapalli",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRYR",
+        "name": "Karamsad",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KRZ",
+        "name": "Kharawar",
+        "district": "Rohtak",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KS",
+        "name": "Kheta Sarai",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 7
+    },
+    {
+        "code": "KSA",
+        "name": "Khasa",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSAE",
+        "name": "Kosai",
+        "district": "Adilabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSAI",
+        "name": "Kosadi Halt",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSAR",
+        "name": "Kudala Sangam",
+        "district": "Bagalkot",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "KSB",
+        "name": "Kosamba Jn",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 24
+    },
+    {
+        "code": "KSBG",
+        "name": "Khusta Buzurg",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSBI",
+        "name": "Kashiabari",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSBN",
+        "name": "Kasbe Sukene",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSBP",
+        "name": "Keshabpur",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSC",
+        "name": "Kashi Chak",
+        "district": "Nawada",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "KSCN",
+        "name": "Kanalus South Cabin",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSD",
+        "name": "Keshod",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 16
+    },
+    {
+        "code": "KSDE",
+        "name": "Karsindhu",
+        "district": "Panipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSE",
+        "name": "Kosad",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSF",
+        "name": "Khalispur",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 7
+    },
+    {
+        "code": "KSG",
+        "name": "Kishangarh",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 67
+    },
+    {
+        "code": "KSGL",
+        "name": "Karasangal",
+        "district": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSH",
+        "name": "Kali Sindh",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "KSHR",
+        "name": "Keshwari",
+        "district": "Hazaribagh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSHT",
+        "name": "Khetia",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSI",
+        "name": "Kosli",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "KSIH",
+        "name": "Khodseoni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSJ",
+        "name": "Kasganj",
+        "district": "Kasganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 33
+    },
+    {
+        "code": "KSJF",
+        "name": "Kasganj Mg",
+        "district": "Kasganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSK",
+        "name": "Kasimkota",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSKA",
+        "name": "Kausika",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSLA",
+        "name": "Kesla",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSLL",
+        "name": "Khasoli",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSLP",
+        "name": "Kushalpura",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSM",
+        "name": "Kamasamudram",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 4
+    },
+    {
+        "code": "KSMB",
+        "name": "Kastla Kasmabad",
+        "district": "Sheikhpura",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSN",
+        "name": "Krishna",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 16
+    },
+    {
+        "code": "KSNA",
+        "name": "Kanasar Nawada",
+        "district": "Hazaribagh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSNG",
+        "name": "Kesinga",
+        "district": "Kalahandi",
+        "state": "Odisha",
+        "trains_passing": 42
+    },
+    {
+        "code": "KSNR",
+        "name": "Khushal Nagar",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSO",
+        "name": "Khemasuli",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 3
+    },
+    {
+        "code": "KSP",
+        "name": "Kishanpur",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 1
+    },
+    {
+        "code": "KSPR",
+        "name": "Kashipura Sarar",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSQ",
+        "name": "Kanspur Gugauli",
+        "district": "Fatehpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSR",
+        "name": "Kasturi",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSRA",
+        "name": "Kasara",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 19
+    },
+    {
+        "code": "KSRK",
+        "name": "Kasrak Halt",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSRN",
+        "name": "Kusarna",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSTA",
+        "name": "Kastha",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "KSTE",
+        "name": "Kistamsettipali",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSTH",
+        "name": "Kashti",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSTS",
+        "name": "Krisnamsetipali",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSU",
+        "name": "Kushtaur",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSUA",
+        "name": "Kashipura",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSV",
+        "name": "Kosi Kalan",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 29
+    },
+    {
+        "code": "KSVL",
+        "name": "Kansavali",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSVM",
+        "name": "Kesavaram",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KSVR",
+        "name": "Keshav Nagar Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSW",
+        "name": "Kheri Salwa",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "KSWD",
+        "name": "Kasar Wadi",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KSWR",
+        "name": "Kalmeshwar",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "KSX",
+        "name": "Kotshila",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 10
+    },
+    {
+        "code": "KSY",
+        "name": "Kusiargaon",
+        "district": "Araria",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KT",
+        "name": "Kumta",
+        "district": "Uttara Kannada",
+        "state": "Karnataka",
+        "trains_passing": 36
+    },
+    {
+        "code": "KTA",
+        "name": "Kushtala",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTAL",
+        "name": "Kathalal",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTBR",
+        "name": "Kasturba Nagar",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTCE",
+        "name": "Katoghan",
+        "district": "Fatehpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTCH",
+        "name": "Kaithalkuchi",
+        "district": "Nalbari",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "KTCR",
+        "name": "Kothacheruvu",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTCY",
+        "name": "Kota City",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTD",
+        "name": "Kantadih",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTDA",
+        "name": "Katuda",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTDD",
+        "name": "Kataiya Dandi",
+        "district": "Chitrakoot",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KTE",
+        "name": "Katni",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 140
+    },
+    {
+        "code": "KTES",
+        "name": "Katni South",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "KTF",
+        "name": "Kot Fatteh",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTGA",
+        "name": "Keutguda",
+        "district": "Rayagada",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "KTGD",
+        "name": "Koth Gangad",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTGM",
+        "name": "Kayasthagram",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "KTGN",
+        "name": "Kotla Gujran",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTGO",
+        "name": "Kotgaon",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTH",
+        "name": "Katrasgarh",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 20
+    },
+    {
+        "code": "KTHA",
+        "name": "Khutaha",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KTHD",
+        "name": "Kothari Road",
+        "district": "Korba",
+        "state": "Chhatisgarh",
+        "trains_passing": 4
+    },
+    {
+        "code": "KTHE",
+        "name": "Katahri",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KTHL",
+        "name": "Kathola",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTHU",
+        "name": "Kathua",
+        "district": "Kathua",
+        "state": "Jammu And Kashmir",
+        "trains_passing": 65
+    },
+    {
+        "code": "KTHY",
+        "name": "Kathuruthy Halt",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTI",
+        "name": "Kanti",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTIA",
+        "name": "Kothia",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTJ",
+        "name": "Khaltipur",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "KTJI",
+        "name": "Katha Jori",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "KTK",
+        "name": "Kyataneakeri Rd",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTKA",
+        "name": "Kotakadra",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 1
+    },
+    {
+        "code": "KTKD",
+        "name": "Katangi Khurd",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTKH",
+        "name": "Kotlakheri",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTKL",
+        "name": "Kotli Kalan",
+        "district": "Mansa",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "KTKR",
+        "name": "Kumtha Khurd",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTKS",
+        "name": "Kantakosh Halt",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "KTKT",
+        "name": "Kattukottai",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTKU",
+        "name": "Kottekad",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTLA",
+        "name": "Katkola Jn",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTLI",
+        "name": "Kathaltali Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTLN",
+        "name": "Khat Labana",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTLP",
+        "name": "Katalpur Halt",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTLR",
+        "name": "Kanthaliya Road",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTM",
+        "name": "Kutralam",
+        "district": "Tenkasi",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "KTMA",
+        "name": "Kotma",
+        "district": "Anuppur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 5
+    },
+    {
+        "code": "KTNA",
+        "name": "Kathana",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTNI",
+        "name": "Kapustalni",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTNR",
+        "name": "Kirtyanand Ngr",
+        "district": "Purnia",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "KTO",
+        "name": "Katora",
+        "district": "Koriya",
+        "state": "Chhatisgarh",
+        "trains_passing": 4
+    },
+    {
+        "code": "KTOA",
+        "name": "Kotana",
+        "district": "Dungarpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTOR",
+        "name": "Katoriya",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTP",
+        "name": "Katepurna",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTPK",
+        "name": "Kotha Pakki",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTPM",
+        "name": "Kotturpuram",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTPR",
+        "name": "Kathal Pukhuri",
+        "district": "Lakhimpur",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "KTQ",
+        "name": "Kudra",
+        "district": "Kaimur",
+        "state": "Bihar",
+        "trains_passing": 20
+    },
+    {
+        "code": "KTR",
+        "name": "Kothar",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTRA",
+        "name": "Kotra",
+        "district": "Datia",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTRD",
+        "name": "Katosan Road",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTRH",
+        "name": "Katareah",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "KTRK",
+        "name": "Kutrukhamar Ph",
+        "district": "Kalahandi",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTRR",
+        "name": "Kathara Road",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "KTSC",
+        "name": "Kota Jn South C",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTSH",
+        "name": "Kotmi Sonan Hlt",
+        "district": "Janjgir Champa",
+        "state": "Chhatisgarh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KTT",
+        "name": "Khutbav",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "KTTL",
+        "name": "Katrathal",
+        "district": "Jhunjhunu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTTR",
+        "name": "Kattur",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTTY",
+        "name": "Kota Yard",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTU",
+        "name": "Kuttippuram",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "trains_passing": 32
+    },
+    {
+        "code": "KTV",
+        "name": "Kottavalasa",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 24
+    },
+    {
+        "code": "KTVR",
+        "name": "Kautavari Agrm",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTW",
+        "name": "Kotdwara",
+        "district": "Pauri Garhwal",
+        "state": "Uttarakhand",
+        "trains_passing": 4
+    },
+    {
+        "code": "KTWS",
+        "name": "Kathuwas",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTX",
+        "name": "Katakhal Jn",
+        "district": "Hailakandi",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "KTY",
+        "name": "Kotturu",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTYM",
+        "name": "Kottayam",
+        "district": "Kottayam",
+        "state": "Kerala",
+        "trains_passing": 74
+    },
+    {
+        "code": "KTYR",
+        "name": "Kottaiyur",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KTZ",
+        "name": "Khutwansa",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KU",
+        "name": "Kulikarai",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUA",
+        "name": "Kulharia",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "KUB",
+        "name": "Kasba",
+        "district": "Purnia",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUC",
+        "name": "Karukkutty",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUCE",
+        "name": "Kuchai",
+        "district": "Mayurbhanj",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUCH",
+        "name": "Kuchavaram Halt",
+        "district": "Medak",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUD",
+        "name": "Kudachi",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 16
+    },
+    {
+        "code": "KUDA",
+        "name": "Kundapura",
+        "district": "Udupi",
+        "state": "Karnataka",
+        "trains_passing": 38
+    },
+    {
+        "code": "KUDL",
+        "name": "Kudal",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "trains_passing": 64
+    },
+    {
+        "code": "KUDN",
+        "name": "Kudni",
+        "district": "Fatehabad",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUE",
+        "name": "Kursela",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 14
+    },
+    {
+        "code": "KUF",
+        "name": "Kaurha",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KUG",
+        "name": "Kusugali",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "KUGT",
+        "name": "Kumarghat",
+        "district": "Unakoti",
+        "state": "Tripura",
+        "trains_passing": 4
+    },
+    {
+        "code": "KUH",
+        "name": "Khachrod",
+        "district": "Nagda",
+        "state": "Madhya Pradesh",
+        "trains_passing": 26
+    },
+    {
+        "code": "KUHI",
+        "name": "Kuhi",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUI",
+        "name": "Kulali",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "KUJU",
+        "name": "Kuju",
+        "district": "Ramgarh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUK",
+        "name": "Korukonda",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KUKA",
+        "name": "Khui Khera",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "KUL",
+        "name": "Kallayi",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KULE",
+        "name": "Kolamb",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KULH",
+        "name": "Kulha Halt",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUM",
+        "name": "Kuram",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUMB",
+        "name": "Kumarbagh",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "KUMM",
+        "name": "Kumbalam",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUMT",
+        "name": "Kurmahat",
+        "district": "Dumka",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUN",
+        "name": "Karnal",
+        "district": "Karnal",
+        "state": "Haryana",
+        "trains_passing": 57
+    },
+    {
+        "code": "KUND",
+        "name": "Kund",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 1
+    },
+    {
+        "code": "KUP",
+        "name": "Kup",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 1
+    },
+    {
+        "code": "KUPR",
+        "name": "Khurdpur",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 1
+    },
+    {
+        "code": "KUQ",
+        "name": "Kuretha",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUR",
+        "name": "Khurda Road Jn",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 222
+    },
+    {
+        "code": "KURI",
+        "name": "Kuri",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KURJ",
+        "name": "Khajuraho",
+        "district": "Chhatarpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "KURN",
+        "name": "Khukrana",
+        "district": "Panipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KURO",
+        "name": "Korari",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KURT",
+        "name": "Khurda Town",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "KURV",
+        "name": "Kurva",
+        "district": "Dumka",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUT",
+        "name": "Kanauta",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUTI",
+        "name": "Khumtai",
+        "district": "Golaghat",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "KUTL",
+        "name": "Kuwanthal",
+        "district": "Rajsamand",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "KUTR",
+        "name": "Kulathur",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUTS",
+        "name": "Kutcheedana",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUU",
+        "name": "Kuhuri",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 8
+    },
+    {
+        "code": "KUV",
+        "name": "Kundara",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 6
+    },
+    {
+        "code": "KUW",
+        "name": "Kanwar",
+        "district": "Fatehpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUX",
+        "name": "Khirsadoh Jn",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KUY",
+        "name": "Tiruppur Kulipalayam",
+        "district": "Tiruppur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KV",
+        "name": "Kayavarohan",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVA",
+        "name": "Kavas",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVC",
+        "name": "Kaparpura",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVD",
+        "name": "Khurmabad Road",
+        "district": "Kaimur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVDU",
+        "name": "Kadavakuduru",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVE",
+        "name": "Kavalande",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "KVF",
+        "name": "Kherua",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVG",
+        "name": "Kuneanganj",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KVGM",
+        "name": "Kolvagram",
+        "district": "Dausa",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVH",
+        "name": "Khambhel",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVJ",
+        "name": "Keshavganj",
+        "district": "Sirohi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVK",
+        "name": "Kavathe Mahankl",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 8
+    },
+    {
+        "code": "KVL",
+        "name": "Kizhelur",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVLK",
+        "name": "Kaval Kinaru",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVLR",
+        "name": "Karuvalli",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVLS",
+        "name": "Karakavalasa",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KVM",
+        "name": "Kavutaram",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "KVN",
+        "name": "Kavanur",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVNJ",
+        "name": "Kapadvanj",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVNR",
+        "name": "Karivlmvndanlur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVO",
+        "name": "Kevdi Road",
+        "district": "Dang",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVP",
+        "name": "Kavaraippettai",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVQ",
+        "name": "Kosiara",
+        "district": "Palamu",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVR",
+        "name": "Kovvur",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "KVS",
+        "name": "Kalsur",
+        "district": "Haveri",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVT",
+        "name": "Kunkavav Town",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVTA",
+        "name": "Karuvatta Halt",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVU",
+        "name": "Kadakavur",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 14
+    },
+    {
+        "code": "KVV",
+        "name": "Kuravappulam",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVX",
+        "name": "Kusumbhi",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVY",
+        "name": "Kavulur U",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KVZ",
+        "name": "Kavali",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 40
+    },
+    {
+        "code": "KW",
+        "name": "Khervadi",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWAE",
+        "name": "Katwa",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 29
+    },
+    {
+        "code": "KWAR",
+        "name": "Kawar",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWB",
+        "name": "Kaniwara",
+        "district": "Seoni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWBR",
+        "name": "Katwar Bazaar",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWC",
+        "name": "Kundwa Chainpur",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWD",
+        "name": "Karwandia",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWDH",
+        "name": "Kuwandih",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWDP",
+        "name": "Kakdwip",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "KWE",
+        "name": "Khurial",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "KWF",
+        "name": "Katwa",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWG",
+        "name": "Kawargaon",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWGN",
+        "name": "Kawargaon",
+        "district": "Dakshin Bastar Dantewada",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWH",
+        "name": "Kachhwa Road",
+        "district": "Mirzapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "KWI",
+        "name": "Kivarli",
+        "district": "Sirohi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWJ",
+        "name": "Khojewala",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWKC",
+        "name": "Kherwa Kocha",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWM",
+        "name": "Kampur",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 16
+    },
+    {
+        "code": "KWMD",
+        "name": "Kumbhawas Munda",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWN",
+        "name": "Kachewani",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWO",
+        "name": "Karauta",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 10
+    },
+    {
+        "code": "KWP",
+        "name": "Khatipura",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "KWR",
+        "name": "Koelwar",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "KWT",
+        "name": "Khanalampura Wt",
+        "district": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KWV",
+        "name": "Kurduvadi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 61
+    },
+    {
+        "code": "KWW",
+        "name": "Kuswa",
+        "district": "Etah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KXA",
+        "name": "Kuanriya",
+        "district": "Rajsamand",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "KXB",
+        "name": "Kanjai",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "KXC",
+        "name": "Kagmal",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KXD",
+        "name": "Kokalda",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KXE",
+        "name": "Kalian Chak",
+        "district": "Sahibganj",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KXF",
+        "name": "Kampil Road",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KXG",
+        "name": "Kharia Khangarh",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "KXH",
+        "name": "Kapurthala",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 4
+    },
+    {
+        "code": "KXI",
+        "name": "Kurumurthi",
+        "district": "Mahabubnagar",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KXJ",
+        "name": "Karimganj Jn",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "KXK",
+        "name": "Kharkhauda",
+        "district": "Meerut",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KXL",
+        "name": "Kamarbandha Ali",
+        "district": "Golaghat",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "KXM",
+        "name": "Kitham",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KXN",
+        "name": "Kanshbahal",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 4
+    },
+    {
+        "code": "KXO",
+        "name": "Kudikadu",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KXP",
+        "name": "Kaniyapuram",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KXR",
+        "name": "Kuria",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KXRA",
+        "name": "Kuria Halt",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KXT",
+        "name": "Ketti",
+        "district": "Nilgiris",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "KXX",
+        "name": "Kata Road",
+        "district": "Washim",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "KXY",
+        "name": "Kariyapattinam",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KXZ",
+        "name": "Kesariya Road",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KY",
+        "name": "Kareli",
+        "district": "Narsinghpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 26
+    },
+    {
+        "code": "KYA",
+        "name": "Kauriya",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYB",
+        "name": "Kaiyar",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYBR",
+        "name": "Khairatiya Bandh Road",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYDH",
+        "name": "Kyadi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYE",
+        "name": "Khurai",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 29
+    },
+    {
+        "code": "KYF",
+        "name": "Kajrat Nawadih",
+        "district": "Palamu",
+        "state": "Jharkhand",
+        "trains_passing": 6
+    },
+    {
+        "code": "KYG",
+        "name": "Kidiyanaga",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYH",
+        "name": "Khairah",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYI",
+        "name": "Kalyani",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYJ",
+        "name": "Kayankulam Jn",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 104
+    },
+    {
+        "code": "KYM",
+        "name": "Kadiyan",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KYN",
+        "name": "Kalyan Jn",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 263
+    },
+    {
+        "code": "KYND",
+        "name": "Kalyandurga",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYNT",
+        "name": "Kalyankot",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYNX",
+        "name": "Kalyan Siding",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYO",
+        "name": "Khandikar",
+        "district": "Kamrup",
+        "state": "Assam",
+        "trains_passing": 5
+    },
+    {
+        "code": "KYOP",
+        "name": "Kottapalli",
+        "district": "Karimnagar",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "KYP",
+        "name": "Kalyanpur",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYQ",
+        "name": "Kamakhya",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "trains_passing": 102
+    },
+    {
+        "code": "KYR",
+        "name": "Karuppatti",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYS",
+        "name": "Kusumkasa",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 3
+    },
+    {
+        "code": "KYSB",
+        "name": "Kaiyal Sedhavi",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYSD",
+        "name": "Kaiyal Sedhavi",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYT",
+        "name": "Kailahat",
+        "district": "Mirzapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "KYV",
+        "name": "Koyilvenni",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYW",
+        "name": "Karchhue",
+        "district": "Siwan",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYX",
+        "name": "Karhiya Bhadeli",
+        "district": "Damoh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "KYY",
+        "name": "Kariha",
+        "district": "Shahid Bhagat Singh Nagar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KYZ",
+        "name": "Kizha Puliyur",
+        "district": "Tenkasi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "KZA",
+        "name": "Khada",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "KZB",
+        "name": "Kurumbur",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "KZC",
+        "name": "Kulukkalur",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "KZE",
+        "name": "Kanhangad",
+        "district": "Kasaragod",
+        "state": "Kerala",
+        "trains_passing": 46
+    },
+    {
+        "code": "KZH",
+        "name": "Kila Zafargarh",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KZI",
+        "name": "Khandrawali",
+        "district": "Shamli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KZJ",
+        "name": "Kazipet Jn",
+        "district": "Warangal Urban",
+        "state": "Telangana",
+        "trains_passing": 126
+    },
+    {
+        "code": "KZJE",
+        "name": "Kazipet E Cabin",
+        "district": "Warangal Urban",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KZJF",
+        "name": "Kazipet F Cabin",
+        "district": "Warangal Urban",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "KZJT",
+        "name": "Kazipet Town",
+        "district": "Warangal Urban",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "KZK",
+        "name": "Kazhakuttam",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 10
+    },
+    {
+        "code": "KZPB",
+        "name": "Kazipara Barasat",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KZPE",
+        "name": "Kazipara Halt",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KZPR",
+        "name": "Kazipara",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "KZQ",
+        "name": "Khimel",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "KZS",
+        "name": "Kuakhera Halt",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "KZT",
+        "name": "Kulitthurai",
+        "district": "Kanyakumari",
+        "state": "Tamil Nadu",
+        "trains_passing": 16
+    },
+    {
+        "code": "KZTW",
+        "name": "Kulitturai West",
+        "district": "Kanyakumari",
+        "state": "Tamil Nadu",
+        "trains_passing": 1
+    },
+    {
+        "code": "KZU",
+        "name": "Kunki",
+        "district": "Saraikela Kharsawan",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "KZW",
+        "name": "Katar Singhwala",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KZX",
+        "name": "Khudda Korala",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "KZY",
+        "name": "Kayalpattinam",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    }
+]

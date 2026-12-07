@@ -1,0 +1,210 @@
+{
+  "reservation_fee": {
+    "description": "Reservation fee per passenger per ticket. GST charged separately on base+reservation.",
+    "rules": {
+      "1A": 60,
+      "2A": 50,
+      "3A": 40,
+      "3E": 40,
+      "SL": 20,
+      "CC": 40,
+      "EC": 60,
+      "EV": 60,
+      "FC": 50,
+      "2S": 15,
+      "default": 40
+    },
+    "note": "1A/EC/EV=60, 2A/FC=50, 3A/3E/CC=40, SL=20, 2S=15."
+  },
+  "convenience_fee": {
+    "description": "IRCTC convenience fee for e-ticket booking (+GST)",
+    "e_ticket": {
+      "regular": {
+        "non_ac": 15,
+        "ac": 30
+      },
+      "upi_bhim": {
+        "non_ac": 10,
+        "ac": 20
+      }
+    },
+    "note": "GST (18%) is additional on convenience fee — exact paise (no ceil)."
+  },
+  "superfast_surcharge": {
+    "description": "Superfast train surcharge per passenger",
+    "2S": 15,
+    "SL": 30,
+    "CC": 45,
+    "3E": 45,
+    "3A": 45,
+    "FC": 45,
+    "2A": 45,
+    "1A": 75,
+    "EC": 75,
+    "EV": 75,
+    "default": 45,
+    "note": "Per-class values from CC_24_2025 min-distance table."
+  },
+  "payment_gateway_charges": {
+    "_comment": "Per-gateway payment charges on IRCTC. Charges are percentages unless type=flat. GST at 18% is applied on top (exact paise, no ceil).",
+    "_default_gateway": "irctc_ipay",
+    "_rate_card_url": "https://www.indianrail.gov.in/enquiry/StaticPages/StaticEnquiry.jsp?StaticPage=tatkal_Scheme.html",
+    "_gateways": {
+      "irctc_ipay": {
+        "description": "IRCTC iPay — default gateway for all modes (Credit/Debit Cards/Net Banking/Autopay/UPI)",
+        "upi": 0.0,
+        "rupay_debit": 0.0,
+        "domestic_debit_up_to_2000": 0.4,
+        "domestic_debit_above_2000": 0.9,
+        "domestic_credit": 1.8,
+        "net_banking": {"type": "flat", "amount": 10},
+        "autopay": 1.8,
+        "upi_cc": 1.0,
+        "upi_cl": 1.0
+      },
+      "hdfc": {
+        "description": "Visa/Master/RuPay Cards (HDFC Bank)",
+        "rupay_debit": 0.0,
+        "domestic_debit_up_to_2000": 0.4,
+        "domestic_debit_above_2000": 0.9,
+        "domestic_credit": 1.0
+      },
+      "amex": {
+        "description": "American Express",
+        "domestic_credit": 1.8
+      },
+      "kotak": {
+        "description": "Credit & Debit Cards (Kotak Bank)",
+        "rupay_debit": 0.0,
+        "domestic_debit_up_to_2000": 0.4,
+        "domestic_debit_above_2000": 0.9,
+        "domestic_credit": 1.0
+      },
+      "ntt_data": {
+        "description": "International/Domestic Credit & Debit Cards (NTT Data Payment Services India)",
+        "rupay_debit": 0.0,
+        "domestic_debit_up_to_2000": 0.4,
+        "domestic_debit_above_2000": 0.9,
+        "domestic_credit": 1.0,
+        "international_cards": 3.5
+      },
+      "plural": {
+        "description": "International/Domestic Credit/Debit Cards (Plural)",
+        "rupay_debit": 0.0,
+        "domestic_debit_up_to_2000": 0.4,
+        "domestic_debit_above_2000": 0.9,
+        "domestic_credit": 1.0,
+        "international_cards": 3.5
+      },
+      "payu": {
+        "description": "Credit & Debit cards/Net Banking/Wallets/UPI/International Cards (PayU)",
+        "upi": 0.0,
+        "rupay_debit": 0.0,
+        "domestic_debit_up_to_2000": 0.4,
+        "domestic_debit_above_2000": 0.9,
+        "domestic_credit": 1.0,
+        "net_banking": {"type": "flat", "amount": 10},
+        "wallets": 1.8,
+        "international_cards": 3.5
+      },
+      "phonepe": {
+        "description": "Credit & Debit cards/Wallet/UPI (PhonePe)",
+        "upi": 0.0,
+        "rupay_debit": 0.0,
+        "domestic_debit_up_to_2000": 0.4,
+        "domestic_debit_above_2000": 0.9,
+        "domestic_credit": 1.0,
+        "wallets": 1.8,
+        "international_cards": 3.5,
+        "upi_cc": 1.0,
+        "upi_cl": 1.0
+      },
+      "paytm": {
+        "description": "Credit & Debit cards/Net Banking/Wallet/UPI (Paytm)",
+        "upi": 0.0,
+        "rupay_debit": 0.0,
+        "domestic_debit_up_to_2000": 0.4,
+        "domestic_debit_above_2000": 0.9,
+        "domestic_credit": 1.0,
+        "net_banking": {"type": "flat", "amount": 10},
+        "wallets": 1.8,
+        "international_cards": 3.5,
+        "upi_cc": 1.0,
+        "upi_cl": 1.0
+      },
+      "razorpay": {
+        "description": "Credit & Debit cards/Net Banking/UPI (Razorpay)",
+        "upi": 0.0,
+        "rupay_debit": 0.0,
+        "domestic_debit_up_to_2000": 0.4,
+        "domestic_debit_above_2000": 0.9,
+        "domestic_credit": 1.0,
+        "net_banking": {"type": "flat", "amount": 10},
+        "international_cards": 3.5
+      },
+      "amazon_pay": {
+        "description": "Amazon Pay Wallet",
+        "wallets": 1.8
+      },
+      "mobikwik": {
+        "description": "Mobikwik Wallet",
+        "wallets": 1.8
+      },
+      "irctc_ewallet": {
+        "description": "IRCTC eWallet — prepaid wallet, ₹10 flat charge per transaction (+ GST)",
+        "irctc_ewallet": {"type": "flat", "amount": 10}
+      }
+    }
+  },
+  "peak_season": {
+    "description": "Peak/Lean season date ranges per Coaching Tariff Section 6.1. Affects Mail_Express_AC, Rajdhani, Tejas_Rajdhani, Duronto for classes 2A and 1A.",
+    "peak_ranges": [
+      {"start": "04-01", "end": "07-31", "label": "Summer Peak"},
+      {"start": "09-01", "end": "01-31", "label": "Festival Peak"}
+    ],
+    "lean_ranges": [
+      {"start": "02-01", "end": "03-31", "label": "Spring Lean"},
+      {"start": "08-01", "end": "08-31", "label": "Monsoon Lean"}
+    ],
+    "affected_tables": ["Mail_Express_AC", "Rajdhani", "Tejas_Rajdhani", "Duronto"],
+    "affected_classes": ["2A", "1A"]
+  },
+  "cancellation": {
+    "description": "Cancellation/refund rules per Mar 2026 Reform Express",
+    "confirmed_ticket": {
+      "description": ">72h: flat, 72-24h: max(flat,25%), 24-8h: max(flat,50%), <8h: no refund",
+      "flat_charge": {
+        "1A": 240, "EC": 240, "EA": 240, "EV": 240, "2A": 200, "FC": 200,
+        "3A": 180, "CC": 180, "3E": 180, "SL": 120, "2S": 60
+      },
+      "deduction_72h_to_24h": 25,
+      "deduction_24h_to_8h": 50,
+      "no_refund_before_hours": 8
+    },
+    "waitlisted_ticket": {
+      "description": "Full refund minus clerkage if cancelled before chart. Auto-refund after chart with no deduction.",
+      "clerkage_per_passenger": 60,
+      "auto_refund_after_chart": true
+    },
+    "rac_ticket": {
+      "description": "Flat 60 clerkage per passenger. Must cancel <=30 min before departure. Auto-refund after chart with 60 deduction.",
+      "clerkage_per_passenger": 60,
+      "cancel_before_minutes": 30,
+      "auto_refund_after_chart": true
+    },
+    "tatkal_ticket": {
+      "description": "Confirmed Tatkal: no refund. Waitlisted Tatkal: refund minus 60 clerkage.",
+      "confirmed": "no_refund",
+      "waitlisted_clerkage": 60
+    },
+    "premium_tatkal": {
+      "description": "Premium Tatkal: no refund on any cancellation.",
+      "any": "no_refund"
+    },
+    "gst_on_cancellation": {
+      "ac_classes": true,
+      "non_ac_classes": false,
+      "rate": 5
+    }
+  }
+}

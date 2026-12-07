@@ -1,0 +1,3425 @@
+[
+    {
+        "code": "TA",
+        "name": "Tanur",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "trains_passing": 16
+    },
+    {
+        "code": "TAA",
+        "name": "Tadla Pusapalli",
+        "district": "Mahabubabad",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "TABU",
+        "name": "Talaburu",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "TAC",
+        "name": "Taticherla",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TADA",
+        "name": "Tada",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "TAE",
+        "name": "Tadali",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TAGL",
+        "name": "Tangail",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TAK",
+        "name": "Tarakeswar",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TAKL",
+        "name": "Takal",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TAKU",
+        "name": "Taku",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TALA",
+        "name": "Talla",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TALL",
+        "name": "Tall Jn",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 1
+    },
+    {
+        "code": "TAM",
+        "name": "Tilaivilagam",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "TAN",
+        "name": "Tarana Road",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "TAO",
+        "name": "Tamna",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TAP",
+        "name": "Tapang",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "TAPA",
+        "name": "Tapa",
+        "district": "Barnala",
+        "state": "Punjab",
+        "trains_passing": 18
+    },
+    {
+        "code": "TAPG",
+        "name": "Turbhe Apm Complex",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TAR",
+        "name": "Tharsa",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TAS",
+        "name": "Thasra",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TASA",
+        "name": "Thippasandra",
+        "district": "Ramanagara",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "TAT",
+        "name": "Tummanamgutta",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TATA",
+        "name": "Tatanagar Jn",
+        "district": "Purbi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 104
+    },
+    {
+        "code": "TATI",
+        "name": "Tati",
+        "district": "Simdega",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "TAV",
+        "name": "Talala Jn",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TAX",
+        "name": "Tati",
+        "district": "Simdega",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "TAY",
+        "name": "Talaiyuthu",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TAZ",
+        "name": "Targaon",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "TB",
+        "name": "Tharbitia",
+        "district": "Supaul",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "TBA",
+        "name": "Timba Road",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TBAE",
+        "name": "Tribeni",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "TBB",
+        "name": "Tilbhita",
+        "district": "Pakur",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "TBD",
+        "name": "Telibandha",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TBDM",
+        "name": "Tungabhadra Dam",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "TBH",
+        "name": "Tatibahar",
+        "district": "Lakhimpur",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "TBL",
+        "name": "Tarcherra Brlrm",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "TBM",
+        "name": "Tambaram",
+        "district": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "trains_passing": 91
+    },
+    {
+        "code": "TBMS",
+        "name": "Tambaram Sanatorium",
+        "district": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TBN",
+        "name": "Timarni",
+        "district": "Harda",
+        "state": "Madhya Pradesh",
+        "trains_passing": 17
+    },
+    {
+        "code": "TBR",
+        "name": "Taiabpur",
+        "district": "Kishanganj",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "TBT",
+        "name": "Talbahat",
+        "district": "Lalitpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "TBTN",
+        "name": "Thana Bhawan Tn",
+        "district": "Shamli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TBU",
+        "name": "Tharban",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TBV",
+        "name": "Timbarva",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TBX",
+        "name": "Tilbhum",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "TCC",
+        "name": "Tcc",
+        "district": "Firozabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TCH",
+        "name": "Tiruchchuli",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "TCL",
+        "name": "Tyakal",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 7
+    },
+    {
+        "code": "TCM",
+        "name": "Ottankadu",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TCN",
+        "name": "Tiruchendur",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "TCNR",
+        "name": "Tiruchanur",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "TCR",
+        "name": "Thrisur",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "trains_passing": 165
+    },
+    {
+        "code": "TCT",
+        "name": "Tiruchitrambalam",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "TD",
+        "name": "Tanda",
+        "district": "Ambedkar Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TDD",
+        "name": "Tadepalligudem",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 83
+    },
+    {
+        "code": "TDH",
+        "name": "Tindharia",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "TDK",
+        "name": "Taduku",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TDL",
+        "name": "Tundla Jn",
+        "district": "Firozabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 101
+    },
+    {
+        "code": "TDLE",
+        "name": "Tildanga",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "TDMS",
+        "name": "Tuglakabad Mine",
+        "district": "South",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "TDN",
+        "name": "Tiruparankndrm",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "TDO",
+        "name": "Tanda Urmar",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 18
+    },
+    {
+        "code": "TDP",
+        "name": "Todarpur",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "TDPM",
+        "name": "Todikkapulam Halt",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "TDPR",
+        "name": "Tirupadripulyur",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 39
+    },
+    {
+        "code": "TDR",
+        "name": "Tiruvidaimaruthur",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "TDT",
+        "name": "Talamadugu Halt",
+        "district": "Adilabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "TDU",
+        "name": "Tandur",
+        "district": "Vikarabad",
+        "state": "Telangana",
+        "trains_passing": 38
+    },
+    {
+        "code": "TDV",
+        "name": "Thondebhavi",
+        "district": "Chikkaballapura",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "TDW",
+        "name": "Tandwal",
+        "district": "Ambala",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "TEA",
+        "name": "Taregna",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 16
+    },
+    {
+        "code": "TEG",
+        "name": "Tirbediganj",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TEK",
+        "name": "Tekkali Halt",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TEL",
+        "name": "Tenali Jn",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 108
+    },
+    {
+        "code": "TELI",
+        "name": "Teli",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TELO",
+        "name": "Telo",
+        "district": "Bokaro",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "TELY",
+        "name": "Telia",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "TEN",
+        "name": "Tirunelveli",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 62
+    },
+    {
+        "code": "TENI",
+        "name": "Teni",
+        "district": "Theni",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TEO",
+        "name": "Teegaon",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "TEP",
+        "name": "Tempa",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TER",
+        "name": "Thair",
+        "district": "Osmanabad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TERH",
+        "name": "Terha Halt",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "TET",
+        "name": "Tetulmari",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 7
+    },
+    {
+        "code": "TETA",
+        "name": "Telta",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "TFGN",
+        "name": "Tufanganj",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "TGA",
+        "name": "Teghra",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "TGB",
+        "name": "Tangarbasuli",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "TGDE",
+        "name": "Thangundi",
+        "district": "Yadgir",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "TGE",
+        "name": "Thekeraguri",
+        "district": "Morigaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "TGG",
+        "name": "Tiger Hill",
+        "district": "Koriya",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TGH",
+        "name": "Titagarh",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "TGI",
+        "name": "Tongi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TGL",
+        "name": "Tuggali",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TGLN",
+        "name": "Taradgaon",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TGM",
+        "name": "Tangarmunda",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "TGN",
+        "name": "Talegaon",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 8
+    },
+    {
+        "code": "TGP",
+        "name": "Tuljapur",
+        "district": "Osmanabad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "TGPT",
+        "name": "Thangamapatti",
+        "district": "Namakkal",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TGQ",
+        "name": "Tenganmada",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 6
+    },
+    {
+        "code": "TGR1",
+        "name": "Block And Catch Siding Cabine No1",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TGR2",
+        "name": "Block And Catch Siding Cabine No2",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TGR3",
+        "name": "Block And Catch Siding Cabine No3",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TGRL",
+        "name": "Tangiriapal",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "TGT",
+        "name": "Tinai Ghat",
+        "district": "Uttara Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "TGU",
+        "name": "Tarigoppula",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "TH",
+        "name": "Tinich",
+        "district": "Basti",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "THA",
+        "name": "Tehta",
+        "district": "Jehanabad",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "THAL",
+        "name": "Thal",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "THAM",
+        "name": "Tham",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "THAN",
+        "name": "Than Jn",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 19
+    },
+    {
+        "code": "THB",
+        "name": "Thana Bihpur Jn",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 19
+    },
+    {
+        "code": "THBN",
+        "name": "Thana Bhawan",
+        "district": "Shamli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "THDR",
+        "name": "Thandla Rd",
+        "district": "Jhabua",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "THE",
+        "name": "Thawe Jn",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "THEA",
+        "name": "Thalera",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "THED",
+        "name": "Tauheed",
+        "district": "Kishanganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "THH",
+        "name": "Thana Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "THJ",
+        "name": "Talheri Buzurg",
+        "district": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "THK",
+        "name": "Thakruli",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "THKU",
+        "name": "Thallak",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "THL",
+        "name": "Tiruvalam",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "THM",
+        "name": "Thalyat Hamira",
+        "district": "Jaisalmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "THMR",
+        "name": "Thathana Mithri",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "THN",
+        "name": "Tolahunse",
+        "district": "Davanagere",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "THO",
+        "name": "Tulin",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "THP",
+        "name": "Taherpur",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "THPR",
+        "name": "Tippapur",
+        "district": "Kamareddy",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "THR",
+        "name": "Thara",
+        "district": "Morena",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "THS",
+        "name": "Thansit",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "THSA",
+        "name": "Thanisandra",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "THTW",
+        "name": "Thailik Twisa",
+        "district": "South Tripura",
+        "state": "Tripura",
+        "trains_passing": 0
+    },
+    {
+        "code": "THUR",
+        "name": "Thuria",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "THV",
+        "name": "Therubali",
+        "district": "Rayagada",
+        "state": "Odisha",
+        "trains_passing": 16
+    },
+    {
+        "code": "THVM",
+        "name": "Thivim",
+        "district": "North Goa",
+        "state": "Goa",
+        "trains_passing": 52
+    },
+    {
+        "code": "THW",
+        "name": "Tharwai",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "THX",
+        "name": "Tovalai",
+        "district": "Kanyakumari",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "THY",
+        "name": "Thadi",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "THZI",
+        "name": "Takazhi",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "TI",
+        "name": "Tiruninravur",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 1
+    },
+    {
+        "code": "TIA",
+        "name": "Tilaya",
+        "district": "Nawada",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "TIBI",
+        "name": "Tibi",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "TIC",
+        "name": "Timmachipuram",
+        "district": "Karur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TID",
+        "name": "Tagdi",
+        "district": "Botad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TIG",
+        "name": "Titlagarh",
+        "district": "Balangir",
+        "state": "Odisha",
+        "trains_passing": 58
+    },
+    {
+        "code": "TIHU",
+        "name": "Tihu",
+        "district": "Nalbari",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "TII",
+        "name": "Tingrai",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "TIK",
+        "name": "Teek",
+        "district": "Kaithal",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "TIKE",
+        "name": "Tikoree",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TIL",
+        "name": "Tilrath",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "TILA",
+        "name": "Tila",
+        "district": "Tikamgarh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TIM",
+        "name": "Timmanacherla",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TIP",
+        "name": "Tattapparai",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TIR",
+        "name": "Tirur",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "trains_passing": 76
+    },
+    {
+        "code": "TIS",
+        "name": "Tatisilwai",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 6
+    },
+    {
+        "code": "TISI",
+        "name": "Tisi",
+        "district": "Nandurbar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TIT",
+        "name": "Talit",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TIU",
+        "name": "Tilaru",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "TIW",
+        "name": "Tivari",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 7
+    },
+    {
+        "code": "TJ",
+        "name": "Thanjavur",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 49
+    },
+    {
+        "code": "TJD",
+        "name": "Tajpur Dehma",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TJH",
+        "name": "Tajgadh",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TJM",
+        "name": "Turinjapuram",
+        "district": "Tiruvannamalai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TJP",
+        "name": "Tajpur",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TJW",
+        "name": "Tejpurwa Halt",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "TK",
+        "name": "Tumkur",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 63
+    },
+    {
+        "code": "TKA",
+        "name": "Teharka",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "TKB",
+        "name": "Tupkadih",
+        "district": "Bokaro",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKBG",
+        "name": "Teka Bigha Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 1
+    },
+    {
+        "code": "TKBN",
+        "name": "Tsakibanda",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKC",
+        "name": "Thakurkuchi",
+        "district": "Kamrup",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "TKD",
+        "name": "Tuglakabad",
+        "district": "South",
+        "state": "Delhi",
+        "trains_passing": 11
+    },
+    {
+        "code": "TKDA",
+        "name": "Tuglakabad (Cr)",
+        "district": "South",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKDC",
+        "name": "Tuglakabad Cabin",
+        "district": "South",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKE",
+        "name": "Tarikere Jn",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "trains_passing": 12
+    },
+    {
+        "code": "TKEC",
+        "name": "Tuglakabad East Cabin",
+        "district": "South",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKF",
+        "name": "Taki Road",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKG",
+        "name": "Thakurganj",
+        "district": "Kishanganj",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "TKH",
+        "name": "Thakurtota",
+        "district": "Mayurbhanj",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "TKHA",
+        "name": "Takha",
+        "district": "Firozabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKHE",
+        "name": "Takarkhede",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKI",
+        "name": "Takli",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKJ",
+        "name": "Tilak Bridge",
+        "district": "New Delhi",
+        "state": "Delhi",
+        "trains_passing": 6
+    },
+    {
+        "code": "TKKD",
+        "name": "Tikekarwadi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKLB",
+        "name": "Takli Bhansali",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKLE",
+        "name": "Tikani",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKLN",
+        "name": "Tarrakalan",
+        "district": "Sheopur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKMG",
+        "name": "Tikamgarh",
+        "district": "Tikamgarh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "TKMY",
+        "name": "Taklimiya",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKN",
+        "name": "Tankuppa",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "TKND",
+        "name": "Trivikramdeo Nagar",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKNG",
+        "name": "Tilaknagar",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKNR",
+        "name": "Thakurnagar",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKO",
+        "name": "Takkolam",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKOT",
+        "name": "Tokkottu",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKP",
+        "name": "Takipur",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "TKPH",
+        "name": "Takipur Halt",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKPL",
+        "name": "Tikirapal Halt",
+        "district": "Balasore",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "TKPY",
+        "name": "Turakapalli",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKQ",
+        "name": "Trikarpur",
+        "district": "Kasaragod",
+        "state": "Kerala",
+        "trains_passing": 4
+    },
+    {
+        "code": "TKR",
+        "name": "Takari",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 10
+    },
+    {
+        "code": "TKRA",
+        "name": "Tikra Ph",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKRI",
+        "name": "Tikiri",
+        "district": "Rayagada",
+        "state": "Odisha",
+        "trains_passing": 8
+    },
+    {
+        "code": "TKRP",
+        "name": "Tikauli Rawatpur",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKRU",
+        "name": "Takhrau",
+        "district": "Mainpuri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKS",
+        "name": "Tokisud",
+        "district": "Hazaribagh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKT",
+        "name": "Tikkotti",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKTB",
+        "name": "Thakurbari",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKU",
+        "name": "Tanakallu",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKUR",
+        "name": "Tappa Khajuria",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKV",
+        "name": "Tekanwas",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKVR",
+        "name": "Tappa Khajuriay",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKW",
+        "name": "Thakurvadi",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TKWD",
+        "name": "Tikekarwadi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "TKYR",
+        "name": "Tikaria",
+        "district": "Banda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "TL",
+        "name": "Tiloniya",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "TLA",
+        "name": "Titvala",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLAM",
+        "name": "Tulsi Ashram",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLB",
+        "name": "Talwa Bazar",
+        "district": "Jamui",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "TLC",
+        "name": "Tal Chhapar",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "TLD",
+        "name": "Tilda",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 38
+    },
+    {
+        "code": "TLE",
+        "name": "Talgaria",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLEW",
+        "name": "Talgoria West Block",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLG",
+        "name": "Tolly Ganj",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLGI",
+        "name": "Teligi",
+        "district": "Davanagere",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLGP",
+        "name": "Talguppa",
+        "district": "Shivamogga",
+        "state": "Karnataka",
+        "trains_passing": 8
+    },
+    {
+        "code": "TLGR",
+        "name": "Tulsi Nagar",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "TLH",
+        "name": "Tilhar",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "TLHD",
+        "name": "Talcher Road",
+        "district": "Angul",
+        "state": "Odisha",
+        "trains_passing": 36
+    },
+    {
+        "code": "TLHR",
+        "name": "Talcher",
+        "district": "Angul",
+        "state": "Odisha",
+        "trains_passing": 10
+    },
+    {
+        "code": "TLI",
+        "name": "Tulwara Jhil",
+        "district": "Banswara",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "TLJ",
+        "name": "Taljhari",
+        "district": "Sahibganj",
+        "state": "Jharkhand",
+        "trains_passing": 4
+    },
+    {
+        "code": "TLKH",
+        "name": "Talakhajuri",
+        "district": "Amethi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "TLL",
+        "name": "Talap",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLM",
+        "name": "Trisulam",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "TLMD",
+        "name": "Trilochan Mahdo",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLMG",
+        "name": "Talmadugu",
+        "district": "Adilabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLMR",
+        "name": "Teliamura",
+        "district": "Khowai",
+        "state": "Tripura",
+        "trains_passing": 4
+    },
+    {
+        "code": "TLN",
+        "name": "Talni",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLNH",
+        "name": "Tilaunchi",
+        "district": "Kanpur Dehat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLNR",
+        "name": "Talanallur",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLO",
+        "name": "Talandu",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLP",
+        "name": "Talpur",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLPH",
+        "name": "Talpur Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLPR",
+        "name": "Telapur",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLR",
+        "name": "Tulsipur",
+        "district": "Balrampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "TLRA",
+        "name": "Talara",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLS",
+        "name": "Bettahalsoor",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "TLT",
+        "name": "Tilati",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "TLTM",
+        "name": "Talcher Thermal",
+        "district": "Angul",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLU",
+        "name": "Tarlupadu",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "TLV",
+        "name": "Talvadya",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "TLWA",
+        "name": "Thalwara",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 1
+    },
+    {
+        "code": "TLX",
+        "name": "Taldi",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TLY",
+        "name": "Thalassery",
+        "district": "Kannur",
+        "state": "Kerala",
+        "trains_passing": 60
+    },
+    {
+        "code": "TLZ",
+        "name": "Talavli",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMA",
+        "name": "Tamuria",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMB",
+        "name": "Temburu",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMBY",
+        "name": "Trombay",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMC",
+        "name": "Talamanchi",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMD",
+        "name": "Talmadla",
+        "district": "Kamareddy",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "TME",
+        "name": "Tuti Melur",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "TMGN",
+        "name": "Thamla Mogana",
+        "district": "Rajsamand",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "TMH",
+        "name": "Tin Mile Hat",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMJ",
+        "name": "Tamara Kulam",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMKA",
+        "name": "Tomka",
+        "district": "Jajpur",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "TML",
+        "name": "Tenmalai",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 6
+    },
+    {
+        "code": "TMLP",
+        "name": "Tirumalpur",
+        "district": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMLU",
+        "name": "Tummalacheruvu",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMM",
+        "name": "Tambadmal",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMO",
+        "name": "Tamlor",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMP",
+        "name": "Tamaraipadi",
+        "district": "Dindigul",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMPM",
+        "name": "Timmapuram",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMPT",
+        "name": "Thirumalairayanpattinam",
+        "district": "Karaikal",
+        "state": "Puduchery",
+        "trains_passing": 2
+    },
+    {
+        "code": "TMPY",
+        "name": "Tumboli",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMQ",
+        "name": "Tirumangalam",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "TMR",
+        "name": "Tumsar Road",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "trains_passing": 27
+    },
+    {
+        "code": "TMS",
+        "name": "Tumsar Town",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMT",
+        "name": "Timtala",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMU",
+        "name": "Tirumanthikunam",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMUR",
+        "name": "Tenua Dumaria Halt",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMV",
+        "name": "Tindivanam",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 36
+    },
+    {
+        "code": "TMVL",
+        "name": "Tirumullaivayil",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TMX",
+        "name": "Timmapur",
+        "district": "Ranga Reddy",
+        "state": "Telangana",
+        "trains_passing": 4
+    },
+    {
+        "code": "TMZ",
+        "name": "Tamluk",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 22
+    },
+    {
+        "code": "TMZJ",
+        "name": "Tmzj",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TN",
+        "name": "Tuticorin",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 10
+    },
+    {
+        "code": "TNA",
+        "name": "Thane",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 171
+    },
+    {
+        "code": "TNB",
+        "name": "Tnb",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNDE",
+        "name": "Thanesar City",
+        "district": "Kurukshetra",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNDN",
+        "name": "Thandoni",
+        "district": "Karur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNGI",
+        "name": "Tungi Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNGL",
+        "name": "Toranagallu",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 14
+    },
+    {
+        "code": "TNGM",
+        "name": "Tondalagopavaram",
+        "district": "Khammam",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNGN",
+        "name": "Tangani",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNGR",
+        "name": "Thonganur",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNH",
+        "name": "Tinkheda",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNI",
+        "name": "Tandarai",
+        "district": "Tiruvannamalai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNJE",
+        "name": "Tentulla",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNJR",
+        "name": "Taj Nagar",
+        "district": "Gurugram",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNK",
+        "name": "Tirunellikaval",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "TNKA",
+        "name": "Tankhala",
+        "district": "Narmada",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNKU",
+        "name": "Tanuku",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "TNL",
+        "name": "Tangla",
+        "district": "Udalguri",
+        "state": "Assam",
+        "trains_passing": 8
+    },
+    {
+        "code": "TNLR",
+        "name": "Thondaimanallur",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNM",
+        "name": "Tiruvannamalai",
+        "district": "Tiruvannamalai",
+        "state": "Tamil Nadu",
+        "trains_passing": 23
+    },
+    {
+        "code": "TNNH",
+        "name": "Tapaswinarayan Nagar Halt",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNO",
+        "name": "Tundu",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "TNP",
+        "name": "Tondiarpettai",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNPM",
+        "name": "Tondiarpet Mars",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNPR",
+        "name": "Tejnarayanpur",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "TNR",
+        "name": "Tanguturu",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "TNRI",
+        "name": "Teneri Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNRU",
+        "name": "Tenneru",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNT",
+        "name": "Tinnappatti",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNU",
+        "name": "Tirunettur",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNUE",
+        "name": "Tindauli",
+        "district": "Mainpuri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNW",
+        "name": "Thapar Nagar",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "TNWR",
+        "name": "Tonkarwar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TNX",
+        "name": "Tarak Nagar",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TO",
+        "name": "Tiruvalangadu",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TOB",
+        "name": "Tetonbari",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TOD",
+        "name": "Talod",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TOI",
+        "name": "Tamkuhi Road",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "TOK",
+        "name": "Thokur",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "TOM",
+        "name": "Tondamanpatti",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TOP",
+        "name": "Tapasi",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TOR",
+        "name": "Titur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TORA",
+        "name": "Torniya",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TORI",
+        "name": "Tori",
+        "district": "Latehar",
+        "state": "Jharkhand",
+        "trains_passing": 24
+    },
+    {
+        "code": "TOS",
+        "name": "Tolasampatti",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TOU",
+        "name": "Telaprolu",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "TOY",
+        "name": "Topputurai",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TP",
+        "name": "Tiruchirappalli Fort",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "TPB",
+        "name": "Trilokpur",
+        "district": "Balrampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "TPC",
+        "name": "Tiruppachetti",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPDH",
+        "name": "Tupadih",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPE",
+        "name": "Tiruchirappalli Palakkarai",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPF",
+        "name": "Tarapith Road",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "TPG",
+        "name": "Tipling",
+        "district": "Lakhimpur",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "TPGY",
+        "name": "Tiruchirappalli",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPH",
+        "name": "Tinpahar Jn",
+        "district": "Sahibganj",
+        "state": "Jharkhand",
+        "trains_passing": 16
+    },
+    {
+        "code": "TPJ",
+        "name": "Tiruchirappalli",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 124
+    },
+    {
+        "code": "TPK",
+        "name": "Tipkai",
+        "district": "Kokrajhar",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "TPKR",
+        "name": "Tikiapara",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPKS",
+        "name": "Tikiapera Car Sh",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPL",
+        "name": "Tadepalle",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPM",
+        "name": "Totiyapalayam",
+        "district": "Erode",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPMP",
+        "name": "Tippampatti",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPN",
+        "name": "Tapona",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPND",
+        "name": "Taloja Panchand",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPNI",
+        "name": "Tuiya Pani",
+        "district": "Seoni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPNR",
+        "name": "Transport Nagar",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPO",
+        "name": "Tantpur",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPP",
+        "name": "Toppur",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPPI",
+        "name": "Tipparthi",
+        "district": "Nalgonda",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPQ",
+        "name": "Topokal",
+        "district": "Bastar",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPT",
+        "name": "Tirupattur Jn",
+        "district": "Tirupattur",
+        "state": "Tamil Nadu",
+        "trains_passing": 24
+    },
+    {
+        "code": "TPTN",
+        "name": "Tiruchirapali Town",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "TPTY",
+        "name": "Tirupati Main",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 122
+    },
+    {
+        "code": "TPU",
+        "name": "Tanakpur",
+        "district": "Champawat",
+        "state": "Uttarakhand",
+        "trains_passing": 7
+    },
+    {
+        "code": "TPV",
+        "name": "Tinpheria",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPW",
+        "name": "Tirupati West Halt",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPY",
+        "name": "Tadakalpudi",
+        "district": "Bhadradri Kothagudem",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "TPYS",
+        "name": "Tirupati Work S",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TPZ",
+        "name": "Tapri Jn",
+        "district": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 15
+    },
+    {
+        "code": "TQA",
+        "name": "Takia",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "TQB",
+        "name": "Tarangambadi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TQL",
+        "name": "Theh Qalandar",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "TQM",
+        "name": "Telam",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "TQN",
+        "name": "Tikunia",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "TQR",
+        "name": "Tektar",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "TR",
+        "name": "Taru",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "TRA",
+        "name": "Tangra",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRAH",
+        "name": "Taranga Hill",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRAN",
+        "name": "Torang",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "TRB",
+        "name": "Tiruverumbur",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "TRBE",
+        "name": "Tarabari",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRDI",
+        "name": "Tirodi",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRE",
+        "name": "Tikri",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "TRF",
+        "name": "Taropa",
+        "district": "Narmada",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRG",
+        "name": "Tarighat",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRJ",
+        "name": "Tariasujan",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRK",
+        "name": "Tirukoilur",
+        "district": "Kallakurichi",
+        "state": "Tamil Nadu",
+        "trains_passing": 8
+    },
+    {
+        "code": "TRKR",
+        "name": "Turekala Road",
+        "district": "Balangir",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRL",
+        "name": "Tiruvallur",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 24
+    },
+    {
+        "code": "TRM",
+        "name": "Tirunagesvaram",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "TRMN",
+        "name": "Taramani",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRN",
+        "name": "Taraon",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRNA",
+        "name": "Torna",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRNL",
+        "name": "Tirunelveli Cabin",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRO",
+        "name": "Tirora",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 15
+    },
+    {
+        "code": "TRP",
+        "name": "Tarapur Jn",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRPL",
+        "name": "Tripal Halt",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRPT",
+        "name": "Tirupparaithuri",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRR",
+        "name": "Taraori",
+        "district": "Karnal",
+        "state": "Haryana",
+        "trains_passing": 6
+    },
+    {
+        "code": "TRS",
+        "name": "Tarsarai",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "TRSR",
+        "name": "Tarsai",
+        "district": "Porbandar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRT",
+        "name": "Tiruttani",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 29
+    },
+    {
+        "code": "TRTH",
+        "name": "Tirth",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRTR",
+        "name": "Triupunittura",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 18
+    },
+    {
+        "code": "TRV",
+        "name": "Tarva",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRVL",
+        "name": "Tiruvalla",
+        "district": "Pathanamthitta",
+        "state": "Kerala",
+        "trains_passing": 64
+    },
+    {
+        "code": "TRVZ",
+        "name": "Tiruvizha",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRW",
+        "name": "Tarsod",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRWT",
+        "name": "Taravata",
+        "district": "Guna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRX",
+        "name": "Tirumani",
+        "district": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TRZ",
+        "name": "Tolra",
+        "district": "Palamu",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "TSA",
+        "name": "Tisua",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "TSAH",
+        "name": "Tata Sijua Halt",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "TSD",
+        "name": "Tahsil Bhadra",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 8
+    },
+    {
+        "code": "TSF",
+        "name": "Tahsil Fatehpur",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "TSG",
+        "name": "Sitapur City (Thomasganj)",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TSH",
+        "name": "Talshahi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TSI",
+        "name": "Tenkasi Jn",
+        "district": "Tenkasi",
+        "state": "Tamil Nadu",
+        "trains_passing": 12
+    },
+    {
+        "code": "TSK",
+        "name": "Tinsukia Jn",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "TSKG",
+        "name": "Tinsukia Goods",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TSL",
+        "name": "Taksal",
+        "district": "Solan",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TSM",
+        "name": "Traisamadh",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TSR",
+        "name": "Tsunduru",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "TSS",
+        "name": "Talli Saidasahu",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "TT",
+        "name": "Titte",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TTB",
+        "name": "Titabar",
+        "district": "Jorhat",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "TTH",
+        "name": "Tirumlai Hls Oa",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TTI",
+        "name": "Turtipar",
+        "district": "Deoria",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "TTL",
+        "name": "Tiruttangal",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "TTLA",
+        "name": "Tetelia",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "TTN",
+        "name": "Tulsitanr",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "TTO",
+        "name": "Tarn Taran",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "TTP",
+        "name": "Tiruturaipdi Jn",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "TTPT",
+        "name": "Talcher Thermal",
+        "district": "Angul",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "TTQ",
+        "name": "Thathankulam",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TTR",
+        "name": "Tiptur",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 35
+    },
+    {
+        "code": "TTRA",
+        "name": "Tintoda",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TTU",
+        "name": "Tettu",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TTW",
+        "name": "Titwa",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TTZ",
+        "name": "Tukaithad",
+        "district": "Burhanpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TU",
+        "name": "Tadipatri",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 45
+    },
+    {
+        "code": "TUA",
+        "name": "Tirunnavaya",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "TUD",
+        "name": "Talodhi Road",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TUG",
+        "name": "Thalangai",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "TUH",
+        "name": "Turbhe",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TUJ",
+        "name": "Tanijan",
+        "district": "Lakhimpur",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "TUL",
+        "name": "Tiraldih",
+        "district": "Saraikela Kharsawan",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "TULI",
+        "name": "Tuli",
+        "district": "Mokokchung",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TUM",
+        "name": "Tulsigam",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TUN",
+        "name": "Tohana",
+        "district": "Fatehabad",
+        "state": "Haryana",
+        "trains_passing": 25
+    },
+    {
+        "code": "TUNG",
+        "name": "Tung",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "TUNI",
+        "name": "Tuni",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 54
+    },
+    {
+        "code": "TUP",
+        "name": "Tiruppur",
+        "district": "Tiruppur",
+        "state": "Tamil Nadu",
+        "trains_passing": 132
+    },
+    {
+        "code": "TUR",
+        "name": "Turki",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "TUV",
+        "name": "Tuvvur",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "TUVR",
+        "name": "Turavur",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 14
+    },
+    {
+        "code": "TUWA",
+        "name": "Tuwa",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TUX",
+        "name": "Tunia",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "TUY",
+        "name": "Thiruthuraiyur",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TV",
+        "name": "Ten Talav",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TVC",
+        "name": "Trivandrum Central",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 87
+    },
+    {
+        "code": "TVD",
+        "name": "Tvd",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "TVF",
+        "name": "Tiruvangur",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "TVG",
+        "name": "Tavargatti",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "TVI",
+        "name": "Taradevi",
+        "district": "Shimla",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TVL",
+        "name": "Tadwal",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "TVN",
+        "name": "Tiruppuvanam",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TVNL",
+        "name": "Tirvnlnlur Road",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TVP",
+        "name": "Trivandrum Pettai",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 16
+    },
+    {
+        "code": "TVR",
+        "name": "Thiruvarur Jn",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 36
+    },
+    {
+        "code": "TVS",
+        "name": "Talaivasal",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TVT",
+        "name": "Tiruvottiyur",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 1
+    },
+    {
+        "code": "TVTN",
+        "name": "Thambawati Nagri",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "TWB",
+        "name": "Talwandi",
+        "district": "Barnala",
+        "state": "Punjab",
+        "trains_passing": 6
+    },
+    {
+        "code": "TWF",
+        "name": "Tilwara Mela",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "TWG",
+        "name": "Twining Ganj",
+        "district": "Buxar",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "TWI",
+        "name": "Totewahi Halt",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "TWL",
+        "name": "Tilwara",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "TWS",
+        "name": "Tisco Works Si",
+        "district": "Purbi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "TWV",
+        "name": "Thuwavi",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "TXD",
+        "name": "Tyada",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "TXM",
+        "name": "Tandavapura",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "TY",
+        "name": "Tulukapati",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TYAE",
+        "name": "Tenya",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "TYK",
+        "name": "Thabalke",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "TYM",
+        "name": "Tirumayam",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TYMR",
+        "name": "Tiruvanmiyur",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TYT",
+        "name": "Tirunelveli Town",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TZD",
+        "name": "Tozhuppedu",
+        "district": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "TZH",
+        "name": "Takazhi",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "TZR",
+        "name": "Turki Road",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "TZTB",
+        "name": "Tezpore",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 0
+    }
+]

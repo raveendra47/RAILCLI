@@ -1,0 +1,3151 @@
+{
+  "20607": {
+    "train_number": "20607",
+    "train_name": "MYS VANDEBHARAT",
+    "origin": "CHENNAI CENTRAL",
+    "destination": "MYSORE JN",
+    "total_stations": 4,
+    "route": [
+      {
+        "station_code": "MAS",
+        "station_name": "CHENNAI CENTRAL",
+        "arrival": "-",
+        "departure": "05:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "KPD",
+        "station_name": "KATPADI JN",
+        "arrival": "07:13 (Day 1)",
+        "departure": "07:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 130,
+        "day": "1"
+      },
+      {
+        "station_code": "SBC",
+        "station_name": "KSR BANGALORE CY JN",
+        "arrival": "10:00 (Day 1)",
+        "departure": "10:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 362,
+        "day": "1"
+      },
+      {
+        "station_code": "MYS",
+        "station_name": "MYSORE JN",
+        "arrival": "12:20 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 500,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20608": {
+    "train_number": "20608",
+    "train_name": "MAS VANDEBHARAT",
+    "origin": "MYSORE JN",
+    "destination": "CHENNAI CENTRAL",
+    "total_stations": 4,
+    "route": [
+      {
+        "station_code": "MYS",
+        "station_name": "MYSORE JN",
+        "arrival": "-",
+        "departure": "13:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "SBC",
+        "station_name": "KSR BANGALORE CY JN",
+        "arrival": "14:45 (Day 1)",
+        "departure": "14:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 139,
+        "day": "1"
+      },
+      {
+        "station_code": "KPD",
+        "station_name": "KATPADI JN",
+        "arrival": "17:33 (Day 1)",
+        "departure": "17:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 371,
+        "day": "1"
+      },
+      {
+        "station_code": "MAS",
+        "station_name": "CHENNAI CENTRAL",
+        "arrival": "19:20 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 500,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20633": {
+    "train_number": "20633",
+    "train_name": "TVC VANDEBHARAT",
+    "origin": "KASARAGOD",
+    "destination": "TRIVANDRUM CNTL",
+    "total_stations": 10,
+    "route": [
+      {
+        "station_code": "KGQ",
+        "station_name": "KASARAGOD",
+        "arrival": "-",
+        "departure": "14:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "CAN",
+        "station_name": "KANNUR",
+        "arrival": "15:27 (Day 1)",
+        "departure": "15:29 (Day 1)",
+        "halt": "-",
+        "distance_km": 86,
+        "day": "1"
+      },
+      {
+        "station_code": "CLT",
+        "station_name": "KOZHIKODE",
+        "arrival": "16:33 (Day 1)",
+        "departure": "16:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 175,
+        "day": "1"
+      },
+      {
+        "station_code": "SRR",
+        "station_name": "SHORANUR JN",
+        "arrival": "17:44 (Day 1)",
+        "departure": "17:46 (Day 1)",
+        "halt": "-",
+        "distance_km": 261,
+        "day": "1"
+      },
+      {
+        "station_code": "TCR",
+        "station_name": "THRISUR",
+        "arrival": "18:00 (Day 1)",
+        "departure": "18:03 (Day 1)",
+        "halt": "-",
+        "distance_km": 294,
+        "day": "1"
+      },
+      {
+        "station_code": "ERN",
+        "station_name": "ERNAKULAM TOWN",
+        "arrival": "19:12 (Day 1)",
+        "departure": "19:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 366,
+        "day": "1"
+      },
+      {
+        "station_code": "KTYM",
+        "station_name": "KOTTAYAM",
+        "arrival": "20:10 (Day 1)",
+        "departure": "20:13 (Day 1)",
+        "halt": "-",
+        "distance_km": 428,
+        "day": "1"
+      },
+      {
+        "station_code": "CNGR",
+        "station_name": "CHENGANNUR",
+        "arrival": "20:44 (Day 1)",
+        "departure": "20:46 (Day 1)",
+        "halt": "-",
+        "distance_km": 463,
+        "day": "1"
+      },
+      {
+        "station_code": "QLN",
+        "station_name": "KOLLAM JN",
+        "arrival": "21:32 (Day 1)",
+        "departure": "21:34 (Day 1)",
+        "halt": "-",
+        "distance_km": 524,
+        "day": "1"
+      },
+      {
+        "station_code": "TVC",
+        "station_name": "TRIVANDRUM CNTL",
+        "arrival": "22:40 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 588,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20634": {
+    "train_number": "20634",
+    "train_name": "KGQ VANDEBHARAT",
+    "origin": "TRIVANDRUM CNTL",
+    "destination": "KASARAGOD",
+    "total_stations": 10,
+    "route": [
+      {
+        "station_code": "TVC",
+        "station_name": "TRIVANDRUM CNTL",
+        "arrival": "-",
+        "departure": "05:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "QLN",
+        "station_name": "KOLLAM JN",
+        "arrival": "06:03 (Day 1)",
+        "departure": "06:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 65,
+        "day": "1"
+      },
+      {
+        "station_code": "CNGR",
+        "station_name": "CHENGANNUR",
+        "arrival": "06:51 (Day 1)",
+        "departure": "06:53 (Day 1)",
+        "halt": "-",
+        "distance_km": 126,
+        "day": "1"
+      },
+      {
+        "station_code": "KTYM",
+        "station_name": "KOTTAYAM",
+        "arrival": "07:18 (Day 1)",
+        "departure": "07:21 (Day 1)",
+        "halt": "-",
+        "distance_km": 161,
+        "day": "1"
+      },
+      {
+        "station_code": "ERN",
+        "station_name": "ERNAKULAM TOWN",
+        "arrival": "08:17 (Day 1)",
+        "departure": "08:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 223,
+        "day": "1"
+      },
+      {
+        "station_code": "TCR",
+        "station_name": "THRISUR",
+        "arrival": "09:20 (Day 1)",
+        "departure": "09:23 (Day 1)",
+        "halt": "-",
+        "distance_km": 295,
+        "day": "1"
+      },
+      {
+        "station_code": "SRR",
+        "station_name": "SHORANUR JN",
+        "arrival": "10:02 (Day 1)",
+        "departure": "10:04 (Day 1)",
+        "halt": "-",
+        "distance_km": 327,
+        "day": "1"
+      },
+      {
+        "station_code": "CLT",
+        "station_name": "KOZHIKODE",
+        "arrival": "11:03 (Day 1)",
+        "departure": "11:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 413,
+        "day": "1"
+      },
+      {
+        "station_code": "CAN",
+        "station_name": "KANNUR",
+        "arrival": "12:03 (Day 1)",
+        "departure": "12:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 502,
+        "day": "1"
+      },
+      {
+        "station_code": "KGQ",
+        "station_name": "KASARAGOD",
+        "arrival": "13:20 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 588,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20642": {
+    "train_number": "20642",
+    "train_name": "BNC VANDEBHARAT",
+    "origin": "COIMBATORE JN",
+    "destination": "BANGALORE CANT",
+    "total_stations": 7,
+    "route": [
+      {
+        "station_code": "CBE",
+        "station_name": "COIMBATORE JN",
+        "arrival": "-",
+        "departure": "07:25 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "TUP",
+        "station_name": "TIRUPPUR",
+        "arrival": "08:03 (Day 1)",
+        "departure": "08:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 51,
+        "day": "1"
+      },
+      {
+        "station_code": "ED",
+        "station_name": "ERODE JN",
+        "arrival": "08:42 (Day 1)",
+        "departure": "08:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 101,
+        "day": "1"
+      },
+      {
+        "station_code": "SA",
+        "station_name": "SALEM JN",
+        "arrival": "09:32 (Day 1)",
+        "departure": "09:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 164,
+        "day": "1"
+      },
+      {
+        "station_code": "DPJ",
+        "station_name": "DHARMAPURI",
+        "arrival": "10:49 (Day 1)",
+        "departure": "10:51 (Day 1)",
+        "halt": "-",
+        "distance_km": 230,
+        "day": "1"
+      },
+      {
+        "station_code": "HSRA",
+        "station_name": "HOSUR",
+        "arrival": "12:03 (Day 1)",
+        "departure": "12:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 322,
+        "day": "1"
+      },
+      {
+        "station_code": "BNC",
+        "station_name": "BANGALORE CANT",
+        "arrival": "13:45 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 377,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20643": {
+    "train_number": "20643",
+    "train_name": "CBE VANDEBHARAT",
+    "origin": "CHENNAI CENTRAL",
+    "destination": "COIMBATORE JN",
+    "total_stations": 5,
+    "route": [
+      {
+        "station_code": "MAS",
+        "station_name": "CHENNAI CENTRAL",
+        "arrival": "-",
+        "departure": "14:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "SA",
+        "station_name": "SALEM JN",
+        "arrival": "17:43 (Day 1)",
+        "departure": "17:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 334,
+        "day": "1"
+      },
+      {
+        "station_code": "ED",
+        "station_name": "ERODE JN",
+        "arrival": "18:37 (Day 1)",
+        "departure": "18:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 396,
+        "day": "1"
+      },
+      {
+        "station_code": "TUP",
+        "station_name": "TIRUPPUR",
+        "arrival": "19:18 (Day 1)",
+        "departure": "19:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 446,
+        "day": "1"
+      },
+      {
+        "station_code": "CBE",
+        "station_name": "COIMBATORE JN",
+        "arrival": "20:15 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 497,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20644": {
+    "train_number": "20644",
+    "train_name": "MAS VANDEBHARAT",
+    "origin": "COIMBATORE JN",
+    "destination": "CHENNAI CENTRAL",
+    "total_stations": 5,
+    "route": [
+      {
+        "station_code": "CBE",
+        "station_name": "COIMBATORE JN",
+        "arrival": "-",
+        "departure": "06:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "TUP",
+        "station_name": "TIRUPPUR",
+        "arrival": "06:33 (Day 1)",
+        "departure": "06:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 51,
+        "day": "1"
+      },
+      {
+        "station_code": "ED",
+        "station_name": "ERODE JN",
+        "arrival": "07:12 (Day 1)",
+        "departure": "07:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 101,
+        "day": "1"
+      },
+      {
+        "station_code": "SA",
+        "station_name": "SALEM JN",
+        "arrival": "08:02 (Day 1)",
+        "departure": "08:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 164,
+        "day": "1"
+      },
+      {
+        "station_code": "MAS",
+        "station_name": "CHENNAI CENTRAL",
+        "arrival": "11:50 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 497,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20645": {
+    "train_number": "20645",
+    "train_name": "MAQ VANDEBHARAT",
+    "origin": "MADGAON",
+    "destination": "MANGALORE CNTL",
+    "total_stations": 4,
+    "route": [
+      {
+        "station_code": "MAO",
+        "station_name": "MADGAON",
+        "arrival": "-",
+        "departure": "18:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "KAWR",
+        "station_name": "KARWAR",
+        "arrival": "18:55 (Day 1)",
+        "departure": "18:57 (Day 1)",
+        "halt": "-",
+        "distance_km": 82,
+        "day": "1"
+      },
+      {
+        "station_code": "UD",
+        "station_name": "UDUPI",
+        "arrival": "21:12 (Day 1)",
+        "departure": "21:14 (Day 1)",
+        "halt": "-",
+        "distance_km": 350,
+        "day": "1"
+      },
+      {
+        "station_code": "MAQ",
+        "station_name": "MANGALORE CNTL",
+        "arrival": "22:45 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 437,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20646": {
+    "train_number": "20646",
+    "train_name": "MAO VANDEBHARAT",
+    "origin": "MANGALORE CNTL",
+    "destination": "MADGAON",
+    "total_stations": 4,
+    "route": [
+      {
+        "station_code": "MAQ",
+        "station_name": "MANGALORE CNTL",
+        "arrival": "-",
+        "departure": "08:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "UD",
+        "station_name": "UDUPI",
+        "arrival": "09:48 (Day 1)",
+        "departure": "09:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 87,
+        "day": "1"
+      },
+      {
+        "station_code": "KAWR",
+        "station_name": "KARWAR",
+        "arrival": "12:08 (Day 1)",
+        "departure": "12:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 355,
+        "day": "1"
+      },
+      {
+        "station_code": "MAO",
+        "station_name": "MADGAON",
+        "arrival": "13:10 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 437,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20664": {
+    "train_number": "20664",
+    "train_name": "MYS VANDEBHARAT",
+    "origin": "CHENNAI CENTRAL",
+    "destination": "MYSORE JN",
+    "total_stations": 6,
+    "route": [
+      {
+        "station_code": "MAS",
+        "station_name": "CHENNAI CENTRAL",
+        "arrival": "-",
+        "departure": "17:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "KPD",
+        "station_name": "KATPADI JN",
+        "arrival": "18:23 (Day 1)",
+        "departure": "18:25 (Day 1)",
+        "halt": "-",
+        "distance_km": 130,
+        "day": "1"
+      },
+      {
+        "station_code": "KJM",
+        "station_name": "KRISHNARAJAPURM",
+        "arrival": "20:48 (Day 1)",
+        "departure": "20:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 348,
+        "day": "1"
+      },
+      {
+        "station_code": "SBC",
+        "station_name": "KSR BANGALORE CY JN",
+        "arrival": "21:25 (Day 1)",
+        "departure": "21:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 362,
+        "day": "1"
+      },
+      {
+        "station_code": "MYA",
+        "station_name": "MANDYA",
+        "arrival": "22:39 (Day 1)",
+        "departure": "22:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 455,
+        "day": "1"
+      },
+      {
+        "station_code": "MYS",
+        "station_name": "MYSORE JN",
+        "arrival": "23:30 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 500,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20665": {
+    "train_number": "20665",
+    "train_name": "TEN VANDEBHARAT",
+    "origin": "CHENNAI EGMORE",
+    "destination": "TIRUNELVELI JN",
+    "total_stations": 10,
+    "route": [
+      {
+        "station_code": "MS",
+        "station_name": "CHENNAI EGMORE",
+        "arrival": "-",
+        "departure": "15:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "TBM",
+        "station_name": "TAMBARAM",
+        "arrival": "15:30 (Day 1)",
+        "departure": "15:32 (Day 1)",
+        "halt": "-",
+        "distance_km": 25,
+        "day": "1"
+      },
+      {
+        "station_code": "VM",
+        "station_name": "VILLUPURAM JN",
+        "arrival": "17:00 (Day 1)",
+        "departure": "17:02 (Day 1)",
+        "halt": "-",
+        "distance_km": 159,
+        "day": "1"
+      },
+      {
+        "station_code": "VRI",
+        "station_name": "VRIDHACHALAM JN",
+        "arrival": "17:32 (Day 1)",
+        "departure": "17:34 (Day 1)",
+        "halt": "-",
+        "distance_km": 213,
+        "day": "1"
+      },
+      {
+        "station_code": "TPJ",
+        "station_name": "TIRUCHCHIRAPALI",
+        "arrival": "19:00 (Day 1)",
+        "departure": "19:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 336,
+        "day": "1"
+      },
+      {
+        "station_code": "DG",
+        "station_name": "DINDIGUL JN",
+        "arrival": "19:58 (Day 1)",
+        "departure": "20:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 431,
+        "day": "1"
+      },
+      {
+        "station_code": "MDU",
+        "station_name": "MADURAI JN",
+        "arrival": "20:45 (Day 1)",
+        "departure": "20:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 497,
+        "day": "1"
+      },
+      {
+        "station_code": "VPT",
+        "station_name": "VIRUDUNAGAR JN",
+        "arrival": "21:20 (Day 1)",
+        "departure": "21:22 (Day 1)",
+        "halt": "-",
+        "distance_km": 540,
+        "day": "1"
+      },
+      {
+        "station_code": "CVP",
+        "station_name": "KOVILPATTI",
+        "arrival": "21:48 (Day 1)",
+        "departure": "21:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 588,
+        "day": "1"
+      },
+      {
+        "station_code": "TEN",
+        "station_name": "TIRUNELVELI JN",
+        "arrival": "23:00 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 653,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20670": {
+    "train_number": "20670",
+    "train_name": "UBL VANDEBHARAT",
+    "origin": "PUNE JN",
+    "destination": "HUBBALLI JN",
+    "total_stations": 9,
+    "route": [
+      {
+        "station_code": "PUNE",
+        "station_name": "PUNE JN",
+        "arrival": "-",
+        "departure": "14:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "STR",
+        "station_name": "SATARA",
+        "arrival": "16:32 (Day 1)",
+        "departure": "16:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 146,
+        "day": "1"
+      },
+      {
+        "station_code": "KOV",
+        "station_name": "KIRLOSKARVADI",
+        "arrival": "17:43 (Day 1)",
+        "departure": "17:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 239,
+        "day": "1"
+      },
+      {
+        "station_code": "SLI",
+        "station_name": "SANGLI",
+        "arrival": "18:12 (Day 1)",
+        "departure": "18:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 272,
+        "day": "1"
+      },
+      {
+        "station_code": "MRJ",
+        "station_name": "MIRAJ JN",
+        "arrival": "18:40 (Day 1)",
+        "departure": "18:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 279,
+        "day": "1"
+      },
+      {
+        "station_code": "GPB",
+        "station_name": "GHATPRABHA",
+        "arrival": "19:38 (Day 1)",
+        "departure": "19:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 359,
+        "day": "1"
+      },
+      {
+        "station_code": "BGM",
+        "station_name": "BELAGAVI",
+        "arrival": "20:15 (Day 1)",
+        "departure": "20:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 417,
+        "day": "1"
+      },
+      {
+        "station_code": "DWR",
+        "station_name": "DHARWAR",
+        "arrival": "22:13 (Day 1)",
+        "departure": "22:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 538,
+        "day": "1"
+      },
+      {
+        "station_code": "UBL",
+        "station_name": "HUBBALLI JN",
+        "arrival": "22:45 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 558,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20673": {
+    "train_number": "20673",
+    "train_name": "PUNE VANDEBHARAT",
+    "origin": "C SHAHUMHARAJ T",
+    "destination": "PUNE JN",
+    "total_stations": 7,
+    "route": [
+      {
+        "station_code": "KOP",
+        "station_name": "C SHAHUMHARAJ T",
+        "arrival": "-",
+        "departure": "08:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "MRJ",
+        "station_name": "MIRAJ JN",
+        "arrival": "08:55 (Day 1)",
+        "departure": "09:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 48,
+        "day": "1"
+      },
+      {
+        "station_code": "SLI",
+        "station_name": "SANGLI",
+        "arrival": "09:10 (Day 1)",
+        "departure": "09:13 (Day 1)",
+        "halt": "-",
+        "distance_km": 55,
+        "day": "1"
+      },
+      {
+        "station_code": "KOV",
+        "station_name": "KIRLOSKARVADI",
+        "arrival": "09:38 (Day 1)",
+        "departure": "09:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 88,
+        "day": "1"
+      },
+      {
+        "station_code": "KRD",
+        "station_name": "KARAD",
+        "arrival": "10:02 (Day 1)",
+        "departure": "10:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 123,
+        "day": "1"
+      },
+      {
+        "station_code": "STR",
+        "station_name": "SATARA",
+        "arrival": "10:47 (Day 1)",
+        "departure": "10:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 181,
+        "day": "1"
+      },
+      {
+        "station_code": "PUNE",
+        "station_name": "PUNE JN",
+        "arrival": "13:30 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 326,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20674": {
+    "train_number": "20674",
+    "train_name": "KOP VANDEBHARAT",
+    "origin": "PUNE JN",
+    "destination": "C SHAHUMHARAJ T",
+    "total_stations": 7,
+    "route": [
+      {
+        "station_code": "PUNE",
+        "station_name": "PUNE JN",
+        "arrival": "-",
+        "departure": "14:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "STR",
+        "station_name": "SATARA",
+        "arrival": "16:32 (Day 1)",
+        "departure": "16:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 146,
+        "day": "1"
+      },
+      {
+        "station_code": "KRD",
+        "station_name": "KARAD",
+        "arrival": "17:18 (Day 1)",
+        "departure": "17:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 204,
+        "day": "1"
+      },
+      {
+        "station_code": "KOV",
+        "station_name": "KIRLOSKARVADI",
+        "arrival": "17:43 (Day 1)",
+        "departure": "17:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 239,
+        "day": "1"
+      },
+      {
+        "station_code": "SLI",
+        "station_name": "SANGLI",
+        "arrival": "18:12 (Day 1)",
+        "departure": "18:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 272,
+        "day": "1"
+      },
+      {
+        "station_code": "MRJ",
+        "station_name": "MIRAJ JN",
+        "arrival": "18:40 (Day 1)",
+        "departure": "18:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 279,
+        "day": "1"
+      },
+      {
+        "station_code": "KOP",
+        "station_name": "C SHAHUMHARAJ T",
+        "arrival": "19:40 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 326,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20677": {
+    "train_number": "20677",
+    "train_name": "NS VANDEBHARAT",
+    "origin": "CHENNAI CENTRAL",
+    "destination": "NARASAPUR",
+    "total_stations": 9,
+    "route": [
+      {
+        "station_code": "MAS",
+        "station_name": "CHENNAI CENTRAL",
+        "arrival": "-",
+        "departure": "05:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "RU",
+        "station_name": "RENIGUNTA JN",
+        "arrival": "07:05 (Day 1)",
+        "departure": "07:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 141,
+        "day": "1"
+      },
+      {
+        "station_code": "NLR",
+        "station_name": "NELLORE",
+        "arrival": "08:39 (Day 1)",
+        "departure": "08:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 263,
+        "day": "1"
+      },
+      {
+        "station_code": "OGL",
+        "station_name": "ONGOLE",
+        "arrival": "10:08 (Day 1)",
+        "departure": "10:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 379,
+        "day": "1"
+      },
+      {
+        "station_code": "TEL",
+        "station_name": "TENALI JN",
+        "arrival": "11:20 (Day 1)",
+        "departure": "11:22 (Day 1)",
+        "halt": "-",
+        "distance_km": 486,
+        "day": "1"
+      },
+      {
+        "station_code": "BZA",
+        "station_name": "VIJAYAWADA JN",
+        "arrival": "11:45 (Day 1)",
+        "departure": "11:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 517,
+        "day": "1"
+      },
+      {
+        "station_code": "GDV",
+        "station_name": "GUDIVADA JN",
+        "arrival": "12:28 (Day 1)",
+        "departure": "12:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 561,
+        "day": "1"
+      },
+      {
+        "station_code": "BVRT",
+        "station_name": "BHIMAVARAM TOWN",
+        "arrival": "13:15 (Day 1)",
+        "departure": "13:17 (Day 1)",
+        "halt": "-",
+        "distance_km": 624,
+        "day": "1"
+      },
+      {
+        "station_code": "NS",
+        "station_name": "NARASAPUR",
+        "arrival": "14:10 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 655,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20678": {
+    "train_number": "20678",
+    "train_name": "MAS VANDEBHARAT",
+    "origin": "NARASAPUR",
+    "destination": "CHENNAI CENTRAL",
+    "total_stations": 9,
+    "route": [
+      {
+        "station_code": "NS",
+        "station_name": "NARASAPUR",
+        "arrival": "-",
+        "departure": "14:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "BVRT",
+        "station_name": "BHIMAVARAM TOWN",
+        "arrival": "15:19 (Day 1)",
+        "departure": "15:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 31,
+        "day": "1"
+      },
+      {
+        "station_code": "GDV",
+        "station_name": "GUDIVADA JN",
+        "arrival": "16:04 (Day 1)",
+        "departure": "16:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 95,
+        "day": "1"
+      },
+      {
+        "station_code": "BZA",
+        "station_name": "VIJAYAWADA JN",
+        "arrival": "16:50 (Day 1)",
+        "departure": "16:55 (Day 1)",
+        "halt": "-",
+        "distance_km": 139,
+        "day": "1"
+      },
+      {
+        "station_code": "TEL",
+        "station_name": "TENALI JN",
+        "arrival": "17:19 (Day 1)",
+        "departure": "17:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 170,
+        "day": "1"
+      },
+      {
+        "station_code": "OGL",
+        "station_name": "ONGOLE",
+        "arrival": "18:29 (Day 1)",
+        "departure": "18:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 277,
+        "day": "1"
+      },
+      {
+        "station_code": "NLR",
+        "station_name": "NELLORE",
+        "arrival": "19:39 (Day 1)",
+        "departure": "19:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 393,
+        "day": "1"
+      },
+      {
+        "station_code": "RU",
+        "station_name": "RENIGUNTA JN",
+        "arrival": "21:50 (Day 1)",
+        "departure": "21:55 (Day 1)",
+        "halt": "-",
+        "distance_km": 515,
+        "day": "1"
+      },
+      {
+        "station_code": "MAS",
+        "station_name": "CHENNAI CENTRAL",
+        "arrival": "23:45 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 655,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20701": {
+    "train_number": "20701",
+    "train_name": "TPTY VANDEBHARAT",
+    "origin": "SECUNDERABAD JN",
+    "destination": "TIRUPATI",
+    "total_stations": 7,
+    "route": [
+      {
+        "station_code": "SC",
+        "station_name": "SECUNDERABAD JN",
+        "arrival": "-",
+        "departure": "06:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "NLDA",
+        "station_name": "NALGONDA",
+        "arrival": "07:24 (Day 1)",
+        "departure": "07:25 (Day 1)",
+        "halt": "-",
+        "distance_km": 110,
+        "day": "1"
+      },
+      {
+        "station_code": "MRGA",
+        "station_name": "MIRYALAGUDA",
+        "arrival": "07:45 (Day 1)",
+        "departure": "07:46 (Day 1)",
+        "halt": "-",
+        "distance_km": 148,
+        "day": "1"
+      },
+      {
+        "station_code": "GNT",
+        "station_name": "GUNTUR JN",
+        "arrival": "09:39 (Day 1)",
+        "departure": "09:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 282,
+        "day": "1"
+      },
+      {
+        "station_code": "OGL",
+        "station_name": "ONGOLE",
+        "arrival": "11:03 (Day 1)",
+        "departure": "11:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 414,
+        "day": "1"
+      },
+      {
+        "station_code": "NLR",
+        "station_name": "NELLORE",
+        "arrival": "12:19 (Day 1)",
+        "departure": "12:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 530,
+        "day": "1"
+      },
+      {
+        "station_code": "TPTY",
+        "station_name": "TIRUPATI",
+        "arrival": "14:35 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 661,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20703": {
+    "train_number": "20703",
+    "train_name": "YPR VANDEBHARAT",
+    "origin": "KACHEGUDA",
+    "destination": "YESVANTPUR JN",
+    "total_stations": 7,
+    "route": [
+      {
+        "station_code": "KCG",
+        "station_name": "KACHEGUDA",
+        "arrival": "-",
+        "departure": "05:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "MBNR",
+        "station_name": "MAHBUBNAGAR",
+        "arrival": "06:54 (Day 1)",
+        "departure": "06:55 (Day 1)",
+        "halt": "-",
+        "distance_km": 106,
+        "day": "1"
+      },
+      {
+        "station_code": "KRNT",
+        "station_name": "KURNOOL CITY",
+        "arrival": "08:28 (Day 1)",
+        "departure": "08:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 237,
+        "day": "1"
+      },
+      {
+        "station_code": "ATP",
+        "station_name": "ANANTAPUR",
+        "arrival": "10:43 (Day 1)",
+        "departure": "10:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 402,
+        "day": "1"
+      },
+      {
+        "station_code": "DMM",
+        "station_name": "DHARMAVARAM JN",
+        "arrival": "11:10 (Day 1)",
+        "departure": "11:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 436,
+        "day": "1"
+      },
+      {
+        "station_code": "HUP",
+        "station_name": "HINDUPUR",
+        "arrival": "12:08 (Day 1)",
+        "departure": "12:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 515,
+        "day": "1"
+      },
+      {
+        "station_code": "YPR",
+        "station_name": "YESVANTPUR JN",
+        "arrival": "14:00 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 610,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20705": {
+    "train_number": "20705",
+    "train_name": "CSMT VANDEBHARAT",
+    "origin": "H SAHIB NANDED",
+    "destination": "C SHIVAJI TERM MUMBAI",
+    "total_stations": 10,
+    "route": [
+      {
+        "station_code": "NED",
+        "station_name": "H SAHIB NANDED",
+        "arrival": "-",
+        "departure": "05:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "PBN",
+        "station_name": "PARBHANI JN",
+        "arrival": "05:40 (Day 1)",
+        "departure": "05:42 (Day 1)",
+        "halt": "-",
+        "distance_km": 59,
+        "day": "1"
+      },
+      {
+        "station_code": "J",
+        "station_name": "JALNA",
+        "arrival": "07:20 (Day 1)",
+        "departure": "07:22 (Day 1)",
+        "halt": "-",
+        "distance_km": 174,
+        "day": "1"
+      },
+      {
+        "station_code": "CPSN",
+        "station_name": "CH SAMBHAJI NAGAR",
+        "arrival": "08:13 (Day 1)",
+        "departure": "08:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 237,
+        "day": "1"
+      },
+      {
+        "station_code": "MMR",
+        "station_name": "MANMAD JN",
+        "arrival": "09:58 (Day 1)",
+        "departure": "10:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 350,
+        "day": "1"
+      },
+      {
+        "station_code": "NK",
+        "station_name": "NASIK ROAD",
+        "arrival": "10:58 (Day 1)",
+        "departure": "11:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 423,
+        "day": "1"
+      },
+      {
+        "station_code": "KYN",
+        "station_name": "KALYAN JN",
+        "arrival": "13:08 (Day 1)",
+        "departure": "13:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 557,
+        "day": "1"
+      },
+      {
+        "station_code": "TNA",
+        "station_name": "THANE",
+        "arrival": "13:28 (Day 1)",
+        "departure": "13:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 577,
+        "day": "1"
+      },
+      {
+        "station_code": "DR",
+        "station_name": "DADAR",
+        "arrival": "13:48 (Day 1)",
+        "departure": "13:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 601,
+        "day": "1"
+      },
+      {
+        "station_code": "CSMT",
+        "station_name": "C SHIVAJI TERM MUMBAI",
+        "arrival": "14:25 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 610,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20706": {
+    "train_number": "20706",
+    "train_name": "NED VANDEBHARAT",
+    "origin": "C SHIVAJI TERM MUMBAI",
+    "destination": "H SAHIB NANDED",
+    "total_stations": 10,
+    "route": [
+      {
+        "station_code": "CSMT",
+        "station_name": "C SHIVAJI TERM MUMBAI",
+        "arrival": "-",
+        "departure": "13:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "DR",
+        "station_name": "DADAR",
+        "arrival": "13:17 (Day 1)",
+        "departure": "13:19 (Day 1)",
+        "halt": "-",
+        "distance_km": 9,
+        "day": "1"
+      },
+      {
+        "station_code": "TNA",
+        "station_name": "THANE",
+        "arrival": "13:40 (Day 1)",
+        "departure": "13:42 (Day 1)",
+        "halt": "-",
+        "distance_km": 34,
+        "day": "1"
+      },
+      {
+        "station_code": "KYN",
+        "station_name": "KALYAN JN",
+        "arrival": "14:04 (Day 1)",
+        "departure": "14:06 (Day 1)",
+        "halt": "-",
+        "distance_km": 54,
+        "day": "1"
+      },
+      {
+        "station_code": "NK",
+        "station_name": "NASIK ROAD",
+        "arrival": "16:18 (Day 1)",
+        "departure": "16:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 188,
+        "day": "1"
+      },
+      {
+        "station_code": "MMR",
+        "station_name": "MANMAD JN",
+        "arrival": "17:23 (Day 1)",
+        "departure": "17:25 (Day 1)",
+        "halt": "-",
+        "distance_km": 261,
+        "day": "1"
+      },
+      {
+        "station_code": "CPSN",
+        "station_name": "CH SAMBHAJI NAGAR",
+        "arrival": "18:53 (Day 1)",
+        "departure": "18:55 (Day 1)",
+        "halt": "-",
+        "distance_km": 374,
+        "day": "1"
+      },
+      {
+        "station_code": "J",
+        "station_name": "JALNA",
+        "arrival": "19:50 (Day 1)",
+        "departure": "19:52 (Day 1)",
+        "halt": "-",
+        "distance_km": 437,
+        "day": "1"
+      },
+      {
+        "station_code": "PBN",
+        "station_name": "PARBHANI JN",
+        "arrival": "21:28 (Day 1)",
+        "departure": "21:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 551,
+        "day": "1"
+      },
+      {
+        "station_code": "NED",
+        "station_name": "H SAHIB NANDED",
+        "arrival": "22:50 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 610,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20707": {
+    "train_number": "20707",
+    "train_name": "VSKP VANDEBHARAT",
+    "origin": "SECUNDERABAD JN",
+    "destination": "VISAKHAPATNAM",
+    "total_stations": 8,
+    "route": [
+      {
+        "station_code": "SC",
+        "station_name": "SECUNDERABAD JN",
+        "arrival": "-",
+        "departure": "05:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "WL",
+        "station_name": "WARANGAL",
+        "arrival": "06:39 (Day 1)",
+        "departure": "06:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 142,
+        "day": "1"
+      },
+      {
+        "station_code": "KMT",
+        "station_name": "KHAMMAM",
+        "arrival": "07:44 (Day 1)",
+        "departure": "07:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 250,
+        "day": "1"
+      },
+      {
+        "station_code": "BZA",
+        "station_name": "VIJAYAWADA JN",
+        "arrival": "09:00 (Day 1)",
+        "departure": "09:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 350,
+        "day": "1"
+      },
+      {
+        "station_code": "EE",
+        "station_name": "ELURU",
+        "arrival": "09:49 (Day 1)",
+        "departure": "09:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 409,
+        "day": "1"
+      },
+      {
+        "station_code": "RJY",
+        "station_name": "RAJAMUNDRY",
+        "arrival": "10:48 (Day 1)",
+        "departure": "10:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 499,
+        "day": "1"
+      },
+      {
+        "station_code": "SLO",
+        "station_name": "SAMALKOT JN",
+        "arrival": "11:23 (Day 1)",
+        "departure": "11:25 (Day 1)",
+        "halt": "-",
+        "distance_km": 549,
+        "day": "1"
+      },
+      {
+        "station_code": "VSKP",
+        "station_name": "VISAKHAPATNAM",
+        "arrival": "13:45 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 699,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20911": {
+    "train_number": "20911",
+    "train_name": "NGP VANDEBHARAT",
+    "origin": "INDORE JN BG",
+    "destination": "NAGPUR",
+    "total_stations": 7,
+    "route": [
+      {
+        "station_code": "INDB",
+        "station_name": "INDORE JN BG",
+        "arrival": "-",
+        "departure": "06:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "UJN",
+        "station_name": "UJJAIN JN",
+        "arrival": "06:50 (Day 1)",
+        "departure": "06:55 (Day 1)",
+        "halt": "-",
+        "distance_km": 63,
+        "day": "1"
+      },
+      {
+        "station_code": "BPL",
+        "station_name": "BHOPAL JN",
+        "arrival": "09:10 (Day 1)",
+        "departure": "09:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 246,
+        "day": "1"
+      },
+      {
+        "station_code": "NDPM",
+        "station_name": "NARMADAPURAM",
+        "arrival": "10:22 (Day 1)",
+        "departure": "10:23 (Day 1)",
+        "halt": "-",
+        "distance_km": 320,
+        "day": "1"
+      },
+      {
+        "station_code": "ET",
+        "station_name": "ITARSI JN",
+        "arrival": "10:40 (Day 1)",
+        "departure": "10:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 338,
+        "day": "1"
+      },
+      {
+        "station_code": "BZU",
+        "station_name": "BETUL",
+        "arrival": "11:58 (Day 1)",
+        "departure": "12:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 445,
+        "day": "1"
+      },
+      {
+        "station_code": "NGP",
+        "station_name": "NAGPUR",
+        "arrival": "14:35 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 635,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20977": {
+    "train_number": "20977",
+    "train_name": "CDG VANDEBHARAT",
+    "origin": "AJMER JN",
+    "destination": "CHANDIGARH",
+    "total_stations": 10,
+    "route": [
+      {
+        "station_code": "AII",
+        "station_name": "AJMER JN",
+        "arrival": "-",
+        "departure": "06:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "KSG",
+        "station_name": "KISHANGARH",
+        "arrival": "06:30 (Day 1)",
+        "departure": "06:32 (Day 1)",
+        "halt": "-",
+        "distance_km": 26,
+        "day": "1"
+      },
+      {
+        "station_code": "JP",
+        "station_name": "JAIPUR",
+        "arrival": "07:42 (Day 1)",
+        "departure": "07:47 (Day 1)",
+        "halt": "-",
+        "distance_km": 135,
+        "day": "1"
+      },
+      {
+        "station_code": "GADJ",
+        "station_name": "GANDHINAGAR JPR",
+        "arrival": "07:53 (Day 1)",
+        "departure": "07:55 (Day 1)",
+        "halt": "-",
+        "distance_km": 141,
+        "day": "1"
+      },
+      {
+        "station_code": "AWR",
+        "station_name": "ALWAR",
+        "arrival": "09:27 (Day 1)",
+        "departure": "09:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 286,
+        "day": "1"
+      },
+      {
+        "station_code": "RE",
+        "station_name": "REWARI",
+        "arrival": "10:23 (Day 1)",
+        "departure": "10:25 (Day 1)",
+        "halt": "-",
+        "distance_km": 360,
+        "day": "1"
+      },
+      {
+        "station_code": "GGN",
+        "station_name": "GURGAON",
+        "arrival": "11:04 (Day 1)",
+        "departure": "11:06 (Day 1)",
+        "halt": "-",
+        "distance_km": 411,
+        "day": "1"
+      },
+      {
+        "station_code": "DEC",
+        "station_name": "DELHI CANTT",
+        "arrival": "11:30 (Day 1)",
+        "departure": "11:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 428,
+        "day": "1"
+      },
+      {
+        "station_code": "UMB",
+        "station_name": "AMBALA CANT JN",
+        "arrival": "14:03 (Day 1)",
+        "departure": "14:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 632,
+        "day": "1"
+      },
+      {
+        "station_code": "CDG",
+        "station_name": "CHANDIGARH",
+        "arrival": "14:45 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 700,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "20978": {
+    "train_number": "20978",
+    "train_name": "AII VANDEBHARAT",
+    "origin": "CHANDIGARH",
+    "destination": "AJMER JN",
+    "total_stations": 10,
+    "route": [
+      {
+        "station_code": "CDG",
+        "station_name": "CHANDIGARH",
+        "arrival": "-",
+        "departure": "15:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "UMB",
+        "station_name": "AMBALA CANT JN",
+        "arrival": "15:53 (Day 1)",
+        "departure": "15:55 (Day 1)",
+        "halt": "-",
+        "distance_km": 68,
+        "day": "1"
+      },
+      {
+        "station_code": "DEC",
+        "station_name": "DELHI CANTT",
+        "arrival": "18:23 (Day 1)",
+        "departure": "18:28 (Day 1)",
+        "halt": "-",
+        "distance_km": 271,
+        "day": "1"
+      },
+      {
+        "station_code": "GGN",
+        "station_name": "GURGAON",
+        "arrival": "18:50 (Day 1)",
+        "departure": "18:52 (Day 1)",
+        "halt": "-",
+        "distance_km": 288,
+        "day": "1"
+      },
+      {
+        "station_code": "RE",
+        "station_name": "REWARI",
+        "arrival": "19:40 (Day 1)",
+        "departure": "19:42 (Day 1)",
+        "halt": "-",
+        "distance_km": 340,
+        "day": "1"
+      },
+      {
+        "station_code": "AWR",
+        "station_name": "ALWAR",
+        "arrival": "20:22 (Day 1)",
+        "departure": "20:24 (Day 1)",
+        "halt": "-",
+        "distance_km": 414,
+        "day": "1"
+      },
+      {
+        "station_code": "GADJ",
+        "station_name": "GANDHINAGAR JPR",
+        "arrival": "21:53 (Day 1)",
+        "departure": "21:55 (Day 1)",
+        "halt": "-",
+        "distance_km": 559,
+        "day": "1"
+      },
+      {
+        "station_code": "JP",
+        "station_name": "JAIPUR",
+        "arrival": "22:05 (Day 1)",
+        "departure": "22:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 565,
+        "day": "1"
+      },
+      {
+        "station_code": "KSG",
+        "station_name": "KISHANGARH",
+        "arrival": "23:18 (Day 1)",
+        "departure": "23:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 674,
+        "day": "1"
+      },
+      {
+        "station_code": "AII",
+        "station_name": "AJMER JN",
+        "arrival": "23:58 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 699,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "22223": {
+    "train_number": "22223",
+    "train_name": "SNSI VANDEBHARAT",
+    "origin": "C SHIVAJI TERM MUMBAI",
+    "destination": "SAINAGAR SHIRDI",
+    "total_stations": 6,
+    "route": [
+      {
+        "station_code": "CSMT",
+        "station_name": "C SHIVAJI TERM MUMBAI",
+        "arrival": "-",
+        "departure": "06:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "DR",
+        "station_name": "DADAR",
+        "arrival": "06:30 (Day 1)",
+        "departure": "06:32 (Day 1)",
+        "halt": "-",
+        "distance_km": 9,
+        "day": "1"
+      },
+      {
+        "station_code": "TNA",
+        "station_name": "THANE",
+        "arrival": "06:49 (Day 1)",
+        "departure": "06:51 (Day 1)",
+        "halt": "-",
+        "distance_km": 34,
+        "day": "1"
+      },
+      {
+        "station_code": "KYN",
+        "station_name": "KALYAN JN",
+        "arrival": "07:11 (Day 1)",
+        "departure": "07:13 (Day 1)",
+        "halt": "-",
+        "distance_km": 54,
+        "day": "1"
+      },
+      {
+        "station_code": "NK",
+        "station_name": "NASIK ROAD",
+        "arrival": "08:57 (Day 1)",
+        "departure": "08:59 (Day 1)",
+        "halt": "-",
+        "distance_km": 188,
+        "day": "1"
+      },
+      {
+        "station_code": "SNSI",
+        "station_name": "SAINAGAR SHIRDI",
+        "arrival": "11:30 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 343,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "22224": {
+    "train_number": "22224",
+    "train_name": "CSMT VANDEBHARAT",
+    "origin": "SAINAGAR SHIRDI",
+    "destination": "C SHIVAJI TERM MUMBAI",
+    "total_stations": 6,
+    "route": [
+      {
+        "station_code": "SNSI",
+        "station_name": "SAINAGAR SHIRDI",
+        "arrival": "-",
+        "departure": "17:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "NK",
+        "station_name": "NASIK ROAD",
+        "arrival": "19:33 (Day 1)",
+        "departure": "19:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 156,
+        "day": "1"
+      },
+      {
+        "station_code": "KYN",
+        "station_name": "KALYAN JN",
+        "arrival": "21:45 (Day 1)",
+        "departure": "21:47 (Day 1)",
+        "halt": "-",
+        "distance_km": 290,
+        "day": "1"
+      },
+      {
+        "station_code": "TNA",
+        "station_name": "THANE",
+        "arrival": "22:06 (Day 1)",
+        "departure": "22:08 (Day 1)",
+        "halt": "-",
+        "distance_km": 310,
+        "day": "1"
+      },
+      {
+        "station_code": "DR",
+        "station_name": "DADAR",
+        "arrival": "22:28 (Day 1)",
+        "departure": "22:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 334,
+        "day": "1"
+      },
+      {
+        "station_code": "CSMT",
+        "station_name": "C SHIVAJI TERM MUMBAI",
+        "arrival": "22:50 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 343,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "22226": {
+    "train_number": "22226",
+    "train_name": "CSMT VANDEBHARAT",
+    "origin": "SOLAPUR JN",
+    "destination": "C SHIVAJI TERM MUMBAI",
+    "total_stations": 8,
+    "route": [
+      {
+        "station_code": "SUR",
+        "station_name": "SOLAPUR JN",
+        "arrival": "-",
+        "departure": "06:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "KWV",
+        "station_name": "KURDUVADI",
+        "arrival": "06:53 (Day 1)",
+        "departure": "06:55 (Day 1)",
+        "halt": "-",
+        "distance_km": 79,
+        "day": "1"
+      },
+      {
+        "station_code": "DD",
+        "station_name": "DAUND JN",
+        "arrival": "08:08 (Day 1)",
+        "departure": "08:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 188,
+        "day": "1"
+      },
+      {
+        "station_code": "PUNE",
+        "station_name": "PUNE JN",
+        "arrival": "09:15 (Day 1)",
+        "departure": "09:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 264,
+        "day": "1"
+      },
+      {
+        "station_code": "KYN",
+        "station_name": "KALYAN JN",
+        "arrival": "11:33 (Day 1)",
+        "departure": "11:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 402,
+        "day": "1"
+      },
+      {
+        "station_code": "TNA",
+        "station_name": "THANE",
+        "arrival": "11:50 (Day 1)",
+        "departure": "11:52 (Day 1)",
+        "halt": "-",
+        "distance_km": 422,
+        "day": "1"
+      },
+      {
+        "station_code": "DR",
+        "station_name": "DADAR",
+        "arrival": "12:12 (Day 1)",
+        "departure": "12:14 (Day 1)",
+        "halt": "-",
+        "distance_km": 447,
+        "day": "1"
+      },
+      {
+        "station_code": "CSMT",
+        "station_name": "C SHIVAJI TERM MUMBAI",
+        "arrival": "12:35 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 455,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "22230": {
+    "train_number": "22230",
+    "train_name": "CSMT VANDEBHARAT",
+    "origin": "MADGAON",
+    "destination": "C SHIVAJI TERM MUMBAI",
+    "total_stations": 9,
+    "route": [
+      {
+        "station_code": "MAO",
+        "station_name": "MADGAON",
+        "arrival": "-",
+        "departure": "14:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "THVM",
+        "station_name": "THIVIM",
+        "arrival": "15:20 (Day 1)",
+        "departure": "15:22 (Day 1)",
+        "halt": "-",
+        "distance_km": 65,
+        "day": "1"
+      },
+      {
+        "station_code": "KKW",
+        "station_name": "KANKAVALI",
+        "arrival": "16:18 (Day 1)",
+        "departure": "16:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 179,
+        "day": "1"
+      },
+      {
+        "station_code": "RN",
+        "station_name": "RATNAGIRI",
+        "arrival": "17:35 (Day 1)",
+        "departure": "17:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 335,
+        "day": "1"
+      },
+      {
+        "station_code": "KHED",
+        "station_name": "KHED",
+        "arrival": "18:55 (Day 1)",
+        "departure": "18:57 (Day 1)",
+        "halt": "-",
+        "distance_km": 482,
+        "day": "1"
+      },
+      {
+        "station_code": "PNVL",
+        "station_name": "PANVEL",
+        "arrival": "20:47 (Day 1)",
+        "departure": "20:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 697,
+        "day": "1"
+      },
+      {
+        "station_code": "TNA",
+        "station_name": "THANE",
+        "arrival": "21:35 (Day 1)",
+        "departure": "21:37 (Day 1)",
+        "halt": "-",
+        "distance_km": 732,
+        "day": "1"
+      },
+      {
+        "station_code": "DR",
+        "station_name": "DADAR",
+        "arrival": "22:05 (Day 1)",
+        "departure": "22:07 (Day 1)",
+        "halt": "-",
+        "distance_km": 757,
+        "day": "1"
+      },
+      {
+        "station_code": "CSMT",
+        "station_name": "C SHIVAJI TERM MUMBAI",
+        "arrival": "22:30 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 765,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "22231": {
+    "train_number": "22231",
+    "train_name": "SMVB VANDEBHARAT",
+    "origin": "KALABURAGI JN",
+    "destination": "SMVT BENGALURU",
+    "total_stations": 9,
+    "route": [
+      {
+        "station_code": "KLBG",
+        "station_name": "KALABURAGI JN",
+        "arrival": "-",
+        "departure": "06:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "YG",
+        "station_name": "YADGIR",
+        "arrival": "06:48 (Day 1)",
+        "departure": "06:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 76,
+        "day": "1"
+      },
+      {
+        "station_code": "RC",
+        "station_name": "RAICHUR",
+        "arrival": "07:38 (Day 1)",
+        "departure": "07:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 145,
+        "day": "1"
+      },
+      {
+        "station_code": "MALM",
+        "station_name": "MANTHRALAYAM RD",
+        "arrival": "07:58 (Day 1)",
+        "departure": "08:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 173,
+        "day": "1"
+      },
+      {
+        "station_code": "GTL",
+        "station_name": "GUNTAKAL JN",
+        "arrival": "09:00 (Day 1)",
+        "departure": "09:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 266,
+        "day": "1"
+      },
+      {
+        "station_code": "ATP",
+        "station_name": "ANANTAPUR",
+        "arrival": "10:03 (Day 1)",
+        "departure": "10:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 333,
+        "day": "1"
+      },
+      {
+        "station_code": "SSPN",
+        "station_name": "SAI P NILAYAM",
+        "arrival": "11:00 (Day 1)",
+        "departure": "11:02 (Day 1)",
+        "halt": "-",
+        "distance_km": 400,
+        "day": "1"
+      },
+      {
+        "station_code": "YNK",
+        "station_name": "YELHANKA JN",
+        "arrival": "12:28 (Day 1)",
+        "departure": "12:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 541,
+        "day": "1"
+      },
+      {
+        "station_code": "SMVB",
+        "station_name": "SMVT BENGALURU",
+        "arrival": "14:10 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 558,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "22232": {
+    "train_number": "22232",
+    "train_name": "KLBG VANDEBHARAT",
+    "origin": "SMVT BENGALURU",
+    "destination": "KALABURAGI JN",
+    "total_stations": 9,
+    "route": [
+      {
+        "station_code": "SMVB",
+        "station_name": "SMVT BENGALURU",
+        "arrival": "-",
+        "departure": "14:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "YNK",
+        "station_name": "YELHANKA JN",
+        "arrival": "15:05 (Day 1)",
+        "departure": "15:07 (Day 1)",
+        "halt": "-",
+        "distance_km": 18,
+        "day": "1"
+      },
+      {
+        "station_code": "SSPN",
+        "station_name": "SAI P NILAYAM",
+        "arrival": "16:23 (Day 1)",
+        "departure": "16:25 (Day 1)",
+        "halt": "-",
+        "distance_km": 159,
+        "day": "1"
+      },
+      {
+        "station_code": "ATP",
+        "station_name": "ANANTAPUR",
+        "arrival": "17:33 (Day 1)",
+        "departure": "17:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 225,
+        "day": "1"
+      },
+      {
+        "station_code": "GTL",
+        "station_name": "GUNTAKAL JN",
+        "arrival": "18:37 (Day 1)",
+        "departure": "18:42 (Day 1)",
+        "halt": "-",
+        "distance_km": 293,
+        "day": "1"
+      },
+      {
+        "station_code": "MALM",
+        "station_name": "MANTHRALAYAM RD",
+        "arrival": "19:48 (Day 1)",
+        "departure": "19:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 386,
+        "day": "1"
+      },
+      {
+        "station_code": "RC",
+        "station_name": "RAICHUR",
+        "arrival": "20:18 (Day 1)",
+        "departure": "20:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 414,
+        "day": "1"
+      },
+      {
+        "station_code": "YG",
+        "station_name": "YADGIR",
+        "arrival": "21:04 (Day 1)",
+        "departure": "21:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 483,
+        "day": "1"
+      },
+      {
+        "station_code": "KLBG",
+        "station_name": "KALABURAGI JN",
+        "arrival": "22:45 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 558,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "22447": {
+    "train_number": "22447",
+    "train_name": "AADR VANDEBHARAT",
+    "origin": "NEW DELHI",
+    "destination": "AMBANDAURA",
+    "total_stations": 6,
+    "route": [
+      {
+        "station_code": "NDLS",
+        "station_name": "NEW DELHI",
+        "arrival": "-",
+        "departure": "05:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "UMB",
+        "station_name": "AMBALA CANT JN",
+        "arrival": "08:00 (Day 1)",
+        "departure": "08:02 (Day 1)",
+        "halt": "-",
+        "distance_km": 199,
+        "day": "1"
+      },
+      {
+        "station_code": "CDG",
+        "station_name": "CHANDIGARH",
+        "arrival": "08:38 (Day 1)",
+        "departure": "08:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 266,
+        "day": "1"
+      },
+      {
+        "station_code": "ANSB",
+        "station_name": "ANANDPUR SAHIB",
+        "arrival": "10:00 (Day 1)",
+        "departure": "10:02 (Day 1)",
+        "halt": "-",
+        "distance_km": 373,
+        "day": "1"
+      },
+      {
+        "station_code": "UHL",
+        "station_name": "UNA HIMACHAL",
+        "arrival": "10:32 (Day 1)",
+        "departure": "10:34 (Day 1)",
+        "halt": "-",
+        "distance_km": 410,
+        "day": "1"
+      },
+      {
+        "station_code": "AADR",
+        "station_name": "AMBANDAURA",
+        "arrival": "11:05 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 437,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "22448": {
+    "train_number": "22448",
+    "train_name": "AADR VANDEBHARAT",
+    "origin": "AMBANDAURA",
+    "destination": "NEW DELHI",
+    "total_stations": 6,
+    "route": [
+      {
+        "station_code": "AADR",
+        "station_name": "AMBANDAURA",
+        "arrival": "-",
+        "departure": "13:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "UHL",
+        "station_name": "UNA HIMACHAL",
+        "arrival": "13:19 (Day 1)",
+        "departure": "13:21 (Day 1)",
+        "halt": "-",
+        "distance_km": 28,
+        "day": "1"
+      },
+      {
+        "station_code": "ANSB",
+        "station_name": "ANANDPUR SAHIB",
+        "arrival": "14:08 (Day 1)",
+        "departure": "14:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 65,
+        "day": "1"
+      },
+      {
+        "station_code": "CDG",
+        "station_name": "CHANDIGARH",
+        "arrival": "15:28 (Day 1)",
+        "departure": "15:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 171,
+        "day": "1"
+      },
+      {
+        "station_code": "UMB",
+        "station_name": "AMBALA CANT JN",
+        "arrival": "16:13 (Day 1)",
+        "departure": "16:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 239,
+        "day": "1"
+      },
+      {
+        "station_code": "NDLS",
+        "station_name": "NEW DELHI",
+        "arrival": "18:25 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 437,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "26101": {
+    "train_number": "26101",
+    "train_name": "AJNI VANDEBHARAT",
+    "origin": "PUNE JN",
+    "destination": "AJNI",
+    "total_stations": 12,
+    "route": [
+      {
+        "station_code": "PUNE",
+        "station_name": "PUNE JN",
+        "arrival": "-",
+        "departure": "06:25 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "DDCC",
+        "station_name": "DAUND CHORD LINE",
+        "arrival": "07:13 (Day 1)",
+        "departure": "07:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 73,
+        "day": "1"
+      },
+      {
+        "station_code": "ANG",
+        "station_name": "AHMADNAGAR",
+        "arrival": "08:23 (Day 1)",
+        "departure": "08:25 (Day 1)",
+        "halt": "-",
+        "distance_km": 155,
+        "day": "1"
+      },
+      {
+        "station_code": "KPG",
+        "station_name": "KOPARGAON",
+        "arrival": "09:38 (Day 1)",
+        "departure": "09:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 266,
+        "day": "1"
+      },
+      {
+        "station_code": "MMR",
+        "station_name": "MANMAD JN",
+        "arrival": "10:32 (Day 1)",
+        "departure": "10:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 308,
+        "day": "1"
+      },
+      {
+        "station_code": "JL",
+        "station_name": "JALGAON JN",
+        "arrival": "12:18 (Day 1)",
+        "departure": "12:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 467,
+        "day": "1"
+      },
+      {
+        "station_code": "BSL",
+        "station_name": "BHUSAVAL JN",
+        "arrival": "12:50 (Day 1)",
+        "departure": "12:55 (Day 1)",
+        "halt": "-",
+        "distance_km": 492,
+        "day": "1"
+      },
+      {
+        "station_code": "SEG",
+        "station_name": "SHEGAON",
+        "arrival": "14:13 (Day 1)",
+        "departure": "14:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 594,
+        "day": "1"
+      },
+      {
+        "station_code": "AK",
+        "station_name": "AKOLA JN",
+        "arrival": "14:40 (Day 1)",
+        "departure": "14:42 (Day 1)",
+        "halt": "-",
+        "distance_km": 631,
+        "day": "1"
+      },
+      {
+        "station_code": "BD",
+        "station_name": "BADNERA JN",
+        "arrival": "15:48 (Day 1)",
+        "departure": "15:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 710,
+        "day": "1"
+      },
+      {
+        "station_code": "WR",
+        "station_name": "WARDHA JN",
+        "arrival": "16:58 (Day 1)",
+        "departure": "17:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 805,
+        "day": "1"
+      },
+      {
+        "station_code": "AJNI",
+        "station_name": "AJNI",
+        "arrival": "18:25 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 881,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "26102": {
+    "train_number": "26102",
+    "train_name": "PUNE VANDEBHARAT",
+    "origin": "AJNI",
+    "destination": "PUNE JN",
+    "total_stations": 12,
+    "route": [
+      {
+        "station_code": "AJNI",
+        "station_name": "AJNI",
+        "arrival": "-",
+        "departure": "09:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "WR",
+        "station_name": "WARDHA JN",
+        "arrival": "10:40 (Day 1)",
+        "departure": "10:42 (Day 1)",
+        "halt": "-",
+        "distance_km": 76,
+        "day": "1"
+      },
+      {
+        "station_code": "BD",
+        "station_name": "BADNERA JN",
+        "arrival": "11:50 (Day 1)",
+        "departure": "11:52 (Day 1)",
+        "halt": "-",
+        "distance_km": 172,
+        "day": "1"
+      },
+      {
+        "station_code": "AK",
+        "station_name": "AKOLA JN",
+        "arrival": "12:50 (Day 1)",
+        "departure": "12:52 (Day 1)",
+        "halt": "-",
+        "distance_km": 251,
+        "day": "1"
+      },
+      {
+        "station_code": "SEG",
+        "station_name": "SHEGAON",
+        "arrival": "13:22 (Day 1)",
+        "departure": "13:24 (Day 1)",
+        "halt": "-",
+        "distance_km": 288,
+        "day": "1"
+      },
+      {
+        "station_code": "BSL",
+        "station_name": "BHUSAVAL JN",
+        "arrival": "14:55 (Day 1)",
+        "departure": "15:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 390,
+        "day": "1"
+      },
+      {
+        "station_code": "JL",
+        "station_name": "JALGAON JN",
+        "arrival": "15:26 (Day 1)",
+        "departure": "15:28 (Day 1)",
+        "halt": "-",
+        "distance_km": 414,
+        "day": "1"
+      },
+      {
+        "station_code": "MMR",
+        "station_name": "MANMAD JN",
+        "arrival": "17:18 (Day 1)",
+        "departure": "17:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 574,
+        "day": "1"
+      },
+      {
+        "station_code": "KPG",
+        "station_name": "KOPARGAON",
+        "arrival": "18:03 (Day 1)",
+        "departure": "18:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 616,
+        "day": "1"
+      },
+      {
+        "station_code": "ANG",
+        "station_name": "AHMADNAGAR",
+        "arrival": "19:23 (Day 1)",
+        "departure": "19:25 (Day 1)",
+        "halt": "-",
+        "distance_km": 727,
+        "day": "1"
+      },
+      {
+        "station_code": "DDCC",
+        "station_name": "DAUND CHORD LINE",
+        "arrival": "20:30 (Day 1)",
+        "departure": "20:32 (Day 1)",
+        "halt": "-",
+        "distance_km": 809,
+        "day": "1"
+      },
+      {
+        "station_code": "PUNE",
+        "station_name": "PUNE JN",
+        "arrival": "21:50 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 881,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "26481": {
+    "train_number": "26481",
+    "train_name": "DEC VANDEBHARAT",
+    "origin": "JODHPUR JN",
+    "destination": "DELHI CANTT",
+    "total_stations": 10,
+    "route": [
+      {
+        "station_code": "JU",
+        "station_name": "JODHPUR JN",
+        "arrival": "-",
+        "departure": "05:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "MTD",
+        "station_name": "MERTA ROAD JN",
+        "arrival": "06:34 (Day 1)",
+        "departure": "06:36 (Day 1)",
+        "halt": "-",
+        "distance_km": 105,
+        "day": "1"
+      },
+      {
+        "station_code": "DNA",
+        "station_name": "DEGANA JN",
+        "arrival": "07:06 (Day 1)",
+        "departure": "07:08 (Day 1)",
+        "halt": "-",
+        "distance_km": 149,
+        "day": "1"
+      },
+      {
+        "station_code": "MKN",
+        "station_name": "MAKRANA JN",
+        "arrival": "07:37 (Day 1)",
+        "departure": "07:39 (Day 1)",
+        "halt": "-",
+        "distance_km": 193,
+        "day": "1"
+      },
+      {
+        "station_code": "FL",
+        "station_name": "PHULERA JN",
+        "arrival": "08:35 (Day 1)",
+        "departure": "08:37 (Day 1)",
+        "halt": "-",
+        "distance_km": 258,
+        "day": "1"
+      },
+      {
+        "station_code": "JP",
+        "station_name": "JAIPUR",
+        "arrival": "09:20 (Day 1)",
+        "departure": "09:25 (Day 1)",
+        "halt": "-",
+        "distance_km": 313,
+        "day": "1"
+      },
+      {
+        "station_code": "AWR",
+        "station_name": "ALWAR",
+        "arrival": "11:13 (Day 1)",
+        "departure": "11:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 464,
+        "day": "1"
+      },
+      {
+        "station_code": "RE",
+        "station_name": "REWARI",
+        "arrival": "12:13 (Day 1)",
+        "departure": "12:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 538,
+        "day": "1"
+      },
+      {
+        "station_code": "GGN",
+        "station_name": "GURGAON",
+        "arrival": "12:55 (Day 1)",
+        "departure": "12:57 (Day 1)",
+        "halt": "-",
+        "distance_km": 589,
+        "day": "1"
+      },
+      {
+        "station_code": "DEC",
+        "station_name": "DELHI CANTT",
+        "arrival": "13:30 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 606,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "26651": {
+    "train_number": "26651",
+    "train_name": "ERS VANDEBHARAT",
+    "origin": "KSR BANGALORE CY JN",
+    "destination": "ERNAKULAM JN",
+    "total_stations": 9,
+    "route": [
+      {
+        "station_code": "SBC",
+        "station_name": "KSR BANGALORE CY JN",
+        "arrival": "-",
+        "departure": "05:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "KJM",
+        "station_name": "KRISHNARAJAPURM",
+        "arrival": "05:28 (Day 1)",
+        "departure": "05:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 15,
+        "day": "1"
+      },
+      {
+        "station_code": "SA",
+        "station_name": "SALEM JN",
+        "arrival": "08:02 (Day 1)",
+        "departure": "08:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 269,
+        "day": "1"
+      },
+      {
+        "station_code": "ED",
+        "station_name": "ERODE JN",
+        "arrival": "08:52 (Day 1)",
+        "departure": "08:55 (Day 1)",
+        "halt": "-",
+        "distance_km": 331,
+        "day": "1"
+      },
+      {
+        "station_code": "TUP",
+        "station_name": "TIRUPPUR",
+        "arrival": "09:28 (Day 1)",
+        "departure": "09:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 382,
+        "day": "1"
+      },
+      {
+        "station_code": "CBE",
+        "station_name": "COIMBATORE JN",
+        "arrival": "10:12 (Day 1)",
+        "departure": "10:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 432,
+        "day": "1"
+      },
+      {
+        "station_code": "PGT",
+        "station_name": "PALAKKAD JN",
+        "arrival": "11:13 (Day 1)",
+        "departure": "11:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 487,
+        "day": "1"
+      },
+      {
+        "station_code": "TCR",
+        "station_name": "THRISUR",
+        "arrival": "12:28 (Day 1)",
+        "departure": "12:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 564,
+        "day": "1"
+      },
+      {
+        "station_code": "ERS",
+        "station_name": "ERNAKULAM JN",
+        "arrival": "13:50 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 638,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "26901": {
+    "train_number": "26901",
+    "train_name": "VRL VANDEBHARAT",
+    "origin": "SABARMATI BG",
+    "destination": "VERAVAL",
+    "total_stations": 7,
+    "route": [
+      {
+        "station_code": "SBIB",
+        "station_name": "SABARMATI BG",
+        "arrival": "-",
+        "departure": "05:25 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "VG",
+        "station_name": "VIRAMGAM JN",
+        "arrival": "06:40 (Day 1)",
+        "departure": "06:42 (Day 1)",
+        "halt": "-",
+        "distance_km": 72,
+        "day": "1"
+      },
+      {
+        "station_code": "SUNR",
+        "station_name": "SURENDRANAGAR JN",
+        "arrival": "07:35 (Day 1)",
+        "departure": "07:37 (Day 1)",
+        "halt": "-",
+        "distance_km": 137,
+        "day": "1"
+      },
+      {
+        "station_code": "WKR",
+        "station_name": "WANKANER JN",
+        "arrival": "08:37 (Day 1)",
+        "departure": "08:39 (Day 1)",
+        "halt": "-",
+        "distance_km": 212,
+        "day": "1"
+      },
+      {
+        "station_code": "RJT",
+        "station_name": "RAJKOT JN",
+        "arrival": "09:31 (Day 1)",
+        "departure": "09:36 (Day 1)",
+        "halt": "-",
+        "distance_km": 254,
+        "day": "1"
+      },
+      {
+        "station_code": "JND",
+        "station_name": "JUNAGADH JN",
+        "arrival": "10:52 (Day 1)",
+        "departure": "10:54 (Day 1)",
+        "halt": "-",
+        "distance_km": 357,
+        "day": "1"
+      },
+      {
+        "station_code": "VRL",
+        "station_name": "VERAVAL",
+        "arrival": "12:25 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 438,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  },
+  "26902": {
+    "train_number": "26902",
+    "train_name": "SBIB VANDEBHARAT",
+    "origin": "VERAVAL",
+    "destination": "SABARMATI BG",
+    "total_stations": 7,
+    "route": [
+      {
+        "station_code": "VRL",
+        "station_name": "VERAVAL",
+        "arrival": "-",
+        "departure": "14:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "JND",
+        "station_name": "JUNAGADH JN",
+        "arrival": "15:31 (Day 1)",
+        "departure": "15:33 (Day 1)",
+        "halt": "-",
+        "distance_km": 82,
+        "day": "1"
+      },
+      {
+        "station_code": "RJT",
+        "station_name": "RAJKOT JN",
+        "arrival": "17:22 (Day 1)",
+        "departure": "17:27 (Day 1)",
+        "halt": "-",
+        "distance_km": 185,
+        "day": "1"
+      },
+      {
+        "station_code": "WKR",
+        "station_name": "WANKANER JN",
+        "arrival": "17:55 (Day 1)",
+        "departure": "17:57 (Day 1)",
+        "halt": "-",
+        "distance_km": 227,
+        "day": "1"
+      },
+      {
+        "station_code": "SUNR",
+        "station_name": "SURENDRANAGAR JN",
+        "arrival": "18:40 (Day 1)",
+        "departure": "18:42 (Day 1)",
+        "halt": "-",
+        "distance_km": 301,
+        "day": "1"
+      },
+      {
+        "station_code": "VG",
+        "station_name": "VIRAMGAM JN",
+        "arrival": "19:56 (Day 1)",
+        "departure": "19:58 (Day 1)",
+        "halt": "-",
+        "distance_km": 367,
+        "day": "1"
+      },
+      {
+        "station_code": "SBIB",
+        "station_name": "SABARMATI BG",
+        "arrival": "21:35 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 438,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "CC",
+      "EC"
+    ]
+  }
+}

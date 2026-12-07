@@ -1,0 +1,3684 @@
+[
+    {
+        "code": "NAB",
+        "name": "Nagbhir Jn",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "NABN",
+        "name": "Nagbhir Jn (Ng)",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NAC",
+        "name": "Nawa City",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 25
+    },
+    {
+        "code": "NACC",
+        "name": "New Alipur (Calcutta)",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NAD",
+        "name": "Nagda Jn",
+        "district": "Nagda",
+        "state": "Madhya Pradesh",
+        "trains_passing": 113
+    },
+    {
+        "code": "NADA",
+        "name": "Nada",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NAG",
+        "name": "Nagargali",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "NAGC",
+        "name": "Nagargali",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NAH",
+        "name": "Nahiyer",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NAI",
+        "name": "Nangi",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NAK",
+        "name": "Naksalbari",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "NAKD",
+        "name": "Naik Dih",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NAL",
+        "name": "Nal Halt",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "NALR",
+        "name": "Nalpur",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NAM",
+        "name": "Namrup",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 8
+    },
+    {
+        "code": "NAN",
+        "name": "Nandgaon Road",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "trains_passing": 12
+    },
+    {
+        "code": "NANA",
+        "name": "Nana",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "NAND",
+        "name": "Nandikur",
+        "district": "Udupi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "NANR",
+        "name": "Naranpur",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "NAP",
+        "name": "Noapara",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NAR",
+        "name": "Nar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NARA",
+        "name": "Nara Halt",
+        "district": "Panipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NARD",
+        "name": "Naika Road",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NAS",
+        "name": "Nasrala",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "NASP",
+        "name": "Narasingapalli",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "NAT",
+        "name": "Nathnagar",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "NAU",
+        "name": "Nadapuram Road",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "NAVI",
+        "name": "Navi Amravati",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 6
+    },
+    {
+        "code": "NAW",
+        "name": "Nawandgi",
+        "district": "Ranga Reddy",
+        "state": "Telangana",
+        "trains_passing": 4
+    },
+    {
+        "code": "NAWN",
+        "name": "Nawan",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "NAZJ",
+        "name": "Nazirganj",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "NB",
+        "name": "Nimbhora",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "NBA",
+        "name": "Nabha",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 14
+    },
+    {
+        "code": "NBAE",
+        "name": "Nabagram",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBD",
+        "name": "Najibabad Jn",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 48
+    },
+    {
+        "code": "NBE",
+        "name": "New Barrackpore",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBG",
+        "name": "Nabenagar Road",
+        "district": "Aurangabad",
+        "state": "Bihar",
+        "trains_passing": 12
+    },
+    {
+        "code": "NBGH",
+        "name": "Nowbagh",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBH",
+        "name": "Nimbahera",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 15
+    },
+    {
+        "code": "NBHM",
+        "name": "Nana Bhamodra",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBI",
+        "name": "Nadbai",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 12
+    },
+    {
+        "code": "NBK",
+        "name": "Nungambakkam",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBKH",
+        "name": "Naba Gram Kanku",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBL",
+        "name": "Nimbal",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 6
+    },
+    {
+        "code": "NBM",
+        "name": "Navabpalem",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "NBN",
+        "name": "Navaron",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBP",
+        "name": "Nibhapur",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBPH",
+        "name": "New Balrampur H",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBQ",
+        "name": "New Bongaigaon",
+        "district": "Bongaigaon",
+        "state": "Assam",
+        "trains_passing": 118
+    },
+    {
+        "code": "NBQY",
+        "name": "New Bongaigaon Yard",
+        "district": "Bongaigaon",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "NBR",
+        "name": "Namburu",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "NBRL",
+        "name": "Nani Baral",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBRN",
+        "name": "Naba Raynagar Halt",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBS",
+        "name": "New Baneswar",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBT",
+        "name": "Nayabagirthipur",
+        "district": "Dhenkanal",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBU",
+        "name": "Narasambudhi",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "NBUB",
+        "name": "Nibkaror",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBUE",
+        "name": "Nibkarori",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBUJ",
+        "name": "New Bhuj",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBVJ",
+        "name": "New Bhuj",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NBX",
+        "name": "Nizbarganj",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "NCA",
+        "name": "Nizchatia",
+        "district": "Biswanath",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "NCB",
+        "name": "New Cooch Behar",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 92
+    },
+    {
+        "code": "NCBD",
+        "name": "New Changrabandha",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "NCBD2",
+        "name": "Ncbd2",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NCE",
+        "name": "Nalacheruvu East",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NCH",
+        "name": "Nakachari",
+        "district": "Jorhat",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "NCHS",
+        "name": "Nature Cure Hospital",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NCJ",
+        "name": "Nagercoil Jn",
+        "district": "Kanyakumari",
+        "state": "Tamil Nadu",
+        "trains_passing": 52
+    },
+    {
+        "code": "NCN",
+        "name": "Nachinda Ph",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NCP",
+        "name": "Nishchindapur",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "NCPM",
+        "name": "Nishchindapur Market Halt",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NCR",
+        "name": "Nagore",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 8
+    },
+    {
+        "code": "NCU",
+        "name": "Nallacheruvu",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ND",
+        "name": "Nadiad Jn",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 148
+    },
+    {
+        "code": "NDAE",
+        "name": "Nabadwip Dham",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 29
+    },
+    {
+        "code": "NDAZ",
+        "name": "Naya Azadpur",
+        "district": "North West",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "NDB",
+        "name": "Nandurbar",
+        "district": "Nandurbar",
+        "state": "Maharashtra",
+        "trains_passing": 71
+    },
+    {
+        "code": "NDBT",
+        "name": "Nandpur Bhatauli",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NDD",
+        "name": "Nidadavolu Jn",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 46
+    },
+    {
+        "code": "NDE",
+        "name": "Nandre",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NDF",
+        "name": "Nabadwip Ghat",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NDG",
+        "name": "Nadgam",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NDGJ",
+        "name": "Nandahganja",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NDH",
+        "name": "Nindhar Benar",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "NDIM",
+        "name": "Nandaigram Halt",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NDJ",
+        "name": "Nandganj",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "NDK",
+        "name": "Nankhas",
+        "district": "Jhansi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "NDKD",
+        "name": "Nadikode",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 25
+    },
+    {
+        "code": "NDKH",
+        "name": "Nandarkha",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NDKR",
+        "name": "Nandakumar Ph",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "NDL",
+        "name": "Nandyal",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "NDLH",
+        "name": "Nandlalee Halt",
+        "district": "Saharsa",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NDLS",
+        "name": "New Delhi",
+        "district": "Central",
+        "state": "Delhi",
+        "trains_passing": 244
+    },
+    {
+        "code": "NDM",
+        "name": "Nidamanuru",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "NDN",
+        "name": "Nardana",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "NDNI",
+        "name": "Nidhani",
+        "district": "Seoni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "NDO",
+        "name": "Nidubrolu",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 26
+    },
+    {
+        "code": "NDON",
+        "name": "Nadaon Halt",
+        "district": "Buxar",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "NDPL",
+        "name": "Nandipalli",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NDPR",
+        "name": "Nandapur",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "NDPU",
+        "name": "Nudurupadu",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NDR",
+        "name": "Nandesari",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NDRT",
+        "name": "Nangal Degrota",
+        "district": "Mahendragarh",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NDT",
+        "name": "Nathdwara",
+        "district": "Rajsamand",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "NDU",
+        "name": "Nadauj",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "NDV",
+        "name": "Nidvanda",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "NDW",
+        "name": "Nadwan",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "NDY",
+        "name": "Nandi Halt",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "NDZ",
+        "name": "Nidigallu",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NEA",
+        "name": "Neykkarapatti",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NEC",
+        "name": "Nemilicherry Halt",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NED",
+        "name": "Huzur Sahib Nanded",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 88
+    },
+    {
+        "code": "NEHL",
+        "name": "Nethranahalli H",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "NEI",
+        "name": "Neoli",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NEM",
+        "name": "Nemem",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "NEMA",
+        "name": "Neema Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NEO",
+        "name": "Neora",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "NEP",
+        "name": "Nenpur",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NERH",
+        "name": "Ner Halt",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NERI",
+        "name": "Neri",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NES",
+        "name": "Natesar",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NET",
+        "name": "Netrang",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NEU",
+        "name": "Nerul",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NEUA",
+        "name": "Nemua Halt",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NEW",
+        "name": "Nivari",
+        "district": "Tikamgarh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "NEWC",
+        "name": "New West Cabin",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NEYT",
+        "name": "Ntpc Exchange Yard Talcher",
+        "district": "Angul",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "NF",
+        "name": "Nagaur Mela",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NFK",
+        "name": "New Farakka Jn",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 77
+    },
+    {
+        "code": "NFKA",
+        "name": "New Farakka A Cabin",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NFKB",
+        "name": "New Farakka B Cabin",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NFKN",
+        "name": "New Farakka Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NFKS",
+        "name": "New Farakka Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NG",
+        "name": "Nagari",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "NGA",
+        "name": "Ningala Jn",
+        "district": "Botad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGAN",
+        "name": "Nagaon",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "NGB",
+        "name": "Nawabganj Gonda",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "NGBG",
+        "name": "New Ganga Bridge",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGC",
+        "name": "New Guwahati",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "NGD",
+        "name": "Nagardevla",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGDM",
+        "name": "Nadradham Ph",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGE",
+        "name": "Nagar",
+        "district": "Koriya",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "NGF",
+        "name": "Nagarnabi",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGG",
+        "name": "Nagina",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "NGH",
+        "name": "Nageshwadi Halt",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGHW",
+        "name": "Nageshwadi Halt",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGI",
+        "name": "Nagari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGIM",
+        "name": "Nagrigram Halt",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGJ",
+        "name": "Narayanappavala",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGJA",
+        "name": "Narayanappavalasa Halt",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGJN",
+        "name": "Nagarjuna Nagar Halt",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "NGK",
+        "name": "Nagercoil O A",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGL",
+        "name": "Nangal",
+        "district": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "NGLT",
+        "name": "Naglatula",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "NGM",
+        "name": "Nagasamudram",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGMN",
+        "name": "New Gumandev",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGMP",
+        "name": "New Garh Madhopur",
+        "district": "Jajpur",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGMW",
+        "name": "Nagamalai West",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGN",
+        "name": "Nandgaon",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 19
+    },
+    {
+        "code": "NGNC",
+        "name": "New Guntur Cabin",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGNH",
+        "name": "Nandagaon Halli",
+        "district": "Bidar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGNT",
+        "name": "New Guntur",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "NGNX",
+        "name": "Nandgaon Yard",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGO",
+        "name": "Nagaur",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 44
+    },
+    {
+        "code": "NGON",
+        "name": "Naugaon",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGP",
+        "name": "Nagpur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 253
+    },
+    {
+        "code": "NGPA",
+        "name": "Nagpur (Se) Bg",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGPB",
+        "name": "Nagpur (Se)",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGPD",
+        "name": "Nagpur D Cabin",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGR",
+        "name": "Annigeri",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 18
+    },
+    {
+        "code": "NGRD",
+        "name": "Nilgiri Road",
+        "district": "Balasore",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGRI",
+        "name": "New Garia",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGRS",
+        "name": "Nagrota Suriyam",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGRT",
+        "name": "Nagrota",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGS",
+        "name": "Nagansur",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "NGSM",
+        "name": "New Muland Good",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGT",
+        "name": "Nagappattinam",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 28
+    },
+    {
+        "code": "NGTG",
+        "name": "New Gitaldaha Jn",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGTN",
+        "name": "Nagothane",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGV",
+        "name": "Naglavi",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGW",
+        "name": "Nauganwan",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGWN",
+        "name": "Noganwan",
+        "district": "Fatehgarh Sahib",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "NGX",
+        "name": "Nigan",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "NGY",
+        "name": "Nath Ganj",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 1
+    },
+    {
+        "code": "NGZ",
+        "name": "S K Nagjihari",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NH",
+        "name": "Naihati Jn",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 44
+    },
+    {
+        "code": "NHB",
+        "name": "Noh Bachhamdi",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "NHF",
+        "name": "Nihasta Halt",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NHGJ",
+        "name": "New Harangajao",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "NHH",
+        "name": "Nihalgarh",
+        "district": "Sultanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 38
+    },
+    {
+        "code": "NHK",
+        "name": "Naharkatiya",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 10
+    },
+    {
+        "code": "NHLG",
+        "name": "New Halflong",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 24
+    },
+    {
+        "code": "NHLN",
+        "name": "Naharlagun",
+        "district": "Papum Pare",
+        "state": "Arunachal Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "NHM",
+        "name": "Nandol Dehegam",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NHN",
+        "name": "Nigohan",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 11
+    },
+    {
+        "code": "NHR",
+        "name": "Nohar",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 8
+    },
+    {
+        "code": "NHT",
+        "name": "Nalhati Jn",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 19
+    },
+    {
+        "code": "NHU",
+        "name": "Nahur",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NHX",
+        "name": "Narthar",
+        "district": "Etah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NHY",
+        "name": "Naganahalli",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 3
+    },
+    {
+        "code": "NI",
+        "name": "Naydongri",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NIA",
+        "name": "Janjgir Naila",
+        "district": "Janjgir Champa",
+        "state": "Chhatisgarh",
+        "trains_passing": 22
+    },
+    {
+        "code": "NID",
+        "name": "Nidur",
+        "district": "Mayiladuthurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NIDI",
+        "name": "Nidi",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NIG",
+        "name": "Naigaon",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NIIJ",
+        "name": "Nilaje",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NIL",
+        "name": "Nilambur Road",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "trains_passing": 2
+    },
+    {
+        "code": "NILD",
+        "name": "Nild",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NILE",
+        "name": "Nimtita",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 15
+    },
+    {
+        "code": "NIM",
+        "name": "Nimdih",
+        "district": "Saraikela Kharsawan",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "NIMA",
+        "name": "Neem Ka Khera",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "NIMG",
+        "name": "Nima Gopalpur",
+        "district": "Pratapgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NIN",
+        "name": "Nimkana",
+        "district": "Jagatsinghapur",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "NIP",
+        "name": "Nizampur",
+        "district": "Mahendragarh",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NIQ",
+        "name": "Nigaura",
+        "district": "Anuppur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "NIR",
+        "name": "Nainpur Jn",
+        "district": "Mandla",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "NIRA",
+        "name": "Nira",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "trains_passing": 6
+    },
+    {
+        "code": "NIT",
+        "name": "Naikot",
+        "district": "Maharajganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NIU",
+        "name": "Nabipur",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "NIV",
+        "name": "Nivasar",
+        "district": "Ratnagiri",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NJA",
+        "name": "Nagjua",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "NJB",
+        "name": "Nijbari",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "NJM",
+        "name": "Naojan Ramanal",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "NJN",
+        "name": "Naojan",
+        "district": "Golaghat",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "NJP",
+        "name": "New Jalpaiguri",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 147
+    },
+    {
+        "code": "NJPS",
+        "name": "New Jalpaiguri",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NJT",
+        "name": "Nagercoil Town",
+        "district": "Kanyakumari",
+        "state": "Tamil Nadu",
+        "trains_passing": 8
+    },
+    {
+        "code": "NK",
+        "name": "Nasik Road",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 135
+    },
+    {
+        "code": "NKB",
+        "name": "Nagrakota",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "NKBR",
+        "name": "Narkatia Bazar",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKD",
+        "name": "Nekonda",
+        "district": "Warangal Rural",
+        "state": "Telangana",
+        "trains_passing": 9
+    },
+    {
+        "code": "NKDO",
+        "name": "Nakkanadoddi",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKE",
+        "name": "Narkatiaganj Jn",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 35
+    },
+    {
+        "code": "NKG",
+        "name": "Narkaldenga Coaching Yard",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKH",
+        "name": "Nathukheri",
+        "district": "Mandsaur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKI",
+        "name": "Naikheri",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKJ",
+        "name": "New Katni Jn",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "NKK",
+        "name": "Narikkudi",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "NKKH",
+        "name": "Nimpura Yard",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKL",
+        "name": "Nalikul",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKLE",
+        "name": "New Kaithal Halt",
+        "district": "Kaithal",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKM",
+        "name": "Namkon",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 10
+    },
+    {
+        "code": "NKMG",
+        "name": "New Karimganj",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 12
+    },
+    {
+        "code": "NKMS",
+        "name": "Namkon Military Siding",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKN",
+        "name": "Nyoli Kalan",
+        "district": "Hisar",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKP",
+        "name": "Nirakarpur",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 16
+    },
+    {
+        "code": "NKPL",
+        "name": "Narketpalli",
+        "district": "Nalgonda",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKPU",
+        "name": "Nekpur",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKR",
+        "name": "Nimar Kheri",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKRA",
+        "name": "Nokhra",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "NKU",
+        "name": "Nakardei",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKV",
+        "name": "Nakardei",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKW",
+        "name": "Nilakantheswar",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "NKX",
+        "name": "Naktisemra",
+        "district": "Bastar",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKXJ",
+        "name": "New Karimganj",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "NKZ",
+        "name": "Nayakanali",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLA",
+        "name": "Nancherla",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLBR",
+        "name": "Nilambazar",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "NLC",
+        "name": "Naliya Cantt",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLD",
+        "name": "Nalanda",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "NLDA",
+        "name": "Nalgonda",
+        "district": "Nalgonda",
+        "state": "Telangana",
+        "trains_passing": 51
+    },
+    {
+        "code": "NLDM",
+        "name": "Nangal Dam",
+        "district": "Rupnagar",
+        "state": "Punjab",
+        "trains_passing": 12
+    },
+    {
+        "code": "NLE",
+        "name": "Nileshwar",
+        "district": "Kasaragod",
+        "state": "Kerala",
+        "trains_passing": 18
+    },
+    {
+        "code": "NLH",
+        "name": "Naultha",
+        "district": "Panipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLI",
+        "name": "Namli",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "NLK",
+        "name": "Navlakhi",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLKR",
+        "name": "Nilokheri",
+        "district": "Karnal",
+        "state": "Haryana",
+        "trains_passing": 8
+    },
+    {
+        "code": "NLKT",
+        "name": "Nalkata",
+        "district": "Dhalai",
+        "state": "Tripura",
+        "trains_passing": 2
+    },
+    {
+        "code": "NLL",
+        "name": "Nalli",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLN",
+        "name": "Nailalung",
+        "district": "Karbi Anglong",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLNR",
+        "name": "Nulemuru Halt",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLO",
+        "name": "Xxx",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLP",
+        "name": "North Lakhimpur",
+        "district": "Lakhimpur",
+        "state": "Assam",
+        "trains_passing": 8
+    },
+    {
+        "code": "NLPD",
+        "name": "Nallapadu",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLQ",
+        "name": "Nangal Pathani Halt",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLR",
+        "name": "Nellore",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 190
+    },
+    {
+        "code": "NLRD",
+        "name": "Necklace Road",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLS",
+        "name": "Nellore South",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLSF",
+        "name": "Niyalish Para",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLSP",
+        "name": "Niyalishpara",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLT",
+        "name": "Nalatinputtur",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NLV",
+        "name": "Nalbari",
+        "district": "Nalbari",
+        "state": "Assam",
+        "trains_passing": 12
+    },
+    {
+        "code": "NLY",
+        "name": "Naliya",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NM",
+        "name": "Naimisharanya",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NMA",
+        "name": "Nirmali",
+        "district": "Supaul",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NMBR",
+        "name": "N Mayurbhanj Road",
+        "district": "Balasore",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "NMC",
+        "name": "Nimcha",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NMD",
+        "name": "Nomoda",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "NMDA",
+        "name": "New Morinda",
+        "district": "Rupnagar",
+        "state": "Punjab",
+        "trains_passing": 10
+    },
+    {
+        "code": "NMDR",
+        "name": "Nimdanri",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NMF",
+        "name": "Nimo",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NMG",
+        "name": "Nimiaghat",
+        "district": "Giridih",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "NMGA",
+        "name": "Nelamangala",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 8
+    },
+    {
+        "code": "NMGT",
+        "name": "Nimshirgaon Tamdalge",
+        "district": "Kolhapur",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "NMGY",
+        "name": "Numaligarh",
+        "district": "Golaghat",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "NMH",
+        "name": "Nimach",
+        "district": "Neemuch",
+        "state": "Madhya Pradesh",
+        "trains_passing": 34
+    },
+    {
+        "code": "NMI",
+        "name": "Nemathathanpati",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NMJ",
+        "name": "Nidamangalam",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 10
+    },
+    {
+        "code": "NMK",
+        "name": "Nim Ka Thana",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 8
+    },
+    {
+        "code": "NMKA",
+        "name": "Namkhana",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "NMKL",
+        "name": "Namakkal",
+        "district": "Namakkal",
+        "state": "Tamil Nadu",
+        "trains_passing": 16
+    },
+    {
+        "code": "NML",
+        "name": "Nellimaria",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NMLU",
+        "name": "Nemakallu",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NMM",
+        "name": "New Misamari",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "NMN",
+        "name": "Namanasamudram",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NMO",
+        "name": "Nedi Mollyanur",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NMP",
+        "name": "Nimpura",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NMT",
+        "name": "Namtiali",
+        "district": "Sivasagar",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "NMUE",
+        "name": "Numaishgarh Halt",
+        "district": "Bulandshahr",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NMX",
+        "name": "New Maynaguri",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "NMY",
+        "name": "Noonmati",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "NMZ",
+        "name": "New Mal Jn",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 16
+    },
+    {
+        "code": "NN",
+        "name": "Nandura",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "trains_passing": 25
+    },
+    {
+        "code": "NNA",
+        "name": "Naugachia",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 61
+    },
+    {
+        "code": "NNB",
+        "name": "Nimblak",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NNCN",
+        "name": "Nagnath Cabin",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NNE",
+        "name": "Nonera",
+        "district": "Bhind",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NNGE",
+        "name": "Narangi",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "NNGL",
+        "name": "Naya Nangal",
+        "district": "Rupnagar",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "NNHT",
+        "name": "Nonihat",
+        "district": "Dumka",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "NNKR",
+        "name": "Nanaksar",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "NNL",
+        "name": "Narnaul",
+        "district": "Mahendragarh",
+        "state": "Haryana",
+        "trains_passing": 8
+    },
+    {
+        "code": "NNM",
+        "name": "Nannilam",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NNN",
+        "name": "Nanguneri",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 8
+    },
+    {
+        "code": "NNNL",
+        "name": "Nandani Lagunia",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "NNO",
+        "name": "Nangloi",
+        "district": "West",
+        "state": "Delhi",
+        "trains_passing": 14
+    },
+    {
+        "code": "NNP",
+        "name": "Nanpara Jn",
+        "district": "Bahraich",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "NNPR",
+        "name": "Nonapar",
+        "district": "Deoria",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NNR",
+        "name": "Narayanpur",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 12
+    },
+    {
+        "code": "NNU",
+        "name": "Nangal Mundi",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NNV",
+        "name": "Nanwara",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NNW",
+        "name": "Narayanpur Tatwar",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 9
+    },
+    {
+        "code": "NNWH",
+        "name": "New Nawadih",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NNX",
+        "name": "Nanauta",
+        "district": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NOA",
+        "name": "Nosaria",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "NOB",
+        "name": "Nobanda",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NOD",
+        "name": "Na Nadi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NOG",
+        "name": "Nogong Assam",
+        "district": "Golaghat",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "NOH",
+        "name": "Nigohi",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "NOI",
+        "name": "Nariaoli",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "NOK",
+        "name": "Nokha",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 40
+    },
+    {
+        "code": "NOL",
+        "name": "Niyol",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NOLB",
+        "name": "Nolbari",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NOLI",
+        "name": "Noli",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "NOM",
+        "name": "Naginimora",
+        "district": "Mon",
+        "state": "Nagaland",
+        "trains_passing": 0
+    },
+    {
+        "code": "NOMD",
+        "name": "Noamundi",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 4
+    },
+    {
+        "code": "NON",
+        "name": "Nonar Halt",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NOQ",
+        "name": "New Alipurduar",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 74
+    },
+    {
+        "code": "NOR",
+        "name": "Neora Naddi",
+        "district": "Kalimpong",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "NOSM",
+        "name": "Nossam",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NOY",
+        "name": "Noyal",
+        "district": "Erode",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NPB",
+        "name": "Nagapattinam Beach",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NPD",
+        "name": "Nawapara Road",
+        "district": "Nuapada",
+        "state": "Odisha",
+        "trains_passing": 8
+    },
+    {
+        "code": "NPH",
+        "name": "Nurpura",
+        "district": "Dholpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "NPHR",
+        "name": "New Pandharpavni",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NPI",
+        "name": "Nipania",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NPJE",
+        "name": "Nichitpur",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "NPK",
+        "name": "North Panakudi",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "NPKM",
+        "name": "Nandiyampakkam",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NPL",
+        "name": "Nagalapalle",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "NPM",
+        "name": "Nellaikuppam",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NPML",
+        "name": "Mallial Nukapalli",
+        "district": "Jagtial",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NPMR",
+        "name": "Narayan Pakuria",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NPNR",
+        "name": "Nepanagar",
+        "district": "Burhanpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "NPR",
+        "name": "Nepalganj Road",
+        "district": "Bahraich",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NPRD",
+        "name": "Nagpur Road",
+        "district": "Koriya",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "NPS",
+        "name": "Napasar",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "NPT",
+        "name": "Narasingampet",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "NPTY",
+        "name": "Nimpura Through Yard",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "NPU",
+        "name": "Nadiapur",
+        "district": "North Tripura",
+        "state": "Tripura",
+        "trains_passing": 1
+    },
+    {
+        "code": "NPV",
+        "name": "Narpatganj",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NPW",
+        "name": "Nipani Vadgaon",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NPX",
+        "name": "Narindarpura",
+        "district": "Mansa",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "NPZ",
+        "name": "Nawapatra",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "NQH",
+        "name": "New Domohani",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NQR",
+        "name": "Naraj Marthapur",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 12
+    },
+    {
+        "code": "NR",
+        "name": "Niphad",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 12
+    },
+    {
+        "code": "NRA",
+        "name": "Nunkhar",
+        "district": "Deoria",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "NRD",
+        "name": "Naroda",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRDP",
+        "name": "Nagireddipalli",
+        "district": "Yadadri Bhuvanagiri",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "NRE",
+        "name": "Nandalur",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "NRF",
+        "name": "Neralakatte Halt",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRG",
+        "name": "Nergundi",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "NRGM",
+        "name": "Nainanagaram",
+        "district": "Tenkasi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRGO",
+        "name": "Narganjo Halt",
+        "district": "Jamui",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "NRGR",
+        "name": "Naranjipur",
+        "district": "Dewas",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "NRH",
+        "name": "Nahargarh",
+        "district": "Jhabua",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRI",
+        "name": "Naraina",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 9
+    },
+    {
+        "code": "NRJ",
+        "name": "Narimogaru",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRK",
+        "name": "Naraikkinar",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRKE",
+        "name": "Nari Khetri",
+        "district": "Jhunjhunu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRKG",
+        "name": "Narkatia Jn",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRKP",
+        "name": "Narkopi",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRKR",
+        "name": "Narkher",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 33
+    },
+    {
+        "code": "NRL",
+        "name": "Neral",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 3
+    },
+    {
+        "code": "NRLM",
+        "name": "Nirolgram",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRLR",
+        "name": "Norla Road",
+        "district": "Kalahandi",
+        "state": "Odisha",
+        "trains_passing": 16
+    },
+    {
+        "code": "NRM",
+        "name": "Nurmahal",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "NRN",
+        "name": "Narhan",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "NRNR",
+        "name": "Nurnagar",
+        "district": "Meerut",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRO",
+        "name": "Nakodar Jn",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "NROD",
+        "name": "Nari Road",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRP",
+        "name": "Narsipatnam Rd",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "NRPA",
+        "name": "Narayanpur Anant",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "NRPD",
+        "name": "Narayanpet Rd",
+        "district": "Yadgir",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRPM",
+        "name": "Narayanpur Murli Halt",
+        "district": "Supaul",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRPR",
+        "name": "Narendrapur Halt",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRR",
+        "name": "Nagarur",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "NRS",
+        "name": "Nagaria Sadat",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "NRSD",
+        "name": "New Runnisaidpur Halt",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRSI",
+        "name": "Noorsarai",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRSP",
+        "name": "Narasimhapura",
+        "district": "Ganjam",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "NRT",
+        "name": "Narasaraopet",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "NRUR",
+        "name": "Nareshwar Road",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRV",
+        "name": "Nariyar",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRVR",
+        "name": "Naraina Vihar",
+        "district": "South West",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRW",
+        "name": "Narwana Jn",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 27
+    },
+    {
+        "code": "NRWI",
+        "name": "Narwasi",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "NRX",
+        "name": "Noadar Dhal",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRY",
+        "name": "Nyoriya Husenpur",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRYP",
+        "name": "Narayanapuram",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NRZB",
+        "name": "Nowrozabad",
+        "district": "Umaria",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "NS",
+        "name": "Narasapur",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 11
+    },
+    {
+        "code": "NSA",
+        "name": "Nishangara",
+        "district": "Bahraich",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NSBG",
+        "name": "New Sisiborgaon",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NSCL",
+        "name": "New Silchar",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "NSD",
+        "name": "Nasirabad",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 24
+    },
+    {
+        "code": "NSF",
+        "name": "Nasibpur",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NSI",
+        "name": "Nikursini",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "NSK",
+        "name": "Nagsankar",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "NSKL",
+        "name": "Naskhal",
+        "district": "Jangaon",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NSL",
+        "name": "Nagarsol",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 30
+    },
+    {
+        "code": "NSN",
+        "name": "Nasirpur Halt",
+        "district": "New Delhi",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "NSO",
+        "name": "Nashipur Road",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NSP",
+        "name": "Nalla Sopara",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NSPH",
+        "name": "Narasapurapupeta",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NSRH",
+        "name": "Niz Sariha Halt",
+        "district": "Barpeta",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "NSS",
+        "name": "Nawanshahr Doaba Jn",
+        "district": "Shahid Bhagat Singh Nagar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "NSU",
+        "name": "Nisui",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "NSVP",
+        "name": "Npa Shivarampalli Halt",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NSW",
+        "name": "Naswadi",
+        "district": "Chhota Udaipur",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NSX",
+        "name": "Narsipuram Halt",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "NSZ",
+        "name": "Bhopal Nishatpura",
+        "district": "Bhopal",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "NT",
+        "name": "Nathpura",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NTA",
+        "name": "Netra",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NTDM",
+        "name": "Nityanand Dham",
+        "district": "Ratlam",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NTG",
+        "name": "Nursratabad Kharkhar",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NTM",
+        "name": "Narthamalai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NTN",
+        "name": "Nar Town",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NTR",
+        "name": "Nittur",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "NTS",
+        "name": "Nattrasankottai",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NTSK",
+        "name": "New Tinsukia Jn",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 37
+    },
+    {
+        "code": "NTT",
+        "name": "Nathapettai",
+        "district": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NTU",
+        "name": "Nigatpur",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "NTV",
+        "name": "Nautanwa",
+        "district": "Maharajganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "NTVT",
+        "name": "Nethravathi",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "NTW",
+        "name": "Nanjangud Town",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "NTWL",
+        "name": "Netawal",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "NTZ",
+        "name": "Nathwana",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "NU",
+        "name": "Narsinghpur",
+        "district": "Narsinghpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 79
+    },
+    {
+        "code": "NUA",
+        "name": "Nua",
+        "district": "Jhunjhunu",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "NUB",
+        "name": "Nurabad",
+        "district": "Morena",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NUD",
+        "name": "Navagadh",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 12
+    },
+    {
+        "code": "NUH",
+        "name": "Naugarh",
+        "district": "Siddharthnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "NUIH",
+        "name": "Neuri Halt",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NUJ",
+        "name": "Nujella",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "NUPR",
+        "name": "Nurpur Road",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NUQ",
+        "name": "Nagar Untari",
+        "district": "Garhwa",
+        "state": "Jharkhand",
+        "trains_passing": 16
+    },
+    {
+        "code": "NUR",
+        "name": "Narela",
+        "district": "North",
+        "state": "Delhi",
+        "trains_passing": 12
+    },
+    {
+        "code": "NVA",
+        "name": "Nindra",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "NVC",
+        "name": "Nagalwancha",
+        "district": "Khammam",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NVD",
+        "name": "Navalgund Rd",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "NVF",
+        "name": "Nagavangala",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "NVG",
+        "name": "Nawagaon",
+        "district": "Rewa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "NVK",
+        "name": "Neyvilakku",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NVL",
+        "name": "Neyveli",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NVLN",
+        "name": "Nawalgohan",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NVP",
+        "name": "Navalpura",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NVR",
+        "name": "Nautar",
+        "district": "Kushinagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NVRD",
+        "name": "Navade Road",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "NVS",
+        "name": "Navsari",
+        "district": "Navsari",
+        "state": "Gujarat",
+        "trains_passing": 77
+    },
+    {
+        "code": "NVT",
+        "name": "Navipet",
+        "district": "Nizamabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NVU",
+        "name": "Navalur",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "NVY",
+        "name": "Neyveli Exchange",
+        "district": "Cuddalore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "NW",
+        "name": "Nalwar",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 16
+    },
+    {
+        "code": "NWA",
+        "name": "Nagarwara",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "NWB",
+        "name": "Niwas Road",
+        "district": "Mandla",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "NWBV",
+        "name": "Vijayawada North Cabin",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NWC",
+        "name": "Naya Nagar",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "NWD",
+        "name": "Nawadih",
+        "district": "Nawada",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "NWDH",
+        "name": "Nawadih",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "NWH",
+        "name": "Nawalgarh",
+        "district": "Jhunjhunu",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "NWMS",
+        "name": "Noapara Mahisha",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NWN",
+        "name": "Nanwan",
+        "district": "Mahendragarh",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "NWOC",
+        "name": "Ambala Cantt New West Outer Cabin",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NWP",
+        "name": "Naupada Jn",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 20
+    },
+    {
+        "code": "NWR",
+        "name": "Niwar",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "NWSI",
+        "name": "Nawal Sahi Halt",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "NWU",
+        "name": "Navapur",
+        "district": "Nandurbar",
+        "state": "Maharashtra",
+        "trains_passing": 10
+    },
+    {
+        "code": "NXH",
+        "name": "Nidaghatta",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "NXL",
+        "name": "Nirol",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "NXN",
+        "name": "Nuagaon",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 6
+    },
+    {
+        "code": "NXR",
+        "name": "Nagsar",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "NYA",
+        "name": "Narayangarh",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "NYG",
+        "name": "Nayagarh",
+        "district": "Nayagarh",
+        "state": "Odisha",
+        "trains_passing": 4
+    },
+    {
+        "code": "NYGT",
+        "name": "Nayagarh Town",
+        "district": "Nayagarh",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "NYH",
+        "name": "Nayandahalli",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 6
+    },
+    {
+        "code": "NYI",
+        "name": "Nellayi",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "NYK",
+        "name": "Naya Kharadia",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "NYM",
+        "name": "Neyamatpur",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NYN",
+        "name": "Naini",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "NYNA",
+        "name": "Naini",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "NYO",
+        "name": "Nayagaon",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "NYP",
+        "name": "Nayadupeta",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 33
+    },
+    {
+        "code": "NYRH",
+        "name": "Nayarhat",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "NYT",
+        "name": "Nayatola",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NYY",
+        "name": "Neyyattinkara",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "trains_passing": 12
+    },
+    {
+        "code": "NZB",
+        "name": "Nizamabad",
+        "district": "Nizamabad",
+        "state": "Telangana",
+        "trains_passing": 44
+    },
+    {
+        "code": "NZD",
+        "name": "Nuzvid",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "NZG",
+        "name": "Nazarbag",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "NZH",
+        "name": "Nidaghatta",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "NZM",
+        "name": "Delhi H Nizamuddin",
+        "district": "South",
+        "state": "Delhi",
+        "trains_passing": 191
+    },
+    {
+        "code": "NZP",
+        "name": "Niyazipur Halt",
+        "district": "Jehanabad",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "NZR",
+        "name": "Nazira",
+        "district": "Sivasagar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "NZT",
+        "name": "Nazareth",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    }
+]

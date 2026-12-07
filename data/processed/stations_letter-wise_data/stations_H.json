@@ -1,0 +1,2046 @@
+[
+    {
+        "code": "H",
+        "name": "Venkatagiri Kote Halt",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HA",
+        "name": "Hargaon",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "HAA",
+        "name": "Harwada",
+        "district": "Uttara Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HAB",
+        "name": "Bah",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HACG",
+        "name": "Hindustan",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HAD",
+        "name": "Harippad",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 20
+    },
+    {
+        "code": "HAG",
+        "name": "Halligudi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HAH",
+        "name": "Hosa Agrahara",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HAK",
+        "name": "Hadala Khari",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "HAM",
+        "name": "Hamirhati",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HAN",
+        "name": "Hindaun City",
+        "district": "Karauli",
+        "state": "Rajasthan",
+        "trains_passing": 34
+    },
+    {
+        "code": "HAPA",
+        "name": "Hapa",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 56
+    },
+    {
+        "code": "HAQ",
+        "name": "Hastavarmu",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HAR",
+        "name": "Hamirpur Road",
+        "district": "Hamirpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "HAS",
+        "name": "Hassan",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 28
+    },
+    {
+        "code": "HAT",
+        "name": "Hathuran",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "HATB",
+        "name": "Hatibari",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "HATI",
+        "name": "Hati",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "HAUR",
+        "name": "Haur",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HB",
+        "name": "Habra",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HBD",
+        "name": "Hoshangabad",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 56
+    },
+    {
+        "code": "HBE",
+        "name": "Habibpur",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HBF",
+        "name": "Hadobhangi",
+        "district": "Gajapati",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "HBG",
+        "name": "Howbagh Jabalpur",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "HBI",
+        "name": "Hagaribomanahalli",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HBJ",
+        "name": "Habibganj",
+        "district": "Bhopal",
+        "state": "Madhya Pradesh",
+        "trains_passing": 110
+    },
+    {
+        "code": "HBL",
+        "name": "Hombal",
+        "district": "Gadag",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "HBLN",
+        "name": "Hbl Nagar",
+        "district": "Ranga Reddy",
+        "state": "Telangana",
+        "trains_passing": 1
+    },
+    {
+        "code": "HBN",
+        "name": "Haibargaon",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "HBP",
+        "name": "Harpar Bochaha",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "HBQ",
+        "name": "Hubli East Cab",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "HBS",
+        "name": "Hebsur",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "HBSH",
+        "name": "Hasan Bazar Halt",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "HBU",
+        "name": "Halbarga",
+        "district": "Bidar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HBW",
+        "name": "Habibwala",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HBZ",
+        "name": "Heslabera",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HC",
+        "name": "Hindu College",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "HCAB",
+        "name": "Bmy H Cabin",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HCM",
+        "name": "Harishchandrapuram",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HCNR",
+        "name": "Harichandanpur",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 4
+    },
+    {
+        "code": "HCP",
+        "name": "Harchandpur",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 15
+    },
+    {
+        "code": "HCR",
+        "name": "Harischandrpur",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 23
+    },
+    {
+        "code": "HD",
+        "name": "Harda",
+        "district": "Harda",
+        "state": "Madhya Pradesh",
+        "trains_passing": 65
+    },
+    {
+        "code": "HDA",
+        "name": "Hirnoda",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "HDB",
+        "name": "Haldibari",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 5
+    },
+    {
+        "code": "HDC",
+        "name": "Harishdadpur Ph",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HDCG",
+        "name": "Haldia Dock Com",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HDD",
+        "name": "Haddinagundu",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HDE",
+        "name": "Hardas Bigha",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "HDGR",
+        "name": "Hadgaon Road",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "HDIH",
+        "name": "Hoodi Halt",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 6
+    },
+    {
+        "code": "HDK",
+        "name": "Handia Khas",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "HDL",
+        "name": "Hodal",
+        "district": "Palwal",
+        "state": "Haryana",
+        "trains_passing": 4
+    },
+    {
+        "code": "HDM",
+        "name": "Hirdamali",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "HDN",
+        "name": "Haidarnagar",
+        "district": "Palamu",
+        "state": "Jharkhand",
+        "trains_passing": 10
+    },
+    {
+        "code": "HDP",
+        "name": "Hadapsar",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 3
+    },
+    {
+        "code": "HDS",
+        "name": "Haridaspur",
+        "district": "Jajpur",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "HDT",
+        "name": "Hardattpur",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "HDU",
+        "name": "Hardua",
+        "district": "Panna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "HDW",
+        "name": "Haldwani",
+        "district": "Nainital",
+        "state": "Uttarakhand",
+        "trains_passing": 18
+    },
+    {
+        "code": "HDWL",
+        "name": "Hardorawal",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "HEB",
+        "name": "Hebbal",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "HEI",
+        "name": "Heggere Halt",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HEM",
+        "name": "Himayatnagar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 12
+    },
+    {
+        "code": "HEN",
+        "name": "Heria Ph",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HEOC",
+        "name": "Hathbandh East Outer Cabin",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HER",
+        "name": "Her",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "HESG",
+        "name": "Bharat Heavy Electricals",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HET",
+        "name": "Hetampur",
+        "district": "Morena",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HFG",
+        "name": "Haflong Hill",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "HFZ",
+        "name": "Hafizpeta",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "HG",
+        "name": "Hotgi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 10
+    },
+    {
+        "code": "HGA",
+        "name": "Hogla",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HGH",
+        "name": "Haidergarh",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "HGI",
+        "name": "Hagari",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HGJ",
+        "name": "Harduaganj",
+        "district": "Aligarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HGL",
+        "name": "Harangul",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "HGR",
+        "name": "Hemagiri",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "HGT",
+        "name": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 35
+    },
+    {
+        "code": "HGY",
+        "name": "Hooghly",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HHB",
+        "name": "Hullohur Bridge",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HHD",
+        "name": "Hunsihadgil",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "HHG",
+        "name": "Hehegara Halt (E)",
+        "district": "Latehar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "HHL",
+        "name": "Hirehali",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HHP",
+        "name": "Harhar Fatehpur",
+        "district": "Shamli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HHR",
+        "name": "Hridaypur",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HHT",
+        "name": "Habanghata",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HHZ",
+        "name": "Raika Bag Palace",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HIH",
+        "name": "Hajigarh",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HIJ",
+        "name": "Hijilli",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 36
+    },
+    {
+        "code": "HIL",
+        "name": "Hilsa",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "HIND",
+        "name": "Hind",
+        "district": "Shamli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "HIP",
+        "name": "Haldipada",
+        "district": "Balasore",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "HIR",
+        "name": "Harinagar",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 16
+    },
+    {
+        "code": "HIS",
+        "name": "Hisua",
+        "district": "Nawada",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "HISE",
+        "name": "Hirisave",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "HIVR",
+        "name": "Hiwarkheda",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "HJI",
+        "name": "Hojai",
+        "district": "Hojai",
+        "state": "Assam",
+        "trains_passing": 53
+    },
+    {
+        "code": "HJL",
+        "name": "Hejjala",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "HJLI",
+        "name": "Hugrajuli",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 5
+    },
+    {
+        "code": "HJN",
+        "name": "Howrah Jn Cabin",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HJO",
+        "name": "Harangajao",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "HJP",
+        "name": "Hajipur Jn",
+        "district": "Vaishali",
+        "state": "Bihar",
+        "trains_passing": 119
+    },
+    {
+        "code": "HK",
+        "name": "Helak",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "HKD",
+        "name": "Hailakandi",
+        "district": "Hailakandi",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "HKG",
+        "name": "Hirakud",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 10
+    },
+    {
+        "code": "HKH",
+        "name": "Haranya Kheri",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HKL",
+        "name": "Harkia Khal",
+        "district": "Neemuch",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HKNT",
+        "name": "Hiwarkheda",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "HKP",
+        "name": "Hakimpur",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HKR",
+        "name": "Hiwar Khed",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "HKRH",
+        "name": "Hatkatora Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HLAR",
+        "name": "Hole Alur",
+        "district": "Gadag",
+        "state": "Karnataka",
+        "trains_passing": 8
+    },
+    {
+        "code": "HLB",
+        "name": "Hadala Bhal",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "HLD",
+        "name": "Haludpukur",
+        "district": "Purbi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "HLDD",
+        "name": "Haldi Road",
+        "district": "Udham Singh Nagar",
+        "state": "Uttarakhand",
+        "trains_passing": 4
+    },
+    {
+        "code": "HLDR",
+        "name": "Haldaur",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 7
+    },
+    {
+        "code": "HLE",
+        "name": "Heelalige",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 6
+    },
+    {
+        "code": "HLG",
+        "name": "Hillgrove",
+        "district": "Nilgiris",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "HLIN",
+        "name": "Holding Line",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HLK",
+        "name": "Holalkere",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HLKH",
+        "name": "Hallikhed",
+        "district": "Bidar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HLKT",
+        "name": "Halakatta",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 3
+    },
+    {
+        "code": "HLL",
+        "name": "Halol",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "HLN",
+        "name": "Hole Narsipur",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 12
+    },
+    {
+        "code": "HLP",
+        "name": "Haldharpur",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HLR",
+        "name": "Halisahar",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HLT",
+        "name": "Hole Narsipur T",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HLTS",
+        "name": "Halkatta Sharief",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HLV",
+        "name": "Haliyuru",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HLW",
+        "name": "Hirnawali",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "HLX",
+        "name": "Hilara",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "HLZ",
+        "name": "Haldia",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "HM",
+        "name": "Hadmatiya Jn",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "HMA",
+        "name": "Humma",
+        "district": "Ganjam",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "HMB",
+        "name": "Harebetta",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HMBD",
+        "name": "Homnanad",
+        "district": "Bidar",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HME",
+        "name": "Hamre",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HMG",
+        "name": "Hamirgarh",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "HMH",
+        "name": "Hanumangarh Jn",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 38
+    },
+    {
+        "code": "HMI",
+        "name": "Himmatana",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "HMK",
+        "name": "Hindumalkote",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "HML",
+        "name": "Helem",
+        "district": "Sonitpur",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "HMO",
+        "name": "Hanumangarh Town",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "HMP",
+        "name": "Hempur",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HMPR",
+        "name": "Hurmujpur Halt",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HMQ",
+        "name": "Himmatpura",
+        "district": "Fatehabad",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "HMR",
+        "name": "Hamira",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "HMRR",
+        "name": "Hamarapur",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "HMT",
+        "name": "Himmatnagar",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "HMY",
+        "name": "Harmuti",
+        "district": "Lakhimpur",
+        "state": "Assam",
+        "trains_passing": 14
+    },
+    {
+        "code": "HMZ",
+        "name": "Hind Motor",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HN",
+        "name": "Hathbandh",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 4
+    },
+    {
+        "code": "HNA",
+        "name": "Honnavar",
+        "district": "Uttara Kannada",
+        "state": "Karnataka",
+        "trains_passing": 17
+    },
+    {
+        "code": "HNB",
+        "name": "Hasanabad",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HNC",
+        "name": "Hindan Cabin",
+        "district": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HND",
+        "name": "Hindol Road",
+        "district": "Dhenkanal",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "HNDR",
+        "name": "Hendegir",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "HNEO",
+        "name": "Hathbandh",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HNG",
+        "name": "Hirangaon",
+        "district": "Firozabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HNGL",
+        "name": "Hangarahalli Ha",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HNH",
+        "name": "Hanumanahalli",
+        "district": "Davanagere",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HNHL",
+        "name": "Harnahalli",
+        "district": "Shivamogga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HNK",
+        "name": "Hanakere",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 3
+    },
+    {
+        "code": "HNL",
+        "name": "Hingoli Deccan",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "trains_passing": 34
+    },
+    {
+        "code": "HNM",
+        "name": "Hinautaramban",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "HNMN",
+        "name": "Hanuman Station",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HNN",
+        "name": "Harana Kalan",
+        "district": "Sonipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "HNPA",
+        "name": "Handapa",
+        "district": "Angul",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "HNR",
+        "name": "Hansara",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "HNS",
+        "name": "Hansi",
+        "district": "Hisar",
+        "state": "Haryana",
+        "trains_passing": 4
+    },
+    {
+        "code": "HNSL",
+        "name": "Haslang Ph",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HNU",
+        "name": "Hanspura",
+        "district": "Mandsaur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HNZM",
+        "name": "Zz Hazrat Nizamuddin",
+        "district": "South",
+        "state": "Delhi",
+        "trains_passing": 1
+    },
+    {
+        "code": "HOD",
+        "name": "Haldita Bihar",
+        "district": "Araria",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "HOH",
+        "name": "Honaganahalli",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "HOJ",
+        "name": "Hamitonganj",
+        "district": "Alipurduar",
+        "state": "West Bengal",
+        "trains_passing": 4
+    },
+    {
+        "code": "HOL",
+        "name": "Hol",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "HOM",
+        "name": "Chennai Harbour",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HP",
+        "name": "Haripur",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "HPA",
+        "name": "Hampapura",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HPG",
+        "name": "Huppuguda",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "HPGM",
+        "name": "Haripur Gram",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "HPH",
+        "name": "Hanumapura",
+        "district": "Raichur",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HPHI",
+        "name": "Harpanahalli",
+        "district": "Davanagere",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HPI",
+        "name": "Harapattih",
+        "district": "Purnia",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "HPIL",
+        "name": "Hempur Ismile",
+        "district": "Udham Singh Nagar",
+        "state": "Uttarakhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "HPKA",
+        "name": "Hinotia Pipalkhera",
+        "district": "Ashoknagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "HPL",
+        "name": "Haripal",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HPLB",
+        "name": "Hatpuraini",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "HPLE",
+        "name": "Hatpuraini",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "HPM",
+        "name": "Hampapatnam",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HPO",
+        "name": "Hasanpur Road",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 5
+    },
+    {
+        "code": "HPP",
+        "name": "Harpalpur",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 15
+    },
+    {
+        "code": "HPR",
+        "name": "Hirapur",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "HPRD",
+        "name": "Hapa Road",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "HPT",
+        "name": "Hospet Jn",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 20
+    },
+    {
+        "code": "HPU",
+        "name": "Hapur",
+        "district": "Hapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 63
+    },
+    {
+        "code": "HPUR",
+        "name": "Hamrapur",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "HQR",
+        "name": "Hirenanduru",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "HR",
+        "name": "Harpalu",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRB",
+        "name": "Harri",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 6
+    },
+    {
+        "code": "HRBR",
+        "name": "Harubera",
+        "district": "Ramgarh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRD",
+        "name": "Harsud",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRDR",
+        "name": "Harsar Dehri",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRE",
+        "name": "Hirodih",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "HRF",
+        "name": "Hathras Kila",
+        "district": "Hathras",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRG",
+        "name": "Hirdagarh",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRGR",
+        "name": "Har Nagar",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRH",
+        "name": "Harthala",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRI",
+        "name": "Hardoi",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 68
+    },
+    {
+        "code": "HRKR",
+        "name": "Hridayapur Kura",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRLI",
+        "name": "Harlaya",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRM",
+        "name": "Hadmadiya",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRN",
+        "name": "Harauni",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "HRNG",
+        "name": "Harpur Nag Halt",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRNR",
+        "name": "Hira Nagar",
+        "district": "Kathua",
+        "state": "Jammu And Kashmir",
+        "trains_passing": 14
+    },
+    {
+        "code": "HRNS",
+        "name": "Harinsing",
+        "district": "Dumka",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRO",
+        "name": "Harua Road",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRPG",
+        "name": "Harpalganj",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "HRR",
+        "name": "Harihar",
+        "district": "Davanagere",
+        "state": "Karnataka",
+        "trains_passing": 43
+    },
+    {
+        "code": "HRS",
+        "name": "Hathras Jn",
+        "district": "Hathras",
+        "state": "Uttar Pradesh",
+        "trains_passing": 23
+    },
+    {
+        "code": "HRSB",
+        "name": "Hiller Shahabad",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRSN",
+        "name": "Harisinga",
+        "district": "Udalguri",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "HRSR",
+        "name": "Harish Nagar Halt",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HRT",
+        "name": "Harnaut",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "HRV",
+        "name": "Harrad",
+        "district": "Anuppur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "HRW",
+        "name": "Harrawala",
+        "district": "Dehradun",
+        "state": "Uttarakhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "HS",
+        "name": "Halsa",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HSA",
+        "name": "Hasimara",
+        "district": "Alipurduar",
+        "state": "West Bengal",
+        "trains_passing": 14
+    },
+    {
+        "code": "HSB",
+        "name": "Hasan Bazar Halt",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "HSC",
+        "name": "Hasan City",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HSD",
+        "name": "Hosdurga Road",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 4
+    },
+    {
+        "code": "HSDA",
+        "name": "Hansdiha",
+        "district": "Dumka",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "HSI",
+        "name": "Harsauli",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 5
+    },
+    {
+        "code": "HSJ",
+        "name": "Hussain Sagar J",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "HSK",
+        "name": "Harishanker Rd",
+        "district": "Balangir",
+        "state": "Odisha",
+        "trains_passing": 8
+    },
+    {
+        "code": "HSL",
+        "name": "Hisvahal",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "HSM",
+        "name": "Hausnagar",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HSP",
+        "name": "Hasanparthi Rd",
+        "district": "Warangal Urban",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "HSQ",
+        "name": "Husainpur",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "HSR",
+        "name": "Hisar",
+        "district": "Hisar",
+        "state": "Haryana",
+        "trains_passing": 22
+    },
+    {
+        "code": "HSRA",
+        "name": "Hosur",
+        "district": "Krishnagiri",
+        "state": "Tamil Nadu",
+        "trains_passing": 26
+    },
+    {
+        "code": "HSW",
+        "name": "Husainiwala",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HSWS",
+        "name": "Hansiawas",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "HSX",
+        "name": "Hoshiarpur",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 2
+    },
+    {
+        "code": "HSY",
+        "name": "Harsingpur Goba",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HT",
+        "name": "Hotar",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HTA",
+        "name": "Hatighisa",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HTC",
+        "name": "Hathras City",
+        "district": "Hathras",
+        "state": "Uttar Pradesh",
+        "trains_passing": 22
+    },
+    {
+        "code": "HTCY",
+        "name": "Hitech City",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "HTD",
+        "name": "Hatundi",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "HTE",
+        "name": "Hatia",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 36
+    },
+    {
+        "code": "HTGR",
+        "name": "Hathigadh",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "HTJ",
+        "name": "Hathras Road",
+        "district": "Hathras",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "HTK",
+        "name": "Hatkanagale",
+        "district": "Kolhapur",
+        "state": "Maharashtra",
+        "trains_passing": 13
+    },
+    {
+        "code": "HTL",
+        "name": "Hatikhali",
+        "district": "Dima Hasao",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "HTN",
+        "name": "Hatna Pur",
+        "district": "Betul",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HTNL",
+        "name": "Hitnal",
+        "district": "Koppal",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HTR",
+        "name": "Hatkarota Halt",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "HTT",
+        "name": "Hatta Road",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HTW",
+        "name": "Hathua",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "HTZ",
+        "name": "Hathidah Jn",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 39
+    },
+    {
+        "code": "HTZU",
+        "name": "Hathidah Upper",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 10
+    },
+    {
+        "code": "HUD",
+        "name": "Hudukula",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "HUDU",
+        "name": "Hundur Halt",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "HUK",
+        "name": "Holambi Kalan",
+        "district": "North West",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "HUN",
+        "name": "Hunsenahalli",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HUP",
+        "name": "Hindupur",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 60
+    },
+    {
+        "code": "HVD",
+        "name": "Halvad",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 10
+    },
+    {
+        "code": "HVL",
+        "name": "Honnavalli Road",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "HVM",
+        "name": "Hamsavaram",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HVR",
+        "name": "Haveri",
+        "district": "Haveri",
+        "state": "Karnataka",
+        "trains_passing": 43
+    },
+    {
+        "code": "HW",
+        "name": "Haridwar Jn",
+        "district": "Haridwar",
+        "state": "Uttarakhand",
+        "trains_passing": 72
+    },
+    {
+        "code": "HWH",
+        "name": "Howrah Jn",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 231
+    },
+    {
+        "code": "HWHG",
+        "name": "Howrah Goods",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HWR",
+        "name": "Hatwar",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HWT",
+        "name": "Hanwant",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "HWX",
+        "name": "Habaipur",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "HX",
+        "name": "Cuddapah",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 53
+    },
+    {
+        "code": "HXR",
+        "name": "Hansapore",
+        "district": "Navsari",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "HYA",
+        "name": "Hadiaya",
+        "district": "Barnala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "HYB",
+        "name": "Hyderabad Deccan",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 48
+    },
+    {
+        "code": "HYG",
+        "name": "Hooghly Ghat",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "HYL",
+        "name": "Hadyal",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "HYT",
+        "name": "Haiaghat",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 13
+    },
+    {
+        "code": "HZBN",
+        "name": "Hazaribagh Town",
+        "district": "Hazaribagh",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "HZD",
+        "name": "Hazaribagh Road",
+        "district": "Hazaribagh",
+        "state": "Jharkhand",
+        "trains_passing": 26
+    },
+    {
+        "code": "HZH",
+        "name": "Hazrathpur Halt",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "HZME",
+        "name": "Hazaribagh Town",
+        "district": "Hazaribagh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "HZN",
+        "name": "Hazrat Nagar Halt",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "HZR",
+        "name": "Hafizpur",
+        "district": "Hapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    }
+]

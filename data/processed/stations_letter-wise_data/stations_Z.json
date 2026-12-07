@@ -1,0 +1,121 @@
+[
+    {
+        "code": "ZAR",
+        "name": "Jharola",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "ZARP",
+        "name": "Zarap",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "trains_passing": 24
+    },
+    {
+        "code": "ZB",
+        "name": "Zahirabad",
+        "district": "Sangareddy",
+        "state": "Telangana",
+        "trains_passing": 22
+    },
+    {
+        "code": "ZBD",
+        "name": "Zafarabad Jn",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 22
+    },
+    {
+        "code": "ZKV",
+        "name": "Zankhvav",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "ZN",
+        "name": "Jangaon",
+        "district": "Jangaon",
+        "state": "Telangana",
+        "trains_passing": 37
+    },
+    {
+        "code": "ZNA",
+        "name": "Zamania",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 28
+    },
+    {
+        "code": "ZNP",
+        "name": "Zindpura",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ZP",
+        "name": "Zerpur Pali",
+        "district": "Mahendragarh",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "ZPI",
+        "name": "Zampini",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ZPL",
+        "name": "Zangalapalle",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "ZPR",
+        "name": "Zorawar Pura Halt",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "ZR",
+        "name": "Jhajhpor",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "ZRD",
+        "name": "Ziradei",
+        "district": "Siwan",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "ZRDE",
+        "name": "Jiradei",
+        "district": "Siwan",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "ZW",
+        "name": "Zawar",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "ZZZZ",
+        "name": "Bhagalpur",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    }
+]

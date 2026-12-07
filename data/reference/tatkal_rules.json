@@ -1,0 +1,72 @@
+{
+  "description": "Tatkal booking rules and charges",
+  "quota_codes": {
+    "TATKAL": "Standard Tatkal quota",
+    "PREMIUM_TATKAL": "Premium Tatkal quota (dynamic pricing)"
+  },
+  "booking_timings": {
+    "ac_classes": "10:00 AM (ARP day)",
+    "non_ac_classes": "11:00 AM (ARP day)",
+    "note": "ARP = Advance Reservation Period. Tatkal booking opens one day before normal booking."
+  },
+  "regular_tatkal": {
+    "charge_percentage": {
+      "2S": 10,
+      "default": 30
+    },
+    "description": "Percentage of base fare. 10% for Second Sitting, 30% for all other classes.",
+    "minimum_distance_km": {
+      "2S": 100,
+      "SL": 500,
+      "CC": 250,
+      "EC": 250,
+      "3A": 500,
+      "3E": 500,
+      "2A": 500
+    },
+    "min_max_charges": {
+      "2S": {
+        "min": 10,
+        "max": 15
+      },
+      "SL": {
+        "min": 100,
+        "max": 200
+      },
+      "CC": {
+        "min": 125,
+        "max": 225
+      },
+      "3A": {
+        "min": 300,
+        "max": 400
+      },
+      "2A": {
+        "min": 400,
+        "max": 500
+      },
+      "EC": {
+        "min": 400,
+        "max": 500
+      },
+      "3E": {
+        "min": 300,
+        "max": 400
+      }
+    },
+    "note": "Tatkal charges = base_fare * percentage, clamped to [min, max]. If actual distance < min_distance_km, base fare recomputed at minimum distance (or train's total route if shorter). 1A/EV not eligible for Tatkal. Post-24.12.2015 values."
+  },
+  "premium_tatkal": {
+    "description": "Premium Tatkal: dynamic fare pricing. Starts at 2x standard Tatkal charges.",
+    "base_multiplier": 2.0,
+    "dynamic_factor": "Varies by demand (percentage of seats booked in 10% buckets vs elapsed ARP time)",
+    "maximum_cap_multiplier": 3.0,
+    "note": "Premium Tatkal fare = base_fare + (standard_tatkal_charge * base_multiplier * dynamic_factor). Capped at maximum_cap_multiplier * base_fare. Only available via IRCTC website."
+  },
+  "restrictions": {
+    "max_passengers_per_pnr": 4,
+    "max_tickets_per_train_per_day": 1,
+    "no_tdr_for_waitlist": true,
+    "duplicate_tickets": "Not issued except exceptional cases on full fare."
+  }
+}

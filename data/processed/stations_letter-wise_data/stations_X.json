@@ -1,0 +1,485 @@
+[
+    {
+        "code": "X101",
+        "name": "Ksra Igp Cabin 1",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "X102",
+        "name": "Ksra Igp Cabin 2",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "X103",
+        "name": "Ksra Igp Cabin 3",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "X108",
+        "name": "Aman Lodge",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "XBAC",
+        "name": "Bachharpur",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "XBKJ",
+        "name": "Bikramganj",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "XCBN",
+        "name": "Xcbn",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "XGN",
+        "name": "Gokulnagar",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "XKA",
+        "name": "Kamta",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "XSAD",
+        "name": "Sadipur Halt",
+        "district": "Nawada",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "XSAN",
+        "name": "Sarvodaya Halt",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "XSK",
+        "name": "Sokali",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-AMIB",
+        "name": "Amravati Bypass Cabin",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-AMIO",
+        "name": "Amravati Outer Cabin",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-ANNB",
+        "name": "Anand Bypass Cabin",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-ANNC",
+        "name": "Anand Chord Cabin",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-ASKC",
+        "name": "Arsikere Junction Cabin",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-AWRB",
+        "name": "Alwar Bypass Cabin",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-AWRC",
+        "name": "Alwar Chord Cabin",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-AWRO",
+        "name": "Alwar Outer Cabin",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BAYL",
+        "name": "Ballari Link Cabin",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BDBY",
+        "name": "Badnera Bypass Cabin",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BDCB",
+        "name": "Bhadrachalam Road Bypass Cabin",
+        "district": "Bhadradri Kothagudem",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BDCC",
+        "name": "Bhadrachalam Road Chord Cabin",
+        "district": "Bhadradri Kothagudem",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BDWO",
+        "name": "Biradhwal Outer Cabin",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BDXO",
+        "name": "Badnera Outer Cabin",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BECD",
+        "name": "Berach D Cabin",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BECE",
+        "name": "Berach E Cabin",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BGKB",
+        "name": "Bangurkela Bypass Cabin",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BGKC",
+        "name": "Bangurkela Chord Cabin",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BGPB",
+        "name": "Baghupal Bypass Cabin",
+        "district": "Jajpur",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BHBC",
+        "name": "Baruch Bypass Cabin",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BHCC",
+        "name": "Bharuch Chord Cabin",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BHRO",
+        "name": "Bharoli Outer Cabin",
+        "district": "Pathankot",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BKNC",
+        "name": "Bankra Nayabaj Cabin",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BSBC",
+        "name": "Varanasi Outer Cabin",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BTEC",
+        "name": "Bharatpur Chord Cabin",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BTEO",
+        "name": "Bharatpur Outer Cabin",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BTIC",
+        "name": "Bathinda Chord Cabin",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BTICO",
+        "name": "Bathinda Cantt Outer Cabin",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-BTIO",
+        "name": "Bathinda Outer Cabin",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-CHRB",
+        "name": "Chirmiri Bypass Cabin",
+        "district": "Koriya",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-CHTB",
+        "name": "Chanehti Bypass Cabin",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-CLDO",
+        "name": "Chandlodiya Outer Cabin",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-CNAO",
+        "name": "Chanderiya Outer Cabin",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-CPHC",
+        "name": "Champa Chord Cabin",
+        "district": "Korba",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-DDBC",
+        "name": "Daund Block Cabin",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-DDCC",
+        "name": "Daund Chord Cabin",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-DKZO",
+        "name": "Delhi Kishan Ganj Outer Cabin",
+        "district": "North East",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-DMGC",
+        "name": "Dhamalgaon Chord Cabin",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-DSAO",
+        "name": "Delhi Shahadra Outer Cabin",
+        "district": "East",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-ERNO",
+        "name": "Ernakulam Town Outer Cabin",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-FBB",
+        "name": "Faridabad B Cabin",
+        "district": "Faridabad",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-GIMB",
+        "name": "Gandhidham Bypass Cabin",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-GOCB",
+        "name": "Ponmalai Golden Rock Bypass Cabin",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-HGB",
+        "name": "Hotgi Bypass Cabin",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-HGO",
+        "name": "Hotgi Outer Cabin",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-HPTB",
+        "name": "Hosapete Bypass Cabin",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-HSRC",
+        "name": "Hisar Bypass Cabin",
+        "district": "Hisar",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-IAAO",
+        "name": "Indara Outer Cabin",
+        "district": "Mau",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-ICF",
+        "name": "Integral Coach Factory",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-JKEB",
+        "name": "Jukehi Bypass Cabin",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-JMOA",
+        "name": "Jalamb Outer A Cabin",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-JMOB",
+        "name": "Jalamb Outer B Cabin",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-JNNB",
+        "name": "Jamuniatanr Bridge Cabin",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-JSGB",
+        "name": "Jharsuguda Bypass Cabin",
+        "district": "Jharsuguda",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-JSGO",
+        "name": "Jharsuguda East Outer Cabin",
+        "district": "Jharsuguda",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "XX-JSPO",
+        "name": "Jashapar Outer Cabin",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "XXXX",
+        "name": "Bpt Station",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    }
+]

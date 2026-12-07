@@ -1,0 +1,7436 @@
+[
+    {
+        "code": "S",
+        "name": "Shrirangapatna",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 12
+    },
+    {
+        "code": "SA",
+        "name": "Salem Jn",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 170
+    },
+    {
+        "code": "SAA",
+        "name": "Sathiaon",
+        "district": "Azamgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SAB",
+        "name": "Santamagulur",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SABD",
+        "name": "Salabad",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAC",
+        "name": "Sanichara",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SAD",
+        "name": "Sonada",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "SADL",
+        "name": "Sadla",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SADP",
+        "name": "Saidapur",
+        "district": "Yadgir",
+        "state": "Karnataka",
+        "trains_passing": 16
+    },
+    {
+        "code": "SAE",
+        "name": "Simaria",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAF",
+        "name": "Salkhapur",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SAG",
+        "name": "Sangrur",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 27
+    },
+    {
+        "code": "SAGM",
+        "name": "Sagma",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SAGR",
+        "name": "Shrirajnagar",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SAH",
+        "name": "Saphale",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "SAHA",
+        "name": "Sarahula",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAHI",
+        "name": "Sathi",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "SAHL",
+        "name": "Saheli",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAHP",
+        "name": "Sahijpur",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAHR",
+        "name": "Saheri",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAHT",
+        "name": "Samhuta Halt",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAI",
+        "name": "Sarai",
+        "district": "Vaishali",
+        "state": "Bihar",
+        "trains_passing": 5
+    },
+    {
+        "code": "SAJH",
+        "name": "Sahja Halt",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAK",
+        "name": "Sak Bahadurpur",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAKA",
+        "name": "Simariya Kajanwada",
+        "district": "Mandla",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAKD",
+        "name": "Suprakandi",
+        "district": "Karimganj",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "SAL",
+        "name": "Salwa",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SALE",
+        "name": "Salar",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 19
+    },
+    {
+        "code": "SALI",
+        "name": "Sali",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SALK",
+        "name": "Salkea Goods",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SALR",
+        "name": "Salur",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAMN",
+        "name": "Samni Jn",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAMT",
+        "name": "Salem Market",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAN",
+        "name": "Sandila",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 22
+    },
+    {
+        "code": "SANH",
+        "name": "Sanha Halt",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SANI",
+        "name": "Sanki",
+        "district": "Hazaribagh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SANK",
+        "name": "Sank",
+        "district": "Morena",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SANR",
+        "name": "Sardarnagar",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SAO",
+        "name": "Sagoni",
+        "district": "Damoh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SAP",
+        "name": "Sattenapalle",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 32
+    },
+    {
+        "code": "SAPE",
+        "name": "Sape Wamne",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "SAPR",
+        "name": "Sarangpur Road",
+        "district": "Botad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAPT",
+        "name": "Sugapahari",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAR",
+        "name": "Shahzad Nagar",
+        "district": "Rampur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SARR",
+        "name": "Sidhauna Rampur Halt",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAS",
+        "name": "Shivdaspura Padampura",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SASG",
+        "name": "Sasan Gir",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SASN",
+        "name": "Sas Nagar Mohali",
+        "district": "S.A.S. Nagar",
+        "state": "Punjab",
+        "trains_passing": 18
+    },
+    {
+        "code": "SASR",
+        "name": "Sausar",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAT",
+        "name": "Sant Road",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 4
+    },
+    {
+        "code": "SATR",
+        "name": "Satr Halt",
+        "district": "Araria",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SATV",
+        "name": "Satv",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAU",
+        "name": "Sanand",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 7
+    },
+    {
+        "code": "SAV",
+        "name": "Savda",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "SAW",
+        "name": "Suriawan",
+        "district": "Bhadohi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 13
+    },
+    {
+        "code": "SAWN",
+        "name": "Sohansra",
+        "district": "Bhiwani",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAY",
+        "name": "Sayama",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SAZ",
+        "name": "Samni",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SB",
+        "name": "Sarai Bhopat",
+        "district": "Etawah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SB04",
+        "name": "Mana",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBB",
+        "name": "Sahibabad",
+        "district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 19
+    },
+    {
+        "code": "SBBJ",
+        "name": "Jogulamba Halt",
+        "district": "Jogulamba Gadwal",
+        "state": "Telangana",
+        "trains_passing": 4
+    },
+    {
+        "code": "SBBP",
+        "name": "Sardar Ballabh Bhai Patel Halt",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBC",
+        "name": "Bangalore City Jn",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 127
+    },
+    {
+        "code": "SBD",
+        "name": "Sleemanabad Rd",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "SBDP",
+        "name": "Sabdalpur",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "SBDR",
+        "name": "Sonbhadra",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 15
+    },
+    {
+        "code": "SBE",
+        "name": "Sorbhog Jn",
+        "district": "Barpeta",
+        "state": "Assam",
+        "trains_passing": 10
+    },
+    {
+        "code": "SBG",
+        "name": "Sahibganj Jn",
+        "district": "Sahibganj",
+        "state": "Jharkhand",
+        "trains_passing": 30
+    },
+    {
+        "code": "SBGA",
+        "name": "Shravanbelagola",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 14
+    },
+    {
+        "code": "SBGN",
+        "name": "Sisibargaon",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "SBGR",
+        "name": "Subhas Gram",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBH",
+        "name": "Sulebhavi",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBHN",
+        "name": "Shri Bhavnath",
+        "district": "Dungarpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBHR",
+        "name": "Subrahmanya Road",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 14
+    },
+    {
+        "code": "SBI",
+        "name": "Sabarmati Jn",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 3
+    },
+    {
+        "code": "SBIB",
+        "name": "Sabarmati Bg",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 40
+    },
+    {
+        "code": "SBIC",
+        "name": "Sabarmati Bridge",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBID",
+        "name": "Sabarmati D Cabin",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBIS",
+        "name": "Sabarmati South",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBJ",
+        "name": "Sarai Banjara",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 1
+    },
+    {
+        "code": "SBK",
+        "name": "Shahbaz Kuli",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBL",
+        "name": "Sabalgarh",
+        "district": "Morena",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBLJ",
+        "name": "Shri Balaji",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBLT",
+        "name": "Shri Bhadriya Lathi",
+        "district": "Jaisalmer",
+        "state": "Rajasthan",
+        "trains_passing": 13
+    },
+    {
+        "code": "SBM",
+        "name": "Sonbarsa Kacheri",
+        "district": "Saharsa",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "SBNM",
+        "name": "Subamamrigi",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBNR",
+        "name": "Shri Vijainagar",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SBO",
+        "name": "Sabaur",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 10
+    },
+    {
+        "code": "SBP",
+        "name": "Sambalpur",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 66
+    },
+    {
+        "code": "SBPD",
+        "name": "Sambalpur Road",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 24
+    },
+    {
+        "code": "SBPS",
+        "name": "Shaheed Baba Parav Halt",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBPY",
+        "name": "Sambalpur City",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 16
+    },
+    {
+        "code": "SBR",
+        "name": "Sambhar Lake",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 18
+    },
+    {
+        "code": "SBRA",
+        "name": "Sarbahara",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SBRM",
+        "name": "Sabroom",
+        "district": "South Tripura",
+        "state": "Tripura",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBS",
+        "name": "Sangrana Sahib",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBT",
+        "name": "Sabarmati Jn",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 10
+    },
+    {
+        "code": "SBTA",
+        "name": "Sabarmati A Cabin",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBTF",
+        "name": "Sabarmati F Cabin",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBTI",
+        "name": "Sambheti",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBTL",
+        "name": "Sahebtala",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBV",
+        "name": "Simri Bhakhtiyarpur",
+        "district": "Saharsa",
+        "state": "Bihar",
+        "trains_passing": 26
+    },
+    {
+        "code": "SBW",
+        "name": "Sbewbabudih",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBY",
+        "name": "Solan Brewery",
+        "district": "Solan",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SBZ",
+        "name": "Siswa Bazar",
+        "district": "Maharajganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 20
+    },
+    {
+        "code": "SC",
+        "name": "Secunderabad Jn",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 203
+    },
+    {
+        "code": "SCA",
+        "name": "Salchapra",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "SCC",
+        "name": "Sitapur Cant",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 7
+    },
+    {
+        "code": "SCE",
+        "name": "Senchoa Jn",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "SCH",
+        "name": "Sachin",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "SCI",
+        "name": "Sanchi",
+        "district": "Raisen",
+        "state": "Madhya Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "SCKR",
+        "name": "Salichauka Road",
+        "district": "Narsinghpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "SCL",
+        "name": "Silchar",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 12
+    },
+    {
+        "code": "SCM",
+        "name": "Simhachalam",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 26
+    },
+    {
+        "code": "SCMN",
+        "name": "Simhachalam North",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SCN",
+        "name": "Sondha Road",
+        "district": "Bhind",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SCO",
+        "name": "Satuna",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SCP",
+        "name": "Sirnapalli",
+        "district": "Nizamabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SCPD",
+        "name": "Suchipind",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SCPR",
+        "name": "Shyama Charanpur Halt",
+        "district": "Dhenkanal",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SCQ",
+        "name": "Sham Chaurasi",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SCT",
+        "name": "Sengottai",
+        "district": "Tenkasi",
+        "state": "Tamil Nadu",
+        "trains_passing": 10
+    },
+    {
+        "code": "SCV",
+        "name": "Sukhchain",
+        "district": "Sirsa",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SCX",
+        "name": "Salesian College",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SCY",
+        "name": "Sachiwalay Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "SD",
+        "name": "Sidhauli",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SDAH",
+        "name": "Kolkata Sealdah",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 54
+    },
+    {
+        "code": "SDAM",
+        "name": "Sundhiamau",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SDB",
+        "name": "Shahabad",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 32
+    },
+    {
+        "code": "SDBH",
+        "name": "Sindriblock Hut",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "SDBR",
+        "name": "Shedubhar",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDC",
+        "name": "Saidabad",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SDD",
+        "name": "Sindhawadar",
+        "district": "Morbi",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDDN",
+        "name": "Siddharth Nagar",
+        "district": "Siddharthnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDE",
+        "name": "Sadisopur",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "SDF",
+        "name": "Sudsar",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "SDG",
+        "name": "Sahadai Buzurg",
+        "district": "Vaishali",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "SDGH",
+        "name": "Sri Dungargarh",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 14
+    },
+    {
+        "code": "SDGM",
+        "name": "Sardargram",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "SDH",
+        "name": "Saradhna",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDHA",
+        "name": "Sidhari Halt",
+        "district": "Azamgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDHR",
+        "name": "Sandhanidhar",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDI",
+        "name": "Sagardighi",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "SDL",
+        "name": "Shahdol",
+        "district": "Shahdol",
+        "state": "Madhya Pradesh",
+        "trains_passing": 58
+    },
+    {
+        "code": "SDLE",
+        "name": "Swadinpur",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "SDLK",
+        "name": "Sundlak",
+        "district": "Baran",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "SDLP",
+        "name": "Sadulpur Jn",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 32
+    },
+    {
+        "code": "SDM",
+        "name": "Surareddipalem",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDMD",
+        "name": "Sudamdih",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "SDMK",
+        "name": "Sidmukh",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "SDN",
+        "name": "Sholavandan",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 10
+    },
+    {
+        "code": "SDNR",
+        "name": "Seydunganallur",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "SDPA",
+        "name": "Sundarpura",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDPH",
+        "name": "Sardar Patel Halt",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDPN",
+        "name": "Sindpan",
+        "district": "Mandsaur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDPR",
+        "name": "Sardar Patel Road",
+        "district": "North East",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDPT",
+        "name": "Sedarampattu",
+        "district": "Tiruvannamalai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDRA",
+        "name": "Sudharna",
+        "district": "Rewari",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDRN",
+        "name": "Shendurni",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDRT",
+        "name": "Sindri Town",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDS",
+        "name": "Sadulshahr",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 14
+    },
+    {
+        "code": "SDSL",
+        "name": "Sandasal",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDT",
+        "name": "Sadat",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 7
+    },
+    {
+        "code": "SDUA",
+        "name": "Sadura",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDV",
+        "name": "Somidevipalle",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDVL",
+        "name": "Soldevanahalli",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDWR",
+        "name": "Sidhwar",
+        "district": "Ramgarh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDY",
+        "name": "Sadhoo Garh",
+        "district": "Fatehgarh Sahib",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SDZ",
+        "name": "Sindhar",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SE",
+        "name": "Semla",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SEB",
+        "name": "Son Nagar",
+        "district": "Aurangabad",
+        "state": "Bihar",
+        "trains_passing": 15
+    },
+    {
+        "code": "SED",
+        "name": "Shedbal",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "SEE",
+        "name": "Sonpur Jn",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 89
+    },
+    {
+        "code": "SEG",
+        "name": "Shegaon",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "trains_passing": 38
+    },
+    {
+        "code": "SEGM",
+        "name": "Sevagram",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 71
+    },
+    {
+        "code": "SEH",
+        "name": "Sehore",
+        "district": "Sehore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 40
+    },
+    {
+        "code": "SEI",
+        "name": "Shendri",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 2
+    },
+    {
+        "code": "SEJ",
+        "name": "Sarkhej",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SEL",
+        "name": "Sankrall",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SELU",
+        "name": "Selu",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 32
+    },
+    {
+        "code": "SEM",
+        "name": "Seram",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 24
+    },
+    {
+        "code": "SEN",
+        "name": "Senapura",
+        "district": "Udupi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SEO",
+        "name": "Seohara",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 14
+    },
+    {
+        "code": "SEP",
+        "name": "Sodpur",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SEPA",
+        "name": "Sepoydhura",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SEPN",
+        "name": "Sepon",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "SEPR",
+        "name": "Sherpur",
+        "district": "Amroha",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SEQ",
+        "name": "Sekha",
+        "district": "Barnala",
+        "state": "Punjab",
+        "trains_passing": 1
+    },
+    {
+        "code": "SER",
+        "name": "Samayanallur",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SES",
+        "name": "Semari",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SET",
+        "name": "Settihally",
+        "district": "Ramanagara",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "SETB",
+        "name": "Sessa",
+        "district": "Dibrugarh",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "SEU",
+        "name": "Sendra",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 5
+    },
+    {
+        "code": "SEV",
+        "name": "Sithalavai",
+        "district": "Karur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SEW",
+        "name": "Sehal",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SEX",
+        "name": "Seroni Road",
+        "district": "Sheopur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SEY",
+        "name": "Seoni",
+        "district": "Seoni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SF",
+        "name": "Settigunta",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SFA",
+        "name": "Sanhera Halt",
+        "district": "Baghpat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SFC",
+        "name": "Saintala",
+        "district": "Balangir",
+        "state": "Odisha",
+        "trains_passing": 8
+    },
+    {
+        "code": "SFDE",
+        "name": "Safidon",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SFE",
+        "name": "Sanodiya",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SFF",
+        "name": "Sunera Pirkheri",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SFG",
+        "name": "Subedarganj",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "SFH",
+        "name": "Safedabad",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SFK",
+        "name": "Sikir",
+        "district": "Balangir",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SFM",
+        "name": "Sunam",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 5
+    },
+    {
+        "code": "SFMU",
+        "name": "Sunam Udham Singh Wala",
+        "district": "Sangrur",
+        "state": "Punjab",
+        "trains_passing": 8
+    },
+    {
+        "code": "SFNR",
+        "name": "Saifinagar Halt",
+        "district": "Indore",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SFPR",
+        "name": "Safipur",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SFR",
+        "name": "Safrai",
+        "district": "Charaideo",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "SFS",
+        "name": "Safiasarai",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SFW",
+        "name": "Sarangpur",
+        "district": "Rajgarh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "SFX",
+        "name": "Safilguda",
+        "district": "Medchal Malkajgiri",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SFY",
+        "name": "Shajapur",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 26
+    },
+    {
+        "code": "SFZ",
+        "name": "Sinduriya Kachari",
+        "district": "Rajgarh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SG",
+        "name": "Shahgarh",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGA",
+        "name": "Shergarh",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGAC",
+        "name": "Sogariya Cabin",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SGAM",
+        "name": "Sareigram",
+        "district": "Singrauli",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "SGBA",
+        "name": "Sir Gurudas Banerjee Halt",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGBB",
+        "name": "Bhilai Marshaling Yard",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGBJ",
+        "name": "Surgaon Banjari",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SGC",
+        "name": "Saongi",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGD",
+        "name": "Songadh",
+        "district": "Tapi",
+        "state": "Gujarat",
+        "trains_passing": 8
+    },
+    {
+        "code": "SGDM",
+        "name": "Sigadam",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SGDP",
+        "name": "Sagadapata",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "SGDV",
+        "name": "Soma Guddu",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGE",
+        "name": "Sankaridurg",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "SGF",
+        "name": "Sangat",
+        "district": "Bathinda",
+        "state": "Punjab",
+        "trains_passing": 8
+    },
+    {
+        "code": "SGG",
+        "name": "Sultanganj",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 44
+    },
+    {
+        "code": "SGH",
+        "name": "Sgh",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGJ",
+        "name": "Safdarganj",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SGKM",
+        "name": "Srungavruksham",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGL",
+        "name": "Sagauli Jn",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 41
+    },
+    {
+        "code": "SGLA",
+        "name": "Sangola",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 10
+    },
+    {
+        "code": "SGLM",
+        "name": "Sengulam",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGM",
+        "name": "Solgampatti",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGN",
+        "name": "Singia",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGND",
+        "name": "Shrigonda Road",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGNR",
+        "name": "Shri Ganganagar",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 37
+    },
+    {
+        "code": "SGO",
+        "name": "Saugor",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 81
+    },
+    {
+        "code": "SGP",
+        "name": "Sohagpur",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 16
+    },
+    {
+        "code": "SGPA",
+        "name": "Sugapahari",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGR",
+        "name": "Sangmeshwar",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 46
+    },
+    {
+        "code": "SGRA",
+        "name": "Sangaria",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 14
+    },
+    {
+        "code": "SGRD",
+        "name": "Sulgare",
+        "district": "Janjgir Champa",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGRE",
+        "name": "Sulgare",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "SGRL",
+        "name": "Singrauli",
+        "district": "Singrauli",
+        "state": "Madhya Pradesh",
+        "trains_passing": 22
+    },
+    {
+        "code": "SGRM",
+        "name": "Singaram",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "SGRP",
+        "name": "Singhirampur",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGRR",
+        "name": "Sangar",
+        "district": "Jammu",
+        "state": "Jammu And Kashmir",
+        "trains_passing": 2
+    },
+    {
+        "code": "SGS",
+        "name": "Shoghi",
+        "district": "Shimla",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGTY",
+        "name": "Sankrail Goods",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGUD",
+        "name": "Siliguri",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGUJ",
+        "name": "Siliguri Jn",
+        "district": "0",
+        "state": "West Bengal",
+        "trains_passing": 24
+    },
+    {
+        "code": "SGUR",
+        "name": "Siliguri Jn Ng",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGUT",
+        "name": "Siliguru Town",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "SGV",
+        "name": "Saragchni",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "SGW",
+        "name": "Singwal",
+        "district": "Ajmer",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGWF",
+        "name": "White Field Satellite",
+        "district": "Bangalore",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGYW",
+        "name": "Singriawan",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SGZ",
+        "name": "Shamgarh",
+        "district": "Mandsaur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 41
+    },
+    {
+        "code": "SH",
+        "name": "Sher",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHAD",
+        "name": "Shahad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHAN",
+        "name": "Srinivasa Nagar",
+        "district": "Medak",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHB",
+        "name": "Shahibag",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHBA",
+        "name": "Sahebtala",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHBC",
+        "name": "Sibaichandi",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHBL",
+        "name": "Shiblun",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHC",
+        "name": "Saharsa Jn",
+        "district": "Saharsa",
+        "state": "Bihar",
+        "trains_passing": 34
+    },
+    {
+        "code": "SHDM",
+        "name": "Shahbad Marknda",
+        "district": "Kurukshetra",
+        "state": "Haryana",
+        "trains_passing": 13
+    },
+    {
+        "code": "SHDR",
+        "name": "Shadhoragaon",
+        "district": "Ashoknagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SHE",
+        "name": "Seoraphuli",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 10
+    },
+    {
+        "code": "SHEO",
+        "name": "Shisho Halt",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHER",
+        "name": "Sher",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHF",
+        "name": "Shirud",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "SHG",
+        "name": "Shahganj Jn",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 55
+    },
+    {
+        "code": "SHGN",
+        "name": "Shri Ghasinagar",
+        "district": "Dausa",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHH",
+        "name": "Shapur Jn",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 1
+    },
+    {
+        "code": "SHHT",
+        "name": "Singhaul Halt",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHI",
+        "name": "Singanallur",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHIG",
+        "name": "Singanallur Goods",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHIH",
+        "name": "Sarhari",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHIV",
+        "name": "Shindawane",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHJ",
+        "name": "Sahaspur Road",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHJP",
+        "name": "Sahajipur Halt",
+        "district": "Amethi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHK",
+        "name": "Sheikpura",
+        "district": "Sheikhpura",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "SHKL",
+        "name": "Shankrul",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHKY",
+        "name": "Saharsa Kutchery Halt",
+        "district": "Saharsa",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHL",
+        "name": "Sadhli",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHLK",
+        "name": "Sholaka",
+        "district": "Palwal",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHLT",
+        "name": "Shalashah Thana",
+        "district": "Dungarpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHLU",
+        "name": "Shelu",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHLV",
+        "name": "Selavi",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHM",
+        "name": "Kolkata Shalimar",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 31
+    },
+    {
+        "code": "SHMI",
+        "name": "Shiroor",
+        "district": "Udupi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHMR",
+        "name": "Shyamsunder",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHN",
+        "name": "Suchan Kotli",
+        "district": "Sirsa",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHNG",
+        "name": "Shivnagar",
+        "district": "Sultanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SHNR",
+        "name": "Shadnagar",
+        "district": "Ranga Reddy",
+        "state": "Telangana",
+        "trains_passing": 17
+    },
+    {
+        "code": "SHNX",
+        "name": "Sheo Singh Pura",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SHR",
+        "name": "Sihora Road",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 34
+    },
+    {
+        "code": "SHRA",
+        "name": "Shahera",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHRD",
+        "name": "Saij Sertha Rd",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHRG",
+        "name": "Sri Ramgarh Halt",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "SHRM",
+        "name": "Sharma",
+        "district": "Hardoi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHRN",
+        "name": "Sant Hirdaram Nagar",
+        "district": "Bhopal",
+        "state": "Madhya Pradesh",
+        "trains_passing": 36
+    },
+    {
+        "code": "SHSK",
+        "name": "Saharsrakund",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 8
+    },
+    {
+        "code": "SHT",
+        "name": "Sahari Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHTS",
+        "name": "Sambhal Hatim Sarai",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHTT",
+        "name": "Silghat Town",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 6
+    },
+    {
+        "code": "SHU",
+        "name": "Sholinghur",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 15
+    },
+    {
+        "code": "SHV",
+        "name": "Shivani",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "trains_passing": 4
+    },
+    {
+        "code": "SHW",
+        "name": "Samhon",
+        "district": "Etawah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHWL",
+        "name": "Sahuwala",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "SHX",
+        "name": "Shukharullapur",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHYP",
+        "name": "Sakarayapatna",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SHZ",
+        "name": "Summer Hill",
+        "district": "Shimla",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SI",
+        "name": "Sonalli",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "SIA",
+        "name": "Shivlankha",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIBR",
+        "name": "Sribar",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIC",
+        "name": "Sonik",
+        "district": "Unnao",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SICY",
+        "name": "Shaheed Ishwar Chowdhary Halt",
+        "district": "Gaya",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SID",
+        "name": "Siddhpur",
+        "district": "Patan",
+        "state": "Gujarat",
+        "trains_passing": 22
+    },
+    {
+        "code": "SIDP",
+        "name": "Siddapur Halt",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIE",
+        "name": "Siddampalli",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIF",
+        "name": "Sirli",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIGA",
+        "name": "Shantigrama",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIHO",
+        "name": "Siho",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "SII",
+        "name": "Sitimani",
+        "district": "Bagalkot",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "SIK",
+        "name": "Sikkampatti Halt",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIKA",
+        "name": "Sikka",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIKD",
+        "name": "Sikroda Kwanri",
+        "district": "Morena",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIKR",
+        "name": "Sikar Jn",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 8
+    },
+    {
+        "code": "SIL",
+        "name": "Sakhi Gopal",
+        "district": "Puri",
+        "state": "Odisha",
+        "trains_passing": 34
+    },
+    {
+        "code": "SILO",
+        "name": "Silao",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "SILR",
+        "name": "Silari",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIM",
+        "name": "Shri Amirgadh",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIMR",
+        "name": "Srirampur Ph",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIN",
+        "name": "Mumbai Sion",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SINA",
+        "name": "Srinagar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SINI",
+        "name": "Sini Jn",
+        "district": "Saraikela Kharsawan",
+        "state": "Jharkhand",
+        "trains_passing": 14
+    },
+    {
+        "code": "SINR",
+        "name": "Sinor",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIO",
+        "name": "Samakhiali",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIOB",
+        "name": "Samakhiali Jn",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 41
+    },
+    {
+        "code": "SIP",
+        "name": "Suraimanpur",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 26
+    },
+    {
+        "code": "SIPA",
+        "name": "Singhookharia",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIPC",
+        "name": "Sribar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIPR",
+        "name": "Sihapar",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SIQ",
+        "name": "Sarkoni",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SIR",
+        "name": "Sirhind Jn",
+        "district": "Fatehgarh Sahib",
+        "state": "Punjab",
+        "trains_passing": 54
+    },
+    {
+        "code": "SIRA",
+        "name": "Sirhi Itara",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIRD",
+        "name": "Sird",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SIRL",
+        "name": "Shirala",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIRN",
+        "name": "Sirran",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SISM",
+        "name": "Singuli Shyam",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SISN",
+        "name": "Sisauna",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIU",
+        "name": "Singur",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIVN",
+        "name": "Sivnar Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIW",
+        "name": "Shirravde",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "trains_passing": 1
+    },
+    {
+        "code": "SIX",
+        "name": "Sidheswar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIY",
+        "name": "Sirry",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SIZ",
+        "name": "Shrikhanda",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "SJ",
+        "name": "Singaji",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJA",
+        "name": "Sijua",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJD",
+        "name": "Saljada",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJDA",
+        "name": "Sanjuje Da Arey",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJDR",
+        "name": "Sri Jhadeshwar",
+        "district": "Jajpur",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJER",
+        "name": "Sanjarpur",
+        "district": "Azamgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJF",
+        "name": "Sajanvar Road",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJGH",
+        "name": "Sarai Jagdish",
+        "district": "Bhadohi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SJGM",
+        "name": "Sanjay Gram",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJHG",
+        "name": "Shaheed Jitendra Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJJ",
+        "name": "Sanjha",
+        "district": "Banka",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJKL",
+        "name": "Surja Kamal",
+        "district": "Uttar Dinajpur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJL",
+        "name": "Sangam Jagarlamudi",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJM",
+        "name": "Sajuma",
+        "district": "Kaithal",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJMA",
+        "name": "Sanjamala",
+        "district": "Kurnool",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJN",
+        "name": "Sanjan",
+        "district": "Valsad",
+        "state": "Gujarat",
+        "trains_passing": 4
+    },
+    {
+        "code": "SJNP",
+        "name": "Sujanpur",
+        "district": "Pathankot",
+        "state": "Punjab",
+        "trains_passing": 6
+    },
+    {
+        "code": "SJP",
+        "name": "Shujalpur",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 64
+    },
+    {
+        "code": "SJPA",
+        "name": "Sujalpur",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJPM",
+        "name": "Sujata Puram Halt",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "SJPR",
+        "name": "Surjyapur",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJQ",
+        "name": "Surajpur Road",
+        "district": "Surajpur",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SJRR",
+        "name": "Sajherpar",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJS",
+        "name": "Shamlaji Road",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJSM",
+        "name": "Salemgarh Masani",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "SJT",
+        "name": "Shujaatpur",
+        "district": "Kaushambi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "SJTR",
+        "name": "Sojitra",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJV",
+        "name": "Sanjhauli Halt",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SJVP",
+        "name": "Sanjeevaiah Park",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SK",
+        "name": "Sakhun",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SKA",
+        "name": "Sikandra Rao",
+        "district": "Hathras",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SKAP",
+        "name": "S K Para",
+        "district": "Dhalai",
+        "state": "Tripura",
+        "trains_passing": 2
+    },
+    {
+        "code": "SKAR",
+        "name": "Sakariya",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SKB",
+        "name": "Shikohabad Jn",
+        "district": "Firozabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 41
+    },
+    {
+        "code": "SKBN",
+        "name": "Silakhedi",
+        "district": "Dewas",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKBR",
+        "name": "Shankarpur Bhadaura",
+        "district": "Sidhi",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKDG",
+        "name": "Shukradas Gram Halt Devachak",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKDM",
+        "name": "Sikroda Mina",
+        "district": "Karauli",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "SKEN",
+        "name": "Sukhshena Halt",
+        "district": "Purnia",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKF",
+        "name": "Sakhoti Tanda",
+        "district": "Meerut",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SKG",
+        "name": "Saktigarh",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKGH",
+        "name": "Saktesgarh",
+        "district": "Mirzapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 9
+    },
+    {
+        "code": "SKHK",
+        "name": "Sukhasan Kothi",
+        "district": "Purnia",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKHR",
+        "name": "Sikhera Mb Halt",
+        "district": "Hapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKI",
+        "name": "Sakri Jn",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 24
+    },
+    {
+        "code": "SKIP",
+        "name": "Ambajora Shikaripara",
+        "district": "Dumka",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "SKJ",
+        "name": "Sahibpur Kamal Jn",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 10
+    },
+    {
+        "code": "SKJS",
+        "name": "Sri Krishna Janam Sthan",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKK",
+        "name": "Sikkal",
+        "district": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKKE",
+        "name": "Sekrekote",
+        "district": "West Tripura",
+        "state": "Tripura",
+        "trains_passing": 2
+    },
+    {
+        "code": "SKL",
+        "name": "Singaperumal Koil",
+        "district": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKLI",
+        "name": "Sukli",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKLP",
+        "name": "Shankarpur",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKLR",
+        "name": "Sakleshpur",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 14
+    },
+    {
+        "code": "SKM",
+        "name": "Singarayakonda",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 30
+    },
+    {
+        "code": "SKN",
+        "name": "Srikrishna Nagar",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "SKND",
+        "name": "Sukinda Road",
+        "district": "Jajpur",
+        "state": "Odisha",
+        "trains_passing": 6
+    },
+    {
+        "code": "SKNP",
+        "name": "Sarkanpur",
+        "district": "Tikamgarh",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKNR",
+        "name": "Shakar Nagar",
+        "district": "Nizamabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKP",
+        "name": "Shankarpalli",
+        "district": "Ranga Reddy",
+        "state": "Telangana",
+        "trains_passing": 16
+    },
+    {
+        "code": "SKPA",
+        "name": "Shrikalyanpura",
+        "district": "Kota",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SKPI",
+        "name": "Sikarpai",
+        "district": "Rayagada",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "SKPR",
+        "name": "Sikarpur Halt",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKPT",
+        "name": "Somanayakkanpti",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "SKQ",
+        "name": "Sikandarpur",
+        "district": "Bulandshahr",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SKR",
+        "name": "Sakhpur",
+        "district": "Porbandar",
+        "state": "Gujarat",
+        "trains_passing": 2
+    },
+    {
+        "code": "SKRI",
+        "name": "Sikaria",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKS",
+        "name": "Salekasa",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 7
+    },
+    {
+        "code": "SKSO",
+        "name": "Sikosa",
+        "district": "Durg",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SKT",
+        "name": "Sakti",
+        "district": "Janjgir Champa",
+        "state": "Chhatisgarh",
+        "trains_passing": 14
+    },
+    {
+        "code": "SKTN",
+        "name": "Shakti Nagar",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SKU",
+        "name": "Sikroda",
+        "district": "Morena",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKVL",
+        "name": "Sankval",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKW",
+        "name": "Sheikhupur",
+        "district": "Budaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SKX",
+        "name": "Sarkara",
+        "district": "Udham Singh Nagar",
+        "state": "Uttarakhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SKY",
+        "name": "Shikara",
+        "district": "Seoni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SKZR",
+        "name": "Sirpur Kagaznagar",
+        "district": "Komaram Bheem",
+        "state": "Telangana",
+        "trains_passing": 97
+    },
+    {
+        "code": "SL",
+        "name": "Surathkal",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 28
+    },
+    {
+        "code": "SLB",
+        "name": "Salboni",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 15
+    },
+    {
+        "code": "SLBN",
+        "name": "Salai Banwa",
+        "district": "Sonbhadra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLBS",
+        "name": "Salsala Bari",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLD",
+        "name": "Sakaldiha",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "SLF",
+        "name": "Silli",
+        "district": "Ranchi",
+        "state": "Jharkhand",
+        "trains_passing": 4
+    },
+    {
+        "code": "SLG",
+        "name": "Simlagarh",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLGE",
+        "name": "Sulerjavalge",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLGH",
+        "name": "Shelgoan H",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLGM",
+        "name": "Sankaralingaprm",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLGR",
+        "name": "Simaluguri Jn",
+        "district": "Sivasagar",
+        "state": "Assam",
+        "trains_passing": 31
+    },
+    {
+        "code": "SLH",
+        "name": "Siliari",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SLHA",
+        "name": "Salhana",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLHI",
+        "name": "Shilhauri Halt",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLHP",
+        "name": "Sulah Himachal Pradesh",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLI",
+        "name": "Sangli",
+        "district": "Sangli",
+        "state": "Maharashtra",
+        "trains_passing": 38
+    },
+    {
+        "code": "SLJ",
+        "name": "Sakrigali Jn",
+        "district": "Sahibganj",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "SLJR",
+        "name": "Salga Jhari",
+        "district": "Purbi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLKN",
+        "name": "Sandal Kalan",
+        "district": "Sonipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLKR",
+        "name": "Salkaroad",
+        "district": "Bilaspur",
+        "state": "Chhatisgarh",
+        "trains_passing": 6
+    },
+    {
+        "code": "SLKX",
+        "name": "Salakati",
+        "district": "Kokrajhar",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "SLM",
+        "name": "Somalapuram",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLME",
+        "name": "Salem East",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLN",
+        "name": "Sultanpur",
+        "district": "Sultanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 67
+    },
+    {
+        "code": "SLNA",
+        "name": "Salauna",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "SLNG",
+        "name": "Sultanpur Gram",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLNK",
+        "name": "Taj Sultanpur",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLO",
+        "name": "Samalkot Jn",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 151
+    },
+    {
+        "code": "SLON",
+        "name": "Salona",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "SLOR",
+        "name": "Seloo Road",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLP",
+        "name": "Salpa",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLPM",
+        "name": "Shivalingapuram",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLPR",
+        "name": "Silpaprabesh",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLQ",
+        "name": "Salona Assam",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLR",
+        "name": "Salogra",
+        "district": "Solan",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLRA",
+        "name": "Sarala",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLRD",
+        "name": "Surla Road",
+        "district": "Ganjam",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLRP",
+        "name": "Salarpur",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLRW",
+        "name": "Shelarwadi",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLS",
+        "name": "Salanpur",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "SLT",
+        "name": "Silaut",
+        "district": "Muzaffarpur",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "SLTH",
+        "name": "Sillakkudi",
+        "district": "Ariyalur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLTP",
+        "name": "Sultanpur",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLU",
+        "name": "Sasalu",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLV",
+        "name": "Sandalpur",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLW",
+        "name": "Sohwal",
+        "district": "Ayodhya",
+        "state": "Uttar Pradesh",
+        "trains_passing": 11
+    },
+    {
+        "code": "SLWR",
+        "name": "Silawar",
+        "district": "Shamli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLX",
+        "name": "Seleng Hat",
+        "district": "Jorhat",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "SLY",
+        "name": "Samalpatti",
+        "district": "Krishnagiri",
+        "state": "Tamil Nadu",
+        "trains_passing": 5
+    },
+    {
+        "code": "SLZ",
+        "name": "Solari",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "SM",
+        "name": "Samsi",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 25
+    },
+    {
+        "code": "SMA",
+        "name": "Shahid Monsur Ali",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMAE",
+        "name": "Samudragarh",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "SMBA",
+        "name": "Shambhua",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMBH",
+        "name": "Salim Pur Bihar",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 1
+    },
+    {
+        "code": "SMBJ",
+        "name": "Shri Mahabirji",
+        "district": "Karauli",
+        "state": "Rajasthan",
+        "trains_passing": 26
+    },
+    {
+        "code": "SMBL",
+        "name": "Simbhooli",
+        "district": "Hapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SMBX",
+        "name": "Samba",
+        "district": "Samba",
+        "state": "Jammu And Kashmir",
+        "trains_passing": 27
+    },
+    {
+        "code": "SMC",
+        "name": "Samnapur",
+        "district": "Balaghat",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SMCK",
+        "name": "Shyam Chak",
+        "district": "Paschim Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMCP",
+        "name": "Simen Chapari",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "SMD",
+        "name": "Charan Mahadevi",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "SMDC",
+        "name": "Sawai Madhopur D Cabin",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMDM",
+        "name": "Samudram",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMDP",
+        "name": "Shahabad Mohamadpur",
+        "district": "South West",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMDR",
+        "name": "Simodara",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMDT",
+        "name": "Semmandappatti",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SME",
+        "name": "Shimoga",
+        "district": "Shivamogga",
+        "state": "Karnataka",
+        "trains_passing": 8
+    },
+    {
+        "code": "SMET",
+        "name": "Shimoga Town",
+        "district": "Shivamogga",
+        "state": "Karnataka",
+        "trains_passing": 14
+    },
+    {
+        "code": "SMF",
+        "name": "Samar Gopalpur",
+        "district": "Rohtak",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMG",
+        "name": "Shahamatganj",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMGR",
+        "name": "Samaguri",
+        "district": "Nagaon",
+        "state": "Assam",
+        "trains_passing": 1
+    },
+    {
+        "code": "SMH",
+        "name": "Simraha",
+        "district": "Araria",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMI",
+        "name": "Sitamarhi Jn",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "trains_passing": 26
+    },
+    {
+        "code": "SMK",
+        "name": "Samalkha",
+        "district": "Panipat",
+        "state": "Haryana",
+        "trains_passing": 16
+    },
+    {
+        "code": "SMKR",
+        "name": "Sham Kauria",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMKT",
+        "name": "Somankatti",
+        "district": "Gadag",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "SML",
+        "name": "Shimla",
+        "district": "Shimla",
+        "state": "Himachal Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "SMLA",
+        "name": "Samlaya Jn",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "SMLG",
+        "name": "Shimiliaguda",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SMLI",
+        "name": "Swamihalli",
+        "district": "Ballari",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMLT",
+        "name": "Samloti",
+        "district": "Kangra",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMM",
+        "name": "Saliyamangalam",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMND",
+        "name": "Sarmatanr",
+        "district": "Koderma",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "SMNE",
+        "name": "Somtane",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMNH",
+        "name": "Somnath",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 8
+    },
+    {
+        "code": "SMNN",
+        "name": "Shri Makri Nath",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SMO",
+        "name": "Semapur",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 12
+    },
+    {
+        "code": "SMP",
+        "name": "Shambhupura",
+        "district": "Chittorgarh",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SMPA",
+        "name": "Shyampuri",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SMPC",
+        "name": "Shambhupura C Cabin",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMPR",
+        "name": "Shri Madhopur",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "SMQL",
+        "name": "Shamli",
+        "district": "Muzaffarnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SMR",
+        "name": "Samdhari Jn",
+        "district": "Barmer",
+        "state": "Rajasthan",
+        "trains_passing": 18
+    },
+    {
+        "code": "SMRL",
+        "name": "Samrala",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 4
+    },
+    {
+        "code": "SMRR",
+        "name": "Sumreri",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SMSR",
+        "name": "Samaswara",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMT",
+        "name": "Salamatpur",
+        "district": "Raisen",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "SMTA",
+        "name": "Samuktala Road",
+        "district": "Alipurduar",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMTG",
+        "name": "Saheed Matangani",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMTL",
+        "name": "Simariatal",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMTN",
+        "name": "Somthan",
+        "district": "Washim",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMU",
+        "name": "Sambhu",
+        "district": "Patiala",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMV",
+        "name": "Sumaoli",
+        "district": "Morena",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMWA",
+        "name": "Someshwara",
+        "district": "Chikkaballapura",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMX",
+        "name": "Simurali",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMYD",
+        "name": "Sabarmati Yard",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SMZ",
+        "name": "Sarai Mir",
+        "district": "Azamgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 13
+    },
+    {
+        "code": "SN",
+        "name": "Sukna",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "SNA",
+        "name": "Sadanapura",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNAD",
+        "name": "Saniyad",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNAG",
+        "name": "Sanathnagar New",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNAP",
+        "name": "Sona Arjunpur",
+        "district": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNAR",
+        "name": "Srinagar   Rajasthan",
+        "district": "Bundi",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNB",
+        "name": "Satnaur Badesron",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNBD",
+        "name": "Sunderabad",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNBR",
+        "name": "Sonuabary",
+        "district": "Morigaon",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNC",
+        "name": "S Narayan Chpla",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SNCA",
+        "name": "Sonachara",
+        "district": "Kamrup",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "SNCR",
+        "name": "Sanpada",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SND",
+        "name": "Sondimra",
+        "district": "Ramgarh",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNDA",
+        "name": "Sandhia",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNDD",
+        "name": "Sindhudurg",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "trains_passing": 28
+    },
+    {
+        "code": "SNDI",
+        "name": "Sendurai",
+        "district": "Ariyalur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNDP",
+        "name": "Sandispur",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNDT",
+        "name": "Sindri Town",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNDY",
+        "name": "Sandai",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNE",
+        "name": "Shenoli",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNEC",
+        "name": "Surendranagar East Cabin",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNF",
+        "name": "Sanat Nagar",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 8
+    },
+    {
+        "code": "SNGI",
+        "name": "Singhnali",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNGN",
+        "name": "Sanganer",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "SNGP",
+        "name": "Singhpur",
+        "district": "Shahdol",
+        "state": "Madhya Pradesh",
+        "trains_passing": 5
+    },
+    {
+        "code": "SNGR",
+        "name": "Sanganapur",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNH",
+        "name": "Saunshi",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNHR",
+        "name": "Sankhai",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNHT",
+        "name": "Sanhati",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNI",
+        "name": "Sindi",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 11
+    },
+    {
+        "code": "SNIA",
+        "name": "Soniana",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNIE",
+        "name": "Sath Naraini",
+        "district": "Fatehpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNJL",
+        "name": "Sanjali",
+        "district": "Bharuch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNK",
+        "name": "Sindkheda",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "trains_passing": 10
+    },
+    {
+        "code": "SNKB",
+        "name": "Sonkhamb",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNKE",
+        "name": "Sunehti Kharkhari",
+        "district": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNKG",
+        "name": "Sankaragummanur Halt",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNKL",
+        "name": "Sankarankovil",
+        "district": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "trains_passing": 6
+    },
+    {
+        "code": "SNKP",
+        "name": "Sankhalpur",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNKR",
+        "name": "Sanka",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNKX",
+        "name": "Sankra",
+        "district": "Dhamtari",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNL",
+        "name": "Sanahwal",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "trains_passing": 1
+    },
+    {
+        "code": "SNLR",
+        "name": "Santalpur",
+        "district": "Patan",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "SNM",
+        "name": "Sitanagaram",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SNMR",
+        "name": "Soniyana Mewar",
+        "district": "Rajsamand",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "SNMY",
+        "name": "Sindri Marshaling Yard",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNN",
+        "name": "Sonegaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNNA",
+        "name": "Singhana",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNND",
+        "name": "Snnd",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNO",
+        "name": "Somanur",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNP",
+        "name": "Sonipat",
+        "district": "Sonipat",
+        "state": "Haryana",
+        "trains_passing": 42
+    },
+    {
+        "code": "SNPH",
+        "name": "Shankapur Halt",
+        "district": "Medak",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNPR",
+        "name": "Singarpur",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SNPT",
+        "name": "Sannasipatti",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNQ",
+        "name": "Sankarpur",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 6
+    },
+    {
+        "code": "SNR",
+        "name": "Shyamnagar",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "SNRA",
+        "name": "Sanwara",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNRD",
+        "name": "Mumbai Sandhurst Road",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNRL",
+        "name": "Sansartali",
+        "district": "Rayagada",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNRP",
+        "name": "Sonipur Rupal",
+        "district": "Gandhinagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNRR",
+        "name": "Sansarpur",
+        "district": "Katni",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SNS",
+        "name": "Sasni",
+        "district": "Hathras",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SNSI",
+        "name": "Sainagar Shirdi",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 26
+    },
+    {
+        "code": "SNSL",
+        "name": "Sonshelu",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNSN",
+        "name": "Sonasan",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNSR",
+        "name": "Sanosara",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNSY",
+        "name": "Sanosari",
+        "district": "Jamnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNT",
+        "name": "Sainthia",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 43
+    },
+    {
+        "code": "SNTD",
+        "name": "Santaldih",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "SNTH",
+        "name": "Sonthaliya",
+        "district": "Sikar",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SNTL",
+        "name": "Sanathal",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNTN",
+        "name": "Santinagar Halt",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNU",
+        "name": "Sangrampur",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNV",
+        "name": "Sondad",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "trains_passing": 4
+    },
+    {
+        "code": "SNVR",
+        "name": "Sanvatsar",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNX",
+        "name": "Saneh Road",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SNY",
+        "name": "Songari",
+        "district": "Mandsaur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNYN",
+        "name": "Soniyana",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SNZ",
+        "name": "Sherganj",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SO",
+        "name": "Chennai Salt Cotaurs",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOA",
+        "name": "Sanosra",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOAE",
+        "name": "Somra Bazar",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "SOB",
+        "name": "Silanibari",
+        "district": "Lakhimpur",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "SOC",
+        "name": "Shillong O A",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOD",
+        "name": "Sojat Road",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 14
+    },
+    {
+        "code": "SOE",
+        "name": "Sheopur Kalan",
+        "district": "Sheopur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOF",
+        "name": "Saota",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "SOG",
+        "name": "Suratgarh Jn",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 33
+    },
+    {
+        "code": "SOGR",
+        "name": "Sogra",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOH",
+        "name": "Sirohi Road",
+        "district": "Sirohi",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "SOHL",
+        "name": "Sohal",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOI",
+        "name": "Sonaripur",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOJ",
+        "name": "Sarojini Nagar",
+        "district": "South West",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOJN",
+        "name": "Sihor Gujarat",
+        "district": "Bhavnagar",
+        "state": "Gujarat",
+        "trains_passing": 12
+    },
+    {
+        "code": "SOL",
+        "name": "Solan",
+        "district": "Solan",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOLA",
+        "name": "Sovabazar Ahiri",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOLR",
+        "name": "Solur",
+        "district": "Bangalore Rural",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOM",
+        "name": "Somna",
+        "district": "Aligarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SOMA",
+        "name": "Somaguddu",
+        "district": "Chitradurga",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SON",
+        "name": "Sarai Kansrai",
+        "district": "Bhadohi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SONA",
+        "name": "Sonamukhi",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SONH",
+        "name": "Seonan Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SONI",
+        "name": "Soni",
+        "district": "Bhind",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SONR",
+        "name": "Saoner Jn",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SONW",
+        "name": "Sonwarsa Halt",
+        "district": "Nawada",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOP",
+        "name": "Shiupur",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SOPR",
+        "name": "Sonma Pranpur(H",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOQ",
+        "name": "Sompur Road",
+        "district": "Gadag",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOR",
+        "name": "Sonagir",
+        "district": "Datia",
+        "state": "Madhya Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SORD",
+        "name": "Sur Road",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SORI",
+        "name": "Sorai",
+        "district": "Vidisha",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SORO",
+        "name": "Soro",
+        "district": "Balasore",
+        "state": "Odisha",
+        "trains_passing": 20
+    },
+    {
+        "code": "SOS",
+        "name": "Somesar",
+        "district": "Pali",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "SOT",
+        "name": "Shohratgarh",
+        "district": "Siddharthnagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 10
+    },
+    {
+        "code": "SOTE",
+        "name": "Sutarpete Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOU",
+        "name": "Supaul",
+        "district": "Supaul",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOV",
+        "name": "Salop",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOW",
+        "name": "Suhsarai",
+        "district": "Nalanda",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SOY",
+        "name": "Sukrimangela",
+        "district": "Jabalpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SOZ",
+        "name": "Soladi",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SP",
+        "name": "Saidapet",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPAM",
+        "name": "Senji Panambakkam",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPB",
+        "name": "Sonekpur Halt",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPBG",
+        "name": "Sipra Bridge",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPBK",
+        "name": "Sunderpur",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPC",
+        "name": "Sitapur City",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SPD",
+        "name": "Supedi",
+        "district": "Rajkot",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPDA",
+        "name": "Sapda",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPDM",
+        "name": "Singhpur Dumra",
+        "district": "Chhatarpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SPDR",
+        "name": "Sheoprasadnager",
+        "district": "Surguja",
+        "state": "Chhatisgarh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SPE",
+        "name": "Sullurupeta",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 48
+    },
+    {
+        "code": "SPF",
+        "name": "Stuartpuram",
+        "district": "Prakasam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPGL",
+        "name": "Sarai Gopal",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SPGN",
+        "name": "Sripuria Gaon",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPGR",
+        "name": "Sampige Road",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPHL",
+        "name": "Shampurhalli",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPHT",
+        "name": "Shivpuri Halt",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPJ",
+        "name": "Samastipur Jn",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 136
+    },
+    {
+        "code": "SPJB",
+        "name": "Saidpur Jalalabad Halt",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPK",
+        "name": "Sapekhati",
+        "district": "Charaideo",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "SPL",
+        "name": "Sundaraperumal Kovil",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPLE",
+        "name": "Sujnipara",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "SPN",
+        "name": "Shahjehanpur",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 99
+    },
+    {
+        "code": "SPNR",
+        "name": "Sriramnagar",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPO",
+        "name": "Surpura",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPP",
+        "name": "Shahpur Patoree",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 12
+    },
+    {
+        "code": "SPPA",
+        "name": "Sherpur Dhipura",
+        "district": "Patna",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "SPPR",
+        "name": "Shudnipur",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SPQ",
+        "name": "Sorupeta",
+        "district": "Barpeta",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "SPR",
+        "name": "Sonarpur Jn",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "SPRA",
+        "name": "Sillipur",
+        "district": "Sheopur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPRD",
+        "name": "Singapuram Road",
+        "district": "Rayagada",
+        "state": "Odisha",
+        "trains_passing": 18
+    },
+    {
+        "code": "SPRM",
+        "name": "Sitapuram",
+        "district": "Gajapati",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPRN",
+        "name": "Salempur Halt",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPS",
+        "name": "Shripat Shrikhand",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "SPSG",
+        "name": "Strutt Pit",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPSR",
+        "name": "Sarpeswar Ph",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPT",
+        "name": "Sompeta",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 42
+    },
+    {
+        "code": "SPTR",
+        "name": "Silapathar",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "SPV",
+        "name": "Sivapur",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPVM",
+        "name": "Sarpavaram",
+        "district": "East Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SPX",
+        "name": "Sapatgram",
+        "district": "Dhubri",
+        "state": "Assam",
+        "trains_passing": 4
+    },
+    {
+        "code": "SPY",
+        "name": "Sarsonpuri",
+        "district": "Dhamtari",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPYA",
+        "name": "Sipaya",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SPZ",
+        "name": "Sampla",
+        "district": "Rohtak",
+        "state": "Haryana",
+        "trains_passing": 12
+    },
+    {
+        "code": "SQB",
+        "name": "Singhabad",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SQC",
+        "name": "Santak",
+        "district": "Sivasagar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "SQD",
+        "name": "Sattirakkudi",
+        "district": "Ramanathapuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SQE",
+        "name": "Samarala Halt",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SQF",
+        "name": "Sukritipur",
+        "district": "Hailakandi",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "SQJ",
+        "name": "Saila Khurd",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SQK",
+        "name": "Shankar",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SQL",
+        "name": "Sontalai",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SQN",
+        "name": "Sarai Kansrai",
+        "district": "Bhadohi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 5
+    },
+    {
+        "code": "SQQ",
+        "name": "Salagaon",
+        "district": "Cuttack",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SQR",
+        "name": "Sultanpur Lodi",
+        "district": "Kapurthala",
+        "state": "Punjab",
+        "trains_passing": 4
+    },
+    {
+        "code": "SQS",
+        "name": "Sigsigi",
+        "district": "Garhwa",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SQTS",
+        "name": "Saharanpur Qt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SQV",
+        "name": "Sakegav",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SQW",
+        "name": "Sidhwalia",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SQZ",
+        "name": "Vanchangiri",
+        "district": "Warangal Rural",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SR",
+        "name": "Sabli Road",
+        "district": "Ahmadabad",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRA",
+        "name": "Semra",
+        "district": "Purba Champaran",
+        "state": "Bihar",
+        "trains_passing": 1
+    },
+    {
+        "code": "SRAS",
+        "name": "Siras",
+        "district": "Tonk",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SRB",
+        "name": "Sarobag",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRBA",
+        "name": "Saragbundia",
+        "district": "Korba",
+        "state": "Chhatisgarh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SRBG",
+        "name": "Sarobag",
+        "district": "Munger",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRBR",
+        "name": "Surbari",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRBZ",
+        "name": "Sehara Bazar",
+        "district": "Purba Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRC",
+        "name": "Santragachi Jn",
+        "district": "Kolkata",
+        "state": "West Bengal",
+        "trains_passing": 95
+    },
+    {
+        "code": "SRDA",
+        "name": "Saradiya",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRDH",
+        "name": "Sarsadh",
+        "district": "Sonipat",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRDR",
+        "name": "Sardarshahr",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRDW",
+        "name": "Shrimad Dwarakapuri",
+        "district": "Farrukhabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRE",
+        "name": "Saharanpur",
+        "district": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 120
+    },
+    {
+        "code": "SRF",
+        "name": "Sagar Jambagaru",
+        "district": "Shivamogga",
+        "state": "Karnataka",
+        "trains_passing": 8
+    },
+    {
+        "code": "SRGD",
+        "name": "Saragaon Deori",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRGH",
+        "name": "Surajgarh",
+        "district": "Jhunjhunu",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "SRGM",
+        "name": "Srirangam",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "trains_passing": 24
+    },
+    {
+        "code": "SRGP",
+        "name": "Saragipalli",
+        "district": "Angul",
+        "state": "Odisha",
+        "trains_passing": 1
+    },
+    {
+        "code": "SRGR",
+        "name": "Saraygarh",
+        "district": "Supaul",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRGT",
+        "name": "Surendranagar Gate",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 12
+    },
+    {
+        "code": "SRHA",
+        "name": "Sukhpur Roha",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRI",
+        "name": "Salmari",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "SRID",
+        "name": "Shridham",
+        "district": "Narsinghpur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 30
+    },
+    {
+        "code": "SRJ",
+        "name": "Shankargarh",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 26
+    },
+    {
+        "code": "SRJK",
+        "name": "Suraj Kunda",
+        "district": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRJM",
+        "name": "Sirjam",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRJN",
+        "name": "Sirajnagar",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRK",
+        "name": "Samrau",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRKI",
+        "name": "Semarkheri",
+        "district": "Sagar",
+        "state": "Madhya Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SRKN",
+        "name": "Sherekan",
+        "district": "Hanumangarh",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "SRKR",
+        "name": "Salar Khurd",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRKT",
+        "name": "Sarkantra",
+        "district": "Khordha",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRL",
+        "name": "Sarola",
+        "district": "Ahmednagar",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRM",
+        "name": "Sarna",
+        "district": "Pathankot",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRMN",
+        "name": "Semraon",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRMP",
+        "name": "Sirsi Mukhdimpur",
+        "district": "Moradabad",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRMR",
+        "name": "Srirampuram",
+        "district": "Nalgonda",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRMT",
+        "name": "Sirmuttra",
+        "district": "Dholpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRN",
+        "name": "Soron",
+        "district": "Kasganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRNK",
+        "name": "Soron",
+        "district": "Kasganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SRNR",
+        "name": "Sriramnagar",
+        "district": "Ranga Reddy",
+        "state": "Telangana",
+        "trains_passing": 8
+    },
+    {
+        "code": "SRNT",
+        "name": "Sarnath",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 3
+    },
+    {
+        "code": "SRO",
+        "name": "Sirathu",
+        "district": "Kaushambi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 11
+    },
+    {
+        "code": "SRP",
+        "name": "Serampore",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "trains_passing": 7
+    },
+    {
+        "code": "SRPB",
+        "name": "Srirampur Assam",
+        "district": "Kokrajhar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRPJ",
+        "name": "Swarupganj",
+        "district": "Sirohi",
+        "state": "Rajasthan",
+        "trains_passing": 4
+    },
+    {
+        "code": "SRPM",
+        "name": "Siripuram",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SRPN",
+        "name": "Sripani",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "SRPR",
+        "name": "Sarupsar Jn",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 5
+    },
+    {
+        "code": "SRPU",
+        "name": "Sripur Halt",
+        "district": "Malda",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRR",
+        "name": "Shoranur Jn",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 109
+    },
+    {
+        "code": "SRRA",
+        "name": "Shoranur A Cabin",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRRB",
+        "name": "Shoranur B Cabin",
+        "district": "Palakkad",
+        "state": "Kerala",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRRG",
+        "name": "Surergoth",
+        "district": "Dausa",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRSI",
+        "name": "Sarsi",
+        "district": "Purnia",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "SRSL",
+        "name": "Sirsala",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRSO",
+        "name": "Sarsoo",
+        "district": "Nawada",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRT",
+        "name": "Satur",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 56
+    },
+    {
+        "code": "SRTA",
+        "name": "Sorta Halt",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRTE",
+        "name": "Soorothee",
+        "district": "Dholpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRTL",
+        "name": "Shertalai",
+        "district": "Alappuzha",
+        "state": "Kerala",
+        "trains_passing": 30
+    },
+    {
+        "code": "SRTN",
+        "name": "Sibsagar Town",
+        "district": "Sivasagar",
+        "state": "Assam",
+        "trains_passing": 10
+    },
+    {
+        "code": "SRU",
+        "name": "Salempur Jn",
+        "district": "Deoria",
+        "state": "Uttar Pradesh",
+        "trains_passing": 12
+    },
+    {
+        "code": "SRUR",
+        "name": "Sirpur Town",
+        "district": "Komaram Bheem",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "SRVA",
+        "name": "Shirva",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRVN",
+        "name": "Sravanur",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRVT",
+        "name": "Siruvattur",
+        "district": "Kallakurichi",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRVX",
+        "name": "Suravali",
+        "district": "South Goa",
+        "state": "Goa",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRW",
+        "name": "Shri Karanpur",
+        "district": "Ganganagar",
+        "state": "Rajasthan",
+        "trains_passing": 8
+    },
+    {
+        "code": "SRWN",
+        "name": "Saraswatinagar",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRX",
+        "name": "Sura Nussi",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SRY",
+        "name": "Sirari",
+        "district": "Sheikhpura",
+        "state": "Bihar",
+        "trains_passing": 2
+    },
+    {
+        "code": "SRZ",
+        "name": "Sardargarh",
+        "district": "Rajsamand",
+        "state": "Rajasthan",
+        "trains_passing": 3
+    },
+    {
+        "code": "SS",
+        "name": "Shirsoli",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSA",
+        "name": "Sirsa",
+        "district": "Sirsa",
+        "state": "Haryana",
+        "trains_passing": 8
+    },
+    {
+        "code": "SSB",
+        "name": "Shakurbasti",
+        "district": "North West",
+        "state": "Delhi",
+        "trains_passing": 33
+    },
+    {
+        "code": "SSC",
+        "name": "Shahi",
+        "district": "Pilibhit",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSCR",
+        "name": "Sonachara",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSD",
+        "name": "Shamsabad",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 4
+    },
+    {
+        "code": "SSDP",
+        "name": "Xxx",
+        "district": "Vikarabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSDT",
+        "name": "Shamshabad Town",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SSF",
+        "name": "Sirsuphal",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSG",
+        "name": "Shiu Sagar Road",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSGJ",
+        "name": "Sursaraighat Jh",
+        "district": "Sidhi",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSGR",
+        "name": "Sisai Gulabrai",
+        "district": "Deoria",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSHT",
+        "name": "Saghar Sultanpur Halt",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSI",
+        "name": "Shirsai",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSIA",
+        "name": "Suisa",
+        "district": "Purulia",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "SSKA",
+        "name": "Sisarka",
+        "district": "Budaun",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSKL",
+        "name": "Suskal",
+        "district": "Panchmahal",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSL",
+        "name": "Sirsaul",
+        "district": "Kanpur Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SSM",
+        "name": "Sasaram",
+        "district": "Rohtas",
+        "state": "Bihar",
+        "trains_passing": 73
+    },
+    {
+        "code": "SSN",
+        "name": "Sason",
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSNG",
+        "name": "Shri Sharada Na",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSNH",
+        "name": "Sree Saradanagar Halt",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSNR",
+        "name": "Satsang Nagar Halt",
+        "district": "Deoghar",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSNS",
+        "name": "Shaheed S N Singh Halt",
+        "district": "Darbhanga",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSP",
+        "name": "Santoshpur",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSPD",
+        "name": "Sadashivapet Rd",
+        "district": "Sangareddy",
+        "state": "Telangana",
+        "trains_passing": 2
+    },
+    {
+        "code": "SSPH",
+        "name": "Satish Samanta P H",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSPN",
+        "name": "Satya Sai P Nilayam",
+        "district": "Anantapur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 20
+    },
+    {
+        "code": "SSPR",
+        "name": "Sadashibapur",
+        "district": "Dhenkanal",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSR",
+        "name": "Sareri",
+        "district": "Bhilwara",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SSRD",
+        "name": "Shasan Road",
+        "district": "South 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSRH",
+        "name": "Shasan Halt",
+        "district": "Samastipur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSU",
+        "name": "Sasa Musa",
+        "district": "Gopalganj",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSV",
+        "name": "Sasvad Road",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SSW",
+        "name": "Sarsawa",
+        "district": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SSZ",
+        "name": "Sadda Singhwala",
+        "district": "Mansa",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "ST",
+        "name": "Surat",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 313
+    },
+    {
+        "code": "STA",
+        "name": "Satna",
+        "district": "Satna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 166
+    },
+    {
+        "code": "STAR",
+        "name": "Satar Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "STB",
+        "name": "Shantipur",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "STBB",
+        "name": "Satberia",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "STBD",
+        "name": "Sultanabad",
+        "district": "Peddapalli",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "STBJ",
+        "name": "Sitabinj",
+        "district": "Kendujhar",
+        "state": "Odisha",
+        "trains_passing": 2
+    },
+    {
+        "code": "STBR",
+        "name": "Satbariya Halt",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "STC",
+        "name": "Santa Cruz",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "STD",
+        "name": "Satrod",
+        "district": "Hisar",
+        "state": "Haryana",
+        "trains_passing": 4
+    },
+    {
+        "code": "STDA",
+        "name": "Satarda",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "STDB",
+        "name": "Sitafalmandi B",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "STDR",
+        "name": "Satadhar",
+        "district": "Junagadh",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "STE",
+        "name": "Sagarkatte",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "STF",
+        "name": "Sikta",
+        "district": "Pashchim Champaran",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "STH",
+        "name": "Sethal",
+        "district": "Bareilly",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "STHL",
+        "name": "Sinthal Halt",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "STJT",
+        "name": "Sathajagat",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 3
+    },
+    {
+        "code": "STKT",
+        "name": "Sasthankotta",
+        "district": "Kollam",
+        "state": "Kerala",
+        "trains_passing": 16
+    },
+    {
+        "code": "STKW",
+        "name": "Sultanpur Kalia",
+        "district": "Gurugram",
+        "state": "Haryana",
+        "trains_passing": 2
+    },
+    {
+        "code": "STL",
+        "name": "Simultala",
+        "district": "Jamui",
+        "state": "Bihar",
+        "trains_passing": 16
+    },
+    {
+        "code": "STLB",
+        "name": "Sitalpur Bengal",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "STLI",
+        "name": "Sithouli",
+        "district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "STLR",
+        "name": "Sitalpur",
+        "district": "Saran",
+        "state": "Bihar",
+        "trains_passing": 4
+    },
+    {
+        "code": "STM",
+        "name": "St Thomas Mount",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "STN",
+        "name": "Sitarampur",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 14
+    },
+    {
+        "code": "STNC",
+        "name": "Sitarampur Link Cabin",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "STNL",
+        "name": "Satnali",
+        "district": "Mahendragarh",
+        "state": "Haryana",
+        "trains_passing": 6
+    },
+    {
+        "code": "STNR",
+        "name": "Sitalnagar",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "STP",
+        "name": "Sitapur",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 23
+    },
+    {
+        "code": "STPD",
+        "name": "Sitafal Mandi",
+        "district": "Hyderabad",
+        "state": "Telangana",
+        "trains_passing": 4
+    },
+    {
+        "code": "STPM",
+        "name": "S Narayanapuram",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "STPT",
+        "name": "Sitampet",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "STR",
+        "name": "Satara",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "trains_passing": 42
+    },
+    {
+        "code": "STRB",
+        "name": "Santir Bazar",
+        "district": "South Tripura",
+        "state": "Tripura",
+        "trains_passing": 0
+    },
+    {
+        "code": "STRC",
+        "name": "Satara Oa",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "STRD",
+        "name": "Shitala Road",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "STRK",
+        "name": "Sitapur Kutchery Halt",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "STRM",
+        "name": "Sitaramapuram",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "STSN",
+        "name": "Shaitan Singh Nagar",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "STT",
+        "name": "Sookerating",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "STUR",
+        "name": "Satulur",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "STVA",
+        "name": "Satyavada",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "STW",
+        "name": "Sahatwar",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 8
+    },
+    {
+        "code": "STZ",
+        "name": "Satraon",
+        "district": "Deoria",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SU",
+        "name": "Surapur",
+        "district": "Ambedkar Nagar",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUA",
+        "name": "Sardiha",
+        "district": "Jhargram",
+        "state": "West Bengal",
+        "trains_passing": 6
+    },
+    {
+        "code": "SUAL",
+        "name": "Saundal",
+        "district": "Ratnagiri",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUBL",
+        "name": "Hubli South",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUBR",
+        "name": "Subhagpur",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SUC",
+        "name": "Sunak",
+        "district": "Sabarkantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUCH",
+        "name": "Suchindram",
+        "district": "Kanyakumari",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUD",
+        "name": "Sudhani",
+        "district": "Katihar",
+        "state": "Bihar",
+        "trains_passing": 6
+    },
+    {
+        "code": "SUDR",
+        "name": "Sunderpur Halt",
+        "district": "Supaul",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUDV",
+        "name": "Summadevi",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUF",
+        "name": "Sesapani",
+        "district": "Kokrajhar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUH",
+        "name": "Sulehalli",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 2
+    },
+    {
+        "code": "SUI",
+        "name": "Sui",
+        "district": "Bhiwani",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUIA",
+        "name": "Suraincha",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUJ",
+        "name": "Sarju",
+        "district": "Gonda",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUJH",
+        "name": "Sujangarh",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 14
+    },
+    {
+        "code": "SUJR",
+        "name": "Sujra",
+        "district": "Baghpat",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SUK",
+        "name": "Sukhpur",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUKP",
+        "name": "Sukhpur",
+        "district": "Kutch",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUKU",
+        "name": "Suku",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUL",
+        "name": "Suladhal",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SULH",
+        "name": "Sulhani",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUM",
+        "name": "Summit",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUMA",
+        "name": "Solu Majra Halt",
+        "district": "Kaithal",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUMR",
+        "name": "Sumer",
+        "district": "Vidisha",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUNC",
+        "name": "Surendranagar Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUND",
+        "name": "Sundarna",
+        "district": "Anand",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUNE",
+        "name": "Sune",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUNM",
+        "name": "Sunamai Halt",
+        "district": "Aligarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUNN",
+        "name": "Surendranagar Halt",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUNR",
+        "name": "Surendranagar",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 82
+    },
+    {
+        "code": "SUNW",
+        "name": "Surendra Nagar (W) Cabin",
+        "district": "Surendranagar",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUP",
+        "name": "Shrungavarpukta",
+        "district": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SUPP",
+        "name": "Uppalapadu",
+        "district": "Y.S.R.",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUPR",
+        "name": "Surajpur",
+        "district": "Panchkula",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUQ",
+        "name": "Sulakarai",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUR",
+        "name": "Solapur Jn",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 104
+    },
+    {
+        "code": "SURC",
+        "name": "Sholapur Cb",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SURH",
+        "name": "Sukhra",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SURI",
+        "name": "Siuri",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "trains_passing": 18
+    },
+    {
+        "code": "SURL",
+        "name": "Sureli",
+        "district": "Tonk",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SURM",
+        "name": "Solapur Jn",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SURP",
+        "name": "Suratpura",
+        "district": "Churu",
+        "state": "Rajasthan",
+        "trains_passing": 1
+    },
+    {
+        "code": "SURR",
+        "name": "Surera",
+        "district": "Sirsa",
+        "state": "Haryana",
+        "trains_passing": 4
+    },
+    {
+        "code": "SUT",
+        "name": "Sutlana",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUU",
+        "name": "Sulur Road",
+        "district": "Coimbatore",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUW",
+        "name": "Sukhisewaniyan",
+        "district": "Bhopal",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUX",
+        "name": "Sudiyur",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SUZ",
+        "name": "Subansiri",
+        "district": "Lakhimpur",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "SV",
+        "name": "Siwan Jn",
+        "district": "Siwan",
+        "state": "Bihar",
+        "trains_passing": 70
+    },
+    {
+        "code": "SVA",
+        "name": "Suwasra",
+        "district": "Mandsaur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "SVB",
+        "name": "Savni",
+        "district": "Gir Somnath",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVC",
+        "name": "Siwan Kachari",
+        "district": "Siwan",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVD",
+        "name": "Sarwari",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVDC",
+        "name": "Sivadevunichkla",
+        "district": "West Godavari",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVDK",
+        "name": "S M V D Katra",
+        "district": "Reasi",
+        "state": "Jammu And Kashmir",
+        "trains_passing": 37
+    },
+    {
+        "code": "SVE",
+        "name": "Mumbai Sewri",
+        "district": "Mumbai Suburban",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVF",
+        "name": "Sri Venkataperu",
+        "district": "Chittoor",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVG",
+        "name": "Sawalgi",
+        "district": "Kalaburagi",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "SVGA",
+        "name": "Sivaganga",
+        "district": "Sivaganga",
+        "state": "Tamil Nadu",
+        "trains_passing": 18
+    },
+    {
+        "code": "SVGL",
+        "name": "Shrivagilu",
+        "district": "Dakshina Kannada",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "SVH",
+        "name": "Sonadanga",
+        "district": "Nadia",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVHE",
+        "name": "Sisvinhalli",
+        "district": "Dharwad",
+        "state": "Karnataka",
+        "trains_passing": 4
+    },
+    {
+        "code": "SVI",
+        "name": "Sagarpali",
+        "district": "Ballia",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVJ",
+        "name": "Sajiyavadar",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVJR",
+        "name": "Shivajinagar",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "trains_passing": 16
+    },
+    {
+        "code": "SVK",
+        "name": "Sivarakottai",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVKD",
+        "name": "Savar Kundla",
+        "district": "Amreli",
+        "state": "Gujarat",
+        "trains_passing": 6
+    },
+    {
+        "code": "SVKS",
+        "name": "Sivakasi",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 10
+    },
+    {
+        "code": "SVL",
+        "name": "Sevaliya",
+        "district": "Kheda",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVLI",
+        "name": "Savli",
+        "district": "Vadodara",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVM",
+        "name": "Sanverdam Chuch",
+        "district": "North Goa",
+        "state": "Goa",
+        "trains_passing": 17
+    },
+    {
+        "code": "SVN",
+        "name": "Sivungaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVNR",
+        "name": "Savanur",
+        "district": "Haveri",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVO",
+        "name": "Sanvrad",
+        "district": "Nagaur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SVPH",
+        "name": "Shivpur Halt",
+        "district": "Bhojpur",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVPI",
+        "name": "Shivpuri",
+        "district": "Shivpuri",
+        "state": "Madhya Pradesh",
+        "trains_passing": 18
+    },
+    {
+        "code": "SVPM",
+        "name": "S Venkteswrpalm",
+        "district": "Sri Potti Sriramulu Nellore",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVPR",
+        "name": "Srivilliputtur",
+        "district": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "trains_passing": 8
+    },
+    {
+        "code": "SVQ",
+        "name": "Sivok",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "SVR",
+        "name": "Sevvapet Road",
+        "district": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVRP",
+        "name": "Shivanarayanpur",
+        "district": "Bhagalpur",
+        "state": "Bihar",
+        "trains_passing": 8
+    },
+    {
+        "code": "SVRY",
+        "name": "Savri",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVS",
+        "name": "Srinivaspur",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "trains_passing": 1
+    },
+    {
+        "code": "SVT",
+        "name": "Shivpura",
+        "district": "Ujjain",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVTN",
+        "name": "Shivathan",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVU",
+        "name": "Shivrajpur",
+        "district": "Devbhoomi Dwarka",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVUR",
+        "name": "Sevur",
+        "district": "Vellore",
+        "state": "Tamil Nadu",
+        "trains_passing": 1
+    },
+    {
+        "code": "SVV",
+        "name": "Srivaikuntam",
+        "district": "Thoothukkudi",
+        "state": "Tamil Nadu",
+        "trains_passing": 2
+    },
+    {
+        "code": "SVW",
+        "name": "Shivni Shivapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SVX",
+        "name": "Savarda",
+        "district": "Ratnagiri",
+        "state": "Maharashtra",
+        "trains_passing": 26
+    },
+    {
+        "code": "SVZ",
+        "name": "Sarai Harkhu",
+        "district": "Jaunpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SW",
+        "name": "Sehramau",
+        "district": "Lakhimpur Kheri",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWA",
+        "name": "Sahjanwa",
+        "district": "Gorakhpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 13
+    },
+    {
+        "code": "SWAR",
+        "name": "Sewar",
+        "district": "Bharatpur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWC",
+        "name": "Shivrampur",
+        "district": "Chitrakoot",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SWCR",
+        "name": "Simen Chapari",
+        "district": "Dhemaji",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWD",
+        "name": "Sanawad",
+        "district": "Khargone",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWDE",
+        "name": "Siwaha",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWDV",
+        "name": "Seawoods   Darave",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWE",
+        "name": "Siwaith",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SWF",
+        "name": "Sathin Road",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SWG",
+        "name": "Sidhwan",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWI",
+        "name": "Swamimalai",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWJ",
+        "name": "Siajuli",
+        "district": "Lakhimpur",
+        "state": "Assam",
+        "trains_passing": 2
+    },
+    {
+        "code": "SWLN",
+        "name": "Surwadi",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWM",
+        "name": "Sawai Madhopur",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 138
+    },
+    {
+        "code": "SWMD",
+        "name": "Sawai Madhopur D",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWMM",
+        "name": "Sawai Mdhopr Jn",
+        "district": "Sawai Madhopur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWNI",
+        "name": "Siwani",
+        "district": "Bhiwani",
+        "state": "Haryana",
+        "trains_passing": 1
+    },
+    {
+        "code": "SWNR",
+        "name": "Sewa Nagar",
+        "district": "South",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWO",
+        "name": "Sonwara",
+        "district": "Solan",
+        "state": "Himachal Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWPR",
+        "name": "Sewapuri",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 9
+    },
+    {
+        "code": "SWQ",
+        "name": "Sangwi",
+        "district": "Washim",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWR",
+        "name": "Sonua",
+        "district": "Pashchimi Singhbhum",
+        "state": "Jharkhand",
+        "trains_passing": 6
+    },
+    {
+        "code": "SWRT",
+        "name": "Sahawar Town",
+        "district": "Kasganj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "SWS",
+        "name": "Suwansa",
+        "district": "Pratapgarh",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWT",
+        "name": "Shivwala Tehu",
+        "district": "Agra",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SWU",
+        "name": "Sanaura",
+        "district": "Hoshiarpur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWV",
+        "name": "Sawantwadi Road",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "trains_passing": 55
+    },
+    {
+        "code": "SWW",
+        "name": "Shahanagar Timarua",
+        "district": "Etah",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SWX",
+        "name": "Saidanwala",
+        "district": "Ferozepur",
+        "state": "Punjab",
+        "trains_passing": 0
+    },
+    {
+        "code": "SWZ",
+        "name": "Siora",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SXA",
+        "name": "Sagphata",
+        "district": "Khandwa",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SXB",
+        "name": "Sambre",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "trains_passing": 0
+    },
+    {
+        "code": "SXC",
+        "name": "Sondalia",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SXD",
+        "name": "Siduli",
+        "district": "Paschim Bardhaman",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SXE",
+        "name": "Sila Kheri Halt",
+        "district": "Jind",
+        "state": "Haryana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SXF",
+        "name": "Sobhapur",
+        "district": "Hoshangabad",
+        "state": "Madhya Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SXH",
+        "name": "Shingatgeri",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SXK",
+        "name": "Shajahanpur Court",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SXN",
+        "name": "Sonakhan",
+        "district": "Sundargarh",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SXO",
+        "name": "Srikona",
+        "district": "Cachar",
+        "state": "Assam",
+        "trains_passing": 0
+    },
+    {
+        "code": "SXP",
+        "name": "Sankopara",
+        "district": "Murshidabad",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
+        "code": "SXQ",
+        "name": "Suaheri",
+        "district": "Bijnor",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SXR",
+        "name": "Serndanur",
+        "district": "Viluppuram",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SXS",
+        "name": "Shobhasan",
+        "district": "Mahesana",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SXT",
+        "name": "Salem Town",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "trains_passing": 4
+    },
+    {
+        "code": "SXV",
+        "name": "Suku",
+        "district": "Koraput",
+        "state": "Odisha",
+        "trains_passing": 0
+    },
+    {
+        "code": "SXW",
+        "name": "Sanha",
+        "district": "Begusarai",
+        "state": "Bihar",
+        "trains_passing": 0
+    },
+    {
+        "code": "SXX",
+        "name": "Salbari",
+        "district": "Jalpaiguri",
+        "state": "West Bengal",
+        "trains_passing": 1
+    },
+    {
+        "code": "SXZM",
+        "name": "Sopore",
+        "district": "#N/A",
+        "state": "",
+        "trains_passing": 0
+    },
+    {
+        "code": "SY",
+        "name": "Sirkazhi",
+        "district": "Mayiladuthurai",
+        "state": "Tamil Nadu",
+        "trains_passing": 26
+    },
+    {
+        "code": "SYA",
+        "name": "Salaia",
+        "district": "Panna",
+        "state": "Madhya Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "SYAE",
+        "name": "Liluah (Sorting Yard)",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "trains_passing": 0
+    },
+    {
+        "code": "SYC",
+        "name": "Sarai Chandi",
+        "district": "Prayagraj",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SYE",
+        "name": "Sindewahi",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "trains_passing": 0
+    },
+    {
+        "code": "SYF",
+        "name": "Semai",
+        "district": "Morena",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SYH",
+        "name": "Saiyedpur Bhtri",
+        "district": "Ghazipur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SYI",
+        "name": "Singareni Collieries",
+        "district": "Bhadradri Kothagudem",
+        "state": "Telangana",
+        "trains_passing": 0
+    },
+    {
+        "code": "SYJ",
+        "name": "Saidraja",
+        "district": "Chandauli",
+        "state": "Uttar Pradesh",
+        "trains_passing": 6
+    },
+    {
+        "code": "SYK",
+        "name": "Saidkhanpur",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SYL",
+        "name": "Salpura",
+        "district": "Baran",
+        "state": "Rajasthan",
+        "trains_passing": 6
+    },
+    {
+        "code": "SYM",
+        "name": "Savalyapuram",
+        "district": "Guntur",
+        "state": "Andhra Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SYN",
+        "name": "Sayan",
+        "district": "Surat",
+        "state": "Gujarat",
+        "trains_passing": 4
+    },
+    {
+        "code": "SYO",
+        "name": "Siroliya",
+        "district": "Shajapur",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SYQ",
+        "name": "Sinhan",
+        "district": "Devbhoomi Dwarka",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SYU",
+        "name": "Sarayan",
+        "district": "Sitapur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SYW",
+        "name": "Sindurwa",
+        "district": "Sultanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SYWN",
+        "name": "Saiyid Sarawan",
+        "district": "Kaushambi",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SYZ",
+        "name": "Sonai",
+        "district": "Mathura",
+        "state": "Uttar Pradesh",
+        "trains_passing": 2
+    },
+    {
+        "code": "SZ",
+        "name": "Salawas",
+        "district": "Jodhpur",
+        "state": "Rajasthan",
+        "trains_passing": 2
+    },
+    {
+        "code": "SZA",
+        "name": "Sarotra Road",
+        "district": "Banas Kantha",
+        "state": "Gujarat",
+        "trains_passing": 0
+    },
+    {
+        "code": "SZB",
+        "name": "Sarona Cabin",
+        "district": "Raipur",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SZE",
+        "name": "Sonardih",
+        "district": "Dhanbad",
+        "state": "Jharkhand",
+        "trains_passing": 2
+    },
+    {
+        "code": "SZF",
+        "name": "Satbahini",
+        "district": "Palamu",
+        "state": "Jharkhand",
+        "trains_passing": 0
+    },
+    {
+        "code": "SZH",
+        "name": "Saonga Halt",
+        "district": "Chhindwara",
+        "state": "Madhya Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SZK",
+        "name": "Sur Khand Ka Kheda",
+        "district": "Udaipur",
+        "state": "Rajasthan",
+        "trains_passing": 0
+    },
+    {
+        "code": "SZM",
+        "name": "Subzi Mandi",
+        "district": "North East",
+        "state": "Delhi",
+        "trains_passing": 37
+    },
+    {
+        "code": "SZMG",
+        "name": "Subzi Mandi Goods",
+        "district": "North East",
+        "state": "Delhi",
+        "trains_passing": 0
+    },
+    {
+        "code": "SZN",
+        "name": "Shahbaznagar",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SZP",
+        "name": "Shahjahanpur",
+        "district": "Shahjahanpur",
+        "state": "Uttar Pradesh",
+        "trains_passing": 1
+    },
+    {
+        "code": "SZR",
+        "name": "Sarupathar",
+        "district": "Golaghat",
+        "state": "Assam",
+        "trains_passing": 14
+    },
+    {
+        "code": "SZV",
+        "name": "Sivadi",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "trains_passing": 0
+    },
+    {
+        "code": "SZY",
+        "name": "Silak Jhori",
+        "district": "Bastar",
+        "state": "Chhatisgarh",
+        "trains_passing": 0
+    },
+    {
+        "code": "SZZ",
+        "name": "Sabira",
+        "district": "Balasore",
+        "state": "Odisha",
+        "trains_passing": 0
+    }
+]
