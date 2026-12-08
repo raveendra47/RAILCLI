@@ -117,28 +117,53 @@ def build_targets(categories: dict[str, list[str]], source: list[dict[str, str]]
     return dict(targets), unknown
 
 
-def extract_train_name(soup: BeautifulSoup, train_number: str) -> str:
-    """Find the train name from page title/headings, without mistaking route text for it."""
-    candidates = []
-    for tag in soup.select("h1, h2, title, [class*=train-name], [id*=train-name], [class*=train_name]"):
-        text = re.sub(r"\s+", " ", tag.get_text(" ", strip=True)).strip()
-        if text:
-            candidates.append(text)
-    meta = soup.find("meta", attrs={"property": "og:title"}) or soup.find("meta", attrs={"name": "title"})
-    if meta and meta.get("content"):
-        candidates.insert(0, str(meta["content"]).strip())
-
+def clean_train_name(text: str, train_number: str) -> str:
+    """Convert an ETRAIN heading/title into a short train name."""
+    text = re.sub(r"\s+", " ", text or "").strip()
     number_re = re.compile(rf"(?<!\d){re.escape(train_number)}(?!\d)")
-    for text in candidates:
-        if not number_re.search(text):
-            continue
-        name = number_re.sub(" ", text, count=1)
-        name = re.sub(r"^\s*[-:|–—]+\s*|\s*[-:|–—]+\s*$", " ", name)
-        name = re.sub(r"\([^)]*\)", " ", name)
-        name = re.sub(r"\b(?:train\s+)?(?:schedule|time\s*table)\b", " ", name, flags=re.I)
-        name = re.sub(r"\s+", " ", name).strip(" -:|–—")
-        if len(re.sub(r"[^A-Za-z]", "", name)) >= 4 and not re.fullmatch(r"\d+", name):
-            return name.upper()
+    if not number_re.search(text):
+        return ""
+
+    # ETRAIN SEO titles commonly look like:
+    # "11031 OF APDJ AMRITBHARAT WITH AVAILABILITY, FARE CALCULATOR,... : ETRAIN.INFO"
+    text = re.split(
+        r"\s*(?:WITH\b|:\s*ETRAIN\.INFO|\|\s*ETRAIN\.INFO)",
+        text,
+        maxsplit=1,
+        flags=re.IGNORECASE,
+    )[0]
+
+    text = number_re.sub(" ", text, count=1)
+    text = re.sub(r"^\s*(?:OF\b|TRAIN\b|TRAIN\s+NO\.?)\s*", " ", text, flags=re.IGNORECASE)
+    text = re.sub(r"\([^)]*\)", " ", text)
+    text = re.sub(r"\b(?:SCHEDULE|TIMETABLE|TIME\s*TABLE)\b", " ", text, flags=re.IGNORECASE)
+    text = re.sub(r"\s+", " ", text).strip(" -:|–—")
+
+    alpha_count = len(re.sub(r"[^A-Za-z]", "", text))
+    if alpha_count < 4 or re.fullmatch(r"[\d\W]+", text):
+        return ""
+    return text.upper()
+
+
+def extract_train_name(soup: BeautifulSoup, train_number: str) -> str:
+    """Prefer real headings; normalize title/meta fallbacks without SEO boilerplate."""
+    candidates = []
+    for tag in soup.select("h1, h2, [class*=train-name], [id*=train-name], [class*=train_name]"):
+        text = tag.get_text(" ", strip=True)
+        name = clean_train_name(text, train_number)
+        if name:
+            candidates.append(name)
+
+    if soup.title:
+        candidates.append(clean_train_name(soup.title.get_text(" ", strip=True), train_number))
+    for attrs in ({"property": "og:title"}, {"name": "title"}):
+        tag = soup.find("meta", attrs=attrs)
+        if tag and tag.get("content"):
+            candidates.append(clean_train_name(str(tag["content"]), train_number))
+
+    for name in candidates:
+        if name:
+            return name
     return ""
 
 
