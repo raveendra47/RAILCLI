@@ -1,0 +1,1452 @@
+[
+  {
+    "train_number": "01042",
+    "train_name": "SNSI DR SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "01265",
+    "train_name": "MML ABKP SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "01266",
+    "train_name": "ABKP JBP SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "01271",
+    "train_name": "ET BPL SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "01272",
+    "train_name": "BPL ET SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "01595",
+    "train_name": "KAWR MAO SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "01596",
+    "train_name": "MAO KAWR SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "01909",
+    "train_name": "ASV AGC SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "01910",
+    "train_name": "AGC ASV SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "02417",
+    "train_name": "PRYJ SSB SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "02418",
+    "train_name": "SSB PRYJ SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "02847",
+    "train_name": "SRC DGHA SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "02848",
+    "train_name": "DGHA SRC SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "03029",
+    "train_name": "HWH RGD SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "03030",
+    "train_name": "NES HWH SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "03182",
+    "train_name": "SHTT KOAA SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "04113",
+    "train_name": "PRYJ UBL SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "04114",
+    "train_name": "UBL PRYJ SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "04127",
+    "train_name": "CNB GHY SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "04128",
+    "train_name": "GHY CNB SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "04131",
+    "train_name": "CNB SMVB SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "04132",
+    "train_name": "SMVB CNB SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "04136",
+    "train_name": "YPR SFG SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "04149",
+    "train_name": "PRYJ YPR SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "04150",
+    "train_name": "YPR PRYJ SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "04151",
+    "train_name": "PRYJ SMVB SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "04165",
+    "train_name": "PRYJ ASV SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "04166",
+    "train_name": "ASV PRYJ SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "04171",
+    "train_name": "SFG SMVB SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "04507",
+    "train_name": "NDLS BEAS SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "04508",
+    "train_name": "BEAS NDLS SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "05013",
+    "train_name": "RANIKHET SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "05089",
+    "train_name": "CPR LKU SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "05090",
+    "train_name": "LKU CPR SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "05541",
+    "train_name": "DBG YPR SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "05542",
+    "train_name": "YPR DBG SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "05909",
+    "train_name": "DBRG LGH EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06052",
+    "train_name": "BNRS CAPE KTSSPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06055",
+    "train_name": "MAS BNRS KTS SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06083",
+    "train_name": "MAS QLN SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06084",
+    "train_name": "QLN MAS SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06085",
+    "train_name": "ERS PNBE SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06086",
+    "train_name": "PNBE ERS SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06117",
+    "train_name": "MS QLN SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06118",
+    "train_name": "QLN MS SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06119",
+    "train_name": "MAS QLN SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06120",
+    "train_name": "QLN MAS SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06121",
+    "train_name": "MS QLN SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06122",
+    "train_name": "QLN MAS SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06231",
+    "train_name": "MAQ QLN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06232",
+    "train_name": "KLBG SMVB SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06523",
+    "train_name": "SMVB TVCN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06524",
+    "train_name": "TVCN SMVB SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06543",
+    "train_name": "YPR JP SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06544",
+    "train_name": "JP BNC SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06547",
+    "train_name": "SMVB TVCN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06548",
+    "train_name": "TVCN SMVB SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06555",
+    "train_name": "SMVB TVCN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "06556",
+    "train_name": "TVCN SMVB SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07001",
+    "train_name": "CHZ TNM SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07002",
+    "train_name": "TNM CHZ SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07013",
+    "train_name": "CHZ TPTY SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07027",
+    "train_name": "CHZ BAM SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07028",
+    "train_name": "BAM CHZ SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07037",
+    "train_name": "CHZ CHE SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07038",
+    "train_name": "CHE CHZ SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07039",
+    "train_name": "SC CCT SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07040",
+    "train_name": "CCT SC SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07041",
+    "train_name": "CHZ SSM SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07042",
+    "train_name": "SSM CHZ SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07087",
+    "train_name": "CHZ PRTN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07088",
+    "train_name": "PRTN CHZ SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07091",
+    "train_name": "HYB DNR SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07092",
+    "train_name": "DNR HYB SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07097",
+    "train_name": "HYB MAQ SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07098",
+    "train_name": "MAQ HYB SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07113",
+    "train_name": "CHZ QLN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07114",
+    "train_name": "QLN CHZ SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07115",
+    "train_name": "CHZ CHE SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07172",
+    "train_name": "QLN HYB SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07173",
+    "train_name": "COA QLN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07174",
+    "train_name": "QLN HYB SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07180",
+    "train_name": "CHZ QLN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07181",
+    "train_name": "QLN CHZ SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07194",
+    "train_name": "QLN HYB SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07195",
+    "train_name": "CHZ QLN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07196",
+    "train_name": "QLN CHZ SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07197",
+    "train_name": "CHZ QLN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07198",
+    "train_name": "QLN CHZ SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07199",
+    "train_name": "CHZ QLN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07200",
+    "train_name": "QLN CHZ SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07233",
+    "train_name": "CCT QLN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07234",
+    "train_name": "QLN CCT SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07313",
+    "train_name": "UBL QLN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07314",
+    "train_name": "QLN UBL SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07355",
+    "train_name": "UBL RMM EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07356",
+    "train_name": "RMM UBL SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07371",
+    "train_name": "UBL KWP SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07372",
+    "train_name": "KWP UBL EXP SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07426",
+    "train_name": "CHE SC SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07687",
+    "train_name": "NED QLN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07688",
+    "train_name": "KGP CHZ SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07691",
+    "train_name": "CHZ QLN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07692",
+    "train_name": "QLN CHZ SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07814",
+    "train_name": "J TPTY SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "07815",
+    "train_name": "TPTY J SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "08508",
+    "train_name": "VSKP SHM SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "08509",
+    "train_name": "TPTY VSKP SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "08510",
+    "train_name": "VSKP TPTY SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "08539",
+    "train_name": "CHE QLN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "08540",
+    "train_name": "QLN CHE SPECIAL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "08615",
+    "train_name": "SHM RNC SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "08616",
+    "train_name": "RNC SHM SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "08637",
+    "train_name": "HTE SMVB SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "08638",
+    "train_name": "SMVB HTE SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "09165",
+    "train_name": "SABARMATI EXP SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "09167",
+    "train_name": "SABARMATI EXP SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "09183",
+    "train_name": "MMCT MAU SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "09184",
+    "train_name": "MAU MMCT SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "09343",
+    "train_name": "DADN DNR SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "09344",
+    "train_name": "DNR DADN SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "09451",
+    "train_name": "GIMB BGP SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "09452",
+    "train_name": "BGP GIMB SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "09465",
+    "train_name": "ADI DBG SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "09466",
+    "train_name": "DBG ADI SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "09595",
+    "train_name": "JUNAGADH CHALALA SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "09596",
+    "train_name": "CHALALA JUNAGADH SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "09813",
+    "train_name": "KOTA HISAR ESPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "09823",
+    "train_name": "SGAC DNR SPL EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "09824",
+    "train_name": "DNR SGAC SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11043",
+    "train_name": "DR BALLIA EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11044",
+    "train_name": "BUI DR EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11047",
+    "train_name": "DR GORAKHPUR EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11048",
+    "train_name": "GKP DR EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11055",
+    "train_name": "GODAN EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11056",
+    "train_name": "GODAN EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11059",
+    "train_name": "CHHAPRA EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11060",
+    "train_name": "CPR LTT EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11203",
+    "train_name": "NGP MAO EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11204",
+    "train_name": "MAO NGP EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11303",
+    "train_name": "LTT SUR EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11304",
+    "train_name": "SUR LTT EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11313",
+    "train_name": "ANAKAPALLE EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11314",
+    "train_name": "AKP SUR SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11419",
+    "train_name": "PUNE KOP EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11420",
+    "train_name": "KOP PUNE EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11423",
+    "train_name": "PUNE SNSI EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11424",
+    "train_name": "SNSI PUNE EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11429",
+    "train_name": "HDP HARANGUL EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11430",
+    "train_name": "HARANGUL HDP EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11433",
+    "train_name": "PUNE BEED EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11434",
+    "train_name": "BEED PUNE EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11465",
+    "train_name": "SMNH JBP EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11665",
+    "train_name": "RKMP AGTL EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11666",
+    "train_name": "AGTL RKMP EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "11754",
+    "train_name": "REWA NITR EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "13255",
+    "train_name": "PPTA CDG EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "13256",
+    "train_name": "CDG PPTA EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14055",
+    "train_name": "MAU ANVT EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14056",
+    "train_name": "ANVT MAU EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14123",
+    "train_name": "CKTD INTERCITY EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14124",
+    "train_name": "MBDP INTERCITY EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14153",
+    "train_name": "CNB ANVT EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14154",
+    "train_name": "ANVT CNB EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14211",
+    "train_name": "NDLS INTERCITY",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14212",
+    "train_name": "INTERCITY EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14213",
+    "train_name": "NPR INTERCITY",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14214",
+    "train_name": "BSB INTERCITY",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14225",
+    "train_name": "BSB LKO INTERCITY",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14226",
+    "train_name": "LKO BSB INTERCITY",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14501",
+    "train_name": "UMB KRTP EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14502",
+    "train_name": "KRTP UMB EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14623",
+    "train_name": "S G VARNASI EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14624",
+    "train_name": "S G VARANASI EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14669",
+    "train_name": "CNB JAT EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14670",
+    "train_name": "JAT CNB EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14687",
+    "train_name": "SVDK BDGM EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14688",
+    "train_name": "BDGM SVDK EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14709",
+    "train_name": "HMH JP EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14710",
+    "train_name": "JP HMH EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14711",
+    "train_name": "BKN BDTS SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14712",
+    "train_name": "BDTS BKN EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14723",
+    "train_name": "HSR TPTY SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14724",
+    "train_name": "TPTY HSR EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14809",
+    "train_name": "JU HDP EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "14810",
+    "train_name": "HDP JODHPUR EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15053",
+    "train_name": "CPR GTNR EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15054",
+    "train_name": "GTNR CPR EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15083",
+    "train_name": "UTSARG EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15084",
+    "train_name": "UTSARG EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15087",
+    "train_name": "CSMT SWV EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15088",
+    "train_name": "SWV CSMT EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15093",
+    "train_name": "AH TPU EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15094",
+    "train_name": "TPU AH EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15105",
+    "train_name": "CPR NTV EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15106",
+    "train_name": "INTERCITY EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15109",
+    "train_name": "CPR MTJ EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15110",
+    "train_name": "MTJ CPR EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15111",
+    "train_name": "BCY INTERCITY",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15112",
+    "train_name": "CPR INTERCITY",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15113",
+    "train_name": "GTNR CPR EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15114",
+    "train_name": "CPR GTNR EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15115",
+    "train_name": "LOK NAYAK EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15116",
+    "train_name": "LOK NAYAK EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15131",
+    "train_name": "NPR BCY EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15132",
+    "train_name": "BCY NPR EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15135",
+    "train_name": "CPR ASR EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15136",
+    "train_name": "ASR CPR EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15159",
+    "train_name": "SARNATH EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15160",
+    "train_name": "SARNATH EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15301",
+    "train_name": "SBC LKU EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15302",
+    "train_name": "LKU SBC EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15307",
+    "train_name": "HARYANA EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15308",
+    "train_name": "HARYANA EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15309",
+    "train_name": "DDN RMR EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15310",
+    "train_name": "RMR DDN EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15311",
+    "train_name": "KUMAON EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15312",
+    "train_name": "KSJ ASH EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15595",
+    "train_name": "SARYU KAMLA EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15596",
+    "train_name": "SARAYU KAMALA EX",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15637",
+    "train_name": "AGTL KGBP EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15638",
+    "train_name": "KGBP AGTL EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "15778",
+    "train_name": "APDJ NJP TOURIST",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "16175",
+    "train_name": "MS VLNK EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "16176",
+    "train_name": "VLNK MS EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "16281",
+    "train_name": "MYS AII EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "16282",
+    "train_name": "AII MYS EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "16377",
+    "train_name": "ERNAKULAM EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "16378",
+    "train_name": "SBC INTERCITY",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17031",
+    "train_name": "CHZ AGTL EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17032",
+    "train_name": "AGTL CHZ EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17068",
+    "train_name": "BBSN CHZ EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17077",
+    "train_name": "CHZ TPJ EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17078",
+    "train_name": "TPJ CHZ EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17079",
+    "train_name": "HYB JP EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17080",
+    "train_name": "JP HYB EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17241",
+    "train_name": "NS NSL EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17242",
+    "train_name": "NSL NS EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17251",
+    "train_name": "GNT KCG EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17261",
+    "train_name": "GNT TPTY EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17262",
+    "train_name": "TPTY GNT EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17291",
+    "train_name": "NS TNM WEEKLY EX",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17292",
+    "train_name": "TNM NS EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17293",
+    "train_name": "NS SMVB EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17294",
+    "train_name": "SMVB NS EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17321",
+    "train_name": "VSG JSME EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17322",
+    "train_name": "JSME VSG EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17364",
+    "train_name": "YNRK UBL EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17429",
+    "train_name": "TPTY AK EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17601",
+    "train_name": "KCG SGNR EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17602",
+    "train_name": "SGNR KCG EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17631",
+    "train_name": "NED TPU EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17632",
+    "train_name": "TPU NED EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17637",
+    "train_name": "J TCNR EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17638",
+    "train_name": "TCNR J EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17663",
+    "train_name": "RC PBN EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17664",
+    "train_name": "NED RC EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17665",
+    "train_name": "NED LTT EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17667",
+    "train_name": "NED LTT EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17685",
+    "train_name": "KCG AP EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "17686",
+    "train_name": "KACHEGUDA EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "18044",
+    "train_name": "BAGHA JATIN EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "18061",
+    "train_name": "SRC KWP EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "18062",
+    "train_name": "KWP SRC EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "18250",
+    "train_name": "HASDEO EXP SPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "18261",
+    "train_name": "BSP YNK EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "18262",
+    "train_name": "YNK BSP EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "18407",
+    "train_name": "PURI KORAPUT EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "18408",
+    "train_name": "KORAPUT PURI EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "18501",
+    "train_name": "VSKP QLN EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "18502",
+    "train_name": "QLN VSKP EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19017",
+    "train_name": "LOKSHAKTI EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19018",
+    "train_name": "LOKSHAKTI EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19055",
+    "train_name": "BDTS UDN EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19056",
+    "train_name": "UDN BDTS EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19223",
+    "train_name": "SBIB SVDK EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19224",
+    "train_name": "SVDK SBIB EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19407",
+    "train_name": "SBIB LGH EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19408",
+    "train_name": "LGH SBIB EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19419",
+    "train_name": "ADI TPJ EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19420",
+    "train_name": "TPJ ADI EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19435",
+    "train_name": "ADI ASN EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19436",
+    "train_name": "ASN ADI EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19525",
+    "train_name": "HAPA NHLN EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19526",
+    "train_name": "NHLN HAPA EXPRESS",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19711",
+    "train_name": "KWP BPL EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19712",
+    "train_name": "BPL KWP EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19723",
+    "train_name": "JP BDTS HSPL",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "19724",
+    "train_name": "BDTS JP EXP",
+    "category": "Express/Mail"
+  },
+  {
+    "train_number": "22980",
+    "train_name": "KK HISAR SF EXP",
+    "category": "Express/Mail"
+  }
+]

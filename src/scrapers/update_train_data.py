@@ -33,8 +33,9 @@ except ImportError:
     PROJECT_ROOT = Path(__file__).resolve().parents[2]
     PROCESSED_DIR = PROJECT_ROOT / "data" / "processed"
     TIMETABLE_DIR = PROJECT_ROOT / "data" / "Trains"
-else:
-    PROJECT_ROOT, PROCESSED_DIR, TIMETABLE_DIR = map(Path, (PROJECT_ROOT, PROCESSED_DIR, TIMETABLE_DIR))
+PROJECT_ROOT = Path(PROJECT_ROOT)
+PROCESSED_DIR = Path(PROCESSED_DIR)
+TIMETABLE_DIR = Path(TIMETABLE_DIR)
 
 CATEGORIZED_FILE = PROCESSED_DIR / "categorized_trains.json"
 DEFAULT_LIST_CANDIDATES = (PROJECT_ROOT / "etrain_all_trains_list.json", PROCESSED_DIR / "etrain_all_trains_list.json")
@@ -134,7 +135,12 @@ def clean_train_name(text: str, train_number: str) -> str:
     )[0]
 
     text = number_re.sub(" ", text, count=1)
-    text = re.sub(r"^\s*(?:OF\b|TRAIN\b|TRAIN\s+NO\.?)\s*", " ", text, flags=re.IGNORECASE)
+    text = re.sub(
+        r"^\s*(?:TRAIN\s+SCHEDULE\s+OF|SCHEDULE\s+OF|OF|TRAIN(?:\s+NO\.?)?)\s*",
+        "",
+        text,
+        flags=re.IGNORECASE,
+    )
     text = re.sub(r"\([^)]*\)", " ", text)
     text = re.sub(r"\b(?:SCHEDULE|TIMETABLE|TIME\s*TABLE)\b", " ", text, flags=re.IGNORECASE)
     text = re.sub(r"\s+", " ", text).strip(" -:|–—")
@@ -156,10 +162,12 @@ def extract_train_name(soup: BeautifulSoup, train_number: str) -> str:
 
     if soup.title:
         candidates.append(clean_train_name(soup.title.get_text(" ", strip=True), train_number))
-    for attrs in ({"property": "og:title"}, {"name": "title"}):
-        tag = soup.find("meta", attrs=attrs)
+    for selector in ('meta[property="og:title"]', 'meta[name="title"]'):
+        tag = soup.select_one(selector)
         if tag and tag.get("content"):
-            candidates.append(clean_train_name(str(tag["content"]), train_number))
+            candidates.append(
+                clean_train_name(str(tag["content"]), train_number)
+            )
 
     for name in candidates:
         if name:
@@ -169,6 +177,22 @@ def extract_train_name(soup: BeautifulSoup, train_number: str) -> str:
 
 def parse_schedule(html: str, train_number: str, train_name: str) -> dict[str, Any] | None:
     soup = BeautifulSoup(html, "html.parser")
+    if soup.title:
+        title = soup.title.get_text(" ", strip=True)
+        number_re = re.compile(rf"(?<!\d){re.escape(train_number)}(?!\d)")
+        title = re.sub(
+            r"^\s*(?:Train\s+Schedule\s+of|Train\s+Schedule|Schedule\s+of)\s*",
+            "",
+            title,
+            flags=re.I,
+        )
+        title = number_re.sub(" ", title)
+        title = re.split(r"\s*(?:WITH\b|:\s*ETRAIN\.INFO|\|\s*ETRAIN\.INFO)",
+                        title, maxsplit=1, flags=re.I)[0]
+        title = re.sub(r"\([^)]*\)", " ", title)
+        title = re.sub(r"\s+", " ", title).strip(" -:|–—")
+        if len(re.sub(r"[^A-Za-z]", "", title)) >= 4:
+            train_name = title.upper()
     train_name = train_name.strip() or extract_train_name(soup, train_number)
     table = None
     for candidate in soup.find_all("table"):
@@ -258,7 +282,7 @@ def run(args: argparse.Namespace) -> int:
     staged: dict[str, dict[str, dict[str, Any]]] = defaultdict(dict)
     failures, visited, success_count = [], 0, 0
     for category, records in targets.items():
-        path = TIMETABLE_DIR / category_filename(category)
+        path = Path(TIMETABLE_DIR) / category_filename(category)
         current = load_existing(path)
         print(f"\n{category}: checking {len(records)} trains ({len(current)} existing records)")
         for record in records:
@@ -302,7 +326,7 @@ def run(args: argparse.Namespace) -> int:
         print("No valid schedules; refusing to write.", file=sys.stderr)
         return 1
     for category, records in staged.items():
-        path = TIMETABLE_DIR / category_filename(category)
+        path = Path(TIMETABLE_DIR) / category_filename(category)
         data = load_existing(path)
         data.update(records)
         atomic_write_json(path, data)

@@ -1,0 +1,641 @@
+{
+  "category": "Superfast",
+  "source_count": 1345,
+  "existing_count": 1386,
+  "new": [
+    {
+      "train_number": "04163",
+      "train_name": "NPBR SSB SPL",
+      "category": "Superfast",
+      "starting_station": "NARAYANPUR BAZAR",
+      "terminating_station": "SHAKURBASTI"
+    },
+    {
+      "train_number": "04164",
+      "train_name": "SSB NPBR SPL",
+      "category": "Superfast",
+      "starting_station": "SHAKURBASTI",
+      "terminating_station": "NARAYANPUR BAZAR"
+    },
+    {
+      "train_number": "04189",
+      "train_name": "PRYJ BL SPL",
+      "category": "Superfast",
+      "starting_station": "PRAYAGRAJ JN",
+      "terminating_station": "VALSAD"
+    },
+    {
+      "train_number": "04190",
+      "train_name": "BL PRYJ SFSPL",
+      "category": "Superfast",
+      "starting_station": "VALSAD",
+      "terminating_station": "PRAYAGRAJ JN"
+    },
+    {
+      "train_number": "08045",
+      "train_name": "SHM CHZ SPL",
+      "category": "Superfast",
+      "starting_station": "SHALIMAR",
+      "terminating_station": "CHARLAPALLI"
+    },
+    {
+      "train_number": "12205",
+      "train_name": "SBIB BSB SF EXP",
+      "category": "Superfast",
+      "starting_station": "SABARMATI BG",
+      "terminating_station": "VARANASI JN"
+    },
+    {
+      "train_number": "12206",
+      "train_name": "BSB SBIB SF EXP",
+      "category": "Superfast",
+      "starting_station": "VARANASI JN",
+      "terminating_station": "SABARMATI BG"
+    },
+    {
+      "train_number": "12527",
+      "train_name": "CPR ANVT SF EXP",
+      "category": "Superfast",
+      "starting_station": "CHHAPRA JN",
+      "terminating_station": "ANAND VIHAR TRM"
+    },
+    {
+      "train_number": "12528",
+      "train_name": "ANVT CPR SF EXP",
+      "category": "Superfast",
+      "starting_station": "ANAND VIHAR TRM",
+      "terminating_station": "CHHAPRA JN"
+    },
+    {
+      "train_number": "20105",
+      "train_name": "KHADKI DKBJ EXP",
+      "category": "Superfast",
+      "starting_station": "KHADKI",
+      "terminating_station": "DAHAR KA BALAJI"
+    },
+    {
+      "train_number": "20106",
+      "train_name": "DKBJ KK SF EXP",
+      "category": "Superfast",
+      "starting_station": "DAHAR KA BALAJI",
+      "terminating_station": "KHADKI"
+    },
+    {
+      "train_number": "20159",
+      "train_name": "CBE JBP SF EXP",
+      "category": "Superfast",
+      "starting_station": "COIMBATORE JN",
+      "terminating_station": "JABALPUR"
+    },
+    {
+      "train_number": "20160",
+      "train_name": "JBP CBE SF EXP",
+      "category": "Superfast",
+      "starting_station": "JABALPUR",
+      "terminating_station": "COIMBATORE JN"
+    },
+    {
+      "train_number": "20161",
+      "train_name": "PUNE JBP SF",
+      "category": "Superfast",
+      "starting_station": "PUNE JN",
+      "terminating_station": "JABALPUR"
+    },
+    {
+      "train_number": "20163",
+      "train_name": "BDTS JBP SF EXP",
+      "category": "Superfast",
+      "starting_station": "BANDRA TERMINUS",
+      "terminating_station": "JABALPUR"
+    },
+    {
+      "train_number": "20164",
+      "train_name": "JBP BDTS SF EXP",
+      "category": "Superfast",
+      "starting_station": "JABALPUR",
+      "terminating_station": "BANDRA TERMINUS"
+    },
+    {
+      "train_number": "22365",
+      "train_name": "DNR SMVB EXP",
+      "category": "Superfast",
+      "starting_station": "DANAPUR",
+      "terminating_station": "SMVT BENGALURU"
+    },
+    {
+      "train_number": "22366",
+      "train_name": "SMVB DNR SF EXPRESS",
+      "category": "Superfast",
+      "starting_station": "SMVT BENGALURU",
+      "terminating_station": "DANAPUR"
+    },
+    {
+      "train_number": "22479",
+      "train_name": "INTERCITY EXP",
+      "category": "Superfast",
+      "starting_station": "NEW DELHI",
+      "terminating_station": "LOHIAN KHAS JN"
+    },
+    {
+      "train_number": "22480",
+      "train_name": "SARBAT DA BHALA",
+      "category": "Superfast",
+      "starting_station": "LOHIAN KHAS JN",
+      "terminating_station": "NEW DELHI"
+    },
+    {
+      "train_number": "22979",
+      "train_name": "HSR KK SUPERFAST",
+      "category": "Superfast",
+      "starting_station": "HISAR",
+      "terminating_station": "KHADKI"
+    }
+  ],
+  "removed": [
+    "01001",
+    "01002",
+    "01006",
+    "01457",
+    "01458",
+    "01469",
+    "01470",
+    "01491",
+    "01492",
+    "01923",
+    "01924",
+    "02187",
+    "02188",
+    "02197",
+    "02198",
+    "03257",
+    "03258",
+    "04001",
+    "04002",
+    "04101",
+    "04102",
+    "04125",
+    "04126",
+    "04151",
+    "04152",
+    "04217",
+    "04218",
+    "05183",
+    "05184",
+    "05557",
+    "05558",
+    "06045",
+    "06046",
+    "06059",
+    "06060",
+    "06069",
+    "06070",
+    "09005",
+    "09006",
+    "09009",
+    "09010",
+    "09011",
+    "09012",
+    "09037",
+    "09038",
+    "09081",
+    "09196",
+    "09309",
+    "09310",
+    "09323",
+    "09415",
+    "09416",
+    "09523",
+    "09524",
+    "09627",
+    "09628",
+    "09705",
+    "09706",
+    "12311",
+    "12515",
+    "22927",
+    "22928"
+  ],
+  "renamed": [
+    {
+      "train_number": "12325",
+      "old": "KOAA NLDM EXP",
+      "new": "GURUMUKHI EXP"
+    },
+    {
+      "train_number": "12326",
+      "old": "NLDM KOAA EXP",
+      "new": "GURUMUKHI EXP"
+    },
+    {
+      "train_number": "12469",
+      "old": "CNB JAT EXPRESS",
+      "new": "CNB JAT SF EXP"
+    },
+    {
+      "train_number": "12547",
+      "old": "AGC ADI SF EXP",
+      "new": "AGC GG SF EXP"
+    },
+    {
+      "train_number": "12548",
+      "old": "ADI AGC SF EXP",
+      "new": "GG AGC SF EXP"
+    },
+    {
+      "train_number": "12789",
+      "old": "KCG MRDW EXP",
+      "new": "KCG KT SF EXP"
+    },
+    {
+      "train_number": "12790",
+      "old": "MRDW KCG EXP",
+      "new": "KUMTA KCG EXP"
+    },
+    {
+      "train_number": "12867",
+      "old": "HWH PDY EXP",
+      "new": "SHM PDY SF EXP"
+    },
+    {
+      "train_number": "12868",
+      "old": "PDY HOWRAH EXP",
+      "new": "PDY SHM SF EXP"
+    },
+    {
+      "train_number": "12981",
+      "old": "JP ASV SUPERFAST",
+      "new": "KWP ASV SUPERFAST"
+    },
+    {
+      "train_number": "12982",
+      "old": "ASV JP SF EXP",
+      "new": "ASV KWP SF EXP"
+    },
+    {
+      "train_number": "20103",
+      "old": "LTT AMH SF EXP",
+      "new": "LTT GKP SF EXP"
+    },
+    {
+      "train_number": "20104",
+      "old": "AMH LTT SF EXP",
+      "new": "GKP LTT SF EXP"
+    },
+    {
+      "train_number": "20162",
+      "old": "JBP PUNE",
+      "new": "JBP PUNE EXP"
+    },
+    {
+      "train_number": "20668",
+      "old": "JP YPR SF EXP",
+      "new": "KWP YPR SF EXP"
+    },
+    {
+      "train_number": "22547",
+      "old": "GWL ADI SF EXP",
+      "new": "GWL GG SF EXP"
+    },
+    {
+      "train_number": "22548",
+      "old": "ADI GWL SF EXP",
+      "new": "GG GWL SF EXP"
+    },
+    {
+      "train_number": "22657",
+      "old": "TBM NCJ EXPRESS",
+      "new": "TBM CAPE EXPRESS"
+    },
+    {
+      "train_number": "22658",
+      "old": "NCJ TBM EXPRESS",
+      "new": "CAPE TBM EXPRESS"
+    },
+    {
+      "train_number": "22817",
+      "old": "HWH MYS EXPRESS",
+      "new": "SHM MYS EXP"
+    },
+    {
+      "train_number": "22818",
+      "old": "MYS HOWRAH EXP",
+      "new": "MYS SHM EXP"
+    }
+  ],
+  "changed_endpoints": [
+    {
+      "train_number": "12134",
+      "old": [
+        "MANGALORE JN",
+        "C SHIVAJI TERM MUMBAI"
+      ],
+      "new": [
+        "MANGALORE JN",
+        "THANE"
+      ]
+    },
+    {
+      "train_number": "12325",
+      "old": [
+        "KOLKATA",
+        "NANGAL DAM"
+      ],
+      "new": [
+        "KOLKATA",
+        "AMBANDAURA"
+      ]
+    },
+    {
+      "train_number": "12326",
+      "old": [
+        "NANGAL DAM",
+        "KOLKATA"
+      ],
+      "new": [
+        "AMBANDAURA",
+        "KOLKATA"
+      ]
+    },
+    {
+      "train_number": "12547",
+      "old": [
+        "AGRA CANTT",
+        "SABARMATI BG"
+      ],
+      "new": [
+        "AGRA CANTT",
+        "GANDHIGRAM"
+      ]
+    },
+    {
+      "train_number": "12548",
+      "old": [
+        "SABARMATI BG",
+        "AGRA CANTT"
+      ],
+      "new": [
+        "GANDHIGRAM",
+        "AGRA CANTT"
+      ]
+    },
+    {
+      "train_number": "12669",
+      "old": [
+        "CHENNAI CENTRAL",
+        "CHHAPRA"
+      ],
+      "new": [
+        "CHENNAI CENTRAL",
+        "CHHAPRA JN"
+      ]
+    },
+    {
+      "train_number": "12670",
+      "old": [
+        "CHHAPRA",
+        "CHENNAI CENTRAL"
+      ],
+      "new": [
+        "CHHAPRA JN",
+        "CHENNAI CENTRAL"
+      ]
+    },
+    {
+      "train_number": "12759",
+      "old": [
+        "CHENNAI BEACH",
+        "HYDERABAD DECAN"
+      ],
+      "new": [
+        "TAMBARAM",
+        "HYDERABAD DECAN"
+      ]
+    },
+    {
+      "train_number": "12760",
+      "old": [
+        "HYDERABAD DECAN",
+        "CHENNAI BEACH"
+      ],
+      "new": [
+        "HYDERABAD DECAN",
+        "TAMBARAM"
+      ]
+    },
+    {
+      "train_number": "12789",
+      "old": [
+        "KACHEGUDA",
+        "MURDESHWAR"
+      ],
+      "new": [
+        "KACHEGUDA",
+        "KUMTA"
+      ]
+    },
+    {
+      "train_number": "12790",
+      "old": [
+        "MURDESHWAR",
+        "KACHEGUDA"
+      ],
+      "new": [
+        "KUMTA",
+        "KACHEGUDA"
+      ]
+    },
+    {
+      "train_number": "12867",
+      "old": [
+        "HOWRAH JN",
+        "PUDUCHERRY"
+      ],
+      "new": [
+        "SHALIMAR",
+        "PUDUCHERRY"
+      ]
+    },
+    {
+      "train_number": "12868",
+      "old": [
+        "PUDUCHERRY",
+        "HOWRAH JN"
+      ],
+      "new": [
+        "PUDUCHERRY",
+        "SHALIMAR"
+      ]
+    },
+    {
+      "train_number": "12981",
+      "old": [
+        "JAIPUR",
+        "ASARVA JN"
+      ],
+      "new": [
+        "KHATIPURA",
+        "ASARVA JN"
+      ]
+    },
+    {
+      "train_number": "12982",
+      "old": [
+        "ASARVA JN",
+        "JAIPUR"
+      ],
+      "new": [
+        "ASARVA JN",
+        "KHATIPURA"
+      ]
+    },
+    {
+      "train_number": "20103",
+      "old": [
+        "LOKMANYATILAK T",
+        "BHATNI JN"
+      ],
+      "new": [
+        "LOKMANYATILAK T",
+        "GORAKHPUR JN"
+      ]
+    },
+    {
+      "train_number": "20104",
+      "old": [
+        "BHATNI JN",
+        "LOKMANYATILAK T"
+      ],
+      "new": [
+        "GORAKHPUR JN",
+        "LOKMANYATILAK T"
+      ]
+    },
+    {
+      "train_number": "20667",
+      "old": [
+        "YESVANTPUR JN",
+        "JAIPUR"
+      ],
+      "new": [
+        "YESVANTPUR JN",
+        "KHATIPURA"
+      ]
+    },
+    {
+      "train_number": "20668",
+      "old": [
+        "JAIPUR",
+        "YESVANTPUR JN"
+      ],
+      "new": [
+        "KHATIPURA",
+        "YESVANTPUR JN"
+      ]
+    },
+    {
+      "train_number": "22158",
+      "old": [
+        "CHENNAI BEACH",
+        "C SHIVAJI TERM MUMBAI"
+      ],
+      "new": [
+        "CHENNAI EGMORE",
+        "C SHIVAJI TERM MUMBAI"
+      ]
+    },
+    {
+      "train_number": "22547",
+      "old": [
+        "GWALIOR",
+        "SABARMATI BG"
+      ],
+      "new": [
+        "GWALIOR",
+        "GANDHIGRAM"
+      ]
+    },
+    {
+      "train_number": "22548",
+      "old": [
+        "SABARMATI BG",
+        "GWALIOR"
+      ],
+      "new": [
+        "GANDHIGRAM",
+        "GWALIOR"
+      ]
+    },
+    {
+      "train_number": "22583",
+      "old": [
+        "CHHAPRA",
+        "LOKMANYATILAK T"
+      ],
+      "new": [
+        "CHHAPRA JN",
+        "LOKMANYATILAK T"
+      ]
+    },
+    {
+      "train_number": "22584",
+      "old": [
+        "LOKMANYATILAK T",
+        "CHHAPRA"
+      ],
+      "new": [
+        "LOKMANYATILAK T",
+        "CHHAPRA JN"
+      ]
+    },
+    {
+      "train_number": "22657",
+      "old": [
+        "TAMBARAM",
+        "NAGERCOIL JN"
+      ],
+      "new": [
+        "TAMBARAM",
+        "KANYAKUMARI"
+      ]
+    },
+    {
+      "train_number": "22658",
+      "old": [
+        "NAGERCOIL JN",
+        "TAMBARAM"
+      ],
+      "new": [
+        "KANYAKUMARI",
+        "TAMBARAM"
+      ]
+    },
+    {
+      "train_number": "22817",
+      "old": [
+        "HOWRAH JN",
+        "MYSORE JN"
+      ],
+      "new": [
+        "SHALIMAR",
+        "MYSORE JN"
+      ]
+    },
+    {
+      "train_number": "22818",
+      "old": [
+        "MYSORE JN",
+        "HOWRAH JN"
+      ],
+      "new": [
+        "MYSORE JN",
+        "SHALIMAR"
+      ]
+    }
+  ],
+  "new_count": 21,
+  "removed_count": 62,
+  "renamed_count": 21,
+  "changed_endpoints_count": 28,
+  "failed_pages": [],
+  "failed_page_count": 0
+}

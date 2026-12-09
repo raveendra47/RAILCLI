@@ -274,6 +274,31 @@ All output via `_rich_console` (a `rich.console.Console(file=sys.__stdout__, for
 | `data/processed/categorized_trains.json` | Train number → category mapping (built from scrapers) |
 | `data/processed/stations_master.json` | Station code → name mapping |
 | `data/processed/stations_enriched.json` | Station code → name/zone/state |
+| `data/processed/discovered_express_mail.json` | Latest category-wide Express/Mail discovery list |
+| `data/processed/express_mail_discovery_report.json` | Machine-readable comparison against `Express_Mail.json` |
+| `data/processed/express_mail_discovery_report.md` | Human-readable new, removed, renamed, and endpoint differences |
+
+### Category Discovery
+
+Discover etrain.info category listings and compare them with an existing timetable file:
+
+```powershell
+python -m src.scrapers.discover_category_trains --category "Express/Mail" --pages 1
+python -m src.scrapers.discover_category_trains --category "Express/Mail"
+```
+
+The script scrapes all 95 Express/Mail pages by default, writes the discovered train list and JSON/Markdown reports, and does not modify timetable or category JSON. Use `--pages N` for a bounded test. Passenger/Local discovery is also registered through `--category "Passenger/Local"`.
+
+### Applying Reviewed Express/Mail Changes
+
+Use the actionable apply script after reviewing the discovery and verification reports:
+
+```powershell
+python -m src.scrapers.apply_express_mail_updates --dry-run
+python -m src.scrapers.apply_express_mail_updates --apply
+```
+
+The apply script targets only new trains, renamed trains, and endpoint/route-changed trains. It does not remove trains already missing from the source list. It creates timestamped backups of `Express_Mail.json` and `categorized_trains.json`, writes only valid schedules, and records the result in `express_mail_apply_report.json`.
 
 ### Loading Pattern
 All JSON loaded lazily via `@property` decorators in service classes:

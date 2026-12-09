@@ -1,5 +1,6 @@
 import requests
 import re
+from typing import Any
 
 _BASE_URL = "https://sa.railyatri.in/api/v3/seat/availability/{train}/{date}/{frm}/{to}/{cls}/{quota}.json"
 _PARAMS = (
@@ -92,11 +93,23 @@ class SeatAvailability:
         err = data.get("error")
         if err:
             return {"error": err, "class": cls_code, "quota": quota}
-        avail = data.get("seat_availibility") or []
+        avail_raw: Any = data.get("seat_availibility") or []
+        if not isinstance(avail_raw, list):
+            avail_raw = []
+
         dates = []
-        for entry in avail:
-            raw_status = entry.get("availablity_status", "")
-            date_fmt = entry.get("date_format") or {}
+        for entry in avail_raw:
+            if not isinstance(entry, dict):
+                continue
+
+            raw_status = entry.get("availablity_status", "") or ""
+            if not isinstance(raw_status, str):
+                raw_status = str(raw_status)
+
+            date_fmt: Any = entry.get("date_format") or {}
+            if not isinstance(date_fmt, dict):
+                date_fmt = {}
+
             dates.append({
                 "date": entry.get("Date (DD-MM-YYYY)", ""),
                 "date_label": date_fmt.get("change_date", ""),
