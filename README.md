@@ -1,37 +1,71 @@
 <div align="center">
 
-# 🚆 RAILCLI
+<img src="assets/banner.svg" alt="RAILCLI station nameboard with a train passing below at dusk" width="100%">
+
+<br>
 
 **A local-first Indian Railways CLI with fares, timetables, PNR, live status, and seat availability.**
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows&logoColor=white)](#requirements)
-[![CLI](https://img.shields.io/badge/Interface-CLI%20%2B%20TUI-success)](#cli-examples)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-1d4f91?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square&logo=windows&logoColor=white)](#requirements)
+[![Interface](https://img.shields.io/badge/Interface-CLI%20%2B%20TUI-f6c026?style=flat-square&labelColor=141414)](#cli-examples)
 
-```text
-╔══════════════════════════════════════════════════════════╗
-║  RAILCLI  —  Fare  •  Timetable  •  Live  •  PNR         ║
-║  Fast local data  •  Live enrichment  •  JSON output      ║
-╚══════════════════════════════════════════════════════════╝
-```
+<br>
+
+<img src="assets/terminal.svg" alt="Animated terminal typing the fare, status, station, trains and pnr commands" width="720">
 
 </div>
 
-<p align="center">
-  <a href="#features">Features</a> •
-  <a href="#quick-start">Quick Start</a> •
-  <a href="#cli-examples">CLI Examples</a> •
-  <a href="#end-to-end-dataset-update-guide">Data Updates</a>
-</p>
+---
+
+## 🚏 Departure board
+
+Pick your platform:
+
+| Platform | Stop | What you'll find |
+|:---:|---|---|
+| 1 | [Features](#features) | What RAILCLI can do |
+| 2 | [Requirements](#requirements) | What to have before you start |
+| 3 | [Quick Start](#quick-start) | Clone, install, run |
+| 4 | [CLI Examples](#cli-examples) | Every command, with a ticket-counter cheat sheet |
+| 5 | [Static Train Datasets](#static-train-datasets) | Where the timetable JSON lives |
+| 6 | [Dataset Update Guide](#end-to-end-dataset-update-guide) | Discover, verify, dry-run, apply |
+| 7 | [Tests](#tests) | Run the test suite |
+
+---
 
 ## Features
 
-- Fare, Tatkal, GST, surcharge, and refund calculations
-- Local static train timetables for routes and fare calculation
-- Live train status and station departure/arrival information
-- PNR status and optional PNR watch notifications
-- Trains-between-stations search and seat availability
-- Interactive terminal interface and JSON CLI output
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>💳 Fares</h3>
+      Fare, Tatkal, GST, surcharge, and refund calculations.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🗓️ Timetables</h3>
+      Local static train timetables for routes and fare calculation.
+    </td>
+    <td width="33%" valign="top">
+      <h3>📡 Live status</h3>
+      Live train status and station departure/arrival information.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🎫 PNR</h3>
+      PNR status and optional PNR watch notifications.
+    </td>
+    <td valign="top">
+      <h3>🔎 Search</h3>
+      Trains-between-stations search and seat availability.
+    </td>
+    <td valign="top">
+      <h3>🖥️ Two interfaces</h3>
+      Interactive terminal interface and JSON CLI output.
+    </td>
+  </tr>
+</table>
 
 ```mermaid
 flowchart LR
@@ -55,35 +89,45 @@ flowchart LR
     PNR --> Output
 ```
 
+---
+
 ## Requirements
 
 - Python 3.10 or newer
 - Windows PowerShell is used by the included setup examples
-- Virtual environment dependencies installed from `requirements.txt`, when present
-
-Activate the existing virtual environment:
-
-```powershell
-.\Scripts\Activate.ps1
-```
-
-Run the interactive application:
-
-```powershell
-python main.py
-```
+- Dependencies installed from `requirements.txt`, when present
 
 ## Quick Start
 
 ```powershell
+# Get the code
+git clone https://github.com/raveendra47/RAILCLI.git
+cd RAILCLI
+
+# Create and activate a virtual environment
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+
 # Install dependencies
 pip install -r requirements.txt
 
-# Run the application
+# Run the interactive application
 python main.py
 ```
 
+---
+
 ## CLI Examples
+
+### 🎟️ Ticket-counter cheat sheet
+
+| I want to... | Command |
+|---|---|
+| Calculate a fare | `python main.py fare 02545 DJ GHUM 2S` |
+| Check where a train is | `python main.py status 02545` |
+| See a station's departures/arrivals | `python main.py station DJ 12` |
+| Find trains between two stations | `python main.py trains DJ GHUM` |
+| Look up a PNR | `python main.py pnr <10-digit-pnr>` |
 
 <details open>
 <summary><b>💳 Fare calculation</b></summary>
@@ -114,6 +158,8 @@ python main.py pnr <10-digit-pnr>
 
 </details>
 
+---
+
 ## Static Train Datasets
 
 Timetable JSON files are stored in `data/Trains/`:
@@ -126,6 +172,8 @@ Timetable JSON files are stored in `data/Trains/`:
 | Vande Bharat | `data/Trains/Vande_Bharat.json` |
 
 Train/category mappings are stored in `data/processed/categorized_trains.json`.
+
+---
 
 ## End-to-End Dataset Update Guide
 
@@ -145,8 +193,10 @@ flowchart TD
     L --> M[Run CLI smoke tests]
 ```
 
+> Work through the six stops below in order. Each one matches a step in the flowchart.
+
 <details open>
-<summary><b>1️⃣ Discover source trains</b></summary>
+<summary><b>🚉 Stop 1 of 6: Discover source trains</b></summary>
 
 ```powershell
 python -m src.scrapers.discover_category_trains --category "Passenger/Local"
@@ -165,7 +215,7 @@ Discovery generates category-specific train lists and JSON/Markdown reports.
 </details>
 
 <details>
-<summary><b>2️⃣ Review discovery results</b></summary>
+<summary><b>🚉 Stop 2 of 6: Review discovery results</b></summary>
 
 Review the `*_discovery_report.md` file for:
 
@@ -179,7 +229,7 @@ Removed trains are ignored and retained in the local timetable datasets.
 </details>
 
 <details>
-<summary><b>3️⃣ Verify actionable timetables</b></summary>
+<summary><b>🚉 Stop 3 of 6: Verify actionable timetables</b></summary>
 
 ```powershell
 python -m src.scrapers.verify_actionable_trains --category "Passenger/Local"
@@ -192,7 +242,7 @@ Verification creates `*_actionable_verification.json` and `*_actionable_verifica
 </details>
 
 <details>
-<summary><b>4️⃣ Preview with a dry-run</b></summary>
+<summary><b>🚉 Stop 4 of 6: Preview with a dry-run</b></summary>
 
 ```powershell
 python -m src.scrapers.apply_category_updates --category "Passenger/Local" --dry-run
@@ -205,7 +255,7 @@ Dry-runs fetch and validate schedules but do not modify files.
 </details>
 
 <details>
-<summary><b>5️⃣ Apply one category</b></summary>
+<summary><b>🚉 Stop 5 of 6: Apply one category</b></summary>
 
 ```powershell
 python -m src.scrapers.apply_category_updates --category "Passenger/Local" --apply
@@ -218,7 +268,7 @@ Apply operations update valid schedules, category mappings, and create timestamp
 </details>
 
 <details>
-<summary><b>6️⃣ Validate and publish</b></summary>
+<summary><b>🏁 Stop 6 of 6: Validate and publish</b></summary>
 
 ```powershell
 python main.py fare 02545 DJ GHUM 2S
@@ -227,12 +277,14 @@ python -m unittest discover -s tests
 
 git status --short
 git diff --stat
-git push origin feature/train-data-updater-v2
+git push origin <your-branch>
 ```
 
 Review apply reports and backups before committing large dataset changes.
 
 </details>
+
+---
 
 ## Tests
 
@@ -242,4 +294,4 @@ python -m unittest discover -s tests
 
 ## Architecture
 
-See `ARCHITECTURE.md` for project structure, service layers, static datasets, and CLI flow.
+See [`ARCHITECTURE.md`](ARCHITECTURE.md) for project structure, service layers, static datasets, and CLI flow.
