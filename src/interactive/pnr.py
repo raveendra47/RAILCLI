@@ -94,7 +94,7 @@ def interactive_pnr(initial_pnr: str | None = None) -> dict | None:
         "lookup_msg": f"Fetching PNR {start_pnr}..." if start_pnr else "Enter a 10-digit PNR & press Enter",
         "lookup_id": 0,
         "pax_scroll": 0,
-        "watch_row": 0,  # 0:Trigger, 1:Interval, 2:MaxPolls, 3:Channels
+        "watch_row": 0,
         "trigger_idx": 0,
         "interval_idx": 1,
         "max_polls_idx": 0,
@@ -324,7 +324,6 @@ def interactive_pnr(initial_pnr: str | None = None) -> dict | None:
         app = app_ref[0]
         return app.layout.current_window if app is not None else pnr_win
 
-    # ── Renderers ──
     def _top_nav():
         return render_top_nav_bar("pnr", frame_w)
 
@@ -488,10 +487,17 @@ def interactive_pnr(initial_pnr: str | None = None) -> dict | None:
             return lines_to_ft(box_lines("PASSENGER STATUS & BERTHS", rows, w_pax, bot_h, focused=focused))
 
         passengers = data.get("passengers") or []
-        w_num, w_coach, w_berth, w_trend = 5, 8, 8, 9
-        rem_w = max(18, iw - w_num - w_coach - w_berth - w_trend - 5)
+        show_pred = any(
+            (p.get("kind") or norm_kind(p.get("current_status"))) in (WL, RAC)
+            and (p.get("prediction_percentage") is not None or p.get("prediction"))
+            for p in passengers
+        )
+        w_num, w_coach, w_berth, w_trend = 5, 7, 7, 9
+        w_pred = 9 if show_pred else 0
+        n_cols = 7 if show_pred else 6
+        rem_w = max(18, iw - w_num - w_coach - w_berth - w_trend - w_pred - (n_cols - 1))
         w_book, w_curr = rem_w // 2, rem_w - rem_w // 2
-        col_ws = [w_num, w_book, w_curr, w_coach, w_berth, w_trend]
+        col_ws = [w_num, w_book, w_curr, w_coach, w_berth, w_trend] + ([w_pred] if show_pred else [])
 
         def _rl(cells, styles):
             out = []
@@ -509,7 +515,8 @@ def interactive_pnr(initial_pnr: str | None = None) -> dict | None:
                 out.append((th["border"], H * cw))
             return out
 
-        rows = [_rl(["#", "BOOKING", "CURRENT", "COACH", "BERTH", "TREND"], [th["title"]] * 6), _ru()]
+        headers = ["#", "BOOKING", "CURRENT", "COACH", "BERTH", "TREND"] + (["CHANCE"] if show_pred else [])
+        rows = [_rl(headers, [th["title"]] * n_cols), _ru()]
         max_data = max(1, inner_h - 4)
         if passengers:
             scroll = max(0, min(scroll, max(0, len(passengers) - max_data)))
@@ -518,12 +525,31 @@ def interactive_pnr(initial_pnr: str | None = None) -> dict | None:
             for offset, p in enumerate(passengers[scroll:scroll + max_data]):
                 num = str(p.get("number") if p.get("number") is not None else scroll + offset + 1)
                 b_st, c_st = str(p.get("booking_status") or EM), str(p.get("current_status") or EM)
-                coach, berth = str(p.get("coach") or EM), str(p.get("berth") or EM)
-                tr_lbl, tr_sty = _trend_pt(b_st, c_st, p.get("kind"), th)
-                rows.append(_rl(
-                    [num, b_st, c_st, coach, berth, tr_lbl],
-                    [th["accent_alt"], th["text"], _status_pt_style(c_st, p.get("kind"), th), th["accent_alt"] if coach != EM else th["dim"], th["text"] if berth != EM else th["dim"], tr_sty],
-                ))
+                kind = str(p.get("kind") or norm_kind(c_st))
+                coach = EM if kind == WL else str(p.get("coach") or EM)
+                berth = EM if kind in (WL, RAC) else str(p.get("berth") or EM)
+                tr_lbl, tr_sty = _trend_pt(b_st, c_st, kind, th)
+                row_c = [num, b_st, c_st, coach, berth, tr_lbl]
+                row_s = [
+                    th["accent_alt"],
+                    th["text"],
+                    _status_pt_style(c_st, kind, th),
+                    th["accent_alt"] if coach != EM else th["dim"],
+                    th["text"] if berth != EM else th["dim"],
+                    tr_sty,
+                ]
+                if show_pred:
+                    pct = p.get("prediction_percentage")
+                    if kind in (WL, RAC) and pct is not None:
+                        row_c.append(f"{pct}%")
+                        row_s.append(th["ok"] if int(pct) >= 70 else (th["warn"] if int(pct) >= 40 else th["err"]))
+                    elif kind in (WL, RAC) and p.get("prediction"):
+                        row_c.append(trunc(str(p["prediction"]), 7))
+                        row_s.append(th["warn"])
+                    else:
+                        row_c.append(EM)
+                        row_s.append(th["dim"])
+                rows.append(_rl(row_c, row_s))
         elif data.get("statuses"):
             rows.append([(th["text"], "  Statuses: " + ", ".join(str(s) for s in data["statuses"]))])
         else:

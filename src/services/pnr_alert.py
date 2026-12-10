@@ -99,6 +99,16 @@ def _status_emoji(kind: str | None) -> str:
     }.get(kind or "", "ℹ️")
 
 
+def _pred_label(p: dict) -> str:
+    pred = p.get("prediction")
+    if pred:
+        return str(pred)
+    pct = p.get("prediction_percentage")
+    if pct is not None:
+        return f"{pct}% Chance"
+    return ""
+
+
 def format_alert_message(event: dict) -> tuple[str, str]:
     """Format a PNR alert event into a plain-text (subject, body) pair."""
     pnr = event.get("pnr", "")
@@ -139,9 +149,12 @@ def format_alert_message(event: dict) -> tuple[str, str]:
         for i, p in enumerate(passengers, 1):
             num = p.get("number") if p.get("number") is not None else i
             cur = p.get("current_status") or p.get("kind") or "?"
+            kind = p.get("kind") or norm_kind(cur)
             cb = "/".join(x for x in (p.get("coach"), p.get("berth")) if x)
             extra = f" ({cb})" if cb else ""
-            lines.append(f"Passenger {num}: {cur}{extra}")
+            pred_s = _pred_label(p) if kind in (WL, RAC) else ""
+            pred_part = f" [{pred_s}]" if pred_s else ""
+            lines.append(f"Passenger {num}: {cur}{extra}{pred_part}")
 
     return subject, "\n".join(lines)
 
@@ -207,6 +220,13 @@ def format_telegram_html(event: dict) -> str:
             cb = " · ".join(esc(x) for x in (p.get("coach"), p.get("berth")) if x)
             if cb:
                 details.append(cb)
+            if kind in (WL, RAC):
+                pred_s = _pred_label(p)
+                c_stat = p.get("confirm_status")
+                if pred_s and c_stat and str(c_stat).lower() not in pred_s.lower():
+                    details.append(f"{esc(pred_s)} · {esc(c_stat)}")
+                elif pred_s:
+                    details.append(esc(pred_s))
             extra = f"  <i>({', '.join(details)})</i>" if details else ""
             lines.append(f"• P{num}: {badge} <b>{esc(cur)}</b>{extra}")
 

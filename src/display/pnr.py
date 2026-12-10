@@ -119,6 +119,20 @@ def _trend_text(booking_status, current_status, kind=None) -> Text:
     return Text(lbl, style=style)
 
 
+def _pred_text(p: dict, kind: str) -> Text:
+    if kind not in (WL, RAC):
+        return Text(EM, style="dim")
+    pct = p.get("prediction_percentage")
+    if pct is not None:
+        lbl = f"{pct}%"
+        sty = "bold green" if int(pct) >= 70 else ("bold yellow" if int(pct) >= 40 else "bold red")
+        return Text(lbl, style=sty)
+    pred = str(p.get("prediction") or "").strip()
+    if pred:
+        return Text(pred[:10], style="bold yellow")
+    return Text(EM, style="dim")
+
+
 def print_pnr_result(data: dict) -> None:
     """Render a PNR lookup dictionary as a redesigned cyan/amber rich panel."""
     pnr = str(data.get("pnr") or "")
@@ -154,7 +168,6 @@ def print_pnr_result(data: dict) -> None:
         chart_badge_lbl, chart_style = "UNKNOWN", "dim"
         chart_val = Text(EM, style="dim")
 
-    # Header strip
     top_strip = Text()
     top_strip.append(f"[PNR: {pnr}]  ", style="bold bright_cyan")
     top_strip.append(train_str.upper(), style="bold yellow")
@@ -167,7 +180,6 @@ def print_pnr_result(data: dict) -> None:
     top_strip.append(chart_badge_lbl, style=chart_style)
     top_strip.append(" ]", style="dim white")
 
-    # Visual route strip
     route_line = Text("  ")
     if frm_code:
         route_line.append(f"[{frm_code}] ", style="bold bright_cyan")
@@ -179,7 +191,6 @@ def print_pnr_result(data: dict) -> None:
     if to_name:
         route_line.append(to_name, style="bold yellow")
 
-    # Compact 2-column metadata grid
     meta = Table.grid(padding=(0, 3))
     meta.add_column()
     meta.add_column()
@@ -197,6 +208,11 @@ def print_pnr_result(data: dict) -> None:
     parts: list = [top_strip, Text(""), route_line, Text(""), meta]
 
     if passengers:
+        has_pred = any(
+            (p.get("kind") or norm_kind(p.get("current_status"))) in (WL, RAC)
+            and (p.get("prediction_percentage") is not None or p.get("prediction"))
+            for p in passengers
+        )
         tbl = Table(
             box=_INNER_BOX,
             show_header=True,
@@ -211,21 +227,27 @@ def print_pnr_result(data: dict) -> None:
         tbl.add_column("COACH", justify="center", no_wrap=True)
         tbl.add_column("BERTH", justify="center", no_wrap=True)
         tbl.add_column("TREND", justify="center", no_wrap=True)
+        if has_pred:
+            tbl.add_column("CHANCE", justify="center", no_wrap=True)
 
         for idx, p in enumerate(passengers, 1):
             num = str(p.get("number") if p.get("number") is not None else idx)
             b_st = str(p.get("booking_status") or EM)
             c_st = str(p.get("current_status") or EM)
-            coach = str(p.get("coach") or EM)
-            berth = str(p.get("berth") or EM)
-            tbl.add_row(
+            kind = str(p.get("kind") or norm_kind(c_st))
+            coach = EM if kind == WL else str(p.get("coach") or EM)
+            berth = EM if kind in (WL, RAC) else str(p.get("berth") or EM)
+            row_vals: list = [
                 num,
                 b_st,
-                _status_text(c_st, p.get("kind")),
+                _status_text(c_st, kind),
                 Text(coach, style="bold bright_cyan" if coach != EM else "dim"),
                 Text(berth, style="bold white" if berth != EM else "dim"),
-                _trend_text(b_st, c_st, p.get("kind")),
-            )
+                _trend_text(b_st, c_st, kind),
+            ]
+            if has_pred:
+                row_vals.append(_pred_text(p, kind))
+            tbl.add_row(*row_vals)
         parts.append(Text(""))
         parts.append(tbl)
     elif data.get("statuses"):
