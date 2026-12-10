@@ -295,21 +295,3 @@ python -m unittest discover -s tests
 ## Architecture
 
 See [`ARCHITECTURE.md`](ARCHITECTURE.md) for project structure, service layers, static datasets, and CLI flow.
-
-## 🌐 Web page
-
-The complete fare, refund, and PNR interface is published through GitHub Pages from `docs/`.
-
-- GitHub Pages URL: `https://raveendra47.github.io/RAILCLI/`
-- Static PNR snapshots: the page can read `docs/pnr_state.json`.
-- Live fare, refund, train, station, and PNR results require `live_server.py` or a separately hosted API.
-
-Run the local web interface:
-
-```powershell
-python live_server.py
-```
-
-GitHub Pages deployment runs automatically on every push to `main` through `.github/workflows/pages.yml`.
-
-For a public live API, deploy `live_server.py` to a Python hosting service, then set the `<meta name="rail-api-base">` value in `docs/index.html` to the HTTPS API origin.
