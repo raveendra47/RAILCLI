@@ -6,7 +6,8 @@
 (function () {
   "use strict";
 
-  const API_BASE = window.location.protocol === "file:" ? "http://127.0.0.1:8765" : "";
+  const configuredApiBase = (document.querySelector('meta[name="rail-api-base"]')?.content || "").trim().replace(/\/$/, "");
+  const API_BASE = configuredApiBase || (window.location.protocol === "file:" ? "http://127.0.0.1:8765" : "");
   const TOOLS = ["fare", "refund", "live", "station", "trains", "pnr", "catalog"];
 
   const state = {
@@ -1142,39 +1143,88 @@
         </div>
 
         <div class="boarding-body">
-          ${d.no_refund
-            ? `<div class="alert-box alert-error" style="margin-bottom:14px;">${Icons.get("alert")}<div>${esc(d.cancellation_note)}</div></div>`
-            : `<div class="alert-box alert-info" style="margin-bottom:14px;">${Icons.get("shieldCheck")}<div>${esc(d.cancellation_note)}</div></div>`}
+          ${d.note ? `<div class="alert-box alert-info">${Icons.get("info")}<div>${esc(d.note)}</div></div>` : ""}
+          ${pax.length
+            ? `<div class="table-scroll">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Passenger</th>
+                      <th>Booking Status</th>
+                      <th>Current Status</th>
+                      <th>Coach</th>
+                      <th>Berth</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    ${pax
+                      .map(
+                        (p) => `
+                          <tr>
+                            <td><strong>Pax ${esc(p.number)}</strong></td>
+                            <td>${esc(p.booking_status || "-")}</td>
+                            <td><span class="status-badge ${statusClass(p.current_status || p.kind)}">${esc(p.current_status || "-")}</span></td>
+                            <td><span style="font-family:var(--font-mono);font-weight:700;">${esc(p.coach || "-")}</span></td>
+                            <td><span style="font-family:var(--font-mono);font-weight:700;">${esc(p.berth || "-")}</span></td>
+                          </tr>`
+                      )
+                      .join("")}
+                  </tbody>
+                </table>
+              </div>`
+            : `<div class="alert-box alert-info">${Icons.get("info")}<div>Statuses: ${esc((d.statuses || []).join(", ") || "N/A")}</div></div>`}
 
-          <div class="kpi-grid">
-            <div class="kpi-box"><div class="kpi-label">Total Paid</div><div class="kpi-value">${fmtINR(d.total_paid, 2)}</div></div>
-            <div class="kpi-box"><div class="kpi-label">Cancel Charge / Pax</div><div class="kpi-value">${fmtINR(d.cancellation_charge_per_pax, 2)}</div></div>
-            <div class="kpi-box"><div class="kpi-label">Cancel GST / Pax</div><div class="kpi-value">${fmtINR(d.cancellation_gst_per_pax, 2)}</div></div>
-            <div class="kpi-box"><div class="kpi-label">Net Refund / Pax</div><div class="kpi-value" style="color:var(--green-500);">${fmtINR(d.net_refund_per_pax, 2)}</div></div>
-          </div>
-
-          <div class="table-scroll">
-            <table class="breakdown-table">
-              <thead><tr><th>Deduction / Component</th><th class="num-col">Amount</th></tr></thead>
-              <tbody>
-                <tr><td>Total Ticket Paid (${esc(d.num_passengers)} pax)</td><td class="num-col">${fmtINR(d.total_paid, 2)}</td></tr>
-                ${d.non_refundable_fees ? `<tr><td>Non-refundable IRCTC Convenience + PG Fee</td><td class="num-col">${fmtINR(d.non_refundable_fees, 2)}</td></tr>` : ""}
-                ${forfeitedRows}
-                <tr><td>Cancellation Clerkage / Deduction (${esc(d.num_passengers)} × ${fmtINR(d.cancellation_charge_per_pax, 2)})</td><td class="num-col">${fmtINR((d.cancellation_charge_per_pax || 0) * (d.num_passengers || 1), 2)}</td></tr>
-                <tr><td>GST on Cancellation Charge</td><td class="num-col">${fmtINR((d.cancellation_gst_per_pax || 0) * (d.num_passengers || 1), 2)}</td></tr>
-                <tr><td><strong>Final Refund to Bank / Wallet</strong></td><td class="num-col" style="color:var(--green-500);"><strong>${fmtINR(netTotal, 2)}</strong></td></tr>
-              </tbody>
-            </table>
+          <div class="chip-row" style="margin-top:14px;">
+            <button type="button" class="btn btn-ghost btn-sm" id="pnrJumpFare">${Icons.get("fare")} Exact Fare</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="pnrJumpRefund">${Icons.get("refund")} Refund Estimate</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="pnrJumpLive">${Icons.get("live")} Track Live Train</button>
           </div>
         </div>
       </div>`;
 
-    Anim.animateNumber($("#refundHeroTotal"), state.refundPrevTotal, netTotal, {
-      prefix: "₹",
-      decimals: Number.isInteger(netTotal) ? 0 : 2,
+    Anim.animateListStagger(out, "tbody tr", 28);
+
+    const trainNo = extractTrainNumber(d.train_number || "");
+    const fromCode = extractStationCode(d.source_station || "");
+    const toCode = extractStationCode(d.destination_station || "");
+    const clsCode = String(d.travel_class || "3A").trim().toUpperCase();
+    const quotaCode = String(d.quota || "GN").trim().toUpperCase().includes("TQ") ? "TATKAL" : "GN";
+
+    const ttBtn = $("#pnrOpenTimetable");
+    if (ttBtn) ttBtn.addEventListener("click", () => openTrainDrawer(trainNo));
+
+    $("#pnrJumpFare").addEventListener("click", () => {
+      if (trainNo) $("#fareTrain").value = trainNo;
+      if (fromCode) $("#fareFrom").value = fromCode;
+      if (toCode) $("#fareTo").value = toCode;
+      if (trainNo) hydrateTrainSelection(trainNo, "fare", { preserveStations: true });
+      $("#fareClass").value = clsCode;
+      $("#fareQuota").value = quotaCode;
+      $("#fareAdults").value = String(Math.max(1, pax.length));
+      switchTool("fare");
+      $("#fareForm").requestSubmit();
     });
-    state.refundPrevTotal = netTotal;
-    Anim.animateListStagger(out, ".kpi-box, tbody tr", 28);
+
+    $("#pnrJumpRefund").addEventListener("click", () => {
+      if (trainNo) $("#refundTrain").value = trainNo;
+      if (fromCode) $("#refundFrom").value = fromCode;
+      if (toCode) $("#refundTo").value = toCode;
+      if (trainNo) hydrateTrainSelection(trainNo, "refund", { preserveStations: true });
+      $("#refundClass").value = clsCode;
+      $("#refundQuota").value = quotaCode;
+      $("#refundPax").value = String(Math.max(1, pax.length));
+      const firstKind = String(pax[0]?.kind || "").toUpperCase();
+      $("#refundStatus").value = firstKind.includes("WL") ? "waitlisted" : firstKind.includes("RAC") ? "rac" : "confirmed";
+      setRefundMode("ticket");
+      switchTool("refund");
+      $("#refundForm").requestSubmit();
+    });
+
+    $("#pnrJumpLive").addEventListener("click", () => {
+      if (trainNo) $("#liveTrain").value = trainNo;
+      switchTool("live");
+      if (trainNo) $("#liveForm").requestSubmit();
+    });
   }
 
   /* ------------------------------------------------------------------
@@ -1528,6 +1578,7 @@
                         const st = formatStationStatus(t);
                         const pfLabel = t.platform ? String(t.platform).replace(/^PF\s*/i, "PF ") : "PF -";
                         const isTimetable = t.source === "timetable";
+
                         const srcTag = isTimetable
                           ? "Timetable"
                           : t.source === "live_ry"
@@ -2051,7 +2102,25 @@
       setButtonLoading(btn, true, "Fetching PNR…");
       renderSkeleton(out, 4);
       try {
-        const data = await apiGet("/api/pnr", { pnr });
+        let data;
+        try {
+          data = await apiGet("/api/pnr", { pnr });
+        } catch (liveErr) {
+          const cached = await fetch("./pnr_state.json", { cache: "no-store" }).then((r) => r.ok ? r.json() : {}).catch(() => ({}));
+          if (cached && cached[pnr]) {
+            data = {
+              found: true,
+              pnr,
+              source: "cached",
+              statuses: cached[pnr].statuses || [],
+              passengers: Object.entries(cached[pnr].map || {}).map(([number, status]) => ({ number, current_status: status, booking_status: status })),
+              note: "Showing the latest locally saved PNR snapshot. Live API connection is unavailable.",
+              updated_at: cached[pnr].updated_at,
+            };
+          } else {
+            throw liveErr;
+          }
+        }
         saveRecentPnr(pnr);
         renderPnrResult(data);
       } catch (err) {
