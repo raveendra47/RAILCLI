@@ -4,6 +4,7 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime as _dt
+from typing import Any
 
 from prompt_toolkit import Application
 from prompt_toolkit.buffer import Buffer
@@ -148,9 +149,9 @@ def _status_pt_style(text):
         return "bold fg:ansibrightcyan"
     if s.startswith("WL") or s.startswith("RAC"):
         return "bold fg:ansiyellow"
-    if s in ("ERR", "REGRET", "CANCELLED"):
+    if s in ("ERR", "REGRET", "CANCELLED", "DEPARTED"):
         return "bold fg:ansired"
-    if s == "ARP":
+    if s in ("ARP", "CHARTED"):
         return "bold fg:ansimagenta"
     if s in (EM, "-", "..."):
         return "fg:ansibrightblack"
@@ -165,9 +166,9 @@ def _status_rich_style(text):
         return "bold bright_cyan"
     if s.startswith("WL") or s.startswith("RAC"):
         return "bold yellow"
-    if s in ("ERR", "REGRET", "CANCELLED"):
+    if s in ("ERR", "REGRET", "CANCELLED", "DEPARTED"):
         return "bold red"
-    if s == "ARP":
+    if s in ("ARP", "CHARTED"):
         return "bold magenta"
     if s in (EM, "-", "..."):
         return "dim"
@@ -245,7 +246,7 @@ def _print_final_matrix(state, stn_names):
         dist_s = "{} km".format(t.get("distance_km", 0))
         dur_s = str(t.get("duration") or EM)
 
-        row_cells = [tn, tname]
+        row_cells: list[str | Text] = [tn, tname]
         t_classes = set(t.get("classes") or [])
         for cls_c in all_classes:
             if cls_c not in t_classes:
@@ -289,7 +290,7 @@ def interactive_trains():
 
     now = _dt.now()
     lock = threading.Lock()
-    state = {
+    state: dict[str, Any] = {
         "year": now.year,
         "month": now.month,
         "day": now.day,
@@ -347,7 +348,7 @@ def interactive_trains():
         state["day"] = d
         return state["year"], state["month"], d
 
-    def _start_search():
+    def _start_search(force_refresh: bool = False):
         c1_raw = _extract_code(from_buffer.text)
         c2_raw = _extract_code(to_buffer.text)
         ok1, v1 = validate_station(c1_raw)
@@ -367,7 +368,6 @@ def interactive_trains():
 
         y, m, d = _date_tuple()
         api_date = f"{y:04d}-{m:02d}-{d:02d}"
-        queried_dmy = f"{d}-{m}-{y}"
         date_label = f"{d:02d}-{m:02d}-{y:04d}"
         quota = _QUOTAS[state["quota_idx"]][0]
 
@@ -385,106 +385,86 @@ def interactive_trains():
             state["sel_train_idx"] = 0
             state["scroll_offset"] = 0
             state["status_mode"] = "fetching"
-            state["status_msg"] = f"Searching trains {v1} -> {v2}..."
+            state["status_msg"] = f"Fetching ConfirmTkt trains {v1} -> {v2} ({date_label}) {BULLET} Quota: {quota}"
             state["done_tasks"] = 0
-            state["total_tasks"] = 0
-            state["current_task"] = ""
+            state["total_tasks"] = 1
+            state["current_task"] = f"{v1}->{v2}"
             state["start_ts"] = time.monotonic()
             state["elapsed"] = 0.0
         _invalidate()
 
         def worker():
-            results = tb.find_trains(v1, v2)
+            res = tb.find_trains_live(
+                v1,
+                v2,
+                api_date,
+                quota=quota,
+                seat_availability=sa,
+                force_refresh=force_refresh,
+            )
             with lock:
                 if state["search_id"] != my_id:
                     return
-                if not results:
-                    state["status_mode"] = "empty"
-                    state["status_msg"] = f"No trains found from {v1} to {v2} on {date_label}"
-                    state["elapsed"] = time.monotonic() - state["start_ts"]
+                state["elapsed"] = time.monotonic() - state["start_ts"]
+
+                if res.get("error"):
+                    state["status_mode"] = "error"
+                    state["status_msg"] = f"ConfirmTkt error: {res['error']}"
+                    state["done_tasks"] = 1
                     _invalidate()
                     return
+
+                results = res.get("trains") or []
+                if not results:
+                    extra = f" ({res['error_message']})" if res.get("error_message") else ""
+                    state["status_mode"] = "empty"
+                    state["status_msg"] = f"No trains found from {v1} to {v2} on {date_label}{extra}"
+                    state["done_tasks"] = 1
+                    _invalidate()
+                    return
+
+                # Populate station names from ConfirmTkt if missing from local index
+                first_t = results[0]
+                if first_t.get("from_stn_name") and v1 not in stn_names:
+                    stn_names[v1] = first_t["from_stn_name"]
+                if first_t.get("to_stn_name") and v2 not in stn_names:
+                    stn_names[v2] = first_t["to_stn_name"]
 
                 cls_set = set()
                 for t in results:
                     for c in t.get("classes", []):
-                        if c not in ("GS", "2S"):
+                        if c != "GS":
                             cls_set.add(c)
                 all_classes = sorted(cls_set, key=lambda c: (_CLASS_ORDER.get(c, 99), c))
 
                 avails = {}
-                jobs = []
                 for t in results:
                     tn = str(t["train_number"])
+                    t_avail = t.get("availability") or {}
                     avails[tn] = {}
                     for c in t.get("classes", []):
                         if c in cls_set:
-                            avails[tn][c] = "..."
-                            jobs.append((tn, c))
+                            entry = t_avail.get(c) or {}
+                            avails[tn][c] = str(entry.get("status") or EM)
 
                 state["trains"] = results
                 state["all_classes"] = all_classes
                 state["avails"] = avails
-                state["total_tasks"] = len(jobs)
-                state["done_tasks"] = 0
-                if not jobs:
-                    state["status_mode"] = "done"
-                    state["status_msg"] = f"Found {len(results)} trains (no reserved classes)"
-                    state["elapsed"] = time.monotonic() - state["start_ts"]
-                    _invalidate()
-                    return
-                state["status_msg"] = (
-                    f"Fetching availability for {len(results)} trains ({len(all_classes)} classes) "
-                    f"{BULLET} Quota: {quota}"
-                )
-            _invalidate()
-
-            with ThreadPoolExecutor(max_workers=5) as pool:
-                fut_map = {
-                    pool.submit(sa.get_availability, tn, api_date, v1, v2, c, quota): (tn, c)
-                    for tn, c in jobs
-                }
-                for fut in as_completed(fut_map):
-                    tn, c = fut_map[fut]
-                    try:
-                        r = fut.result()
-                        if r.get("error"):
-                            status_val = "ARP" if quota == "TQ" and "ARP" in str(r["error"]) else "ERR"
-                        else:
-                            dates_list = r.get("dates") or []
-                            sd = next((item for item in dates_list if item.get("date") == queried_dmy), None)
-                            if sd is None:
-                                sd = dates_list[0] if dates_list else None
-                            status_val = str(sd.get("status", "ERR")) if sd else "ERR"
-                    except Exception:
-                        status_val = "ERR"
-
-                    with lock:
-                        if state["search_id"] != my_id:
-                            return
-                        state["avails"].setdefault(tn, {})[c] = status_val
-                        state["done_tasks"] += 1
-                        state["current_task"] = f"{tn} {BULLET} {c}"
-                        state["elapsed"] = time.monotonic() - state["start_ts"]
-                    _invalidate()
-
-            with lock:
-                if state["search_id"] != my_id:
-                    return
+                state["done_tasks"] = 1
+                state["total_tasks"] = 1
                 state["status_mode"] = "done"
-                state["elapsed"] = time.monotonic() - state["start_ts"]
                 state["status_msg"] = (
-                    f"Fetching availability for {len(results)} trains ({len(all_classes)} classes) "
-                    f"{BULLET} Quota: {quota}"
+                    f"Loaded {len(results)} trains ({len(all_classes)} classes) "
+                    f"{BULLET} Quota: {quota} {BULLET} ConfirmTkt"
                 )
             _invalidate()
 
         threading.Thread(target=worker, daemon=True).start()
 
-    def _start_detail_fetch(train_obj, quotas_list):
+    def _start_detail_fetch(train_obj, quotas_list, force_refresh: bool = False):
         tnum = str(train_obj["train_number"])
         avail_classes = sorted(
-            [c for c in (train_obj.get("classes") or []) if c not in ("GS", "2S")],
+            [c for c in (train_obj.get("classes") or []) if c != "GS"],
             key=lambda c: (_CLASS_ORDER.get(c, 99), c),
         )
         y, m, d = _date_tuple()
@@ -521,7 +501,9 @@ def interactive_trains():
             return
 
         def worker():
-            results_map = {c: [None] * len(quotas_list) for c in avail_classes}
+            if force_refresh:
+                sa.clear_cache(frm, to)
+            results_map: dict[str, list[dict | None]] = {c: [None] * len(quotas_list) for c in avail_classes}
             jobs = [(c, qi, q) for c in avail_classes for qi, q in enumerate(quotas_list)]
             with ThreadPoolExecutor(max_workers=5) as pool:
                 fut_map = {
@@ -777,14 +759,12 @@ def interactive_trains():
         rows = [[]]
         for r in range(3):
             line = []
-            # Left column: 0, 1, 2
             l_code, l_name = _QUOTAS[r]
             l_sel = r == q_idx
             l_sty = "bold fg:ansiyellow" if l_sel else "fg:ansiwhite"
             l_pref = f" {PTR} " if l_sel else "   "
             line.append((l_sty, _trunc(f"{l_pref}{l_code} - {l_name}", left_w).ljust(left_w)))
 
-            # Right column: 3, 4, 5
             ri = r + 3
             r_code, r_name = _QUOTAS[ri]
             r_sel = ri == q_idx
@@ -883,7 +863,6 @@ def interactive_trains():
             ])
             return _lines_to_ft(_box_lines("AVAILABLE TRAINS & SEAT MATRIX", rows, inner_w, matrix_h, focused=focused))
 
-        # Dynamic column widths spanning exact `iw`
         n_cls = len(all_classes)
         w_trn = 8
         w_dep = 7
@@ -929,7 +908,6 @@ def interactive_trains():
         hdr_styles = ["bold fg:ansiwhite"] * len(hdr_cells)
         rows = [_row_line(hdr_cells, hdr_styles), _rule()]
 
-        # Reserve 2 rows at bottom for rule + legend
         max_data_rows = max(1, inner_h - 4)
         sel_idx = max(0, min(sel_idx, len(trains) - 1))
         if sel_idx < scroll:
@@ -998,7 +976,6 @@ def interactive_trains():
             rows = [[], [("bold fg:ansired", f"  {err_msg}")]]
             return _lines_to_ft(_box_lines(title, rows, width, height, focused=focused))
 
-        # Discover canonical date headers from first non-empty response
         canon = []
         for cq in detail_data.values():
             for qr in cq:
@@ -1021,7 +998,6 @@ def interactive_trains():
         n_divs = 2 + n_days + 1 - 1
         w_day = max(8, (iw - w_cls - w_qta - w_fare - n_divs) // n_days)
         col_ws = [w_cls, w_qta] + [w_day] * n_days + [w_fare]
-        # Absorb remainder into fare column
         rem = iw - sum(col_ws) - n_divs
         if rem > 0:
             col_ws[-1] += rem
@@ -1065,12 +1041,13 @@ def interactive_trains():
                     cells = [cls_lbl, q_code] + [err_s] * n_days + [EM]
                     styles = ["bold fg:ansibrightcyan", "fg:ansiyellow"] + [_status_pt_style(err_s)] * n_days + ["fg:ansibrightblack"]
                 else:
-                    dmap = {str(d.get("date", "")): str(d.get("status", EM)) for d in (qr.get("dates") or [])}
+                    dlist = qr.get("dates") or []
+                    dmap = {str(d.get("date", "")): str(d.get("status", EM)) for d in dlist}
                     c_dates = [str(d.get("date", "")) for d in canon]
                     day_vals = [dmap.get(cd, EM) for cd in c_dates] if c_dates else [EM] * n_days
                     while len(day_vals) < n_days:
                         day_vals.append(EM)
-                    first_fare = (qr.get("dates") or [{}])[0].get("total_fare", 0)
+                    first_fare = next((d.get("total_fare", 0) for d in dlist if d.get("total_fare")), 0)
                     fare_s = f"{RS}{int(first_fare):,}" if first_fare else EM
                     cells = [cls_lbl, q_code] + day_vals[:n_days] + [fare_s]
                     styles = (
@@ -1270,7 +1247,6 @@ def interactive_trains():
         else:
             _start_search()
 
-    # Date navigation
     @kb.add("left", filter=in_date)
     def _(e):
         _shift_date(-1)
@@ -1313,7 +1289,6 @@ def interactive_trains():
             state["year"], state["month"], state["day"] = n.year, n.month, n.day
         e.app.invalidate()
 
-    # Quota 2-column grid navigation (0..2 left col, 3..5 right col)
     @kb.add("up", filter=in_quota)
     def _(e):
         with lock:
@@ -1336,7 +1311,6 @@ def interactive_trains():
             state["quota_idx"] = (1 - col) * 3 + row
         e.app.invalidate()
 
-    # Matrix row selection
     @kb.add("up", filter=in_matrix)
     def _(e):
         with lock:
@@ -1351,7 +1325,6 @@ def interactive_trains():
                 state["sel_train_idx"] = (state["sel_train_idx"] + 1) % len(state["trains"])
         e.app.invalidate()
 
-    # Detail view quota toggles (keys 1-6)
     for _qi in range(len(_QUOTAS)):
         @kb.add(str(_qi + 1), filter=not_in_text)
         def _(e, qi=_qi):
@@ -1367,7 +1340,6 @@ def interactive_trains():
                 train_obj = state["detail_train"]
             _start_detail_fetch(train_obj, cur_q)
 
-    # Swap & Refresh
     @kb.add("c-s")
     def _(e):
         _do_swap()
@@ -1386,9 +1358,9 @@ def interactive_trains():
             dt_obj = state["detail_train"]
             dq = list(state["detail_quotas"])
         if in_detail and dt_obj is not None:
-            _start_detail_fetch(dt_obj, dq)
+            _start_detail_fetch(dt_obj, dq, force_refresh=True)
         else:
-            _start_search()
+            _start_search(force_refresh=True)
 
     @kb.add("r", filter=not_in_text)
     @kb.add("R", filter=not_in_text)
@@ -1398,9 +1370,9 @@ def interactive_trains():
             dt_obj = state["detail_train"]
             dq = list(state["detail_quotas"])
         if in_detail and dt_obj is not None:
-            _start_detail_fetch(dt_obj, dq)
+            _start_detail_fetch(dt_obj, dq, force_refresh=True)
         else:
-            _start_search()
+            _start_search(force_refresh=True)
 
     @kb.add("backspace", filter=not_in_text)
     def _(e):

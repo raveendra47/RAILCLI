@@ -1,11 +1,11 @@
 import os
 import re
-import json
 import logging
 from prompt_toolkit.completion import Completer, Completion
 from src.paths import PROJECT_ROOT, TIMETABLE_DIR, PROCESSED_DIR
 from src.utils import load_json
 from src.constants import CATEGORY_TO_FILE as _CATEGORY_TO_FILE
+from src.services.seat_availability import SeatAvailability
 
 _TT_DIR = TIMETABLE_DIR
 _CAT_FILE = os.path.join(PROCESSED_DIR, "categorized_trains.json")
@@ -67,11 +67,12 @@ class TrainsBetweenStations:
     @property
     def cat_lookup(self) -> dict:
         if self._cat_lookup is None:
-            self._categories = load_json(self.cat_file)
             self._cat_lookup = {}
-            for cat, trains in self._categories["categories"].items():
-                for tn in trains:
-                    self._cat_lookup[tn] = cat
+            if os.path.exists(self.cat_file):
+                self._categories = load_json(self.cat_file)
+                for cat, trains in (self._categories or {}).get("categories", {}).items():
+                    for tn in trains:
+                        self._cat_lookup[str(tn)] = cat
         return self._cat_lookup
 
     @property
@@ -106,6 +107,34 @@ class TrainsBetweenStations:
                 else:
                     self._tt_cache[category] = {}
         return self._tt_cache[category]
+
+    def find_trains_live(
+        self,
+        from_station: str,
+        to_station: str,
+        date_str: str,
+        quota: str = "GN",
+        seat_availability: SeatAvailability | None = None,
+        force_refresh: bool = False,
+    ) -> dict:
+        """Fetch trains running on date_str with cached seat availability via ConfirmTkt."""
+        sa = seat_availability or SeatAvailability()
+        res = sa.search_route(
+            from_station,
+            to_station,
+            date_str,
+            quota=quota,
+            force_refresh=force_refresh,
+        )
+        if res.get("error"):
+            return res
+
+        cat_map = self.cat_lookup
+        for t in res.get("trains") or []:
+            tn = str(t.get("train_number") or "")
+            if tn and not t.get("category"):
+                t["category"] = cat_map.get(tn, "")
+        return res
 
     def find_trains(self, from_station: str, to_station: str, category: str | None = None) -> list[dict]:
         from_stn = _normalize_station(from_station)
