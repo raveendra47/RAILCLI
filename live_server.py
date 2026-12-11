@@ -1114,11 +1114,17 @@ def run_server(host: str = "127.0.0.1", port: int = 8765, open_browser: bool = F
 
 
 def main() -> None:
+    global WEB_DIR
     parser = argparse.ArgumentParser(description="Local RailTools web server & live bridge")
     parser.add_argument("--host", default="127.0.0.1", help="Bind host (default 127.0.0.1)")
     parser.add_argument("--port", type=int, default=8765, help="Port to listen on (default 8765)")
     parser.add_argument("--open", action="store_true", help="Open the UI in the default browser")
+    parser.add_argument("--web", default=None, help="Folder to serve as the web page (default: ./web)")
     args = parser.parse_args()
+    if args.web:
+        WEB_DIR = os.path.abspath(args.web)
+        if not os.path.isfile(os.path.join(WEB_DIR, "index.html")):
+            parser.error(f"--web folder has no index.html: {WEB_DIR}")
     run_server(host=args.host, port=args.port, open_browser=args.open)
 
 

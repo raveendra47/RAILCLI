@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="rail-api-base" content="">
+  <title>RailTools · Fare, Refund &amp; PNR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#fare" aria-label="RailTools home">
+      <span class="brand-mark"><i></i></span><strong>RailTools</strong>
+    </a>
+    <nav class="tabs" aria-label="Railway tools">
+      <button class="tab active" data-tab="fare" type="button">Fare</button>
+      <button class="tab" data-tab="refund" type="button">Refund</button>
+      <button class="tab" data-tab="pnr" type="button">PNR status</button>
+    </nav>
+  </header>
+
+  <main class="app-shell">
+    <!-- FARE -->
+    <section class="tool active" id="fare-tool">
+      <form id="fare-form" class="panel">
+        <h1>What will the journey cost?</h1>
+        <fieldset class="grp">
+          <legend><b>1</b>Train &amp; route</legend>
+          <div class="field">
+            <label class="lbl" for="fare-train">Train number or name</label>
+            <div class="combo-wrap">
+              <input id="fare-train" type="text" placeholder="12301 or Rajdhani" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fare-train-menu" required>
+              <div id="fare-train-menu" class="combo-menu" role="listbox"></div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field"><span class="lbl">From</span><select id="fare-from" required><option value="">Select train first</option></select></div>
+            <div class="field"><span class="lbl">To</span><select id="fare-to" required><option value="">Select from station first</option></select></div>
+          </div>
+        </fieldset>
+        <fieldset class="grp">
+          <legend><b>2</b>Ticket</legend>
+          <div class="row">
+            <div class="field"><span class="lbl">Class</span><select id="fare-class" required><option value="">Select class</option></select></div>
+            <div class="field"><span class="lbl">Quota</span>
+              <select id="fare-quota"><option value="GN">General</option><option value="TATKAL">Tatkal</option><option value="PREMIUM_TATKAL">Premium Tatkal</option></select></div>
+          </div>
+          <div class="field"><label class="lbl" for="fare-date">Journey date</label><input id="fare-date" type="date"></div>
+        </fieldset>
+        <fieldset class="grp">
+          <legend><b>3</b>Travellers &amp; payment</legend>
+          <div class="row">
+            <div class="field"><label class="lbl" for="fare-adults">Adults</label><input id="fare-adults" type="number" min="1" max="6" value="1"></div>
+            <div class="field"><label class="lbl" for="fare-children">Children</label><input id="fare-children" type="number" min="0" max="6" value="0"></div>
+          </div>
+          <div class="field"><span class="lbl">Convenience fee tier</span>
+              <select id="fare-pmode"><option value="2" data-sub="Lower convenience fee">BHIM / UPI</option><option value="1" data-sub="Higher convenience fee">Cards, net banking &amp; wallets</option></select></div>
+          <div class="row">
+            <div class="field"><span class="lbl">Payment method</span><select id="fare-payment"><option value="upi">UPI</option></select></div>
+            <div class="field"><span class="lbl">Payment gateway</span><select id="fare-gateway"><option value="irctc_ipay">IRCTC iPay</option></select></div>
+          </div>
+        </fieldset>
+        <button class="primary" type="submit">Calculate fare</button>
+      </form>
+      <div id="fare-result" class="result" data-empty="Your fare ticket prints here. Pick a train, route and class to start."></div>
+    </section>
+
+    <!-- REFUND -->
+    <section class="tool" id="refund-tool">
+      <form id="refund-form" class="panel">
+        <h1>How much comes back?</h1>
+        <fieldset class="grp">
+          <legend><b>1</b>Train &amp; route</legend>
+          <div class="field">
+            <label class="lbl" for="refund-train">Train number or name</label>
+            <div class="combo-wrap">
+              <input id="refund-train" type="text" placeholder="12951 or Mumbai Rajdhani" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="refund-train-menu" required>
+              <div id="refund-train-menu" class="combo-menu" role="listbox"></div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field"><span class="lbl">From</span><select id="refund-from" required><option value="">Select train first</option></select></div>
+            <div class="field"><span class="lbl">To</span><select id="refund-to" required><option value="">Select from station first</option></select></div>
+          </div>
+        </fieldset>
+        <fieldset class="grp">
+          <legend><b>2</b>Ticket</legend>
+          <div class="row">
+            <div class="field"><span class="lbl">Class</span><select id="refund-class" required><option value="">Select class</option></select></div>
+            <div class="field"><span class="lbl">Quota</span>
+              <select id="refund-quota"><option value="GN">General</option><option value="TATKAL">Tatkal</option><option value="PREMIUM_TATKAL">Premium Tatkal</option></select></div>
+          </div>
+          <div class="row">
+            <div class="field"><span class="lbl">Ticket status</span>
+              <select id="refund-status"><option value="confirmed">Confirmed</option><option value="rac">RAC</option><option value="waiting">Waitlist</option></select></div>
+            <div class="field"><label class="lbl" for="refund-pax">Passengers</label><input id="refund-pax" type="number" min="1" max="6" value="1"></div>
+          </div>
+        </fieldset>
+        <fieldset class="grp">
+          <legend><b>3</b>Cancellation</legend>
+          <div class="row">
+            <div class="field"><label class="lbl" for="refund-hours">Hours before departure</label><input id="refund-hours" type="number" min="0" step="0.5" value="24"></div>
+            <div class="field"><span class="lbl">Convenience fee tier</span>
+              <select id="refund-pmode"><option value="2" data-sub="Lower convenience fee">BHIM / UPI</option><option value="1" data-sub="Higher convenience fee">Cards, net banking &amp; wallets</option></select></div>
+          </div>
+          <div class="row">
+            <div class="field"><span class="lbl">Payment method</span><select id="refund-payment"><option value="upi">UPI</option></select></div>
+            <div class="field"><span class="lbl">Payment gateway</span><select id="refund-gateway"><option value="irctc_ipay">IRCTC iPay</option></select></div>
+          </div>
+        </fieldset>
+        <button class="primary" type="submit">Calculate refund</button>
+      </form>
+      <div id="refund-result" class="result" data-empty="Your refund slip prints here. Fill in the ticket and cancellation time."></div>
+    </section>
+
+    <!-- PNR -->
+    <section class="tool" id="pnr-tool">
+      <div class="pnr-wrap">
+        <form id="pnr-form" class="panel" autocomplete="off">
+          <h1>Where does my booking stand?</h1>
+          <label class="lbl" for="pnrDigit0">10-digit PNR from your ticket</label>
+          <div class="pnr-entry-row">
+            <div class="pnr-slots" id="pnrDigits" role="group" aria-label="10-digit PNR number">
+              <input id="pnrDigit0" class="pnr-slot" type="text" inputmode="numeric" maxlength="1" pattern="[0-9]" data-pnr-idx="0" aria-label="PNR digit 1">
+              <input class="pnr-slot" type="text" inputmode="numeric" maxlength="1" pattern="[0-9]" data-pnr-idx="1" aria-label="PNR digit 2">
+              <input class="pnr-slot" type="text" inputmode="numeric" maxlength="1" pattern="[0-9]" data-pnr-idx="2" aria-label="PNR digit 3">
+              <input class="pnr-slot" type="text" inputmode="numeric" maxlength="1" pattern="[0-9]" data-pnr-idx="3" aria-label="PNR digit 4">
+              <input class="pnr-slot" type="text" inputmode="numeric" maxlength="1" pattern="[0-9]" data-pnr-idx="4" aria-label="PNR digit 5">
+              <input class="pnr-slot" type="text" inputmode="numeric" maxlength="1" pattern="[0-9]" data-pnr-idx="5" aria-label="PNR digit 6">
+              <input class="pnr-slot" type="text" inputmode="numeric" maxlength="1" pattern="[0-9]" data-pnr-idx="6" aria-label="PNR digit 7">
+              <input class="pnr-slot" type="text" inputmode="numeric" maxlength="1" pattern="[0-9]" data-pnr-idx="7" aria-label="PNR digit 8">
+              <input class="pnr-slot" type="text" inputmode="numeric" maxlength="1" pattern="[0-9]" data-pnr-idx="8" aria-label="PNR digit 9">
+              <input class="pnr-slot" type="text" inputmode="numeric" maxlength="1" pattern="[0-9]" data-pnr-idx="9" aria-label="PNR digit 10">
+            </div>
+            <div class="pnr-btns">
+              <button class="primary pnr-submit" type="submit">Check status</button>
+              <button id="pnr-clear" class="secondary-button" type="button">Clear</button>
+            </div>
+          </div>
+          <div id="recentPnrChips" class="chip-row"></div>
+        </form>
+        <div id="pnr-result" class="result" data-empty="Your booking card shows up here, with passenger berths and quick links to fare and refund."></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="select.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
