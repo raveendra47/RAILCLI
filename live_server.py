@@ -483,7 +483,7 @@ def _compute_refund_response(params: dict[str, str]) -> tuple[dict, int]:
     ok, val = validate_positive_int(params.get("pax") or "1", "Passengers")
     if not ok:
         return {"error": val}, 400
-    pax = val
+    pax = int(val)
 
     # Manual base-fare shortcut (compatible with CLI `cancel` mode)
     base_fare_raw = params.get("base_fare", "").strip()
@@ -558,11 +558,12 @@ def _compute_refund_response(params: dict[str, str]) -> tuple[dict, int]:
         if not ok:
             return {"error": jd}, 400
 
-    payment_mode = None
+    payment_mode: int | None = None
     if params.get("pmode", "").strip():
-        ok, payment_mode = validate_pmode(params["pmode"])
+        ok, pmode_val = validate_pmode(params["pmode"])
         if not ok:
-            return {"error": payment_mode}, 400
+            return {"error": pmode_val}, 400
+        payment_mode = int(pmode_val)
 
     fare = fc.calculate_fare(
         tnum,
@@ -752,8 +753,8 @@ def _merge_station_timetable(result: dict, scode: str, window_hours: int, now_is
 class Handler(BaseHTTPRequestHandler):
     server_version = "RailToolsBridge/2.0"
 
-    def log_message(self, fmt: str, *args) -> None:
-        sys.stderr.write("[%s] %s\n" % (self.log_date_time_string(), fmt % args))
+    def log_message(self, format: str, *args) -> None:  # noqa: A002 (name must match base class)
+        sys.stderr.write("[%s] %s\n" % (self.log_date_time_string(), format % args))
 
     def _send_json(self, payload: dict | list, status: int = 200) -> None:
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
@@ -892,17 +893,19 @@ class Handler(BaseHTTPRequestHandler):
                         self._send_json({"error": jd}, status=400)
                         return
 
-                payment_mode = None
+                payment_mode: int | None = None
                 if params.get("pmode", "").strip():
-                    ok, payment_mode = validate_pmode(params["pmode"])
+                    ok, pmode_val = validate_pmode(params["pmode"])
                     if not ok:
-                        self._send_json({"error": payment_mode}, status=400)
+                        self._send_json({"error": pmode_val}, status=400)
                         return
+                    payment_mode = int(pmode_val)
 
-                ok, adults = validate_positive_int(params.get("adults") or "1", "Adults")
+                ok, adults_val = validate_positive_int(params.get("adults") or "1", "Adults")
                 if not ok:
-                    self._send_json({"error": adults}, status=400)
+                    self._send_json({"error": adults_val}, status=400)
                     return
+                adults = int(adults_val)
 
                 children = 0
                 if params.get("children", "").strip():
