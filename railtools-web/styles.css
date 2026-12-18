@@ -3220,15 +3220,17 @@ button.train-no-pill:hover {
 .station-profile-layout {
   display: grid;
   grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.82fr);
-  align-items: stretch;
+  align-items: start;
   gap: 18px;
 }
 
 .station-nameboard {
   /* Freestanding platform sign silhouette: one upper plate, two full-height posts. */
   position: relative;
+  align-self: start;
   width: 100%;
-  min-height: 300px;
+  height: auto;
+  min-height: 0;
   aspect-ratio: 1.38 / 1;
   padding: 0;
   border: 0;
@@ -3682,18 +3684,6 @@ button.train-no-pill:hover {
 }
 
 @media (max-width: 520px) {
-  .station-nameboard {
-    min-height: 220px;
-    padding: 23px 18px;
-    border-width: 7px;
-  }
-  .station-nameboard::before,
-  .station-nameboard::after {
-    width: 9px;
-  }
-  .station-nameboard::before { left: -16px; }
-  .station-nameboard::after { right: -16px; }
-  .station-nameboard-hindi { font-size: 23px; }
   .station-profile-section,
   .station-profile-card,
   .station-grade-legend {
