@@ -240,14 +240,18 @@ export default {
         }
       });
 
-      if (sourceResponse.status === 404) {
-        return fail(404, "train_not_found", "TrainMate does not have a coach page for this train.", corsOrigin);
+      // Some sites return a branded/soft 404 status while still serving a
+      // valid client-rendered page. Read the body first and trust the actual
+      // TrainMate coach-sequence marker, not the HTTP status alone.
+      const html = await sourceResponse.text();
+      const hasCoachPage = /train coach sequence/i.test(pageText(html));
+      if (sourceResponse.status === 404 && !hasCoachPage) {
+        return fail(502, "upstream_404", "TrainMate returned HTTP 404 and no coach-sequence content for this request. The source page may be blocking server-side requests or using a different route.", corsOrigin);
       }
-      if (!sourceResponse.ok) {
-        return fail(502, "source_error", "TrainMate returned HTTP " + sourceResponse.status + ".", corsOrigin);
+      if (!sourceResponse.ok && !hasCoachPage) {
+        return fail(502, "source_error", "TrainMate returned HTTP " + sourceResponse.status + " without coach-sequence content.", corsOrigin);
       }
 
-      const html = await sourceResponse.text();
       let data;
       try {
         data = normalize(html, number);
