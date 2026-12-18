@@ -23,33 +23,40 @@
   function normalize(payload, number) {
     const list=Array.isArray(payload?.coaches)?payload.coaches:Array.isArray(payload?.sequence)?payload.sequence:[];
     const coaches=list.map((x,i)=>{
-      const code=String(typeof x==="string"?x:(x.code||x.coach||x.name||"")).trim();
-      const label=typeof x==="object"?(x.type||x.class||x.description||""):"";
-      return {code,label:String(label||classes[kind(code)][1]),kind:kind(code,label),position:Number(x.position||x.sequence||i+1),detail:x.detail||""};
+      const code=String(typeof x==="string"?x:(x?.code||x?.coach||x?.name||"")).trim();
+      const label=typeof x==="object"&&x?(x.type||x.class||x.description||""):"";
+      return {code,label:String(label||classes[kind(code)][1]),kind:kind(code,label),position:Number(x?.position||x?.sequence||i+1),detail:x?.detail||""};
     }).filter(x=>x.code);
     if (!coaches.length) throw new Error("Coach sequence was not present in the source response.");
-    return {train_number:String(payload.train_number||payload.trainNumber||number),train_name:payload.train_name||payload.trainName||"",coaches,source:payload.source||"TrainMate",verified:payload.verified??null,locomotive:payload.locomotive||payload.loco||null};
+    return {
+      train_number:String(payload.train_number||payload.trainNumber||number),
+      train_name:payload.train_name||payload.trainName||"",
+      coaches,
+      coach_count:Number(payload.coach_count||coaches.length),
+      rake_type:payload.rake_type||"",
+      classes:Array.isArray(payload.classes)?payload.classes:[],
+      source:payload.source||"TrainMate",
+      source_url:payload.source_url||"",
+      verified:payload.verified??null,
+      locomotive:payload.locomotive||payload.loco||null,
+      fetched_at:payload.fetched_at||""
+    };
   }
   async function load(number) {
-    const n=String(number||"").replace(/\D/g,"");
-    if (!/^\d{5}$/.test(n)) throw new Error("Enter a valid 5-digit train number.");
+    const n=String(number||"").replace(/\\D/g,"");
+    if (!/^\\d{5}$/.test(n)) throw new Error("Enter a valid 5-digit train number.");
     if(cache.has(n)) return cache.get(n);
+    if(!API) throw new Error("The live coach-data proxy is not configured yet. The TrainMate page is available, but browser access is blocked; configure the server-side API URL first.");
     const req=(async()=>{
-      const url=API?API+"/coach?train="+encodeURIComponent(n):"https://trainmate.in/train-coach/"+encodeURIComponent(n);
-      const res=await fetch(url,{headers:{Accept:"application/json, text/html"}});
-      if(!res.ok) throw new Error("Coach source returned HTTP "+res.status+".");
-      const type=res.headers.get("content-type")||"";
-      if(type.includes("json")) return normalize(await res.json(),n);
-      const html=await res.text();
-      const doc=new DOMParser().parseFromString(html,"text/html");
-      const nodes=[...doc.querySelectorAll("[data-coach], [class*=coach-card], [class*=CoachCard], [class*=coach-tile]")];
-      const found=nodes.map((el,i)=>{
-        const code=el.getAttribute("data-coach")||el.querySelector("strong,h3,h4")?.textContent||el.textContent;
-        const match=String(code).match(/\b(?:LPR|SLRD|EOG|GEN|GS|S\d{1,2}|B\d{1,2}|A\d{1,2}|H\d?|HA\d?|M\d|C\d|E\d|PC|GUARD)\b/i);
-        return match?{code:match[0].toUpperCase(),type:el.textContent.trim()}:null;
-      }).filter(Boolean);
-      if(!found.length) throw new Error("TrainMate did not expose coach data to the browser. Configure the server-side coach proxy to scrape the page.");
-      return normalize({train_number:n,coaches:found,source:"TrainMate"},n);
+      const url=API+"/coach?train="+encodeURIComponent(n);
+      let res;
+      try { res=await fetch(url,{headers:{Accept:"application/json"}}); }
+      catch { throw new Error("Could not reach the coach-data service. Check its deployment and API URL."); }
+      let payload=null;
+      try { payload=await res.json(); } catch { /* keep the generic source error below */ }
+      if(!res.ok||!payload) throw new Error(payload?.error||("Coach API returned HTTP "+res.status+"."));
+      if(payload.success===false) throw new Error(payload.error||"TrainMate coach data is unavailable.");
+      return normalize(payload,n);
     })();
     cache.set(n,req);
     try{return await req;}catch(e){cache.delete(n);throw e;}
