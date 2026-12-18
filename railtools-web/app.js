@@ -3176,6 +3176,8 @@
       $("rr-current-row")?.scrollIntoView({ behavior: "smooth", block: "center" });
     });
 
+    if (window.RailCoachPosition) window.RailCoachPosition.mount(result, data);
+
     result.querySelectorAll("[data-live-station]").forEach((button) => {
       button.addEventListener("click", () => {
         openStationByCode(button.dataset.liveStation);
