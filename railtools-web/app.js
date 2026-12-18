@@ -1697,10 +1697,13 @@
 
       <div class="station-profile-layout">
         <div class="station-nameboard" role="img" aria-label="${esc(name)} railway station nameboard">
-          <span class="station-nameboard-label">INDIAN RAILWAYS</span>
-          ${hindiName ? `<span class="station-nameboard-hindi" lang="hi">${esc(hindiName)}</span>` : ""}
-          <strong>${esc(name)} (${esc(code)})</strong>
-          <span>District: ${esc(district)} (${esc(stateName)})</span>
+          <span class="station-nameboard-post station-nameboard-post-left" aria-hidden="true"></span>
+          <span class="station-nameboard-post station-nameboard-post-right" aria-hidden="true"></span>
+          <div class="station-nameboard-panel">
+            ${hindiName ? `<span class="station-nameboard-hindi" lang="hi">${esc(hindiName)}</span>` : ""}
+            <strong>${esc(name)} (${esc(code)})</strong>
+            <span>District: ${esc(district)} (${esc(stateName)})</span>
+          </div>
         </div>
 
         <div class="station-profile-side">

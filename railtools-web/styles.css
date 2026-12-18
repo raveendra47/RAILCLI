@@ -3225,61 +3225,116 @@ button.train-no-pill:hover {
 }
 
 .station-nameboard {
-  min-height: 260px;
+  /* Freestanding platform sign silhouette: one upper plate, two full-height posts. */
   position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 13px;
-  padding: 30px 42px;
-  border: 9px solid #D29C00;
-  border-radius: 3px;
-  background: #FFC900;
+  width: 100%;
+  min-height: 300px;
+  aspect-ratio: 1.38 / 1;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
   color: #171717;
   text-align: center;
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+  box-shadow: none;
   overflow: visible;
+  isolation: isolate;
 }
 
 .station-nameboard::before,
 .station-nameboard::after {
-  content: "";
-  position: absolute;
-  top: -9px;
-  bottom: -9px;
-  width: 13px;
-  background: repeating-linear-gradient(
-    to bottom,
-    #F7BF00 0 54px,
-    #252525 54px 84px,
-    #F7BF00 84px 138px
-  );
-  border: 1px solid rgba(0, 0, 0, 0.12);
+  content: none;
 }
 
-.station-nameboard::before { left: -23px; }
-.station-nameboard::after { right: -23px; }
+.station-nameboard-post {
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  bottom: 0;
+  width: 6.5%;
+  background:
+    linear-gradient(to right, rgba(0,0,0,.14), transparent 20%, rgba(255,255,255,.14) 50%, rgba(0,0,0,.12)),
+    repeating-linear-gradient(
+      to bottom,
+      #FFC900 0 20%,
+      #292929 20% 28%,
+      #FFC900 28% 50%,
+      #292929 50% 58%,
+      #FFC900 58% 80%,
+      #292929 80% 88%,
+      #FFC900 88% 100%
+    );
+  border-left: 1px solid rgba(80, 60, 0, .28);
+  border-right: 1px solid rgba(80, 60, 0, .28);
+  box-shadow: 2px 1px 4px rgba(0,0,0,.16);
+}
 
-.station-nameboard-label {
-  font: 800 10px var(--mono);
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  opacity: 0.72;
+.station-nameboard-post::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -9%;
+  width: 118%;
+  height: 4.2%;
+  background: linear-gradient(to bottom, #FFE36A 0%, #E6A900 44%, #A87900 100%);
+  clip-path: polygon(0 0, 100% 0, 95% 100%, 5% 100%);
+  box-shadow: 0 2px 3px rgba(0,0,0,.22);
+}
+
+.station-nameboard-post-left { left: 1%; }
+.station-nameboard-post-right { right: 1%; }
+
+.station-nameboard-panel {
+  position: absolute;
+  z-index: 1;
+  top: 4.5%;
+  left: 7.2%;
+  right: 7.2%;
+  height: 49%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(9px, 1.5vw, 17px);
+  padding: 15px 20px;
+  border: 7px solid #D69F00;
+  background:
+    linear-gradient(90deg, rgba(255,255,255,.08), transparent 8%, transparent 92%, rgba(0,0,0,.06)),
+    linear-gradient(to bottom, #FFD323 0%, #FFC900 62%, #F6BF00 100%);
+  color: #171717;
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 225, 90, .4),
+    inset 0 -4px 0 rgba(161, 115, 0, .18),
+    0 2px 4px rgba(0,0,0,.14);
+  text-align: center;
 }
 
 .station-nameboard-hindi {
-  font: 500 28px/1.25 "Noto Sans Devanagari", "Mangal", sans-serif;
+  font: 500 clamp(19px, 2.5vw, 29px)/1.2 "Noto Sans Devanagari", "Mangal", sans-serif;
 }
 
-.station-nameboard strong {
-  font: 700 clamp(22px, 3vw, 34px)/1.18 var(--display);
+.station-nameboard-panel strong {
+  font: 700 clamp(20px, 3vw, 35px)/1.18 var(--display);
   letter-spacing: -0.02em;
 }
 
-.station-nameboard > span:last-child {
-  font-size: 15px;
+.station-nameboard-panel > span:last-child {
+  font-size: clamp(11px, 1.35vw, 16px);
   font-weight: 600;
+}
+
+@media (max-width: 520px) {
+  .station-nameboard { min-height: 250px; }
+  .station-nameboard-panel {
+    left: 8.5%;
+    right: 8.5%;
+    top: 5%;
+    height: 48%;
+    padding: 10px 9px;
+    border-width: 5px;
+    gap: 8px;
+  }
+  .station-nameboard-post { width: 7.5%; }
 }
 
 .station-profile-side {
