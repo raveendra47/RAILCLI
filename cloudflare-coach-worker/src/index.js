@@ -188,7 +188,16 @@ export default {
 
     if (request.method === "OPTIONS") {
       if (requestOrigin && !corsOrigin) return fail(403, "origin_not_allowed", "Origin not allowed.");
-      return json({ success: true }, 204, corsOrigin);
+      const headers = new Headers({
+        "Cache-Control": "no-store",
+        "Access-Control-Allow-Methods": "GET, OPTIONS",
+        "Access-Control-Allow-Headers": "Content-Type"
+      });
+      if (corsOrigin) {
+        headers.set("Access-Control-Allow-Origin", corsOrigin);
+        headers.set("Vary", "Origin");
+      }
+      return new Response(null, { status: 204, headers: headers });
     }
     if (request.method !== "GET") return fail(405, "method_not_allowed", "Use GET.", corsOrigin);
     if (requestOrigin && !corsOrigin) return fail(403, "origin_not_allowed", "Origin not allowed.", "");
