@@ -43,8 +43,8 @@
     };
   }
   async function load(number) {
-    const n=String(number||"").replace(/\\D/g,"");
-    if (!/^\\d{5}$/.test(n)) throw new Error("Enter a valid 5-digit train number.");
+    const n=String(number||"").replace(/\D/g,"");
+    if (!/^\d{5}$/.test(n)) throw new Error("Enter a valid 5-digit train number.");
     if(cache.has(n)) return cache.get(n);
     if(!API) throw new Error("The live coach-data proxy is not configured yet. The TrainMate page is available, but browser access is blocked; configure the server-side API URL first.");
     const req=(async()=>{
