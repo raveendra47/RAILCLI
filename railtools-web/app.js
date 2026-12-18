@@ -592,7 +592,7 @@
 
   /* ---------- TAB SWITCHING & POLLING LIFECYCLE ---------- */
   function setTab(tab, updateHash = true) {
-    const validTabs = ["fare", "refund", "pnr", "station", "live", "trains"];
+    const validTabs = ["fare", "refund", "pnr", "station", "station-info", "live", "trains"];
     if ($("train-tool")) validTabs.push("train");
     const valid = validTabs.includes(tab) ? tab : "fare";
     document.querySelectorAll(".tab").forEach((button) => {
@@ -1584,11 +1584,111 @@
       // Proceed with minimal code record if index is unavailable
     }
     const match = stationIndex?.find((s) => s.code === code) || { code, name: code };
-    if ($("station-code")) {
-      $("station-code").value = match.name && match.name !== match.code ? `${match.code} - ${match.name}` : match.code;
+    await openStationProfile(match);
+  }
+
+  let stationInfoReqToken = 0;
+
+  function stationProfileHeader(station, info) {
+    const total = Number(info.total) || 0;
+    const extra = info.extra || {};
+    const place = [station.district, station.state].filter(Boolean).join(", ");
+    const metrics = [
+      ["Indexed trains", total],
+      ["Originating", Number(info.originating) || 0],
+      ["Terminating", Number(info.terminating) || 0],
+      ["Through services", Number(info.through) || 0]
+    ];
+    const meta = [
+      ["Zone", extra.zone],
+      ["Division", extra.division],
+      ["Platforms", extra.platforms],
+      ["Electrified", extra.electrified],
+      ["Elevation", extra.elevation_m ?? extra.elevation],
+      ["Gauge", extra.gauge],
+      ["Tracks", extra.tracks]
+    ].filter(([, value]) =>
+      value !== null &&
+      value !== undefined &&
+      value !== "" &&
+      !(Array.isArray(value) && value.length === 0)
+    );
+    const formatMeta = (value) => {
+      if (typeof value === "boolean") return value ? "Yes" : "No";
+      if (Array.isArray(value)) return value.map((item) => typeof item === "object" ? JSON.stringify(item) : String(item)).join(", ");
+      if (value && typeof value === "object") {
+        return Object.entries(value).map(([key, item]) => `${key.replace(/_/g, " ")}: ${item}`).join(" · ");
+      }
+      return String(value);
+    };
+
+    return `<div class="boarding-card station-profile-hero">
+      <div class="station-profile-head">
+        <div class="station-profile-identity">
+          <div class="station-profile-code">${esc(station.code)}</div>
+          <div class="station-profile-heading">
+            <span class="kicker">Station Profile</span>
+            <h2>${esc(station.name || station.code)}</h2>
+            <p>${esc(place || "Location details unavailable")}</p>
+          </div>
+        </div>
+        <span class="station-profile-status">${total ? "Local timetable profile" : "No timetable records found"}</span>
+      </div>
+      <div class="station-profile-metrics">
+        ${metrics.map(([label, value]) => `<div class="station-profile-metric">
+          <span>${esc(label)}</span>
+          <strong>${esc(value)}</strong>
+        </div>`).join("")}
+      </div>
+      ${meta.length ? `<div class="station-profile-meta">
+        ${meta.map(([label, value]) => `<span class="station-profile-meta-item"><small>${esc(label)}</small><strong>${esc(formatMeta(value))}</strong></span>`).join("")}
+      </div>` : ""}
+      <p class="station-profile-note">${total ? "Counts reflect unique train entries in the local timetable dataset, not live running data." : "No scheduled train entries are currently present for this station in the local timetable dataset."}</p>
+    </div>`;
+  }
+
+  async function openStationProfile(rawStation) {
+    const result = $("station-info-result");
+    if (!result) return;
+
+    const token = ++stationInfoReqToken;
+    const rawCode = typeof rawStation === "object" ? rawStation?.code : rawStation;
+    const code = String(rawCode || "").trim().toUpperCase();
+    if (!code) {
+      result.innerHTML = `<div class="result-card error">Enter a station name or code, for example NDLS or Secunderabad.</div>`;
+      return;
     }
-    setTab("station");
-    await showStation(match);
+
+    result.innerHTML = `<div class="result-card loading">Loading station profile for ${esc(code)}…</div>`;
+    try {
+      await loadStationIndex();
+      if (token !== stationInfoReqToken) return;
+      const station = stationIndex?.find((item) => item.code === code) || resolveStation(code);
+      if (!station) throw new Error(`No station found for “${code}”.`);
+
+      $("station-info-code").value = `${station.code} - ${station.name}`;
+      $("station-info-menu")?.classList.remove("open");
+      setTab("station-info");
+
+      if (!window.RailInsights?.loadStationInfo || !window.RailInsights?.renderStationInfo) {
+        throw new Error("Station insights module is not available.");
+      }
+      const info = await window.RailInsights.loadStationInfo(station.code);
+      if (token !== stationInfoReqToken) return;
+      if (!info) throw new Error(`No local station profile is available for ${station.code}.`);
+
+      result.innerHTML = `${stationProfileHeader(station, info)}<div id="station-info-insights"></div>`;
+      const mount = $("station-info-insights");
+      window.RailInsights.renderStationInfo(mount, {
+        station,
+        info,
+        onSelectStation: (nextCode) => openStationProfile(nextCode),
+        onSelectTrain: (number) => openTrainInfo(number)
+      });
+    } catch (error) {
+      if (token !== stationInfoReqToken) return;
+      result.innerHTML = `<div class="result-card error">${esc(error.message)}</div>`;
+    }
   }
 
   function bindStationAutocomplete(input, menu, onPick) {
@@ -1676,6 +1776,7 @@
 
   function initStationAutocomplete() {
     bindStationAutocomplete($("station-code"), $("station-menu"), (station) => showStation(station));
+    bindStationAutocomplete($("station-info-code"), $("station-info-menu"), (station) => openStationProfile(station));
     bindStationAutocomplete($("trains-from"), $("trains-from-menu"), () => {});
     bindStationAutocomplete($("trains-to"), $("trains-to-menu"), () => {});
   }
@@ -3113,6 +3214,18 @@
   $("refund-reset").addEventListener("click", () => resetTool("refund"));
   $("station-form").addEventListener("submit", checkStation);
   $("station-reset").addEventListener("click", resetStation);
+  $("station-info-form")?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    openStationProfile($("station-info-code")?.value || "");
+  });
+  $("station-info-reset")?.addEventListener("click", () => {
+    stationInfoReqToken++;
+    if ($("station-info-code")) $("station-info-code").value = "";
+    $("station-info-menu")?.classList.remove("open");
+    if ($("station-info-result")) {
+      $("station-info-result").innerHTML = `<div class="result-card">Search for a station name or code to open its profile.</div>`;
+    }
+  });
   $("station-mode").addEventListener("change", () => {
     if (currentStation) showStation(currentStation);
   });

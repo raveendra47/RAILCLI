@@ -40,6 +40,7 @@
         <button class="tab" data-tab="refund" type="button">Refund</button>
         <button class="tab" data-tab="pnr" type="button">PNR Status</button>
         <button class="tab" data-tab="station" type="button">Station</button>
+        <button class="tab" data-tab="station-info" type="button">Station Info</button>
         <button class="tab" data-tab="live" type="button">Live Train</button>
         <button class="tab" data-tab="trains" type="button">Trains + Seats</button>
         <button type="button" class="tab" data-tab="train">Train Info</button>
@@ -342,6 +343,38 @@
       </form>
 
       <div id="station-result" class="result"></div>
+    </section>
+
+    <!-- STATION INFO -->
+    <section class="tool" id="station-info-tool">
+      <form id="station-info-form" class="cmd-bar" autocomplete="off" novalidate>
+        <div class="cmd-head">
+          <div>
+            <span class="kicker">Station Directory</span>
+            <h1>Station Information</h1>
+          </div>
+          <div class="cmd-head-actions">
+            <button id="station-info-reset" class="ghost-btn" type="button">Reset</button>
+          </div>
+        </div>
+        <div class="cmd-grid cmd-grid-station">
+          <div class="field span-2">
+            <label class="lbl" for="station-info-code">Station name or code</label>
+            <div class="combo-wrap">
+              <input id="station-info-code" type="text" placeholder="e.g. NDLS, Secunderabad, or ABE" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="station-info-menu" required>
+              <div id="station-info-menu" class="combo-menu" role="listbox"></div>
+            </div>
+          </div>
+          <div class="field field-cta">
+            <span class="lbl">&nbsp;</span>
+            <button class="primary" type="submit">Explore Station</button>
+          </div>
+        </div>
+        <p class="station-info-help">Explore station details, scheduled services, connected stations, halt patterns and available facilities from the local railway dataset.</p>
+      </form>
+      <div id="station-info-result" class="result">
+        <div class="result-card">Search for a station name or code to open its profile.</div>
+      </div>
     </section>
 
     <!-- LIVE TRAIN -->

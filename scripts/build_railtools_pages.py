@@ -389,10 +389,12 @@ def build_stations(
     shards: dict[str, dict[str, list]] = {}
     info_shards: dict[str, dict[str, dict]] = {}
 
-    for code in sorted(stops):
+    # Keep the full station master searchable, including stations with no
+    # timetable records in the local dataset (for example, small halt stations).
+    for code in sorted(set(stops) | set(meta)):
         info = meta.get(code, {})
         name = st_name(code)
-        entries = list(stops[code].values())
+        entries = list(stops.get(code, {}).values())
         index.append([
             code,
             name,
@@ -456,7 +458,9 @@ def build_stations(
                     halts.append((h, number, t_name, clean_clock(arrival), clean_clock(departure)))
 
         total = len(entries)
-        if (originating == total and total > 0) or (terminating == total and total > 0):
+        if total == 0:
+            inferred_type = "No timetable records"
+        elif (originating == total and total > 0) or (terminating == total and total > 0):
             inferred_type = "Terminal"
         elif JN_RE.search(name):
             inferred_type = "Junction"
