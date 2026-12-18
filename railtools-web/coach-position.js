@@ -64,24 +64,63 @@
   function render(host, data) {
     const old=host.querySelector(".coach-position-card"); if(old) old.remove();
     const card=document.createElement("section"); card.className="coach-position-card";
-    card.innerHTML=`<div class="coach-position-head"><div><h2>Coach Position</h2><div class="coach-position-sub">${esc(data.train_number)} · ${esc(data.train_name||"Train rake sequence")} · ${data.coaches.length} coaches</div></div><div class="coach-position-tools"><input type="search" maxlength="8" placeholder="Find coach e.g. S3" aria-label="Find coach"><button type="button" data-direction="left">Engine on LEFT</button><button type="button" data-direction="right">Engine on RIGHT</button></div></div><div class="coach-position-frame"><div class="coach-position-direction"><span class="front">🟢 🚂 FRONT / ENGINE</span><span>REAR / GUARD 🚃 ⚪</span></div><div class="coach-position-track" tabindex="0" aria-label="Scrollable train coach sequence"><div class="coach-position-train"></div></div></div><div class="coach-position-legend">${Object.entries(classes).filter(([k])=>k!=="guard").map(([k,v])=>`<span><i style="--legend:${({ac1:"#3b82f6",ac2:"#10b981",ac3:"#6366f1",chair:"#a855f7",sleeper:"#f59e0b",general:"#94a3b8",pantry:"#ef4444",luggage:"#a8a29e"})[k]}"></i>${v[1]}</span>`).join("")}</div><div class="coach-position-detail" aria-live="polite"><strong>Select a coach</strong><span>Tap any coach to see its position and category.</span></div><div class="coach-position-note">Sequence is shown from engine to guard as supplied by the coach-data source. Confirm the rake and platform direction with railway display boards; coach arrangements can change.</div>`;
+    const classesText=(data.classes||[]).map(code=>'<span class="coach-position-class">'+esc(code)+'</span>').join("");
+    const verified=data.verified?'<span class="coach-position-verified">✓ Verified '+esc(data.rake_type||"")+' Rake</span>':"";
+    card.innerHTML=`<div class="coach-position-head">
+      <div class="coach-position-title">
+        <h2>Coach Position</h2>
+        <div class="coach-position-sub">${esc(data.train_number)} · ${esc(data.train_name||"Train rake sequence")}</div>
+        <div class="coach-position-meta"><span>${data.coaches.length} Coaches</span>${data.rake_type?'<span>'+esc(data.rake_type)+' Rake</span>':""}${verified}${classesText}</div>
+      </div>
+      <div class="coach-position-tools">
+        <input type="search" maxlength="8" placeholder="Find coach e.g. S3" aria-label="Find coach">
+        <button type="button" data-direction="left" class="is-active">Engine on LEFT</button>
+        <button type="button" data-direction="right">Engine on RIGHT</button>
+      </div>
+    </div>
+    <div class="coach-position-frame">
+      <div class="coach-position-direction"><span class="front">🟢 🚂 FRONT / ENGINE</span><span>REAR / GUARD 🚃 ⚪</span></div>
+      <div class="coach-position-track" tabindex="0" aria-label="Scrollable train coach sequence"><div class="coach-position-train"></div></div>
+    </div>
+    <div class="coach-position-legend">${Object.entries(classes).filter(([k])=>k!=="guard").map(([k,v])=>`<span><i style="--legend:${({ac1:"#3b82f6",ac2:"#10b981",ac3:"#6366f1",chair:"#a855f7",sleeper:"#f59e0b",general:"#94a3b8",pantry:"#ef4444",luggage:"#a8a29e"})[k]}"></i>${v[1]}</span>`).join("")}</div>
+    <div class="coach-position-detail" aria-live="polite"><strong>Select a coach</strong><span>Tap any coach to see its position and category.</span></div>
+    <div class="coach-position-note">Coach order and locomotive details are read from TrainMate. Actual rake placement can change; confirm the platform display before boarding.</div>`;
     const train=card.querySelector(".coach-position-train"), detail=card.querySelector(".coach-position-detail"), search=card.querySelector("input");
     let reversed=false,selected=null,found=null;
     function paint(){
       const list=reversed?[...data.coaches].reverse():data.coaches;
-      train.innerHTML=list.map((c,i)=>`<button type="button" class="coach-unit ${/GUARD|SLRD/.test(c.code)?"guard":""} ${found===c.code?"is-found":""} ${selected===c.code?"is-selected":""}" data-kind="${esc(c.kind)}" data-code="${esc(c.code)}" aria-label="Coach ${esc(c.code)}, position ${c.position}"><span class="coach-windows"><i></i><i></i></span><span class="coach-index">#${c.position}</span><strong>${esc(c.code)}</strong><small>${esc(classes[c.kind]?.[1]||c.label)}</small></button>`).join("");
-      card.querySelectorAll(".coach-unit").forEach(btn=>btn.addEventListener("click",()=>{
+      const engine=data.locomotive?{
+        code:String(data.locomotive.model||"LOCO"),
+        number:String(data.locomotive.number||""),
+        kind:"loco",
+        label:"Locomotive"
+      }:null;
+      const units=reversed?(engine?[...list,engine]:list):(engine?[engine,...list]:list);
+      train.innerHTML=units.map(c=>{
+        if(c.kind==="loco") return `<div class="coach-unit loco" aria-label="Locomotive ${esc(c.code)} ${esc(c.number)}"><span class="coach-windows"><i></i><i></i></span><strong>${esc(c.code)}</strong><small>${esc(c.number||"Locomotive")}</small></div>`;
+        return `<button type="button" class="coach-unit ${/GUARD|SLRD/.test(c.code)?"guard":""} ${found===c.code?"is-found":""} ${selected===c.code?"is-selected":""}" data-kind="${esc(c.kind)}" data-code="${esc(c.code)}" aria-label="Coach ${esc(c.code)}, position ${c.position}"><span class="coach-windows"><i></i><i></i></span><span class="coach-index">#${c.position}</span><strong>${esc(c.code)}</strong><small>${esc(classes[c.kind]?.[1]||c.label)}</small></button>`;
+      }).join("");
+      card.querySelectorAll(".coach-unit[data-code]").forEach(btn=>btn.addEventListener("click",()=>{
         const c=data.coaches.find(x=>x.code===btn.dataset.code); selected=c.code; paint();
         detail.innerHTML=`<strong>${esc(c.code)} · Position #${c.position}</strong><span>${esc(classes[c.kind]?.[1]||c.label)}${c.detail?" · "+esc(c.detail):""}</span>`;
       }));
     }
     card.querySelectorAll("[data-direction]").forEach(btn=>btn.addEventListener("click",()=>{
-      reversed=btn.dataset.direction==="right"; card.querySelectorAll("[data-direction]").forEach(b=>b.classList.toggle("is-active",b===btn)); paint();
-      card.querySelector(".coach-position-direction").innerHTML=reversed?'<span>REAR / GUARD 🚃 ⚪</span><span class="front">🟢 🚂 ENGINE / FRONT</span>':'<span class="front">🟢 🚂 FRONT / ENGINE</span><span>REAR / GUARD 🚃 ⚪</span>';
+      reversed=btn.dataset.direction==="right";
+      card.querySelectorAll("[data-direction]").forEach(b=>b.classList.toggle("is-active",b===btn));
+      paint();
+      card.querySelector(".coach-position-direction").innerHTML=reversed
+        ?'<span>REAR / GUARD 🚃 ⚪</span><span class="front">🟢 🚂 ENGINE / FRONT</span>'
+        :'<span class="front">🟢 🚂 FRONT / ENGINE</span><span>REAR / GUARD 🚃 ⚪</span>';
     }));
     search.addEventListener("input",()=>{
-      const q=search.value.trim().toUpperCase(); found=q?data.coaches.find(c=>c.code.toUpperCase()===q)?.code:null; paint();
-      if(found){const el=train.querySelector('[data-code="'+CSS.escape(found)+'"]');el?.scrollIntoView({behavior:"smooth",block:"nearest",inline:"center"});}
+      const q=search.value.trim().toUpperCase();
+      found=q?data.coaches.find(c=>c.code.toUpperCase()===q)?.code:null;
+      paint();
+      if(found){
+        const el=train.querySelector('[data-code="'+CSS.escape(found)+'"]');
+        el?.scrollIntoView({behavior:"smooth",block:"nearest",inline:"center"});
+      }
     });
     paint(); host.append(card);
   }
