@@ -1589,64 +1589,158 @@
 
   let stationInfoReqToken = 0;
 
-  function stationProfileHeader(station, info) {
-    const total = Number(info.total) || 0;
+  function stationProfileHeader(station, info, stationTrains = []) {
     const extra = info.extra || {};
+    const name = station.name || station.code;
+    const code = String(station.code || "").toUpperCase();
+    const district = station.district || "District unavailable";
+    const stateName = station.state || "State unavailable";
     const place = [station.district, station.state].filter(Boolean).join(", ");
-    const metrics = [
-      ["Indexed trains", total],
-      ["Originating", Number(info.originating) || 0],
-      ["Terminating", Number(info.terminating) || 0],
-      ["Through services", Number(info.through) || 0]
+    const total = Number(info.total) || 0;
+    const through = Number(info.through) || 0;
+    const longDistance = Number(info.weekly_unique_long_distance) || 0;
+    const grade = String(info.grade || (longDistance === 0 ? "O" : "E"));
+    const gradeRows = [
+      ["A+", "More than 200 trains"],
+      ["A", "100–200 trains"],
+      ["B", "50–99 trains"],
+      ["C", "20–49 trains"],
+      ["D", "2–19 trains"],
+      ["E", "1 train"],
+      ["O", "Zero trains"]
     ];
-    const meta = [
-      ["Zone", extra.zone],
-      ["Division", extra.division],
-      ["Platforms", extra.platforms],
-      ["Electrified", extra.electrified],
-      ["Elevation", extra.elevation_m ?? extra.elevation],
-      ["Gauge", extra.gauge],
-      ["Tracks", extra.tracks]
-    ].filter(([, value]) =>
-      value !== null &&
-      value !== undefined &&
-      value !== "" &&
-      !(Array.isArray(value) && value.length === 0)
-    );
-    const formatMeta = (value) => {
-      if (typeof value === "boolean") return value ? "Yes" : "No";
-      if (Array.isArray(value)) return value.map((item) => typeof item === "object" ? JSON.stringify(item) : String(item)).join(", ");
-      if (value && typeof value === "object") {
-        return Object.entries(value).map(([key, item]) => `${key.replace(/_/g, " ")}: ${item}`).join(" · ");
-      }
-      return String(value);
-    };
+    const radii = { "A+": 300, A: 250, B: 200, C: 150, D: 100, E: 50 };
+    const zone = extra.zone || "Not listed in local data";
+    const division = extra.division || "Not listed in local data";
+    const platforms = extra.platforms ?? "Not listed in local data";
+    const hindiName = extra.name_hi || "";
+    const safeText = (value, fallback = "—") =>
+      value !== null && value !== undefined && value !== "" ? value : fallback;
 
-    return `<div class="boarding-card station-profile-hero">
-      <div class="station-profile-head">
-        <div class="station-profile-identity">
-          <div class="station-profile-code">${esc(station.code)}</div>
-          <div class="station-profile-heading">
-            <span class="kicker">Station Profile</span>
-            <h2>${esc(station.name || station.code)}</h2>
-            <p>${esc(place || "Location details unavailable")}</p>
-          </div>
+    const gradeLegend = `<div class="station-grade-legend">
+      <div class="station-grade-legend-head">
+        <span class="station-grade-medal" aria-hidden="true">★</span>
+        <div>
+          <strong>Grades of Stations</strong>
+          <small>Based on unique long-distance train numbers in a week</small>
         </div>
-        <span class="station-profile-status">${total ? "Local timetable profile" : "No timetable records found"}</span>
       </div>
-      <div class="station-profile-metrics">
-        ${metrics.map(([label, value]) => `<div class="station-profile-metric">
-          <span>${esc(label)}</span>
-          <strong>${esc(value)}</strong>
-        </div>`).join("")}
+      <table>
+        <tbody>${gradeRows.map(([label, description]) => `<tr class="${grade === label ? "is-current" : ""}">
+          <th>${label}</th><td>${description}</td>
+        </tr>`).join("")}</tbody>
+      </table>
+    </div>`;
+
+    const nearby = info.nearby_by_grade || {};
+    const nearbyHtml = Object.entries(radii).map(([nearGrade, radius]) => {
+      const rows = Array.isArray(nearby[nearGrade]) ? nearby[nearGrade] : [];
+      return `<section class="station-nearby-group">
+        <div class="station-nearby-heading">
+          <h3>Nearest Top 5 Grade ${nearGrade} Railway Stations</h3>
+          <span>Within ${radius} km</span>
+        </div>
+        ${rows.length ? `<div class="station-nearby-cards">${rows.slice(0, 5).map((row, index) => `<button type="button" class="station-nearby-card" data-sp-station="${esc(row.code)}">
+          <span class="station-nearby-rank">${index + 1}</span>
+          <strong>${esc(row.name)} (${esc(row.code)})</strong>
+          <small>Dist – ${esc(row.district || "—")}</small>
+          <small>${esc(row.state || "State unavailable")}</small>
+          <b>${esc(row.km)} km</b>
+        </button>`).join("")}</div>` : `<p class="station-nearby-empty">No Grade ${nearGrade} stations found within ${radius} km in the local timetable network.</p>`}
+      </section>`;
+    }).join("");
+
+    const trainMeta = new Map((state.trains || []).map((train) => [String(train.number), train]));
+    const scheduleRows = (stationTrains || []).map((entry) => {
+      const [number, arrival, departure, from, to] = entry;
+      const train = trainMeta.get(String(number)) || {};
+      return {
+        number: String(number),
+        name: train.name || "",
+        category: train.category || "",
+        arrival: clockText(arrival),
+        departure: clockText(departure),
+        from: String(from || ""),
+        to: String(to || "")
+      };
+    }).sort((a, b) =>
+      (clockMinutes(a.departure) ?? clockMinutes(a.arrival) ?? 99999) -
+      (clockMinutes(b.departure) ?? clockMinutes(b.arrival) ?? 99999)
+    );
+
+    const scheduleHtml = scheduleRows.length ? `<section class="station-profile-section">
+      <div class="station-profile-section-head">
+        <div><span class="kicker">Local Timetable</span><h2>Trains at ${esc(name)}</h2></div>
+        <span class="station-section-count">${scheduleRows.length} indexed services</span>
       </div>
-      ${meta.length ? `<div class="station-profile-meta">
-        ${meta.map(([label, value]) => `<span class="station-profile-meta-item"><small>${esc(label)}</small><strong>${esc(formatMeta(value))}</strong></span>`).join("")}
-      </div>` : ""}
-      <p class="station-profile-note">${total ? "Counts reflect unique train entries in the local timetable dataset, not live running data." : "No scheduled train entries are currently present for this station in the local timetable dataset."}</p>
+      <div class="table-scroll">
+        <table class="data-table station-schedule-table">
+          <thead><tr><th>Train</th><th>From → To</th><th>Arrival</th><th>Departure</th><th>Type</th></tr></thead>
+          <tbody>${scheduleRows.map(row => `<tr>
+            <td><button type="button" class="train-no-pill" data-sp-train="${esc(row.number)}">${esc(row.number)}</button><strong class="station-schedule-name">${esc(row.name || "Train name unavailable")}</strong></td>
+            <td>${esc(row.from)} → ${esc(row.to)}</td>
+            <td class="ri-mono">${esc(row.arrival)}</td>
+            <td class="ri-mono">${esc(row.departure)}</td>
+            <td>${esc(row.category || "—")}</td>
+          </tr>`).join("")}</tbody>
+        </table>
+      </div>
+    </section>` : `<section class="station-profile-section"><h2>Trains at ${esc(name)}</h2><p class="station-nearby-empty">No train route records are currently indexed for this station.</p></section>`;
+
+    const about = `${name} Railway Station is located in ${district} district, ${stateName}. Its station code is ${code}. The RAILCLI local timetable currently indexes ${total} train service records at this station, including ${through} through services. ${longDistance} unique long-distance train numbers are present in the local timetable dataset, giving this station a RAILCLI grade estimate of ${grade}.`;
+
+    return `<div class="station-profile-view">
+      <header class="station-profile-title">
+        <span class="kicker">Station Directory</span>
+        <h2>${esc(name)} (${esc(code)}) Railway Station</h2>
+      </header>
+
+      <div class="station-profile-layout">
+        <div class="station-nameboard" role="img" aria-label="${esc(name)} railway station nameboard">
+          <span class="station-nameboard-label">INDIAN RAILWAYS</span>
+          ${hindiName ? `<span class="station-nameboard-hindi" lang="hi">${esc(hindiName)}</span>` : ""}
+          <strong>${esc(name)} (${esc(code)})</strong>
+          <span>District: ${esc(district)} (${esc(stateName)})</span>
+        </div>
+
+        <div class="station-profile-side">
+          <section class="station-profile-card station-profile-facts">
+            <h3>${esc(name)} Station</h3>
+            <div class="station-profile-grade-line">Station Grade: <strong class="station-grade-badge grade-${esc(grade.replace("+", "plus"))}">${esc(grade)}</strong></div>
+            <dl>
+              <div><dt>Station code</dt><dd>${esc(code)}</dd></div>
+              <div><dt>Zone</dt><dd>${esc(zone)}</dd></div>
+              <div><dt>Division</dt><dd>${esc(division)}</dd></div>
+              <div><dt>Platforms</dt><dd>${esc(platforms)}</dd></div>
+            </dl>
+          </section>
+          ${gradeLegend}
+        </div>
+      </div>
+
+      <section class="station-profile-section station-nearby-section">
+        <div class="station-profile-section-head">
+          <div><span class="kicker">Railway Network</span><h2>Nearby Stations by Grade</h2></div>
+        </div>
+        <p class="station-data-note">Distances are estimated along connected route segments in the RAILCLI timetable graph. They may differ from road or straight-line distances.</p>
+        ${nearbyHtml}
+      </section>
+
+      ${scheduleHtml}
+
+      <section class="station-profile-section station-about-section">
+        <span class="kicker">Station Overview</span>
+        <h2>About ${esc(name)} Station</h2>
+        <p>${esc(about)}</p>
+        <div class="station-about-stats">
+          <div><span>Indexed train records</span><strong>${esc(total)}</strong></div>
+          <div><span>Unique long-distance trains</span><strong>${esc(longDistance)}</strong></div>
+          <div><span>Station grade estimate</span><strong>${esc(grade)}</strong></div>
+        </div>
+        <small>Grade is estimated from unique long-distance train numbers present in RAILCLI's local timetable. It is not an official Indian Railways classification.</small>
+      </section>
     </div>`;
   }
-
   async function openStationProfile(rawStation) {
     const result = $("station-info-result");
     if (!result) return;
@@ -1673,17 +1767,26 @@
       if (!window.RailInsights?.loadStationInfo || !window.RailInsights?.renderStationInfo) {
         throw new Error("Station insights module is not available.");
       }
-      const info = await window.RailInsights.loadStationInfo(station.code);
+      const [info, stationTrains] = await Promise.all([
+        window.RailInsights.loadStationInfo(station.code),
+        STATIC.loadStationTrains(station.code).catch(() => [])
+      ]);
       if (token !== stationInfoReqToken) return;
       if (!info) throw new Error(`No local station profile is available for ${station.code}.`);
 
-      result.innerHTML = `${stationProfileHeader(station, info)}<div id="station-info-insights"></div>`;
+      result.innerHTML = `${stationProfileHeader(station, info, stationTrains)}<div id="station-info-insights"></div>`;
       const mount = $("station-info-insights");
       window.RailInsights.renderStationInfo(mount, {
         station,
         info,
         onSelectStation: (nextCode) => openStationProfile(nextCode),
         onSelectTrain: (number) => openTrainInfo(number)
+      });
+      result.querySelectorAll("[data-sp-station]").forEach((button) => {
+        button.addEventListener("click", () => openStationProfile(button.dataset.spStation));
+      });
+      result.querySelectorAll("[data-sp-train]").forEach((button) => {
+        button.addEventListener("click", () => openTrainInfo(button.dataset.spTrain));
       });
     } catch (error) {
       if (token !== stationInfoReqToken) return;

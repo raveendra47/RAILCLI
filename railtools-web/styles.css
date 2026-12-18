@@ -3197,3 +3197,460 @@ button.train-no-pill:hover {
   }
   .station-profile-heading h2 { font-size: 21px; }
 }
+
+
+/* ---------- RAILYATRI-INSPIRED STATION PROFILE ---------- */
+.station-profile-view {
+  display: grid;
+  gap: 22px;
+}
+
+.station-profile-title {
+  text-align: center;
+  padding: 4px 0 0;
+}
+
+.station-profile-title h2 {
+  margin: 2px 0 0;
+  color: var(--ink);
+  font: 700 25px/1.2 var(--display);
+  letter-spacing: -0.025em;
+}
+
+.station-profile-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.82fr);
+  align-items: stretch;
+  gap: 18px;
+}
+
+.station-nameboard {
+  min-height: 260px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  padding: 30px 42px;
+  border: 9px solid #D29C00;
+  border-radius: 3px;
+  background: #FFC900;
+  color: #171717;
+  text-align: center;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+  overflow: visible;
+}
+
+.station-nameboard::before,
+.station-nameboard::after {
+  content: "";
+  position: absolute;
+  top: -9px;
+  bottom: -9px;
+  width: 13px;
+  background: repeating-linear-gradient(
+    to bottom,
+    #F7BF00 0 54px,
+    #252525 54px 84px,
+    #F7BF00 84px 138px
+  );
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.station-nameboard::before { left: -23px; }
+.station-nameboard::after { right: -23px; }
+
+.station-nameboard-label {
+  font: 800 10px var(--mono);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.72;
+}
+
+.station-nameboard-hindi {
+  font: 500 28px/1.25 "Noto Sans Devanagari", "Mangal", sans-serif;
+}
+
+.station-nameboard strong {
+  font: 700 clamp(22px, 3vw, 34px)/1.18 var(--display);
+  letter-spacing: -0.02em;
+}
+
+.station-nameboard > span:last-child {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.station-profile-side {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+}
+
+.station-profile-card,
+.station-grade-legend,
+.station-profile-section {
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  box-shadow: var(--shadow-card);
+}
+
+.station-profile-card,
+.station-grade-legend {
+  padding: 17px 19px;
+}
+
+.station-profile-facts h3 {
+  margin: 0 0 8px;
+  font: 700 17px var(--display);
+}
+
+.station-profile-grade-line {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 14px;
+  color: var(--ink-2);
+  font-size: 13px;
+}
+
+.station-grade-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 27px;
+  height: 25px;
+  padding: 0 7px;
+  border-radius: 7px;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent-bright);
+  font: 800 12px var(--mono);
+}
+
+.station-profile-facts dl {
+  margin: 0;
+  display: grid;
+  gap: 7px;
+}
+
+.station-profile-facts dl > div {
+  display: grid;
+  grid-template-columns: minmax(96px, 0.8fr) minmax(0, 1.2fr);
+  gap: 12px;
+  align-items: baseline;
+}
+
+.station-profile-facts dt {
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.station-profile-facts dd {
+  margin: 0;
+  color: var(--ink);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.station-grade-legend-head {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 10px;
+}
+
+.station-grade-medal {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent-bright);
+  font-size: 21px;
+}
+
+.station-grade-legend-head strong {
+  display: block;
+  color: var(--ink);
+  font: 700 15px var(--display);
+}
+
+.station-grade-legend-head small {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.station-grade-legend table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.station-grade-legend th,
+.station-grade-legend td {
+  padding: 5px 7px;
+  border-top: 1px solid var(--line);
+}
+
+.station-grade-legend th {
+  width: 42px;
+  color: var(--ink);
+  text-align: left;
+  font: 700 12px var(--mono);
+}
+
+.station-grade-legend td {
+  color: var(--ink-2);
+  text-align: right;
+}
+
+.station-grade-legend tr.is-current {
+  background: var(--accent-soft);
+}
+
+.station-grade-legend tr.is-current th,
+.station-grade-legend tr.is-current td {
+  color: var(--accent-bright);
+  font-weight: 800;
+}
+
+.station-profile-section {
+  padding: 19px 20px;
+}
+
+.station-profile-section-head {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.station-profile-section-head h2,
+.station-about-section h2 {
+  margin: 1px 0 0;
+  color: var(--ink);
+  font: 700 20px/1.2 var(--display);
+  letter-spacing: -0.02em;
+}
+
+.station-section-count {
+  color: var(--muted);
+  font: 600 11px var(--mono);
+}
+
+.station-data-note {
+  margin: 0 0 15px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.station-nearby-group + .station-nearby-group {
+  margin-top: 22px;
+}
+
+.station-nearby-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 0 0 9px;
+}
+
+.station-nearby-heading h3 {
+  margin: 0;
+  color: var(--ink);
+  font: 700 16px/1.3 var(--display);
+}
+
+.station-nearby-heading span {
+  color: var(--muted);
+  font: 600 10px var(--mono);
+}
+
+.station-nearby-cards {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.station-nearby-card {
+  min-width: 0;
+  min-height: 132px;
+  padding: 11px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  border: 0;
+  border-right: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.station-nearby-card:last-child { border-right: 0; }
+.station-nearby-card:hover { background: var(--surface-hover); }
+
+.station-nearby-rank {
+  width: 100%;
+  margin: -11px -12px 7px;
+  padding: 7px 12px;
+  background: var(--surface-subtle);
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font: 700 11px var(--mono);
+  text-align: center;
+}
+
+.station-nearby-card strong {
+  color: var(--accent-bright);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.station-nearby-card small {
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.35;
+}
+
+.station-nearby-card b {
+  margin-top: auto;
+  padding-top: 5px;
+  color: var(--ink);
+  font: 700 12px var(--mono);
+}
+
+.station-nearby-empty {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.station-about-section p {
+  margin: 10px 0 14px;
+  color: var(--ink-2);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.station-about-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+  margin-bottom: 10px;
+}
+
+.station-about-stats > div {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  padding: 11px 12px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--inset);
+}
+
+.station-about-stats span {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.station-about-stats strong {
+  color: var(--ink);
+  font: 700 18px var(--mono);
+}
+
+.station-about-section > small {
+  display: block;
+  color: var(--faint);
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.station-schedule-name {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+}
+
+.station-schedule-table th,
+.station-schedule-table td {
+  vertical-align: middle;
+}
+
+@media (max-width: 1050px) {
+  .station-profile-layout {
+    grid-template-columns: 1fr;
+  }
+  .station-profile-side {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .station-nearby-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .station-nearby-card:nth-child(3) { border-right: 0; }
+  .station-nearby-card:nth-child(n + 4) { border-top: 1px solid var(--line); }
+}
+
+@media (max-width: 700px) {
+  .station-profile-side {
+    grid-template-columns: 1fr;
+  }
+  .station-nearby-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .station-nearby-card:nth-child(2n) { border-right: 0; }
+  .station-nearby-card:nth-child(n + 3) { border-top: 1px solid var(--line); }
+  .station-about-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .station-nameboard {
+    min-height: 220px;
+    padding: 23px 18px;
+    border-width: 7px;
+  }
+  .station-nameboard::before,
+  .station-nameboard::after {
+    width: 9px;
+  }
+  .station-nameboard::before { left: -16px; }
+  .station-nameboard::after { right: -16px; }
+  .station-nameboard-hindi { font-size: 23px; }
+  .station-profile-section,
+  .station-profile-card,
+  .station-grade-legend {
+    padding: 15px;
+  }
+  .station-nearby-cards {
+    grid-template-columns: 1fr;
+  }
+  .station-nearby-card {
+    min-height: 112px;
+    border-right: 0;
+    border-top: 1px solid var(--line);
+  }
+  .station-nearby-card:first-child { border-top: 0; }
+}

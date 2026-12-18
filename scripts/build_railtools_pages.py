@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import heapq
 import json
 import re
 import shutil
@@ -32,11 +33,73 @@ FILE_CATEGORIES = {
 }
 
 STATION_EXTRA_KEYS = (
-    "zone", "division", "category", "station_type", "platforms",
+    "zone", "division", "category", "station_type", "platforms", "name_hi",
     "elevation", "elevation_m", "lat", "latitude", "lng", "lon", "longitude",
     "address", "taluk", "pin", "pincode", "lines", "gauge", "tracks",
     "electrified", "contacts", "amenities", "nearby", "tips",
 )
+
+ZONE_NAMES = {
+    "CR": "Central Railway",
+    "ECOR": "East Coast Railway",
+    "ECR": "East Central Railway",
+    "ER": "Eastern Railway",
+    "KR": "Konkan Railway",
+    "NCR": "North Central Railway",
+    "NER": "North Eastern Railway",
+    "NFR": "Northeast Frontier Railway",
+    "NR": "Northern Railway",
+    "NWR": "North Western Railway",
+    "SCR": "South Central Railway",
+    "SECR": "South East Central Railway",
+    "SER": "South Eastern Railway",
+    "SR": "Southern Railway",
+    "SWR": "South Western Railway",
+    "WCR": "West Central Railway",
+    "WR": "Western Railway",
+}
+
+# The source station master does not carry Hindi names. Keep only verified
+# nameboard text supplied with the station reference; do not transliterate guesses.
+HINDI_NAME_OVERRIDES = {
+    "ABE": "अम्बिकेश्वर",
+}
+
+GRADE_NEARBY_RADII = {
+    "A+": 300,
+    "A": 250,
+    "B": 200,
+    "C": 150,
+    "D": 100,
+    "E": 50,
+}
+GRADE_NEARBY_LIMIT = 5
+
+def is_long_distance_train(name: object, category: object) -> bool:
+    """Exclude commuter/local services from the station-grade train count."""
+    label = f"{name or ''} {category or ''}"
+    return not re.search(
+        r"\b(PASSENGER|MEMU|DEMU|EMU|SUBURBAN|LOCAL|RRTS|METRO|SHUTTLE)\b",
+        label,
+        re.IGNORECASE,
+    )
+
+
+def station_grade(unique_long_distance: int) -> str:
+    """RAILCLI estimate using the published weekly unique-train grade bands."""
+    if unique_long_distance > 200:
+        return "A+"
+    if unique_long_distance >= 100:
+        return "A"
+    if unique_long_distance >= 50:
+        return "B"
+    if unique_long_distance >= 20:
+        return "C"
+    if unique_long_distance >= 2:
+        return "D"
+    if unique_long_distance >= 1:
+        return "E"
+    return "O"
 
 TRAIN_EXTRA_KEYS = (
     "zone", "division", "run_days", "days", "days_of_run", "rake_type",
@@ -382,6 +445,29 @@ def build_stations(
         for row in read_json(path):
             meta[str(row.get("code", "")).strip().upper()] = row
 
+    # Supplement the station master with the existing zone/division dataset.
+    # The latter is keyed by railway zone code and also contains ABE → NCR/Jhansi.
+    zone_data_path = PROCESSED_DATA / "stations_with_zone.json"
+    if zone_data_path.exists():
+        zone_data = read_json(zone_data_path)
+        for zone_code, rows in zone_data.items():
+            zone_name = ZONE_NAMES.get(zone_code)
+            if not zone_name:
+                continue
+            for row in rows:
+                code = str(row.get("code", "")).strip().upper()
+                if not code:
+                    continue
+                record = meta.setdefault(code, {})
+                record.setdefault("name", row.get("name", ""))
+                record.setdefault("state", row.get("state", ""))
+                record["zone"] = zone_name
+                if row.get("division"):
+                    record["division"] = row["division"]
+
+    for code, hindi_name in HINDI_NAME_OVERRIDES.items():
+        meta.setdefault(code, {})["name_hi"] = hindi_name
+
     def st_name(code: str) -> str:
         return meta.get(code, {}).get("name") or route_names.get(code, code)
 
@@ -413,6 +499,7 @@ def build_stations(
         dep_h = [0] * 24
         day_trains = 0
         night_trains = 0
+        long_distance_numbers: set[str] = set()
         cat_counts: Counter[str] = Counter()
         from_counts: Counter[str] = Counter()
         to_counts: Counter[str] = Counter()
@@ -422,6 +509,8 @@ def build_stations(
         for number, arrival, departure, first_code, last_code in entries:
             t_name, t_cat = train_meta.get(number, ("", "Other"))
             cat_counts[t_cat] += 1
+            if is_long_distance_train(t_name, t_cat):
+                long_distance_numbers.add(str(number))
 
             is_orig = first_code == code
             is_term = last_code == code
@@ -458,6 +547,8 @@ def build_stations(
                     halts.append((h, number, t_name, clean_clock(arrival), clean_clock(departure)))
 
         total = len(entries)
+        weekly_unique_long_distance = len(long_distance_numbers)
+        grade = station_grade(weekly_unique_long_distance)
         if total == 0:
             inferred_type = "No timetable records"
         elif (originating == total and total > 0) or (terminating == total and total > 0):
@@ -498,6 +589,9 @@ def build_stations(
         dep_times.sort()
         station_info: dict = {
             "total": total,
+            "weekly_unique_long_distance": weekly_unique_long_distance,
+            "grade": grade,
+            "grade_basis": "Unique long-distance train numbers in the local timetable dataset; each train is counted once.",
             "originating": originating,
             "terminating": terminating,
             "through": through,
@@ -526,6 +620,73 @@ def build_stations(
             station_info["extra"] = extra
 
         info_shards.setdefault(shard, {})[code] = station_info
+
+    # Build nearest stations by grade using shortest distances over the local
+    # timetable's adjacent-stop graph. These are rail-network estimates, not
+    # straight-line or road distances.
+    grade_by_code: dict[str, str] = {}
+    for shard, infos in info_shards.items():
+        for code, info in infos.items():
+            grade_by_code[code] = str(info.get("grade", "O"))
+
+    station_lookup: dict[str, dict] = {}
+    for code in sorted(set(stops) | set(meta)):
+        info = meta.get(code, {})
+        station_lookup[code] = {
+            "code": code,
+            "name": st_name(code),
+            "district": info.get("district", ""),
+            "state": info.get("state", ""),
+        }
+
+    for origin in sorted(station_lookup):
+        origin_shard = origin[:2] if len(origin) >= 2 else origin
+        origin_info = info_shards.get(origin_shard, {}).get(origin)
+        if origin_info is None:
+            continue
+
+        nearest = {grade: [] for grade in GRADE_NEARBY_RADII}
+        best_distance = {origin: 0.0}
+        queue: list[tuple[float, str]] = [(0.0, origin)]
+
+        while queue:
+            distance, current = heapq.heappop(queue)
+            if distance != best_distance.get(current):
+                continue
+            if distance > max(GRADE_NEARBY_RADII.values()):
+                break
+
+            if current != origin:
+                grade = grade_by_code.get(current, "O")
+                radius = GRADE_NEARBY_RADII.get(grade)
+                if radius is not None and distance <= radius and len(nearest[grade]) < GRADE_NEARBY_LIMIT:
+                    details = station_lookup.get(current, {})
+                    nearest[grade].append({
+                        "code": current,
+                        "name": details.get("name") or current,
+                        "district": details.get("district", ""),
+                        "state": details.get("state", ""),
+                        "km": round(distance, 1),
+                        "grade": grade,
+                        "weekly_unique_long_distance": int(
+                            info_shards.get(current[:2] if len(current) >= 2 else current, {})
+                            .get(current, {})
+                            .get("weekly_unique_long_distance", 0)
+                        ),
+                    })
+
+            for neighbor, edge in adj_map.get(current, {}).items():
+                km = edge[1] if len(edge) > 1 else None
+                if km is None or km <= 0:
+                    continue
+                next_distance = distance + float(km)
+                if next_distance > max(GRADE_NEARBY_RADII.values()):
+                    continue
+                if next_distance < best_distance.get(neighbor, float("inf")):
+                    best_distance[neighbor] = next_distance
+                    heapq.heappush(queue, (next_distance, neighbor))
+
+        origin_info["nearby_by_grade"] = nearest
 
     write_json(output_dir / "data" / "station-index.json", {"stations": index})
     for shard, stations in shards.items():
