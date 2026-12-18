@@ -42,6 +42,7 @@
         <button class="tab" data-tab="station" type="button">Station</button>
         <button class="tab" data-tab="live" type="button">Live Train</button>
         <button class="tab" data-tab="trains" type="button">Trains + Seats</button>
+        <button type="button" class="tab" data-tab="train">Train Info</button>
       </nav>
 
       <div class="topbar-right">
@@ -453,6 +454,31 @@
 
       <div id="trains-result" class="result"></div>
     </section>
+    <section id="train-tool" class="tool" aria-label="Train Info">
+      <div class="cmd-bar">
+        <div class="cmd-head">
+          <div>
+            <span class="kicker">OFFLINE ROUTE TELEMETRY</span>
+            <h1>Train Info &amp; Leg Insights</h1>
+          </div>
+        </div>
+        <form id="train-info-form" class="cmd-grid cmd-grid-live">
+          <label class="field span-2">
+            <span class="lbl">Train number or name</span>
+            <input id="train-info-input" type="text" placeholder="e.g. 68063 or ADRA ASN MEMU" autocomplete="off">
+          </label>
+          <div class="field">
+            <button type="submit" class="primary">Inspect Train</button>
+          </div>
+        </form>
+        <div class="chip-row">
+          <span class="chip-label">Try:</span>
+          <button type="button" class="chip-btn" data-ti-sample="68063">68063 · ADRA–ASN MEMU</button>
+          <button type="button" class="chip-btn" data-ti-sample="12301">12301 · Rajdhani</button>
+        </div>
+      </div>
+      <div id="train-info-result" class="result"></div>
+    </section>
   </main>
 
   <div id="toast" role="status" aria-live="polite"></div>
@@ -460,6 +486,7 @@
   <script src="static-api.js"></script>
   <script src="availability-api.js"></script>
   <script src="live-train-api.js"></script>
+  <script src="insights.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

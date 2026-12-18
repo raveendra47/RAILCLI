@@ -2480,3 +2480,576 @@ button.train-no-pill:hover {
     transition: none !important;
   }
 }
+
+/* ---------- STATION & TRAIN INSIGHTS HUB ---------- */
+.ri-hub {
+  display: grid;
+  gap: 16px;
+}
+
+.ri-kpis {
+  margin-bottom: 0;
+}
+
+.ri-mono {
+  font-family: var(--mono);
+}
+
+.ri-num {
+  text-align: right;
+}
+
+.ri-mt {
+  margin-top: 20px;
+}
+
+.ri-card {
+  overflow: hidden;
+}
+
+.ri-tabbar {
+  display: flex;
+  gap: 4px;
+  padding: 10px 14px;
+  background: var(--inset);
+  border-bottom: 1px solid var(--line);
+  overflow-x: auto;
+}
+
+.ri-tab {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 9px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.14s, color 0.14s, border-color 0.14s;
+}
+
+.ri-tab:hover {
+  color: var(--ink);
+  background: var(--surface-subtle);
+}
+
+.ri-tab.is-active {
+  background: var(--accent-soft);
+  color: var(--accent-bright);
+  border-color: var(--accent-border);
+}
+
+.ri-panel {
+  padding: 20px 22px;
+}
+
+.ri-sub-label {
+  display: block;
+  font: 700 11px var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.ri-empty {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* 24h Traffic Bar Chart */
+.ri-chart-wrap {
+  margin-bottom: 22px;
+}
+
+.ri-chart-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.ri-chart-head .ri-sub-label {
+  margin-bottom: 0;
+}
+
+.ri-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font: 600 11.5px var(--mono);
+  color: var(--muted);
+}
+
+.ri-leg-arr::before,
+.ri-leg-dep::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  margin-right: 5px;
+}
+
+.ri-leg-arr::before { background: var(--green); }
+.ri-leg-dep::before { background: var(--accent); }
+.ri-leg-peak { color: var(--accent-bright); }
+
+.ri-chart-scroll {
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.ri-hchart {
+  display: grid;
+  grid-template-columns: repeat(24, minmax(16px, 1fr));
+  gap: 4px;
+  min-width: 440px;
+  height: 146px;
+  padding: 12px 10px 6px;
+  background: var(--inset);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.ri-hcol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.ri-hcol.is-peak {
+  background: var(--accent-soft);
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px var(--accent-border);
+}
+
+.ri-hbars {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 2px;
+  padding: 2px 2px 0;
+}
+
+.ri-hbar {
+  width: 42%;
+  max-width: 7px;
+  border-radius: 3px 3px 0 0;
+  display: block;
+}
+
+.ri-hbar.is-arr { background: var(--green); }
+.ri-hbar.is-dep { background: var(--accent); }
+
+.ri-hlabel {
+  font: 600 10px var(--mono);
+  color: var(--faint);
+  height: 13px;
+}
+
+.ri-hcol.is-peak .ri-hlabel {
+  color: var(--accent-bright);
+}
+
+/* Split Layout, Ratio & Bar Lists */
+.ri-split-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.ri-list-bars {
+  display: grid;
+  gap: 9px;
+}
+
+.ri-bar-row {
+  display: grid;
+  grid-template-columns: minmax(110px, 150px) 1fr auto;
+  gap: 10px;
+  align-items: center;
+  font-size: 12.5px;
+}
+
+.ri-bar-name {
+  color: var(--ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ri-bar-track {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--inset);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.ri-bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.ri-bar-fill.ri-c1 { background: var(--green); }
+.ri-bar-fill.ri-c2 { background: var(--ink-2); }
+.ri-bar-fill.ri-c3 { background: var(--faint); }
+.ri-bar-fill.is-fast { background: var(--green); }
+.ri-bar-fill.is-slow { background: var(--red); }
+
+.ri-bar-val {
+  font: 600 12px var(--mono);
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.ri-bar-val small {
+  color: var(--muted);
+}
+
+.ri-ratio-bar {
+  display: flex;
+  height: 12px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--inset);
+  border: 1px solid var(--line);
+  gap: 2px;
+}
+
+.ri-ratio-bar i { display: block; height: 100%; }
+.ri-ratio-bar .is-day { background: var(--accent); }
+.ri-ratio-bar .is-night { background: var(--line-strong); }
+
+.ri-ratio-meta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-top: 8px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.ri-ratio-meta strong {
+  color: var(--ink);
+  font-family: var(--mono);
+}
+
+.ri-first-last {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.ri-pill-btn {
+  border: 1px solid var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent-bright);
+  border-radius: 999px;
+  padding: 4px 11px;
+  font: 600 11.5px var(--mono);
+  cursor: pointer;
+}
+
+.ri-pill-btn:hover {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+/* Adjacent & Hub Links */
+.ri-hub-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 8px;
+}
+
+.ri-hub-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--inset);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.14s, background 0.14s;
+}
+
+.ri-hub-row:hover {
+  border-color: var(--accent-border);
+  background: var(--surface-hover);
+}
+
+.ri-code-pill {
+  flex: none;
+  font: 700 11.5px var(--mono);
+  padding: 3px 7px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--on-accent);
+  border: 0;
+  cursor: pointer;
+}
+
+.ri-code-pill:hover {
+  background: var(--accent-bright);
+}
+
+.ri-hub-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.ri-hub-meta {
+  flex: none;
+  font: 600 11px var(--mono);
+  color: var(--muted);
+}
+
+/* Train Hero & Route Timeline */
+.ri-hero {
+  padding: 20px 24px;
+}
+
+.ri-hero-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.ri-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ri-route-strip {
+  margin: 18px 0 2px;
+}
+
+.ri-hero-code {
+  display: block;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  font: 800 clamp(26px, 3.5vw, 36px)/1 var(--mono);
+  color: var(--accent-bright);
+  text-shadow: 0 0 14px var(--amber-glow);
+  cursor: pointer;
+}
+
+.ri-hero-code:hover {
+  text-decoration: underline;
+}
+
+.ri-filter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.ri-filter-count {
+  font: 600 12px var(--mono);
+  color: var(--muted);
+}
+
+.ri-timeline {
+  display: grid;
+  gap: 6px;
+}
+
+.ri-day-sep {
+  font: 700 10.5px var(--mono);
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  background: var(--inset);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 5px 10px;
+  margin-top: 6px;
+}
+
+.ri-leg-chip {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 4px 12px 4px 18px;
+  margin-left: 16px;
+  border-left: 2px dashed var(--line-strong);
+  font: 600 11.5px var(--mono);
+  color: var(--muted);
+}
+
+.ri-speed-badge {
+  color: var(--accent-bright);
+}
+
+.ri-speed-bar {
+  width: 64px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--surface-subtle);
+  overflow: hidden;
+}
+
+.ri-speed-bar i {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+
+.ri-stop-row {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  padding: 11px 14px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--inset);
+}
+
+.ri-stop-row.is-end {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+
+.ri-stop-times {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font: 600 12px var(--mono);
+  color: var(--muted);
+}
+
+.ri-stop-times strong {
+  color: var(--ink);
+}
+
+.ri-stop-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.ri-stop-name {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ri-stop-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.ri-highlight {
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--inset);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ri-highlight.is-fast { border-left: 3px solid var(--green); }
+.ri-highlight.is-slow { border-left: 3px solid var(--red); }
+.ri-highlight small { color: var(--muted); font-size: 12px; }
+
+.ri-inline-name {
+  margin-left: 8px;
+  font-weight: 600;
+}
+
+.ri-cat-mini {
+  display: block;
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+/* FAQ & Extra */
+.ri-faq {
+  display: grid;
+  gap: 8px;
+}
+
+.ri-faq details {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--inset);
+  padding: 10px 14px;
+}
+
+.ri-faq summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.ri-faq p {
+  margin: 8px 0 0;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.ri-extra-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 10px;
+}
+
+.ri-extra-item {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--inset);
+}
+
+@media (max-width: 760px) {
+  .ri-split-2 {
+    grid-template-columns: 1fr;
+  }
+  .ri-bar-row {
+    grid-template-columns: minmax(90px, 115px) 1fr auto;
+  }
+  .ri-stop-row {
+    grid-template-columns: 1fr auto;
+  }
+  .ri-stop-times {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    gap: 14px;
+  }
+}

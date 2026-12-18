@@ -18,6 +18,13 @@
   const autocompleteRefreshers = [];
   let toastTimer = null;
 
+  const routeReqToken = { fare: 0, refund: 0 };
+  const calcReqToken = { fare: 0, refund: 0 };
+  let pnrReqToken = 0;
+  let liveReqToken = 0;
+  let trainsReqToken = 0;
+  let trainInfoReqToken = 0;
+
   const $ = (id) => document.getElementById(id);
   const esc = (value) =>
     String(value ?? "").replace(/[&<>'"]/g, (c) => ({
@@ -46,6 +53,7 @@
   }
   updateIstClock();
   setInterval(updateIstClock, 1000);
+
   /* ---------- OBSIDIAN / DAYLIGHT THEME TOGGLE ---------- */
   function syncThemeToggle() {
     const btn = $("theme-toggle");
@@ -108,6 +116,28 @@
 
   function selectedOptionLabel(selectEl) {
     return selectEl?.selectedOptions?.[0]?.textContent?.trim() || selectEl?.value || "";
+  }
+
+  function toIsoDate(raw) {
+    const text = String(raw || "").trim();
+    if (!text) return "";
+    let m = text.match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (m) return `${m[1]}-${m[2]}-${m[3]}`;
+    m = text.match(/^(\d{1,2})[-/](\d{1,2})[-/](\d{4})$/);
+    if (m) return `${m[3]}-${m[2].padStart(2, "0")}-${m[1].padStart(2, "0")}`;
+    const months = {
+      jan: "01", feb: "02", mar: "03", apr: "04", may: "05", jun: "06",
+      jul: "07", aug: "08", sep: "09", oct: "10", nov: "11", dec: "12"
+    };
+    m = text.match(/^(\d{1,2})[-\s]+([A-Za-z]{3})[a-z]*[-\s,]+(\d{4})$/);
+    if (m && months[m[2].toLowerCase()]) {
+      return `${m[3]}-${months[m[2].toLowerCase()]}-${m[1].padStart(2, "0")}`;
+    }
+    m = text.match(/^([A-Za-z]{3})[a-z]*[-\s]+(\d{1,2})[-\s,]+(\d{4})$/);
+    if (m && months[m[1].toLowerCase()]) {
+      return `${m[3]}-${months[m[1].toLowerCase()]}-${m[2].padStart(2, "0")}`;
+    }
+    return "";
   }
 
   function toast(message) {
@@ -220,11 +250,11 @@
       code: "FIDS",
       iconHtml: STATION_BOARD_SVG,
       title: "Inspect any station departure board",
-      desc: "Search by station name or code to view live arrivals, platform signals, and delays.",
+      desc: "Search by station name or code to view live arrivals, platform signals, delays, and offline station insights.",
       samples: [
         { label: "NDLS · New Delhi", station: "NDLS" },
         { label: "SC · Secunderabad Jn", station: "SC" },
-        { label: "TNKU · Tanuku", station: "TNKU" }
+        { label: "AAM · Angadippuram", station: "AAM" }
       ]
     },
     live: {
@@ -346,9 +376,9 @@
     return [...exact, ...prefix, ...contains].slice(0, limit);
   }
 
-  function initTrainAutocomplete(kind, onPick) {
-    const input = $(`${kind}-train`);
-    const menu = $(`${kind}-train-menu`);
+  function initTrainAutocomplete(kind, onPick, customInputId = "", customMenuId = "") {
+    const input = $(customInputId || `${kind}-train`);
+    const menu = $(customMenuId || `${kind}-train-menu`);
     if (!input || !menu) return;
 
     let matches = [];
@@ -494,6 +524,7 @@
     }
 
     if (!/^\d{5}$/.test(number)) {
+      routeReqToken[kind]++;
       state[routeKey] = null;
       state.loadedTrain[kind] = "";
       setOptions(from, [], "Select train first");
@@ -506,8 +537,10 @@
       return true;
     }
 
+    const token = ++routeReqToken[kind];
     try {
       const data = await STATIC.loadTrain(number);
+      if (token !== routeReqToken[kind]) return false;
       if (!data) throw new Error(`Train ${number} not found in static timetable.`);
       const route = routeStations(data);
       state[routeKey] = route;
@@ -529,6 +562,7 @@
       toast(`Loaded ${route.length} stops for ${number}`);
       return true;
     } catch (error) {
+      if (token !== routeReqToken[kind]) return false;
       state[routeKey] = null;
       state.loadedTrain[kind] = "";
       setOptions(from, [], "Select train first");
@@ -558,7 +592,9 @@
 
   /* ---------- TAB SWITCHING & POLLING LIFECYCLE ---------- */
   function setTab(tab, updateHash = true) {
-    const valid = ["fare", "refund", "pnr", "station", "live", "trains"].includes(tab) ? tab : "fare";
+    const validTabs = ["fare", "refund", "pnr", "station", "live", "trains"];
+    if ($("train-tool")) validTabs.push("train");
+    const valid = validTabs.includes(tab) ? tab : "fare";
     document.querySelectorAll(".tab").forEach((button) => {
       button.classList.toggle("active", button.dataset.tab === valid);
     });
@@ -628,6 +664,7 @@
       ["Online fees", convenience + gateway, "s3", "fees"]
     ].filter((p) => p[1] > 0);
     const mixSum = parts.reduce((s, p) => s + p[1], 0) || 1;
+    const mixColors = { s0: "var(--mix-0)", s1: "var(--mix-1)", s2: "var(--mix-2)", s3: "var(--mix-3)" };
 
     const seasonChip =
       data.peak_season === true
@@ -670,10 +707,7 @@
         .map((p) => `<i class="${p[2]}" data-hl="${p[3]}" style="width:${((p[1] / mixSum) * 100).toFixed(1)}%"></i>`)
         .join("")}</div>
       <div class="legend">${parts
-        .map(
-          (p) =>
-            `<span style="--c:${{ s0: "var(--mix-0)", s1: "var(--mix-1)", s2: "var(--mix-2)", s3: "var(--mix-3)" }[p[2]]}"</span>`
-        )
+        .map((p) => `<span style="--c:${mixColors[p[2]]}">${esc(p[0])}</span>`)
         .join("")}</div>
       <div class="stub"></div>
       <div class="table-scroll">
@@ -892,14 +926,36 @@
     gwSel.value = gws.includes(prevGw) ? prevGw : gws[0];
   }
 
+  function syncRefundHours(rawHours, source = "") {
+    const rangeEl = $("refund-hours-range");
+    const inputEl = $("refund-hours");
+    const badgeEl = $("refund-hours-badge");
+    const text = String(rawHours ?? "").trim();
+    const num = Math.max(0, Number(text) || 0);
+    if (rangeEl && source !== "range") rangeEl.value = String(Math.min(96, num));
+    if (inputEl && source !== "input") inputEl.value = String(num);
+    if (badgeEl) badgeEl.textContent = `${num}h`;
+    document.querySelectorAll(".cliff-preset").forEach((btn) => {
+      const target = Number(btn.dataset.hours);
+      const isActive =
+        (target === 4 && num < 8) ||
+        (target === 8 && num >= 8 && num < 24) ||
+        (target === 24 && num >= 24 && num < 72) ||
+        (target === 72 && num >= 72);
+      btn.classList.toggle("is-active", isActive);
+    });
+  }
+
   function resetTool(kind) {
+    routeReqToken[kind]++;
+    calcReqToken[kind]++;
     $(`${kind}-form`)
       .querySelectorAll("input")
       .forEach((el) => {
         el.value = el.defaultValue;
       });
-    if (kind === "refund" && $("refund-hours-badge")) {
-      $("refund-hours-badge").textContent = `${$("refund-hours").value}h`;
+    if (kind === "refund") {
+      syncRefundHours($("refund-hours")?.value ?? 48);
     }
     ["quota", "status", "pmode"].forEach((name) => {
       const el = $(`${kind}-${name}`);
@@ -921,6 +977,7 @@
     const train = extractTrainNumber($("fare-train").value);
     const result = $("fare-result");
     if (!train || !$("fare-from").value || !$("fare-to").value || !$("fare-class").value) {
+      calcReqToken.fare++;
       result.innerHTML = `<div class="result-card error">Choose a train, from station, to station, and travel class.</div>`;
       return;
     }
@@ -928,6 +985,8 @@
     const adults = Math.max(1, parseInt($("fare-adults").value, 10) || 1);
     const children = Math.max(0, parseInt($("fare-children").value, 10) || 0);
     const paymentSelect = $("fare-payment");
+    const paymentLabel = selectedOptionLabel(paymentSelect);
+    const token = ++calcReqToken.fare;
 
     result.innerHTML = `<div class="result-card loading">Calculating exact IRCTC tariff…</div>`;
     try {
@@ -944,9 +1003,11 @@
         adults,
         children
       });
+      if (token !== calcReqToken.fare) return;
       if (data.error) throw new Error(data.error);
-      renderFareStatement(result, data, train, adults, children, selectedOptionLabel(paymentSelect));
+      renderFareStatement(result, data, train, adults, children, paymentLabel);
     } catch (error) {
+      if (token !== calcReqToken.fare) return;
       result.innerHTML = `<div class="result-card error">${esc(error.message)}</div>`;
     }
   }
@@ -956,6 +1017,7 @@
     const train = extractTrainNumber($("refund-train").value);
     const result = $("refund-result");
     if (!train || !$("refund-from").value || !$("refund-to").value || !$("refund-class").value) {
+      calcReqToken.refund++;
       result.innerHTML = `<div class="result-card error">Choose a train, route, and travel class.</div>`;
       return;
     }
@@ -963,6 +1025,7 @@
     const hrs = Math.max(0, parseFloat($("refund-hours").value) || 0);
     const pax = Math.max(1, parseInt($("refund-pax").value, 10) || 1);
     const paymentMethod = $("refund-payment")?.value || "upi";
+    const token = ++calcReqToken.refund;
 
     result.innerHTML = `<div class="result-card loading">Calculating refund deductions…</div>`;
     try {
@@ -979,9 +1042,11 @@
         pmode: $("refund-pmode").value,
         gateway: $("refund-gateway").value
       });
+      if (token !== calcReqToken.refund) return;
       if (data.error) throw new Error(data.error);
       renderRefundStatement(result, data, train, hrs, pax);
     } catch (error) {
+      if (token !== calcReqToken.refund) return;
       result.innerHTML = `<div class="result-card error">${esc(error.message)}</div>`;
     }
   }
@@ -1063,6 +1128,7 @@
     });
 
     $("pnr-clear").addEventListener("click", () => {
+      pnrReqToken++;
       setPnrValue("");
       renderEmptyState("pnr");
       slots[0]?.focus();
@@ -1294,15 +1360,18 @@
     const pnr = getPnrValue();
     const result = $("pnr-result");
     if (!/^\d{10}$/.test(pnr)) {
+      pnrReqToken++;
       const firstEmpty = getPnrSlots().find((slot) => !/^\d$/.test(slot.value));
       firstEmpty?.focus();
       result.innerHTML = `<div class="result-card error">Enter all 10 digits of the PNR number.</div>`;
       return;
     }
 
+    const token = ++pnrReqToken;
     result.innerHTML = `<div class="result-card loading">Fetching live PNR status…</div>`;
     try {
       const data = await fetchPnr(pnr);
+      if (token !== pnrReqToken) return;
       saveRecentPnr(pnr);
 
       const passengers = data.passengers || [];
@@ -1393,6 +1462,8 @@
         $("fare-from").value = src.code;
         populateTo("fare", src.code);
         $("fare-to").value = dst.code;
+        const isoDate = toIsoDate(data.journey_date);
+        if (isoDate) $("fare-date").value = isoDate;
         $("fare-class").value = String(data.travel_class || "").trim().toUpperCase();
         $("fare-quota").value = normalizeQuotaValue(data.quota);
         $("fare-adults").value = String(Math.max(1, passengers.length));
@@ -1436,6 +1507,7 @@
         }
       });
     } catch (error) {
+      if (token !== pnrReqToken) return;
       result.innerHTML = `<div class="result-card error">${esc(error.message)}</div>`;
     }
   }
@@ -1501,6 +1573,22 @@
     if (!text || !stationIndex) return null;
     const firstWord = text.toUpperCase().match(/^[A-Z0-9]+/)?.[0];
     return stationIndex.find((station) => station.code === firstWord) || searchStations(text, 1)[0] || null;
+  }
+
+  async function openStationByCode(rawCode) {
+    const code = String(rawCode || "").trim().toUpperCase();
+    if (!code) return;
+    try {
+      await loadStationIndex();
+    } catch {
+      // Proceed with minimal code record if index is unavailable
+    }
+    const match = stationIndex?.find((s) => s.code === code) || { code, name: code };
+    if ($("station-code")) {
+      $("station-code").value = match.name && match.name !== match.code ? `${match.code} - ${match.name}` : match.code;
+    }
+    setTab("station");
+    await showStation(match);
   }
 
   function bindStationAutocomplete(input, menu, onPick) {
@@ -1607,10 +1695,12 @@
   async function staticBoardHtml(station) {
     const entries = await STATIC.loadStationTrains(station.code);
     const names = new Map(state.trains.map((train) => [train.number, train.name]));
+    const cats = new Map(state.trains.map((train) => [train.number, train.category]));
     const rows = (entries || [])
       .map(([number, arrival, departure, from, to]) => ({
         number,
         name: names.get(number) || "",
+        category: cats.get(number) || "",
         arrival,
         departure,
         from,
@@ -1620,10 +1710,18 @@
       .sort((x, y) => x.sort - y.sort || Number(x.number) - Number(y.number));
 
     const place = [station.district, station.state].filter(Boolean).join(", ");
+    let expressCount = 0;
+
     const body = rows
-      .map(
-        (row) => `<div class="st-row st-other" data-search="${esc(`${row.number} ${row.name} ${row.from} ${row.to}`.toLowerCase())}">
-          <div class="st-main"><span class="train-no-pill">${esc(row.number)}</span><div><strong>${esc(row.name)}</strong><br><small>${esc(row.from)} → ${esc(row.to)}</small></div></div>
+      .map((row) => {
+        const haystack = `${row.category} ${row.name}`;
+        const isExpress = /RAJDHANI|SHATABDI|VANDE|GARIB|HUMSAFAR|DURONTO|TEJAS|SUPERFAST|EXPRESS/i.test(haystack);
+        const isLocal = /MEMU|LOCAL|PASSENGER|SUBURBAN|EMU/i.test(haystack);
+        const barClass = isExpress && !isLocal ? "st-express" : isLocal ? "st-local" : "st-other";
+        if (isExpress) expressCount++;
+
+        return `<div class="st-row ${barClass}" data-delayed="0" data-express="${isExpress ? "1" : "0"}" data-search="${esc(`${row.number} ${row.name} ${row.from} ${row.to}`.toLowerCase())}">
+          <div class="st-main"><button type="button" class="train-no-pill" data-open-live="${esc(row.number)}" title="Track live status">${esc(row.number)}</button><div><strong>${esc(row.name)}</strong><br><small>${esc(row.from)} → ${esc(row.to)}</small></div></div>
           <div class="st-route">${esc(row.from)} → ${esc(row.to)}</div>
           <div class="st-pf is-empty">—</div>
           <div class="st-times">
@@ -1631,8 +1729,8 @@
             <span><small>Dep</small> <strong>${esc(clockText(row.departure))}</strong></span>
           </div>
           <div class="st-status"><span class="status-badge badge-info">Scheduled</span></div>
-        </div>`
-      )
+        </div>`;
+      })
       .join("");
 
     return `<div class="boarding-card">
@@ -1648,6 +1746,13 @@
             <span class="meta-pill">Offline Timetable</span>
           </div>
         </div>
+      </div>
+      <div class="st-toolbar">
+        <div class="st-filters" role="group" aria-label="Filter trains">
+          <button type="button" class="chip-btn is-active" data-st-filter="all">All (${rows.length})</button>
+          <button type="button" class="chip-btn" data-st-filter="express">Express (${expressCount})</button>
+        </div>
+        <input type="search" class="st-search-input" data-st-search placeholder="Filter train or destination…" aria-label="Filter board">
       </div>
       <div class="st-rows">
         ${rows.length ? body : `<div class="bento-tile"><span class="bento-tile-label">Trains</span><strong>No trains found for this station.</strong></div>`}
@@ -1827,7 +1932,7 @@
 
         const searchStr = `${train.train_number} ${train.train_name} ${train.origin} ${train.destination}`.toLowerCase();
         return `<div class="st-row ${barClass}${delayed ? " is-delayed" : ""}" data-delayed="${delayed ? "1" : "0"}" data-express="${isExpress ? "1" : "0"}" data-search="${esc(searchStr)}">
-          <div class="st-main"><span class="train-no-pill">${esc(train.train_number)}</span><div><strong>${esc(train.train_name)}</strong><br><small>${esc(categoryText)} · ${esc(runs)}</small></div></div>
+          <div class="st-main"><button type="button" class="train-no-pill" data-open-live="${esc(train.train_number)}" title="Track live status">${esc(train.train_number)}</button><div><strong>${esc(train.train_name)}</strong><br><small>${esc(categoryText)} · ${esc(runs)}</small></div></div>
           <div class="st-route">${esc(train.origin || "?")} → ${esc(train.destination || "?")}</div>
           <div class="st-pf${train.platform ? "" : " is-empty"}">${esc(train.platform || "—")}</div>
           <div class="st-times">
@@ -1896,6 +2001,45 @@
       query = e.target.value.trim().toLowerCase();
       applyFilters();
     });
+
+    scope.querySelectorAll("[data-open-live]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        $("live-train").value = btn.dataset.openLive;
+        setTab("live");
+        $("live-form").requestSubmit();
+      });
+    });
+  }
+
+  async function mountStationInfo(result, station, token, stInfoPromise) {
+    if (!stInfoPromise || !window.RailInsights?.renderStationInfo) return;
+    const infoMount = document.createElement("div");
+    infoMount.id = "station-info-mount";
+    infoMount.style.marginBottom = "16px";
+    result.prepend(infoMount);
+    try {
+      const stInfo = await stInfoPromise;
+      if (token !== stationReqToken || !stInfo || !result.contains(infoMount)) {
+        if (result.contains(infoMount)) infoMount.remove();
+        return;
+      }
+      window.RailInsights.renderStationInfo(infoMount, {
+        station,
+        info: stInfo,
+        onSelectStation: (nextCode) => openStationByCode(nextCode),
+        onSelectTrain: (num) => {
+          if ($("train-info-result")) {
+            openTrainInfo(num);
+          } else {
+            $("live-train").value = num;
+            setTab("live");
+            $("live-form").requestSubmit();
+          }
+        }
+      });
+    } catch {
+      if (result.contains(infoMount)) infoMount.remove();
+    }
   }
 
   async function showStation(station) {
@@ -1906,6 +2050,10 @@
     const notice = (text) => `<div class="result-card error" style="margin-bottom:14px">${esc(text)}</div>`;
     result.innerHTML = `<div class="result-card loading">Loading board for ${esc(station.code)}…</div>`;
 
+    const stInfoPromise = window.RailInsights?.loadStationInfo
+      ? window.RailInsights.loadStationInfo(station.code).catch(() => null)
+      : null;
+
     let prefix = "";
     if (mode !== "timetable") {
       try {
@@ -1913,6 +2061,7 @@
         if (token !== stationReqToken) return;
         result.innerHTML = liveBoardHtml(station, liveData);
         bindStationFilters(result);
+        mountStationInfo(result, station, token, stInfoPromise);
         return;
       } catch (error) {
         if (token !== stationReqToken) return;
@@ -1923,6 +2072,8 @@
       const staticHtml = await staticBoardHtml(station);
       if (token !== stationReqToken) return;
       result.innerHTML = prefix + staticHtml;
+      bindStationFilters(result);
+      mountStationInfo(result, station, token, stInfoPromise);
     } catch (error) {
       if (token !== stationReqToken) return;
       result.innerHTML = prefix + `<div class="result-card error">${esc(error.message)}</div>`;
@@ -1934,6 +2085,7 @@
     const result = $("station-result");
     const text = $("station-code").value.trim();
     if (!text) {
+      stationReqToken++;
       result.innerHTML = `<div class="result-card error">Enter a station name or code, for example NDLS or Secunderabad.</div>`;
       return;
     }
@@ -1959,6 +2111,74 @@
     $("station-code").value = "";
     $("station-menu").classList.remove("open");
     renderEmptyState("station");
+  }
+
+  /* ---------- TRAIN INFO HUB ---------- */
+  async function openTrainInfo(rawInput) {
+    const result = $("train-info-result");
+    if (!result) return;
+    const raw = String(rawInput || "").trim();
+    if (!raw) {
+      result.innerHTML = `<div class="result-card error">Enter a 5-digit train number or name.</div>`;
+      return;
+    }
+
+    let number = extractTrainNumber(raw);
+    if (!/^\d{5}$/.test(number)) {
+      const match = searchTrains(raw, 1)[0];
+      if (match) number = match.number;
+    }
+
+    const input = $("train-info-input");
+    if (input) input.value = number;
+    setTab("train");
+
+    if (!window.RailInsights?.loadTrainInfo || !window.RailInsights?.renderTrainInfo) {
+      result.innerHTML = `<div class="result-card error">Train insights module (insights.js) is not loaded.</div>`;
+      return;
+    }
+
+    const token = ++trainInfoReqToken;
+    result.innerHTML = `<div class="result-card loading">Loading route telemetry for ${esc(number)}…</div>`;
+    try {
+      const [train, info] = await Promise.all([
+        STATIC.loadTrain(number),
+        window.RailInsights.loadTrainInfo(number)
+      ]);
+      if (token !== trainInfoReqToken) return;
+      if (!train || !info) {
+        result.innerHTML = `<div class="result-card error">No offline info found for train ${esc(number)}.</div>`;
+        return;
+      }
+      if (input && train.train_name) {
+        input.value = `${train.train_number} - ${train.train_name}`;
+      }
+      window.RailInsights.renderTrainInfo(result, {
+        train,
+        info,
+        onSelectStation: (stCode) => openStationByCode(stCode),
+        onSelectTrain: (nextNum) => openTrainInfo(nextNum),
+        onOpenLive: (liveNum) => {
+          $("live-train").value = liveNum;
+          setTab("live");
+          $("live-form").requestSubmit();
+        },
+        onOpenFare: async (fareNum, from, to) => {
+          $("fare-train").value = fareNum;
+          setTab("fare");
+          const loaded = await loadTrainRoute("fare", { force: true });
+          if (!loaded) return;
+          if (from) {
+            $("fare-from").value = from;
+            populateTo("fare", from);
+          }
+          if (to) $("fare-to").value = to;
+        }
+      });
+    } catch {
+      if (token !== trainInfoReqToken) return;
+      result.innerHTML = `<div class="result-card error">Could not load train ${esc(number)}.</div>`;
+    }
   }
 
   /* ---------- TRAINS BETWEEN STATIONS + SEAT AVAILABILITY ---------- */
@@ -2020,14 +2240,17 @@
       rawList.sort((a, b) => (clockMinutes(a.from_departure) ?? 9999) - (clockMinutes(b.from_departure) ?? 9999));
     }
 
+    const activeDate = () => $("trains-date")?.value || search.date || tomorrowDateValue();
+    const activeQuota = () => $("trains-quota")?.value || search.quota || "GN";
+
     result.innerHTML = `<div class="boarding-card">
       <div class="boarding-head">
         <div>
           <div class="boarding-title"><span>${esc(search.from)} → ${esc(search.to)}</span></div>
           <div class="meta-badges">
             <span class="meta-pill">${rawList.length} direct train${rawList.length === 1 ? "" : "s"}</span>
-            <span class="meta-pill">Date: ${esc(search.date || "")}</span>
-            <span class="meta-pill">Quota: ${esc(search.quota || "GN")}</span>
+            <span class="meta-pill" id="trains-meta-date">Date: ${esc(activeDate())}</span>
+            <span class="meta-pill" id="trains-meta-quota">Quota: ${esc(activeQuota())}</span>
           </div>
         </div>
         <div class="st-filters" role="group" aria-label="Sort trains">
@@ -2096,6 +2319,8 @@
     });
 
     const jumpToFare = async (train) => {
+      const dateVal = activeDate();
+      const quotaVal = activeQuota();
       $("fare-train").value = train.train_number;
       setTab("fare");
       const loaded = await loadTrainRoute("fare", { force: true });
@@ -2103,8 +2328,8 @@
       $("fare-from").value = search.from;
       populateTo("fare", search.from);
       $("fare-to").value = search.to;
-      if (search.date) $("fare-date").value = search.date;
-      $("fare-quota").value = search.quota === "TQ" ? "TATKAL" : "GN";
+      if (dateVal) $("fare-date").value = dateVal;
+      $("fare-quota").value = normalizeQuotaValue(quotaVal);
       $("fare-class").value = (train.classes || [])[0] || "";
       if ($("fare-from").value && $("fare-to").value && $("fare-class").value) {
         $("fare-form").requestSubmit();
@@ -2131,13 +2356,13 @@
     result.querySelectorAll("[data-check-cls]").forEach((button) => {
       button.addEventListener("click", () => {
         markActiveChip(button);
-        fetchInlineAvailability(button.dataset.train, search.from, search.to, search.date, button.dataset.checkCls, search.quota);
+        fetchInlineAvailability(button.dataset.train, search.from, search.to, activeDate(), button.dataset.checkCls, activeQuota());
       });
     });
     result.querySelectorAll("[data-row-all]").forEach((button) => {
       button.addEventListener("click", () => {
         markActiveChip(button);
-        fetchInlineAvailability(button.dataset.rowAll, search.from, search.to, search.date, "ALL", search.quota);
+        fetchInlineAvailability(button.dataset.rowAll, search.from, search.to, activeDate(), "ALL", activeQuota());
       });
     });
   }
@@ -2145,12 +2370,16 @@
   async function searchTrainsBetween(event) {
     event.preventDefault();
     const result = $("trains-result");
+    const token = ++trainsReqToken;
     let fromCode = null;
     let toCode = null;
     try {
       fromCode = await resolveTrainsStation("trains-from");
+      if (token !== trainsReqToken) return;
       toCode = await resolveTrainsStation("trains-to");
+      if (token !== trainsReqToken) return;
     } catch (error) {
+      if (token !== trainsReqToken) return;
       result.innerHTML = `<div class="result-card error">${esc(error.message)}</div>`;
       return;
     }
@@ -2167,6 +2396,7 @@
     try {
       const category = $("trains-category").value || null;
       const trains = await STATIC.findTrainsBetween(fromCode, toCode, category);
+      if (token !== trainsReqToken) return;
       currentTrainsSort = "default";
       lastTrainsSearch = {
         from: fromCode,
@@ -2177,6 +2407,7 @@
       };
       renderTrainsResults(lastTrainsSearch);
     } catch (error) {
+      if (token !== trainsReqToken) return;
       result.innerHTML = `<div class="result-card error">${esc(error.message)}</div>`;
     }
   }
@@ -2230,33 +2461,40 @@
   async function fetchInlineAvailability(trainNo, fromCode, toCode, dateStr, clsCode, quota) {
     const mount = document.getElementById(`avail-${trainNo}`);
     if (!mount) return;
-    mount.innerHTML = `<div class="avail-box">Checking ${clsCode === "ALL" ? "all classes" : clsCode} for ${esc(trainNo)}…</div>`;
+    const reqId = String((Number(mount.dataset.reqId) || 0) + 1);
+    mount.dataset.reqId = reqId;
+    mount.innerHTML = `<div class="avail-box">Checking ${clsCode === "ALL" ? "all classes" : esc(clsCode)} for ${esc(trainNo)}…</div>`;
     try {
       if (clsCode === "ALL") {
         const train = (lastTrainsSearch?.trains || []).find((item) => item.train_number === trainNo);
         const classes = train && train.classes && train.classes.length ? train.classes : ["1A", "2A", "3A", "SL"];
         const byClass = await AVAIL.getAllClasses(trainNo, fromCode, toCode, dateStr, classes, quota);
+        if (mount.dataset.reqId !== reqId) return;
         mount.innerHTML = `<div class="avail-box">${Object.entries(byClass)
           .map(([cls, info]) => renderAvailabilityClass(cls, info))
           .join("")}</div>`;
       } else {
         const data = await AVAIL.getAvailability(trainNo, fromCode, toCode, dateStr, clsCode, quota);
+        if (mount.dataset.reqId !== reqId) return;
         mount.innerHTML = data.error
           ? `<div class="avail-box"><div class="result-card error">${esc(data.error)}</div></div>`
           : `<div class="avail-box">${renderAvailabilityClass(clsCode, data)}</div>`;
       }
     } catch (error) {
+      if (mount.dataset.reqId !== reqId) return;
       mount.innerHTML = `<div class="avail-box"><div class="result-card error">${esc(error.message)}</div></div>`;
     }
   }
 
   function resetTrains() {
+    trainsReqToken++;
     $("trains-from").value = "";
     $("trains-to").value = "";
     $("trains-date").value = tomorrowDateValue();
     $("trains-quota").value = "GN";
     $("trains-category").selectedIndex = 0;
     lastTrainsSearch = null;
+    currentTrainsSort = "default";
     AVAIL.clearCache();
     renderEmptyState("trains");
   }
@@ -2732,18 +2970,8 @@
     });
 
     result.querySelectorAll("[data-live-station]").forEach((button) => {
-      button.addEventListener("click", async () => {
-        const code = button.dataset.liveStation;
-        try {
-          await loadStationIndex();
-        } catch {
-          return;
-        }
-        const station = resolveStation(code);
-        if (!station) return;
-        $("station-code").value = `${station.code} - ${station.name}`;
-        setTab("station");
-        showStation(station);
+      button.addEventListener("click", () => {
+        openStationByCode(button.dataset.liveStation);
       });
     });
   }
@@ -2786,12 +3014,15 @@
 
   async function runLiveFetch(trainNumber, startDay, { isRefresh = false } = {}) {
     const result = $("live-result");
+    const token = ++liveReqToken;
     try {
       const data = await LIVE.getLiveStatus(trainNumber, { startDay });
+      if (token !== liveReqToken) return false;
       lastLiveSearch = { trainNumber, startDay };
       renderLiveResult(data);
       return true;
     } catch (error) {
+      if (token !== liveReqToken) return false;
       if (isRefresh) {
         stopLiveAutoRefresh();
         toast(`Live refresh stopped: ${error.message}`);
@@ -2801,9 +3032,11 @@
       result.innerHTML = `<div class="result-card loading">Loading scheduled timetable…</div>`;
       try {
         const trainData = await STATIC.loadTrain(trainNumber);
+        if (token !== liveReqToken) return false;
         if (!trainData) throw new Error(`Train ${trainNumber} not found in static timetable.`);
         renderStaticLiveFallback(trainData, notice);
       } catch (fallbackError) {
+        if (token !== liveReqToken) return false;
         result.innerHTML = `<div class="result-card error">${esc(error.message)}<br>${esc(fallbackError.message)}</div>`;
       }
       return false;
@@ -2816,6 +3049,7 @@
     const trainNumber = extractTrainNumber($("live-train").value);
     const result = $("live-result");
     if (!/^\d{5}$/.test(trainNumber)) {
+      liveReqToken++;
       result.innerHTML = `<div class="result-card error">Enter a 5-digit train number.</div>`;
       return;
     }
@@ -2827,6 +3061,7 @@
   }
 
   function resetLive() {
+    liveReqToken++;
     stopLiveAutoRefresh();
     $("live-train").value = "";
     $("live-start-day").selectedIndex = 0;
@@ -2851,19 +3086,13 @@
     });
   });
 
-  const hoursRange = $("refund-hours-range");
-  const hoursInput = $("refund-hours");
-  const hoursBadge = $("refund-hours-badge");
-  if (hoursRange && hoursInput) {
-    hoursRange.addEventListener("input", () => {
-      hoursInput.value = hoursRange.value;
-      if (hoursBadge) hoursBadge.textContent = `${hoursRange.value}h`;
+  if ($("refund-hours-range") && $("refund-hours")) {
+    $("refund-hours-range").addEventListener("input", () => syncRefundHours($("refund-hours-range").value, "range"));
+    $("refund-hours").addEventListener("input", () => syncRefundHours($("refund-hours").value, "input"));
+    document.querySelectorAll(".cliff-preset").forEach((btn) => {
+      btn.addEventListener("click", () => syncRefundHours(btn.dataset.hours));
     });
-    hoursInput.addEventListener("input", () => {
-      const val = Math.max(0, Math.min(96, Number(hoursInput.value) || 0));
-      hoursRange.value = String(val);
-      if (hoursBadge) hoursBadge.textContent = `${hoursInput.value || 0}h`;
-    });
+    syncRefundHours($("refund-hours").value);
   }
 
   $("fare-train").addEventListener("change", () => loadTrainRoute("fare"));
@@ -2903,11 +3132,43 @@
     const toInput = $("trains-to");
     [fromInput.value, toInput.value] = [toInput.value, fromInput.value];
   });
+  ["trains-date", "trains-quota"].forEach((id) => {
+    $(id)?.addEventListener("change", () => {
+      if (!lastTrainsSearch) return;
+      lastTrainsSearch.date = $("trains-date").value || tomorrowDateValue();
+      lastTrainsSearch.quota = $("trains-quota").value || "GN";
+      const datePill = $("trains-meta-date");
+      const quotaPill = $("trains-meta-quota");
+      if (datePill) datePill.textContent = `Date: ${lastTrainsSearch.date}`;
+      if (quotaPill) quotaPill.textContent = `Quota: ${lastTrainsSearch.quota}`;
+      $("trains-result")?.querySelectorAll(".avail-mount").forEach((el) => {
+        el.dataset.reqId = String((Number(el.dataset.reqId) || 0) + 1);
+        el.innerHTML = "";
+      });
+      $("trains-result")?.querySelectorAll("[data-check-cls].is-active, [data-row-all].is-active").forEach((btn) => {
+        btn.classList.remove("is-active");
+      });
+    });
+  });
   $("trains-date").value = tomorrowDateValue();
+
+  $("train-info-form")?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    openTrainInfo($("train-info-input")?.value);
+  });
+  $("train-info-reset")?.addEventListener("click", () => {
+    trainInfoReqToken++;
+    if ($("train-info-input")) $("train-info-input").value = "";
+    if ($("train-info-result")) $("train-info-result").innerHTML = "";
+  });
+  document.querySelectorAll("[data-ti-sample]").forEach((btn) => {
+    btn.addEventListener("click", () => openTrainInfo(btn.dataset.tiSample));
+  });
 
   initTrainAutocomplete("fare");
   initTrainAutocomplete("refund");
   initTrainAutocomplete("live", () => {});
+  initTrainAutocomplete("train", (train) => openTrainInfo(train.number), "train-info-input", "train-info-menu");
   initStationAutocomplete();
   loadCatalog();
   ["fare", "refund", "pnr", "station", "live", "trains"].forEach(renderEmptyState);
