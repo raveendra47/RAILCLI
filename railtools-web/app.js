@@ -46,6 +46,24 @@
   }
   updateIstClock();
   setInterval(updateIstClock, 1000);
+  /* ---------- OBSIDIAN / DAYLIGHT THEME TOGGLE ---------- */
+  function syncThemeToggle() {
+    const btn = $("theme-toggle");
+    if (!btn) return;
+    const isLight = document.documentElement.getAttribute("data-theme") === "light";
+    btn.querySelector(".theme-icon").textContent = isLight ? "☾" : "☀";
+    btn.querySelector(".theme-label").textContent = isLight ? "Obsidian" : "Daylight";
+    btn.setAttribute("aria-label", isLight ? "Switch to Obsidian dark theme" : "Switch to Daylight Paper theme");
+  }
+  syncThemeToggle();
+  $("theme-toggle")?.addEventListener("click", () => {
+    const root = document.documentElement;
+    const next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+    if (next === "light") root.setAttribute("data-theme", "light");
+    else root.removeAttribute("data-theme");
+    localStorage.setItem("railtools-theme", next);
+    syncThemeToggle();
+  });
 
   function inr(value) {
     const num = Number(value || 0);
@@ -114,60 +132,60 @@
 
   /* ---------- EMPTY GHOST STATES ---------- */
   const PNR_TICKET_SVG = `<svg class="pnr-ticket-svg" viewBox="0 0 132 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M15 4H117A11 11 0 0 1 128 15V23A9 9 0 0 0 128 41V49A11 11 0 0 1 117 60H15A11 11 0 0 1 4 49V41A9 9 0 0 0 4 23V15A11 11 0 0 1 15 4Z" stroke="#111111" stroke-width="4.2" stroke-linejoin="round"/>
-    <line x1="96" y1="6.5" x2="96" y2="57.5" stroke="#111111" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="4.2 5.2"/>
-    <text x="52" y="39.5" text-anchor="middle" font-family="Instrument Sans, Inter, system-ui, sans-serif" font-weight="800" font-size="21" letter-spacing="1.5" fill="#111111">PNR</text>
+    <path d="M15 4H117A11 11 0 0 1 128 15V23A9 9 0 0 0 128 41V49A11 11 0 0 1 117 60H15A11 11 0 0 1 4 49V41A9 9 0 0 0 4 23V15A11 11 0 0 1 15 4Z" stroke="currentColor" stroke-width="4.2" stroke-linejoin="round"/>
+    <line x1="96" y1="6.5" x2="96" y2="57.5" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="4.2 5.2"/>
+    <text x="52" y="39.5" text-anchor="middle" font-family="Instrument Sans, Inter, system-ui, sans-serif" font-weight="800" font-size="21" letter-spacing="1.5" fill="currentColor">PNR</text>
   </svg>`;
   const STATION_BOARD_SVG = `<svg class="station-board-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="8" y="48" width="12" height="8" rx="1.5" fill="#F8F7F4" stroke="#111111" stroke-width="4" stroke-linejoin="round"/>
-    <rect x="44" y="48" width="12" height="8" rx="1.5" fill="#F8F7F4" stroke="#111111" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M10 48V12a4 4 0 0 1 8 0v29" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M54 48V12a4 4 0 0 0-8 0v29" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <line x1="18" y1="16" x2="46" y2="16" stroke="#111111" stroke-width="4"/>
-    <line x1="18" y1="37" x2="46" y2="37" stroke="#111111" stroke-width="4"/>
-    <path d="M23 22.5h4.5l9 8H41" stroke="#111111" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M23 30.5h4.5l9-8H41" stroke="#111111" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="8" y="48" width="12" height="8" rx="1.5" fill="var(--surface)" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="44" y="48" width="12" height="8" rx="1.5" fill="var(--surface)" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M10 48V12a4 4 0 0 1 8 0v29" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M54 48V12a4 4 0 0 0-8 0v29" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="18" y1="16" x2="46" y2="16" stroke="currentColor" stroke-width="4"/>
+    <line x1="18" y1="37" x2="46" y2="37" stroke="currentColor" stroke-width="4"/>
+    <path d="M23 22.5h4.5l9 8H41" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M23 30.5h4.5l9-8H41" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>`;
   const LIVE_GPS_SVG = `<svg class="live-gps-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M37.4 11.7A21 21 0 0 1 52.3 26.6" stroke="#111111" stroke-width="3.6" stroke-linecap="round"/>
-    <path d="M52.3 37.4A21 21 0 0 1 37.4 52.3" stroke="#111111" stroke-width="3.6" stroke-linecap="round"/>
-    <path d="M26.6 52.3A21 21 0 0 1 11.7 37.4" stroke="#111111" stroke-width="3.6" stroke-linecap="round"/>
-    <path d="M11.7 26.6A21 21 0 0 1 26.6 11.7" stroke="#111111" stroke-width="3.6" stroke-linecap="round"/>
-    <line x1="32" y1="6.5" x2="32" y2="15.5" stroke="#111111" stroke-width="3.6" stroke-linecap="round"/>
-    <line x1="32" y1="48.5" x2="32" y2="57.5" stroke="#111111" stroke-width="3.6" stroke-linecap="round"/>
-    <line x1="6.5" y1="32" x2="15.5" y2="32" stroke="#111111" stroke-width="3.6" stroke-linecap="round"/>
-    <line x1="48.5" y1="32" x2="57.5" y2="32" stroke="#111111" stroke-width="3.6" stroke-linecap="round"/>
-    <path d="M32 22.5L39.5 38.5L32 35.2L24.5 38.5Z" stroke="#111111" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M37.4 11.7A21 21 0 0 1 52.3 26.6" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M52.3 37.4A21 21 0 0 1 37.4 52.3" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M26.6 52.3A21 21 0 0 1 11.7 37.4" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M11.7 26.6A21 21 0 0 1 26.6 11.7" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="32" y1="6.5" x2="32" y2="15.5" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="32" y1="48.5" x2="32" y2="57.5" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="6.5" y1="32" x2="15.5" y2="32" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="48.5" y1="32" x2="57.5" y2="32" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M32 22.5L39.5 38.5L32 35.2L24.5 38.5Z" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>`;
   const TRAINS_SEAT_SVG = `<svg class="trains-seat-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <circle cx="21.5" cy="11.5" r="4.6" fill="#111111"/>
-    <path d="M8.5 12.6a3.1 3.1 0 0 1 6.1-.6l3.4 21.5h13.2a2.2 2.2 0 0 1 0 4.4H18.7l1.2 7.1h11.3a2 2 0 0 1 2 2v3.2h.6a1.6 1.6 0 0 1 1.6 1.6V56H14.2v-4.2a1.6 1.6 0 0 1 1.4-1.6L8.5 12.6Z" fill="#111111"/>
-    <path d="M20.2 20.5l1.6 10.6" stroke="#111111" stroke-width="5.2" stroke-linecap="round"/>
-    <path d="M20.8 21.2l3.8 8h8.6" stroke="#111111" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M22.5 42.2h13.2l.8 11.3" stroke="#111111" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M47.6 39v-2.2a1.8 1.8 0 0 1 1.8-1.8h3.2a1.8 1.8 0 0 1 1.8 1.8V39" stroke="#111111" stroke-width="2.4"/>
-    <path fill-rule="evenodd" clip-rule="evenodd" d="M46.2 38.5h9.6a3.2 3.2 0 0 1 3.2 3.2v11.1a3.2 3.2 0 0 1-3.2 3.2h-9.6a3.2 3.2 0 0 1-3.2-3.2V41.7a3.2 3.2 0 0 1 3.2-3.2Zm1.9 2.2a.9.9 0 0 0-.9.9v11.3a.9.9 0 0 0 1.8 0V41.6a.9.9 0 0 0-.9-.9Zm5.8 0a.9.9 0 0 0-.9.9v11.3a.9.9 0 0 0 1.8 0V41.6a.9.9 0 0 0-.9-.9Z" fill="#111111"/>
+    <circle cx="21.5" cy="11.5" r="4.6" fill="currentColor"/>
+    <path d="M8.5 12.6a3.1 3.1 0 0 1 6.1-.6l3.4 21.5h13.2a2.2 2.2 0 0 1 0 4.4H18.7l1.2 7.1h11.3a2 2 0 0 1 2 2v3.2h.6a1.6 1.6 0 0 1 1.6 1.6V56H14.2v-4.2a1.6 1.6 0 0 1 1.4-1.6L8.5 12.6Z" fill="currentColor"/>
+    <path d="M20.2 20.5l1.6 10.6" stroke="currentColor" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M20.8 21.2l3.8 8h8.6" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M22.5 42.2h13.2l.8 11.3" stroke="currentColor" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M47.6 39v-2.2a1.8 1.8 0 0 1 1.8-1.8h3.2a1.8 1.8 0 0 1 1.8 1.8V39" stroke="currentColor" stroke-width="2.4"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M46.2 38.5h9.6a3.2 3.2 0 0 1 3.2 3.2v11.1a3.2 3.2 0 0 1-3.2 3.2h-9.6a3.2 3.2 0 0 1-3.2-3.2V41.7a3.2 3.2 0 0 1 3.2-3.2Zm1.9 2.2a.9.9 0 0 0-.9.9v11.3a.9.9 0 0 0 1.8 0V41.6a.9.9 0 0 0-.9-.9Zm5.8 0a.9.9 0 0 0-.9.9v11.3a.9.9 0 0 0 1.8 0V41.6a.9.9 0 0 0-.9-.9Z" fill="currentColor"/>
   </svg>`;
   const FARE_TICKET_SVG = `<svg class="fare-ticket-svg" viewBox="0 0 132 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M15 4H117A11 11 0 0 1 128 15V23A9 9 0 0 0 128 41V49A11 11 0 0 1 117 60H15A11 11 0 0 1 4 49V41A9 9 0 0 0 4 23V15A11 11 0 0 1 15 4Z" stroke="#111111" stroke-width="4.2" stroke-linejoin="round"/>
-    <line x1="96" y1="6.5" x2="96" y2="57.5" stroke="#111111" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="4.2 5.2"/>
-    <path fill-rule="evenodd" clip-rule="evenodd" d="M39 10H61A6 6 0 0 1 67 16V34A6 6 0 0 1 61 40H39A6 6 0 0 1 33 34V16A6 6 0 0 1 39 10ZM42.6 13.5H57.4A1.6 1.6 0 0 1 59 15.1A1.6 1.6 0 0 1 57.4 16.7H42.6A1.6 1.6 0 0 1 41 15.1A1.6 1.6 0 0 1 42.6 13.5ZM39 19H46.8A2 2 0 0 1 48.8 21V27.5A2 2 0 0 1 46.8 29.5H39A2 2 0 0 1 37 27.5V21A2 2 0 0 1 39 19ZM53.2 19H61A2 2 0 0 1 63 21V27.5A2 2 0 0 1 61 29.5H53.2A2 2 0 0 1 51.2 27.5V21A2 2 0 0 1 53.2 19ZM39.5 32.2A2.3 2.3 0 1 0 39.5 36.8A2.3 2.3 0 1 0 39.5 32.2ZM60.5 32.2A2.3 2.3 0 1 0 60.5 36.8A2.3 2.3 0 1 0 60.5 32.2Z" fill="#111111"/>
-    <path d="M40.5 42L34.5 53.5M59.5 42L65.5 53.5" stroke="#111111" stroke-width="2.6" stroke-linecap="round"/>
-    <path d="M39.2 44.5H60.8M37.4 48H62.6M35.6 51.5H64.4" stroke="#111111" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M15 4H117A11 11 0 0 1 128 15V23A9 9 0 0 0 128 41V49A11 11 0 0 1 117 60H15A11 11 0 0 1 4 49V41A9 9 0 0 0 4 23V15A11 11 0 0 1 15 4Z" stroke="currentColor" stroke-width="4.2" stroke-linejoin="round"/>
+    <line x1="96" y1="6.5" x2="96" y2="57.5" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="4.2 5.2"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M39 10H61A6 6 0 0 1 67 16V34A6 6 0 0 1 61 40H39A6 6 0 0 1 33 34V16A6 6 0 0 1 39 10ZM42.6 13.5H57.4A1.6 1.6 0 0 1 59 15.1A1.6 1.6 0 0 1 57.4 16.7H42.6A1.6 1.6 0 0 1 41 15.1A1.6 1.6 0 0 1 42.6 13.5ZM39 19H46.8A2 2 0 0 1 48.8 21V27.5A2 2 0 0 1 46.8 29.5H39A2 2 0 0 1 37 27.5V21A2 2 0 0 1 39 19ZM53.2 19H61A2 2 0 0 1 63 21V27.5A2 2 0 0 1 61 29.5H53.2A2 2 0 0 1 51.2 27.5V21A2 2 0 0 1 53.2 19ZM39.5 32.2A2.3 2.3 0 1 0 39.5 36.8A2.3 2.3 0 1 0 39.5 32.2ZM60.5 32.2A2.3 2.3 0 1 0 60.5 36.8A2.3 2.3 0 1 0 60.5 32.2Z" fill="currentColor"/>
+    <path d="M40.5 42L34.5 53.5M59.5 42L65.5 53.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M39.2 44.5H60.8M37.4 48H62.6M35.6 51.5H64.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
   </svg>`;
   const REFUND_ICON_SVG = `<svg class="refund-icon-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <g transform="translate(19 44) rotate(-45)">
-      <rect x="-7" y="-4.5" width="14" height="9" rx="2" stroke="#111111" stroke-width="3.2" stroke-linejoin="round"/>
-      <circle cx="-3.4" cy="0" r="1.5" fill="#111111"/>
+      <rect x="-7" y="-4.5" width="14" height="9" rx="2" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/>
+      <circle cx="-3.4" cy="0" r="1.5" fill="currentColor"/>
     </g>
-    <path d="M21.5 36.5C24 34 26.5 33.8 29.5 34.5H38.5A2.6 2.6 0 0 1 38.5 39.7H31.5" stroke="#111111" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M40.5 34.8L45.5 30.8A2.7 2.7 0 0 1 49.3 34.6L41.2 42.4C39.8 43.7 38.2 44.2 36 44.2H26.5" stroke="#111111" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M28.8 20.2A8.2 8.2 0 1 1 31.8 29.7" stroke="#111111" stroke-width="3.2" stroke-linecap="round"/>
-    <path d="M36.5 17.5V28.5M39 19.6C39 18.4 34 18.4 34 20.3C34 22.3 39 22.1 39 24.3C39 26.3 34 26.3 34 25" stroke="#111111" stroke-width="2.6" stroke-linecap="round"/>
-    <path d="M50.1 23A13.6 13.6 0 1 0 22.9 24.2" stroke="#111111" stroke-width="3.2" stroke-linecap="round"/>
-    <path d="M19.4 21.2L22.9 25L26.8 21.6" stroke="#111111" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="49.7" cy="26.8" r="1.5" fill="#111111"/>
-    <circle cx="48.5" cy="30.2" r="1.5" fill="#111111"/>
+    <path d="M21.5 36.5C24 34 26.5 33.8 29.5 34.5H38.5A2.6 2.6 0 0 1 38.5 39.7H31.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M40.5 34.8L45.5 30.8A2.7 2.7 0 0 1 49.3 34.6L41.2 42.4C39.8 43.7 38.2 44.2 36 44.2H26.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M28.8 20.2A8.2 8.2 0 1 1 31.8 29.7" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M36.5 17.5V28.5M39 19.6C39 18.4 34 18.4 34 20.3C34 22.3 39 22.1 39 24.3C39 26.3 34 26.3 34 25" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M50.1 23A13.6 13.6 0 1 0 22.9 24.2" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M19.4 21.2L22.9 25L26.8 21.6" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="49.7" cy="26.8" r="1.5" fill="currentColor"/>
+    <circle cx="48.5" cy="30.2" r="1.5" fill="currentColor"/>
   </svg>`;
   const EMPTY_STATES = {
     fare: {
@@ -654,7 +672,7 @@
       <div class="legend">${parts
         .map(
           (p) =>
-            `<span style="--c:${{ s0: "#111111", s1: "#E32619", s2: "#6E6D68", s3: "#B8B5AD" }[p[2]]}">${esc(p[0])} ${inr(p[1])}</span>`
+            `<span style="--c:${{ s0: "var(--mix-0)", s1: "var(--mix-1)", s2: "var(--mix-2)", s3: "var(--mix-3)" }[p[2]]}"</span>`
         )
         .join("")}</div>
       <div class="stub"></div>

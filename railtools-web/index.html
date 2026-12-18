@@ -10,6 +10,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    if (localStorage.getItem("railtools-theme") === "light") {
+      document.documentElement.setAttribute("data-theme", "light");
+    }
+  </script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -39,10 +44,16 @@
         <button class="tab" data-tab="trains" type="button">Trains + Seats</button>
       </nav>
 
-      <div class="ist-pill" title="Indian Standard Time (Asia/Kolkata)">
-        <span class="sbb-dot" aria-hidden="true"></span>
-        <span id="ist-clock">--:--</span>
-        <span class="ist-tag">IST</span>
+      <div class="topbar-right">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch theme" title="Toggle Obsidian / Daylight Paper theme">
+          <span class="theme-icon" aria-hidden="true">☀</span>
+          <span class="theme-label">Daylight</span>
+        </button>
+        <div class="ist-pill" title="Indian Standard Time (Asia/Kolkata)">
+          <span class="sbb-dot" aria-hidden="true"></span>
+          <span id="ist-clock">--:--</span>
+          <span class="ist-tag">IST</span>
+        </div>
       </div>
     </div>
   </header>
