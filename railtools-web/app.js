@@ -608,7 +608,7 @@
     }
 
     if (updateHash && location.hash !== `#${valid}`) {
-      history.replaceState(null, "", `#${valid}`);
+      history.pushState(null, "", `#${valid}`);
     }
   }
 

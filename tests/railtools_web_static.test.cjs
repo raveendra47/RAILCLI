@@ -514,6 +514,16 @@ test("station info loader uses 2-char shards", () => {
   assert.match(insights, /info\.platforms/);
 });
 
+test("tab switches push history entries so Back/Forward track tabs", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const app = read("railtools-web/app.js");
+
+  assert.match(app, /history\.pushState\(null, "", `#\$\{valid\}`\)/);
+  assert.doesNotMatch(app, /history\.replaceState\(null, "", `#\$\{valid\}`\)/);
+  // Back/Forward arrives via hashchange and must not push again.
+  assert.match(app, /addEventListener\("hashchange", \(\) => setTab\(location\.hash\.slice\(1\) \|\| "fare", false\)\)/);
+});
+
 test("station info tab shows the insights block first, schedule below", () => {
   const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
   const app = read("railtools-web/app.js");
