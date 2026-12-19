@@ -1,774 +1,690 @@
 (() => {
   "use strict";
 
-  const stationInfoCache = new Map();
-  const trainInfoCache = new Map();
+  const DATA_BASE = new URL(
+    document.querySelector('meta[name="rail-data-base"]')?.content || "data/",
+    document.baseURI
+  );
+  const STATION_INFO_BASE = new URL(
+    document.querySelector('meta[name="rail-station-info-base"]')?.content || "station-info/",
+    DATA_BASE
+  );
+  const TRAIN_INFO_BASE = new URL(
+    document.querySelector('meta[name="rail-train-info-base"]')?.content || "train-info/",
+    DATA_BASE
+  );
 
-  const esc = (v) =>
-    String(v ?? "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;")
-      .replace(/'/g, "&#39;");
+  const stationShardCache = new Map();
+  const trainShardCache = new Map();
+  let boardUidSeq = 0;
 
-  function cleanClock(raw) {
-    const s = String(raw ?? "").trim();
-    if (!s || s === "-") return "—";
-    const m = s.match(/^(\d{1,2}):(\d{2})(?::\d{2})?(?:\s*\(\s*Day\s*\d+\s*\))?$/i);
-    return m ? `${m[1].padStart(2, "0")}:${m[2]}` : s;
+  const STATION_GRADES = [
+    ["A+", "Greater than 200"],
+    ["A",  "100–200 trains"],
+    ["B",  "50–100 trains"],
+    ["C",  "20–50 trains"],
+    ["D",  "2–20 trains"],
+    ["E",  "< 2 trains"],
+    ["O",  "Zero trains"]
+  ];
+
+  // All 18 operational Indian Railways zones (incl. SCoR from 1 Jun 2026) + Konkan Railway
+  const ZONE_NAMES = {
+    CR:   "Central Railway",
+    ER:   "Eastern Railway",
+    ECR:  "East Central Railway",
+    ECoR: "East Coast Railway",
+    ECOR: "East Coast Railway",
+    NR:   "Northern Railway",
+    NCR:  "North Central Railway",
+    NER:  "North Eastern Railway",
+    NFR:  "Northeast Frontier Railway",
+    NWR:  "North Western Railway",
+    SR:   "Southern Railway",
+    SCR:  "South Central Railway",
+    SCoR: "South Coast Railway",
+    SCOR: "South Coast Railway",
+    SER:  "South Eastern Railway",
+    SECR: "South East Central Railway",
+    SWR:  "South Western Railway",
+    WR:   "Western Railway",
+    WCR:  "West Central Railway",
+    MTP:  "Metro Railway, Kolkata",
+    KMR:  "Metro Railway, Kolkata",
+    KR:   "Konkan Railway",
+    KRCL: "Konkan Railway"
+  };
+
+  // Primary state/UT language for Indian Railways nameboard top line
+  // code: ISO 639-1/3 tag used to look up info.names[code]
+  // label: human-readable language name
+  // font: preferred web/system font stack for accurate script shaping
+  // rtl: right-to-left rendering flag (Urdu / Kashmiri / etc.)
+  const STATE_LANGUAGE_MAP = {
+    "andhra pradesh":   { code: "te",  label: "Telugu",    font: "'Noto Sans Telugu', 'Nirmala UI', sans-serif" },
+    "arunachal pradesh":{ code: "en",  label: "English",   font: "" },
+    "assam":            { code: "as",  label: "Assamese",  font: "'Noto Sans Bengali', 'Nirmala UI', sans-serif" },
+    "bihar":            { code: "hi",  label: "Hindi",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "chhattisgarh":     { code: "hi",  label: "Hindi",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "goa":              { code: "gom", label: "Konkani",   font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "gujarat":          { code: "gu",  label: "Gujarati",  font: "'Noto Sans Gujarati', 'Nirmala UI', sans-serif" },
+    "haryana":          { code: "hi",  label: "Hindi",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "himachal pradesh": { code: "hi",  label: "Hindi",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "jharkhand":        { code: "hi",  label: "Hindi",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "karnataka":        { code: "kn",  label: "Kannada",   font: "'Noto Sans Kannada', 'Nirmala UI', sans-serif" },
+    "kerala":           { code: "ml",  label: "Malayalam", font: "'Noto Sans Malayalam', 'Nirmala UI', sans-serif" },
+    "madhya pradesh":   { code: "hi",  label: "Hindi",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "maharashtra":      { code: "mr",  label: "Marathi",   font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "manipur":          { code: "mni", label: "Manipuri",  font: "'Noto Sans Meetei Mayek', 'Nirmala UI', sans-serif" },
+    "meghalaya":        { code: "en",  label: "English",   font: "" },
+    "mizoram":          { code: "lus", label: "Mizo",      font: "'Instrument Sans', 'Inter', system-ui, sans-serif" },
+    "nagaland":         { code: "en",  label: "English",   font: "" },
+    "odisha":           { code: "or",  label: "Odia",      font: "'Noto Sans Oriya', 'Nirmala UI', sans-serif" },
+    "orissa":           { code: "or",  label: "Odia",      font: "'Noto Sans Oriya', 'Nirmala UI', sans-serif" },
+    "punjab":           { code: "pa",  label: "Punjabi",   font: "'Noto Sans Gurmukhi', 'Nirmala UI', sans-serif" },
+    "rajasthan":        { code: "hi",  label: "Hindi",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "sikkim":           { code: "ne",  label: "Nepali",    font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "tamil nadu":       { code: "ta",  label: "Tamil",     font: "'Noto Sans Tamil', 'Nirmala UI', sans-serif" },
+    "telangana":        { code: "te",  label: "Telugu",    font: "'Noto Sans Telugu', 'Nirmala UI', sans-serif" },
+    "tripura":          { code: "bn",  label: "Bengali",   font: "'Noto Sans Bengali', 'Nirmala UI', sans-serif" },
+    "uttar pradesh":    { code: "hi",  label: "Hindi",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "uttarakhand":      { code: "hi",  label: "Hindi",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "west bengal":      { code: "bn",  label: "Bengali",   font: "'Noto Sans Bengali', 'Nirmala UI', sans-serif" },
+
+    // Union Territories
+    "andaman and nicobar islands":            { code: "hi", label: "Hindi",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "chandigarh":                             { code: "en", label: "English",   font: "" },
+    "dadra and nagar haveli and daman and diu": { code: "gu", label: "Gujarati", font: "'Noto Sans Gujarati', 'Nirmala UI', sans-serif" },
+    "delhi":                                  { code: "hi", label: "Hindi",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "nct of delhi":                           { code: "hi", label: "Hindi",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "new delhi":                              { code: "hi", label: "Hindi",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "jammu and kashmir":                      { code: "ur", label: "Urdu",      font: "'Noto Nastaliq Urdu', 'Nirmala UI', sans-serif", rtl: true },
+    "ladakh":                                 { code: "hi", label: "Hindi",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    "lakshadweep":                            { code: "ml", label: "Malayalam", font: "'Noto Sans Malayalam', 'Nirmala UI', sans-serif" },
+    "puducherry":                             { code: "ta", label: "Tamil",     font: "'Noto Sans Tamil', 'Nirmala UI', sans-serif" },
+    "pondicherry":                            { code: "ta", label: "Tamil",     font: "'Noto Sans Tamil', 'Nirmala UI', sans-serif" }
+  };
+
+  const LANG_META_BY_CODE = {
+    hi:  { label: "Hindi",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    te:  { label: "Telugu",    font: "'Noto Sans Telugu', 'Nirmala UI', sans-serif" },
+    ta:  { label: "Tamil",     font: "'Noto Sans Tamil', 'Nirmala UI', sans-serif" },
+    kn:  { label: "Kannada",   font: "'Noto Sans Kannada', 'Nirmala UI', sans-serif" },
+    ml:  { label: "Malayalam", font: "'Noto Sans Malayalam', 'Nirmala UI', sans-serif" },
+    bn:  { label: "Bengali",   font: "'Noto Sans Bengali', 'Nirmala UI', sans-serif" },
+    as:  { label: "Assamese",  font: "'Noto Sans Bengali', 'Nirmala UI', sans-serif" },
+    or:  { label: "Odia",      font: "'Noto Sans Oriya', 'Nirmala UI', sans-serif" },
+    gu:  { label: "Gujarati",  font: "'Noto Sans Gujarati', 'Nirmala UI', sans-serif" },
+    pa:  { label: "Punjabi",   font: "'Noto Sans Gurmukhi', 'Nirmala UI', sans-serif" },
+    mr:  { label: "Marathi",   font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    gom: { label: "Konkani",   font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    kok: { label: "Konkani",   font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    ne:  { label: "Nepali",    font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    mni: { label: "Manipuri",  font: "'Noto Sans Meetei Mayek', 'Nirmala UI', sans-serif" },
+    lus: { label: "Mizo",      font: "'Instrument Sans', 'Inter', system-ui, sans-serif" },
+    ur:  { label: "Urdu",      font: "'Noto Nastaliq Urdu', 'Nirmala UI', sans-serif", rtl: true },
+    ks:  { label: "Kashmiri",  font: "'Noto Nastaliq Urdu', 'Nirmala UI', sans-serif", rtl: true },
+    doi: { label: "Dogri",     font: "'Noto Sans Devanagari', 'Nirmala UI', sans-serif" },
+    en:  { label: "English",   font: "'Instrument Sans', 'Inter', system-ui, sans-serif" }
+  };
+
+  function esc(value) {
+    return String(value ?? "").replace(/[&<>'"]/g, (c) => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      "'": "&#39;",
+      '"': "&quot;"
+    }[c]));
   }
 
-  function fmtDur(mins) {
-    if (mins == null || Number.isNaN(Number(mins))) return "—";
-    const m = Math.max(0, Math.round(Number(mins)));
-    const h = Math.floor(m / 60);
-    const r = m % 60;
-    if (h === 0) return `${r}m`;
-    if (r === 0) return `${h}h`;
-    return `${h}h ${r}m`;
+  function normText(value) {
+    return String(value ?? "")
+      .normalize("NFC")
+      .replace(/\s+/g, " ")
+      .trim();
   }
 
-  function fmtKm(km) {
-    if (km == null || Number.isNaN(Number(km))) return "—";
-    const n = Number(km);
-    return `${Number.isInteger(n) ? n : n.toFixed(1)} km`;
+  function normKey(value) {
+    return normText(value).toLowerCase().replace(/&/g, "and").replace(/[.,()-]/g, " ").replace(/\s+/g, " ").trim();
   }
 
-  function fmtHour(h) {
-    return `${String(h).padStart(2, "0")}:00`;
+  function isRtlText(text) {
+    return /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(String(text || ""));
   }
 
-  function pct(part, total) {
-    if (!total || total <= 0) return 0;
-    return Math.round((part / total) * 100);
-  }
-
-  function getPeakHours(arrH = [], depH = []) {
-    let max = 0;
-    const totals = [];
-    for (let h = 0; h < 24; h++) {
-      const t = (Number(arrH[h]) || 0) + (Number(depH[h]) || 0);
-      totals.push(t);
-      if (t > max) max = t;
-    }
-    if (!max) return { max: 0, totals, hours: [] };
-    const hours = [];
-    for (let h = 0; h < 24; h++) {
-      if (totals[h] === max) hours.push(h);
-    }
-    return { max, totals, hours };
-  }
-
-  function fetchShard(cache, url) {
-    if (!cache.has(url)) {
-      const req = fetch(url)
-        .then((res) => (res.ok ? res.json() : null))
-        .catch(() => null);
-      cache.set(url, req);
-    }
-    return cache.get(url);
-  }
-
-  async function loadStationInfo(code) {
-    const clean = String(code || "").trim().toUpperCase();
-    if (!clean) return null;
-    if (window.STATIC && typeof window.STATIC.loadStationInfo === "function") {
-      return window.STATIC.loadStationInfo(clean);
-    }
-    const shard = clean.length >= 2 ? clean.slice(0, 2) : clean;
-    const data = await fetchShard(stationInfoCache, `data/station-info/${encodeURIComponent(shard)}.json`);
-    return data ? data[clean] || null : null;
-  }
-
-  async function loadTrainInfo(number) {
-    const clean = String(number || "").trim();
-    if (!clean) return null;
-    if (window.STATIC && typeof window.STATIC.loadTrainInfo === "function") {
-      return window.STATIC.loadTrainInfo(clean);
-    }
-    const shard = clean.length >= 2 ? clean.slice(0, 2) : clean;
-    const data = await fetchShard(trainInfoCache, `data/train-info/${encodeURIComponent(shard)}.json`);
-    return data ? data[clean] || null : null;
-  }
-
-  function wireTabs(root) {
-    const buttons = root.querySelectorAll("[data-ri-tab]");
-    const panels = root.querySelectorAll("[data-ri-panel]");
-    buttons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const target = btn.dataset.riTab;
-        buttons.forEach((b) => {
-          const active = b.dataset.riTab === target;
-          b.classList.toggle("is-active", active);
-          b.setAttribute("aria-selected", active ? "true" : "false");
-        });
-        panels.forEach((p) => {
-          const active = p.dataset.riPanel === target;
-          p.hidden = !active;
-        });
-      });
-    });
-  }
-
-  function renderExtraEntries(extra) {
-    if (!extra || typeof extra !== "object") return "";
-    const entries = Object.entries(extra).filter(([, v]) => v != null && v !== "" && !(Array.isArray(v) && !v.length));
-    if (!entries.length) return "";
-    const fmtVal = (v) => {
-      if (typeof v === "boolean") return v ? "Yes" : "No";
-      if (Array.isArray(v)) return v.map((x) => (typeof x === "object" ? JSON.stringify(x) : String(x))).join(", ");
-      if (typeof v === "object") {
-        return Object.entries(v)
-          .filter(([, val]) => val != null && val !== "")
-          .map(([k, val]) => `${k.replace(/_/g, " ")}: ${val}`)
-          .join(" · ");
+  function formatZone(rawZone) {
+    const raw = normText(rawZone);
+    if (!raw) return "—";
+    const upper = raw.toUpperCase();
+    if (ZONE_NAMES[upper]) return `${ZONE_NAMES[upper]} (${upper})`;
+    // Try matching known zone full names to append abbreviation once
+    for (const [code, full] of Object.entries(ZONE_NAMES)) {
+      if (code.length <= 4 && code !== "ECOR" && code !== "SCOR" && full.toLowerCase() === raw.toLowerCase()) {
+        return `${full} (${code})`;
       }
-      return String(v);
+    }
+    return raw;
+  }
+
+  function resolveStateLanguage(stateName, districtName, overrideCode = "") {
+    if (overrideCode) {
+      const code = String(overrideCode).toLowerCase();
+      const meta = LANG_META_BY_CODE[code];
+      if (meta) return { code, ...meta };
+    }
+    const sKey = normKey(stateName);
+    const dKey = normKey(districtName);
+
+    // Puducherry enclaves use Telugu (Yanam) or Malayalam (Mahe)
+    if (sKey === "puducherry" || sKey === "pondicherry") {
+      if (dKey.includes("yanam")) return { code: "te", ...LANG_META_BY_CODE.te };
+      if (dKey.includes("mahe") || dKey.includes("mahé")) return { code: "ml", ...LANG_META_BY_CODE.ml };
+      return { code: "ta", ...LANG_META_BY_CODE.ta };
+    }
+
+    return STATE_LANGUAGE_MAP[sKey] || { code: "hi", ...LANG_META_BY_CODE.hi };
+  }
+
+  /**
+   * Builds deduplicated nameboard lines following Indian Railways signage order:
+   *  - Non-Hindi states: [Regional, Hindi, English]
+   *  - Hindi states (or identical regional spelling): [Hindi, English]
+   */
+  function resolveBoardLines({ code, name, info, station }) {
+    const englishLabel = `${name} (${code})`;
+    const state = normText(info.state || station.state);
+    const district = normText(info.district || station.district);
+    const namesBag = info.names && typeof info.names === "object" ? info.names : {};
+
+    const langSpec = resolveStateLanguage(state, district, info.local_lang || info.lang_code || "");
+    const hindiText = normText(info.name_hi || namesBag.hi || station.name_hi);
+
+    // Regional lookup: explicit field -> names[stateLangCode] -> station.name_local
+    let regionalText = "";
+    if (langSpec.code !== "hi" && langSpec.code !== "en") {
+      regionalText = normText(
+        info.name_local ||
+        info.local_name ||
+        namesBag[langSpec.code] ||
+        (langSpec.code === "gom" ? namesBag.kok : "") ||
+        station.name_local
+      );
+    }
+
+    // Strict deduplication: drop regional if Hindi is the state language,
+    // or if normalized regional text equals Hindi or English
+    const seen = new Set([normKey(name), normKey(englishLabel)]);
+    const lines = [];
+    const expectedLangs = [];
+
+    if (langSpec.code !== "hi" && langSpec.code !== "en") {
+      expectedLangs.push(langSpec.label);
+      const rKey = normKey(regionalText);
+      if (regionalText && rKey && !seen.has(rKey) && rKey !== normKey(hindiText)) {
+        seen.add(rKey);
+        lines.push({
+          role: "regional",
+          text: regionalText,
+          langLabel: langSpec.label,
+          font: langSpec.font || "'Instrument Sans', 'Inter', system-ui, sans-serif",
+          rtl: Boolean(langSpec.rtl || isRtlText(regionalText))
+        });
+      }
+    }
+
+    expectedLangs.push("Hindi");
+    const hKey = normKey(hindiText);
+    if (hindiText && hKey && !seen.has(hKey)) {
+      seen.add(hKey);
+      lines.push({
+        role: "hindi",
+        text: hindiText,
+        langLabel: "Hindi",
+        font: LANG_META_BY_CODE.hi.font,
+        rtl: false
+      });
+    }
+
+    expectedLangs.push("English");
+    lines.push({
+      role: "english",
+      text: englishLabel,
+      langLabel: "English",
+      font: "'Instrument Sans', 'Inter', system-ui, sans-serif",
+      rtl: false
+    });
+
+    return {
+      lines,
+      expectedLangs,
+      missingScripts: expectedLangs.filter(
+        (lang) => !lines.some((line) => line.langLabel === lang)
+      ),
+      stateLang: langSpec
     };
-    return `<div class="ri-extra-grid">
-      ${entries
-        .map(
-          ([k, v]) => `<div class="ri-extra-item">
-            <span class="ri-sub-label">${esc(k.replace(/_/g, " "))}</span>
-            <strong>${esc(fmtVal(v))}</strong>
-          </div>`
-        )
-        .join("")}
-    </div>`;
   }
 
-  function build24hChart(arrH = [], depH = [], peak) {
-    const maxBar = Math.max(1, ...arrH.map((n) => Number(n) || 0), ...depH.map((n) => Number(n) || 0));
-    const peakSet = new Set(peak.hours);
-    const cols = [];
-    for (let h = 0; h < 24; h++) {
-      const a = Number(arrH[h]) || 0;
-      const d = Number(depH[h]) || 0;
-      const aPct = a ? Math.max(8, Math.round((a / maxBar) * 100)) : 0;
-      const dPct = d ? Math.max(8, Math.round((d / maxBar) * 100)) : 0;
-      const isPeak = peakSet.has(h) && peak.max > 0;
-      const label = `${String(h).padStart(2, "0")}`;
-      cols.push(`<div class="ri-hcol${isPeak ? " is-peak" : ""}" title="${esc(`${fmtHour(h)}–${label}:59 · ${a} arr, ${d} dep`)}">
-        <div class="ri-hbars">
-          <i class="ri-hbar is-arr" style="height:${aPct}%"></i>
-          <i class="ri-hbar is-dep" style="height:${dPct}%"></i>
-        </div>
-        <span class="ri-hlabel">${h % 3 === 0 || h === 23 ? label : ""}</span>
-      </div>`);
-    }
-    return `<div class="ri-chart-wrap">
-      <div class="ri-chart-head">
-        <span class="ri-sub-label">24-hour arrivals &amp; departures</span>
-        <div class="ri-legend">
-          <span class="ri-leg-arr">Arrivals</span>
-          <span class="ri-leg-dep">Departures</span>
-          ${peak.hours.length ? `<span class="ri-leg-peak">Peak: ${peak.hours.map(fmtHour).join(", ")} (${peak.max})</span>` : ""}
-        </div>
-      </div>
-      <div class="ri-chart-scroll">
-        <div class="ri-hchart" role="img" aria-label="24-hour station arrivals and departures chart">
-          ${cols.join("")}
-        </div>
-      </div>
-    </div>`;
+  function fitFont(text, baseSize, maxChars, minSize = 14) {
+    const len = String(text || "").length;
+    if (len <= maxChars) return baseSize;
+    return Math.max(minSize, Math.round((baseSize * maxChars) / len));
   }
 
-  /* ---------- STATION INFO HUB ---------- */
-  function renderStationInfo(container, { station, info, initialTab = "insights", onSelectStation, onSelectTrain } = {}) {
-    if (!container) return;
-    if (!info) {
-      container.innerHTML = "";
-      return;
+  function stationBoardSvg({ code, name, lines, districtLine }) {
+    const uid = `rsb-${String(code || "STN").replace(/[^A-Z0-9]/gi, "")}-${++boardUidSeq}`;
+    const hasDistrict = Boolean(districtLine);
+    const totalRows = lines.length;
+
+    // Expand yellow board smoothly when 3 language lines + district are shown
+    const boardTop = 34;
+    const boardHeight = totalRows >= 3 ? (hasDistrict ? 214 : 186) : (hasDistrict ? 176 : 150);
+    const boardBottom = boardTop + boardHeight;
+    const viewHeight = Math.max(310, boardBottom + 94);
+    const pillarHeight = viewHeight - 44;
+
+    const stripes = [];
+    for (let y = 66; y < pillarHeight; y += 60) {
+      const h = Math.min(27, pillarHeight - y + 18);
+      if (h < 10) break;
+      stripes.push(
+        `<rect x="26" y="${y}" width="32" height="${h}" fill="url(#${uid}-blk)"/>`,
+        `<rect x="582" y="${y}" width="32" height="${h}" fill="url(#${uid}-blk)"/>`
+      );
     }
 
-    const code = String(station?.code || "").toUpperCase();
-    const name = station?.name || code;
-    const total = Number(info.total) || 0;
-    const day = Number(info.day) || 0;
-    const night = Number(info.night) || 0;
-    const dnTotal = Math.max(1, day + night);
-    const arrH = Array.isArray(info.arr_h) ? info.arr_h : [];
-    const depH = Array.isArray(info.dep_h) ? info.dep_h : [];
-    const peak = getPeakHours(arrH, depH);
-    const catEntries = Object.entries(info.cat || {});
-    const halts = info.halts || {};
-    const longest = Array.isArray(halts.longest) ? halts.longest : [];
-    const adj = Array.isArray(info.adj) ? info.adj : [];
-    const topFrom = Array.isArray(info.top_from) ? info.top_from : [];
-    const topTo = Array.isArray(info.top_to) ? info.top_to : [];
-    const hasExtra = info.extra && Object.keys(info.extra).length > 0;
+    // Balanced vertical positioning inside yellow concrete face
+    const contentTop = boardTop + 26;
+    const contentBottom = hasDistrict ? boardBottom - 54 : boardBottom - 24;
+    const span = Math.max(40, contentBottom - contentTop);
 
-    const firstDep = Array.isArray(info.first_dep) ? info.first_dep : null;
-    const lastDep = Array.isArray(info.last_dep) ? info.last_dep : null;
+    const textEls = lines.map((line, idx) => {
+      const y = totalRows === 1
+        ? (contentTop + contentBottom) / 2 + 8
+        : contentTop + (span * (idx + 0.5)) / totalRows + (line.role === "english" ? 8 : 6);
+      const isEng = line.role === "english";
+      const isHin = line.role === "hindi";
+      const size = isEng
+        ? fitFont(line.text, totalRows >= 3 ? 29 : 33, 23, 16)
+        : isHin
+        ? fitFont(line.text, 27, 22, 16)
+        : fitFont(line.text, 27, 22, 15);
+      const weight = isEng ? 700 : 600;
+      const dirAttr = line.rtl ? ` direction="rtl" unicode-bidi="bidi-override"` : "";
+      return `<text x="320" y="${y.toFixed(1)}" text-anchor="middle" font-family="${esc(line.font)}" font-weight="${weight}" font-size="${size}" fill="#101113"${dirAttr}>${esc(line.text)}</text>`;
+    }).join("");
 
-    const catBars = catEntries.length
-      ? `<div class="ri-list-bars">
-          ${catEntries
-            .map(([cat, count], i) => {
-              const share = pct(count, total);
-              return `<div class="ri-bar-row">
-                <span class="ri-bar-name">${esc(cat)}</span>
-                <div class="ri-bar-track"><i class="ri-bar-fill ri-c${i % 4}" style="width:${Math.max(2, share)}%"></i></div>
-                <span class="ri-bar-val">${esc(count)} <small>(${share}%)</small></span>
-              </div>`;
-            })
-            .join("")}
-        </div>`
-      : `<p class="ri-empty">No category breakdown available.</p>`;
+    const districtY = boardBottom - 26;
+    const districtFont = fitFont(districtLine, 15.5, 42, 12);
 
-    const hubChips = (rows, emptyMsg) =>
-      rows.length
-        ? `<div class="ri-hub-list">
-            ${rows
-              .map(
-                (r) => `<button type="button" class="ri-hub-row" data-ri-station="${esc(r.code)}">
-                  <span class="ri-code-pill">${esc(r.code)}</span>
-                  <span class="ri-hub-name">${esc(r.name)}</span>
-                  <span class="ri-hub-meta">${r.km != null ? `${esc(fmtKm(r.km))} · ` : ""}${esc(r.trains)} train${r.trains === 1 ? "" : "s"}</span>
-                </button>`
-              )
-              .join("")}
-          </div>`
-        : `<p class="ri-empty">${esc(emptyMsg)}</p>`;
+    return `<svg class="rsb-svg" viewBox="0 0 640 ${viewHeight}" role="img" aria-label="${esc(name)} (${esc(code)}) railway station name board">
+      <defs>
+        <linearGradient id="${uid}-board" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#FFD426"/>
+          <stop offset="55%" stop-color="#FBC000"/>
+          <stop offset="100%" stop-color="#EAA900"/>
+        </linearGradient>
+        <linearGradient id="${uid}-pillar" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#FFDA47"/>
+          <stop offset="32%" stop-color="#F8BC00"/>
+          <stop offset="80%" stop-color="#DF9E00"/>
+          <stop offset="100%" stop-color="#BD8200"/>
+        </linearGradient>
+        <linearGradient id="${uid}-blk" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#35373B"/>
+          <stop offset="40%" stop-color="#1D1F22"/>
+          <stop offset="100%" stop-color="#111214"/>
+        </linearGradient>
+        <filter id="${uid}-shadow" x="-3%" y="-4%" width="106%" height="114%">
+          <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/>
+        </filter>
+      </defs>
 
-    const haltRows = longest.length
-      ? `<div class="table-scroll">
-          <table class="data-table ri-table">
-            <thead><tr><th>Train</th><th>Arr</th><th>Dep</th><th class="ri-num">Halt</th></tr></thead>
-            <tbody>
-              ${longest
-                .map(
-                  (row) => `<tr>
-                    <td>
-                      <button type="button" class="train-no-pill" data-ri-train="${esc(row.n)}">${esc(row.n)}</button>
-                      <span class="ri-inline-name">${esc(row.name)}</span>
-                    </td>
-                    <td class="ri-mono">${esc(cleanClock(row.arr))}</td>
-                    <td class="ri-mono">${esc(cleanClock(row.dep))}</td>
-                    <td class="ri-num ri-mono"><strong>${esc(row.min)}m</strong></td>
-                  </tr>`
-                )
-                .join("")}
-            </tbody>
-          </table>
-        </div>`
-      : `<p class="ri-empty">No intermediate halt records available.</p>`;
+      <g filter="url(#${uid}-shadow)">
+        <polygon points="22,19 42,11 62,19" fill="#F2E6C2"/>
+        <rect x="20" y="19" width="44" height="6" rx="1" fill="#E6A800"/>
+        <rect x="23" y="25" width="38" height="5" fill="#C98F00"/>
+        <rect x="26" y="30" width="32" height="${pillarHeight}" fill="url(#${uid}-pillar)"/>
 
-    const faqItems = [
-      {
-        q: `How many scheduled trains serve ${name} (${code})?`,
-        a: `${total} trains in the offline timetable (${info.originating || 0} originating, ${info.terminating || 0} terminating, ${info.through || 0} passing through).`,
-      },
-      firstDep || lastDep
-        ? {
-            q: `What are the first and last departures from ${code}?`,
-            a: `${firstDep ? `First departure: ${firstDep[1]} (train ${firstDep[0]}).` : ""} ${lastDep ? `Last departure: ${lastDep[1]} (train ${lastDep[0]}).` : ""}`.trim(),
-          }
-        : null,
-      peak.hours.length
-        ? {
-            q: `When is the busiest hour at ${code}?`,
-            a: `${peak.hours.map(fmtHour).join(" and ")} (${peak.max} scheduled arrival/departure movement${peak.max === 1 ? "" : "s"} per hour).`,
-          }
-        : null,
-      catEntries.length
-        ? {
-            q: `What types of trains stop at ${code}?`,
-            a: catEntries.map(([c, n]) => `${c}: ${n}`).join(" · "),
-          }
-        : null,
-      halts.avg_min != null
-        ? {
-            q: `How long do trains typically halt at ${code}?`,
-            a: `Average halt is ${halts.avg_min} min (range ${halts.min_min ?? "—"}–${halts.max_min ?? "—"} min across ${halts.count || 0} halting trains).`,
-          }
-        : null,
-    ].filter(Boolean);
+        <polygon points="578,19 598,11 618,19" fill="#F2E6C2"/>
+        <rect x="576" y="19" width="44" height="6" rx="1" fill="#E6A800"/>
+        <rect x="579" y="25" width="38" height="5" fill="#C98F00"/>
+        <rect x="582" y="30" width="32" height="${pillarHeight}" fill="url(#${uid}-pillar)"/>
 
-    const tabs = [
-      ["insights", "Insights"],
-      ["network", "Track & Hubs"],
-      ["halts", `Halts (${halts.count || 0})`],
-      ["faq", "FAQ"],
-    ];
-    if (hasExtra) tabs.push(["extra", "Facilities"]);
+        ${stripes.join("")}
 
-    const active = tabs.some(([id]) => id === initialTab) ? initialTab : "insights";
+        <rect x="58" y="${boardTop}" width="524" height="${boardHeight}" fill="url(#${uid}-board)"/>
+        <rect x="58" y="${boardTop}" width="524" height="7" fill="#E5A200" opacity="0.72"/>
+        <line x1="58" y1="${boardTop + 0.5}" x2="582" y2="${boardTop + 0.5}" stroke="#FFE678" stroke-width="1.5"/>
+        <rect x="58" y="${boardBottom - 7}" width="524" height="7" fill="#BA8000" opacity="0.72"/>
+        <rect x="64" y="${boardTop + 9}" width="512" height="${boardHeight - 18}" fill="none" stroke="#C98F00" stroke-opacity="0.3" stroke-width="1"/>
+      </g>
 
-    container.innerHTML = `<div class="ri-hub">
-      <div class="bento-tiles ri-kpis">
-        <div class="bento-tile">
-          <span class="bento-tile-label">Station Type</span>
-          <span class="bento-tile-value">${esc(info.type || "Regular")}</span>
-          <span class="bento-tile-sub">${esc(info.originating || 0)} orig · ${esc(info.terminating || 0)} term · ${esc(info.through || 0)} thru</span>
-        </div>
-        <div class="bento-tile">
-          <span class="bento-tile-label">Operating Window</span>
-          <span class="bento-tile-value ri-mono">${firstDep ? esc(firstDep[1]) : "—"} – ${lastDep ? esc(lastDep[1]) : "—"}</span>
-          <span class="bento-tile-sub">${day} day · ${night} night (22:00–06:00)</span>
-        </div>
-        <div class="bento-tile">
-          <span class="bento-tile-label">Busiest Hour</span>
-          <span class="bento-tile-value ri-mono">${peak.hours.length ? esc(peak.hours.map((h) => `${String(h).padStart(2, "0")}h`).join(", ")) : "—"}</span>
-          <span class="bento-tile-sub">${peak.max ? `${peak.max} movements/hr` : "No timing data"}</span>
-        </div>
-        <div class="bento-tile">
-          <span class="bento-tile-label">Typical Halt</span>
-          <span class="bento-tile-value ri-mono">${halts.avg_min != null ? `${esc(halts.avg_min)}m` : "—"}</span>
-          <span class="bento-tile-sub">${halts.max_min != null ? `Range ${esc(halts.min_min)}–${esc(halts.max_min)} min` : "No halts recorded"}</span>
-        </div>
-      </div>
-
-      <div class="boarding-card ri-card">
-        <div class="ri-tabbar" role="tablist" aria-label="Station insights">
-          ${tabs
-            .map(
-              ([id, label]) => `<button type="button" role="tab" class="ri-tab${id === active ? " is-active" : ""}" data-ri-tab="${id}" aria-selected="${id === active ? "true" : "false"}">${esc(label)}</button>`
-            )
-            .join("")}
-        </div>
-
-        <div class="ri-panel" data-ri-panel="insights"${active === "insights" ? "" : " hidden"}>
-          ${build24hChart(arrH, depH, peak)}
-          <div class="ri-split-2">
-            <div>
-              <span class="ri-sub-label">Train category mix</span>
-              ${catBars}
-            </div>
-            <div>
-              <span class="ri-sub-label">Day vs night share</span>
-              <div class="ri-ratio-bar" aria-label="Day versus night train share">
-                <i class="is-day" style="width:${pct(day, dnTotal)}%"></i>
-                <i class="is-night" style="width:${pct(night, dnTotal)}%"></i>
-              </div>
-              <div class="ri-ratio-meta">
-                <span>Day (06:00–22:00): <strong>${day}</strong> (${pct(day, dnTotal)}%)</span>
-                <span>Night (22:00–06:00): <strong>${night}</strong> (${pct(night, dnTotal)}%)</span>
-              </div>
-              ${firstDep || lastDep ? `<div class="ri-first-last">
-                ${firstDep ? `<button type="button" class="ri-pill-btn" data-ri-train="${esc(firstDep[0])}">First: ${esc(firstDep[1])} · ${esc(firstDep[0])}</button>` : ""}
-                ${lastDep ? `<button type="button" class="ri-pill-btn" data-ri-train="${esc(lastDep[0])}">Last: ${esc(lastDep[1])} · ${esc(lastDep[0])}</button>` : ""}
-              </div>` : ""}
-            </div>
-          </div>
-        </div>
-
-        <div class="ri-panel" data-ri-panel="network"${active === "network" ? "" : " hidden"}>
-          <div>
-            <span class="ri-sub-label">Adjacent scheduled stops (by shortest track distance)</span>
-            ${hubChips(adj, "No adjacent stops recorded.")}
-          </div>
-          <div class="ri-split-2 ri-mt">
-            <div>
-              <span class="ri-sub-label">Top originating hubs</span>
-              ${hubChips(topFrom, "No originating hubs recorded.")}
-            </div>
-            <div>
-              <span class="ri-sub-label">Top destination hubs</span>
-              ${hubChips(topTo, "No destination hubs recorded.")}
-            </div>
-          </div>
-        </div>
-
-        <div class="ri-panel" data-ri-panel="halts"${active === "halts" ? "" : " hidden"}>
-          <span class="ri-sub-label">Longest scheduled halts at ${esc(code)}</span>
-          ${haltRows}
-        </div>
-
-        <div class="ri-panel" data-ri-panel="faq"${active === "faq" ? "" : " hidden"}>
-          <div class="ri-faq">
-            ${faqItems
-              .map(
-                (item, idx) => `<details${idx === 0 ? " open" : ""}>
-                  <summary>${esc(item.q)}</summary>
-                  <p>${esc(item.a)}</p>
-                </details>`
-              )
-              .join("")}
-          </div>
-        </div>
-
-        ${hasExtra ? `<div class="ri-panel" data-ri-panel="extra"${active === "extra" ? "" : " hidden"}>
-          ${renderExtraEntries(info.extra)}
-        </div>` : ""}
-      </div>
-    </div>`;
-
-    const root = container.firstElementChild;
-    wireTabs(root);
-    root.addEventListener("click", (e) => {
-      const stBtn = e.target.closest("[data-ri-station]");
-      if (stBtn && typeof onSelectStation === "function") {
-        onSelectStation(stBtn.dataset.riStation);
-        return;
+      ${textEls}
+      ${hasDistrict
+        ? `<text x="320" y="${districtY}" text-anchor="middle" font-family="'Instrument Sans', 'Inter', system-ui, sans-serif" font-weight="500" font-size="${districtFont}" fill="#1A1B1E">${esc(districtLine)}</text>`
+        : ""
       }
-      const trBtn = e.target.closest("[data-ri-train]");
-      if (trBtn && typeof onSelectTrain === "function") {
-        onSelectTrain(trBtn.dataset.riTrain);
-      }
-    });
+    </svg>`;
   }
 
-  /* ---------- TRAIN INFO HUB ---------- */
-  function renderTrainInfo(
-    container,
-    { train, info, initialTab = "route", onSelectStation, onSelectTrain, onOpenLive, onOpenFare } = {}
-  ) {
-    if (!container) return;
-    if (!train || !info) {
-      container.innerHTML = "";
-      return;
+  const MEDAL_SVG = `<svg class="rsb-medal" viewBox="0 0 36 42" fill="none" aria-hidden="true">
+    <path d="M12 24L7 40l6.5-3.2L17 41l2-14" fill="#D93B3B"/>
+    <path d="M24 24l5 16-6.5-3.2L19 41l-2-14" fill="#C42E2E"/>
+    <circle cx="18" cy="15" r="12.5" fill="#1976D2" stroke="#64B5F6" stroke-width="2"/>
+    <path d="M18 8l2.1 4.4 4.8.6-3.5 3.3.9 4.7-4.3-2.3-4.3 2.3.9-4.7-3.5-3.3 4.8-.6L18 8z" fill="#FFD54F"/>
+  </svg>`;
+
+  async function fetchJsonSafe(url) {
+    try {
+      const res = await fetch(url, { headers: { Accept: "application/json" } });
+      if (!res.ok) return null;
+      return await res.json();
+    } catch {
+      return null;
     }
+  }
 
-    const s = info.summary || {};
-    const route = Array.isArray(train.route) ? train.route : [];
-    const days = Array.isArray(info.days) ? info.days : [];
-    const halts = Array.isArray(info.halts) ? info.halts : [];
-    const legs = Array.isArray(info.legs) ? info.legs : [];
-    const alts = Array.isArray(info.alts) ? info.alts : [];
-    const longestHalts = Array.isArray(info.longest_halts) ? info.longest_halts : [];
-    const isCommuter = !train.classes?.length && /PASSENGER|LOCAL|MEMU|DEMU|EMU/i.test(`${train.category} ${train.train_name}`);
-    const hasExtra = info.extra && Object.keys(info.extra).length > 0;
-    const maxLegSpeed = Math.max(1, ...legs.map((l) => Number(l?.[2]) || 0));
-    const runMin = Number(s.run_min) || 0;
-    const haltMin = Number(s.halt_min) || 0;
-    const rhTotal = Math.max(1, runMin + haltMin);
-    const dnTotal = Math.max(1, (Number(s.day_stops) || 0) + (Number(s.night_stops) || 0));
+  async function loadStationInfo(rawCode) {
+    const code = String(rawCode || "").trim().toUpperCase();
+    if (!code) return null;
 
-    const routeRows = route
-      .map((stop, idx) => {
-        const day = days[idx] || 1;
-        const prevDay = idx > 0 ? days[idx - 1] || 1 : day;
-        const daySep =
-          idx > 0 && day !== prevDay
-            ? `<div class="ri-day-sep" data-ri-daysep>DAY ${esc(day)}</div>`
-            : idx === 0 && (s.day_span || 1) > 1
-              ? `<div class="ri-day-sep" data-ri-daysep>DAY ${esc(day)}</div>`
-              : "";
-        const leg = idx > 0 ? legs[idx - 1] : null;
-        const legBar =
-          leg && (leg[0] || leg[1] != null)
-            ? `<div class="ri-leg-chip" data-ri-leg>
-                <span>+${esc(fmtKm(leg[0]))}</span>
-                <span>${esc(leg[1] != null ? fmtDur(leg[1]) : "—")}</span>
-                ${leg[2] != null ? `<span class="ri-speed-badge">${esc(leg[2])} km/h</span>
-                <span class="ri-speed-bar"><i style="width:${Math.max(5, Math.round((Number(leg[2]) / maxLegSpeed) * 100))}%"></i></span>` : ""}
-              </div>`
-            : "";
-        const stopCode = String(stop.station_code || "").toUpperCase();
-        const stopHalt = halts[idx];
-        const searchText = `${stopCode} ${stop.station_name || ""}`.toLowerCase();
+    // 1. Try per-station file: data/station-info/KAQ.json
+    const direct = await fetchJsonSafe(new URL(`${encodeURIComponent(code)}.json`, STATION_INFO_BASE));
+    if (direct) return direct;
 
-        return `${daySep}
-        <div class="ri-stop-wrap" data-ri-stop="${esc(searchText)}">
-          ${legBar}
-          <div class="ri-stop-row${idx === 0 || idx === route.length - 1 ? " is-end" : ""}">
-            <div class="ri-stop-times">
-              <span><small>Arr</small> <strong>${esc(cleanClock(stop.arrival))}</strong></span>
-              <span><small>Dep</small> <strong>${esc(cleanClock(stop.departure))}</strong></span>
-            </div>
-            <div class="ri-stop-main">
-              <button type="button" class="ri-code-pill" data-ri-station="${esc(stopCode)}">${esc(stopCode)}</button>
-              <span class="ri-stop-name">${esc(stop.station_name || stopCode)}</span>
-            </div>
-            <div class="ri-stop-meta">
-              <span class="ri-mono">${esc(fmtKm(stop.distance_km))}</span>
-              ${stopHalt != null ? `<span class="status-badge badge-info">${esc(stopHalt)}m halt</span>` : `<span class="status-badge ${idx === 0 ? "badge-cnf" : "badge-rac"}">${idx === 0 ? "Origin" : "Dest"}</span>`}
-            </div>
-          </div>
-        </div>`;
-      })
-      .join("");
+    // 2. Fallback to first-letter shard: data/station-info/k.json -> shard[code]
+    const letter = code[0].toLowerCase().replace(/[^a-z0-9]/, "_");
+    if (!stationShardCache.has(letter)) {
+      stationShardCache.set(
+        letter,
+        fetchJsonSafe(new URL(`${letter}.json`, STATION_INFO_BASE)).then((d) => d || {})
+      );
+    }
+    const shard = await stationShardCache.get(letter);
+    return shard?.[code] || shard?.stations?.[code] || null;
+  }
 
-    const legChartRows = legs
-      .map((leg, i) => {
-        const from = route[i];
-        const to = route[i + 1];
-        if (!from || !to) return "";
-        const speed = Number(leg?.[2]) || 0;
-        const width = speed ? Math.max(4, Math.round((speed / maxLegSpeed) * 100)) : 0;
-        return `<div class="ri-bar-row">
-          <span class="ri-bar-name ri-mono">${esc(from.station_code)} → ${esc(to.station_code)}</span>
-          <div class="ri-bar-track"><i class="ri-bar-fill ${info.fastest_leg && from.station_code === info.fastest_leg.from && to.station_code === info.fastest_leg.to ? "is-fast" : info.slowest_leg && from.station_code === info.slowest_leg.from && to.station_code === info.slowest_leg.to ? "is-slow" : "ri-c0"}" style="width:${width}%"></i></div>
-          <span class="ri-bar-val">${speed ? `${esc(speed)} km/h` : "—"} <small>(${esc(fmtKm(leg?.[0]))}, ${esc(fmtDur(leg?.[1]))})</small></span>
-        </div>`;
-      })
-      .join("");
+  async function loadTrainInfo(rawNumber) {
+    const num = String(rawNumber || "").trim();
+    if (!/^\d{5}$/.test(num)) return null;
 
-    const altRows = alts.length
-      ? `<div class="table-scroll">
-          <table class="data-table ri-table">
-            <thead><tr><th>Train</th><th>Schedule</th><th>Duration</th><th class="ri-num">vs ${esc(train.train_number)}</th></tr></thead>
-            <tbody>
-              ${alts
-                .map(([num, nm, cat, dep, arr, dur]) => {
-                  const diff = dur != null && s.dur_min != null ? dur - s.dur_min : null;
-                  const diffHtml =
-                    diff == null
-                      ? "—"
-                      : diff === 0
-                        ? `<span class="status-badge badge-info">Same</span>`
-                        : diff < 0
-                          ? `<span class="status-badge badge-cnf">${esc(fmtDur(Math.abs(diff)))} faster</span>`
-                          : `<span class="status-badge badge-rac">${esc(fmtDur(diff))} slower</span>`;
-                  return `<tr>
-                    <td>
-                      <button type="button" class="train-no-pill" data-ri-train="${esc(num)}">${esc(num)}</button>
-                      <span class="ri-inline-name">${esc(nm)}</span>
-                      <small class="ri-cat-mini">${esc(cat)}</small>
-                    </td>
-                    <td class="ri-mono">${esc(cleanClock(dep))} → ${esc(cleanClock(arr))}</td>
-                    <td class="ri-mono"><strong>${esc(fmtDur(dur))}</strong></td>
-                    <td class="ri-num">${diffHtml}</td>
-                  </tr>`;
-                })
-                .join("")}
-            </tbody>
-          </table>
-        </div>`
-      : `<p class="ri-empty">No other trains share this exact origin–destination pair in the offline dataset.</p>`;
+    // 1. Try per-train file: data/train-info/12951.json
+    const direct = await fetchJsonSafe(new URL(`${num}.json`, TRAIN_INFO_BASE));
+    if (direct) return direct;
 
-    const faqItems = [
-      {
-        q: `When does ${train.train_number} ${train.train_name} depart and arrive?`,
-        a: `Departs ${info.first} at ${cleanClock(info.dep)} and arrives ${info.last} at ${cleanClock(info.arr)}${(s.day_span || 1) > 1 ? ` (Day ${s.day_span})` : ""}.`,
-      },
-      {
-        q: `What is the total distance, duration, and average speed?`,
-        a: `${fmtKm(s.total_km)} in ${fmtDur(s.dur_min)} (${fmtDur(s.run_min)} moving, ${fmtDur(s.halt_min)} halting) at an average speed of ${s.avg_kmh != null ? `${s.avg_kmh} km/h` : "—"}.`,
-      },
-      info.fastest_leg && info.slowest_leg
-        ? {
-            q: `Which are the fastest and slowest stretches?`,
-            a: `Fastest: ${info.fastest_leg.from} → ${info.fastest_leg.to} (${info.fastest_leg.kmh} km/h, ${fmtKm(info.fastest_leg.km)} in ${info.fastest_leg.min}m). Slowest: ${info.slowest_leg.from} → ${info.slowest_leg.to} (${info.slowest_leg.kmh} km/h, ${fmtKm(info.slowest_leg.km)} in ${info.slowest_leg.min}m).`,
-          }
-        : null,
-      info.pair
-        ? {
-            q: `What is the return train number for ${train.train_number}?`,
-            a: `Return/paired train detected on the reverse corridor: ${info.pair}.`,
-          }
-        : null,
-      {
-        q: `How many stops and halts does it make?`,
-        a: `${s.stops || 0} total stations (${s.halts || 0} intermediate halts).`,
-      },
-    ].filter(Boolean);
+    // 2. Fallback to 2-digit prefix shard: data/train-info/12.json -> shard[num]
+    const prefix = num.slice(0, 2);
+    if (!trainShardCache.has(prefix)) {
+      trainShardCache.set(
+        prefix,
+        fetchJsonSafe(new URL(`${prefix}.json`, TRAIN_INFO_BASE)).then((d) => d || {})
+      );
+    }
+    const shard = await trainShardCache.get(prefix);
+    return shard?.[num] || shard?.trains?.[num] || null;
+  }
 
-    const tabs = [
-      ["route", `Route & Legs (${s.stops || route.length})`],
-      ["speed", "Speed & Halts"],
-      ["alts", `Alternatives (${alts.length})`],
-      ["faq", "FAQ"],
-    ];
-    if (hasExtra) tabs.push(["extra", "Services"]);
-    const active = tabs.some(([id]) => id === initialTab) ? initialTab : "route";
+  function renderNearbyByGrade(nearbyByGrade, onSelectStation) {
+    if (!nearbyByGrade || typeof nearbyByGrade !== "object") return "";
+    const grades = ["A+", "A", "B", "C", "D", "E"].filter(
+      (g) => Array.isArray(nearbyByGrade[g]) && nearbyByGrade[g].length
+    );
+    if (!grades.length) return "";
 
-    container.innerHTML = `<div class="ri-hub">
-      <div class="boarding-card ri-hero">
-        <div class="ri-hero-top">
-          <div>
-            <div class="boarding-title">
-              <span class="train-no-pill">${esc(train.train_number)}</span>
-              <span>${esc(train.train_name)}</span>
-            </div>
-            <div class="meta-badges">
-              <span class="meta-pill">${esc(train.category || "Train")}</span>
-              ${isCommuter ? `<span class="meta-pill">Unreserved / Commuter</span>` : (train.classes || []).map((c) => `<span class="meta-pill">${esc(c)}</span>`).join("")}
-              ${(s.day_span || 1) > 1 ? `<span class="meta-pill">${esc(s.day_span)}-day run</span>` : `<span class="meta-pill">Same-day run</span>`}
-            </div>
-          </div>
-          <div class="ri-hero-actions">
-            ${info.pair ? `<button type="button" class="ghost-btn" data-ri-train="${esc(info.pair)}">⇄ Return ${esc(info.pair)}</button>` : ""}
-            ${typeof onOpenLive === "function" ? `<button type="button" class="ghost-btn" data-ri-live>Live Status</button>` : ""}
-            ${typeof onOpenFare === "function" && !isCommuter ? `<button type="button" class="ghost-btn" data-ri-fare>Check Fare</button>` : ""}
-          </div>
-        </div>
-        <div class="pnr-route-hero ri-route-strip">
-          <div>
-            <button type="button" class="ri-hero-code" data-ri-station="${esc(info.first)}">${esc(info.first)}</button>
-            <span class="pnr-route-name">Dep ${esc(cleanClock(info.dep))}</span>
-          </div>
-          <div class="pnr-route-line"></div>
-          <div class="pnr-route-end">
-            <button type="button" class="ri-hero-code" data-ri-station="${esc(info.last)}">${esc(info.last)}</button>
-            <span class="pnr-route-name">Arr ${esc(cleanClock(info.arr))}${(s.day_span || 1) > 1 ? ` · Day ${esc(s.day_span)}` : ""}</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="bento-tiles ri-kpis">
-        <div class="bento-tile hero">
-          <span class="bento-tile-label">Duration</span>
-          <span class="bento-tile-value ri-mono">${esc(fmtDur(s.dur_min))}</span>
-          <span class="bento-tile-sub">${esc(fmtDur(s.run_min))} run · ${esc(fmtDur(s.halt_min))} halt</span>
-        </div>
-        <div class="bento-tile">
-          <span class="bento-tile-label">Distance</span>
-          <span class="bento-tile-value ri-mono">${esc(fmtKm(s.total_km))}</span>
-          <span class="bento-tile-sub">${esc(s.stops || 0)} stops · ${esc(s.halts || 0)} halts</span>
-        </div>
-        <div class="bento-tile">
-          <span class="bento-tile-label">Avg Speed</span>
-          <span class="bento-tile-value ri-mono">${s.avg_kmh != null ? `${esc(s.avg_kmh)} km/h` : "—"}</span>
-          <span class="bento-tile-sub">${info.fastest_leg ? `Peak leg ${esc(info.fastest_leg.kmh)} km/h` : "No leg speed"}</span>
-        </div>
-        <div class="bento-tile">
-          <span class="bento-tile-label">Day / Night Stops</span>
-          <span class="bento-tile-value ri-mono">${esc(s.day_stops || 0)} / ${esc(s.night_stops || 0)}</span>
-          <span class="bento-tile-sub">${pct(s.day_stops || 0, dnTotal)}% daytime stops</span>
-        </div>
-      </div>
-
-      <div class="boarding-card ri-card">
-        <div class="ri-tabbar" role="tablist" aria-label="Train insights">
-          ${tabs
-            .map(
-              ([id, label]) => `<button type="button" role="tab" class="ri-tab${id === active ? " is-active" : ""}" data-ri-tab="${id}" aria-selected="${id === active ? "true" : "false"}">${esc(label)}</button>`
-            )
-            .join("")}
-        </div>
-
-        <div class="ri-panel" data-ri-panel="route"${active === "route" ? "" : " hidden"}>
-          <div class="ri-filter-row">
-            <input type="search" class="st-search-input" data-ri-stop-filter placeholder="Filter stop name or code…" aria-label="Filter route stops">
-            <span class="ri-filter-count" data-ri-stop-count>${esc(route.length)} stops</span>
-          </div>
-          <div class="ri-timeline">${routeRows}</div>
-        </div>
-
-        <div class="ri-panel" data-ri-panel="speed"${active === "speed" ? "" : " hidden"}>
-          <div class="ri-split-2">
-            <div class="ri-highlight is-fast">
-              <span class="ri-sub-label">Fastest leg</span>
-              ${info.fastest_leg ? `<strong class="ri-mono">${esc(info.fastest_leg.from)} → ${esc(info.fastest_leg.to)} · ${esc(info.fastest_leg.kmh)} km/h</strong>
-              <small>${esc(fmtKm(info.fastest_leg.km))} in ${esc(fmtDur(info.fastest_leg.min))}</small>` : `<small>Not enough timing data.</small>`}
-            </div>
-            <div class="ri-highlight is-slow">
-              <span class="ri-sub-label">Slowest leg</span>
-              ${info.slowest_leg ? `<strong class="ri-mono">${esc(info.slowest_leg.from)} → ${esc(info.slowest_leg.to)} · ${esc(info.slowest_leg.kmh)} km/h</strong>
-              <small>${esc(fmtKm(info.slowest_leg.km))} in ${esc(fmtDur(info.slowest_leg.min))}</small>` : `<small>Not enough timing data.</small>`}
-            </div>
-          </div>
-
-          <div class="ri-mt">
-            <span class="ri-sub-label">Running vs halting time</span>
-            <div class="ri-ratio-bar">
-              <i class="is-day" style="width:${pct(runMin, rhTotal)}%"></i>
-              <i class="is-night" style="width:${pct(haltMin, rhTotal)}%"></i>
-            </div>
-            <div class="ri-ratio-meta">
-              <span>Running: <strong>${esc(fmtDur(runMin))}</strong> (${pct(runMin, rhTotal)}%)</span>
-              <span>Halting: <strong>${esc(fmtDur(haltMin))}</strong> (${pct(haltMin, rhTotal)}%)</span>
-            </div>
-          </div>
-
-          <div class="ri-mt">
-            <span class="ri-sub-label">Leg-by-leg speed profile</span>
-            <div class="ri-list-bars">${legChartRows || `<p class="ri-empty">No leg speeds available.</p>`}</div>
-          </div>
-
-          ${longestHalts.length ? `<div class="ri-mt">
-            <span class="ri-sub-label">Longest intermediate halts</span>
-            <div class="table-scroll">
-              <table class="data-table ri-table">
-                <thead><tr><th>Station</th><th>Arr</th><th>Dep</th><th class="ri-num">Halt</th></tr></thead>
-                <tbody>
-                  ${longestHalts
-                    .map(
-                      (h) => `<tr>
-                        <td><button type="button" class="ri-code-pill" data-ri-station="${esc(h.code)}">${esc(h.code)}</button> <span class="ri-inline-name">${esc(h.name)}</span></td>
-                        <td class="ri-mono">${esc(cleanClock(h.arr))}</td>
-                        <td class="ri-mono">${esc(cleanClock(h.dep))}</td>
-                        <td class="ri-num ri-mono"><strong>${esc(h.min)}m</strong></td>
-                      </tr>`
-                    )
-                    .join("")}
-                </tbody>
-              </table>
-            </div>
-          </div>` : ""}
-        </div>
-
-        <div class="ri-panel" data-ri-panel="alts"${active === "alts" ? "" : " hidden"}>
-          <span class="ri-sub-label">Other trains running ${esc(info.first)} → ${esc(info.last)}</span>
-          ${altRows}
-        </div>
-
-        <div class="ri-panel" data-ri-panel="faq"${active === "faq" ? "" : " hidden"}>
-          <div class="ri-faq">
-            ${faqItems
-              .map(
-                (item, idx) => `<details${idx === 0 ? " open" : ""}>
-                  <summary>${esc(item.q)}</summary>
-                  <p>${esc(item.a)}</p>
-                </details>`
-              )
-              .join("")}
-          </div>
-        </div>
-
-        ${hasExtra ? `<div class="ri-panel" data-ri-panel="extra"${active === "extra" ? "" : " hidden"}>
-          ${renderExtraEntries(info.extra)}
-        </div>` : ""}
-      </div>
-    </div>`;
-
-    const root = container.firstElementChild;
-    wireTabs(root);
-
-    const filterInput = root.querySelector("[data-ri-stop-filter]");
-    const countEl = root.querySelector("[data-ri-stop-count]");
-    if (filterInput) {
-      filterInput.addEventListener("input", () => {
-        const q = filterInput.value.trim().toLowerCase();
-        let shown = 0;
-        root.querySelectorAll("[data-ri-stop]").forEach((el) => {
-          const hit = !q || el.dataset.riStop.includes(q);
-          el.hidden = !hit;
-          if (hit) shown++;
-        });
-        root.querySelectorAll("[data-ri-daysep]").forEach((sep) => {
-          sep.hidden = Boolean(q);
-        });
-        root.querySelectorAll("[data-ri-leg]").forEach((leg) => {
-          leg.hidden = Boolean(q);
-        });
-        if (countEl) {
-          countEl.textContent = q ? `${shown} of ${route.length} stops` : `${route.length} stops`;
+    const panels = grades.map((g, gi) => {
+      const items = nearbyByGrade[g].slice(0, 5);
+      const cards = [];
+      for (let i = 0; i < 5; i++) {
+        const st = items[i];
+        if (!st) {
+          cards.push(`<div class="rsb-step-card is-empty"><span class="rsb-step-num">${i + 1}</span><span>—</span></div>`);
+          continue;
         }
-      });
-    }
+        const stCode = st.code || st[0] || "";
+        const stName = st.name || st[1] || stCode;
+        const stDist = st.dist_km ?? st.distance_km ?? st[4] ?? "";
+        const place = [st.district || st[2], st.state || st[3]].filter(Boolean).join(" · ");
+        cards.push(`<button type="button" class="rsb-step-card" data-rsb-station="${esc(stCode)}">
+          <span class="rsb-step-num">${i + 1}</span>
+          <strong>${esc(stName)} (${esc(stCode)})</strong>
+          ${place ? `<small>${esc(place)}</small>` : ""}
+          ${stDist !== "" ? `<span class="rsb-step-dist">${esc(stDist)} km</span>` : ""}
+        </button>`);
+      }
+      return `<div class="rsb-nearby-panel${gi === 0 ? " is-active" : ""}" data-rsb-panel="${esc(g)}">${cards.join("")}</div>`;
+    }).join("");
 
-    root.addEventListener("click", (e) => {
-      const stBtn = e.target.closest("[data-ri-station]");
-      if (stBtn && typeof onSelectStation === "function") {
-        onSelectStation(stBtn.dataset.riStation);
-        return;
+    const tabs = grades.map((g, gi) =>
+      `<button type="button" class="chip-btn${gi === 0 ? " is-active" : ""}" data-rsb-grade-tab="${esc(g)}">Grade ${esc(g)}</button>`
+    ).join("");
+
+    return `<div class="rsb-subcard">
+      <div class="rsb-subcard-head">
+        <h4>Nearest Top 5 Stations by Grade</h4>
+        <div class="rsb-grade-tabs" role="tablist">${tabs}</div>
+      </div>
+      ${panels}
+    </div>`;
+  }
+
+  function renderDistrictTop(list, district) {
+    if (!Array.isArray(list) || !list.length) return "";
+    const rows = list.slice(0, 10).map((st, idx) => {
+      const code = st.code || st[0] || "";
+      const name = st.name || st[1] || code;
+      const grade = String(st.grade || st[2] || "—").toUpperCase();
+      const dist = st.dist_km ?? st.distance_km ?? st[3] ?? null;
+      return `<tr>
+        <td>${idx + 1}</td>
+        <td><button type="button" class="rsb-link-btn" data-rsb-station="${esc(code)}">${esc(name)} <span>(${esc(code)})</span></button></td>
+        <td><span class="rsb-grade-pill is-grade-${esc(grade.toLowerCase().replace("+", "plus"))}">${esc(grade)}</span></td>
+        <td style="text-align:right">${dist !== null && dist !== "" ? `${esc(dist)} km` : "—"}</td>
+      </tr>`;
+    }).join("");
+
+    return `<div class="rsb-subcard">
+      <h4>Top 10 Stations in ${esc(district || "District")}</h4>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead><tr><th>#</th><th>Station</th><th>Grade</th><th style="text-align:right">Distance</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+      </div>
+    </div>`;
+  }
+
+  function renderHourlyBars(hourly) {
+    if (!Array.isArray(hourly) || hourly.length !== 24) return "";
+    const max = Math.max(1, ...hourly.map((n) => Number(n) || 0));
+    const bars = hourly.map((val, hr) => {
+      const count = Number(val) || 0;
+      const pct = Math.round((count / max) * 100);
+      return `<div class="rsb-hour-col" title="${String(hr).padStart(2, "0")}:00 — ${count} train${count === 1 ? "" : "s"}">
+        <i style="height:${pct}%"></i>
+        <span>${hr % 6 === 0 ? String(hr).padStart(2, "0") : ""}</span>
+      </div>`;
+    }).join("");
+
+    return `<div class="rsb-subcard">
+      <h4>24-Hour Halting Pulse</h4>
+      <div class="rsb-hour-chart" role="img" aria-label="Hourly train halts">${bars}</div>
+    </div>`;
+  }
+
+  function renderStationInfo(mount, { station = {}, info = {}, onSelectStation } = {}) {
+    if (!mount) return;
+
+    const code = normText(info.code || station.code).toUpperCase();
+    const name = normText(info.name || station.name || code);
+    const titleName = name.replace(/\s+station$/i, "");
+    const district = normText(info.district || station.district);
+    const state = normText(info.state || station.state);
+    const zone = formatZone(info.zone || station.zone);
+    const grade = normText(info.grade || "O").toUpperCase();
+    const platforms = info.platforms ?? station.platforms ?? null;
+    const weeklyTrains = info.weekly_unique_trains ?? info.weekly_ld_trains ?? null;
+
+    const districtCore = district && state ? `${district} (${state})` : district || state || "";
+    const districtLine = districtCore ? `District: ${districtCore}` : "";
+
+    const { lines, expectedLangs, missingScripts } = resolveBoardLines({ code, name, info, station });
+    const gradeClass = `is-grade-${grade.toLowerCase().replace("+", "plus")}`;
+    const rubricId = `rsb-rubric-${code.replace(/[^A-Z0-9]/gi, "")}`;
+
+    const gradeRows = STATION_GRADES.map(([g, label]) => {
+      const active = g === grade;
+      return `<li class="rsb-grade-row${active ? " is-active" : ""}">
+        <span class="rsb-grade-code">${esc(g)}</span>
+        <span class="rsb-grade-desc">${esc(label)}${active ? " <em>· Current</em>" : ""}</span>
+      </li>`;
+    }).join("");
+
+    const nearbyHtml = renderNearbyByGrade(info.nearest_by_grade || info.nearby, onSelectStation);
+    const districtHtml = renderDistrictTop(info.district_top || info.top_in_district, district);
+    const hourlyHtml = renderHourlyBars(info.hourly);
+
+    mount.innerHTML = `<section class="rsb-wrap" aria-label="${esc(name)} station overview">
+      <h2 class="rsb-heading">${esc(name)} (${esc(code)}) Railway Station</h2>
+
+      <div class="rsb-grid">
+        <div class="rsb-board-stage">
+          ${stationBoardSvg({ code, name, lines, districtLine })}
+          ${missingScripts.length
+            ? `<p class="rsb-script-hint">Board languages for ${esc(state || "this station")}: ${esc(expectedLangs.join(" · "))} <span>(add ${esc(missingScripts.join(", "))} spelling in JSON to display on board)</span></p>`
+            : ""
+          }
+        </div>
+
+        <div class="rsb-side">
+          <div class="rsb-card rsb-identity">
+            <div class="rsb-identity-head">
+              <div>
+                <h3>${esc(titleName)} Station</h3>
+                <p class="rsb-grade-line">
+                  Station Grade :
+                  <span class="rsb-grade-pill ${esc(gradeClass)}">${esc(grade)}</span>
+                </p>
+              </div>
+              <button type="button" class="rsb-help-btn" aria-controls="${esc(rubricId)}" title="Highlight station grade rubric">?</button>
+            </div>
+            <dl class="rsb-kv">
+              <dt>Station code</dt><dd>${esc(code)}</dd>
+              <dt>Zone</dt><dd>${esc(zone)}</dd>
+              ${state ? `<dt>State</dt><dd>${esc(state)}</dd>` : ""}
+              ${district ? `<dt>District</dt><dd>${esc(district)}</dd>` : ""}
+              <dt>Board languages</dt><dd>${esc(expectedLangs.join(" · "))}</dd>
+              ${platforms !== null ? `<dt>Platforms</dt><dd>${esc(platforms)}</dd>` : ""}
+              ${weeklyTrains !== null ? `<dt>Weekly trains</dt><dd>${esc(weeklyTrains)}</dd>` : ""}
+            </dl>
+          </div>
+
+          <div class="rsb-card rsb-rubric" id="${esc(rubricId)}">
+            <div class="rsb-rubric-head">
+              ${MEDAL_SVG}
+              <div>
+                <h4>Grades of Stations</h4>
+                <p>Based on unique long distance trains in a week</p>
+              </div>
+            </div>
+            <ul class="rsb-grade-list">${gradeRows}</ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="rsb-caption">
+        <h3>${esc(titleName)} Station | ${esc(code)} | Grade ${esc(grade)} Station</h3>
+        ${districtCore
+          ? `<p>${esc(titleName)} station serves in District: <strong>${esc(districtCore)}</strong></p>`
+          : ""
+        }
+      </div>
+
+      ${nearbyHtml || districtHtml || hourlyHtml
+        ? `<div class="rsb-insights-stack">${nearbyHtml}${districtHtml}${hourlyHtml}</div>`
+        : ""
       }
-      const trBtn = e.target.closest("[data-ri-train]");
-      if (trBtn && typeof onSelectTrain === "function") {
-        onSelectTrain(trBtn.dataset.riTrain);
-        return;
-      }
-      if (e.target.closest("[data-ri-live]") && typeof onOpenLive === "function") {
-        onOpenLive(train.train_number);
-        return;
-      }
-      if (e.target.closest("[data-ri-fare]") && typeof onOpenFare === "function") {
-        onOpenFare(train.train_number, info.first, info.last);
-      }
+    </section>`;
+
+    const helpBtn = mount.querySelector(".rsb-help-btn");
+    const rubric = mount.querySelector(".rsb-rubric");
+    helpBtn?.addEventListener("click", () => {
+      if (!rubric) return;
+      rubric.classList.remove("is-pulse");
+      void rubric.offsetWidth;
+      rubric.classList.add("is-pulse");
+      rubric.scrollIntoView({ behavior: "smooth", block: "nearest" });
     });
+
+    mount.querySelectorAll("[data-rsb-grade-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const g = btn.dataset.rsbGradeTab;
+        mount.querySelectorAll("[data-rsb-grade-tab]").forEach((b) => b.classList.toggle("is-active", b === btn));
+        mount.querySelectorAll("[data-rsb-panel]").forEach((p) => p.classList.toggle("is-active", p.dataset.rsbPanel === g));
+      });
+    });
+
+    mount.querySelectorAll("[data-rsb-station]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.rsbStation;
+        if (target && typeof onSelectStation === "function") onSelectStation(target);
+      });
+    });
+  }
+
+  function renderTrainInfo(mount, { train = {}, info = {}, onSelectStation, onOpenLive, onOpenFare } = {}) {
+    if (!mount) return;
+    const num = normText(train.train_number || info.train_number || "");
+    const name = normText(train.train_name || info.train_name || num);
+    const route = Array.isArray(train.route) ? train.route : [];
+    const origin = route[0]?.station_code || "";
+    const dest = route.at(-1)?.station_code || "";
+    const zone = info.zone ? formatZone(info.zone) : "";
+
+    const stopsHtml = route.map((stop) => `<tr>
+      <td><button type="button" class="rsb-link-btn" data-ti-station="${esc(stop.station_code)}">${esc(stop.station_code)}</button></td>
+      <td>${esc(stop.station_name || "")}</td>
+      <td>${esc(stop.arrival || "—")}</td>
+      <td>${esc(stop.departure || "—")}</td>
+      <td style="text-align:right">${stop.distance_km != null ? `${esc(stop.distance_km)} km` : "—"}</td>
+    </tr>`).join("");
+
+    mount.innerHTML = `<section class="rsb-wrap">
+      <div class="rsb-identity-head" style="margin-bottom:14px">
+        <div>
+          <h2 class="rsb-heading" style="text-align:left;margin-bottom:6px">${esc(num)} · ${esc(name)}</h2>
+          <div class="meta-badges">
+            ${origin && dest ? `<span class="meta-pill">${esc(origin)} → ${esc(dest)}</span>` : ""}
+            ${zone ? `<span class="meta-pill">${esc(zone)}</span>` : ""}
+            <span class="meta-pill">${route.length} stops</span>
+          </div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          ${onOpenLive ? `<button type="button" class="chip-btn" id="ti-open-live">Track Live</button>` : ""}
+          ${onOpenFare ? `<button type="button" class="chip-btn" id="ti-open-fare">Exact Fare</button>` : ""}
+        </div>
+      </div>
+      ${route.length
+        ? `<div class="table-scroll"><table class="data-table"><thead><tr><th>Code</th><th>Station</th><th>Arr</th><th>Dep</th><th style="text-align:right">Dist</th></tr></thead><tbody>${stopsHtml}</tbody></table></div>`
+        : `<p class="rsb-grade-line">No route stops available.</p>`
+      }
+    </section>`;
+
+    mount.querySelectorAll("[data-ti-station]").forEach((btn) => {
+      btn.addEventListener("click", () => onSelectStation?.(btn.dataset.tiStation));
+    });
+    mount.querySelector("#ti-open-live")?.addEventListener("click", () => onOpenLive?.(num));
+    mount.querySelector("#ti-open-fare")?.addEventListener("click", () => onOpenFare?.(num, origin, dest));
   }
 
   window.RailInsights = {
+    ZONE_NAMES,
+    STATE_LANGUAGE_MAP,
+    resolveStateLanguage,
+    resolveBoardLines,
     loadStationInfo,
-    loadTrainInfo,
     renderStationInfo,
-    renderTrainInfo,
-    cleanClock,
-    fmtDur,
-    fmtKm,
+    loadTrainInfo,
+    renderTrainInfo
   };
 })();
