@@ -389,20 +389,35 @@
     const code = String(rawCode || "").trim().toUpperCase();
     if (!code) return null;
 
-    // 1. Try per-station file: data/station-info/KAQ.json
-    const direct = await fetchJsonSafe(new URL(`${encodeURIComponent(code)}.json`, STATION_INFO_BASE));
-    if (direct) return direct;
+    const fromShard = (d) => d?.[code] || d?.stations?.[code] || (d?.code === code ? d : null);
 
-    // 2. Fallback to first-letter shard: data/station-info/k.json -> shard[code]
-    const letter = code[0].toLowerCase().replace(/[^a-z0-9]/, "_");
-    if (!stationShardCache.has(letter)) {
-      stationShardCache.set(
-        letter,
-        fetchJsonSafe(new URL(`${letter}.json`, STATION_INFO_BASE)).then((d) => d || {})
-      );
+    // 1. Generated layout: 2-char shards (data/station-info/SC.json, ND.json, TN.json).
+    //    A per-station file is only accepted when it actually describes this station;
+    //    for 2-letter codes the shard file shares the code's name (SC.json).
+    const shardName = code.slice(0, 2);
+    if (!stationShardCache.has(shardName)) {
+      stationShardCache.set(shardName, (async () => {
+        const shard = await fetchJsonSafe(new URL(`${encodeURIComponent(shardName)}.json`, STATION_INFO_BASE));
+        if (shard) return shard;
+        const direct = await fetchJsonSafe(new URL(`${encodeURIComponent(code)}.json`, STATION_INFO_BASE));
+        return direct?.code === code ? direct : {};
+      })());
     }
-    const shard = await stationShardCache.get(letter);
-    return shard?.[code] || shard?.stations?.[code] || null;
+    const hit = fromShard(await stationShardCache.get(shardName));
+    if (hit) return hit;
+
+    // 2. Legacy fallback: first-letter shard (data/station-info/k.json)
+    const letter = code[0].toLowerCase().replace(/[^a-z0-9]/, "_");
+    if (letter !== shardName) {
+      if (!stationShardCache.has(letter)) {
+        stationShardCache.set(
+          letter,
+          fetchJsonSafe(new URL(`${letter}.json`, STATION_INFO_BASE)).then((d) => d || {})
+        );
+      }
+      return fromShard(await stationShardCache.get(letter));
+    }
+    return null;
   }
 
   async function loadTrainInfo(rawNumber) {

@@ -1610,9 +1610,9 @@
       ["O", "Zero trains"]
     ];
     const radii = { "A+": 300, A: 250, B: 200, C: 150, D: 100, E: 50 };
-    const zone = extra.zone || "Not listed in local data";
-    const division = extra.division || "Not listed in local data";
-    const platforms = extra.platforms ?? "Not listed in local data";
+    const zone = info.zone || extra.zone || "Not listed in local data";
+    const division = info.division || extra.division || "Not listed in local data";
+    const platforms = info.platforms ?? extra.platforms ?? "Not listed in local data";
     const hindiName = extra.name_hi || "";
     const safeText = (value, fallback = "—") =>
       value !== null && value !== undefined && value !== "" ? value : fallback;

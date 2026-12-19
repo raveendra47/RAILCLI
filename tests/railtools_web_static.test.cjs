@@ -500,3 +500,18 @@ test("coach strip sits above the halt timeline in both themes, RailRadar only", 
   assert.doesNotMatch(html, /rail-coach-api/);
   assert.doesNotMatch(coachJs, /trainmate/i);
 });
+
+test("station info loader uses 2-char shards and top-level field fallbacks", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const insights = read("railtools-web/insights.js");
+  const app = read("railtools-web/app.js");
+
+  // Generated layout is station-info/{2-char}.json; the loader must extract
+  // the station from the shard instead of returning the whole shard object.
+  assert.match(insights, /const shardName = code\.slice\(0, 2\)/);
+  assert.match(insights, /d\?\.\[code\]/);
+  // Zone/division/platforms live top-level in the merged payload; extra is fallback.
+  assert.match(app, /info\.zone \|\| extra\.zone/);
+  assert.match(app, /info\.division \|\| extra\.division/);
+  assert.match(app, /info\.platforms \?\? extra\.platforms/);
+});
