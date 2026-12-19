@@ -501,17 +501,26 @@ test("coach strip sits above the halt timeline in both themes, RailRadar only", 
   assert.doesNotMatch(coachJs, /trainmate/i);
 });
 
-test("station info loader uses 2-char shards and top-level field fallbacks", () => {
+test("station info loader uses 2-char shards", () => {
   const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
   const insights = read("railtools-web/insights.js");
-  const app = read("railtools-web/app.js");
 
   // Generated layout is station-info/{2-char}.json; the loader must extract
   // the station from the shard instead of returning the whole shard object.
+  // The rsb renderer reads zone/platforms top-level from the profile info.
   assert.match(insights, /const shardName = code\.slice\(0, 2\)/);
   assert.match(insights, /d\?\.\[code\]/);
-  // Zone/division/platforms live top-level in the merged payload; extra is fallback.
-  assert.match(app, /info\.zone \|\| extra\.zone/);
-  assert.match(app, /info\.division \|\| extra\.division/);
-  assert.match(app, /info\.platforms \?\? extra\.platforms/);
+  assert.match(insights, /info\.zone/);
+  assert.match(insights, /info\.platforms/);
+});
+
+test("station info tab shows the insights block first, schedule below", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const app = read("railtools-web/app.js");
+
+  assert.doesNotMatch(app, /stationProfileHeader/);
+  assert.doesNotMatch(app, /station-nameboard/);
+  assert.match(app, /<div id="station-info-insights"><\/div>\$\{stationScheduleHtml\(station, stationTrains\)\}/);
+  // Station tab still prepends the same insights block above the live board.
+  assert.match(app, /result\.prepend\(infoMount\)/);
 });
