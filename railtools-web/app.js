@@ -2103,37 +2103,6 @@
     });
   }
 
-  async function mountStationInfo(result, station, token, stInfoPromise) {
-    if (!stInfoPromise || !window.RailInsights?.renderStationInfo) return;
-    const infoMount = document.createElement("div");
-    infoMount.id = "station-info-mount";
-    infoMount.style.marginBottom = "16px";
-    result.prepend(infoMount);
-    try {
-      const stInfo = await stInfoPromise;
-      if (token !== stationReqToken || !stInfo || !result.contains(infoMount)) {
-        if (result.contains(infoMount)) infoMount.remove();
-        return;
-      }
-      window.RailInsights.renderStationInfo(infoMount, {
-        station,
-        info: stInfo,
-        onSelectStation: (nextCode) => openStationByCode(nextCode),
-        onSelectTrain: (num) => {
-          if ($("train-info-result")) {
-            openTrainInfo(num);
-          } else {
-            $("live-train").value = num;
-            setTab("live");
-            $("live-form").requestSubmit();
-          }
-        }
-      });
-    } catch {
-      if (result.contains(infoMount)) infoMount.remove();
-    }
-  }
-
   async function showStation(station) {
     currentStation = station;
     const token = ++stationReqToken;
@@ -2142,10 +2111,6 @@
     const notice = (text) => `<div class="result-card error" style="margin-bottom:14px">${esc(text)}</div>`;
     result.innerHTML = `<div class="result-card loading">Loading board for ${esc(station.code)}…</div>`;
 
-    const stInfoPromise = window.RailInsights?.loadStationInfo
-      ? window.RailInsights.loadStationInfo(station.code).catch(() => null)
-      : null;
-
     let prefix = "";
     if (mode !== "timetable") {
       try {
@@ -2153,7 +2118,6 @@
         if (token !== stationReqToken) return;
         result.innerHTML = liveBoardHtml(station, liveData);
         bindStationFilters(result);
-        mountStationInfo(result, station, token, stInfoPromise);
         return;
       } catch (error) {
         if (token !== stationReqToken) return;
@@ -2165,7 +2129,6 @@
       if (token !== stationReqToken) return;
       result.innerHTML = prefix + staticHtml;
       bindStationFilters(result);
-      mountStationInfo(result, station, token, stInfoPromise);
     } catch (error) {
       if (token !== stationReqToken) return;
       result.innerHTML = prefix + `<div class="result-card error">${esc(error.message)}</div>`;

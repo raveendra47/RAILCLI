@@ -521,6 +521,7 @@ test("station info tab shows the insights block first, schedule below", () => {
   assert.doesNotMatch(app, /stationProfileHeader/);
   assert.doesNotMatch(app, /station-nameboard/);
   assert.match(app, /<div id="station-info-insights"><\/div>\$\{stationScheduleHtml\(station, stationTrains\)\}/);
-  // Station tab still prepends the same insights block above the live board.
-  assert.match(app, /result\.prepend\(infoMount\)/);
+  // Station tab shows only the live board: no insights block mount there.
+  assert.doesNotMatch(app, /mountStationInfo/);
+  assert.doesNotMatch(app, /station-info-mount/);
 });
