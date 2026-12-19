@@ -492,6 +492,8 @@ test("coach strip sits above the halt timeline in both themes, RailRadar only", 
   const gridAt = app.indexOf('class="rr-live-grid"');
   assert.ok(slotAt > 0 && gridAt > slotAt, "coach slot must precede the halt timeline grid");
   assert.match(app, /RailCoachPosition\.mount\(document\.getElementById\("rr-coach-host"\), data\)/);
+  assert.match(css, /#rr-coach-host\s*\{\s*min-width:\s*0;/);
+  assert.match(css, /\.coach-strip-scroll::-webkit-scrollbar-thumb/);
   assert.match(css, /\.coach-strip-train::after/);
   assert.match(css, /\[data-theme="light"\] \.coach-strip/);
   assert.match(css, /\.coach-unit\.guard/);
