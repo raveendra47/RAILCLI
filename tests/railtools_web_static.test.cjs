@@ -5,6 +5,7 @@ const test = require("node:test");
 const { createFareEngine, pyRound, findTrainsBetween } = require("../railtools-web/static-api.js");
 const { createAvailabilityClient, shortformStatus, normalizeTrainItem } = require("../railtools-web/availability-api.js");
 const { createLiveTrainClient, normalizeLivePayload, istDateString, distanceFraction } = require("../railtools-web/live-train-api.js");
+const RailCoachPosition = require("../railtools-web/coach-position.js");
 
 const root = path.resolve(__dirname, "..");
 const readJson = (relativePath) => JSON.parse(fs.readFileSync(path.join(root, relativePath), "utf8"));
@@ -410,4 +411,90 @@ test("bento restyle hooks are present in the web assets", () => {
   assert.match(app, /bento-tiles/);
   assert.match(app, /data-st-filter/);
   assert.match(app, /bindStationFilters/);
+});
+
+function fakeRailRadarCoaches() {
+  return {
+    success: true,
+    data: {
+      trainNumber: "17209",
+      trainName: "Seshadri Express",
+      totalCoaches: 6,
+      coachPosition: "ENG-LPR-GEN-S1-B1-SLRD",
+      summary: { LOCO: 1, EOG: 1, GEN: 1, SL: 1, "3A": 1, SLRD: 1 },
+      rake: [
+        { position: 1, code: "ENG", category: "loco", className: "Locomotive Engine" },
+        { position: 2, code: "LPR", category: "slrd", className: "Power Generator Car (EOG)" },
+        { position: 3, code: "GEN", category: "gen", className: "General Unreserved (GS)", classType: "GEN", totalBerths: 90 },
+        { position: 4, code: "S1", category: "sl", className: "Sleeper Class (SL)", classType: "SL", totalBerths: 80 },
+        { position: 5, code: "B1", category: "3a", className: "AC 3-Tier (3A)", classType: "3A", totalBerths: 72 },
+        { position: 6, code: "SLRD", category: "slrd", className: "Guard & Luggage Van (SLR)" }
+      ],
+      legs: [{ legIndex: 0, coaches: [{ code: "A1", category: "2a" }, { code: "B1", category: "3a" }] }],
+      stationVariations: {
+        stops: {
+          VZA: { stationCode: "VZA", coaches: [{ code: "B1", category: "3a" }, { code: "A1", category: "2a" }] }
+        }
+      }
+    }
+  };
+}
+
+test("coach normalize maps RailRadar rake, extracts ENG, keeps unique positions", () => {
+  const { normalizeRailRadar } = RailCoachPosition._test;
+  const payload = fakeRailRadarCoaches();
+  payload.data.legs = [];
+  payload.data.stationVariations = { stops: {} };
+  const out = normalizeRailRadar(payload, "17209");
+  assert.deepEqual(out.coaches.map((c) => c.code), ["LPR", "GEN", "S1", "B1", "SLRD"]);
+  assert.deepEqual(out.coaches.map((c) => c.kind), ["luggage", "general", "sleeper", "ac3", "luggage"]);
+  assert.deepEqual(out.coaches.map((c) => c.position), [1, 2, 3, 4, 5]);
+  assert.deepEqual(out.coaches.map((c) => c.detail), ["", "90 berths", "80 berths", "72 berths", ""]);
+  assert.deepEqual(out.coaches.map((c) => c.chip), ["Generator", "General", "Sleeper", "3rd AC", "Luggage"]);
+  assert.ok(out.locomotive);
+  assert.equal(out.source, "RailRadar");
+  assert.match(out.source_url, /railradar\.in\/train-status\/17209#screen=coach/);
+});
+
+test("coach formation prefers the current station variation after a reversal", () => {
+  const { normalizeRailRadar } = RailCoachPosition._test;
+  const atVza = normalizeRailRadar(fakeRailRadarCoaches(), "17209", "VZA");
+  assert.deepEqual(atVza.coaches.map((c) => c.code), ["B1", "A1"]);
+  const atOrigin = normalizeRailRadar(fakeRailRadarCoaches(), "17209", "");
+  assert.deepEqual(atOrigin.coaches.map((c) => c.code), ["A1", "B1"]);
+});
+
+test("coach load fetches the RailRadar app backend and rejects on 404", async () => {
+  const seenUrls = [];
+  const payload = fakeRailRadarCoaches();
+  payload.data.legs = [];
+  payload.data.stationVariations = { stops: {} };
+  const okFetch = async (url) => {
+    seenUrls.push(String(url));
+    return { ok: true, status: 200, json: async () => payload };
+  };
+  const data = await RailCoachPosition.load("17210", "", okFetch);
+  assert.match(seenUrls[0], /^https:\/\/railradar\.in\/app\/v1\/trains\/17210\/coaches$/);
+  assert.equal(data.coaches.length, 5);
+
+  const missingFetch = async () => ({ ok: false, status: 404, json: async () => ({ success: false }) });
+  await assert.rejects(() => RailCoachPosition.load("99999", "", missingFetch), /no coach composition/);
+});
+
+test("coach strip sits above the halt timeline in both themes, RailRadar only", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const app = read("railtools-web/app.js");
+  const css = read("railtools-web/styles.css");
+  const html = read("railtools-web/index.html");
+  const coachJs = read("railtools-web/coach-position.js");
+
+  const slotAt = app.indexOf('id="rr-coach-host"');
+  const gridAt = app.indexOf('class="rr-live-grid"');
+  assert.ok(slotAt > 0 && gridAt > slotAt, "coach slot must precede the halt timeline grid");
+  assert.match(app, /RailCoachPosition\.mount\(document\.getElementById\("rr-coach-host"\), data\)/);
+  assert.match(css, /\.coach-strip-train::after/);
+  assert.match(css, /\[data-theme="light"\] \.coach-strip/);
+  assert.match(css, /\.coach-unit\.guard/);
+  assert.doesNotMatch(html, /rail-coach-api/);
+  assert.doesNotMatch(coachJs, /trainmate/i);
 });

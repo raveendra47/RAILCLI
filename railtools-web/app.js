@@ -3159,6 +3159,7 @@
         </div>
       </div>
       ${liveStatsStrip(data)}
+      <div id="rr-coach-host"></div>
       <div class="rr-live-grid">
         <div class="boarding-card rr-timeline-card">
           <div class="rr-card-head">
@@ -3176,7 +3177,7 @@
       $("rr-current-row")?.scrollIntoView({ behavior: "smooth", block: "center" });
     });
 
-    if (window.RailCoachPosition) window.RailCoachPosition.mount(result, data);
+    if (window.RailCoachPosition) window.RailCoachPosition.mount(document.getElementById("rr-coach-host"), data);
 
     result.querySelectorAll("[data-live-station]").forEach((button) => {
       button.addEventListener("click", () => {
