@@ -27,6 +27,17 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  /* Auto-refresh pill: never shrink/wrap text out of its border;
+     the actions row wraps below the heading instead. */
+  .refresh-pill {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    height: auto;
+    min-height: 40px;
+  }
+  .cmd-head,
+  .cmd-head-actions { flex-wrap: wrap; }
+
   /* Touch usability: 16px prevents iOS focus zoom; 44px targets. */
   input,
   select,

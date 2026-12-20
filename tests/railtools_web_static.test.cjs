@@ -538,6 +538,8 @@ test("mobile structural stylesheet is scoped to small screens only", () => {
   assert.match(mobileCss, /\.tabs\s*\{[^}]*overflow-x:\s*auto/);
   assert.match(mobileCss, /\.tab\s*\{[^}]*flex:\s*0 0 auto/);
   assert.match(mobileCss, /font-size:\s*16px/);
+  assert.match(mobileCss, /\.refresh-pill\s*\{[^}]*flex:\s*0 0 auto/);
+  assert.match(mobileCss, /\.refresh-pill\s*\{[^}]*white-space:\s*nowrap/);
   assert.match(mobileCss, /min-width:\s*0/);
   assert.match(app, /matchMedia\("\(max-width: 820px\)"\)/);
   assert.match(app, /scrollIntoView\(\{ inline: "nearest", block: "nearest" \}\)/);
