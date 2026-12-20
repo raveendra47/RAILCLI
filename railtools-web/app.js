@@ -610,6 +610,10 @@
     if (updateHash && location.hash !== `#${valid}`) {
       history.pushState(null, "", `#${valid}`);
     }
+
+    if (window.matchMedia("(max-width: 820px)").matches) {
+      document.querySelector(".tab.active")?.scrollIntoView({ inline: "nearest", block: "nearest" });
+    }
   }
 
   /* ---------- FARE & REFUND STATEMENTS ---------- */

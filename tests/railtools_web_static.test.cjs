@@ -524,6 +524,25 @@ test("tab switches push history entries so Back/Forward track tabs", () => {
   assert.match(app, /addEventListener\("hashchange", \(\) => setTab\(location\.hash\.slice\(1\) \|\| "fare", false\)\)/);
 });
 
+test("mobile structural stylesheet is scoped to small screens only", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const html = read("railtools-web/index.html");
+  const mobileCss = read("railtools-web/mobile.css");
+  const app = read("railtools-web/app.js");
+
+  assert.match(html, /<link rel="stylesheet" href="mobile\.css" media="screen and \(max-width: 820px\)">/);
+  assert.ok(
+    html.indexOf('href="styles.css') < html.indexOf('href="mobile.css"'),
+    "mobile.css must load after styles.css for cascade order"
+  );
+  assert.match(mobileCss, /\.tabs\s*\{[^}]*overflow-x:\s*auto/);
+  assert.match(mobileCss, /\.tab\s*\{[^}]*flex:\s*0 0 auto/);
+  assert.match(mobileCss, /font-size:\s*16px/);
+  assert.match(mobileCss, /min-width:\s*0/);
+  assert.match(app, /matchMedia\("\(max-width: 820px\)"\)/);
+  assert.match(app, /scrollIntoView\(\{ inline: "nearest", block: "nearest" \}\)/);
+});
+
 test("station info tab shows the insights block first, schedule below", () => {
   const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
   const app = read("railtools-web/app.js");
