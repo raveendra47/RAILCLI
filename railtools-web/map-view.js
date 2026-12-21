@@ -107,11 +107,42 @@
       this._bounds = null;
       this._drag = null;
 
+      this._pointers = new Map();
       canvas.addEventListener("pointerdown", (e) => {
-        this._drag = { x: e.clientX, y: e.clientY, tx: this.view.tx, ty: this.view.ty, moved: false };
         canvas.setPointerCapture(e.pointerId);
+        this._pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        if (this._pointers.size === 1) {
+          this._drag = { x: e.clientX, y: e.clientY, tx: this.view.tx, ty: this.view.ty, moved: false };
+        } else if (this._pointers.size === 2) {
+          const rect = canvas.getBoundingClientRect();
+          const [a, b] = [...this._pointers.values()];
+          this._pinch = {
+            dist: Math.max(1, Math.hypot(a.x - b.x, a.y - b.y)),
+            cx: (a.x + b.x) / 2 - rect.left,
+            cy: (a.y + b.y) / 2 - rect.top,
+            scale: this.view.scale, tx: this.view.tx, ty: this.view.ty
+          };
+          this._drag = null;
+        }
       });
       canvas.addEventListener("pointermove", (e) => {
+        if (!this._pointers.has(e.pointerId)) return;
+        this._pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        if (this._pinch && this._pointers.size === 2) {
+          const rect = canvas.getBoundingClientRect();
+          const [a, b] = [...this._pointers.values()];
+          const dist = Math.max(1, Math.hypot(a.x - b.x, a.y - b.y));
+          const cx = (a.x + b.x) / 2 - rect.left;
+          const cy = (a.y + b.y) / 2 - rect.top;
+          const scale = Math.min(400, Math.max(0.05, this._pinch.scale * (dist / this._pinch.dist)));
+          const wx = (this._pinch.cx - this._pinch.tx) / this._pinch.scale;
+          const wy = (this._pinch.cy - this._pinch.ty) / this._pinch.scale;
+          this.view.scale = scale;
+          this.view.tx = cx - wx * scale;
+          this.view.ty = cy - wy * scale;
+          this.draw();
+          return;
+        }
         if (!this._drag) return;
         const dx = e.clientX - this._drag.x, dy = e.clientY - this._drag.y;
         if (Math.abs(dx) + Math.abs(dy) > 4) this._drag.moved = true;
@@ -121,12 +152,27 @@
           this.draw();
         }
       });
-      canvas.addEventListener("pointerup", (e) => {
+      const endPointer = (e) => {
+        this._pointers.delete(e.pointerId);
+        if (this._pinch) {
+          if (this._pointers.size < 2) {
+            this._pinch = null;
+            if (this._pointers.size === 1) {
+              const [p] = [...this._pointers.values()];
+              this._drag = { x: p.x, y: p.y, tx: this.view.tx, ty: this.view.ty, moved: true };
+            }
+          }
+          if (!this._pointers.size) this._pinched = false;
+          return;
+        }
         if (!this._drag) return;
         const wasDrag = this._drag.moved;
         this._drag = null;
+        if (this._pinched) { this._pinched = false; return; }
         if (!wasDrag) this._pick(e);
-      });
+      };
+      canvas.addEventListener("pointerup", endPointer);
+      canvas.addEventListener("pointercancel", endPointer);
       canvas.addEventListener("wheel", (e) => {
         e.preventDefault();
         const rect = canvas.getBoundingClientRect();

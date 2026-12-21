@@ -2185,11 +2185,21 @@
     return mapDataPromise;
   }
 
+  function wireMapControls(host, view, fitCodes) {
+    host.querySelectorAll("[data-map-zoom]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (btn.dataset.mapZoom === "in") view.zoomBy(1.3);
+        else if (btn.dataset.mapZoom === "out") view.zoomBy(0.77);
+        else view.fit(fitCodes?.length ? fitCodes : null);
+      });
+    });
+  }
+
   async function mountTrainMap(result, train, token) {
     if (!window.RailMapView) return;
     const host = document.createElement("div");
     host.className = "train-map-card";
-    host.innerHTML = `<div class="train-map-head"><div><strong>Route Map</strong><span class="train-map-sub">${esc(train.train_number || "")} · ${esc(train.train_name || "")}</span></div><button type="button" class="train-map-expand">Expand map</button></div><canvas class="train-map-canvas" aria-label="Route map for ${esc(train.train_number || "")}"></canvas><div class="train-map-status">Loading map…</div>`;
+    host.innerHTML = `<div class="train-map-head"><div><strong>Route Map</strong><span class="train-map-sub">${esc(train.train_number || "")} · ${esc(train.train_name || "")}</span></div><button type="button" class="train-map-expand">Expand map</button></div><div class="train-map-canvas-wrap"><canvas class="train-map-canvas" aria-label="Route map for ${esc(train.train_number || "")}"></canvas><div class="map-zoom-controls"><button type="button" data-map-zoom="in" aria-label="Zoom in">+</button><button type="button" data-map-zoom="out" aria-label="Zoom out">−</button><button type="button" data-map-zoom="fit" aria-label="Fit route">⌂</button></div></div><div class="train-map-status">Loading map…</div>`;
     result.prepend(host);
     const status = host.querySelector(".train-map-status");
     try {
@@ -2206,6 +2216,7 @@
       if (data.boundaries?.length) embedMapView.setBoundaries(data.boundaries);
       embedMapView.highlightRoute(codes);
       embedMapView.fit(codes);
+      wireMapControls(host, embedMapView, codes);
       status.textContent = "";
       host.querySelector(".train-map-expand").addEventListener("click", () => openMapOverlay());
       try {
@@ -2266,7 +2277,7 @@
         overlayMapView.fit(null);
       }
       if (lastMapLive) overlayMapView.setLive(lastMapLive);
-      if (status) status.textContent = `${data.nodes.length.toLocaleString()} stations · ${data.edges.length.toLocaleString()} route segments · schematic, from local timetable data${data.boundaries?.length ? " · State boundaries: Natural Earth (public domain)" : ""}`;
+      if (status) status.textContent = `${data.nodes.length.toLocaleString()} stations · ${data.edges.length.toLocaleString()} route segments · schematic, from local timetable data${data.boundaries?.length ? " · State boundaries: Survey of India via NWIC" : ""}`;
     } catch (error) {
       if (status) status.textContent = `Map unavailable: ${error.message}`;
     }
@@ -3005,6 +3016,7 @@
       if (mapData.boundaries?.length) liveMapView.setBoundaries(mapData.boundaries);
       liveMapView.highlightRoute(codes);
       liveMapView.fit(codes);
+      wireMapControls(host, liveMapView, codes);
       if (marker) liveMapView.setLive(marker);
       host.querySelector(".train-map-expand")?.addEventListener("click", () => openMapOverlay());
       if (!status) return;
@@ -3076,7 +3088,7 @@
         </div>
         <div class="boarding-card rr-map-card" id="rr-live-map-host">
           <div class="rr-map-head"><span>Route Map</span><span class="rr-map-head-right">${liveMapPill}<button type="button" class="train-map-expand">Expand</button></span></div>
-          <canvas class="train-map-canvas rr-live-map-canvas" aria-label="Route map for ${esc(data.train_number || "")}"></canvas>
+          <div class="train-map-canvas-wrap"><canvas class="train-map-canvas rr-live-map-canvas" aria-label="Route map for ${esc(data.train_number || "")}"></canvas><div class="map-zoom-controls"><button type="button" data-map-zoom="in" aria-label="Zoom in">+</button><button type="button" data-map-zoom="out" aria-label="Zoom out">−</button><button type="button" data-map-zoom="fit" aria-label="Fit route">⌂</button></div></div>
           <div class="train-map-status">Loading map…</div>
         </div>
       </div>

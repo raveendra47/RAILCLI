@@ -595,6 +595,42 @@ test("state boundaries normalize Polygon/MultiPolygon with label points", () => 
   assert.ok(isFinite(out[1].lat) && isFinite(out[1].lng)); // centroid fallback
 });
 
+test("bundled state boundaries show the full northern extent (SOI source)", () => {
+  const geojson = JSON.parse(fs.readFileSync(path.join(root, "data/reference/india-states-simplified.geojson"), "utf8"));
+  const byName = new Map(geojson.features.map((f) => [f.properties.name, f]));
+  assert.equal(geojson.features.length, 36);
+  const boundsOf = (name) => {
+    const g = byName.get(name).geometry;
+    const polys = g.type === "MultiPolygon" ? g.coordinates : [g.coordinates];
+    const pts = polys.flatMap((poly) => poly.flatMap((ring) => ring));
+    return {
+      minLon: Math.min(...pts.map((p) => p[0])), maxLon: Math.max(...pts.map((p) => p[0])),
+      minLat: Math.min(...pts.map((p) => p[1])), maxLat: Math.max(...pts.map((p) => p[1]))
+    };
+  };
+  const jk = boundsOf("Jammu and Kashmir");
+  const ladakh = boundsOf("Ladakh");
+  // Union must reach the full claimed extent (Natural Earth LoC data topped
+  // out at 34.77N for J&K and 79.62E for Ladakh).
+  assert.ok(Math.max(jk.maxLat, ladakh.maxLat) > 36.5, `north extent ${Math.max(jk.maxLat, ladakh.maxLat)}`);
+  assert.ok(Math.min(jk.minLon, ladakh.minLon) < 73.5, `west extent ${Math.min(jk.minLon, ladakh.minLon)}`);
+  assert.ok(ladakh.maxLon > 79.8, `Aksai Chin extent ${ladakh.maxLon}`);
+  assert.ok(boundsOf("Arunachal Pradesh").maxLon > 97.2);
+});
+
+test("map zoom controls are wired in embed and live maps", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const app = read("railtools-web/app.js");
+  const css = read("railtools-web/styles.css");
+  const mapView = read("railtools-web/map-view.js");
+
+  assert.match(app, /data-map-zoom="in"/);
+  assert.match(app, /wireMapControls\(host, embedMapView, codes\)/);
+  assert.match(app, /wireMapControls\(host, liveMapView, codes\)/);
+  assert.match(css, /\.map-zoom-controls/);
+  assert.match(mapView, /_pinch/); // two-pointer pinch zoom
+});
+
 test("network map is wired into Train Info, overlay and the page builder", () => {
   const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
   const app = read("railtools-web/app.js");
