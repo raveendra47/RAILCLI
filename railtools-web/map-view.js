@@ -255,6 +255,10 @@
       return idx === undefined ? null : this.nodes[idx];
     }
 
+    destroy() {
+      this._ro?.disconnect();
+    }
+
     getState() {
       return {
         nodes: this.nodes.length, edges: this.edges.length,

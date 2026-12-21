@@ -2121,6 +2121,9 @@ button.train-no-pill:hover {
   text-transform: uppercase;
 }
 
+.rr-map-head-right { display: inline-flex; align-items: center; gap: 8px; }
+.rr-live-map-canvas { height: 460px; }
+
 .rr-live-pill {
   font: 700 11px var(--mono);
   color: var(--accent-bright);
@@ -2135,83 +2138,6 @@ button.train-no-pill:hover {
   color: var(--muted);
   background: var(--surface-subtle);
   border-color: var(--line);
-}
-
-.rr-map-body {
-  padding: 18px 20px 20px;
-}
-
-.rr-map-position {
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--ink);
-  margin-bottom: 12px;
-  padding: 10px 12px;
-  border-radius: 10px;
-  background: var(--inset);
-  border: 1px solid var(--line);
-}
-
-.rr-corridor {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.rr-track {
-  stroke: var(--rail-dashed);
-  stroke-width: 2.5;
-  stroke-dasharray: 4 4;
-}
-
-.rr-track-done {
-  stroke: var(--green);
-  stroke-width: 3.5;
-  stroke-linecap: round;
-}
-
-.rr-tick {
-  fill: var(--surface);
-  stroke: var(--faint);
-  stroke-width: 2;
-}
-
-.rr-tick-passed {
-  fill: var(--green);
-  stroke: var(--green);
-}
-
-.rr-dot {
-  fill: var(--accent);
-  stroke: var(--surface);
-  stroke-width: 2.5;
-}
-
-.rr-map-label {
-  fill: var(--ink-2);
-  font: 700 11px var(--mono);
-}
-
-.rr-map-foot {
-  margin-top: 14px;
-  padding-top: 14px;
-  border-top: 1px solid var(--line);
-  display: grid;
-  gap: 12px;
-}
-
-.rr-map-foot span {
-  display: block;
-  font: 700 10.5px var(--mono);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin-bottom: 3px;
-}
-
-.rr-map-foot strong {
-  font-size: 13.5px;
-  color: var(--ink);
 }
 
 /* ---------- TRAINS + SEATS ---------- */
@@ -2406,6 +2332,9 @@ button.train-no-pill:hover {
   }
   .rr-live-grid {
     grid-template-columns: 1fr;
+  }
+  .rr-live-map-canvas {
+    height: 340px;
   }
   .rr-map-card {
     position: static;

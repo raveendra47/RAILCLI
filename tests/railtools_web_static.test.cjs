@@ -609,6 +609,10 @@ test("network map is wired into Train Info, overlay and the page builder", () =>
   assert.match(app, /setStateBorders\(e\.target\.checked\)/);
   assert.match(html, /id="map-state-toggle" checked/);
   assert.match(app, /mountTrainMap\(result, train, token\)/);
+  assert.match(app, /mountLiveMap\(result, data\)/);
+  assert.match(app, /id="rr-live-map-host"/);
+  assert.doesNotMatch(app, /liveCorridor/);
+  assert.doesNotMatch(app, /rr-corridor/);
   assert.match(html, /id="map-overlay"/);
   assert.match(html, /map-view\.js/);
 });

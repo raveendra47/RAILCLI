@@ -2198,6 +2198,7 @@
       const codes = (train.route || []).map((s) => s.station_code).filter(Boolean);
       lastMapRoute = { number: train.train_number, codes };
       lastMapLive = null;
+      if (embedMapView) embedMapView.destroy?.();
       embedMapView = new window.RailMapView.MapView(host.querySelector("canvas"), {
         onStationClick: (code) => openStationByCode(code)
       });
@@ -2210,17 +2211,7 @@
       try {
         const live = await LIVE.getLiveStatus(train.train_number);
         if (token !== trainInfoReqToken || !result.contains(host) || !embedMapView) return;
-        const loc = live.current_location;
-        if (loc?.previous_halt?.station_code && loc?.next_halt?.station_code) {
-          lastMapLive = {
-            prev: loc.previous_halt.station_code,
-            next: loc.next_halt.station_code,
-            frac: loc.segment_progress ?? 0.5,
-            label: `${train.train_number} · ${loc.station_code || ""}`
-          };
-        } else if (loc?.station_code) {
-          lastMapLive = { prev: loc.station_code, next: loc.station_code, frac: 0, label: `${train.train_number} · ${loc.station_code}` };
-        }
+        lastMapLive = liveMarkerFromPayload(live, train.train_number);
         if (lastMapLive) embedMapView.setLive(lastMapLive);
       } catch { /* train not running today: route-only map */ }
     } catch (error) {
@@ -2976,129 +2967,57 @@
     return html || `<div class="result-card">No stations returned.</div>`;
   }
 
-  function liveCorridor(data) {
-    const stations = (data.stations || []).filter((station) => Number.isFinite(Number(station.distance_km)));
-    if (stations.length < 2) return "";
-    const total = Number(stations[stations.length - 1].distance_km);
-    if (!total) return "";
+  let liveMapView = null;
 
-    const location = data.current_location;
-    const width = 600;
-    const x0 = 28;
-    const x1 = width - 28;
-    const y = 56;
-    const xForKm = (km) => x0 + (Number(km) / total) * (x1 - x0);
-
-    const completed = String(data.train_status || "").toLowerCase() === "completed";
-    const currentKm =
-      location && location.distance_from_origin_km !== null && location.distance_from_origin_km !== undefined
-        ? Number(location.distance_from_origin_km)
-        : completed
-        ? total
-        : null;
-    const fraction = window.RailToolsLiveTrain.distanceFraction(stations, currentKm);
-    const currentX = fraction !== null ? x0 + fraction * (x1 - x0) : null;
-
-    const isPassed = (station) =>
-      station.status === "departed" ||
-      Boolean(
-        location &&
-          station.sequence !== null &&
-          station.sequence !== undefined &&
-          location.sequence !== null &&
-          Number(station.sequence) < Number(location.sequence)
-      );
-    const ticks = stations
-      .map((station) => {
-        const cx = xForKm(station.distance_km).toFixed(1);
-        const isCurrentStop = Boolean(location && station.station_code === location.station_code);
-        return `<circle cx="${cx}" cy="${y}" r="${isCurrentStop ? 6 : 4}" class="${isPassed(station) ? "rr-tick rr-tick-passed" : "rr-tick"}"><title>${esc(station.station_code)} · ${esc(station.station_name)}</title></circle>`;
-      })
-      .join("");
-
-    const first = stations[0];
-    const last = stations[stations.length - 1];
-    const nextStation = data.next_halt
-      ? stations.find(
-          (station) =>
-            (data.next_halt.sequence !== null &&
-              station.sequence !== null &&
-              Number(station.sequence) === Number(data.next_halt.sequence)) ||
-            station.station_code === data.next_halt.station_code
-        )
-      : null;
-    const nextX = nextStation ? Math.max(x0, Math.min(x1, xForKm(nextStation.distance_km))) : null;
-
-    const updated = data.last_updated_at ? format12h(clockText(data.last_updated_at)) : "";
-    const headerPill = data.is_live
-      ? `<span class="rr-live-pill">● LIVE</span>`
-      : updated && updated !== "—"
-      ? `<span class="rr-live-pill is-dim">Updated ${esc(updated)}</span>`
-      : "";
-
-    let positionText = "";
-    if (location && location.station_code) {
-      const atHalt =
-        location.is_halt || stations.some((station) => station.station_code === location.station_code && station.status === "at-station");
-      if (atHalt) {
-        positionText = `At ${location.station_name || location.station_code} (${location.station_code})`;
-      } else if (data.previous_halt && data.next_halt) {
-        positionText =
-          `Between ${data.previous_halt.station_name || data.previous_halt.station_code} → ${data.next_halt.station_name || data.next_halt.station_code}` +
-          ` · near ${location.station_name || location.station_code} (${location.station_code})`;
-      } else {
-        positionText = `Near ${location.station_name || location.station_code} (${location.station_code})`;
-      }
-      const extras = [];
-      if (location.segment_progress !== null && location.segment_progress !== undefined) {
-        extras.push(`${Math.round(Number(location.segment_progress) * 100)}% of segment`);
-      }
-      if (location.speed_kmh) extras.push(`${location.speed_kmh} km/h`);
-      if (extras.length) positionText += ` · ${extras.join(" · ")}`;
-    } else if (completed) {
-      positionText = "Journey completed.";
+  function liveMarkerFromPayload(live, trainNumber) {
+    const loc = live?.current_location;
+    if (loc?.previous_halt?.station_code && loc?.next_halt?.station_code) {
+      return {
+        prev: loc.previous_halt.station_code,
+        next: loc.next_halt.station_code,
+        frac: loc.segment_progress ?? 0.5,
+        label: `${trainNumber} · ${loc.station_code || ""}`
+      };
     }
+    if (loc?.station_code) {
+      return { prev: loc.station_code, next: loc.station_code, frac: 0, label: `${trainNumber} · ${loc.station_code}` };
+    }
+    return null;
+  }
 
-    const nextArrival = nextStation ? nextStation.expected_arrival || nextStation.scheduled_arrival || "" : "";
-    const nextLine = nextStation
-      ? `${esc(nextStation.station_name || nextStation.station_code)} (${esc(nextStation.station_code)})` +
-        `${nextStation.platform ? ` · PF ${esc(nextStation.platform)}` : ""}` +
-        `${nextArrival ? ` · ${esc(format12h(nextArrival))}` : ""}` +
-        `${
-          currentKm !== null && Number.isFinite(currentKm) && Number(nextStation.distance_km) > currentKm
-            ? ` · ${esc(formatKm(Number(nextStation.distance_km) - currentKm))} km ahead`
-            : ""
-        }`
-      : completed
-      ? "Journey completed"
-      : "—";
-
-    const remaining = currentKm !== null && Number.isFinite(currentKm) ? Math.max(0, total - currentKm) : total;
-    const eta = last.expected_arrival || last.scheduled_arrival || "";
-    const destinationLabel = data.destination_name || last.station_name || last.station_code;
-    const toReachLine =
-      `${esc(destinationLabel)} (${esc(last.station_code)}) · ${esc(formatKm(remaining))} km remaining` +
-      `${eta ? ` · ETA ${esc(format12h(eta))}` : ""}`;
-
-    return `<div class="boarding-card rr-map-card">
-      <div class="rr-map-head"><span>Corridor Telemetry</span>${headerPill}</div>
-      <div class="rr-map-body">
-        ${positionText ? `<div class="rr-map-position">${esc(positionText)}</div>` : ""}
-        <svg class="rr-corridor" viewBox="0 0 ${width} 110" role="img" aria-label="Route progress from ${esc(first.station_code)} to ${esc(last.station_code)}">
-          <line x1="${x0}" y1="${y}" x2="${x1}" y2="${y}" class="rr-track"/>
-          ${currentX !== null ? `<line x1="${x0}" y1="${y}" x2="${currentX.toFixed(1)}" y2="${y}" class="rr-track-done"/>` : ""}
-          ${ticks}
-          ${nextX !== null ? `<text x="${nextX.toFixed(1)}" y="${y - 18}" text-anchor="middle" class="rr-map-label">${esc(nextStation.station_code)}</text>` : ""}
-          ${currentX !== null ? `<circle cx="${currentX.toFixed(1)}" cy="${y}" r="7" class="rr-dot"><animate attributeName="r" values="7;12;7" dur="2s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="1;0.45;1" dur="2s" repeatCount="indefinite"/></circle>` : ""}
-          <text x="${x0}" y="${y + 30}" class="rr-map-label">${esc(first.station_code)}</text>
-          <text x="${x1}" y="${y + 30}" text-anchor="end" class="rr-map-label">${esc(last.station_code)}</text>
-        </svg>
-        <div class="rr-map-foot">
-          <div><span>Next Stop</span><strong>${nextLine}</strong></div>
-          <div><span>Final Destination</span><strong>${toReachLine}</strong></div>
-        </div>
-      </div>
-    </div>`;
+  async function mountLiveMap(result, data) {
+    if (!window.RailMapView) return;
+    const host = document.getElementById("rr-live-map-host");
+    if (!host) return;
+    const status = host.querySelector(".train-map-status");
+    try {
+      const mapData = await ensureMapData();
+      if (!result.contains(host)) return;
+      const codes = (data.stations || []).map((s) => s.station_code).filter(Boolean);
+      lastMapRoute = { number: data.train_number, codes };
+      const marker = liveMarkerFromPayload(data, data.train_number);
+      lastMapLive = marker;
+      if (liveMapView) liveMapView.destroy?.();
+      liveMapView = new window.RailMapView.MapView(host.querySelector("canvas"), {
+        onStationClick: (code) => openStationByCode(code)
+      });
+      liveMapView.setData(mapData.nodes, mapData.edges);
+      if (mapData.boundaries?.length) liveMapView.setBoundaries(mapData.boundaries);
+      liveMapView.highlightRoute(codes);
+      liveMapView.fit(codes);
+      if (marker) liveMapView.setLive(marker);
+      host.querySelector(".train-map-expand")?.addEventListener("click", () => openMapOverlay());
+      if (!status) return;
+      if (marker && data.next_halt?.station_code) {
+        status.textContent = `Next halt: ${data.next_halt.station_code}${data.next_halt.station_name ? ` · ${data.next_halt.station_name}` : ""}`;
+      } else if (!data.is_live) {
+        status.textContent = "Scheduled route schematic";
+      } else {
+        status.textContent = "";
+      }
+    } catch (error) {
+      if (status) status.textContent = `Map unavailable: ${error.message}`;
+    }
   }
 
   function renderLiveResult(data, noticeHtml = "") {
@@ -3121,6 +3040,11 @@
       : "";
 
     const haltCount = esc(String(data.total_halts ?? (data.stations || []).length));
+    const liveMapPill = data.is_live
+      ? `<span class="rr-live-pill">● LIVE</span>`
+      : updated && updated !== "—"
+      ? `<span class="rr-live-pill is-dim">Updated ${esc(updated)}</span>`
+      : "";
 
     result.innerHTML = `${noticeHtml}${exceptionHtml}<div class="rr-live">
       <div class="boarding-card">
@@ -3150,7 +3074,11 @@
           <div class="rr-timeline">${liveTimeline(data)}</div>
           ${data.current_location ? `<button type="button" class="rr-float-jump" id="rr-jump-current" title="Jump to current station" aria-label="Jump to current station">↓</button>` : ""}
         </div>
-        ${liveCorridor(data)}
+        <div class="boarding-card rr-map-card" id="rr-live-map-host">
+          <div class="rr-map-head"><span>Route Map</span><span class="rr-map-head-right">${liveMapPill}<button type="button" class="train-map-expand">Expand</button></span></div>
+          <canvas class="train-map-canvas rr-live-map-canvas" aria-label="Route map for ${esc(data.train_number || "")}"></canvas>
+          <div class="train-map-status">Loading map…</div>
+        </div>
       </div>
     </div>`;
 
@@ -3159,6 +3087,7 @@
     });
 
     if (window.RailCoachPosition) window.RailCoachPosition.mount(document.getElementById("rr-coach-host"), data);
+    mountLiveMap(result, data);
 
     result.querySelectorAll("[data-live-station]").forEach((button) => {
       button.addEventListener("click", () => {
