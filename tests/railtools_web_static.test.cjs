@@ -641,6 +641,20 @@ test("map zoom controls are wired in embed and live maps", () => {
   assert.match(mapView, /_pinch/); // two-pointer pinch zoom
 });
 
+test("renamed-station aliases merge into canonical profiles in the builder", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const builder = read("scripts/build_railtools_pages.py");
+
+  assert.match(builder, /STATION_ALIASES/);
+  assert.match(builder, /"VGLJ": \["JHS"\]/);
+  assert.match(builder, /"PRYJ": \["ALD"\]/);
+  assert.match(builder, /"MMCT": \["BCT"\]/);
+  assert.match(builder, /ALIAS_TO_CANONICAL/);
+  // Distinct neighbours must not be merged.
+  assert.doesNotMatch(builder, /"LJN": \["LKO"\]/);
+  assert.doesNotMatch(builder, /"VGLJ": \[[^\]]*"JHSA"/);
+});
+
 test("network map is wired into Train Info, overlay and the page builder", () => {
   const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
   const app = read("railtools-web/app.js");

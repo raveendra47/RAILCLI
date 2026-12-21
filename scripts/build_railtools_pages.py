@@ -77,6 +77,31 @@ ZONE_NAMES = {
 
 ZONE_BY_NAME = {name: code for code, name in ZONE_NAMES.items()}
 
+# Renamed-station aliases: canonical code -> [old/alias codes]. Verified via
+# identical enrichment coordinates, RailYatri station pages, and route-name
+# evidence. Distinct neighbouring stations are deliberately NOT listed
+# (e.g. LJN vs LKO Lucknow Jn/Charbagh, JHSA Jhansi A Cabin vs VGLJ Jhansi Jn).
+STATION_ALIASES: dict[str, list[str]] = {
+    "PRYJ": ["ALD"],          # Allahabad Jn -> Prayagraj Jn
+    "MMCT": ["BCT"],          # Bombay Central -> Mumbai Central
+    "CSMT": ["CSTM", "BB"],   # Bombay VT / CSTM -> CSMT
+    "VGLJ": ["JHS"],          # Jhansi Jn -> Virangana Lakshmibai Jhansi Jn
+    "AYC": ["FD"],            # Faizabad Jn -> Ayodhya Cantt
+    "RKMP": ["HBJ"],          # Habibganj -> Rani Kamalapati
+    "SHRN": ["BIH"],          # Bairagarh -> Sant Hirdaram Nagar
+    "BSBS": ["MUV"],          # Manduadih -> Banaras
+    "DAS": ["DASF"], "DGTB": ["DKGN"], "DNW": ["DNWF"], "DHWN": ["DNWN"],
+    "HBSH": ["HSB"], "PJPI": ["PJPT"], "SFM": ["SFMU"], "UJJN": ["UJN"],
+    "SUCH": ["HUCH"], "JIGT": ["JRGT"], "JPDR": ["JPRD"], "PBH": ["MBDP"],
+    "NKE": ["NRKG"], "NO": ["NOLI"], "PIRN": ["PPRN"], "SPRU": ["SRPU"],
+    "UMN": ["UMNF"], "DHO": ["DHOA"], "JBP": ["JBPN"], "JDN": ["JDNM"],
+    "KYSB": ["KYSD"], "KQU": ["KQLS"], "LMG": ["LMGF"], "MDJN": ["MD"],
+    "MYG": ["MYGL"], "RGB": ["RGBD"], "SGUJ": ["SGUD"], "SRNK": ["SRN"],
+}
+ALIAS_TO_CANONICAL: dict[str, str] = {
+    alias: canon for canon, aliases in STATION_ALIASES.items() for alias in aliases
+}
+
 # The source station master does not carry Hindi names. Keep only verified
 # nameboard text supplied with the station reference; do not transliterate guesses.
 HINDI_NAME_OVERRIDES = {
@@ -758,6 +783,20 @@ def build_stations(
     for code, hindi_name in HINDI_NAME_OVERRIDES.items():
         meta.setdefault(code, {})["name_hi"] = hindi_name
 
+    # Merge renamed-station aliases into canonical codes: timetable entries
+    # move to the canonical station (deduped by train number) and alias
+    # master fields fill gaps on the canonical record.
+    for alias, canon in ALIAS_TO_CANONICAL.items():
+        if alias in stops:
+            alias_stops = stops.pop(alias)
+            target_stops = stops.setdefault(canon, {})
+            for _num, _entry in alias_stops.items():
+                target_stops.setdefault(_num, _entry)
+        if alias in meta:
+            target_meta = meta.setdefault(canon, {})
+            for _k, _v in meta[alias].items():
+                target_meta.setdefault(_k, _v)
+
     # Infer zone from state for stations missing one: the majority zone among
     # known stations in the same state (covers the "Unknown" bucket in
     # stations_with_zone.json and missing Konkan Railway rows).
@@ -773,10 +812,24 @@ def build_stations(
         if _n >= 3 and _n / sum(_counts.values()) >= 0.8:
             state_zone_infer[_state] = _zone
 
+    # District -> majority zone (districts sit inside one zone far more often
+    # than states do); used when the state-level inference abstains.
+    district_zone_infer: dict[str, str] = {}
+    _district_zone_counts: dict[str, Counter] = defaultdict(Counter)
+    for _rec in meta.values():
+        _district = norm_key(_rec.get("district") or "")
+        _zone = str(_rec.get("zone") or "").strip()
+        if _district and _zone:
+            _district_zone_counts[_district][_zone] += 1
+    for _district, _counts in _district_zone_counts.items():
+        _zone, _n = _counts.most_common(1)[0]
+        if _n >= 3 and _n / sum(_counts.values()) >= 0.8:
+            district_zone_infer[_district] = _zone
+
     def st_name(code: str) -> str:
         return meta.get(code, {}).get("name") or route_names.get(code, code)
 
-    codes = sorted(set(stops) | set(meta))
+    codes = sorted((set(stops) | set(meta)) - set(ALIAS_TO_CANONICAL))
 
     if do_transliterate:
         st_tuples = [
@@ -812,7 +865,11 @@ def build_stations(
         name = str(ovr.get("name") or st_name(code)).strip()
         district = str(ovr.get("district") or info.get("district") or "").strip()
         state = str(ovr.get("state") or info.get("state") or ext.get("state") or "").strip()
-        zone = str(ovr.get("zone") or info.get("zone") or ext.get("zone") or state_zone_infer.get(norm_key(state), "")).strip()
+        zone = str(
+            ovr.get("zone") or info.get("zone") or ext.get("zone")
+            or district_zone_infer.get(norm_key(district), "")
+            or state_zone_infer.get(norm_key(state), "")
+        ).strip()
         platforms = parse_opt_int(
             ovr.get("platforms")
             if ovr.get("platforms") is not None
@@ -1139,6 +1196,20 @@ def build_stations(
 
         origin_info["nearby_by_grade"] = nearest
 
+    # Emit the merged profile under alias codes too, so searching either the
+    # old or the new code opens the complete station profile.
+    for alias, canon in ALIAS_TO_CANONICAL.items():
+        profile = info_by_code.get(canon)
+        if not profile:
+            continue
+        alias_profile = dict(profile)
+        alias_profile["code"] = alias
+        alias_shard = alias[:2] if len(alias) >= 2 else alias
+        info_shards.setdefault(alias_shard, {})[alias] = alias_profile
+        canon_shard = canon[:2] if len(canon) >= 2 else canon
+        shards.setdefault(alias_shard, {})[alias] = shards.get(canon_shard, {}).get(canon, [])
+        index.append([alias, profile.get("name", canon), profile.get("district", ""), profile.get("state", ""), profile.get("total", 0)])
+
     write_json(output_dir / "data" / "station-index.json", {"stations": index})
     for shard, stations in shards.items():
         write_json(output_dir / "data" / "stations" / f"{shard}.json", stations)
@@ -1183,10 +1254,35 @@ def build_map_data(
         if _n >= 3 and _n / sum(_counts.values()) >= 0.8:
             state_zone_code[_st] = _zc
 
+    # District -> majority zone code (district from station master files).
+    master_district: dict[str, str] = {}
+    for _path in sorted(STATION_DATA.glob("stations_*.json")):
+        for _row in read_json(_path):
+            _c = str(_row.get("code", "")).strip().upper()
+            if _c:
+                master_district[_c] = norm_key(_row.get("district") or "")
+    _district_counts: dict[str, Counter] = defaultdict(Counter)
+    for _code, _zone_code in zone_by_station.items():
+        _d = master_district.get(_code, "")
+        if _d:
+            _district_counts[_d][_zone_code] += 1
+    district_zone_code: dict[str, str] = {}
+    for _d, _counts in _district_counts.items():
+        _zc, _n = _counts.most_common(1)[0]
+        if _n >= 3 and _n / sum(_counts.values()) >= 0.8:
+            district_zone_code[_d] = _zc
+
     nodes: list[list] = []
     index_of: dict[str, int] = {}
     for code in sorted(stops):
+        if code in ALIAS_TO_CANONICAL:
+            continue  # canonical node carries the merged station
         rec = enrichment.get(code) or {}
+        if rec.get("lat") is None and code in STATION_ALIASES:
+            for _alias in STATION_ALIASES[code]:
+                if (enrichment.get(_alias) or {}).get("lat") is not None:
+                    rec = enrichment[_alias]
+                    break
         lat = parse_opt_float(rec.get("lat"))
         lng = parse_opt_float(rec.get("lng"))
         if lat is None or lng is None:
@@ -1194,6 +1290,10 @@ def build_map_data(
         zone = (
             zone_by_station.get(code)
             or ZONE_BY_NAME.get(str(rec.get("zone") or "").strip())
+            or district_zone_code.get(
+                master_district.get(code) or next((master_district.get(a, "") for a in STATION_ALIASES.get(code, [])), ""),
+                "",
+            )
             or state_zone_code.get(norm_key(rec.get("state") or ""), "Unknown")
         )
         index_of[code] = len(nodes)
@@ -1201,7 +1301,8 @@ def build_map_data(
 
     edges: set[tuple[int, int]] = set()
     for a, b in map_edges:
-        ia, ib = index_of.get(a), index_of.get(b)
+        ia = index_of.get(ALIAS_TO_CANONICAL.get(a, a))
+        ib = index_of.get(ALIAS_TO_CANONICAL.get(b, b))
         if ia is None or ib is None or ia == ib:
             continue
         edges.add((min(ia, ib), max(ia, ib)))
