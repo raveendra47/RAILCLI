@@ -6,6 +6,7 @@ const { createFareEngine, pyRound, findTrainsBetween } = require("../railtools-w
 const { createAvailabilityClient, shortformStatus, normalizeTrainItem } = require("../railtools-web/availability-api.js");
 const { createLiveTrainClient, normalizeLivePayload, istDateString, distanceFraction } = require("../railtools-web/live-train-api.js");
 const RailCoachPosition = require("../railtools-web/coach-position.js");
+const RailMapView = require("../railtools-web/map-view.js");
 
 const root = path.resolve(__dirname, "..");
 const readJson = (relativePath) => JSON.parse(fs.readFileSync(path.join(root, relativePath), "utf8"));
@@ -555,4 +556,28 @@ test("station info tab shows the insights block first, schedule below", () => {
   // Station tab shows only the live board: no insights block mount there.
   assert.doesNotMatch(app, /mountStationInfo/);
   assert.doesNotMatch(app, /station-info-mount/);
+});
+
+test("map projection, live interpolation and zone colours are sane", () => {
+  const { project, interpolate, zoneColor } = RailMapView._test;
+  const [x, y] = project(77.22, 28.64); // NDLS
+  assert.ok(x > 0 && y < 0);
+  assert.deepEqual(interpolate([77, 28], [78, 29], 0.5), [77.5, 28.5]);
+  assert.deepEqual(interpolate([77, 28], [78, 29], 2), [78, 29]); // clamped
+  assert.notEqual(zoneColor("NR"), zoneColor("SCR"));
+  assert.equal(zoneColor("XX"), zoneColor("Unknown"));
+});
+
+test("network map is wired into Train Info, overlay and the page builder", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const app = read("railtools-web/app.js");
+  const html = read("railtools-web/index.html");
+  const builder = read("scripts/build_railtools_pages.py");
+
+  assert.match(builder, /def build_map_data/);
+  assert.match(builder, /map-nodes\.json/);
+  assert.match(builder, /map-edges\.json/);
+  assert.match(app, /mountTrainMap\(result, train, token\)/);
+  assert.match(html, /id="map-overlay"/);
+  assert.match(html, /map-view\.js/);
 });

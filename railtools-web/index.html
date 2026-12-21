@@ -517,12 +517,29 @@
   </main>
 
   <div id="toast" role="status" aria-live="polite"></div>
-  <script src="select.js"></script>
+  <div id="map-overlay" class="map-overlay" hidden role="dialog" aria-label="Network map">
+  <div class="map-overlay-head">
+    <strong>Network Map</strong>
+    <label class="map-zone-toggle"><input type="checkbox" id="map-zone-toggle"> Zones</label>
+    <input id="map-search" type="search" placeholder="Station code or name" list="map-search-list" aria-label="Find station">
+    <datalist id="map-search-list"></datalist>
+    <button id="map-search-go" type="button">Find</button>
+    <button id="map-zoom-out" type="button" aria-label="Zoom out">−</button>
+    <button id="map-zoom-in" type="button" aria-label="Zoom in">+</button>
+    <button id="map-reset" type="button">Reset view</button>
+    <button id="map-close" type="button">Close</button>
+  </div>
+  <canvas id="map-overlay-canvas" class="map-overlay-canvas" aria-label="All-India railway network map"></canvas>
+  <div id="map-zone-legend" class="map-zone-legend" hidden></div>
+  <div id="map-overlay-status" class="map-overlay-status"></div>
+</div>
+<script src="select.js"></script>
   <script src="static-api.js"></script>
   <script src="availability-api.js"></script>
   <script src="live-train-api.js"></script>
   <script src="insights.js"></script>
   <script src="coach-position.js"></script>
+<script src="map-view.js"></script>
   <script src="app.js?v=station-board-20261218-2"></script>
 </body>
 </html>

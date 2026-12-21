@@ -2173,6 +2173,129 @@
   }
 
   /* ---------- TRAIN INFO HUB ---------- */
+  /* ---------- TRAIN ROUTE / NETWORK MAP ---------- */
+  let mapDataPromise = null;
+  let embedMapView = null;
+  let overlayMapView = null;
+  let lastMapRoute = null; // {number, codes}
+  let lastMapLive = null; // {prev, next, frac, label}
+
+  function ensureMapData() {
+    if (!mapDataPromise && window.RailMapView) mapDataPromise = window.RailMapView.loadData();
+    return mapDataPromise;
+  }
+
+  async function mountTrainMap(result, train, token) {
+    if (!window.RailMapView) return;
+    const host = document.createElement("div");
+    host.className = "train-map-card";
+    host.innerHTML = `<div class="train-map-head"><div><strong>Route Map</strong><span class="train-map-sub">${esc(train.train_number || "")} · ${esc(train.train_name || "")}</span></div><button type="button" class="train-map-expand">Expand map</button></div><canvas class="train-map-canvas" aria-label="Route map for ${esc(train.train_number || "")}"></canvas><div class="train-map-status">Loading map…</div>`;
+    result.prepend(host);
+    const status = host.querySelector(".train-map-status");
+    try {
+      const data = await ensureMapData();
+      if (token !== trainInfoReqToken || !result.contains(host)) return;
+      const codes = (train.route || []).map((s) => s.station_code).filter(Boolean);
+      lastMapRoute = { number: train.train_number, codes };
+      lastMapLive = null;
+      embedMapView = new window.RailMapView.MapView(host.querySelector("canvas"), {
+        onStationClick: (code) => openStationByCode(code)
+      });
+      embedMapView.setData(data.nodes, data.edges);
+      embedMapView.highlightRoute(codes);
+      embedMapView.fit(codes);
+      status.textContent = "";
+      host.querySelector(".train-map-expand").addEventListener("click", () => openMapOverlay());
+      try {
+        const live = await LIVE.getLiveStatus(train.train_number);
+        if (token !== trainInfoReqToken || !result.contains(host) || !embedMapView) return;
+        const loc = live.current_location;
+        if (loc?.previous_halt?.station_code && loc?.next_halt?.station_code) {
+          lastMapLive = {
+            prev: loc.previous_halt.station_code,
+            next: loc.next_halt.station_code,
+            frac: loc.segment_progress ?? 0.5,
+            label: `${train.train_number} · ${loc.station_code || ""}`
+          };
+        } else if (loc?.station_code) {
+          lastMapLive = { prev: loc.station_code, next: loc.station_code, frac: 0, label: `${train.train_number} · ${loc.station_code}` };
+        }
+        if (lastMapLive) embedMapView.setLive(lastMapLive);
+      } catch { /* train not running today: route-only map */ }
+    } catch (error) {
+      if (status) status.textContent = `Map unavailable: ${error.message}`;
+    }
+  }
+
+  function buildZoneLegend() {
+    const legend = $("map-zone-legend");
+    if (!legend || !window.RailMapView) return;
+    const { ZONE_ORDER, ZONE_LABELS } = window.RailMapView._test;
+    legend.innerHTML = ZONE_ORDER.map((z) =>
+      `<span><i style="--zone-color:${window.RailMapView._test.zoneColor(z)}"></i>${esc(ZONE_LABELS[z] || z)} (${esc(z)})</span>`
+    ).join("");
+  }
+
+  async function openMapOverlay() {
+    const overlay = $("map-overlay");
+    if (!overlay || !window.RailMapView) return;
+    overlay.hidden = false;
+    const status = $("map-overlay-status");
+    try {
+      const data = await ensureMapData();
+      if (!overlayMapView) {
+        overlayMapView = new window.RailMapView.MapView($("map-overlay-canvas"), {
+          onStationClick: (code) => { closeMapOverlay(); openStationByCode(code); }
+        });
+        overlayMapView.setData(data.nodes, data.edges);
+        const dl = $("map-search-list");
+        if (dl) dl.innerHTML = data.nodes.map((n) => `<option value="${esc(n.code)}">${esc(n.name)}</option>`).join("");
+        buildZoneLegend();
+        $("map-zone-toggle")?.addEventListener("change", (e) => {
+          overlayMapView.setZoneMode(e.target.checked);
+          const legend = $("map-zone-legend");
+          if (legend) legend.hidden = !e.target.checked;
+        });
+        $("map-zoom-in")?.addEventListener("click", () => overlayMapView.zoomBy(1.3));
+        $("map-zoom-out")?.addEventListener("click", () => overlayMapView.zoomBy(0.77));
+        $("map-reset")?.addEventListener("click", () => overlayMapView.fit(lastMapRoute?.codes?.length ? lastMapRoute.codes : null));
+        $("map-close")?.addEventListener("click", closeMapOverlay);
+        $("map-search-go")?.addEventListener("click", () => findMapStation(data));
+        $("map-search")?.addEventListener("keydown", (e) => { if (e.key === "Enter") findMapStation(data); });
+      }
+      if (lastMapRoute?.codes?.length) {
+        overlayMapView.highlightRoute(lastMapRoute.codes);
+        overlayMapView.fit(lastMapRoute.codes);
+      } else {
+        overlayMapView.fit(null);
+      }
+      if (lastMapLive) overlayMapView.setLive(lastMapLive);
+      if (status) status.textContent = `${data.nodes.length.toLocaleString()} stations · ${data.edges.length.toLocaleString()} route segments · schematic, from local timetable data`;
+    } catch (error) {
+      if (status) status.textContent = `Map unavailable: ${error.message}`;
+    }
+  }
+
+  function findMapStation(data) {
+    const q = String($("map-search")?.value || "").trim();
+    if (!q || !overlayMapView) return;
+    const byCode = data.nodes.find((n) => n.code === q.toUpperCase());
+    const node = byCode || data.nodes.find((n) => n.name.toLowerCase().includes(q.toLowerCase()));
+    const status = $("map-overlay-status");
+    if (!node) {
+      if (status) status.textContent = `No station matches “${q}”.`;
+      return;
+    }
+    overlayMapView.fit([node.code]);
+    overlayMapView.selectStation(node.code);
+    if (status) status.textContent = `${node.code} - ${node.name} · ${window.RailMapView._test.ZONE_LABELS[node.zone] || node.zone} zone`;
+  }
+
+  function closeMapOverlay() {
+    const overlay = $("map-overlay");
+    if (overlay) overlay.hidden = true;
+  }
+
   async function openTrainInfo(rawInput) {
     const result = $("train-info-result");
     if (!result) return;
@@ -2234,6 +2357,7 @@
           if (to) $("fare-to").value = to;
         }
       });
+      mountTrainMap(result, train, token);
     } catch {
       if (token !== trainInfoReqToken) return;
       result.innerHTML = `<div class="result-card error">Could not load train ${esc(number)}.</div>`;

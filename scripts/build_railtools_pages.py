@@ -75,6 +75,8 @@ ZONE_NAMES = {
     "WR": "Western Railway",
 }
 
+ZONE_BY_NAME = {name: code for code, name in ZONE_NAMES.items()}
+
 # The source station master does not carry Hindi names. Keep only verified
 # nameboard text supplied with the station reference; do not transliterate guesses.
 HINDI_NAME_OVERRIDES = {
@@ -1129,6 +1131,59 @@ def build_stations(
         write_json(output_dir / "data" / "station-info" / f"{shard}.json", infos)
 
 
+def build_map_data(
+    output_dir: Path,
+    stops: dict[str, dict[str, list]],
+    route_names: dict[str, str],
+    enrichment: dict[str, dict],
+    map_edges: set[tuple[str, str]],
+) -> None:
+    """Write map-nodes.json / map-edges.json for the schematic network map.
+
+    Nodes are stations appearing in any timetable route that have coordinates
+    in the enrichment cache; edges are unique consecutive station pairs from
+    every train's ordered route. Zones come from stations_with_zone.json,
+    falling back to the enrichment zone name, else "Unknown".
+    """
+    zone_by_station: dict[str, str] = {}
+    zone_path = PROCESSED_DATA / "stations_with_zone.json"
+    if zone_path.exists():
+        for zone_code, rows in read_json(zone_path).items():
+            if zone_code == "Unknown":
+                continue
+            for row in rows or []:
+                code = str(row.get("code", "")).strip().upper()
+                if code:
+                    zone_by_station[code] = zone_code
+
+    nodes: list[list] = []
+    index_of: dict[str, int] = {}
+    for code in sorted(stops):
+        rec = enrichment.get(code) or {}
+        lat = parse_opt_float(rec.get("lat"))
+        lng = parse_opt_float(rec.get("lng"))
+        if lat is None or lng is None:
+            continue
+        zone = (
+            zone_by_station.get(code)
+            or ZONE_BY_NAME.get(str(rec.get("zone") or "").strip())
+            or "Unknown"
+        )
+        index_of[code] = len(nodes)
+        nodes.append([code, route_names.get(code, code), round(lat, 4), round(lng, 4), zone])
+
+    edges: set[tuple[int, int]] = set()
+    for a, b in map_edges:
+        ia, ib = index_of.get(a), index_of.get(b)
+        if ia is None or ib is None or ia == ib:
+            continue
+        edges.add((min(ia, ib), max(ia, ib)))
+
+    write_json(output_dir / "data" / "map-nodes.json", {"stations": nodes})
+    write_json(output_dir / "data" / "map-edges.json", {"edges": [list(e) for e in sorted(edges)]})
+    print(f"map data: {len(nodes)} nodes, {len(edges)} edges")
+
+
 def build(
     output_dir: Path,
     fetch_enrichment: bool = False,
@@ -1163,6 +1218,7 @@ def build(
     train_meta: dict[str, tuple[str, str]] = {}
     stops: dict[str, dict[str, list]] = {}
     route_names: dict[str, str] = {}
+    map_edges: set[tuple[str, str]] = set()
     adj_map: dict[str, dict[str, list]] = defaultdict(dict)
 
     def record_adj(src: str, dst: str, km: float | None) -> None:
@@ -1238,6 +1294,7 @@ def build(
                     prev_code, _, _, _, prev_km = valid_stops[i - 1]
                     leg_km = round(abs(km - prev_km), 1)
                     record_adj(prev_code, code, leg_km)
+                    map_edges.add((prev_code, code))
                     record_adj(code, prev_code, leg_km)
 
             train_summaries[number] = {
@@ -1273,6 +1330,7 @@ def build(
         overrides,
         do_transliterate=do_transliterate,
     )
+    build_map_data(output_dir, stops, route_names, enrichment, map_edges)
 
 
 def main() -> None:
