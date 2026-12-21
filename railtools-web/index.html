@@ -16,7 +16,7 @@
       document.documentElement.setAttribute("data-theme", "light");
     }
   </script>
-  <link rel="stylesheet" href="styles.css?v=coach-position-20261218-1">
+  <link rel="stylesheet" href="styles.css?v=recents-20261221-1">
   <link rel="stylesheet" href="mobile.css" media="screen and (max-width: 820px)">
 </head>
 <body>
@@ -342,6 +342,8 @@
             <button class="primary" type="submit">Show Board</button>
           </div>
         </div>
+
+        <div id="recentStationChips" class="chip-row"></div>
       </form>
 
       <div id="station-result" class="result"></div>
@@ -372,6 +374,7 @@
             <button class="primary" type="submit">Explore Station</button>
           </div>
         </div>
+        <div id="recentStationInfoChips" class="chip-row"></div>
         <p class="station-info-help">Explore station details, scheduled services, connected stations, halt patterns and available facilities from the local railway dataset.</p>
       </form>
       <div id="station-info-result" class="result">
@@ -419,6 +422,8 @@
             <button class="primary" type="submit">Track Train</button>
           </div>
         </div>
+
+        <div id="recentLiveChips" class="chip-row"></div>
       </form>
 
       <div id="live-result" class="result"></div>
@@ -485,6 +490,8 @@
             <button class="primary" type="submit">Find Trains</button>
           </div>
         </div>
+
+        <div id="recentTrainsChips" class="chip-row"></div>
       </form>
 
       <div id="trains-result" class="result"></div>
@@ -506,6 +513,7 @@
             <button type="submit" class="primary">Inspect Train</button>
           </div>
         </form>
+        <div id="recentTrainInfoChips" class="chip-row"></div>
         <div class="chip-row">
           <span class="chip-label">Try:</span>
           <button type="button" class="chip-btn" data-ti-sample="68063">68063 · ADRA–ASN MEMU</button>
@@ -540,7 +548,7 @@
   <script src="live-train-api.js"></script>
   <script src="insights.js"></script>
   <script src="coach-position.js"></script>
-<script src="map-view.js"></script>
-  <script src="app.js?v=station-board-20261218-2"></script>
+  <script src="map-view.js"></script>
+  <script src="app.js?v=recents-20261221-1"></script>
 </body>
 </html>

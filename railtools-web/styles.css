@@ -910,6 +910,79 @@ input:focus {
   border-color: var(--accent);
 }
 
+.chip-row:empty {
+  display: none;
+}
+
+.recent-chip {
+  display: inline-flex;
+  align-items: stretch;
+  max-width: 100%;
+  border: 1px solid var(--line-strong);
+  background: var(--inset);
+  border-radius: 999px;
+  overflow: hidden;
+  transition: border-color 0.14s, background 0.14s;
+}
+
+.recent-chip:hover {
+  border-color: var(--accent-border);
+}
+
+.recent-chip-main {
+  border: 0;
+  background: transparent;
+  color: var(--ink-2);
+  padding: 5px 8px 5px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.14s, color 0.14s;
+}
+
+.recent-chip-main:hover {
+  background: var(--accent-soft);
+  color: var(--accent-bright);
+}
+
+.recent-chip-del {
+  border: 0;
+  border-left: 1px solid var(--line);
+  background: transparent;
+  color: var(--faint);
+  padding: 0 9px 0 7px;
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.14s, color 0.14s;
+}
+
+.recent-chip-del:hover {
+  background: var(--red-soft);
+  color: var(--red);
+}
+
+.recent-clear {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: color 0.14s, background 0.14s;
+}
+
+.recent-clear:hover {
+  color: var(--red);
+  background: var(--red-soft);
+}
+
 /* ---------- RESULTS, EMPTY GHOST STATES & SHIMMER ---------- */
 .result {
   min-width: 0;

@@ -1140,42 +1140,237 @@
     renderRecentPnrChips();
   }
 
-  function readRecentPnrs() {
+  const RECENT_MAX = 5;
+  const RECENT_KEYS = {
+    pnr: "railtools_recent_pnrs",
+    station: "railtools_recent_stations",
+    train: "railtools_recent_trains",
+    route: "railtools_recent_routes"
+  };
+
+  function readRecentList(key) {
     try {
-      const parsed = JSON.parse(localStorage.getItem("railtools_recent_pnrs") || "[]");
-      return Array.isArray(parsed) ? parsed : [];
+      const parsed = JSON.parse(localStorage.getItem(key) || "[]");
+      return Array.isArray(parsed) ? parsed.slice(0, RECENT_MAX) : [];
     } catch {
       return [];
     }
   }
 
-  function saveRecentPnr(pnr) {
-    if (!/^\d{10}$/.test(pnr)) return;
+  function writeRecentList(key, list) {
     try {
-      const previous = readRecentPnrs().filter((item) => item !== pnr);
-      localStorage.setItem("railtools_recent_pnrs", JSON.stringify([pnr, ...previous].slice(0, 6)));
+      if (list.length) localStorage.setItem(key, JSON.stringify(list.slice(0, RECENT_MAX)));
+      else localStorage.removeItem(key);
     } catch {
       // Ignore storage errors
     }
+  }
+
+  function pushRecentItem(key, item, getId) {
+    const id = getId(item);
+    if (!id) return;
+    const next = [item, ...readRecentList(key).filter((entry) => getId(entry) !== id)].slice(0, RECENT_MAX);
+    writeRecentList(key, next);
+  }
+
+  function removeRecentItem(key, id, getId) {
+    const next = readRecentList(key).filter((entry) => getId(entry) !== id);
+    writeRecentList(key, next);
+  }
+
+  function clearRecentList(key) {
+    writeRecentList(key, []);
+  }
+
+  function renderRecentRow(containerId, { label, items, getId, formatLabel, formatTitle, onSelect, onRemove, onClear }) {
+    const wrap = $(containerId);
+    if (!wrap) return;
+    if (!items.length) {
+      wrap.innerHTML = "";
+      return;
+    }
+    wrap.innerHTML =
+      `<span class="chip-label">${esc(label)}</span>` +
+      items
+        .map((item) => {
+          const id = getId(item);
+          const text = formatLabel(item);
+          const title = formatTitle ? formatTitle(item) : text;
+          return `<span class="recent-chip">
+            <button type="button" class="recent-chip-main" data-recent-id="${esc(id)}" title="${esc(title)}">${esc(text)}</button>
+            <button type="button" class="recent-chip-del" data-recent-del="${esc(id)}" aria-label="Remove ${esc(text)}" title="Remove">×</button>
+          </span>`;
+        })
+        .join("") +
+      `<button type="button" class="recent-clear" data-recent-clear>Clear</button>`;
+
+    wrap.querySelectorAll("[data-recent-id]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const match = items.find((item) => getId(item) === btn.dataset.recentId);
+        if (match) onSelect(match);
+      });
+    });
+    wrap.querySelectorAll("[data-recent-del]").forEach((btn) => {
+      btn.addEventListener("click", () => onRemove(btn.dataset.recentDel));
+    });
+    wrap.querySelector("[data-recent-clear]")?.addEventListener("click", onClear);
+  }
+
+  const pnrRecentId = (pnr) => String(pnr || "");
+  const stationRecentId = (item) => String(item?.code || "").trim().toUpperCase();
+  const trainRecentId = (item) => String(item?.number || "").trim();
+  const routeRecentId = (item) =>
+    item?.from && item?.to ? `${String(item.from).trim().toUpperCase()}-${String(item.to).trim().toUpperCase()}` : "";
+
+  function saveRecentPnr(pnr) {
+    if (!/^\d{10}$/.test(pnr)) return;
+    pushRecentItem(RECENT_KEYS.pnr, pnr, pnrRecentId);
     renderRecentPnrChips();
   }
 
   function renderRecentPnrChips() {
-    const wrap = $("recentPnrChips");
-    const list = readRecentPnrs();
-    wrap.innerHTML = list.length
-      ? `<span class="chip-label">Recent PNRs:</span>${list
-          .map(
-            (pnr) =>
-              `<button type="button" class="chip-btn" data-recent-pnr="${esc(pnr)}">${esc(pnr.slice(0, 3))}-${esc(pnr.slice(3))}</button>`
-          )
-          .join("")}`
-      : "";
-    wrap.querySelectorAll("[data-recent-pnr]").forEach((button) => {
-      button.addEventListener("click", () => {
-        setPnrValue(button.dataset.recentPnr);
+    const items = readRecentList(RECENT_KEYS.pnr).filter((p) => typeof p === "string" && /^\d{10}$/.test(p));
+    renderRecentRow("recentPnrChips", {
+      label: "Recent PNRs:",
+      items,
+      getId: pnrRecentId,
+      formatLabel: (pnr) => `${pnr.slice(0, 3)}-${pnr.slice(3)}`,
+      onSelect: (pnr) => {
+        setPnrValue(pnr);
         $("pnr-form").requestSubmit();
-      });
+      },
+      onRemove: (id) => {
+        removeRecentItem(RECENT_KEYS.pnr, id, pnrRecentId);
+        renderRecentPnrChips();
+      },
+      onClear: () => {
+        clearRecentList(RECENT_KEYS.pnr);
+        renderRecentPnrChips();
+      }
+    });
+  }
+
+  function saveRecentStation(station) {
+    const code = String(station?.code || "").trim().toUpperCase();
+    if (!code) return;
+    const name = String(station?.name || "").trim();
+    pushRecentItem(RECENT_KEYS.station, { code, name }, stationRecentId);
+    renderRecentStationChips();
+  }
+
+  function renderRecentStationChips() {
+    const items = readRecentList(RECENT_KEYS.station).filter((item) => Boolean(stationRecentId(item)));
+    const common = {
+      label: "Recent stations:",
+      items,
+      getId: stationRecentId,
+      formatLabel: (item) => (item.name ? `${item.code} · ${item.name}` : item.code),
+      onRemove: (id) => {
+        removeRecentItem(RECENT_KEYS.station, id, stationRecentId);
+        renderRecentStationChips();
+      },
+      onClear: () => {
+        clearRecentList(RECENT_KEYS.station);
+        renderRecentStationChips();
+      }
+    };
+    renderRecentRow("recentStationChips", {
+      ...common,
+      onSelect: (item) => {
+        $("station-code").value = item.name ? `${item.code} - ${item.name}` : item.code;
+        $("station-form").requestSubmit();
+      }
+    });
+    renderRecentRow("recentStationInfoChips", {
+      ...common,
+      onSelect: (item) => openStationProfile(item.code)
+    });
+  }
+
+  function saveRecentTrain(number, name = "") {
+    const num = extractTrainNumber(number);
+    if (!/^\d{5}$/.test(num)) return;
+    let trainName = String(name || "").trim();
+    if (!trainName) {
+      const found = state.trains.find((t) => t.number === num);
+      if (found?.name) trainName = found.name;
+    }
+    pushRecentItem(RECENT_KEYS.train, { number: num, name: trainName }, trainRecentId);
+    renderRecentTrainChips();
+  }
+
+  function renderRecentTrainChips() {
+    const items = readRecentList(RECENT_KEYS.train).filter((item) => /^\d{5}$/.test(trainRecentId(item)));
+    const common = {
+      label: "Recent trains:",
+      items,
+      getId: trainRecentId,
+      formatLabel: (item) => (item.name ? `${item.number} · ${item.name}` : item.number),
+      onRemove: (id) => {
+        removeRecentItem(RECENT_KEYS.train, id, trainRecentId);
+        renderRecentTrainChips();
+      },
+      onClear: () => {
+        clearRecentList(RECENT_KEYS.train);
+        renderRecentTrainChips();
+      }
+    };
+    renderRecentRow("recentLiveChips", {
+      ...common,
+      onSelect: (item) => {
+        $("live-train").value = item.name ? `${item.number} - ${item.name}` : item.number;
+        $("live-form").requestSubmit();
+      }
+    });
+    renderRecentRow("recentTrainInfoChips", {
+      ...common,
+      onSelect: (item) => openTrainInfo(item.number)
+    });
+  }
+
+  function saveRecentRoute(fromCode, toCode, fromName = "", toName = "") {
+    const from = String(fromCode || "").trim().toUpperCase();
+    const to = String(toCode || "").trim().toUpperCase();
+    if (!from || !to || from === to) return;
+    const fromSt = stationIndex?.find((s) => s.code === from);
+    const toSt = stationIndex?.find((s) => s.code === to);
+    pushRecentItem(
+      RECENT_KEYS.route,
+      {
+        from,
+        fromName: String(fromName || fromSt?.name || "").trim(),
+        to,
+        toName: String(toName || toSt?.name || "").trim()
+      },
+      routeRecentId
+    );
+    renderRecentRouteChips();
+  }
+
+  function renderRecentRouteChips() {
+    const items = readRecentList(RECENT_KEYS.route).filter((item) => Boolean(routeRecentId(item)));
+    renderRecentRow("recentTrainsChips", {
+      label: "Recent routes:",
+      items,
+      getId: routeRecentId,
+      formatLabel: (item) => `${item.from} → ${item.to}`,
+      formatTitle: (item) =>
+        item.fromName && item.toName
+          ? `${item.from} (${item.fromName}) → ${item.to} (${item.toName})`
+          : `${item.from} → ${item.to}`,
+      onSelect: (item) => {
+        $("trains-from").value = item.fromName ? `${item.from} - ${item.fromName}` : item.from;
+        $("trains-to").value = item.toName ? `${item.to} - ${item.toName}` : item.to;
+        $("trains-form").requestSubmit();
+      },
+      onRemove: (id) => {
+        removeRecentItem(RECENT_KEYS.route, id, routeRecentId);
+        renderRecentRouteChips();
+      },
+      onClear: () => {
+        clearRecentList(RECENT_KEYS.route);
+        renderRecentRouteChips();
+      }
     });
   }
 
@@ -1665,6 +1860,7 @@
       ]);
       if (token !== stationInfoReqToken) return;
       if (!info) throw new Error(`No local station profile is available for ${station.code}.`);
+      saveRecentStation(station);
 
       result.innerHTML = `<div id="station-info-insights"></div>${stationScheduleHtml(station, stationTrains)}`;
       const mount = $("station-info-insights");
@@ -2120,6 +2316,7 @@
       try {
         const liveData = await fetchLive(station.code, mode);
         if (token !== stationReqToken) return;
+        saveRecentStation({ code: station.code, name: liveData.station_name || station.name });
         result.innerHTML = liveBoardHtml(station, liveData);
         bindStationFilters(result);
         return;
@@ -2131,6 +2328,7 @@
     try {
       const staticHtml = await staticBoardHtml(station);
       if (token !== stationReqToken) return;
+      saveRecentStation(station);
       result.innerHTML = prefix + staticHtml;
       bindStationFilters(result);
     } catch (error) {
@@ -2339,6 +2537,7 @@
         result.innerHTML = `<div class="result-card error">No offline info found for train ${esc(number)}.</div>`;
         return;
       }
+      saveRecentTrain(train.train_number || number, train.train_name || "");
       if (input && train.train_name) {
         input.value = `${train.train_number} - ${train.train_name}`;
       }
@@ -2595,6 +2794,7 @@
         quota: $("trains-quota").value || "GN",
         trains
       };
+      if (trains.length) saveRecentRoute(fromCode, toCode);
       renderTrainsResults(lastTrainsSearch);
     } catch (error) {
       if (token !== trainsReqToken) return;
@@ -3150,6 +3350,7 @@
     try {
       const data = await LIVE.getLiveStatus(trainNumber, { startDay });
       if (token !== liveReqToken) return false;
+      if (!isRefresh) saveRecentTrain(data.train_number || trainNumber, data.train_name || "");
       lastLiveSearch = { trainNumber, startDay };
       renderLiveResult(data);
       return true;
@@ -3166,6 +3367,7 @@
         const trainData = await STATIC.loadTrain(trainNumber);
         if (token !== liveReqToken) return false;
         if (!trainData) throw new Error(`Train ${trainNumber} not found in static timetable.`);
+        saveRecentTrain(trainData.train_number || trainNumber, trainData.train_name || "");
         renderStaticLiveFallback(trainData, notice);
       } catch (fallbackError) {
         if (token !== liveReqToken) return false;
@@ -3318,4 +3520,7 @@
   ["fare", "refund", "pnr", "station", "live", "trains"].forEach(renderEmptyState);
   setTab(location.hash.slice(1) || "fare", false);
   initPnrSlots();
+  renderRecentStationChips();
+  renderRecentTrainChips();
+  renderRecentRouteChips();
 })();
