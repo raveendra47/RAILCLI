@@ -3849,6 +3849,8 @@ button.train-no-pill:hover {
 .map-zone-legend i { width: 9px; height: 9px; border-radius: 50%; background: var(--zone-color); }
 .map-overlay-status { padding: 8px 16px 12px; color: var(--muted); font-size: 12px; min-height: 14px; }
 
+.rsb-zero-note { margin: 6px 0 0; color: var(--muted); font-size: 11px; }
+
 .rsb-wrap {
   background: var(--surface, #161a22);
   border: 1px solid var(--border, rgba(148, 163, 184, 0.18));

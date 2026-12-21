@@ -458,7 +458,7 @@
         }
         const stCode = st.code || st[0] || "";
         const stName = st.name || st[1] || stCode;
-        const stDist = st.dist_km ?? st.distance_km ?? st[4] ?? "";
+        const stDist = st.dist_km ?? st.distance_km ?? st.km ?? st[4] ?? "";
         const place = [st.district || st[2], st.state || st[3]].filter(Boolean).join(" · ");
         cards.push(`<button type="button" class="rsb-step-card" data-rsb-station="${esc(stCode)}">
           <span class="rsb-step-num">${i + 1}</span>
@@ -555,9 +555,11 @@
       </li>`;
     }).join("");
 
-    const nearbyHtml = renderNearbyByGrade(info.nearest_by_grade || info.nearby, onSelectStation);
+    const nearbyHtml = renderNearbyByGrade(info.nearest_by_grade || info.nearby_by_grade || info.nearby, onSelectStation);
     const districtHtml = renderDistrictTop(info.district_top || info.top_in_district, district);
-    const hourlyHtml = renderHourlyBars(info.hourly);
+    const hourlyData = Array.isArray(info.hourly) ? info.hourly
+      : (Array.isArray(info.arr_h) ? info.arr_h.map((v, i) => (Number(v) || 0) + (Number(info.dep_h?.[i]) || 0)) : null);
+    const hourlyHtml = renderHourlyBars(hourlyData);
 
     mount.innerHTML = `<section class="rsb-wrap" aria-label="${esc(name)} station overview">
       <h2 class="rsb-heading">${esc(name)} (${esc(code)}) Railway Station</h2>
@@ -580,6 +582,7 @@
                   Station Grade :
                   <span class="rsb-grade-pill ${esc(gradeClass)}">${esc(grade)}</span>
                 </p>
+                ${Number(info.total || 0) === 0 ? `<p class="rsb-zero-note">No trains indexed in the local timetable for this station.</p>` : ""}
               </div>
               <button type="button" class="rsb-help-btn" aria-controls="${esc(rubricId)}" title="Highlight station grade rubric">?</button>
             </div>
@@ -591,6 +594,7 @@
               <dt>Board languages</dt><dd>${esc(expectedLangs.join(" · "))}</dd>
               ${platforms !== null ? `<dt>Platforms</dt><dd>${esc(platforms)}</dd>` : ""}
               ${weeklyTrains !== null ? `<dt>Weekly trains</dt><dd>${esc(weeklyTrains)}</dd>` : ""}
+              ${info.total !== null && info.total !== undefined ? `<dt>Trains indexed</dt><dd>${esc(info.total)}</dd>` : ""}
             </dl>
           </div>
 

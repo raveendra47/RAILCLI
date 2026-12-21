@@ -30,6 +30,9 @@ graphify-out/
 _status_preview.py
 .graphify_chunk_*.txt
 
+data/Trains/*.bak-rescrape-*
+data/Trains/*.bak-prerepair-*
+
 # Keep project source, data, web UI, and tests
 # Separate PNR watcher repository
 pnr_watcher/

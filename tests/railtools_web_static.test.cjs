@@ -546,6 +546,16 @@ test("mobile structural stylesheet is scoped to small screens only", () => {
   assert.match(app, /scrollIntoView\(\{ inline: "nearest", block: "nearest" \}\)/);
 });
 
+test("station info renderer falls back to arr/dep hourlies and graph nearby", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const insights = read("railtools-web/insights.js");
+
+  assert.match(insights, /info\.nearest_by_grade \|\| info\.nearby_by_grade/);
+  assert.match(insights, /Array\.isArray\(info\.arr_h\)/);
+  assert.match(insights, /Trains indexed/);
+  assert.match(insights, /No trains indexed in the local timetable/);
+});
+
 test("station info tab shows the insights block first, schedule below", () => {
   const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
   const app = read("railtools-web/app.js");

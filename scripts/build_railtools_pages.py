@@ -758,6 +758,21 @@ def build_stations(
     for code, hindi_name in HINDI_NAME_OVERRIDES.items():
         meta.setdefault(code, {})["name_hi"] = hindi_name
 
+    # Infer zone from state for stations missing one: the majority zone among
+    # known stations in the same state (covers the "Unknown" bucket in
+    # stations_with_zone.json and missing Konkan Railway rows).
+    state_zone_infer: dict[str, str] = {}
+    _state_zone_counts: dict[str, Counter] = defaultdict(Counter)
+    for _rec in meta.values():
+        _state = norm_key(_rec.get("state") or "")
+        _zone = str(_rec.get("zone") or "").strip()
+        if _state and _zone:
+            _state_zone_counts[_state][_zone] += 1
+    for _state, _counts in _state_zone_counts.items():
+        _zone, _n = _counts.most_common(1)[0]
+        if _n >= 3 and _n / sum(_counts.values()) >= 0.8:
+            state_zone_infer[_state] = _zone
+
     def st_name(code: str) -> str:
         return meta.get(code, {}).get("name") or route_names.get(code, code)
 
@@ -797,7 +812,7 @@ def build_stations(
         name = str(ovr.get("name") or st_name(code)).strip()
         district = str(ovr.get("district") or info.get("district") or "").strip()
         state = str(ovr.get("state") or info.get("state") or ext.get("state") or "").strip()
-        zone = str(ovr.get("zone") or info.get("zone") or ext.get("zone") or "").strip()
+        zone = str(ovr.get("zone") or info.get("zone") or ext.get("zone") or state_zone_infer.get(norm_key(state), "")).strip()
         platforms = parse_opt_int(
             ovr.get("platforms")
             if ovr.get("platforms") is not None
@@ -1156,6 +1171,18 @@ def build_map_data(
                 if code:
                     zone_by_station[code] = zone_code
 
+    # State -> majority-zone inference for stations with no known zone.
+    _state_counts: dict[str, Counter] = defaultdict(Counter)
+    for _code, _zone_code in zone_by_station.items():
+        _st = norm_key((enrichment.get(_code) or {}).get("state") or "")
+        if _st:
+            _state_counts[_st][_zone_code] += 1
+    state_zone_code: dict[str, str] = {}
+    for _st, _counts in _state_counts.items():
+        _zc, _n = _counts.most_common(1)[0]
+        if _n >= 3 and _n / sum(_counts.values()) >= 0.8:
+            state_zone_code[_st] = _zc
+
     nodes: list[list] = []
     index_of: dict[str, int] = {}
     for code in sorted(stops):
@@ -1167,7 +1194,7 @@ def build_map_data(
         zone = (
             zone_by_station.get(code)
             or ZONE_BY_NAME.get(str(rec.get("zone") or "").strip())
-            or "Unknown"
+            or state_zone_code.get(norm_key(rec.get("state") or ""), "Unknown")
         )
         index_of[code] = len(nodes)
         nodes.append([code, route_names.get(code, code), round(lat, 4), round(lng, 4), zone])
