@@ -1181,6 +1181,15 @@ def build_map_data(
 
     write_json(output_dir / "data" / "map-nodes.json", {"stations": nodes})
     write_json(output_dir / "data" / "map-edges.json", {"edges": [list(e) for e in sorted(edges)]})
+
+    # State/UT boundaries (Natural Earth, public domain; prepared by
+    # scripts/prepare_india_boundaries.py). Optional: map draws without it.
+    boundaries_src = REFERENCE_DATA / "india-states-simplified.geojson"
+    if boundaries_src.exists():
+        shutil.copyfile(boundaries_src, output_dir / "data" / "india-states.json")
+    else:
+        print("warning: india-states-simplified.geojson missing; state borders skipped")
+
     print(f"map data: {len(nodes)} nodes, {len(edges)} edges")
 
 

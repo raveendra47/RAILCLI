@@ -568,6 +568,33 @@ test("map projection, live interpolation and zone colours are sane", () => {
   assert.equal(zoneColor("XX"), zoneColor("Unknown"));
 });
 
+test("state boundaries normalize Polygon/MultiPolygon with label points", () => {
+  const { normalizeBoundaries } = RailMapView._test;
+  const out = normalizeBoundaries({
+    type: "FeatureCollection",
+    features: [
+      {
+        type: "Feature",
+        properties: { name: "Goa", latitude: 15.3, longitude: 74.1 },
+        geometry: { type: "Polygon", coordinates: [[[73, 15], [74, 15], [74, 16], [73, 16], [73, 15]]] }
+      },
+      {
+        type: "Feature",
+        properties: { name: "Andaman and Nicobar" },
+        geometry: {
+          type: "MultiPolygon",
+          coordinates: [[[[92, 10], [93, 10], [93, 11], [92, 11], [92, 10]]], [[[93, 12], [94, 12], [93.5, 13], [93, 12]]]]
+        }
+      }
+    ]
+  });
+  assert.equal(out.length, 2);
+  assert.equal(out[0].polygons.length, 1);
+  assert.equal(out[0].lat, 15.3);
+  assert.equal(out[1].polygons.length, 2);
+  assert.ok(isFinite(out[1].lat) && isFinite(out[1].lng)); // centroid fallback
+});
+
 test("network map is wired into Train Info, overlay and the page builder", () => {
   const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
   const app = read("railtools-web/app.js");
@@ -577,6 +604,10 @@ test("network map is wired into Train Info, overlay and the page builder", () =>
   assert.match(builder, /def build_map_data/);
   assert.match(builder, /map-nodes\.json/);
   assert.match(builder, /map-edges\.json/);
+  assert.match(builder, /india-states\.json/);
+  assert.match(app, /setBoundaries\(data\.boundaries\)/);
+  assert.match(app, /setStateBorders\(e\.target\.checked\)/);
+  assert.match(html, /id="map-state-toggle" checked/);
   assert.match(app, /mountTrainMap\(result, train, token\)/);
   assert.match(html, /id="map-overlay"/);
   assert.match(html, /map-view\.js/);

@@ -2202,6 +2202,7 @@
         onStationClick: (code) => openStationByCode(code)
       });
       embedMapView.setData(data.nodes, data.edges);
+      if (data.boundaries?.length) embedMapView.setBoundaries(data.boundaries);
       embedMapView.highlightRoute(codes);
       embedMapView.fit(codes);
       status.textContent = "";
@@ -2248,6 +2249,7 @@
           onStationClick: (code) => { closeMapOverlay(); openStationByCode(code); }
         });
         overlayMapView.setData(data.nodes, data.edges);
+        if (data.boundaries?.length) overlayMapView.setBoundaries(data.boundaries);
         const dl = $("map-search-list");
         if (dl) dl.innerHTML = data.nodes.map((n) => `<option value="${esc(n.code)}">${esc(n.name)}</option>`).join("");
         buildZoneLegend();
@@ -2256,9 +2258,12 @@
           const legend = $("map-zone-legend");
           if (legend) legend.hidden = !e.target.checked;
         });
+        $("map-state-toggle")?.addEventListener("change", (e) => {
+          overlayMapView.setStateBorders(e.target.checked);
+        });
         $("map-zoom-in")?.addEventListener("click", () => overlayMapView.zoomBy(1.3));
         $("map-zoom-out")?.addEventListener("click", () => overlayMapView.zoomBy(0.77));
-        $("map-reset")?.addEventListener("click", () => overlayMapView.fit(lastMapRoute?.codes?.length ? lastMapRoute.codes : null));
+        $("map-reset")?.addEventListener("click", () => overlayMapView.fit(null));
         $("map-close")?.addEventListener("click", closeMapOverlay);
         $("map-search-go")?.addEventListener("click", () => findMapStation(data));
         $("map-search")?.addEventListener("keydown", (e) => { if (e.key === "Enter") findMapStation(data); });
@@ -2270,7 +2275,7 @@
         overlayMapView.fit(null);
       }
       if (lastMapLive) overlayMapView.setLive(lastMapLive);
-      if (status) status.textContent = `${data.nodes.length.toLocaleString()} stations · ${data.edges.length.toLocaleString()} route segments · schematic, from local timetable data`;
+      if (status) status.textContent = `${data.nodes.length.toLocaleString()} stations · ${data.edges.length.toLocaleString()} route segments · schematic, from local timetable data${data.boundaries?.length ? " · State boundaries: Natural Earth (public domain)" : ""}`;
     } catch (error) {
       if (status) status.textContent = `Map unavailable: ${error.message}`;
     }

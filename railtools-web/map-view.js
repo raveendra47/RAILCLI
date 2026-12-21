@@ -40,6 +40,28 @@
     return new URL(meta, document.baseURI).href;
   }
 
+  // GeoJSON FeatureCollection -> [{name, lat, lng, polygons: [[ring, ...holes], ...]}]
+  // Rings are [lon, lat] pairs; lat/lng is the label point (property or centroid).
+  function normalizeBoundaries(geojson) {
+    const features = geojson?.features || [];
+    return features.map((f) => {
+      const geom = f.geometry || {};
+      const rawPolys = geom.type === "Polygon" ? [geom.coordinates]
+        : geom.type === "MultiPolygon" ? geom.coordinates : [];
+      const polygons = (rawPolys || []).filter((p) => Array.isArray(p) && p.length);
+      let lat = Number(f.properties?.latitude);
+      let lng = Number(f.properties?.longitude);
+      if (!isFinite(lat) || !isFinite(lng)) {
+        const ring = polygons[0]?.[0] || [];
+        if (ring.length) {
+          lat = ring.reduce((s, p) => s + p[1], 0) / ring.length;
+          lng = ring.reduce((s, p) => s + p[0], 0) / ring.length;
+        }
+      }
+      return { name: String(f.properties?.name || "Unknown"), lat, lng, polygons };
+    }).filter((b) => b.polygons.length);
+  }
+
   let dataPromise = null;
   function loadData() {
     if (!dataPromise) {
@@ -55,7 +77,12 @@
         const nodes = (nodesJson.stations || []).map((s, i) => ({
           idx: i, code: s[0], name: s[1], lat: s[2], lng: s[3], zone: s[4] || "Unknown"
         }));
-        return { nodes, edges: edgesJson.edges || [] };
+        let boundaries = [];
+        try {
+          const bRes = await fetch(new URL("india-states.json", base), { headers: { Accept: "application/json" } });
+          if (bRes.ok) boundaries = normalizeBoundaries(await bRes.json());
+        } catch { /* borders are decorative; network still draws */ }
+        return { nodes, edges: edgesJson.edges || [], boundaries };
       })();
     }
     return dataPromise;
@@ -73,6 +100,8 @@
       this.routeCodes = [];
       this.live = null; // {prevIdx, nextIdx, frac, label}
       this.zoneMode = false;
+      this.boundaries = [];
+      this.stateBorders = true;
       this.selectedIdx = null;
       this.view = { scale: 1, tx: 0, ty: 0 };
       this._bounds = null;
@@ -199,6 +228,26 @@
 
     setZoneMode(on) { this.zoneMode = !!on; this.draw(); }
 
+    setBoundaries(list) {
+      this.boundaries = list || [];
+      if (this.boundaries.length && this._bounds) {
+        let { minX, minY, maxX, maxY } = this._bounds;
+        for (const b of this.boundaries) {
+          for (const poly of b.polygons) for (const ring of poly) {
+            for (const [lon, lat] of ring) {
+              const [x, y] = project(lon, lat);
+              if (x < minX) minX = x; if (x > maxX) maxX = x;
+              if (y < minY) minY = y; if (y > maxY) maxY = y;
+            }
+          }
+        }
+        this._bounds = { minX, minY, maxX, maxY };
+      }
+      this.draw();
+    }
+
+    setStateBorders(on) { this.stateBorders = !!on; this.draw(); }
+
     selectStation(code) {
       const idx = this.byCode.get(String(code || "").toUpperCase());
       this.selectedIdx = idx === undefined ? null : idx;
@@ -211,6 +260,7 @@
         nodes: this.nodes.length, edges: this.edges.length,
         routeStops: this.routeIdx.length, routeCodes: [...this.routeCodes],
         live: !!this.live, zoneMode: this.zoneMode,
+        boundaries: this.boundaries.length, stateBorders: this.stateBorders,
         selected: this.selectedIdx !== null ? this.nodes[this.selectedIdx]?.code : null
       };
     }
@@ -247,26 +297,50 @@
     }
 
     _themeColors() {
-      let accent = "#f59e0b", line = "#475569", ink = "#e5e7eb", muted = "#94a3b8";
+      let accent = "#f59e0b", line = "#475569", ink = "#e5e7eb", muted = "#94a3b8", inset = "#1a2233";
       if (typeof document !== "undefined") {
         const cs = getComputedStyle(document.documentElement);
         accent = cs.getPropertyValue("--accent").trim() || accent;
         line = cs.getPropertyValue("--line-strong").trim() || line;
         ink = cs.getPropertyValue("--ink").trim() || ink;
         muted = cs.getPropertyValue("--muted").trim() || muted;
+        inset = cs.getPropertyValue("--inset").trim() || inset;
       }
-      return { accent, line, ink, muted };
+      return { accent, line, ink, muted, inset };
     }
 
     draw() {
       const ctx = this.ctx;
       if (!ctx || !this.nodes.length) return;
       if (!this._cw) this._resize();
-      const { accent, line, ink, muted } = this._themeColors();
+      const { accent, line, ink, muted, inset } = this._themeColors();
       ctx.setTransform(this._dpr || 1, 0, 0, this._dpr || 1, 0, 0);
       ctx.clearRect(0, 0, this._cw, this._ch);
 
       const pts = this.nodes.map((n) => this._screen(n));
+
+      // State/UT borders enclose the network (Natural Earth, inferred label points)
+      if (this.stateBorders && this.boundaries.length) {
+        ctx.fillStyle = inset;
+        ctx.strokeStyle = line;
+        ctx.lineWidth = 1;
+        for (const b of this.boundaries) {
+          for (const poly of b.polygons) {
+            ctx.beginPath();
+            for (const ring of poly) {
+              for (let i = 0; i < ring.length; i++) {
+                const [wx, wy] = project(ring[i][0], ring[i][1]);
+                const sx = wx * this.view.scale + this.view.tx;
+                const sy = wy * this.view.scale + this.view.ty;
+                if (i === 0) ctx.moveTo(sx, sy); else ctx.lineTo(sx, sy);
+              }
+              ctx.closePath();
+            }
+            ctx.fill("evenodd");
+            ctx.stroke();
+          }
+        }
+      }
 
       // Network edges
       ctx.lineWidth = 1;
@@ -300,6 +374,19 @@
         }
         ctx.stroke();
         ctx.globalAlpha = 1;
+      }
+
+      // State labels only at full-country zoom (hidden when fitted to a route/region)
+      if (this.stateBorders && this.boundaries.length && this.view.scale < 90) {
+        ctx.font = "600 10px system-ui, sans-serif";
+        ctx.fillStyle = muted;
+        ctx.textAlign = "center";
+        for (const b of this.boundaries) {
+          if (!isFinite(b.lat) || !isFinite(b.lng)) continue;
+          const [wx, wy] = project(b.lng, b.lat);
+          ctx.fillText(b.name.toUpperCase(), wx * this.view.scale + this.view.tx, wy * this.view.scale + this.view.ty);
+        }
+        ctx.textAlign = "left";
       }
 
       // Route highlight
@@ -371,7 +458,7 @@
   const root = typeof window !== "undefined" ? window : globalThis;
   const api = {
     MapView, loadData,
-    _test: { project, interpolate, zoneColor, zoneIndex: (z) => ZONE_ORDER.indexOf(z), ZONE_ORDER, ZONE_LABELS, LON_SCALE }
+    _test: { project, interpolate, zoneColor, normalizeBoundaries, zoneIndex: (z) => ZONE_ORDER.indexOf(z), ZONE_ORDER, ZONE_LABELS, LON_SCALE }
   };
   root.RailMapView = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
