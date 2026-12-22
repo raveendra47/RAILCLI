@@ -1,0 +1,104 @@
+Batch 077 | stations 7601-7700 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: PKX,PKY,PKZ,PL,PLA,PLAE,PLC,PLCJ,PLD,PLDR,PLE,PLF,PLG,PLGH,PLH,PLHL,PLHW,PLI,PLJ,PLJE,PLK,PLKN,PLKR,PLL,PLLD,PLM,PLMD,PLMG,PLMX,PLN,PLNI,PLO,PLP,PLPM,PLQ,PLS,PLSG,PLSN,PLSV,PLT,PLU,PLV,PLVA,PLVI,PLVR,PLW,PLWR,PLWS,PLY,PLYM,PLZ,PM,PMB,PMD,PMDB,PME,PMGN,PMH,PMI,PMK,PMKT,PML,PMM,PMN,PMO,PMP,PMPE,PMPR,PMQ,PMR,PMS,PMT,PMU,PMY,PMYA,PN,PNB,PNBE,PNBG,PNC,PNCB,PND,PNDI,PNDM,PNDP,PNDR,PNE,PNF,PNGI,PNGM,PNGR,PNHI,PNHR,PNI,PNJ,PNK,PNKD,PNM,PNMB,PNME
+
+code	station_name	missing_fields
+PKX	Pakhruli	platforms
+PKY	Pilkhani	platforms
+PKZ	Pipli Pakhi Kalan	regional_name, platforms
+PL	Mumbai Lower Parel	platforms
+PLA	Palia	platforms
+PLAE	Palsit	platforms
+PLC	Phalodi	hindi_name, division, platforms
+PLCJ	Phalodi Jn	platforms
+PLD	Paldhi	platforms
+PLDR	Piludra	hindi_name, regional_name, zone, division, platforms
+PLE	Piplee	regional_name, platforms
+PLF	Piali	platforms
+PLG	Palghar	platforms
+PLGH	Paligarh	platforms
+PLH	Parlakhemundi	platforms
+PLHL	Pallahalli Halt	regional_name, zone, division, platforms
+PLHW	Palhawas	hindi_name, platforms
+PLI	Pettaivayatalai	regional_name, division, platforms
+PLJ	Palej	hindi_name, regional_name, platforms
+PLJE	Phulwartanr	platforms
+PLK	Palia Kalan	platforms
+PLKN	Palakkanuthu	hindi_name, regional_name, coordinates, zone, division, platforms
+PLKR	Pulankinar	hindi_name, regional_name, coordinates, zone, division, platforms
+PLL	Parli	platforms
+PLLD	Phaltan	district, state, hindi_name, platforms
+PLM	Paneli Moti	regional_name, platforms
+PLMD	Pilamedu	zone, division, platforms
+PLMG	Puliyamangalam	regional_name, platforms
+PLMX	Palampur Himachal	platforms
+PLN	Piplani	hindi_name, coordinates, zone, division, platforms
+PLNI	Palani	platforms
+PLO	Pulgaon Jn	platforms
+PLP	Phulpur	platforms
+PLPM	Palappuram	platforms
+PLQ	Pulakurthi	hindi_name, regional_name, coordinates, zone, division, platforms
+PLS	Pipalsana	platforms
+PLSG	Palasingi	platforms
+PLSN	Palsana	platforms
+PLSV	Palasava	hindi_name, regional_name, coordinates, zone, division, platforms
+PLT	Pirthala Llauda	platforms
+PLU	Patakottacheru	regional_name, platforms
+PLV	Palsi	regional_name, platforms
+PLVA	Pallevada	platforms
+PLVI	Paluvayi Halt	hindi_name, regional_name, coordinates, zone, division, platforms
+PLVR	Palam Vihar Halt	zone, division, platforms
+PLW	Pingleshwar	platforms
+PLWR	Phulwaria	platforms
+PLWS	Loco Works Per Compl	district, state, hindi_name, coordinates, zone, division, platforms
+PLY	Plassey	platforms
+PLYM	Palaiyam Ii	hindi_name, regional_name, coordinates, zone, division, platforms
+PLZ	Phultala	district, state, hindi_name, coordinates, zone, division, platforms
+PM	Palam	platforms
+PMB	Pullambadi	regional_name, platforms
+PMD	Pamidi	hindi_name, regional_name, platforms
+PMDB	Pamidi	regional_name, zone, division, platforms
+PME	Pandu Mawas	hindi_name, regional_name, zone, division, platforms
+PMGN	Pimpalgaon	hindi_name, regional_name, platforms
+PMH	Parao Mahna	regional_name, platforms
+PMI	Paimar	platforms
+PMK	Paramakkudi	regional_name, platforms
+PMKT	Pimpalkhuti	regional_name, platforms
+PML	Papanasam	regional_name, platforms
+PMM	Parsehra Mal	platforms
+PMN	Paman	platforms
+PMO	Pandoli	platforms
+PMP	Pimpri	platforms
+PMPE	Pampur	district, state, platforms
+PMPR	Prempur	hindi_name, platforms
+PMQ	Parna Nand	regional_name, platforms
+PMR	Pitambarpur	platforms
+PMS	Parmalkasa	platforms
+PMT	Pullampet	regional_name, platforms
+PMU	Parmanandpur	platforms
+PMY	Pali Marwar	platforms
+PMYA	Parminiya Halt	platforms
+PN	Pansar	regional_name, division, platforms
+PNB	Panbari	regional_name, platforms
+PNBE	Patna Jn	platforms
+PNBG	Patna Rajendra Nagar	hindi_name, coordinates, zone, division, platforms
+PNC	Patna Saheb	platforms
+PNCB	Pancheberia	platforms
+PND	Pendra Road	platforms
+PNDI	Pachandi	platforms
+PNDM	Pennadam	regional_name, platforms
+PNDP	Pandillapalli	regional_name, platforms
+PNDR	Pandori	hindi_name, regional_name, platforms
+PNE	Prantik	platforms
+PNF	Pangaon	regional_name, platforms
+PNGI	Panangudi	regional_name, platforms
+PNGM	Panchgram	regional_name, platforms
+PNGR	Pingora	platforms
+PNHI	Panhai	platforms
+PNHR	Panihar	platforms
+PNI	Puraini	platforms
+PNJ	Padriganj	platforms
+PNK	Panki	zone, division, platforms
+PNKD	Panki Dham	hindi_name, coordinates, platforms
+PNM	Panyam	regional_name, platforms
+PNMB	Panamburu	hindi_name, regional_name, coordinates, zone, division, platforms
+PNME	Parasnath	platforms

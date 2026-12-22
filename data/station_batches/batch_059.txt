@@ -1,0 +1,104 @@
+Batch 059 | stations 5801-5900 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: LTD,LTG,LTHR,LTI,LTK,LTKR,LTMD,LTP,LTR,LTRR,LTT,LTV,LU,LUA,LUBA,LUN,LUNI,LUR,LUSA,LVK,LVR,LW,LWJ,LWR,LWS,LXA,LXD,LXR,LYD,MA,MAA,MAAR,MABA,MABB,MABD,MABG,MABN,MAC,MACR,MAD,MADA,MADM,MADP,MADR,MADU,MAE,MAEL,MAF,MAG,MAGH,MAH,MAHD,MAHE,MAHO,MAI,MAJ,MAJN,MAK,MAKH,MAKM,MAKP,MAKR,MAL,MALA,MALB,MALK,MALM,MALR,MALX,MAM,MAN,MANA,MAND,MANE,MANG,MANI,MANK,MANR,MANS,MANU,MANW,MAO,MAP,MAQ,MAR,MARD,MAS,MASK,MASS,MATK,MAU,MAUL,MAUR,MAV,MAW,MAX,MAY,MAYA,MAYP,MAYR
+
+code	station_name	missing_fields
+LTD	Lathidad	regional_name, platforms
+LTG	Lataguri Jn	platforms
+LTHR	Latehar	platforms
+LTI	Latteri	regional_name, platforms
+LTK	Lathikata	platforms
+LTKR	Lalat Khera	hindi_name, coordinates, platforms
+LTMD	Latemda	platforms
+LTP	Lattipur	hindi_name, coordinates, zone, division, platforms
+LTR	Lakhtar	hindi_name, regional_name, platforms
+LTRR	Latur Road	regional_name, platforms
+LTT	Lokmanya Tilak Term	platforms
+LTV	Lotarva	regional_name, zone, division, platforms
+LU	Lavara	district, state, hindi_name, coordinates, zone, division, platforms
+LUA	Laluri Khera	platforms
+LUBA	Lachhu Bigha	platforms
+LUN	Lavanpur	district, state, hindi_name, zone, division, platforms
+LUNI	Luni Jn	platforms
+LUR	Latur	platforms
+LUSA	Lusa	platforms
+LVK	Lakkavarapukota	zone, division, platforms
+LVR	Lokvidyapth Nagar	platforms
+LW	Lorwada	regional_name, platforms
+LWJ	Lowjee	platforms
+LWR	Alnavar Jn	regional_name, platforms
+LWS	Lukwasa	platforms
+LXA	Lakswa	regional_name, platforms
+LXD	Lakshannath Road	platforms
+LXR	Lunseriya	regional_name, platforms
+LYD	Layabad	platforms
+MA	Madha	platforms
+MAA	Maval	platforms
+MAAR	Malhar	platforms
+MABA	Mandi Bamora	platforms
+MABB	Mabbi Halt	platforms
+MABD	Mahbubabad	regional_name, platforms
+MABG	Matana Buzurg	zone, division, platforms
+MABN	Maban	platforms
+MAC	Machiyala	district, state, hindi_name, coordinates, zone, division, platforms
+MACR	Manguli Chowdwar	platforms
+MAD	Maddur	regional_name, platforms
+MADA	Maonda	platforms
+MADM	Matradham Halt	platforms
+MADP	Madhapur Road	regional_name, zone, division, platforms
+MADR	Madure	division, platforms
+MADU	Madduru	hindi_name, regional_name, platforms
+MAE	Matheran	platforms
+MAEL	Mael	platforms
+MAF	Manur	regional_name, platforms
+MAG	Mangalagiri	platforms
+MAGH	Manikgarh	regional_name, platforms
+MAH	Madhoganj	platforms
+MAHD	Mohadi Praganel	hindi_name, regional_name, zone, division, platforms
+MAHE	Mahe	platforms
+MAHO	Maholi	platforms
+MAI	Mehsi	platforms
+MAJ	Majhergram	platforms
+MAJN	Mangalore Jn	platforms
+MAK	Mallikpur	platforms
+MAKH	Mokhampura	platforms
+MAKM	Mararikulam	zone, division, platforms
+MAKP	Manikpura Halt	hindi_name, platforms
+MAKR	Malkheri	platforms
+MAL	Mal Jn	hindi_name, regional_name, coordinates, zone, division, platforms
+MALA	Mala	division, platforms
+MALB	Maliya Miyana	platforms
+MALK	Malkapur Road	platforms
+MALM	Manthralayam Rd	platforms
+MALR	Mallur	zone, division, platforms
+MALX	Maliya	hindi_name, regional_name, coordinates, zone, division, platforms
+MAM	Mangal Mahudi	regional_name, platforms
+MAN	Mani Nagar	platforms
+MANA	Mana	regional_name, platforms
+MAND	Mandurai	regional_name, zone, division, platforms
+MANE	Maneswar	platforms
+MANG	Mahanagar	platforms
+MANI	Mani Halt	platforms
+MANK	Manki	regional_name, division, platforms
+MANR	Mansarovar	platforms
+MANS	Mansar	hindi_name, regional_name, coordinates, zone, division, platforms
+MANU	Manu	platforms
+MANW	Manwa	platforms
+MAO	Madgaon	regional_name, division, platforms
+MAP	Morappur	zone, division, platforms
+MAQ	Mangalore Cntl	platforms
+MAR	Mulanur	platforms
+MARD	Mavur Road	hindi_name, regional_name, platforms
+MAS	Mgr Chennai Central	platforms
+MASK	Maisar Khana	regional_name, platforms
+MASS	Mass	district, state, platforms
+MATK	Matyakheri	district, state, hindi_name, coordinates, zone, division, platforms
+MAU	Mau Jn	platforms
+MAUL	Maula Ali	hindi_name, regional_name, zone, division, platforms
+MAUR	Maur	regional_name, platforms
+MAV	Mariammankovil	regional_name, division, platforms
+MAW	Machai Siding	district, state, hindi_name, coordinates, zone, division, platforms
+MAX	Mangudi	hindi_name, regional_name, coordinates, platforms
+MAY	Mariahu	platforms
+MAYA	Makakhad	hindi_name, regional_name, zone, division, platforms
+MAYP	Mayapur	platforms
+MAYR	Mayar	platforms

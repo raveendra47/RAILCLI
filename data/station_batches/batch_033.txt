@@ -1,0 +1,104 @@
+Batch 033 | stations 3201-3300 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: GIL,GILA,GILL,GIM,GIMB,GIMC,GIN,GIO,GIR,GIS,GIT,GIW,GIZ,GJ,GJD,GJH,GJJ,GJL,GJMB,GJN,GJR,GJS,GJT,GJTA,GJUT,GJW,GK,GKA,GKB,GKC,GKD,GKG,GKH,GKHT,GKJ,GKJ2,GKK,GKL,GKM,GKP,GKPE,GKPI,GKT,GKV,GKX,GKY,GLA,GLBA,GLBN,GLD,GLE,GLG,GLGT,GLH,GLI,GLK,GLKN,GLL,GLMA,GLNA,GLP,GLPT,GLTA,GLU,GLV,GLY,GM,GMA,GMAN,GMC,GMD,GMDA,GMDN,GMDP,GME,GMG,GMGM,GMH,GMI,GMIA,GMK,GMM,GMMG,GMN,GMO,GMP,GMR,GMS,GMTO,GMU,GMX,GMZ,GN,GNA,GNAN,GNB,GNC,GNCN,GND,GNDI
+
+code	station_name	missing_fields
+GIL	Gaisal	platforms
+GILA	Ghiala	platforms
+GILL	Gill	regional_name, platforms
+GIM	Gandhidham Jn	hindi_name, regional_name, coordinates, zone, division, platforms
+GIMB	Gandhidham Bg	regional_name, platforms
+GIMC	Gandhidham Cabin	regional_name, zone, division, platforms
+GIN	Ginigera	regional_name, platforms
+GIO	Goriyan	platforms
+GIR	Gainsari Jn	platforms
+GIS	Garhi Sandra	platforms
+GIT	Ghorpuri Transh	regional_name, zone, division, platforms
+GIW	Girdharpur	platforms
+GIZ	Gidam	platforms
+GJ	Gangajhari	regional_name, platforms
+GJD	Gujhandi	platforms
+GJH	Goldinganj	platforms
+GJJ	Gajjelakonda	regional_name, platforms
+GJL	Gajraula Jn	platforms
+GJMB	Ganjmuradabad	platforms
+GJN	Gajner	platforms
+GJR	Gojhariya	hindi_name, regional_name, zone, division, platforms
+GJS	Gajsinghpur	platforms
+GJT	Gannaghatta	regional_name, platforms
+GJTA	Garudijhatia	platforms
+GJUT	Gangsar Jaitu	platforms
+GJW	Gajuwala	platforms
+GK	Gola Gokaranath	platforms
+GKA	Gokhula	platforms
+GKB	Ghataka Varana	platforms
+GKC	Gorakhpur Cant	platforms
+GKD	Gadhakda	regional_name, platforms
+GKG	Gokalgarh	hindi_name, platforms
+GKH	Guskara	platforms
+GKHT	Gram Kharika	platforms
+GKJ	Golakganj	platforms
+GKJ2	Gkj2	hindi_name, regional_name, coordinates, zone, division, platforms
+GKK	Gokak Road	regional_name, platforms
+GKL	Gokulpur	platforms
+GKM	Gundalukamma	regional_name, platforms
+GKP	Gorakhpur Jn	platforms
+GKPE	Gorakhpur East	zone, division, platforms
+GKPI	Gate Karepalli	regional_name, zone, division, platforms
+GKT	Gankhera Halt	regional_name, platforms
+GKV	Gottihalli Halt	regional_name, platforms
+GKX	Ghai Kalan	regional_name, platforms
+GKY	Gorakhpur City	hindi_name, coordinates, zone, division, platforms
+GLA	Garla	regional_name, platforms
+GLBA	Golabai	platforms
+GLBN	Gujran Balwa	platforms
+GLD	Ghelda	regional_name, division, platforms
+GLE	Gajulagudem	regional_name, division, platforms
+GLG	Gulabhganj	platforms
+GLGT	Golaghat	regional_name, platforms
+GLH	Gulaothi	platforms
+GLI	Galsi	platforms
+GLK	Gola Ka Mandir	district, state, hindi_name, coordinates, zone, division, platforms
+GLKN	Gugalwa Kirtan	platforms
+GLL	Gill	district, state, hindi_name, coordinates, zone, division, platforms
+GLMA	Gulma	platforms
+GLNA	Gulana	platforms
+GLP	Gollaprolu	platforms
+GLPT	Goalpara Town	regional_name, platforms
+GLTA	Gahlota	platforms
+GLU	Gullipadu	platforms
+GLV	Gulvanchi	regional_name, division, platforms
+GLY	Gollapally	regional_name, platforms
+GM	Garmadi	regional_name, platforms
+GMA	Gudimetta	hindi_name, regional_name, zone, division, platforms
+GMAN	Gumani	platforms
+GMC	Kanpur Goods Marshal	zone, division, platforms
+GMD	Guramkhedi	platforms
+GMDA	Gumada	platforms
+GMDN	Giri Maidan	platforms
+GMDP	Gramdadpur	platforms
+GME	Gummandev	hindi_name, regional_name, coordinates, zone, division, platforms
+GMG	Gumgaon	regional_name, platforms
+GMGM	Gomangalam	hindi_name, regional_name, platforms
+GMH	Gamharia	platforms
+GMI	Gond Umri	regional_name, platforms
+GMIA	Gumia	platforms
+GMK	Gulma Khola	zone, division, platforms
+GMM	Gumman	platforms
+GMMG	Gram Masagram	zone, division, platforms
+GMN	Goregaon	platforms
+GMO	Gomoh Jn	platforms
+GMP	Garh Madhupur	district, state, hindi_name, coordinates, zone, division, platforms
+GMR	Gahmar	platforms
+GMS	Garhmuktesar	platforms
+GMTO	Gumto	platforms
+GMU	Gauriyamau	platforms
+GMX	Gurmura	platforms
+GMZ	Gumani Hat	zone, division, platforms
+GN	Gopal Nagar	platforms
+GNA	Goneana	regional_name, platforms
+GNAN	Gonda Jn	hindi_name, zone, division, platforms
+GNB	Jnana Bharti Halt	regional_name, platforms
+GNC	Gandhinagar Capital	platforms
+GNCN	Gurla N Cabin	zone, division, platforms
+GND	Govindgarh Malk	platforms
+GNDI	Gondwali	division, platforms

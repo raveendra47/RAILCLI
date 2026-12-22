@@ -1,0 +1,104 @@
+Batch 051 | stations 5001-5100 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: KNLP,KNLS,KNM,KNN,KNNA,KNNK,KNNT,KNO,KNP,KNPL,KNPR,KNPS,KNRA,KNRG,KNRI,KNRN,KNRT,KNRU,KNS,KNSN,KNSR,KNT,KNTR,KNU,KNVH,KNVT,KNW,KNWA,KNWB,KNWF,KNWS,KNWX,KNYR,KNZ,KO,KOA,KOAA,KOD,KODI,KODN,KODR,KOF,KOG,KOH,KOHA,KOHL,KOHR,KOI,KOJ,KOK,KOKA,KOKG,KOL,KOLA,KOLE,KOLG,KOLI,KOLR,KOM,KON,KONA,KONC,KONN,KONY,KOO,KOP,KOPR,KOQ,KORA,KORI,KORL,KOTI,KOTR,KOTT,KOU,KOV,KOVD,KOVH,KOWN,KOX,KOY,KOZ,KP,KPAW,KPB,KPCM,KPD,KPDH,KPE,KPET,KPG,KPGM,KPGS,KPH,KPHH,KPHI,KPHN,KPHR,KPI,KPJ
+
+code	station_name	missing_fields
+KNLP	Kanamalo Palle	regional_name, platforms
+KNLS	Kanalas Jn	regional_name, platforms
+KNM	Kanimahuli	platforms
+KNN	Khanna	platforms
+KNNA	Khinaniyan	platforms
+KNNK	Kanina Khas	platforms
+KNNT	Kunnathur	regional_name, zone, division, platforms
+KNO	Kundgol	regional_name, platforms
+KNP	Khanapur	regional_name, platforms
+KNPL	Kandanur P Vaya	hindi_name, platforms
+KNPR	Kendrapara Road	platforms
+KNPS	Kendposi	platforms
+KNRA	Kachnaria	zone, division, platforms
+KNRG	Kanhargaon Naka	regional_name, platforms
+KNRI	Kunuri	platforms
+KNRN	Kanaroan	platforms
+KNRT	Kuneru	platforms
+KNRU	Konanur	zone, division, platforms
+KNS	Kanchausi	platforms
+KNSN	Karna Subarna	platforms
+KNSR	Kanasar	platforms
+KNT	Kanth	platforms
+KNTR	Kanthariya	hindi_name, regional_name, coordinates, zone, division, platforms
+KNU	Kanjh	regional_name, zone, division, platforms
+KNVH	Kanivehalli	regional_name, platforms
+KNVT	Kinwat	regional_name, platforms
+KNW	Khandwa	platforms
+KNWA	Khandwa (Sc)	hindi_name, coordinates, zone, division, platforms
+KNWB	Khandwa (Wr)	hindi_name, coordinates, zone, division, platforms
+KNWF	Khandwa Jn	hindi_name, zone, division, platforms
+KNWS	Karanwas	zone, division, platforms
+KNWX	Khandwa Yard	district, state, hindi_name, coordinates, zone, division, platforms
+KNYR	Kaniuru Halt	regional_name, platforms
+KNZ	Kalanour	platforms
+KO	Kosgi	platforms
+KOA	Karonda	platforms
+KOAA	Kolkata Chitpur	platforms
+KOD	Kharaghoda	hindi_name, regional_name, zone, division, platforms
+KODI	Kodi	regional_name, platforms
+KODN	Kodumunda	regional_name, platforms
+KODR	Kodinar	regional_name, platforms
+KOF	Marwar Kori	platforms
+KOG	Konnagar	platforms
+KOH	Koteshwar	hindi_name, regional_name, coordinates, zone, division, platforms
+KOHA	Kottakota	hindi_name, regional_name, coordinates, zone, division, platforms
+KOHL	Kohli	regional_name, platforms
+KOHR	Kohir Deccan	regional_name, platforms
+KOI	Khodri	platforms
+KOJ	Kokrajhar	platforms
+KOK	Korukkupet Jn	platforms
+KOKA	Koka	regional_name, platforms
+KOKG	Korukkupet Good	hindi_name, regional_name, coordinates, zone, division, platforms
+KOL	Kolad	division, platforms
+KOLA	Kotla	platforms
+KOLE	Kole	zone, division, platforms
+KOLG	Kaushal Ganj	hindi_name, coordinates, zone, division, platforms
+KOLI	Kesholi	platforms
+KOLR	Kolnur	regional_name, platforms
+KOM	Kodikkalpalaiym	regional_name, zone, division, platforms
+KON	Kudalnagar	regional_name, platforms
+KONA	Kona	platforms
+KONC	Concor Term Kudalnagar	district, state, hindi_name, coordinates, zone, division, platforms
+KONN	Konnur	regional_name, platforms
+KONY	Kisoni	platforms
+KOO	Khusropur	platforms
+KOP	C Shahu M Raj Kolhapur Term	platforms
+KOPR	Kopar Road	platforms
+KOQ	Kuthur	regional_name, platforms
+KORA	Kora	hindi_name, regional_name, coordinates, division, platforms
+KORI	Khori	platforms
+KORL	Kural	hindi_name, regional_name, coordinates, division, platforms
+KOTI	Koti	platforms
+KOTR	Korattur	platforms
+KOTT	Kottur	zone, division, platforms
+KOU	Koduru	regional_name, platforms
+KOV	Kirloskarvadi	platforms
+KOVD	Kolvada	hindi_name, regional_name, coordinates, zone, division, platforms
+KOVH	Kovvada	hindi_name, regional_name, coordinates, platforms
+KOWN	Khowang	regional_name, platforms
+KOX	Kachujor	platforms
+KOY	Kherol	regional_name, platforms
+KOZ	Kosma	platforms
+KP	Kamptee	platforms
+KPAW	Kanchrapara Workshop Gate	zone, division, platforms
+KPB	Kharpokhra	platforms
+KPCM	Kuwarchintawa	platforms
+KPD	Katpadi Jn	platforms
+KPDH	Kapurdha Halt	platforms
+KPE	Kauwapur	platforms
+KPET	Kidderpore East	district, state, hindi_name, coordinates, zone, division, platforms
+KPG	Kopargaon	platforms
+KPGM	Karpurigram	platforms
+KPGS	Kapa Goods Shed	district, state, hindi_name, coordinates, zone, division, platforms
+KPH	Kamepalli	regional_name, zone, division, platforms
+KPHH	Kushalpura Harnaha Halt	platforms
+KPHI	Kothapalli	regional_name, zone, division, platforms
+KPHN	Kopar Khairane	platforms
+KPHR	Khallipur	district, state, hindi_name, coordinates, zone, division, platforms
+KPI	Kalpi	platforms
+KPJ	Kopaganj	hindi_name, coordinates, platforms

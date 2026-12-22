@@ -1,0 +1,13 @@
+﻿Metric,Count
+Total master records,10759
+Unique station codes,10759
+Duplicate station codes,0
+Enrichment records,9889
+Missing district,513
+Missing state,510
+Missing hindi_name,1969
+Missing regional_name,3439
+Missing coordinates,1251
+Missing zone,2029
+Missing division,2452
+Missing platforms,10676

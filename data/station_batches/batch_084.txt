@@ -1,0 +1,104 @@
+Batch 084 | stations 8301-8400 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: RNGR,RNH,RNI,RNIR,RNIS,RNJ,RNJD,RNJP,RNKA,RNL,RNMD,RNN,RNO,RNPO,RNPR,RNQ,RNR,RNRD,RNT,RNTE,RNTL,RNU,RNV,RNW,RNX,RNY,RNZ,ROA,ROB,ROH,ROHA,ROHE,ROHN,ROI,ROK,ROL,ROP,RORA,ROS,ROU,ROZA,RPAN,RPAR,RPB,RPBC,RPD,RPGU,RPH,RPHR,RPI,RPJ,RPK,RPL,RPLY,RPM,RPM-ELS,RPMN,RPMY,RPO,RPP,RPR,RPRD,RPRL,RPSC,RPT,RPUR,RPV,RPWN,RPY,RPZ,RQJ,RQP,RQTS,RR,RRAL,RRB,RRD,RRE,RRGA,RRH,RRI,RRJ,RRL,RRME,RRNH,RRP,RRR,RRS,RRU,RRW,RS,RSA,RSC,RSG,RSH,RSI,RSJ,RSKA,RSLR,RSM
+
+code	station_name	missing_fields
+RNGR	Rainagar	platforms
+RNH	Runkhera	platforms
+RNI	Rangapani	platforms
+RNIR	Rajnarainpur	division, platforms
+RNIS	Ranolishishu	platforms
+RNJ	Runija	platforms
+RNJD	Ranjangaon Rd	platforms
+RNJP	Ranajitpura	hindi_name, regional_name, zone, division, platforms
+RNKA	Runkuta	platforms
+RNL	Ranala	regional_name, platforms
+RNMD	Runnymede	hindi_name, regional_name, coordinates, zone, division, platforms
+RNN	Rajankunti	regional_name, platforms
+RNO	Ranoli	platforms
+RNPO	Ranigaon (Ranipur)	district, state, hindi_name, zone, division, platforms
+RNPR	Rupnarayanpur	platforms
+RNQ	Renukut	platforms
+RNR	Ranibennur	regional_name, platforms
+RNRD	Ranipur Road	platforms
+RNT	Ranthambhore	platforms
+RNTE	Ramanand	platforms
+RNTL	Ranital	platforms
+RNU	Ratnapur	zone, division, platforms
+RNV	Raniwara	platforms
+RNW	Renwal	platforms
+RNX	Ranipatra	platforms
+RNY	Rangiya Jn	platforms
+RNZ	Ramnagar Road	district, state, hindi_name, coordinates, zone, division, platforms
+ROA	Rusera Ghat	platforms
+ROB	Robertson	platforms
+ROH	Roha	hindi_name, regional_name, coordinates, zone, division, platforms
+ROHA	Roha	platforms
+ROHE	Rohe Road	district, state, hindi_name, coordinates, zone, division, platforms
+ROHN	Rohednagar Halt	platforms
+ROI	Reoti	platforms
+ROK	Rohtak Jn	platforms
+ROL	Rajuli	regional_name, platforms
+ROP	Rupsa Jn	platforms
+RORA	Rora	platforms
+ROS	Rajosi	platforms
+ROU	Rourkela	platforms
+ROZA	Roza Jn	zone, division, platforms
+RPAN	Rangapara North	platforms
+RPAR	Rupnagar	regional_name, platforms
+RPB	Rupasibari	regional_name, platforms
+RPBC	Rayanapadu B Cabin	district, state, hindi_name, coordinates, zone, division, platforms
+RPD	Rupaund	platforms
+RPGU	Rasulpurgogamau	platforms
+RPH	Rampur Hat	platforms
+RPHR	Raipur Hariyana	platforms
+RPI	Rupaheli	platforms
+RPJ	Rajpura Jn	platforms
+RPK	Ravalpalli Kala	regional_name, platforms
+RPL	Reddipalle	regional_name, zone, division, platforms
+RPLY	Rupauli	platforms
+RPM	Royapuram	platforms
+RPM-ELS	Royapuram Electric Loco Shed	hindi_name, regional_name, coordinates, zone, division, platforms
+RPMN	Rampurmani Hara	platforms
+RPMY	Royapuram Halt	district, state, hindi_name, coordinates, zone, division, platforms
+RPO	Rawatpur	platforms
+RPP	Ranu Pipri	hindi_name, regional_name, coordinates, division, platforms
+RPR	Raghunathpur	platforms
+RPRD	Rupra Road	platforms
+RPRL	Raparla Halt	platforms
+RPSC	Rudrapur Sidcul Halt	hindi_name, coordinates, platforms
+RPT	Ranippettai	hindi_name, regional_name, zone, division, platforms
+RPUR	Ratanpur	platforms
+RPV	Rajapatti	platforms
+RPWN	Rambhawan Halt	platforms
+RPY	Rupai	hindi_name, regional_name, platforms
+RPZ	Ranapratapnagar	platforms
+RQJ	Raninagar Jalpaigiri	platforms
+RQP	Radhakishorepur	platforms
+RQTS	Rae Bareli Qt	district, state, hindi_name, coordinates, zone, division, platforms
+RR	Richha Road	platforms
+RRAL	Rure Asal	hindi_name, regional_name, platforms
+RRB	Birur Jn	regional_name, platforms
+RRD	Mumbai Reay Road	platforms
+RRE	Rahui Road	platforms
+RRGA	Rangareddy Guda	regional_name, platforms
+RRH	Rura	hindi_name, coordinates, zone, division, platforms
+RRI	Rahuri	platforms
+RRJ	Ramaraju Palli	regional_name, division, platforms
+RRL	Rewral	regional_name, platforms
+RRME	Ranchi Road	platforms
+RRNH	Ramrupnagar	platforms
+RRP	Rairangpur	platforms
+RRR	Rajarampur Halt	district, state, hindi_name, coordinates, zone, division, platforms
+RRS	Raghuraj Singh	platforms
+RRU	Rayaru	platforms
+RRW	Roranwala	regional_name, platforms
+RS	Risia	platforms
+RSA	Risama	platforms
+RSC	Ramganga South	zone, division, platforms
+RSG	Ramsagar	platforms
+RSH	Ratan Shahr	platforms
+RSI	Raisi	platforms
+RSJ	Rayser	platforms
+RSKA	Rajsunakhala	hindi_name, regional_name, platforms
+RSLR	Rasulpur	platforms
+RSM	Rasmara	platforms

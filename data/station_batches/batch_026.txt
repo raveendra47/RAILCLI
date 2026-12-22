@@ -1,0 +1,104 @@
+Batch 026 | stations 2501-2600 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: DJG,DJHR,DJI,DJJ,DJKR,DJL,DJR,DJRZ,DJS,DJX,DK,DKAE,DKB,DKBJ,DKC,DKCH,DKD,DKDE,DKDP,DKE,DKGN,DKGS,DKI,DKJ,DKJB,DKJC,DKJR,DKLU,DKM,DKN,DKNT,DKO,DKPM,DKQ,DKR,DKRA,DKRD,DKS,DKSA,DKT,DKU,DKUR,DKW,DKWA,DKX,DKY,DKZ,DL,DLA,DLB,DLBS,DLC,DLCB,DLCR,DLD,DLDE,DLF,DLGN,DLGS,DLI,DLJ,DLK,DLM,DLMH,DLN,DLNA,DLO,DLP,DLPC,DLPH,DLPI,DLPR,DLPT,DLQ,DLR,DLS-ERS,DLSR,DLTR,DLV,DLW,DLWS,DLX,DLZ,DM,DMA,DMBR,DMC,DMCA,DMD,DME,DMF,DMFS,DMG,DMGN,DMH,DMJ,DMJR,DMK,DML,DMLE
+
+code	station_name	missing_fields
+DJG	Duliajan	regional_name, platforms
+DJHR	Deojhar	platforms
+DJI	Dhoraji	regional_name, platforms
+DJJ	Daijar	hindi_name, zone, division, platforms
+DJKR	Dolaji Ka Khera	platforms
+DJL	Dodajala Lake	regional_name, platforms
+DJR	Domjur	platforms
+DJRZ	Darjeeling Joy Ride	hindi_name, regional_name, division, platforms
+DJS	Dhurant Jwas Halt	platforms
+DJX	Dungripadi	platforms
+DK	Dakor	regional_name, platforms
+DKAE	Dankuni	platforms
+DKB	Dakshin Bari	platforms
+DKBJ	Dahar Ka Balaji	platforms
+DKC	Devarkadre	regional_name, platforms
+DKCH	Dakacha	zone, division, platforms
+DKD	Donakonda	platforms
+DKDE	Dankaur	platforms
+DKDP	Dakshin Durgapur	platforms
+DKE	Dihakho	regional_name, platforms
+DKGN	Dekargaon	hindi_name, regional_name, platforms
+DKGS	Simaria	hindi_name, platforms
+DKI	Dharmkundi	platforms
+DKJ	Dornakal Jn	platforms
+DKJB	Dornakal Bye Pass	regional_name, zone, division, platforms
+DKJC	Dornakal Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+DKJR	Dhekiajili Road	regional_name, platforms
+DKLU	Doikallu	platforms
+DKM	Dikom	regional_name, platforms
+DKN	Devangonthi	regional_name, platforms
+DKNT	Dakaniya Talav	platforms
+DKO	Devakottai Road	platforms
+DKPM	Dekapam	hindi_name, regional_name, coordinates, zone, division, platforms
+DKQ	Dhani Kasar	zone, division, platforms
+DKR	Dekpura Halt	platforms
+DKRA	Dhuankheri	platforms
+DKRD	Mumbai Dockyard Road	platforms
+DKS	Darekasa	regional_name, platforms
+DKSA	Draksharama	hindi_name, regional_name, coordinates, platforms
+DKT	Dhulkot	platforms
+DKU	Dumri Khurd	regional_name, platforms
+DKUR	Dokur	regional_name, zone, division, platforms
+DKW	Dhanakwada	regional_name, platforms
+DKWA	Dokwa	platforms
+DKX	Dudhwakhara	platforms
+DKY	Dhoki	regional_name, platforms
+DKZ	Delhi Kishanganj	platforms
+DL	Daladi	regional_name, platforms
+DLA	Doulta	zone, division, platforms
+DLB	Daulatabad	regional_name, platforms
+DLBS	Durg Link Block	district, state, hindi_name, coordinates, zone, division, platforms
+DLC	Dalmera	platforms
+DLCB	Durg Link Cabin	zone, division, platforms
+DLCR	Dullabcherra	regional_name, platforms
+DLD	Dalauda	platforms
+DLDE	Daldali	regional_name, platforms
+DLF	Dalan	platforms
+DLGN	Dhalgaon	regional_name, platforms
+DLGS	Duklangia	regional_name, zone, division, platforms
+DLI	Old Delhi	platforms
+DLJ	Dhola Jn	platforms
+DLK	Dalkhola	platforms
+DLM	Daskalgram	platforms
+DLMH	Dhaulimuhan	platforms
+DLN	Dildarnagar Jn	platforms
+DLNA	Dhelana	hindi_name, zone, division, platforms
+DLO	Dalgaon	platforms
+DLP	Dalpatpur	platforms
+DLPC	Daulatpur Chowk	hindi_name, platforms
+DLPH	Daulatpur Hat	platforms
+DLPI	Indrapuri	division, platforms
+DLPR	Dayalpur	platforms
+DLPT	Dulakhapatna	platforms
+DLQ	Dalelnagar	platforms
+DLR	Dullahapur	platforms
+DLS-ERS	Ernakulam Diesel Loco Shed	hindi_name, regional_name, coordinates, zone, division, platforms
+DLSR	Dalhogi Road	regional_name, platforms
+DLTR	Daulatpur Halt	hindi_name, coordinates, zone, division, platforms
+DLV	Dolavali	platforms
+DLW	Dilwa	platforms
+DLWS	Varanasi Diesel Loco Works	district, state, hindi_name, coordinates, zone, division, platforms
+DLX	Dalimgaon	platforms
+DLZ	Dholbaja	platforms
+DM	Dimow	district, state, hindi_name, coordinates, zone, division, platforms
+DMA	Damodar Junction	platforms
+DMBR	Dumri Bihar	platforms
+DMC	Dhemaji	regional_name, platforms
+DMCA	Damaracherla	regional_name, zone, division, platforms
+DMD	Dharmadam	platforms
+DME	Damnagar	regional_name, platforms
+DMF	Dumerta	platforms
+DMFS	Dimapur Sliding Fs	state, hindi_name, coordinates, zone, division, platforms
+DMG	Domingarh	platforms
+DMGN	Dhamalgaon	regional_name, platforms
+DMH	Dauram Madhpura	platforms
+DMJ	Dharmaj	hindi_name, regional_name, coordinates, division, platforms
+DMJR	Domjur Road	platforms
+DMK	Dilmili	platforms
+DML	Dharamtul	regional_name, platforms
+DMLE	Dumurdaha	platforms

@@ -1,0 +1,104 @@
+Batch 018 | stations 1701-1800 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: BXK,BXL,BXLL,BXM,BXN,BXO,BXP,BXQ,BXR,BXS,BXT,BXW,BXY,BY,BYC,BYC2,BYD,BYE,BYH,BYHA,BYK,BYKT,BYL,BYM,BYN,BYNR,BYO,BYP,BYP1,BYPA,BYPL,BYPW,BYPY,BYQ,BYR,BYS,BYSA,BYT,BYX,BYXA,BYY,BYZA,BZ,BZAW,BZAY,BZB,BZC,BZE,BZG,BZGT,BZJT,BZK,BZL,BZLE,BZM,BZN,BZO,BZR,BZS,BZU,BZY,BZZ,C,CAA,CABN,CAE,CAER,CAF,CAG,CAI,CAIR,CAJ,CAL,CAM,CAMU,CAN,CAO,CAP,CAPA,CAPC,CAPE,CAPG,CAR,CARD,CAS,CASA,CAT,CATA,CATD,CAZ,CBD,CBE,CBEE,CBF,CBG,CBH,CBJ,CBK,CBKB,CBM
+
+code	station_name	missing_fields
+BXK	Bandarkhal	regional_name, platforms
+BXL	Bheduasol	platforms
+BXLL	Billi	platforms
+BXM	Belrayan	platforms
+BXN	Bayana Jn	platforms
+BXO	Boparai	hindi_name, regional_name, platforms
+BXP	Barpathar	regional_name, platforms
+BXQ	Brundamal	platforms
+BXR	Buxar	platforms
+BXS	Pichandarkovil	regional_name, platforms
+BXT	Bamanhat	platforms
+BXW	Burdwan	hindi_name, regional_name, coordinates, zone, division, platforms
+BXY	Bordahi	platforms
+BY	Byculla	platforms
+BYC	Bellary Cant	regional_name, platforms
+BYC2	Ballari Cantt	hindi_name, regional_name, zone, division, platforms
+BYD	Byadgi	regional_name, platforms
+BYE	Bansi Bohera	platforms
+BYH	Bhiti	platforms
+BYHA	Barya Ram	platforms
+BYK	Bastakulha	district, state, hindi_name, coordinates, zone, division, platforms
+BYKT	Burakayalakota	hindi_name, regional_name, coordinates, zone, division, platforms
+BYL	Belha	platforms
+BYM	Bheramara Jn	district, state, hindi_name, coordinates, zone, division, platforms
+BYN	Banahi	platforms
+BYNR	Mookambika Road	regional_name, division, platforms
+BYO	Bayaluvaddigeri	regional_name, zone, division, platforms
+BYP	Baijnathpur	platforms
+BYP1	Baiyappanahalli Yard	hindi_name, regional_name, coordinates, zone, division, platforms
+BYPA	Baiyyappanahalli	hindi_name, regional_name, zone, division, platforms
+BYPL	Baiyyappanahali	platforms
+BYPW	Baiyyappanahali West Cabin	district, state, hindi_name, coordinates, zone, division, platforms
+BYPY	Baiyyappanahalli Yard Cabin	regional_name, zone, division, platforms
+BYQ	Bahai	platforms
+BYR	Bhayandar	platforms
+BYS	Barsali	platforms
+BYSA	Basulyasutahata	platforms
+BYT	Bhatapara	platforms
+BYX	Bolanikhadan	hindi_name, regional_name, platforms
+BYXA	Betgara	platforms
+BYY	Byree	platforms
+BYZA	Begunia	hindi_name, regional_name, platforms
+BZ	Bharur	regional_name, platforms
+BZAW	Vijaywada West	district, state, hindi_name, coordinates, zone, division, platforms
+BZAY	Vijayawada Yard	hindi_name, regional_name, coordinates, zone, division, platforms
+BZB	Barra Bazar	platforms
+BZC	Beliator	platforms
+BZE	Baseria	platforms
+BZG	Bilga	regional_name, platforms
+BZGT	Bazurghat	regional_name, platforms
+BZJT	Bazida Jatan	platforms
+BZK	Bhaini Khurd	platforms
+BZL	Belanagar	platforms
+BZLE	Bazarsau	platforms
+BZM	Bhimsen	platforms
+BZN	Bagnan	platforms
+BZO	Barsola	platforms
+BZR	Bisra	platforms
+BZS	Bansjora	platforms
+BZU	Betul	platforms
+BZY	Basai	platforms
+BZZ	Bagdigi Halt	district, state, hindi_name, coordinates, zone, division, platforms
+C	Kidderpore Dock	district, state, hindi_name, coordinates, zone, division, platforms
+CAA	Chakia	platforms
+CABN	Bhilai Cabin	zone, division, platforms
+CAE	Chandameta	district, state, hindi_name, coordinates, zone, division, platforms
+CAER	Chhanera	platforms
+CAF	Chanda Fort	regional_name, platforms
+CAG	Chhabra Gugor	platforms
+CAI	Chanpatia	platforms
+CAIR	Ajaibpur	hindi_name, coordinates, zone, division, platforms
+CAJ	Chakraj Mal	platforms
+CAL	Howrah Jn	district, state, hindi_name, coordinates, zone, division, platforms
+CAM	Chhota Ambana	platforms
+CAMU	Chamua	platforms
+CAN	Kannur	platforms
+CAO	Chauradano	platforms
+CAP	Chatrapur	platforms
+CAPA	Chhapra Jn	hindi_name, zone, division, platforms
+CAPC	Chatrapur Court	platforms
+CAPE	Kanyakumari	division, platforms
+CAPG	Chapaguri	platforms
+CAR	Chunar	platforms
+CARD	Charudu	hindi_name, regional_name, coordinates, zone, division, platforms
+CAS	Chas Road	platforms
+CASA	Chhansara	regional_name, platforms
+CAT	Chattar Hat	platforms
+CATA	Chhata Aschaura	platforms
+CATD	Chataud	platforms
+CAZ	Chauhani	platforms
+CBD	Changrabandha	platforms
+CBE	Coimbatore Jn	zone, division, platforms
+CBEE	Coimbatore	hindi_name, regional_name, coordinates, zone, division, platforms
+CBF	Coimbatore North	zone, division, platforms
+CBG	Charbhuja Road	platforms
+CBH	Chaube	platforms
+CBJ	Clutter Buck Ganj	platforms
+CBK	Chachaura Binaganj	platforms
+CBKB	Concor Siding Bgkt	district, state, hindi_name, coordinates, zone, division, platforms
+CBM	Cumbum	regional_name, platforms

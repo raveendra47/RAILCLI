@@ -1308,7 +1308,16 @@ def build_map_data(
         edges.add((min(ia, ib), max(ia, ib)))
 
     write_json(output_dir / "data" / "map-nodes.json", {"stations": nodes})
-    write_json(output_dir / "data" / "map-edges.json", {"edges": [list(e) for e in sorted(edges)]})
+    edge_list = [list(e) for e in sorted(edges)]
+    # Real track geometry per edge (HOTOSM-matched offline via
+    # scripts/match_hotosm_routes.py); aligned with edge_list, null = straight line.
+    edge_geom = [None] * len(edge_list)
+    geom_src = REFERENCE_DATA / "map-edge-geom.json"
+    if geom_src.exists():
+        geoms_by_pair = read_json(geom_src).get("geoms") or {}
+        for i, (ia, ib) in enumerate(edge_list):
+            edge_geom[i] = geoms_by_pair.get(f"{nodes[ia][0]}|{nodes[ib][0]}")
+    write_json(output_dir / "data" / "map-edges.json", {"edges": edge_list, "edgeGeom": edge_geom})
 
     # State/UT boundaries (Natural Earth, public domain; prepared by
     # scripts/prepare_india_boundaries.py). Optional: map draws without it.
@@ -1318,7 +1327,8 @@ def build_map_data(
     else:
         print("warning: india-states-simplified.geojson missing; state borders skipped")
 
-    print(f"map data: {len(nodes)} nodes, {len(edges)} edges")
+    print(f"map data: {len(nodes)} nodes, {len(edges)} edges, "
+          f"{sum(1 for g in edge_geom if g)} with track geometry")
 
 
 def build(

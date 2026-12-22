@@ -1,0 +1,104 @@
+Batch 095 | stations 9401-9500 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: SUNR,SUNW,SUP,SUPP,SUPR,SUQ,SUR,SURC,SURH,SURI,SURL,SURM,SURP,SURR,SUT,SUU,SUW,SUX,SUZ,SV,SVA,SVB,SVC,SVD,SVDC,SVDK,SVE,SVF,SVG,SVGA,SVGL,SVH,SVHE,SVI,SVJ,SVJR,SVK,SVKD,SVKS,SVL,SVLI,SVM,SVN,SVNR,SVO,SVPH,SVPI,SVPM,SVPR,SVQ,SVR,SVRP,SVRY,SVS,SVT,SVTN,SVU,SVUR,SVV,SVW,SVX,SVZ,SW,SWA,SWAR,SWC,SWCR,SWD,SWDE,SWDV,SWE,SWF,SWG,SWI,SWJ,SWLN,SWM,SWMD,SWMM,SWNI,SWNR,SWO,SWPR,SWQ,SWR,SWRT,SWS,SWT,SWU,SWV,SWW,SWX,SWZ,SXA,SXB,SXC,SXD,SXE,SXF,SXH
+
+code	station_name	missing_fields
+SUNR	Surendranagar	platforms
+SUNW	Surendra Nagar (W) Cabin	regional_name, zone, division, platforms
+SUP	Shrungavarpukta	platforms
+SUPP	Uppalapadu	hindi_name, regional_name, platforms
+SUPR	Surajpur	hindi_name, zone, division, platforms
+SUQ	Sulakarai	hindi_name, regional_name, coordinates, zone, division, platforms
+SUR	Solapur Jn	platforms
+SURC	Sholapur Cb	hindi_name, regional_name, coordinates, zone, division, platforms
+SURH	Sukhra	district, state, hindi_name, coordinates, zone, division, platforms
+SURI	Siuri	platforms
+SURL	Sureli	platforms
+SURM	Solapur Jn	district, state, hindi_name, coordinates, zone, division, platforms
+SURP	Suratpura	platforms
+SURR	Surera	hindi_name, coordinates, platforms
+SUT	Sutlana	platforms
+SUU	Sulur Road	zone, division, platforms
+SUW	Sukhisewaniyan	platforms
+SUX	Sudiyur	regional_name, platforms
+SUZ	Subansiri	hindi_name, regional_name, coordinates, platforms
+SV	Siwan Jn	platforms
+SVA	Suwasra	platforms
+SVB	Savni	regional_name, platforms
+SVC	Siwan Kachari	platforms
+SVD	Sarwari	regional_name, platforms
+SVDC	Sivadevunichkla	division, platforms
+SVDK	S M V D Katra	platforms
+SVE	Mumbai Sewri	hindi_name, platforms
+SVF	Sri Venkataperu	zone, division, platforms
+SVG	Sawalgi	regional_name, platforms
+SVGA	Sivaganga	platforms
+SVGL	Shrivagilu	regional_name, zone, division, platforms
+SVH	Sonadanga	platforms
+SVHE	Sisvinhalli	regional_name, platforms
+SVI	Sagarpali	platforms
+SVJ	Sajiyavadar	hindi_name, regional_name, zone, division, platforms
+SVJR	Shivajinagar	platforms
+SVK	Sivarakottai	regional_name, zone, division, platforms
+SVKD	Savar Kundla	regional_name, platforms
+SVKS	Sivakasi	platforms
+SVL	Sevaliya	regional_name, platforms
+SVLI	Savli	hindi_name, regional_name, zone, division, platforms
+SVM	Sanverdam Chuch	platforms
+SVN	Sivungaon	regional_name, platforms
+SVNR	Savanur	regional_name, platforms
+SVO	Sanvrad	platforms
+SVPH	Shivpur Halt	zone, division, platforms
+SVPI	Shivpuri	platforms
+SVPM	S Venkteswrpalm	platforms
+SVPR	Srivilliputtur	platforms
+SVQ	Sivok	platforms
+SVR	Sevvapet Road	platforms
+SVRP	Shivanarayanpur	platforms
+SVRY	Savri	district, state, hindi_name, coordinates, zone, division, platforms
+SVS	Srinivaspur	regional_name, platforms
+SVT	Shivpura	platforms
+SVTN	Shivathan	regional_name, zone, division, platforms
+SVU	Shivrajpur	hindi_name, regional_name, coordinates, zone, division, platforms
+SVUR	Sevur	regional_name, platforms
+SVV	Srivaikuntam	regional_name, platforms
+SVW	Shivni Shivapur	regional_name, platforms
+SVX	Savarda	division, platforms
+SVZ	Sarai Harkhu	platforms
+SW	Sehramau	division, platforms
+SWA	Sahjanwa	platforms
+SWAR	Sewar	platforms
+SWC	Shivrampur	platforms
+SWCR	Simen Chapari	hindi_name, regional_name, coordinates, zone, division, platforms
+SWD	Sanawad	platforms
+SWDE	Siwaha	platforms
+SWDV	Seawoods   Darave	platforms
+SWE	Siwaith	platforms
+SWF	Sathin Road	platforms
+SWG	Sidhwan	regional_name, platforms
+SWI	Swamimalai	regional_name, platforms
+SWJ	Siajuli	hindi_name, regional_name, coordinates, platforms
+SWLN	Surwadi	district, state, hindi_name, coordinates, platforms
+SWM	Sawai Madhopur	platforms
+SWMD	Sawai Madhopur D	hindi_name, zone, division, platforms
+SWMM	Sawai Mdhopr Jn	hindi_name, coordinates, zone, division, platforms
+SWNI	Siwani	platforms
+SWNR	Sewa Nagar	platforms
+SWO	Sonwara	platforms
+SWPR	Sewapuri	platforms
+SWQ	Sangwi	hindi_name, regional_name, platforms
+SWR	Sonua	platforms
+SWRT	Sahawar Town	platforms
+SWS	Suwansa	platforms
+SWT	Shivwala Tehu	platforms
+SWU	Sanaura	regional_name, zone, division, platforms
+SWV	Sawantwadi Road	division, platforms
+SWW	Shahanagar Timarua	platforms
+SWX	Saidanwala	regional_name, platforms
+SWZ	Siora	district, state, hindi_name, coordinates, zone, division, platforms
+SXA	Sagphata	zone, division, platforms
+SXB	Sambre	regional_name, platforms
+SXC	Sondalia	platforms
+SXD	Siduli	platforms
+SXE	Sila Kheri Halt	platforms
+SXF	Sobhapur	division, platforms
+SXH	Shingatgeri	district, state, hindi_name, coordinates, zone, division, platforms

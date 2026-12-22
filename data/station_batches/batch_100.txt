@@ -1,0 +1,104 @@
+Batch 100 | stations 9901-10000 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: TPQ,TPT,TPTN,TPTY,TPU,TPV,TPW,TPY,TPYS,TPZ,TQA,TQB,TQL,TQM,TQN,TQR,TR,TRA,TRAH,TRAN,TRB,TRBE,TRDI,TRE,TRF,TRG,TRJ,TRK,TRKR,TRL,TRM,TRMN,TRN,TRNA,TRNL,TRO,TRP,TRPL,TRPT,TRR,TRS,TRSR,TRT,TRTH,TRTR,TRV,TRVL,TRVZ,TRW,TRWT,TRX,TRZ,TSA,TSAH,TSD,TSF,TSG,TSH,TSI,TSK,TSKG,TSL,TSM,TSR,TSS,TT,TTB,TTH,TTI,TTL,TTLA,TTN,TTO,TTP,TTPT,TTQ,TTR,TTRA,TTU,TTW,TTZ,TU,TUA,TUD,TUG,TUH,TUJ,TUL,TULI,TUM,TUN,TUNG,TUNI,TUP,TUR,TUV,TUVR,TUWA,TUX,TUY
+
+code	station_name	missing_fields
+TPQ	Topokal	platforms
+TPT	Tirupattur Jn	zone, division, platforms
+TPTN	Tiruchirapali Town	platforms
+TPTY	Tirupati Main	platforms
+TPU	Tanakpur	platforms
+TPV	Tinpheria	platforms
+TPW	Tirupati West Halt	regional_name, platforms
+TPY	Tadakalpudi	regional_name, platforms
+TPYS	Tirupati Work S	district, state, hindi_name, coordinates, zone, division, platforms
+TPZ	Tapri Jn	platforms
+TQA	Takia	platforms
+TQB	Tarangambadi	district, state, zone, division, platforms
+TQL	Theh Qalandar	regional_name, platforms
+TQM	Telam	hindi_name, regional_name, platforms
+TQN	Tikunia	platforms
+TQR	Tektar	platforms
+TR	Taru	regional_name, platforms
+TRA	Tangra	platforms
+TRAH	Taranga Hill	hindi_name, regional_name, zone, division, platforms
+TRAN	Torang	platforms
+TRB	Tiruverumbur	regional_name, platforms
+TRBE	Tarabari	regional_name, platforms
+TRDI	Tirodi	platforms
+TRE	Tikri	platforms
+TRF	Taropa	hindi_name, regional_name, coordinates, zone, division, platforms
+TRG	Tarighat	platforms
+TRJ	Tariasujan	platforms
+TRK	Tirukoilur	regional_name, platforms
+TRKR	Turekala Road	platforms
+TRL	Tiruvallur	platforms
+TRM	Tirunagesvaram	regional_name, platforms
+TRMN	Taramani	platforms
+TRN	Taraon	platforms
+TRNA	Torna	hindi_name, regional_name, coordinates, zone, division, platforms
+TRNL	Tirunelveli Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+TRO	Tirora	regional_name, platforms
+TRP	Tarapur Jn	hindi_name, regional_name, coordinates, platforms
+TRPL	Tripal Halt	platforms
+TRPT	Tirupparaithuri	district, state, hindi_name, coordinates, zone, division, platforms
+TRR	Taraori	platforms
+TRS	Tarsarai	platforms
+TRSR	Tarsai	regional_name, platforms
+TRT	Tiruttani	platforms
+TRTH	Tirth	district, state, hindi_name, coordinates, zone, division, platforms
+TRTR	Triupunittura	zone, division, platforms
+TRV	Tarva	hindi_name, regional_name, coordinates, zone, division, platforms
+TRVL	Tiruvalla	zone, division, platforms
+TRVZ	Tiruvizha	regional_name, zone, division, platforms
+TRW	Tarsod	zone, division, platforms
+TRWT	Taravata	platforms
+TRX	Tirumani	regional_name, zone, division, platforms
+TRZ	Tolra	platforms
+TSA	Tisua	platforms
+TSAH	Tata Sijua Halt	platforms
+TSD	Tahsil Bhadra	platforms
+TSF	Tahsil Fatehpur	platforms
+TSG	Sitapur City (Thomasganj)	zone, division, platforms
+TSH	Talshahi	district, state, hindi_name, coordinates, zone, division, platforms
+TSI	Tenkasi Jn	platforms
+TSK	Tinsukia Jn	regional_name, platforms
+TSKG	Tinsukia Goods	district, state, hindi_name, coordinates, zone, division, platforms
+TSL	Taksal	platforms
+TSM	Traisamadh	district, state, hindi_name, coordinates, zone, division, platforms
+TSR	Tsunduru	platforms
+TSS	Talli Saidasahu	regional_name, platforms
+TT	Titte	regional_name, platforms
+TTB	Titabar	regional_name, platforms
+TTH	Tirumlai Hls Oa	district, state, hindi_name, coordinates, zone, division, platforms
+TTI	Turtipar	platforms
+TTL	Tiruttangal	platforms
+TTLA	Tetelia	regional_name, platforms
+TTN	Tulsitanr	zone, division, platforms
+TTO	Tarn Taran	hindi_name, platforms
+TTP	Tiruturaipdi Jn	platforms
+TTPT	Talcher Thermal	hindi_name, regional_name, platforms
+TTQ	Thathankulam	regional_name, platforms
+TTR	Tiptur	regional_name, platforms
+TTRA	Tintoda	hindi_name, regional_name, zone, division, platforms
+TTU	Tettu	platforms
+TTW	Titwa	platforms
+TTZ	Tukaithad	division, platforms
+TU	Tadipatri	regional_name, platforms
+TUA	Tirunnavaya	regional_name, platforms
+TUD	Talodhi Road	regional_name, platforms
+TUG	Thalangai	regional_name, platforms
+TUH	Turbhe	platforms
+TUJ	Tanijan	hindi_name, regional_name, coordinates, platforms
+TUL	Tiraldih	platforms
+TULI	Tuli	state, hindi_name, zone, division, platforms
+TUM	Tulsigam	hindi_name, regional_name, zone, division, platforms
+TUN	Tohana	platforms
+TUNG	Tung	platforms
+TUNI	Tuni	platforms
+TUP	Tiruppur	zone, division, platforms
+TUR	Turki	platforms
+TUV	Tuvvur	platforms
+TUVR	Turavur	zone, division, platforms
+TUWA	Tuwa	regional_name, platforms
+TUX	Tunia	platforms
+TUY	Thiruthuraiyur	regional_name, platforms

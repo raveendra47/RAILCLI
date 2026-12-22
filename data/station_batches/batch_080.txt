@@ -1,0 +1,104 @@
+Batch 080 | stations 7901-8000 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: PTAG,PTB,PTBY,PTCR,PTD,PTE,PTF,PTG,PTH,PTHD,PTHL,PTI,PTJ,PTK,PTKC,PTKD,PTKN,PTKP,PTKR,PTLD,PTLI,PTLR,PTM,PTMS,PTN,PTNR,PTP,PTPL,PTPR,PTPU,PTQT,PTR,PTRA,PTRD,PTRE,PTRJ,PTRL,PTRT,PTRU,PTS,PTSC,PTT,PTTN,PTU,PTWA,PTX,PTYR,PTZ,PU,PUA,PUC,PUD,PUDI,PUDR,PUE,PUF,PUG,PUHT,PUK,PUL,PUM,PUMU,PUN,PUO,PUPR,PUQ,PURA,PURI,PUS,PUSA,PUT,PUU,PUV,PUW,PUWA,PUX,PUY,PV,PVD,PVG,PVI,PVL,PVM,PVN,PVP,PVPT,PVR,PVRD,PVU,PVZ,PW,PWA,PWBN,PWI,PWK,PWKP,PWL,PWO,PWR,PWS
+
+code	station_name	missing_fields
+PTAG	Panotiya	hindi_name, coordinates, zone, division, platforms
+PTB	Pattambi	platforms
+PTBY	Puttaparthi Oa	hindi_name, regional_name, coordinates, zone, division, platforms
+PTCR	Patan Cheru	hindi_name, regional_name, coordinates, zone, division, platforms
+PTD	Petlad Jn	hindi_name, regional_name, platforms
+PTE	Patiala Cant	regional_name, platforms
+PTF	Palta	platforms
+PTG	Patna Ghat	division, platforms
+PTH	Patranga	platforms
+PTHD	Patohan	platforms
+PTHL	Pantihal	platforms
+PTI	Patiali	platforms
+PTJ	Podanur Jn	zone, division, platforms
+PTK	Pathankot	regional_name, platforms
+PTKC	Pathankot Cantt	platforms
+PTKD	Patharkandi	regional_name, platforms
+PTKN	Pathankot Junction Ng	hindi_name, regional_name, coordinates, zone, division, platforms
+PTKP	Potkapalli	regional_name, platforms
+PTKR	Patipukur	platforms
+PTLD	Patiladaha	regional_name, platforms
+PTLI	Pathauli	platforms
+PTLR	Putlur Halt	platforms
+PTM	Padalam	regional_name, platforms
+PTMS	Pattabiram Military	regional_name, platforms
+PTN	Patan	regional_name, platforms
+PTNR	Patel Nagar	platforms
+PTP	Patal Pani	platforms
+PTPL	Petrapol	zone, division, platforms
+PTPR	Pratabpur Halt	platforms
+PTPU	Prattiapadu	zone, division, platforms
+PTQT	Panipat Qts	district, state, hindi_name, coordinates, zone, division, platforms
+PTR	Patdi	hindi_name, regional_name, zone, division, platforms
+PTRA	Patra	district, state, hindi_name, platforms
+PTRD	Pataudi Road	platforms
+PTRE	Patara	platforms
+PTRJ	Patti Rajpura Halt	platforms
+PTRL	Pathrala	regional_name, platforms
+PTRT	Pathrot	hindi_name, regional_name, platforms
+PTRU	Patratu	platforms
+PTS	Patansaongi	regional_name, platforms
+PTSC	Parichaa Therma	zone, division, platforms
+PTT	Putalapattu	regional_name, platforms
+PTTN	Pattan	district, state, platforms
+PTU	Partur	regional_name, platforms
+PTWA	Patwara	platforms
+PTX	Pata	district, state, hindi_name, coordinates, zone, division, platforms
+PTYR	Patiyara	platforms
+PTZ	Patsul	regional_name, division, platforms
+PU	Patchur	regional_name, platforms
+PUA	Pulla	platforms
+PUC	Puduchatiram	regional_name, platforms
+PUD	Phanda	platforms
+PUDI	Pudi	platforms
+PUDR	Podur	hindi_name, regional_name, zone, division, platforms
+PUE	Palari	platforms
+PUF	Pauta	platforms
+PUG	Punggudi	regional_name, platforms
+PUHT	Pushkar Terminus	platforms
+PUK	Pudukad	zone, division, platforms
+PUL	Rampura Phul	regional_name, platforms
+PUM	Pallippuram	regional_name, platforms
+PUMU	Penumarru	platforms
+PUN	Pundi	platforms
+PUO	Pir Umrod	platforms
+PUPR	Punnapra	division, platforms
+PUQ	Puranigudam	regional_name, platforms
+PURA	Pura Halt	hindi_name, zone, division, platforms
+PURI	Puri	platforms
+PUS	Phusro	platforms
+PUSA	Pusla	regional_name, platforms
+PUT	Puttur	platforms
+PUU	Punalur	platforms
+PUV	Khudiram B Pusa	hindi_name, coordinates, zone, division, platforms
+PUW	Patuwas Mehrana	platforms
+PUWA	Pauwara Halt	platforms
+PUX	Parasia	platforms
+PUY	Phulaguri	regional_name, platforms
+PV	Pallavaram	platforms
+PVD	Peddavadiapudi	platforms
+PVG	Pavagarh	hindi_name, regional_name, coordinates, zone, division, platforms
+PVI	Peravurani	platforms
+PVL	Pasupatikovil	regional_name, platforms
+PVM	Pattaravkkam	platforms
+PVN	Pavunur	regional_name, platforms
+PVP	Parvatipuram	platforms
+PVPT	Parvatipuram Tn	platforms
+PVR	Pandharpur	platforms
+PVRD	Piravam Road	zone, division, platforms
+PVU	Paravur	zone, division, platforms
+PVZ	Parvezpur	platforms
+PW	Pirwa	platforms
+PWA	Powai	regional_name, platforms
+PWBN	Pawai Brohmasthan Halt	platforms
+PWI	Padwaniya	hindi_name, regional_name, coordinates, zone, division, platforms
+PWK	Pipariya Kalan	platforms
+PWKP	Pawani Kamarpur	hindi_name, coordinates, zone, division, platforms
+PWL	Palwal	platforms
+PWO	Perambur Works	hindi_name, regional_name, coordinates, zone, division, platforms
+PWR	Pilwal Road	hindi_name, regional_name, zone, division, platforms
+PWS	Phulwari Sharif	platforms

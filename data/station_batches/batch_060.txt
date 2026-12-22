@@ -1,0 +1,104 @@
+Batch 060 | stations 5901-6000 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: MAZ,MB,MBA,MBB,MBC,MBCA,MBCB,MBCT,MBD,MBE,MBF,MBG,MBGA,MBH,MBI,MBL,MBM,MBNL,MBNR,MBO,MBP,MBQ,MBS,MBSK,MBT,MBU,MBV,MBW,MBWC,MBY,MC,MCA,MCC,MCE,MCF,MCI,MCJ,MCL,MCLA,MCLE,MCN,MCO,MCPE,MCPK,MCPT,MCQ,MCRD,MCS,MCSC,MCSK,MCU,MCV,MCVM,MCY,MCZ,MD,MDA,MDB,MDBP,MDC,MDCR,MDD,MDDG,MDDP,MDE,MDF,MDG,MDGB,MDGR,MDH,MDHA,MDJ,MDJN,MDKD,MDKI,MDKL,MDKM,MDKU,MDL,MDLA,MDLE,MDLL,MDLM,MDN,MDNP,MDNR,MDP,MDPA,MDPB,MDPD,MDPI,MDPJ,MDPLI,MDPR,MDR,MDRA,MDRR,MDRW,MDS,MDSA
+
+code	station_name	missing_fields
+MAZ	Mangra	platforms
+MB	Moradabad	platforms
+MBA	Mahoba	platforms
+MBB	Murshidabad	platforms
+MBC	Mahananda Bridge	platforms
+MBCA	Mahananda A Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+MBCB	Mahananda B Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+MBCT	Moradabad City	hindi_name, coordinates, zone, division, platforms
+MBD	Mustabada	platforms
+MBE	Mirzapur Bankipur	platforms
+MBF	Munabao	platforms
+MBG	Maibang	regional_name, platforms
+MBGA	Marwar Bagra	platforms
+MBH	Mobha Road	hindi_name, regional_name, coordinates, division, platforms
+MBI	Madhubani	platforms
+MBL	Manubolu	platforms
+MBM	Mambalam	platforms
+MBNL	Marwar Bhinmal	platforms
+MBNR	Mahbubnagar	regional_name, platforms
+MBO	Mairabari	regional_name, platforms
+MBP	Mohibullapur	platforms
+MBQ	Mumbra	platforms
+MBS	Madhosingh	platforms
+MBSK	Marwar Balia	platforms
+MBT	Marwar Birthi	platforms
+MBU	Melpattam Bakkam	regional_name, platforms
+MBV	Mirzapur Bachhaud	platforms
+MBW	Malwara	platforms
+MBWC	Moradabad West	zone, division, platforms
+MBY	Mandi Dabwali	platforms
+MC	Mandapam Camp	regional_name, platforms
+MCA	Mecheda	platforms
+MCC	Mumbai Central	hindi_name, regional_name, coordinates, zone, division, platforms
+MCE	Mochia	district, state, zone, division, platforms
+MCF	Manik Chauree Halt	platforms
+MCI	Manchiryal	platforms
+MCJ	Manjattidal	regional_name, platforms
+MCL	Madimangalam	regional_name, platforms
+MCLA	Macherla	platforms
+MCLE	Manchili	platforms
+MCN	Mukundarayapurm	regional_name, platforms
+MCO	Motihari Court	platforms
+MCPE	Marwar Chapri	platforms
+MCPK	Chepauk	platforms
+MCPT	Chintadripet	platforms
+MCQ	Mirchadhori	platforms
+MCRD	Mecheri Road	zone, division, platforms
+MCS	Mancheswar	platforms
+MCSC	Chhatarpur	hindi_name, platforms
+MCSK	Maheshpur Halt	hindi_name, coordinates, zone, division, platforms
+MCU	Mulacalacheruvu	regional_name, platforms
+MCV	Macharya	platforms
+MCVM	Machavaram	platforms
+MCY	Machriawan	platforms
+MCZ	Mahabuang	platforms
+MD	Madar	hindi_name, division, platforms
+MDA	Mandhana Jn	platforms
+MDB	Mandor	platforms
+MDBP	Madhabpur	platforms
+MDC	Makardaha	platforms
+MDCR	Masaudhi Court Halt	platforms
+MDD	Malad	platforms
+MDDG	Malad Gaon	platforms
+MDDP	Mandi Dip	platforms
+MDE	Makhdumpur Gaya	platforms
+MDF	Muradi	platforms
+MDG	Mandal Ghat	platforms
+MDGB	Madhabnagar Halt	platforms
+MDGR	Manendragarh	platforms
+MDH	Mandhar	platforms
+MDHA	Madhada	regional_name, platforms
+MDJ	Muhammadganj	platforms
+MDJN	Madar Jn	platforms
+MDKD	Madhukunda	platforms
+MDKI	Madukarai	platforms
+MDKL	Mandiyai Kalan(	district, state, hindi_name, coordinates, zone, division, platforms
+MDKM	Madattukulam	hindi_name, regional_name, coordinates, platforms
+MDKU	Modukuru	platforms
+MDL	Mandal	platforms
+MDLA	Mundlana	platforms
+MDLE	Mandar Hill	platforms
+MDLL	Muddalingahalli	regional_name, platforms
+MDLM	Mundalaram	zone, division, platforms
+MDN	Midnapore	platforms
+MDNP	Madanpur Halt	hindi_name, division, platforms
+MDNR	Modinagar	platforms
+MDP	Madhupur Jn	platforms
+MDPA	Mandpiya	platforms
+MDPB	Madhopur Punjab	regional_name, platforms
+MDPD	Mandapadu	regional_name, zone, division, platforms
+MDPI	Madugulapalli	hindi_name, regional_name, coordinates, zone, division, platforms
+MDPJ	Madanapur Halt	regional_name, platforms
+MDPLI	Medipalli	hindi_name, regional_name, coordinates, zone, division, platforms
+MDPR	Modpur	regional_name, platforms
+MDR	Madhira	regional_name, platforms
+MDRA	Medra	regional_name, platforms
+MDRR	Madhavnagar Roa	platforms
+MDRW	Murdeshwar	hindi_name, regional_name, coordinates, zone, division, platforms
+MDS	Mandasor	platforms
+MDSA	Modasa	regional_name, platforms

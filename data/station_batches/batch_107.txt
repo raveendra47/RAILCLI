@@ -1,0 +1,91 @@
+Batch 107 | stations 10601-10687 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: XX-CHTB,XX-CLDO,XX-CNAO,XX-CPHC,XX-DDBC,XX-DDCC,XX-DKZO,XX-DMGC,XX-DSAO,XX-ERNO,XX-FBB,XX-GIMB,XX-GOCB,XX-HGB,XX-HGO,XX-HPTB,XX-HSRC,XX-IAAO,XX-ICF,XX-JKEB,XX-JMOA,XX-JMOB,XX-JNNB,XX-JSGB,XX-JSGO,XX-JSPO,XXXX,Y,YA,YAD,YADA,YAG,YAL,YDD,YDK,YDLP,YDM,YDP,YDV,YEAM,YFP,YG,YGA,YGD,YGL,YGM,YJUD,YKA,YL,YLG,YLK,YLM,YLSC,YMP,YNA,YNG,YNK,YP,YPD,YPR,YPRA,YS,YSI,YSPM,YT,YTG,YTL,YVP,YY,YYNGPI,ZAR,ZARP,ZB,ZBD,ZKV,ZN,ZNA,ZNP,ZP,ZPI,ZPL,ZPR,ZR,ZRD,ZRDE,ZW,ZZZZ
+
+code	station_name	missing_fields
+XX-CHTB	Chanehti Bypass Cabin	hindi_name, coordinates, zone, division, platforms
+XX-CLDO	Chandlodiya Outer Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+XX-CNAO	Chanderiya Outer Cabin	hindi_name, coordinates, zone, division, platforms
+XX-CPHC	Champa Chord Cabin	hindi_name, coordinates, zone, division, platforms
+XX-DDBC	Daund Block Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+XX-DDCC	Daund Chord Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+XX-DKZO	Delhi Kishan Ganj Outer Cabin	hindi_name, coordinates, zone, division, platforms
+XX-DMGC	Dhamalgaon Chord Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+XX-DSAO	Delhi Shahadra Outer Cabin	hindi_name, coordinates, zone, division, platforms
+XX-ERNO	Ernakulam Town Outer Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+XX-FBB	Faridabad B Cabin	hindi_name, coordinates, zone, division, platforms
+XX-GIMB	Gandhidham Bypass Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+XX-GOCB	Ponmalai Golden Rock Bypass Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+XX-HGB	Hotgi Bypass Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+XX-HGO	Hotgi Outer Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+XX-HPTB	Hosapete Bypass Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+XX-HSRC	Hisar Bypass Cabin	hindi_name, coordinates, zone, division, platforms
+XX-IAAO	Indara Outer Cabin	hindi_name, coordinates, zone, division, platforms
+XX-ICF	Integral Coach Factory	hindi_name, regional_name, coordinates, zone, division, platforms
+XX-JKEB	Jukehi Bypass Cabin	hindi_name, coordinates, zone, division, platforms
+XX-JMOA	Jalamb Outer A Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+XX-JMOB	Jalamb Outer B Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+XX-JNNB	Jamuniatanr Bridge Cabin	hindi_name, coordinates, zone, division, platforms
+XX-JSGB	Jharsuguda Bypass Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+XX-JSGO	Jharsuguda East Outer Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+XX-JSPO	Jashapar Outer Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+XXXX	Bpt Station	district, state, hindi_name, coordinates, zone, division, platforms
+Y	Yeliyur	regional_name, platforms
+YA	Yerraguntla	platforms
+YAD	Yeulkhed	regional_name, platforms
+YADA	Yadavalli	hindi_name, regional_name, platforms
+YAG	Yaqutganj	hindi_name, platforms
+YAL	Yataluru	regional_name, zone, division, platforms
+YDD	Yadudih	platforms
+YDK	Yedekumeri	regional_name, division, platforms
+YDLP	Yadalapur	regional_name, platforms
+YDM	Yedamangala	regional_name, platforms
+YDP	Yedapalli	regional_name, division, platforms
+YDV	Yadvendranagar	platforms
+YEAM	Yogendra Dham Halt	platforms
+YFP	Yusufpur	platforms
+YG	Yadgir	hindi_name, platforms
+YGA	Yerra Goppa Halt	regional_name, platforms
+YGD	Yerragudipad	regional_name, platforms
+YGL	Yelgur	regional_name, platforms
+YGM	Yadugram Bh	zone, division, platforms
+YJUD	Yamunanagar Jagadhari	platforms
+YKA	Yakutpura Kacheguda	platforms
+YL	Yeola	platforms
+YLG	Yalvigi	regional_name, platforms
+YLK	Yellakaru	regional_name, platforms
+YLM	Ellamanchili	platforms
+YLSC	Teesta Bridge Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+YMP	Yerrampalli	district, state, hindi_name, coordinates, zone, division, platforms
+YNA	Yenor	regional_name, zone, division, platforms
+YNG	Yenugonda	regional_name, platforms
+YNK	Yelhanka Jn	platforms
+YP	Errupalem	platforms
+YPD	Yerpedu	regional_name, platforms
+YPR	Yesvantpur Jn	regional_name, platforms
+YPRA	Yesvantpur Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+YS	Yermaras	regional_name, platforms
+YSI	Yedeshi	regional_name, platforms
+YSPM	Yasantapur	regional_name, zone, division, platforms
+YT	Yevat	platforms
+YTG	Yeshwant Nagar	hindi_name, regional_name, zone, division, platforms
+YTL	Yavatmal	platforms
+YVP	Yawarpura	hindi_name, regional_name, coordinates, platforms
+YY	Yediyuru	hindi_name, regional_name, platforms
+YYNGPI	Itwari Bypass Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+ZAR	Jharola	district, state, hindi_name, coordinates, zone, division, platforms
+ZARP	Zarap	division, platforms
+ZB	Zahirabad	regional_name, platforms
+ZBD	Zafarabad Jn	platforms
+ZKV	Zankhvav	regional_name, division, platforms
+ZN	Jangaon	platforms
+ZNA	Zamania	platforms
+ZNP	Zindpura	platforms
+ZP	Zerpur Pali	platforms
+ZPI	Zampini	platforms
+ZPL	Zangalapalle	regional_name, platforms
+ZPR	Zorawar Pura Halt	platforms
+ZR	Jhajhpor	hindi_name, regional_name, coordinates, zone, division, platforms
+ZRD	Ziradei	hindi_name, coordinates, zone, division, platforms
+ZRDE	Jiradei	platforms
+ZW	Zawar	platforms
+ZZZZ	Bhagalpur	hindi_name, coordinates, zone, division, platforms

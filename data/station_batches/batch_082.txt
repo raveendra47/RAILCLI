@@ -1,0 +1,104 @@
+Batch 082 | stations 8101-8200 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: RDE,RDF,RDG,RDHP,RDI,RDJ,RDK,RDL,RDM,RDN,RDP,RDR,RDRA,RDS,RDT,RDU,RDUM,RDV,RDY,RE,RECH,RED,REG,REI,REJ,REM,REMA,REN,RENH,REP,REPI,RES,RET,REW,REWA,RF,RFJ,RFR,RG,RGA,RGB,RGBD,RGCR,RGD,RGDA,RGG,RGH,RGI,RGJ,RGJI,RGJN,RGL,RGLI,RGM,RGNH,RGO,RGP,RGPM,RGQ,RGS,RGT,RGU,RGV,RGX,RGZ,RHBH,RHE,RHG,RHI,RHMA,RHN,RHNE,RHO,RHOT,RHR,RHU,RHW,RIBP,RID,RIG,RIGA,RIKA,RIKD,RIM,RIP,RIS,RJ,RJA,RJAK,RJAP,RJB,RJC,RJD,RJG,RJGR,RJI,RJJN,RJK,RJL,RJLA
+
+code	station_name	missing_fields
+RDE	Rundhi	platforms
+RDF	Radhagaon	platforms
+RDG	Rayadurg	platforms
+RDHP	Radhanpur	hindi_name, regional_name, platforms
+RDI	Kardi	regional_name, platforms
+RDJ	Randheja	hindi_name, regional_name, zone, division, platforms
+RDK	Rashodpura Khri	platforms
+RDL	Rudauli	platforms
+RDM	Ramagundam	platforms
+RDN	Rudain	platforms
+RDP	Radhikapur	platforms
+RDR	Radhanagar	zone, division, platforms
+RDRA	Ramdevra	hindi_name, platforms
+RDS	Ramdas	hindi_name, regional_name, platforms
+RDT	Ravtha Road	platforms
+RDU	Radhamohanpur	platforms
+RDUM	Rampur Dumra	platforms
+RDV	Radha Balampur	platforms
+RDY	Redipalayam	regional_name, platforms
+RE	Rewari	platforms
+RECH	Rechni Road	regional_name, platforms
+RED	Reddlarchatram	hindi_name, regional_name, coordinates, zone, division, platforms
+REG	Regupalem	platforms
+REI	Rithi	platforms
+REJ	Rejinagar	platforms
+REM	Reddigudem	regional_name, platforms
+REMA	Rema	hindi_name, platforms
+REN	Ren	platforms
+RENH	Renhat	platforms
+REP	Resauli	zone, division, platforms
+REPI	Rangepalli	regional_name, platforms
+RES	Rasull	platforms
+RET	Rentia	regional_name, platforms
+REW	Rewa	district, state, hindi_name, coordinates, zone, division, platforms
+REWA	Rewa	platforms
+RF	Rafaleshwar	regional_name, platforms
+RFJ	Rafiganj	platforms
+RFR	Rafinagar	platforms
+RG	Rajghat Narora	platforms
+RGA	Rajgoda	platforms
+RGB	Ramganga	hindi_name, platforms
+RGBD	Ramganga	zone, division, platforms
+RGCR	Ratanagarh Jn Cabin	hindi_name, coordinates, zone, division, platforms
+RGD	Rajgir	platforms
+RGDA	Rayagada	platforms
+RGG	Radogarh	platforms
+RGH	Ramgarhwa	platforms
+RGI	Ramgiri	regional_name, platforms
+RGJ	Raiganj	platforms
+RGJI	Rangjuli	regional_name, platforms
+RGJN	Ramganga Jn	hindi_name, coordinates, zone, division, platforms
+RGL	Rengali	platforms
+RGLI	Rangauli	platforms
+RGM	Rangapuram	regional_name, platforms
+RGNH	Raghunathgarh	hindi_name, platforms
+RGO	Rotegaon	regional_name, platforms
+RGP	Raghunathpalli	regional_name, platforms
+RGPM	Raghavapuram	regional_name, platforms
+RGQ	Raigadh Road	regional_name, platforms
+RGS	Ringas Jn	platforms
+RGT	Rajghat Halt	platforms
+RGU	Ragaul	platforms
+RGV	Raghopur	hindi_name, coordinates, platforms
+RGX	Raghunathbari	platforms
+RGZ	Rangra	hindi_name, regional_name, coordinates, zone, division, platforms
+RHBH	Rakesh Bagh Halt	hindi_name, coordinates, platforms
+RHE	Rakha Mines	platforms
+RHG	Rajgarh	platforms
+RHI	Rakhi	platforms
+RHMA	Rahama	platforms
+RHN	Roshanpur	platforms
+RHNE	Rohini	regional_name, zone, division, platforms
+RHO	Rohna Halt	hindi_name, regional_name, zone, division, platforms
+RHOT	Rohna Town	hindi_name, regional_name, zone, division, platforms
+RHR	Rajhura	platforms
+RHU	Rahon	regional_name, platforms
+RHW	Rohira Ghalughra	regional_name, platforms
+RIBP	Ramakunda Halt	hindi_name, coordinates, platforms
+RID	Ridhore	hindi_name, regional_name, coordinates, zone, division, platforms
+RIG	Raigarh	platforms
+RIGA	Riga	platforms
+RIKA	Ratikheda	platforms
+RIKD	Rishikund	platforms
+RIM	Rajim	platforms
+RIP	Rohanpur	district, state, hindi_name, coordinates, zone, division, platforms
+RIS	Rishra	platforms
+RJ	Rawat Ganj	platforms
+RJA	Rajanagar	platforms
+RJAK	Rajnagar	platforms
+RJAP	Rajapur	regional_name, platforms
+RJB	Rajabera	zone, division, platforms
+RJC	Rajsitapur	hindi_name, regional_name, zone, division, platforms
+RJD	Raj Pardi	hindi_name, regional_name, coordinates, zone, division, platforms
+RJG	Rajgram	platforms
+RJGR	Rajthagarh	platforms
+RJI	Rajawari	platforms
+RJJN	Rajajan Halt	platforms
+RJK	Raja Ka Sahaspur	platforms
+RJL	Rajmahal	platforms
+RJLA	Rajla	platforms

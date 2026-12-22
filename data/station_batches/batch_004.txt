@@ -1,0 +1,104 @@
+Batch 004 | stations 301-400 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: ANKX,ANKY,ANL,ANM,ANMD,ANND,ANNR,ANO,ANP,ANPM,ANPR,ANQ,ANR,ANSB,ANT,ANTU,ANU,ANV,ANVR,ANVT,ANW,ANY,ANZ,AO,AON,AONI,AOR,AP,APA,APB,APCH,APD,APDC,APDJ,APE,APG,APH,API,APJ,APK,APL,APN,APP,APQ,APR,APRD,APRH,APT,APTA,APU,AQ,AQG,AQM,AQX,ARA,ARAG,ARCL,ARD,ARE,ARG,ARGD,ARGI,ARGL,ARGP,ARH,ARI,ARJ,ARK,ARKA,ARL,ARMU,ARN,ARNA,ARNB,ARNG,ARNH,AROR,ARP,ARPL,ARQ,ARR,ARS,ARU,ARV,ARVI,ARW,ARX,AS,ASAF,ASAN,ASAR,ASB,ASCE,ASD,ASE,ASH,ASI,ASJP,ASK,ASKN
+
+code	station_name	missing_fields
+ANKX	Ank Mmr Direct	district, state, hindi_name, coordinates, zone, division, platforms
+ANKY	Ankai	district, state, hindi_name, coordinates, zone, division, platforms
+ANL	Antroli	hindi_name, regional_name, coordinates, zone, division, platforms
+ANM	Anaimalai Road	regional_name, platforms
+ANMD	Arang Mahanadi	platforms
+ANND	Anand Jn	platforms
+ANNR	Annanur	platforms
+ANO	Anjani	division, platforms
+ANP	Anandtandavpur	platforms
+ANPM	Anupalem	regional_name, zone, division, platforms
+ANPR	Anpara	platforms
+ANQ	Amnapur	regional_name, platforms
+ANR	Anara	platforms
+ANSB	Anandpur Sahib	platforms
+ANT	Anantnag	district, regional_name, platforms
+ANTU	Antu	platforms
+ANU	Anangur	zone, division, platforms
+ANV	Annavaram	platforms
+ANVR	Anand Vihar	platforms
+ANVT	Anand Vihar Trm	platforms
+ANW	Anawal	hindi_name, regional_name, coordinates, platforms
+ANY	Arumuganeri	platforms
+ANZ	Anattidal	district, state, hindi_name, coordinates, zone, division, platforms
+AO	Aonla	platforms
+AON	Araon	platforms
+AONI	Amoni	regional_name, platforms
+AOR	Argora	platforms
+AP	Ashokapuram	platforms
+APA	Amarpura	platforms
+APB	Anuppambattu	platforms
+APCH	Alipurduar College	zone, division, platforms
+APD	Alipur Duar	platforms
+APDC	Alipur Duar Court	platforms
+APDJ	Alipur Duar Jn	platforms
+APE	Andanappettai	regional_name, platforms
+APG	Anupganj	platforms
+APH	Anupgarh	platforms
+API	Akkaraippatti	regional_name, platforms
+APJ	Amarpur Jorasi	platforms
+APK	Aruppukkottai	platforms
+APL	Appikatla	platforms
+APN	Ayodhyapattanam	regional_name, zone, division, platforms
+APP	Ambapendarpur Halt	platforms
+APQ	Aditpara	regional_name, zone, division, platforms
+APR	Anuppur Jn	platforms
+APRD	Ashapurna Devi	platforms
+APRH	Alehpur Halt	platforms
+APT	Anaparti	platforms
+APTA	Apta	platforms
+APU	Anipur	regional_name, platforms
+AQ	Ajni Electric Loco Shed	hindi_name, regional_name, coordinates, zone, division, platforms
+AQG	Ashapura Gomat	platforms
+AQM	Adaikalapuram	hindi_name, regional_name, coordinates, zone, division, platforms
+AQX	Ajni Yard	hindi_name, regional_name, coordinates, zone, division, platforms
+ARA	Ara	platforms
+ARAG	Arag	regional_name, platforms
+ARCL	Arunachal	regional_name, platforms
+ARD	Amarda Road	platforms
+ARE	Arnetha	platforms
+ARG	Angar Ghat	platforms
+ARGD	Arigada	platforms
+ARGI	Arangi	hindi_name, coordinates, zone, division, platforms
+ARGL	Argul	platforms
+ARGP	Aralaguppe	regional_name, platforms
+ARH	Amhera	platforms
+ARI	Antri	platforms
+ARJ	Aunrihar Jn	platforms
+ARK	Arakku	platforms
+ARKA	Arkha	division, platforms
+ARL	Aroul	platforms
+ARMU	Armur	hindi_name, regional_name, platforms
+ARN	Arand	platforms
+ARNA	Arnia	platforms
+ARNB	Amarun	platforms
+ARNG	Arunnagar	regional_name, platforms
+ARNH	Arjunahalli	regional_name, platforms
+AROR	Aroor Halt	regional_name, zone, division, platforms
+ARP	Atrampur	platforms
+ARPL	Arepalli Halt	regional_name, platforms
+ARQ	Arariya Court	platforms
+ARR	Arariya	platforms
+ARS	Arasur	regional_name, division, platforms
+ARU	Arasalu	regional_name, platforms
+ARV	Arni Road	platforms
+ARVI	Arvi	hindi_name, regional_name, division, platforms
+ARW	Ahraura Road	platforms
+ARX	Areli	hindi_name, platforms
+AS	Arjansar	platforms
+ASAF	Asifabad Road	regional_name, platforms
+ASAN	Asan	platforms
+ASAR	Asra Halt	hindi_name, platforms
+ASB	Asanboni	platforms
+ASCE	Athsarai	platforms
+ASD	Ambasamudram	platforms
+ASE	Asaudah	platforms
+ASH	Aishbagh	platforms
+ASI	Arseni	platforms
+ASJP	Amar Saheed Jagdev P Halt	platforms
+ASK	Arsikere Jn	platforms
+ASKN	Ashok Nagar	platforms

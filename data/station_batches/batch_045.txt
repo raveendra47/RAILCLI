@@ -1,0 +1,104 @@
+Batch 045 | stations 4401-4500 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: KANO,KANS,KAO,KAOT,KAP,KAPE,KAPG,KAPP,KAQ,KAR,KARD,KARH,KARJ,KARK,KARO,KARR,KART,KAS,KASH,KASR,KASU,KAT,KATA,KATB,KATI,KATL,KATR,KAU,KAUA,KAV,KAVI,KAVM,KAVR,KAW,KAWL,KAWR,KAWT,KAY,KAYI,KAYR,KB,KBA,KBC,KBE,KBGH,KBGN,KBH,KBI,KBJ,KBK,KBKN,KBL,KBM,KBN,KBP,KBPR,KBQ,KBR,KBRV,KBS,KBSH,KBSN,KBT,KBU,KBV,KBY,KCA,KCAB,KCB,KCC,KCCN,KCD,KCE,KCF,KCG,KCH,KCHA,KCHV,KCI,KCJ,KCKI,KCLA,KCM,KCN,KCNR,KCO,KCP,KCR,KCT,KCU,KCV,KCVL,KCY,KCYN,KCZ,KD,KDAG,KDBA,KDBM,KDBR
+
+code	station_name	missing_fields
+KANO	Kanoh	platforms
+KANS	Kansiya Nes	regional_name, platforms
+KAO	Kalubathan	platforms
+KAOT	Kaotha	regional_name, platforms
+KAP	Kalianpur	platforms
+KAPE	Kakapore	district, state, platforms
+KAPG	Kalupara Ghat	platforms
+KAPP	Khariapipra Halt	platforms
+KAQ	Kolanukonda	platforms
+KAR	Karna	platforms
+KARD	Kaman Road	platforms
+KARH	Kakraha Rest House	platforms
+KARJ	Karjhausa	platforms
+KARK	Karaikkurichi	hindi_name, regional_name, platforms
+KARO	Khario Ph	platforms
+KARR	Kharar	platforms
+KART	Kiratpur Sahib	regional_name, platforms
+KAS	Kankret	district, state, hindi_name, coordinates, zone, division, platforms
+KASH	Kulthamabdullashah Halt	regional_name, platforms
+KASR	Kanas Road	platforms
+KASU	Kasu	platforms
+KAT	Khatauli	platforms
+KATA	Katili	zone, division, platforms
+KATB	Khatkura	platforms
+KATI	Kanthi P H	platforms
+KATL	Katol	regional_name, platforms
+KATR	Katariya	regional_name, zone, division, platforms
+KAU	Kachna	platforms
+KAUA	Kathautia	hindi_name, coordinates, platforms
+KAV	Kalamna	platforms
+KAVI	Kavi	regional_name, division, platforms
+KAVM	Kathivakkam	platforms
+KAVR	Kalavur Halt	zone, division, platforms
+KAW	Khajri	platforms
+KAWL	Kandwal Halt	platforms
+KAWR	Karwar	regional_name, division, platforms
+KAWT	Kanwat	platforms
+KAY	Karaimadai	regional_name, division, platforms
+KAYI	Kaydi Halt	hindi_name, platforms
+KAYR	Kayar	regional_name, platforms
+KB	Khairabad Awadh	hindi_name, platforms
+KBA	Kurabalakota	regional_name, platforms
+KBC	Kiul Bridge	hindi_name, coordinates, zone, division, platforms
+KBE	Kurebhar	platforms
+KBGH	Karea Kadambagachi	platforms
+KBGN	Khubagaon	hindi_name, regional_name, division, platforms
+KBH	Khandbaara	regional_name, platforms
+KBI	Kambrganvi	regional_name, platforms
+KBJ	Kantabanji	hindi_name, regional_name, platforms
+KBK	Khamil Ghat	platforms
+KBKN	Khabra Kalan	platforms
+KBL	Koppal	regional_name, platforms
+KBM	Kotabommali	platforms
+KBN	Karbigwan	platforms
+KBP	Kuberpur	platforms
+KBPR	Kabakaputtur	regional_name, platforms
+KBQ	Kumrabad Rohini	platforms
+KBR	Kabrai	platforms
+KBRV	Kanjari Boriyav	regional_name, platforms
+KBS	Kusmuda Block Station	zone, division, platforms
+KBSH	Krishna Ballabh	platforms
+KBSN	Kasbe Sukene	regional_name, platforms
+KBT	Kadambattur	regional_name, platforms
+KBU	Kasu Begu	regional_name, platforms
+KBV	Khan Bhankri	district, state, hindi_name, coordinates, zone, division, platforms
+KBY	Khoirabari	regional_name, platforms
+KCA	Kuchman	platforms
+KCAB	K Cabin Bondamunda	regional_name, zone, division, platforms
+KCB	Kuslamb	regional_name, division, platforms
+KCC	Krishna Canal	platforms
+KCCN	Kccn	zone, division, platforms
+KCD	Kurichedu	regional_name, platforms
+KCE	Mumbai Kings Circle	platforms
+KCF	Kalchini	platforms
+KCG	Kacheguda	platforms
+KCH	Kasim Kota Halt	hindi_name, regional_name, coordinates, zone, division, platforms
+KCHA	Karchiya	hindi_name, regional_name, zone, division, platforms
+KCHV	Kachchanvilai	regional_name, platforms
+KCI	Kallkiri	regional_name, platforms
+KCJ	Kasimpur	platforms
+KCKI	Keckhi	platforms
+KCLA	Kenchanalu Halt	regional_name, platforms
+KCM	Kalasumudram	regional_name, platforms
+KCN	Karchana	platforms
+KCNR	Kachnara Road	division, platforms
+KCO	Kachhia Bridge	platforms
+KCP	Kalgupur	regional_name, platforms
+KCR	Khonker	platforms
+KCT	Kirakat	platforms
+KCU	Kachhiaa	platforms
+KCV	Krishnachandrapur	platforms
+KCVL	Kochuveli	zone, division, platforms
+KCY	Koichor	platforms
+KCYN	Kachhiyana Halt	platforms
+KCZ	Kairon	hindi_name, regional_name, platforms
+KD	Kundarkhi	platforms
+KDAG	Kyatsandra Goods Terminal	hindi_name, regional_name, coordinates, zone, division, platforms
+KDBA	Kodimbala Halt	regional_name, platforms
+KDBM	Khed Brahma	division, platforms
+KDBR	Khadki Bazar	regional_name, platforms

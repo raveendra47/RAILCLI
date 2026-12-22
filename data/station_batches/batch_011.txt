@@ -1,0 +1,104 @@
+Batch 011 | stations 1001-1100 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: BJL,BJLP,BJM,BJMA,BJMD,BJMR,BJN,BJNR,BJO,BJP,BJPL,BJPR,BJQ,BJR,BJRA,BJRI,BJT,BJU,BJUD,BJUP,BJV,BJW,BJWS,BJY,BK,BKA,BKAC,BKC,BKCA,BKD,BKDE,BKDR,BKF,BKFO,BKG,BKH,BKHP,BKHR,BKI,BKIT,BKJ,BKKA,BKKI,BKKS,BKL,BKLA,BKLC,BKLE,BKNA,BKNG,BKNM,BKNO,BKO,BKP,BKPR,BKPT,BKRD,BKRH,BKRL,BKRO,BKS,BKSA,BKSC,BKSL,BKSN,BKT,BKTB,BKTH,BKTL,BKTS,BKTW,BKU,BKV,BKWA,BL,BLA,BLAE,BLAX,BLC,BLCA,BLD,BLDA,BLDI,BLDK,BLDL,BLDR,BLF,BLG,BLGA,BLGH,BLGJ,BLGR,BLGT,BLH,BLHI,BLHR,BLJA,BLK,BLKA,BLKR
+
+code	station_name	missing_fields
+BJL	Brahmajan	hindi_name, regional_name, coordinates, platforms
+BJLP	Barai Jalalpur	platforms
+BJM	Bhagavathipuram	regional_name, platforms
+BJMA	Burj Mohar	regional_name, platforms
+BJMD	Bara Jamda	platforms
+BJMR	Baijnath Mandir	division, platforms
+BJN	Bejnal	platforms
+BJNR	Bijainagar	platforms
+BJO	Bijnor	platforms
+BJP	Vijayapura	platforms
+BJPL	Baijnath Paprola	platforms
+BJPR	Bijaipur Road	platforms
+BJQ	Baghora	platforms
+BJR	Barrajpur	platforms
+BJRA	Bhajera	platforms
+BJRI	Bijuri	platforms
+BJT	Bajpatti	platforms
+BJU	Barauni Jn	platforms
+BJUD	Bajud	regional_name, platforms
+BJUP	Barauni Bypass	hindi_name, coordinates, zone, division, platforms
+BJV	Bijauria	platforms
+BJW	Bajva	platforms
+BJWS	Bojawas	platforms
+BJY	Bangalbaree	platforms
+BK	Bakra Road	platforms
+BKA	Barkhera	platforms
+BKAC	Barkakana Avoiding Cabin	zone, division, platforms
+BKC	Bhikamkor	platforms
+BKCA	Bokaro Steel City A Cabin	zone, division, platforms
+BKD	Bhankoda	regional_name, platforms
+BKDE	Budhakhera	platforms
+BKDR	Begun Kudar	platforms
+BKF	Bhikhna Thori	division, platforms
+BKFO	Bokaro Steel Ci	district, state, hindi_name, coordinates, zone, division, platforms
+BKG	Banka Ghat	platforms
+BKH	Bankhedi	platforms
+BKHP	Bhikhampur	hindi_name, coordinates, platforms
+BKHR	Bakhri	platforms
+BKI	Bandikui Jn	platforms
+BKIT	Binkadakatti	regional_name, zone, division, platforms
+BKJ	Barkur	regional_name, division, platforms
+BKKA	Bhukarka	platforms
+BKKI	Bakarkudi	platforms
+BKKS	Bakas	platforms
+BKL	Bona Kalu	regional_name, platforms
+BKLA	Bakulha	platforms
+BKLC	Barkakana Linc Cabin	hindi_name, coordinates, zone, division, platforms
+BKLE	Bakudi	platforms
+BKNA	Bakaina Halt	platforms
+BKNG	Bhakti Nagar	regional_name, platforms
+BKNM	Bankra Nayabaj	platforms
+BKNO	Bikna	hindi_name, regional_name, coordinates, platforms
+BKO	Bindki Road	platforms
+BKP	Bakhtiyarpur Jn	platforms
+BKPR	Bakaspur	platforms
+BKPT	Bhakarapet	regional_name, platforms
+BKRD	Bhaluka Road F	platforms
+BKRH	Brij Kishor Halt	platforms
+BKRL	Bakrol	regional_name, platforms
+BKRO	Bokaro Thermal	platforms
+BKS	Balikotia	regional_name, platforms
+BKSA	Bakhsha	platforms
+BKSC	Bokaro Steel City	platforms
+BKSL	Bikram Shila	platforms
+BKSN	Bksc North Cabin	zone, division, platforms
+BKT	Bakshi Ka Talab	platforms
+BKTB	Bindukuri	regional_name, platforms
+BKTH	Baikunth	platforms
+BKTL	Baktal	platforms
+BKTS	Bakothikhas	platforms
+BKTW	Baikunth	hindi_name, zone, division, platforms
+BKU	Bhiknur	regional_name, platforms
+BKV	Bendikonda	hindi_name, regional_name, coordinates, zone, division, platforms
+BKWA	Bakayanwala	regional_name, platforms
+BL	Valsad	regional_name, platforms
+BLA	Bajalta	regional_name, platforms
+BLAE	Balarambati	platforms
+BLAX	Barlai	platforms
+BLC	Bolda	regional_name, platforms
+BLCA	Block Hut Beas	zone, division, platforms
+BLD	Bhilad	regional_name, platforms
+BLDA	Belda	platforms
+BLDI	Bhildi	regional_name, platforms
+BLDK	Balauda Takun	platforms
+BLDL	Balle Da Pir La	platforms
+BLDR	Baldana Road	hindi_name, regional_name, zone, division, platforms
+BLF	Balajan	regional_name, zone, division, platforms
+BLG	Bilhar Ghat	platforms
+BLGA	Belagula	regional_name, platforms
+BLGH	Bishalgarh	platforms
+BLGJ	Belanganj	hindi_name, coordinates, zone, division, platforms
+BLGR	Balangir	platforms
+BLGT	Balurghat	platforms
+BLH	Belgharia	platforms
+BLHI	Bisalehalli	regional_name, platforms
+BLHR	Balahapur Halt	platforms
+BLJA	Bhalojala Halt	hindi_name, regional_name, zone, division, platforms
+BLK	Belakoba	platforms
+BLKA	Delshakarga	district, state, hindi_name, coordinates, zone, division, platforms
+BLKR	Ballekere Halt	regional_name, platforms

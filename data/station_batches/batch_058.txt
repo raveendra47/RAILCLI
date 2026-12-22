@@ -1,0 +1,104 @@
+Batch 058 | stations 5701-5800 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: LKY,LKZ,LLBR,LLD,LLG,LLGM,LLH,LLHW,LLI,LLJ,LLKN,LLP,LLPR,LLR,LLU,LM,LMA,LMB,LMC,LMD,LMG,LMGF,LMGS,LMK,LMM,LMN,LMNR,LMO,LMP,LMR,LMT,LMTD,LMU,LMY,LNA,LNH,LNJ,LNK,LNKB,LNKC,LNL,LNLX,LNMA,LNN,LNO,LNP,LNQ,LNR,LNS,LNT,LNV,LNW,LNWT,LO,LOA,LOD,LOG,LOGH,LOHA,LOK,LOL,LOM,LONI,LOT,LOV,LP,LPA,LPB,LPG,LPH,LPJ,LPJL,LPK,LPN,LPNR,LPR,LPTA,LPU,LPW,LQTS,LR,LRA,LRB,LRD,LRI,LRJ,LRJC,LRNC,LRU,LS,LSD,LSE,LSG,LSGS,LSI,LSN,LSR,LSX,LT,LTA
+
+code	station_name	missing_fields
+LKY	Lakhmapur	regional_name, platforms
+LKZ	Lakadiya	regional_name, platforms
+LLBR	Lalabazar	regional_name, platforms
+LLD	Lalavadi	platforms
+LLG	Lalganj	hindi_name, coordinates, zone, division, platforms
+LLGM	Leliguma	platforms
+LLH	Liluah	platforms
+LLHW	Liluah Workshop	hindi_name, regional_name, coordinates, zone, division, platforms
+LLI	Lalgudi	platforms
+LLJ	Lalganj	platforms
+LLKN	Lal Kalan	platforms
+LLP	Lalitgram	platforms
+LLPR	Lalit Lakshmipr	platforms
+LLR	Lalpur	hindi_name, platforms
+LLU	Lalru	platforms
+LM	Limbdi	hindi_name, regional_name, platforms
+LMA	Lambiya	platforms
+LMB	Limbara	hindi_name, regional_name, division, platforms
+LMC	Lakhamanchi	regional_name, platforms
+LMD	Linganenidoddi	regional_name, platforms
+LMG	Lumding Jn	platforms
+LMGF	Lumding Jn	hindi_name, regional_name, zone, division, platforms
+LMGS	Lumding South	regional_name, zone, division, platforms
+LMK	Limkheda	regional_name, platforms
+LMM	Lailakh Mamlkha	platforms
+LMN	Lachhmanpur	hindi_name, platforms
+LMNR	Lakshmibai Nagar	platforms
+LMO	Liliya Mota	hindi_name, regional_name, platforms
+LMP	Lakhimpur	platforms
+LMR	Lahari Mohanpur	district, state, hindi_name, coordinates, zone, division, platforms
+LMT	Almatti	regional_name, platforms
+LMTD	Latemda	district, state, hindi_name, coordinates, zone, division, platforms
+LMU	Limarua	platforms
+LMY	Laimekuri	hindi_name, regional_name, platforms
+LNA	Lamana	division, platforms
+LNH	Lachhmangarh Sk	platforms
+LNJ	Langhna	hindi_name, regional_name, zone, division, platforms
+LNK	Lohian Khas Jn	platforms
+LNKB	Link B Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+LNKC	Link C Cabin	regional_name, zone, division, platforms
+LNL	Lonavala	platforms
+LNLX	Lonavala Yard	district, state, hindi_name, coordinates, zone, division, platforms
+LNMA	Lakhan Majra	platforms
+LNN	Lonand	regional_name, platforms
+LNO	Lohna Road	platforms
+LNP	Langarpeth	regional_name, platforms
+LNQ	Lakhnauria	zone, division, platforms
+LNR	Luni Richha	platforms
+LNS	Lunsu Halt	platforms
+LNT	Lingti	regional_name, platforms
+LNV	Lunavada	hindi_name, regional_name, coordinates, zone, division, platforms
+LNW	Lakhanwara	hindi_name, coordinates, platforms
+LNWT	Lucknow West (Alh)	zone, division, platforms
+LO	Loliya	regional_name, platforms
+LOA	Lorha	platforms
+LOD	Lekoda	platforms
+LOG	Lohgara	platforms
+LOGH	Lottegollahalli	regional_name, platforms
+LOHA	Loha Halt	platforms
+LOK	Loknath	platforms
+LOL	Loliem	regional_name, zone, division, platforms
+LOM	Lodhma	platforms
+LONI	Loni	platforms
+LOT	Lohra	platforms
+LOV	Lovedale	division, platforms
+LP	Lalapet	regional_name, division, platforms
+LPA	Latipura	hindi_name, regional_name, zone, division, platforms
+LPB	Lodipur Bishanp	hindi_name, zone, division, platforms
+LPG	Lapanga	platforms
+LPH	Lotapahar	platforms
+LPJ	Lalpur Jam	hindi_name, regional_name, platforms
+LPJL	Jagityal Lingampet	hindi_name, platforms
+LPK	Lepekata	hindi_name, regional_name, coordinates, platforms
+LPN	Laopani	regional_name, platforms
+LPNR	Lajpat Nagar	platforms
+LPR	Lilapur Road	regional_name, platforms
+LPTA	Longpatia	regional_name, platforms
+LPU	Lakhpuri	hindi_name, regional_name, platforms
+LPW	Loharpurwa	platforms
+LQTS	Ludhiana Quick	district, state, hindi_name, coordinates, zone, division, platforms
+LR	Ladpura	platforms
+LRA	Lodra	hindi_name, regional_name, zone, division, platforms
+LRB	Larabad	zone, division, platforms
+LRD	Lar Road	platforms
+LRI	Lihuri Halt	platforms
+LRJ	Laksar Jn	platforms
+LRJC	Laksar North Cabin	zone, division, platforms
+LRNC	Laksar North Cabin	hindi_name, zone, division, platforms
+LRU	Lalpur Umri	platforms
+LS	Lasalgaon	regional_name, platforms
+LSD	Lusadiya	regional_name, platforms
+LSE	Laseri	platforms
+LSG	Lawa Sardargarh	platforms
+LSGS	Lavan Satyagraha Smarak Ph	platforms
+LSI	Laheria Sarai	platforms
+LSN	Lasina	hindi_name, regional_name, platforms
+LSR	Lasur	regional_name, platforms
+LSX	Loisingha	platforms
+LT	Lahavit	regional_name, platforms
+LTA	Lamta	platforms

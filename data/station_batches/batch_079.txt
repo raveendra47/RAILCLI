@@ -1,0 +1,104 @@
+Batch 079 | stations 7801-7900 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: PQZ,PR,PRA,PRAE,PRAR,PRB,PRBG,PRBZ,PRCA,PRCY,PRDG,PRDH,PRDL,PRDP,PRDT,PRE,PRES,PRF,PRG,PRGA,PRGD,PRGL,PRGR,PRGT,PRH,PRI,PRJ,PRK,PRKA,PRKD,PRKE,PRKH,PRKL,PRL,PRLI,PRLW,PRM,PRN,PRNA,PRNC,PRND,PRNG,PRNL,PRNR,PRNT,PRP,PRPI,PRPM,PRPT,PRR,PRRB,PRSK,PRSL,PRSN,PRSP,PRSR,PRT,PRTL,PRTN,PRTP,PRTR,PRU,PRUR,PRV,PRWA,PRWD,PRWS,PRY,PRYJ,PRZ,PS,PSA,PSAE,PSB,PSD,PSDA,PSE,PSF,PSJ,PSK,PSKT,PSL,PSLI,PSLP,PSME,PSN,PSO,PSPH,PSPY,PSR,PSRY,PSS,PST,PSV,PSX,PSZ,PT,PTA,PTAB,PTAE
+
+code	station_name	missing_fields
+PQZ	Pundibari	platforms
+PR	Mumbai Parel	platforms
+PRA	Pora	hindi_name, coordinates, zone, division, platforms
+PRAE	Palla Road	platforms
+PRAR	Paror	platforms
+PRB	Parbati	platforms
+PRBG	Pratap Bagh	hindi_name, regional_name, coordinates, platforms
+PRBZ	Parsa Bazar	platforms
+PRCA	Perecherla	regional_name, platforms
+PRCY	Parvatsar Mela	hindi_name, coordinates, zone, division, platforms
+PRDG	Poradanga Halt	platforms
+PRDH	Pir Dulhe Shah Halt	zone, division, platforms
+PRDL	Paradol	platforms
+PRDP	Paradeep	platforms
+PRDT	Proddatur	regional_name, platforms
+PRE	Pahara	platforms
+PRES	Pattabiram East	platforms
+PRF	Parsipur	platforms
+PRG	Prayag	platforms
+PRGA	Paharjagangau	platforms
+PRGD	Perungudi	platforms
+PRGL	Perungulattur	platforms
+PRGR	Pinargaria	hindi_name, platforms
+PRGT	Pargothan	hindi_name, regional_name, division, platforms
+PRH	Powerpet	platforms
+PRI	Pathri	platforms
+PRJ	Prantij	regional_name, platforms
+PRK	Parkham	platforms
+PRKA	Parikha	hindi_name, regional_name, coordinates, platforms
+PRKD	Powerkheda	platforms
+PRKE	Purua Khera	platforms
+PRKH	Parkanhatti	regional_name, platforms
+PRKL	Parikkal	regional_name, platforms
+PRL	Polur	regional_name, platforms
+PRLI	Parli Vaijnath	platforms
+PRLW	Parel Workshop	district, state, hindi_name, coordinates, zone, division, platforms
+PRM	Pirumadara	platforms
+PRN	Parauna	platforms
+PRNA	Purnia Jn	platforms
+PRNC	Purnia Court	platforms
+PRND	Perinad	zone, division, platforms
+PRNG	Pritam Nagar	hindi_name, platforms
+PRNL	Parsanavroli	hindi_name, coordinates, zone, division, platforms
+PRNR	Porjanpur	platforms
+PRNT	Periyanagathunai	regional_name, platforms
+PRP	Paharpur	platforms
+PRPI	Pandhar Pavani	hindi_name, regional_name, zone, division, platforms
+PRPM	Pt Ram Prasad Bismil	zone, division, platforms
+PRPT	Prshtampatnam	district, state, hindi_name, coordinates, zone, division, platforms
+PRR	Purulia Jn	platforms
+PRRB	Prayagraj Rambag	district, state, platforms
+PRSK	Pargaon Sudrik	hindi_name, regional_name, coordinates, zone, division, platforms
+PRSL	Pandrasali	platforms
+PRSN	Parsa Nagar	platforms
+PRSP	Prasadpur	platforms
+PRSR	Paharsar	platforms
+PRT	Panruti	platforms
+PRTL	Pirtala	platforms
+PRTN	Pratapnagar	regional_name, platforms
+PRTP	Partapur	platforms
+PRTR	Putarra	district, state, hindi_name, coordinates, platforms
+PRU	Parlu	platforms
+PRUR	Prithwirajpur	platforms
+PRV	Pukkirivari	regional_name, zone, division, platforms
+PRWA	Parwakhurd Halt	regional_name, platforms
+PRWD	Parewadi	regional_name, platforms
+PRWS	Pattabiram West	zone, division, platforms
+PRY	Paraiya	platforms
+PRYJ	Prayagraj Jn	platforms
+PRZ	Parsa	platforms
+PS	Paras	regional_name, platforms
+PSA	Palasa	platforms
+PSAE	Purbasthali	platforms
+PSB	Parsabad	platforms
+PSD	Parsoda	regional_name, platforms
+PSDA	Pasivedala	platforms
+PSE	Pusauli	platforms
+PSF	Patrasayer	platforms
+PSJ	Patasahi	platforms
+PSK	Paradsinga Halt	platforms
+PSKT	Parsik Tunnel	district, state, hindi_name, coordinates, zone, division, platforms
+PSL	Parisal	platforms
+PSLI	Parsoli	platforms
+PSLP	Pasalapudi	platforms
+PSME	Palasthali	zone, division, platforms
+PSN	Parsendi	platforms
+PSO	Palsora Makrawa	platforms
+PSPH	Purushottampur Halt	hindi_name, coordinates, platforms
+PSPY	Prasannaya Palli	regional_name, platforms
+PSR	Pasraha	platforms
+PSRY	Pashwashraya	zone, division, platforms
+PSS	Padsali	regional_name, zone, division, platforms
+PST	Posotia	platforms
+PSV	Parsneu	platforms
+PSX	Patansaongi Town Halt	regional_name, platforms
+PSZ	Parsauni	platforms
+PT	Patli	platforms
+PTA	Patiala	platforms
+PTAB	Patia Halt	platforms
+PTAE	Patuli	platforms

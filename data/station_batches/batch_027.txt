@@ -1,0 +1,104 @@
+Batch 027 | stations 2601-2700 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: DMLI,DMM,DMN,DMNJ,DMO,DMP,DMPR,DMR,DMRT,DMRX,DMSR,DMT,DMU,DMV,DMW,DMWP,DMYA,DMZ,DN,DNA,DNC,DND,DNDI,DNDL,DNE,DNEA,DNGD,DNGI,DNH,DNHK,DNHL,DNI,DNJ,DNK,DNKL,DNL,DNM,DNN,DNPR,DNQ,DNR,DNRA,DNRE,DNRP,DNT,DNU,DNUA,DNV,DNW,DNWF,DNWH,DNWR,DNX,DNZ,DO,DOA,DOB,DOBH,DOC,DOD,DODH,DOE,DOG,DOGL,DOH,DOHM,DOI,DOK,DOKA,DOKM,DOKY,DOL,DOLK,DON,DOR,DORD,DOS,DOT,DOTL,DOW,DOX,DOY,DOZ,DPA,DPC,DPD,DPDP,DPE,DPF,DPH,DPI,DPJ,DPK,DPL,DPLN,DPNR,DPO,DPP,DPR,DPRA
+
+code	station_name	missing_fields
+DMLI	Damlai	hindi_name, regional_name, coordinates, zone, division, platforms
+DMM	Dharmavaram Jn	platforms
+DMN	Dhamangaon	regional_name, platforms
+DMNJ	Damanjodi	platforms
+DMO	Damoh	platforms
+DMP	Dharmpur Hmchl	platforms
+DMPR	Dharampur	platforms
+DMR	Dharmanagar	platforms
+DMRT	Dumuriput	platforms
+DMRX	Dumri Halt	platforms
+DMSR	Dhimsiri Halt	hindi_name, platforms
+DMT	Diguvametta	regional_name, platforms
+DMU	Dhamua	platforms
+DMV	Dimapur	platforms
+DMW	Dalmau Jn	platforms
+DMWP	Dmw Patiala Halt	regional_name, zone, division, platforms
+DMYA	Damoy	platforms
+DMZ	Dumdangi	platforms
+DN	Dhanari	platforms
+DNA	Degana Jn	platforms
+DNC	Dhone	hindi_name, regional_name, coordinates, zone, division, platforms
+DND	Dandupur	platforms
+DNDI	Dhondi	regional_name, platforms
+DNDL	Dandi Mal	platforms
+DNE	Dhamni	regional_name, platforms
+DNEA	Danea	platforms
+DNGD	Dungarda	hindi_name, regional_name, coordinates, platforms
+DNGI	Dangari	hindi_name, regional_name, platforms
+DNH	Deonagar	platforms
+DNHK	Dhindhora Hkmkd	platforms
+DNHL	Dhaniakhali	platforms
+DNI	Dansi	platforms
+DNJ	Daundaj	regional_name, platforms
+DNK	Dhanakya	platforms
+DNKL	Dhenkanal	platforms
+DNL	Dhanoli	regional_name, platforms
+DNM	Dhanmandal	platforms
+DNN	Dina Nagar	regional_name, platforms
+DNPR	Dhanpura	regional_name, platforms
+DNQ	Dandkhora	platforms
+DNR	Danapur	platforms
+DNRA	Dhandhera	platforms
+DNRE	Dhanauri	platforms
+DNRP	Dungarpur	platforms
+DNT	Dantan	platforms
+DNU	Dalsanur	regional_name, platforms
+DNUA	Dhansura	regional_name, platforms
+DNV	Donkinavalasa	platforms
+DNW	Dangarwa	regional_name, platforms
+DNWF	Dangarwa	hindi_name, regional_name, zone, division, platforms
+DNWH	Daniyawan Bazar Halt	platforms
+DNWR	Raj Dhanwar	hindi_name, platforms
+DNX	Dhansu	platforms
+DNZ	Dhanori	hindi_name, regional_name, division, platforms
+DO	Dausa	platforms
+DOA	Doraha	platforms
+DOB	Dundlod Mukundgrah	platforms
+DOBH	Deobahal	hindi_name, platforms
+DOC	Daun Kalan	regional_name, platforms
+DOD	Dhodhar	platforms
+DODH	Dodh	regional_name, platforms
+DOE	Deori	platforms
+DOG	Donigal	district, state, hindi_name, coordinates, zone, division, platforms
+DOGL	Donigal	regional_name, division, platforms
+DOH	Dhodra Mohar	platforms
+DOHM	Devgarh Madriya	platforms
+DOI	Domohani	platforms
+DOK	Dholka	regional_name, platforms
+DOKA	Dokra Block Hut	district, state, hindi_name, coordinates, zone, division, platforms
+DOKM	Dokra Halt	platforms
+DOKY	Dukheri	platforms
+DOL	Dholi	platforms
+DOLK	Dholikua	hindi_name, regional_name, coordinates, platforms
+DON	Derawan Halt	hindi_name, platforms
+DOR	Dundara	platforms
+DORD	Deo Road	platforms
+DOS	Dehri On Sone	platforms
+DOT	Dhakia Tiwari	platforms
+DOTL	Deotala	platforms
+DOW	Davol	regional_name, platforms
+DOX	Dohna	platforms
+DOY	Dornahalli	regional_name, platforms
+DOZ	Daurai	platforms
+DPA	Durgapura	platforms
+DPC	Darliput	platforms
+DPD	Dosapadu	platforms
+DPDP	Dhapdhapi	platforms
+DPE	Devarapalle	regional_name, platforms
+DPF	Dabpal	hindi_name, coordinates, zone, division, platforms
+DPH	Dadhapara	platforms
+DPI	Doddampatti	zone, division, platforms
+DPJ	Dharmapuri	platforms
+DPK	Dholipal	platforms
+DPL	Danauli Phlwria	platforms
+DPLN	Diplana	platforms
+DPNR	Deepnagar Halt	platforms
+DPO	Damanpur	zone, division, platforms
+DPP	Dhirpur	platforms
+DPR	Dhampur	platforms
+DPRA	Dhup Dhara	regional_name, platforms

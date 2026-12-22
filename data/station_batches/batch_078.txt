@@ -1,0 +1,104 @@
+Batch 078 | stations 7701-7800 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: PNN,PNO,PNP,PNPL,PNPN,PNPR,PNQ,PNRA,PNRD,PNS,PNSA,PNSD,PNSR,PNT,PNTR,PNU,PNUG,PNV,PNVL,PNVT,PNW,PNWN,PNY,PNYA,PO,POA,POE,POF,POHE,POI,POJ,POK,POKL,POL,POM,PON,POO,POR,PORA,POT,POTI,POU,POX,POY,POZ,PP,PPA,PPB,PPC,PPCK,PPD,PPDA,PPDE,PPDI,PPE,PPEA,PPF,PPG,PPGT,PPH,PPI,PPJ,PPK,PPKD,PPLC,PPLI,PPM,PPN,PPNI,PPNS,PPO,PPQ,PPR,PPRH,PPRN,PPS,PPT,PPTA,PPTN,PPTR,PPU,PPV,PPVL,PPVS,PPW,PPY,PPZ,PQA,PQD,PQE,PQH,PQK,PQL,PQM,PQN,PQS,PQT,PQTS,PQU,PQY
+
+code	station_name	missing_fields
+PNN	Pani Mines	hindi_name, regional_name, coordinates, zone, division, platforms
+PNO	Pandu	regional_name, zone, division, platforms
+PNP	Panipat Jn	platforms
+PNPL	Panpali	platforms
+PNPN	Panpana	platforms
+PNPR	Punnapura	hindi_name, regional_name, division, platforms
+PNQ	Punkunnam	zone, division, platforms
+PNRA	Paniara	platforms
+PNRD	Pauni Road	regional_name, platforms
+PNS	Pillamshat	district, state, zone, division, platforms
+PNSA	Punsia	platforms
+PNSD	Pangarshinde Halt	regional_name, platforms
+PNSR	Pansar Bg	hindi_name, regional_name, coordinates, zone, division, platforms
+PNT	Panitola	regional_name, platforms
+PNTR	Pennathur Halt	regional_name, platforms
+PNU	Palanpur Jn	platforms
+PNUG	Punpun Ghat Halt	platforms
+PNV	Panevadi	regional_name, zone, division, platforms
+PNVL	Panvel	platforms
+PNVT	Pancharatna	regional_name, platforms
+PNW	Pundhag	platforms
+PNWN	Pachwan	platforms
+PNY	Pandi	hindi_name, regional_name, zone, division, platforms
+PNYA	Paniahwa	platforms
+PO	Parangipettai	platforms
+POA	Palikona	platforms
+POE	Pawapuri Road Halt	platforms
+POF	Piparsand	platforms
+POHE	Pohe	hindi_name, regional_name, platforms
+POI	Ponpadi	regional_name, platforms
+POJ	Punoti	district, state, hindi_name, coordinates, zone, division, platforms
+POK	Pokran	platforms
+POKL	Peokol	platforms
+POL	Pinjrapol	zone, division, platforms
+POM	Punthottam	regional_name, platforms
+PON	Ponneri	platforms
+POO	Potlapadu	regional_name, platforms
+POR	Pipalda Road	platforms
+PORA	Pora	platforms
+POT	Pothia	platforms
+POTI	Potheri Halt	platforms
+POU	Padrauna	platforms
+POX	Pola Patthar	zone, division, platforms
+POY	Pollachi Jn	platforms
+POZ	Potul	regional_name, platforms
+PP	Puranpur	division, platforms
+PPA	Pipra	platforms
+PPB	Partabpura	regional_name, platforms
+PPC	Pipraich	platforms
+PPCK	Pipalwali Chowk	platforms
+PPD	Piplod Jn	regional_name, platforms
+PPDA	Panchpatia Deoria Halt	platforms
+PPDE	Pandu Pindara	platforms
+PPDI	Pipradih	platforms
+PPE	Paintepur	platforms
+PPEA	Paprera	platforms
+PPF	Piplaj	platforms
+PPG	Piploda Bagla	platforms
+PPGT	Princep Ghat	platforms
+PPH	Pipri Dih	platforms
+PPI	Pipariya	platforms
+PPJ	Pophlaj	regional_name, platforms
+PPK	Pachpokharia	platforms
+PPKD	Paprakund	platforms
+PPLC	Pimpla Chaure Halt	regional_name, zone, division, platforms
+PPLI	Pipli	regional_name, platforms
+PPM	Phirangipuram	regional_name, platforms
+PPN	Punpun	platforms
+PPNI	Paras Pani	zone, division, platforms
+PPNS	Pappinissery	platforms
+PPO	Panposh	platforms
+PPQ	Pach Pahar	hindi_name, coordinates, zone, division, platforms
+PPR	Pipar Road Jn	platforms
+PPRH	Piparahan Halt	platforms
+PPRN	Pipran	hindi_name, zone, division, platforms
+PPS	Pipiliya Road	regional_name, zone, division, platforms
+PPT	Pirpainti	platforms
+PPTA	Patliputra	platforms
+PPTN	Piprithan	platforms
+PPTR	Pushpattur	hindi_name, regional_name, platforms
+PPU	Piparpur	platforms
+PPV	Pratapganj	hindi_name, coordinates, platforms
+PPVL	Pirappanvalasai	regional_name, division, platforms
+PPVS	Pipavav	hindi_name, regional_name, zone, division, platforms
+PPW	Pachperwa	platforms
+PPY	Papatapalli	regional_name, platforms
+PPZ	Peddempet	regional_name, platforms
+PQA	Pipla Halt	regional_name, platforms
+PQD	Pranpur Road	platforms
+PQE	Pawapuri Road	hindi_name, division, platforms
+PQH	Pindkepar Halt	regional_name, platforms
+PQK	Pratap Khata	regional_name, zone, division, platforms
+PQL	Pindlai	regional_name, platforms
+PQM	Pakkam	regional_name, zone, division, platforms
+PQN	Pariawan Kalakanker Rd	platforms
+PQS	Park Circus	platforms
+PQT	Puniyavant	regional_name, platforms
+PQTS	Pabli Khas Qts	hindi_name, coordinates, zone, division, platforms
+PQU	Parhana Mau	platforms
+PQY	Pabli Khas	platforms

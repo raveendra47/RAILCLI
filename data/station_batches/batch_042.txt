@@ -1,0 +1,104 @@
+Batch 042 | stations 4101-4200 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: JJ,JJA,JJBR,JJG,JJJ,JJK,JJKR,JJN,JJP,JJPR,JJR,JJT,JJTI,JJW,JK,JKA,JKAR,JKB,JKDP,JKE,JKH,JKHI,JKI,JKL,JKM,JKMH,JKN,JKNI,JKO,JKP,JKPR,JKR,JKS,JKT,JKZ,JL,JLBR,JLD,JLF,JLG,JLHI,JLI,JLL,JLLO,JLM,JLN,JLQ,JLR,JLRF,JLS,JLT,JLW,JLWC,JLY,JM,JMA,JMB,JMBC,JMBL,JMD,JMDG,JME,JMG,JMI,JMIR,JMK,JMKL,JMKR,JMKT,JML,JMM,JMN,JMNR,JMP,JMPT,JMQ,JMRA,JMS,JMSY,JMT,JMU,JMV,JMX,JN,JNA,JNCB,JNCV,JND,JNDO,JNE,JNH,JNJ,JNK,JNKR,JNL,JNN,JNNA,JNO,JNP,JNQS
+
+code	station_name	missing_fields
+JJ	Jajau	platforms
+JJA	Jajan Patti	platforms
+JJBR	Jhanjharpur Bazar Halt	district, state, hindi_name, coordinates, platforms
+JJG	Jiaganj	platforms
+JJJ	Jaijon Doaba	regional_name, platforms
+JJK	Jhinjhak	platforms
+JJKR	Jajpur Keonjhar Road	platforms
+JJN	Jhunjhunun	platforms
+JJP	Jhanjharpur	platforms
+JJPR	Jhanjharpur Bazar Halt	hindi_name, coordinates, division, platforms
+JJR	Jejuri	platforms
+JJT	Jai Jai Wanti	platforms
+JJTI	Jhanjhitoli Halt	hindi_name, coordinates, platforms
+JJW	Jojwa	regional_name, platforms
+JK	Jakolari	regional_name, platforms
+JKA	Jakhvada	regional_name, platforms
+JKAR	Jaklair	hindi_name, regional_name, platforms
+JKB	Jakhalabandha	regional_name, platforms
+JKDP	Jankidaipur	platforms
+JKE	Jukehi	platforms
+JKH	Jahanikhera	platforms
+JKHI	Jakhod Khera	platforms
+JKI	Kauriaa Jungle	platforms
+JKL	Jalal Khali	platforms
+JKM	Jankampet Jn	regional_name, platforms
+JKMH	Jharjhand Mahadev Halt	zone, division, platforms
+JKN	Jakhanian	platforms
+JKNI	Jharkhandi	hindi_name, platforms
+JKO	Jakkalacheruvu	regional_name, platforms
+JKP	Jharekapur	platforms
+JKPR	Jakhapura	platforms
+JKR	Jaulkhera	platforms
+JKS	Jaksi	regional_name, platforms
+JKT	Jekot	regional_name, platforms
+JKZ	Jitakheri	platforms
+JL	Jalgaon Jn	platforms
+JLBR	Jhaluarbar	platforms
+JLD	Jarwal Road	platforms
+JLF	Julmi	hindi_name, platforms
+JLG	Julgaon Deccan	regional_name, platforms
+JLHI	Jhilahi	platforms
+JLI	Jalalsi Ph	platforms
+JLL	Jalalganj	platforms
+JLLO	Jhilo	platforms
+JLM	Jaliya Math	regional_name, platforms
+JLN	Jakhalaun	platforms
+JLQ	Jalpur	platforms
+JLR	Jetalsar Jn	regional_name, platforms
+JLRF	Jetalsar Jn	regional_name, zone, division, platforms
+JLS	Jalesar Road	platforms
+JLT	Jhamat Halt	platforms
+JLW	Jhalwara	platforms
+JLWC	Jhalawar City	platforms
+JLY	Jhilmili	platforms
+JM	Jalamb Jn	regional_name, platforms
+JMA	Jamuria	platforms
+JMB	Jambusar Jn	hindi_name, regional_name, division, platforms
+JMBC	Jambusar City	hindi_name, regional_name, coordinates, division, platforms
+JMBL	Jambhali Halt	regional_name, platforms
+JMD	Jamdha	regional_name, platforms
+JMDG	Jammalamadugu	regional_name, platforms
+JME	Jamsher Khas	hindi_name, regional_name, platforms
+JMG	Jamgaon	platforms
+JMI	Jamguri	regional_name, platforms
+JMIR	Jamira Halt	platforms
+JMK	Jamunamukh	regional_name, platforms
+JMKL	Jamunia Kalan	zone, division, platforms
+JMKR	Jawlmukhi Road	platforms
+JMKT	Jamikunta	regional_name, platforms
+JML	Jumnal	regional_name, platforms
+JMM	Jaimurtinagar F	platforms
+JMN	Jamuawan	platforms
+JMNR	Jamner	regional_name, platforms
+JMP	Jamalpur Jn	platforms
+JMPT	Jimidipeta	platforms
+JMQ	Jamirghata	platforms
+JMRA	Jamira	regional_name, platforms
+JMS	Jamsar	platforms
+JMSY	Jamalpur Store Yard	district, state, hindi_name, coordinates, zone, division, platforms
+JMT	Jamtara	platforms
+JMU	Jamui	platforms
+JMV	Jambara	platforms
+JMX	Jamuni	zone, division, platforms
+JN	Jhund	regional_name, zone, division, platforms
+JNA	Julana	platforms
+JNCB	Junction Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+JNCV	Morinda Bypass Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+JND	Junagadh Jn	regional_name, platforms
+JNDO	Jehanabad Court	hindi_name, zone, division, platforms
+JNE	Janiyana	platforms
+JNH	Janghai Jn	platforms
+JNJ	Juinagar	platforms
+JNK	Jhinkpani	platforms
+JNKR	Janakinagar	platforms
+JNL	Jandiala	platforms
+JNN	Januniatna	platforms
+JNNA	Jamuniatanr Halt	zone, division, platforms
+JNO	Junnor Deo	platforms
+JNP	Jagan Nathapur	platforms
+JNQS	Jamalpur New Quarry Siding	district, state, hindi_name, coordinates, zone, division, platforms

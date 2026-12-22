@@ -1,0 +1,104 @@
+Batch 031 | stations 3001-3100 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: FPAW,FPS,FRD,FRDH,FRG,FRH,FRK,FRN,FRTK,FSG,FSP,FSR,FSW,FTC,FTD,FTG,FTH,FTP,FTS,FUT,FYZ,FZD,FZL,FZP,FZR,G,GA,GAA,GAD,GADG,GADH,GADJ,GADM,GAE,GAG,GAGA,GAH,GAHT,GAI,GAJ,GAJB,GAJU,GAK,GAL,GALA,GALE,GAM,GAMI,GAMN,GANG,GANI,GANL,GAO,GAP,GAQ,GAR,GARA,GATD,GAU,GAUR,GAV,GAW,GAX,GAYA,GB,GBA,GBB,GBC,GBD,GBE,GBG,GBH,GBHA,GBJ,GBK,GBN,GBP,GBQ,GBRA,GBRI,GBRS,GBX,GBY,GC,GCAB,GCCN,GCH,GCN,GCT,GD,GDA,GDB,GDBR,GDCR,GDD,GDE,GDF,GDG,GDGN,GDH
+
+code	station_name	missing_fields
+FPAW	Fatehpur Atwa Halt	hindi_name, coordinates, platforms
+FPS	Fatehpur Shekhawati	platforms
+FRD	Farhedi	platforms
+FRDH	Faridaha Halt	platforms
+FRG	Faringapete Halt	regional_name, zone, division, platforms
+FRH	Farhatnagar	platforms
+FRK	Phaphara Kund	district, state, hindi_name, coordinates, zone, division, platforms
+FRN	Fareni	district, state, hindi_name, coordinates, zone, division, platforms
+FRTK	Fartikui	district, state, hindi_name, coordinates, zone, division, platforms
+FSG	Phursungi	regional_name, platforms
+FSP	Fateh Singhpura	platforms
+FSR	Faqarsar	regional_name, platforms
+FSW	Fateh Singhwala	platforms
+FTC	Fatehpur Chursi	platforms
+FTD	Fatehabad Chjn	platforms
+FTG	Fursatganj	platforms
+FTH	Fatuhi	platforms
+FTP	Fatehpur	platforms
+FTS	Fatehpur Sikri	platforms
+FUT	Fatuha	platforms
+FYZ	Faizullapur	platforms
+FZD	Firozabad	platforms
+FZL	Fazalpur	platforms
+FZP	Firozpur City	regional_name, platforms
+FZR	Firozpur Cant	platforms
+G	Gondia Jn	platforms
+GA	Gudha	platforms
+GAA	Galan	regional_name, platforms
+GAD	Gevra Road	platforms
+GADG	Gandhinagar Jai	district, state, hindi_name, coordinates, zone, division, platforms
+GADH	Goaldih	platforms
+GADJ	Gandhinagar Jaipur	platforms
+GADM	Ganga Dham	platforms
+GAE	Gaipura	platforms
+GAG	Gangaghat	platforms
+GAGA	Galgalia	platforms
+GAH	Gawnaha	division, platforms
+GAHT	Ghusia Halt	zone, division, platforms
+GAI	Gouchhari	platforms
+GAJ	Ganeshganj	platforms
+GAJB	Gajara Bahara	platforms
+GAJU	Gaju Halt	platforms
+GAK	Guakhra	district, state, hindi_name, coordinates, zone, division, platforms
+GAL	Ghatla	platforms
+GALA	Gunadala	platforms
+GALE	Gankar	platforms
+GAM	Ganjam	platforms
+GAMI	Gogameri	platforms
+GAMN	Gamani	district, state, hindi_name, coordinates, platforms
+GANG	Gangaganj	platforms
+GANI	Gharni	regional_name, division, platforms
+GANL	Ghanauli	regional_name, platforms
+GAO	Gaigaon	regional_name, platforms
+GAP	Gurpa	platforms
+GAQ	Ganj Khawaja	platforms
+GAR	Gadarwara	platforms
+GARA	Garha	platforms
+GATD	Gautamdhara	platforms
+GAU	Gaur	hindi_name, coordinates, zone, division, platforms
+GAUR	Gaur	platforms
+GAV	Gavadaka	district, state, hindi_name, coordinates, zone, division, platforms
+GAW	Gainjahwa	platforms
+GAX	Gaganaposh	district, state, hindi_name, zone, division, platforms
+GAYA	Gaya Jn	platforms
+GB	Gauri Bazar	platforms
+GBA	Garhbeta	platforms
+GBB	Gubbi	regional_name, platforms
+GBC	Godawari Bridge	district, state, hindi_name, coordinates, zone, division, platforms
+GBD	Gauribidanur	regional_name, platforms
+GBE	Gayabari	platforms
+GBG	Gobardanga	platforms
+GBH	Gurrah Bridge	district, state, hindi_name, coordinates, zone, division, platforms
+GBHA	Garobigha Halt	platforms
+GBJ	Golbathan	district, state, hindi_name, coordinates, zone, division, platforms
+GBK	Gopalpur Balkda	platforms
+GBN	Garh Banaili	platforms
+GBP	Gulabpura	platforms
+GBQ	Godbhaga	platforms
+GBRA	Gobra	platforms
+GBRI	Gobarwahi	regional_name, platforms
+GBRS	Gobarsanda Halt	district, state, hindi_name, coordinates, zone, division, platforms
+GBX	Govindpur Road	platforms
+GBY	Guabari	district, state, hindi_name, coordinates, zone, division, platforms
+GC	Ghatkopar	platforms
+GCAB	Bhilai G Cabin	zone, division, platforms
+GCCN	Gurla C Cabin	hindi_name, coordinates, zone, division, platforms
+GCH	Gachhipura	platforms
+GCN	Gocharan	platforms
+GCT	Ghazipur City	platforms
+GD	Gonda Jn	platforms
+GDA	Godhra Jn	regional_name, platforms
+GDB	Giddarbaha	regional_name, platforms
+GDBR	Goonda Bihar	regional_name, platforms
+GDCR	Gadchandur	hindi_name, regional_name, zone, division, platforms
+GDD	Gadra Road	platforms
+GDE	Garladinne	regional_name, platforms
+GDF	Ganidham	district, state, hindi_name, coordinates, zone, division, platforms
+GDG	Gadag Jn	regional_name, platforms
+GDGN	Gaudgaon	regional_name, platforms
+GDH	Gidnahali	regional_name, platforms

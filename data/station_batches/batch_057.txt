@@ -1,0 +1,104 @@
+Batch 057 | stations 5601-5700 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: LBZ,LC,LCAB,LCAE,LCH,LCK,LCME,LCN,LCNC,LCR,LCT,LD,LDA,LDCY,LDD,LDE,LDH,LDJE,LDK,LDM,LDP,LDR,LDU,LDVD,LDW,LDX,LDY,LEB,LEDO,LEK,LER,LFG,LGB,LGCE,LGD,LGH,LGI,LGL,LGN,LGO,LGP,LGRE,LGT,LGTR,LH,LHA,LHB,LHBK,LHD,LHK,LHL,LHLL,LHM,LHN,LHNA,LHNR,LHU,LHW,LIG,LIJ,LIL,LIM,LIN,LING,LIR,LJKR,LJN,LJO,LJR,LKA,LKB,LKBL,LKBR,LKCB,LKD,LKDU,LKE,LKF,LKG,LKJN,LKK,LKKA,LKKD,LKMN,LKMR,LKN,LKNA,LKNR,LKO,LKOY,LKPE,LKPR,LKQ,LKR,LKS,LKSH,LKT,LKU,LKW,LKX
+
+code	station_name	missing_fields
+LBZ	Lalbag Bh	zone, division, platforms
+LC	Lucknow City	platforms
+LCAB	Andal Link Cabin	district, state, hindi_name, coordinates, zone, division, platforms
+LCAE	Lalbagh Court Road	platforms
+LCH	Linch	regional_name, platforms
+LCK	Lakhochak Halt	platforms
+LCME	Lachmanpur Road	zone, division, platforms
+LCN	Lalpur Chandra	zone, division, platforms
+LCNC	Lucknow City	hindi_name, zone, division, platforms
+LCR	Lokur	regional_name, zone, division, platforms
+LCT	Langcholiet	regional_name, platforms
+LD	Londa Jn	platforms
+LDA	Lidhora Khurd	platforms
+LDCY	Lodi Colony	platforms
+LDD	Ladkhed	hindi_name, regional_name, platforms
+LDE	Lokdhikhera	platforms
+LDH	Ludhiana Jn	platforms
+LDJE	Lodna	hindi_name, coordinates, zone, division, platforms
+LDK	Ladhuka	regional_name, platforms
+LDM	Ledarmer	platforms
+LDP	Lodipur Bishanpur	platforms
+LDR	Landaura	platforms
+LDU	Lunidhar	regional_name, platforms
+LDVD	Laddivadi	zone, division, platforms
+LDW	Ladhowal	platforms
+LDX	Ladda	platforms
+LDY	Lakkiti	platforms
+LEB	Lemuabad	platforms
+LEDO	Ledo	regional_name, platforms
+LEK	Lakhakhera	platforms
+LER	Lehra	platforms
+LFG	Lower Haflong	hindi_name, regional_name, coordinates, division, platforms
+LGB	Lohgarh Abub	district, state, hindi_name, zone, division, platforms
+LGCE	Lagargawan	platforms
+LGD	Lallaguda	hindi_name, regional_name, zone, division, platforms
+LGH	Lalgarh Jn	platforms
+LGI	Langal	hindi_name, regional_name, platforms
+LGL	Lalgola	platforms
+LGN	Lehgaon	hindi_name, regional_name, platforms
+LGO	Lalgopalganj	platforms
+LGP	Lingojipallie	district, state, hindi_name, coordinates, zone, division, platforms
+LGRE	Lingiri	regional_name, platforms
+LGT	Langting	regional_name, platforms
+LGTR	Lingaraj Temple Road	platforms
+LH	Lahing	regional_name, platforms
+LHA	Lehra Gaga	regional_name, platforms
+LHB	Lahabon	platforms
+LHBK	Lothal Bhurki	regional_name, platforms
+LHD	Lohogad	regional_name, platforms
+LHK	Laihra Khana	regional_name, zone, division, platforms
+LHL	Lahoal	regional_name, platforms
+LHLL	Lahli	platforms
+LHM	Lehra Muhabbat	regional_name, platforms
+LHN	Lachyan	regional_name, platforms
+LHNA	Lohanda	platforms
+LHNR	Lakshmanpur Halt	platforms
+LHU	Loharu	platforms
+LHW	Loharwara	platforms
+LIG	Linga	platforms
+LIJ	Lakshmiganj	platforms
+LIL	Lilma	district, state, platforms
+LIM	Sonalium	regional_name, zone, division, platforms
+LIN	Lingamguntla	regional_name, zone, division, platforms
+LING	Ling	regional_name, platforms
+LIR	Lachmipur	platforms
+LJKR	Lajkura Cabin	regional_name, zone, division, platforms
+LJN	Lucknow Jn	platforms
+LJO	Longrangajao	hindi_name, regional_name, coordinates, zone, division, platforms
+LJR	Lanjigarh Road	platforms
+LKA	Lanka	regional_name, platforms
+LKB	Lakshmipur Bhorang	platforms
+LKBL	Lakhabawal	regional_name, platforms
+LKBR	Lakshmi Bai Nagar	hindi_name, zone, division, platforms
+LKCB	Lakjura Cabin	district, state, hindi_name, coordinates, zone, division, platforms
+LKD	Lakodara	regional_name, platforms
+LKDU	Lankalakoderu	platforms
+LKE	Lakheri	platforms
+LKF	Lake Gardens	platforms
+LKG	Lamsakhang	regional_name, platforms
+LKJN	Link Jn Cabin	zone, division, platforms
+LKK	Lyalpur Khalsa Halt	hindi_name, regional_name, coordinates, platforms
+LKKA	Lal Kuan	hindi_name, coordinates, division, platforms
+LKKD	Lakkadkot	regional_name, platforms
+LKMN	Lokmanya Nagar	platforms
+LKMR	Laxmipur Road	platforms
+LKN	Lakhminia	platforms
+LKNA	Lakhna	platforms
+LKNR	Lakhpat Nagar	platforms
+LKO	Lucknow	platforms
+LKOY	Lucknow Yard	hindi_name, coordinates, zone, division, platforms
+LKPE	Lekhapani	regional_name, zone, division, platforms
+LKPR	Lakshmikantpur	platforms
+LKQ	Laukaha Bazar	division, platforms
+LKR	Luckeesarai Jn	platforms
+LKS	Lunkaransar	platforms
+LKSH	Lakshminarayanapuram	platforms
+LKT	Hulkoti	regional_name, platforms
+LKU	Lal Kuan	platforms
+LKW	Lakhewali	regional_name, platforms
+LKX	Lakshmipur	platforms

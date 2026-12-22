@@ -1,0 +1,104 @@
+Batch 030 | stations 2901-3000 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: EDP,EDU,EE,EGT,EGU,EGW,EKC,EKH,EKI,EKL,EKM,EKMA,EKN,EKR,EL,ELG,ELL,ELM,ELP,ELR,EM,EN,ENB,ENBG,ENR,EOC,EOCM,EPR,ER08,ERC,ERG,ERL,ERM,ERMC,ERMD,ERN,ERNC,ERS,ERSC,ERSD,ERSS,ESC,ESDS,ESV,ET,ETAH,ETB,ETBC,ETF,ETK,ETM,ETMD,ETP,ETR,ETUE,ETW,ETYD,EVA,EZP,FA,FAB,FAH,FAN,FAP,FAR,FBD,FBG,FBGA,FD,FDB,FDK,FDN,FGCN,FGH,FGJ,FGN,FGR,FGS,FGSB,FHT,FK,FKA,FKB,FKD,FKG,FKK,FKM,FL,FLD,FLK,FLM,FLR,FLU,FM,FN,FNG,FNHL,FNO,FOCM,FOCS
+
+code	station_name	missing_fields
+EDP	Edapalayam Halt	platforms
+EDU	Eriodu	division, platforms
+EE	Eluru	platforms
+EGT	Egattur Halt	regional_name, platforms
+EGU	Iranagallu	platforms
+EGW	Magarwara	district, state, hindi_name, coordinates, zone, division, platforms
+EKC	Ekchari	platforms
+EKH	Eksari Halt	platforms
+EKI	Eklakhi	platforms
+EKL	Ekdil	platforms
+EKM	Ekambarakuppam	platforms
+EKMA	Ekma	platforms
+EKN	Ezhukone	platforms
+EKR	Ekangarsarai	platforms
+EL	Elamanur	regional_name, division, platforms
+ELG	Elangakurichi	hindi_name, regional_name, coordinates, zone, division, platforms
+ELL	Eraligu	regional_name, platforms
+ELM	Elimala	regional_name, platforms
+ELP	Achalpur	platforms
+ELR	Elavur	platforms
+EM	Ekma	hindi_name, coordinates, zone, division, platforms
+EN	Isand	regional_name, division, platforms
+ENB	Ellenabad	platforms
+ENBG	Isand Bg	hindi_name, regional_name, coordinates, zone, division, platforms
+ENR	Ennore	platforms
+EOC	Udl East Outer Cabin	regional_name, zone, division, platforms
+EOCM	Eocm	zone, division, platforms
+EPR	Mumbai Elphinstone Road	hindi_name, regional_name, division, platforms
+ER08	Kalinagar	hindi_name, regional_name, coordinates, division, platforms
+ERC	Erich Road	platforms
+ERG	Ernakulam (Goods)	zone, division, platforms
+ERL	Eraniel	division, platforms
+ERM	Ernakulam Marsh	district, state, hindi_name, coordinates, zone, division, platforms
+ERMC	Ernakulam Marsh	district, state, hindi_name, coordinates, zone, division, platforms
+ERMD	Ernakulam Marsh	district, state, hindi_name, coordinates, zone, division, platforms
+ERN	Ernakulam Town	zone, division, platforms
+ERNC	Ernakulam Town	hindi_name, regional_name, coordinates, zone, division, platforms
+ERS	Ernakulam Jn	zone, division, platforms
+ERSC	Ernakulam Jn C	zone, division, platforms
+ERSD	Ernakulam D Cabin	regional_name, zone, division, platforms
+ERSS	Ernakulam	district, state, hindi_name, coordinates, zone, division, platforms
+ESC	Central	hindi_name, coordinates, zone, division, platforms
+ESDS	Er Store Depot	hindi_name, regional_name, coordinates, zone, division, platforms
+ESV	Isivi	platforms
+ET	Itarsi Jn	platforms
+ETAH	Etah	platforms
+ETB	Itarsi B Cabin	zone, division, platforms
+ETBC	Itarsi B Cabin	hindi_name, coordinates, zone, division, platforms
+ETF	Itarsi F Cabin	zone, division, platforms
+ETK	Etakkot	platforms
+ETM	Ettumanur	zone, division, platforms
+ETMD	Ettimadai	platforms
+ETP	Ettapur Road	regional_name, zone, division, platforms
+ETR	Elattur	platforms
+ETUE	Etmadpur	platforms
+ETW	Etawah	platforms
+ETYD	Empty Yard	district, state, hindi_name, coordinates, zone, division, platforms
+EVA	Edavai	zone, division, platforms
+EZP	Ezhuppunna	regional_name, zone, division, platforms
+FA	Falna	platforms
+FAB	Fatehabad	hindi_name, platforms
+FAH	Fateha Halt	platforms
+FAN	Fatehnagar	hindi_name, platforms
+FAP	Fakharpur Halt	platforms
+FAR	Farah	platforms
+FBD	Farrukhabad	platforms
+FBG	Forbesganj	platforms
+FBGA	Forbebganj	district, state, hindi_name, coordinates, zone, division, platforms
+FD	Faizabad Jn	hindi_name, platforms
+FDB	Faridabad	platforms
+FDK	Faridkot	platforms
+FDN	Faridabad New Town	platforms
+FGCN	Fategarh Churian	hindi_name, regional_name, platforms
+FGH	Fatehgarh Haryana	platforms
+FGJ	Fatehgarh Jodhe	district, state, hindi_name, coordinates, zone, division, platforms
+FGN	Fagunagaon	district, state, hindi_name, coordinates, zone, division, platforms
+FGR	Fatehgarh	platforms
+FGS	Fort Gloster	district, state, hindi_name, coordinates, zone, division, platforms
+FGSB	Fatehgarh Sahib	platforms
+FHT	Farah Town	zone, division, platforms
+FK	Ferok	platforms
+FKA	Fazilka	platforms
+FKB	Fakhrabad	regional_name, platforms
+FKD	Farrukhabad	hindi_name, coordinates, zone, division, platforms
+FKG	Furkating Jn	regional_name, platforms
+FKK	Farakka	hindi_name, regional_name, coordinates, zone, division, platforms
+FKM	Fakiragram Jn	platforms
+FL	Phulera Jn	platforms
+FLD	Phulad	platforms
+FLK	Falakata	platforms
+FLM	Falimari	platforms
+FLR	Phuleswar	platforms
+FLU	Phulia	platforms
+FM	Kacheguda Falaknuma	platforms
+FN	Farukhnagar	platforms
+FNG	Faridnagar	district, state, hindi_name, zone, division, platforms
+FNHL	Fernhill	hindi_name, regional_name, coordinates, zone, division, platforms
+FNO	Fungo Halt	platforms
+FOCM	Flyover Cabin Mughalsarai	zone, division, platforms
+FOCS	Flyover Cabin Sonenagar	hindi_name, coordinates, zone, division, platforms

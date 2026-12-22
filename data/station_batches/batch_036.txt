@@ -1,0 +1,104 @@
+Batch 036 | stations 3501-3600 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: GUDM,GUG,GUH,GUJ,GUK,GUL,GULR,GUMA,GUMI,GUNA,GUNS,GUP,GUP2,GUR,GURN,GUS,GUSB,GUU,GUV,GUX,GUZ,GV,GVA,GVB,GVD,GVDP,GVG,GVH,GVI,GVL,GVMH,GVMR,GVN,GVP,GVR,GVV,GW,GWA,GWD,GWE,GWH,GWL,GWM,GWO,GWP,GWS,GWSB,GWV,GWYR,GXG,GY,GYJ,GYL,GYM,GYN,GYT,GZA,GZB,GZH,GZKA,GZL,GZM,GZN,GZO,GZS,GZT,H,HA,HAA,HAB,HACG,HAD,HAG,HAH,HAK,HAM,HAN,HAPA,HAQ,HAR,HAS,HAT,HATB,HATI,HAUR,HB,HBD,HBE,HBF,HBG,HBI,HBJ,HBL,HBLN,HBN,HBP,HBQ,HBS,HBSH,HBU
+
+code	station_name	missing_fields
+GUDM	Gudum	platforms
+GUG	Garh Jaipur	platforms
+GUH	Guldhar	platforms
+GUJ	Gunja	hindi_name, regional_name, coordinates, platforms
+GUK	Guntakonduru	platforms
+GUL	Gujjangivalasa	zone, division, platforms
+GULR	Guler	platforms
+GUMA	Guma	platforms
+GUMI	Gorumahisani	hindi_name, regional_name, platforms
+GUNA	Guna	platforms
+GUNS	Ghunas	platforms
+GUP	Gauripur	hindi_name, regional_name, platforms
+GUP2	Gup2	hindi_name, regional_name, coordinates, zone, division, platforms
+GUR	Ganagapur Road	regional_name, platforms
+GURN	Gurudas Nagar	platforms
+GUS	Ghumasan	regional_name, platforms
+GUSB	Ghumasan Bg	regional_name, zone, division, platforms
+GUU	Gundratimadugu	regional_name, platforms
+GUV	Guruvayur	division, platforms
+GUX	Gurhi	division, platforms
+GUZ	Gumani Hat	hindi_name, regional_name, platforms
+GV	Mumbai Govandi	platforms
+GVA	Ganguwada	regional_name, division, platforms
+GVB	Guneru Bamori	platforms
+GVD	Gholvad	platforms
+GVDP	Govindpur Ph	hindi_name, platforms
+GVG	Govindgarh	platforms
+GVH	Govind Garh	platforms
+GVI	Garividi	platforms
+GVL	Gudlavalleru	platforms
+GVMH	Gangavaram	hindi_name, regional_name, coordinates, platforms
+GVMR	Govindi Marwar	platforms
+GVN	Godavari	platforms
+GVP	Gate Vanampalli	regional_name, zone, division, platforms
+GVR	Goresuar	regional_name, platforms
+GVV	Galvav	hindi_name, regional_name, coordinates, zone, division, platforms
+GW	Girwar	platforms
+GWA	Ganj Dundwara	platforms
+GWD	Gadwal	platforms
+GWE	Ghotgewadi	district, state, hindi_name, coordinates, zone, division, platforms
+GWH	Ghoshawar	platforms
+GWL	Gwalior Jn	platforms
+GWM	Gannavaram	platforms
+GWO	Gwalior	division, platforms
+GWP	Gangawapur Halt	platforms
+GWS	Gaushala	platforms
+GWSB	Goindwal Sahib	hindi_name, regional_name, platforms
+GWV	Gowdavalli	regional_name, platforms
+GWYR	Greenways Road	platforms
+GXG	Geong	platforms
+GY	Gooty Jn	regional_name, platforms
+GYJ	Gooty Junction Cabin	regional_name, zone, division, platforms
+GYL	Gharyala	hindi_name, regional_name, platforms
+GYM	Gudiyattam	regional_name, platforms
+GYN	Gyanpur Road	hindi_name, platforms
+GYT	Gypsum Halt	district, state, zone, division, platforms
+GZA	Gurujalas	regional_name, platforms
+GZB	Ghaziabad	platforms
+GZH	Gulzarbagh	platforms
+GZKA	Gzka	platforms
+GZL	Gazulapalli	regional_name, platforms
+GZM	Gour Malda	platforms
+GZN	New Ghaziabad	platforms
+GZO	Gazole	platforms
+GZS	Giani Zail Singh Sandhwan	regional_name, platforms
+GZT	Ghazipur Ghat	platforms
+H	Venkatagiri Kote Halt	hindi_name, regional_name, coordinates, division, platforms
+HA	Hargaon	platforms
+HAA	Harwada	regional_name, division, platforms
+HAB	Bah	hindi_name, platforms
+HACG	Hindustan	hindi_name, coordinates, zone, division, platforms
+HAD	Harippad	division, platforms
+HAG	Halligudi	district, state, hindi_name, coordinates, zone, division, platforms
+HAH	Hosa Agrahara	regional_name, platforms
+HAK	Hadala Khari	hindi_name, regional_name, coordinates, zone, division, platforms
+HAM	Hamirhati	platforms
+HAN	Hindaun City	platforms
+HAPA	Hapa	regional_name, platforms
+HAQ	Hastavarmu	regional_name, platforms
+HAR	Hamirpur Road	platforms
+HAS	Hassan	regional_name, platforms
+HAT	Hathuran	regional_name, platforms
+HATB	Hatibari	platforms
+HATI	Hati	platforms
+HAUR	Haur	platforms
+HB	Habra	platforms
+HBD	Hoshangabad	platforms
+HBE	Habibpur	platforms
+HBF	Hadobhangi	platforms
+HBG	Howbagh Jabalpur	division, platforms
+HBI	Hagaribomanahalli	hindi_name, regional_name, platforms
+HBJ	Habibganj	hindi_name, zone, division, platforms
+HBL	Hombal	regional_name, platforms
+HBLN	Hbl Nagar	regional_name, platforms
+HBN	Haibargaon	regional_name, platforms
+HBP	Harpar Bochaha	platforms
+HBQ	Hubli East Cab	regional_name, zone, division, platforms
+HBS	Hebsur	regional_name, platforms
+HBSH	Hasan Bazar Halt	platforms
+HBU	Halbarga	regional_name, platforms

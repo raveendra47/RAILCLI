@@ -1,0 +1,104 @@
+Batch 076 | stations 7501-7600 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: PFT,PFU,PG,PGA,PGC,PGDI,PGDP,PGG,PGI,PGK,PGL,PGMD,PGN,PGP,PGR,PGRL,PGT,PGTN,PGU,PGW,PGZ,PH,PHA,PHD,PHE,PHI,PHK,PHLG,PHM,PHN,PHOP,PHPH,PHQ,PHR,PHRH,PHS,PHU,PHV,PHVP,PHWR,PHX,PHY,PI,PIA,PIC,PID,PIGT,PIH,PIJ,PIL,PIO,PIP,PIRO,PIS,PIT,PIZ,PJ,PJA,PJB,PJGM,PJH,PJK,PJLE,PJN,PJP,PJPI,PJPR,PJPT,PJR,PJW,PJY,PK,PKA,PKB,PKBS,PKC,PKCI,PKD,PKDE,PKE,PKEO,PKF,PKGM,PKJ,PKK,PKL,PKM,PKNA,PKNS,PKO,PKP,PKPU,PKQ,PKR,PKRA,PKRD,PKRH,PKT,PKU,PKW
+
+code	station_name	missing_fields
+PFT	Pothahi	platforms
+PFU	Padua	platforms
+PG	Pergaon	regional_name, platforms
+PGA	Pagara	platforms
+PGC	Panchgachia	platforms
+PGDI	Pagidirai Halt	regional_name, platforms
+PGDP	Pagidipalli	zone, division, platforms
+PGG	Penganga	regional_name, platforms
+PGI	Parpanangadi	platforms
+PGK	Pili Bangan	platforms
+PGL	Pagdhal	platforms
+PGMD	Pragati Maidan	platforms
+PGN	Perugamani	regional_name, division, platforms
+PGP	Panduranga Pura	regional_name, division, platforms
+PGR	Pugalur	regional_name, division, platforms
+PGRL	Piduguralla	regional_name, platforms
+PGT	Palakkad	platforms
+PGTN	Palghat Town	platforms
+PGU	Padugupadu	platforms
+PGW	Phagwara Jn	platforms
+PGZ	Perunguzhi	zone, division, platforms
+PH	Panoh	platforms
+PHA	Patharia	platforms
+PHD	Phaphund	platforms
+PHE	Pahaleja Halt	platforms
+PHI	Panikhaiti	regional_name, platforms
+PHK	Punarakh	platforms
+PHLG	Pahlejaghat	platforms
+PHM	Patapatnam	platforms
+PHN	Pokhrayan	platforms
+PHOP	Phoop	hindi_name, platforms
+PHPH	Phooph	hindi_name, coordinates, zone, division, platforms
+PHQ	Pardhande	regional_name, platforms
+PHR	Phillaur Jn	platforms
+PHRH	Panch Rukhi	platforms
+PHS	Ferozeshah	regional_name, platforms
+PHU	Pahur	hindi_name, regional_name, platforms
+PHV	Pirthiganj	platforms
+PHVP	Paschima Vahini Point	hindi_name, regional_name, coordinates, zone, division, platforms
+PHWR	Pehowa Road	platforms
+PHX	Pathakpur	platforms
+PHY	Phariha	platforms
+PI	Padli	regional_name, zone, division, platforms
+PIA	Pipraigaon	platforms
+PIC	Paricha	platforms
+PID	Pipardi	hindi_name, regional_name, coordinates, zone, division, platforms
+PIGT	Pilighat	platforms
+PIH	Parhihara	platforms
+PIJ	Pij	hindi_name, regional_name, coordinates, division, platforms
+PIL	Piler	regional_name, platforms
+PIO	Pilol	regional_name, platforms
+PIP	Piplia	platforms
+PIRO	Piro	platforms
+PIS	Piska	platforms
+PIT	Palitana	hindi_name, regional_name, platforms
+PIZ	Pingli	regional_name, platforms
+PJ	Peppeganj	platforms
+PJA	Pajian	regional_name, platforms
+PJB	Paniajob	platforms
+PJGM	Panjgam	district, state, hindi_name, platforms
+PJH	Pirjhalar	platforms
+PJK	Panj Kosi	regional_name, platforms
+PJLE	Panjwara Road	platforms
+PJN	Panjhan	regional_name, platforms
+PJP	Panjipara	platforms
+PJPI	Prajapati Halt	hindi_name, zone, division, platforms
+PJPR	Pjp Road Halt	hindi_name, regional_name, zone, division, platforms
+PJPT	Prajapati Halt	platforms
+PJR	Pangri	regional_name, platforms
+PJW	Phaujuwala	district, state, hindi_name, coordinates, zone, division, platforms
+PJY	Para Jani Halt	platforms
+PK	Pakni	regional_name, platforms
+PKA	Pradhankhunta	platforms
+PKB	Patharkhola S	regional_name, platforms
+PKBS	Peeplee Ka Bas	platforms
+PKC	Pakra	platforms
+PKCI	Pkci	hindi_name, coordinates, zone, division, platforms
+PKD	Penukonda	platforms
+PKDE	Pilu Khera	platforms
+PKE	Pimpar Khed	regional_name, platforms
+PKEO	Panskura East Outer	zone, division, platforms
+PKF	Pokla	platforms
+PKGM	Phakhoagram	regional_name, platforms
+PKJ	Pakhajan	hindi_name, regional_name, coordinates, zone, division, platforms
+PKK	Pakki	regional_name, platforms
+PKL	Papinayaknahali	regional_name, division, platforms
+PKM	Periyanaikanpalayam	regional_name, division, platforms
+PKNA	Pakhna	platforms
+PKNS	Pokharni Narasimha	regional_name, platforms
+PKO	Palakollu	platforms
+PKP	Pallikere	hindi_name, regional_name, coordinates, division, platforms
+PKPU	Peddakurapadu	platforms
+PKQ	Pattikkad	regional_name, platforms
+PKR	Pakur	platforms
+PKRA	Parsa Khera	platforms
+PKRD	Pakara Road	platforms
+PKRH	Parsa Kerwan Halt	platforms
+PKT	Pattukottai	platforms
+PKU	Panskura	platforms
+PKW	Pilkhua	platforms

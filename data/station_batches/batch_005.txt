@@ -1,0 +1,104 @@
+Batch 005 | stations 401-500 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: ASKR,ASL,ASLU,ASM,ASN,ASNE,ASO,ASP,ASR,ASSH,AST,ASTG,ASV,ASVL,ASW,AT,ATA,ATB,ATC,ATDA,ATE,ATG,ATH,ATKS,ATL,ATM,ATMO,ATNR,ATP,ATPA,ATQ,ATR,ATRR,ATRU,ATS,ATT,ATU,ATUL,ATW,ATX,AUB,AUBR,AUI,AUL,AUN,AUNG,AUR,AUS,AUWA,AV,AVA,AVBH,AVC,AVCD,AVD,AVH,AVK,AVL,AVLI,AVN,AVP,AVRD,AVS,AVT,AWB,AWG,AWH,AWL,AWM,AWP,AWPR,AWR,AWS,AWT,AWY,AWZ,AXA,AXK,AXM,AXR,AY,AYB,AYD,AYI,AYM,AYN,AYR,AYRN,AYS,AYU,AYV,AYVN,AZ,AZA,AZK,AZP,AZR,BA,BAA,BAAR
+
+code	station_name	missing_fields
+ASKR	Ashok Nagar Road	platforms
+ASL	Aslaoda	platforms
+ASLU	Aslu	platforms
+ASM	Asarma	hindi_name, regional_name, division, platforms
+ASN	Asansol Jn	platforms
+ASNE	Asansol East	zone, division, platforms
+ASO	Asangaon	platforms
+ASP	Aspari	regional_name, platforms
+ASR	Amritsar Jn	platforms
+ASSH	Aishbagh	hindi_name, zone, division, platforms
+AST	Asaoti	platforms
+ASTG	Astegaon	regional_name, zone, division, platforms
+ASV	Asarva Jn	regional_name, platforms
+ASVL	Aranmansi Srvyl	district, state, hindi_name, coordinates, zone, division, platforms
+ASW	Harsawa	hindi_name, coordinates, zone, division, platforms
+AT	Asnoti	regional_name, division, platforms
+ATA	Ata	platforms
+ATB	Alattambadi	hindi_name, regional_name, platforms
+ATC	Arts College	platforms
+ATDA	Atladara	hindi_name, regional_name, division, platforms
+ATE	Atarra	platforms
+ATG	Atgaon	platforms
+ATH	Antah	platforms
+ATKS	Atwa Kursath	platforms
+ATL	Athmal Gola	platforms
+ATM	Altagram	platforms
+ATMO	Aithal	platforms
+ATNR	Awatar Nagar	platforms
+ATP	Anantapur	platforms
+ATPA	Awantipura	district, state, platforms
+ATQ	Arantangi	platforms
+ATR	Attar	platforms
+ATRR	Atraura	platforms
+ATRU	Atru	platforms
+ATS	Attabira	platforms
+ATT	Atari	platforms
+ATU	Attur	regional_name, zone, division, platforms
+ATUL	Atul	hindi_name, regional_name, platforms
+ATW	Atwa Muthia Halt	platforms
+ATX	Alinagar Tola	hindi_name, coordinates, platforms
+AUB	Aluabari Road	platforms
+AUBR	Anugraha Narayan Road	platforms
+AUI	Aurahi	platforms
+AUL	Agsauli	platforms
+AUN	Aurang Nagar	platforms
+AUNG	Aung	platforms
+AUR	Atrauli Road	platforms
+AUS	Anupshahr	platforms
+AUWA	Auwa	platforms
+AV	Asvali	regional_name, platforms
+AVA	Ambewadi	hindi_name, regional_name, platforms
+AVBH	Ibh Between Ab	district, state, hindi_name, coordinates, zone, division, platforms
+AVC	Amravathi Colony	regional_name, platforms
+AVCD	Avcd	district, state, hindi_name, coordinates, zone, division, platforms
+AVD	Avadi	platforms
+AVH	Avidha	hindi_name, regional_name, coordinates, zone, division, platforms
+AVK	Aravankadu	division, platforms
+AVL	Amritvel	regional_name, platforms
+AVLI	Aravalli	platforms
+AVN	Anavardikhanpet	regional_name, platforms
+AVP	Abhanpur Junction	platforms
+AVRD	Aravali Road	division, platforms
+AVS	Auvaneswsarem	platforms
+AVT	Avati	regional_name, platforms
+AWB	Aurangabad	platforms
+AWG	Awa Garh	platforms
+AWH	Alewahi	regional_name, platforms
+AWL	Alawalpur	regional_name, platforms
+AWM	Aswapuram	regional_name, division, platforms
+AWP	Aghwanpur	platforms
+AWPR	Awapur	platforms
+AWR	Alwar	platforms
+AWS	Aswani Halt	platforms
+AWT	Alwar Tirunagri	regional_name, platforms
+AWY	Aluva	zone, division, platforms
+AWZ	Ahiwara	hindi_name, coordinates, zone, division, platforms
+AXA	Amarsar	regional_name, platforms
+AXK	Asokhar	platforms
+AXM	Xxx	district, state, hindi_name, coordinates, zone, division, platforms
+AXR	Alluru Road	platforms
+AY	Ayodhya	platforms
+AYB	Aliyabad	regional_name, division, platforms
+AYD	Ayandur	regional_name, platforms
+AYI	Ayingudi	hindi_name, regional_name, platforms
+AYM	Adiyakkamangalam	regional_name, platforms
+AYN	Aiyanapuram	regional_name, platforms
+AYR	Ayyalur	regional_name, platforms
+AYRN	Akshaywat Rai Nagar	platforms
+AYS	Adharsatra	hindi_name, regional_name, coordinates, zone, division, platforms
+AYU	Abhayapuri Assam	regional_name, platforms
+AYV	Aryankavu	platforms
+AYVN	New Aryankavu	platforms
+AZ	Azimganj Jn	platforms
+AZA	Azara	regional_name, platforms
+AZK	Azhwarkurichi	hindi_name, regional_name, platforms
+AZP	Ayyampet	regional_name, platforms
+AZR	Azamnagar Road	platforms
+BA	Bandra	platforms
+BAA	Barala	platforms
+BAAR	Bandar P H	platforms

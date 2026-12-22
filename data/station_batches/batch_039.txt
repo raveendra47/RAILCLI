@@ -1,0 +1,104 @@
+Batch 039 | stations 3801-3900 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: HSI,HSJ,HSK,HSL,HSM,HSP,HSQ,HSR,HSRA,HSW,HSWS,HSX,HSY,HT,HTA,HTC,HTD,HTE,HTGR,HTJ,HTK,HTL,HTN,HTNL,HTR,HTT,HTW,HTZ,HTZU,HUD,HUDU,HUK,HUN,HUP,HVD,HVL,HVM,HVR,HW,HWHG,HWR,HWT,HWX,HX,HXR,HYA,HYG,HYL,HYT,HZBN,HZD,HZH,HZME,HZN,HZR,IAA,IAM,IBH1,IBH2,IBH3,IBH4,IBH5,IBH6,IBHA,IBHC,IBHD,IBHE,IBHF,IBHG,IBHH,IBL,ICBN,ICG,ICGH,ICL,ICP,IDAR,IDG,IDGH,IDGJ,IDH,IDJ,IDL,IDM,IDP,IDR,IDS,IDT,IFCO,IFFC,IGCS,IGL,IGP,IGPX,IGR,IGRL,IGTA,IGU,IHP,IJ
+
+code	station_name	missing_fields
+HSI	Harsauli	platforms
+HSJ	Hussain Sagar J	regional_name, zone, division, platforms
+HSK	Harishanker Rd	platforms
+HSL	Hisvahal	regional_name, platforms
+HSM	Hausnagar	zone, division, platforms
+HSP	Hasanparthi Rd	regional_name, platforms
+HSQ	Husainpur	regional_name, platforms
+HSR	Hisar	platforms
+HSRA	Hosur	platforms
+HSW	Husainiwala	district, state, hindi_name, zone, division, platforms
+HSWS	Hansiawas	hindi_name, coordinates, platforms
+HSX	Hoshiarpur	platforms
+HSY	Harsingpur Goba	platforms
+HT	Hotar	platforms
+HTA	Hatighisa	zone, division, platforms
+HTC	Hathras City	platforms
+HTD	Hatundi	platforms
+HTE	Hatia	platforms
+HTGR	Hathigadh	regional_name, platforms
+HTJ	Hathras Road	platforms
+HTK	Hatkanagale	platforms
+HTL	Hatikhali	regional_name, platforms
+HTN	Hatna Pur	platforms
+HTNL	Hitnal	regional_name, platforms
+HTR	Hatkarota Halt	hindi_name, coordinates, zone, division, platforms
+HTT	Hatta Road	hindi_name, coordinates, platforms
+HTW	Hathua	platforms
+HTZ	Hathidah Jn	platforms
+HTZU	Hathidah Upper	zone, division, platforms
+HUD	Hudukula	district, state, hindi_name, coordinates, platforms
+HUDU	Hundur Halt	hindi_name, coordinates, platforms
+HUK	Holambi Kalan	platforms
+HUN	Hunsenahalli	regional_name, platforms
+HUP	Hindupur	platforms
+HVD	Halvad	regional_name, platforms
+HVL	Honnavalli Road	regional_name, platforms
+HVM	Hamsavaram	platforms
+HVR	Haveri	platforms
+HW	Haridwar Jn	platforms
+HWHG	Howrah Goods	zone, division, platforms
+HWR	Hatwar	platforms
+HWT	Hanwant	platforms
+HWX	Habaipur	regional_name, platforms
+HX	Cuddapah	regional_name, platforms
+HXR	Hansapore	regional_name, zone, division, platforms
+HYA	Hadiaya	platforms
+HYG	Hooghly Ghat	platforms
+HYL	Hadyal	platforms
+HYT	Haiaghat	platforms
+HZBN	Hazaribagh Town	platforms
+HZD	Hazaribagh Road	platforms
+HZH	Hazrathpur Halt	zone, division, platforms
+HZME	Hazaribagh Town	hindi_name, coordinates, zone, division, platforms
+HZN	Hazrat Nagar Halt	division, platforms
+HZR	Hafizpur	platforms
+IAA	Indara Jn	platforms
+IAM	Mai Halt	platforms
+IBH1	Ibh1	regional_name, zone, division, platforms
+IBH2	Ibh2	regional_name, zone, division, platforms
+IBH3	Ibh3	zone, division, platforms
+IBH4	Ibh4	zone, division, platforms
+IBH5	Ibh5	zone, division, platforms
+IBH6	Ibh6	zone, division, platforms
+IBHA	Ibha	zone, division, platforms
+IBHC	Ibhc	zone, division, platforms
+IBHD	Ibhd	zone, division, platforms
+IBHE	Ibhe	zone, division, platforms
+IBHF	Ibhf	zone, division, platforms
+IBHG	Ibhg	zone, division, platforms
+IBHH	Ibhh	zone, division, platforms
+IBL	Indrabil	platforms
+ICBN	Icbn	zone, division, platforms
+ICG	Ichchangadu	regional_name, platforms
+ICGH	Ichchangadu Halt	hindi_name, regional_name, coordinates, platforms
+ICL	Ichauli	platforms
+ICP	Ichchiputtur	regional_name, zone, division, platforms
+IDAR	Idar	regional_name, platforms
+IDG	Indargarh	platforms
+IDGH	Indargarh	zone, division, platforms
+IDGJ	Iradatganj	platforms
+IDH	Idgah Agra Jn	platforms
+IDJ	Idalhond	regional_name, platforms
+IDL	Indalvai	regional_name, platforms
+IDM	Indemau	platforms
+IDP	Indupalli	platforms
+IDR	Indi Road	regional_name, platforms
+IDS	Ishardaspur	platforms
+IDT	Sidlaghatta	regional_name, platforms
+IFCO	Iffco Cabin	regional_name, zone, division, platforms
+IFFC	Iffco Cabin	regional_name, zone, division, platforms
+IGCS	Irugur Siding	hindi_name, regional_name, coordinates, zone, division, platforms
+IGL	Iringal	platforms
+IGP	Igatpuri	platforms
+IGPX	Igatpuri Yard	district, state, hindi_name, coordinates, zone, division, platforms
+IGR	Ingur	zone, division, platforms
+IGRL	Ingorala	regional_name, platforms
+IGTA	Ingohta	platforms
+IGU	Irugur	zone, division, platforms
+IHP	Inchhapuri	platforms
+IJ	Itaunja	platforms

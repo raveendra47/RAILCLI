@@ -1,0 +1,104 @@
+Batch 021 | stations 2001-2100 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: CKMI,CKN,CKNA,CKNI,CKOD,CKP,CKR,CKRD,CKS,CKSR,CKTD,CKU,CKV,CKVD,CKW,CKX,CKY,CKYD,CLA,CLAS,CLAT,CLC,CLD,CLDB,CLDR,CLDY,CLE,CLF,CLG,CLHT,CLI,CLJ,CLKA,CLKN,CLMD,CLN,CLO,CLPE,CLR,CLT,CLU,CLVR,CLW,CLWS,CLX,CM,CMA,CMBR,CMC,CMDG,CMDP,CMGR,CMJ,CMK,CMM,CMMG,CMNR,CMO,CMP,CMR,CMU,CMW,CMX,CMY,CMZ,CNA,CNB,CNBI,CNC,CND,CNDB,CNDI,CNDM,CNDN,CNE,CNF,CNGR,CNH,CNHL,CNI,CNJ,CNJO,CNJW,CNK,CNKH,CNKP,CNL,CNM,CNN,CNO,CNP,CNPA,CNPI,CNPR,CNR,CNRF,CNS,CNT,CNV,CNX
+
+code	station_name	missing_fields
+CKMI	Chhotaki Masaudhi Halt	platforms
+CKN	Chinta Kani	regional_name, platforms
+CKNA	Chikna	hindi_name, coordinates, platforms
+CKNI	Chikni Road	regional_name, platforms
+CKOD	Chakrod	platforms
+CKP	Chakradharpur	platforms
+CKR	Chikodi Road	regional_name, platforms
+CKRD	Chakmakrand	platforms
+CKS	Chaksu	platforms
+CKSR	Chak Safaura Halt	platforms
+CKTD	Chitrakutdham Karwi	platforms
+CKU	Chakulia	platforms
+CKV	Cherukuvada	platforms
+CKVD	Chikkandawadi	regional_name, platforms
+CKW	Chalkhoa	regional_name, platforms
+CKX	Chakur	regional_name, platforms
+CKY	Chakra	district, state, hindi_name, coordinates, zone, division, platforms
+CKYD	Chakra Road	platforms
+CLA	Kurla Jn	platforms
+CLAS	Kurla Emu Carshed	hindi_name, regional_name, coordinates, zone, division, platforms
+CLAT	Lokmanya Tilak T	district, state, hindi_name, coordinates, zone, division, platforms
+CLC	Chalala	regional_name, platforms
+CLD	Chalsa Jn	platforms
+CLDB	Chandlodiya (B)	regional_name, zone, division, platforms
+CLDR	Chilikidara	platforms
+CLDY	Chandlodiya	hindi_name, regional_name, platforms
+CLE	Chintalpalli	regional_name, platforms
+CLF	Chhulha	platforms
+CLG	Kahalgaon	platforms
+CLHT	Chulheta	zone, division, platforms
+CLI	Chalgeri	regional_name, platforms
+CLJ	Colonelganj	platforms
+CLKA	Chilka	platforms
+CLKN	Chuchela Kalan	platforms
+CLMD	Chullimada	zone, division, platforms
+CLN	Kollidam	platforms
+CLO	Chilo	platforms
+CLPE	Challavaripalli	regional_name, platforms
+CLR	Castle Rock	regional_name, platforms
+CLT	Kozhikode	platforms
+CLU	Chilakalapudi	platforms
+CLVR	Chiluvur	platforms
+CLW	Chilwariya	platforms
+CLWS	Chitranjan Loco Works	hindi_name, regional_name, coordinates, zone, division, platforms
+CLX	Chirala	platforms
+CM	Campierganj	hindi_name, platforms
+CMA	Cinnamara	regional_name, platforms
+CMBR	Chembur	platforms
+CMC	Chemancheri	platforms
+CMDG	Chamardighi	platforms
+CMDP	Chimidipalli	platforms
+CMGR	Chikkamanglur	regional_name, platforms
+CMJ	Chamarajapuram	platforms
+CMK	Chamak	hindi_name, regional_name, platforms
+CMM	Chaka Maharajka	district, state, hindi_name, coordinates, zone, division, platforms
+CMMG	Chamunda Marg	platforms
+CMNR	Chamarajanagar	platforms
+CMO	Chatmohar	district, state, hindi_name, coordinates, zone, division, platforms
+CMP	Chromepet	platforms
+CMR	Chamrola	platforms
+CMU	Chau Mahla	platforms
+CMW	Chima Pahad	regional_name, platforms
+CMX	Chamagram	platforms
+CMY	Chintamani	regional_name, platforms
+CMZ	Chalama	regional_name, platforms
+CNA	Chanderiya	platforms
+CNB	Kanpur Central	platforms
+CNBI	Chandari	platforms
+CNC	Chinchli	regional_name, platforms
+CND	Chandur	regional_name, platforms
+CNDB	Chandur Bazar	regional_name, platforms
+CNDI	Chandi	platforms
+CNDM	Chandi Mandir	platforms
+CNDN	Chandan	platforms
+CNE	Chandranathpur	regional_name, platforms
+CNF	Chianki	platforms
+CNGR	Chengannur	zone, division, platforms
+CNH	Chaunrah	platforms
+CNHL	Chink Hill	regional_name, division, platforms
+CNI	Chandil Jn	platforms
+CNJ	Chander Nagar	platforms
+CNJO	Juhi Outer Cabin	zone, division, platforms
+CNJW	Cnjw	hindi_name, coordinates, zone, division, platforms
+CNK	Chandok	platforms
+CNKH	Chinnakote Halt	hindi_name, regional_name, platforms
+CNKP	Chanakyapuri	platforms
+CNL	Chandawal	platforms
+CNM	Chengmari	zone, division, platforms
+CNN	Chintaman Ganes	platforms
+CNO	Cancona	regional_name, division, platforms
+CNP	Cavery North Point	hindi_name, regional_name, coordinates, zone, division, platforms
+CNPA	Channarayapatna	hindi_name, regional_name, platforms
+CNPI	Chandanpahari	platforms
+CNPR	Chainpur	platforms
+CNR	Chandar	regional_name, platforms
+CNRF	Chander Ph	platforms
+CNS	Chuchura	platforms
+CNT	Contai Road	hindi_name, regional_name, zone, division, platforms
+CNV	Kinattukkadavu	regional_name, platforms
+CNX	Chandauna Halt	platforms

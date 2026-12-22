@@ -2410,7 +2410,7 @@
       embedMapView = new window.RailMapView.MapView(host.querySelector("canvas"), {
         onStationClick: (code) => openStationByCode(code)
       });
-      embedMapView.setData(data.nodes, data.edges);
+      embedMapView.setData(data.nodes, data.edges, data.edgeGeom);
       if (data.boundaries?.length) embedMapView.setBoundaries(data.boundaries);
       embedMapView.highlightRoute(codes);
       embedMapView.fit(codes);
@@ -2448,7 +2448,7 @@
         overlayMapView = new window.RailMapView.MapView($("map-overlay-canvas"), {
           onStationClick: (code) => { closeMapOverlay(); openStationByCode(code); }
         });
-        overlayMapView.setData(data.nodes, data.edges);
+        overlayMapView.setData(data.nodes, data.edges, data.edgeGeom);
         if (data.boundaries?.length) overlayMapView.setBoundaries(data.boundaries);
         const dl = $("map-search-list");
         if (dl) dl.innerHTML = data.nodes.map((n) => `<option value="${esc(n.code)}">${esc(n.name)}</option>`).join("");
@@ -3212,7 +3212,7 @@
       liveMapView = new window.RailMapView.MapView(host.querySelector("canvas"), {
         onStationClick: (code) => openStationByCode(code)
       });
-      liveMapView.setData(mapData.nodes, mapData.edges);
+      liveMapView.setData(mapData.nodes, mapData.edges, mapData.edgeGeom);
       if (mapData.boundaries?.length) liveMapView.setBoundaries(mapData.boundaries);
       liveMapView.highlightRoute(codes);
       liveMapView.fit(codes);

@@ -1,0 +1,104 @@
+Batch 067 | stations 6601-6700 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: MTPI,MTPLY,MTPR,MTR,MTRA,MTSK,MTT,MTU,MTUJ,MTUR,MTV,MTWN,MTY,MTZ,MU,MUA,MUBR,MUC,MUD,MUDI,MUE,MUG,MUGA,MUGN,MUGR,MUH,MUHI,MUK,MUKE,MULK,MUM,MUO,MUP,MUPA,MUQ,MUR,MURD,MURI,MUT,MUU,MUUA,MUV,MUVL,MUW,MUY,MUZ,MV,MVA,MVC,MVD,MVE,MVF,MVG,MVH,MVHL,MVI,MVJ,MVKR,MVL,MVLI,MVLK,MVM,MVN,MVO,MVP,MVPM,MVRD,MVRM,MVS,MVV,MVW,MVY,MW,MWA,MWAD,MWAI,MWC,MWD,MWE,MWF,MWG,MWH,MWJ,MWK,MWL,MWM,MWP,MWQ,MWR,MWRN,MWT,MWUE,MWW,MWX,MWY,MWZ,MX,MXA,MXD,MXH
+
+code	station_name	missing_fields
+MTPI	Metpally	hindi_name, platforms
+MTPLY	Metpally	hindi_name, regional_name, coordinates, zone, division, platforms
+MTPR	Raimehatpur	platforms
+MTR	Motipur	platforms
+MTRA	Matigara	platforms
+MTSK	Mota Surka	regional_name, zone, division, platforms
+MTT	Mutupet	hindi_name, regional_name, platforms
+MTU	Matmari	regional_name, platforms
+MTUJ	Mathura Jn	district, state, hindi_name, coordinates, zone, division, platforms
+MTUR	Mathur	regional_name, platforms
+MTV	Matalkunta	regional_name, platforms
+MTWN	Mitewani	regional_name, platforms
+MTY	Multai	platforms
+MTZ	Muttanendal	hindi_name, regional_name, coordinates, zone, division, platforms
+MU	Makansar	regional_name, platforms
+MUA	Musra	platforms
+MUBR	Manu Bazar	platforms
+MUC	Mullurkara	zone, division, platforms
+MUD	Muradnagar	platforms
+MUDI	Mududi	regional_name, zone, division, platforms
+MUE	Mudkhed	regional_name, platforms
+MUG	Magra	platforms
+MUGA	Mahugarha	platforms
+MUGN	Mahutgaon	regional_name, platforms
+MUGR	Manuguru	regional_name, platforms
+MUH	Murthiha	platforms
+MUHI	Murhari Halt	platforms
+MUK	Munumaka	regional_name, platforms
+MUKE	Mukkali	platforms
+MULK	Mulki	regional_name, division, platforms
+MUM	Mangapatnam	regional_name, platforms
+MUO	Masangaon	division, platforms
+MUP	Murhipar	platforms
+MUPA	Mupa	regional_name, platforms
+MUQ	Marudur	regional_name, division, platforms
+MUR	Mankapur Jn	platforms
+MURD	Mandawar Mahua Rd	platforms
+MURI	Muri	platforms
+MUT	Meerut Cant	platforms
+MUU	Mankundu	platforms
+MUUA	Mahuawa Khurd	platforms
+MUV	Manduadih	hindi_name, division, platforms
+MUVL	Muval Tank	hindi_name, regional_name, zone, division, platforms
+MUW	Mathurapur	platforms
+MUY	Mugaiyur	regional_name, zone, division, platforms
+MUZ	Mohiuddinpur	platforms
+MV	Mayiladuturai Jn	platforms
+MVA	Malaka Vemala	regional_name, platforms
+MVC	Mavinkere	regional_name, platforms
+MVD	Mulvad	regional_name, platforms
+MVE	Mundhewadi	regional_name, platforms
+MVF	Manabar	platforms
+MVG	Maligura	platforms
+MVH	Mantatti	regional_name, platforms
+MVHL	Mavinahalli Halt	hindi_name, regional_name, coordinates, zone, division, platforms
+MVI	Morbi	regional_name, platforms
+MVJ	Mavli Jn	platforms
+MVKR	Mahawan Khor Halt	platforms
+MVL	Malavli	platforms
+MVLI	Mevli	hindi_name, regional_name, zone, division, platforms
+MVLK	Mavelikara	zone, division, platforms
+MVM	Mayuram Town	hindi_name, regional_name, coordinates, zone, division, platforms
+MVN	Milavittan	regional_name, platforms
+MVO	Manwath Road	regional_name, platforms
+MVP	Mokhasa Kalvpdi	platforms
+MVPM	Mavelipalaiyam	zone, division, platforms
+MVRD	Maivadi Road	hindi_name, regional_name, platforms
+MVRM	Mallavaram	zone, division, platforms
+MVS	Manavasi	regional_name, division, platforms
+MVV	Maheshi	platforms
+MVW	Mallividu	platforms
+MVY	Malavi	hindi_name, regional_name, coordinates, platforms
+MW	Mairwa	platforms
+MWA	Mandwa	platforms
+MWAD	Mowad	regional_name, platforms
+MWAI	Mavai	hindi_name, platforms
+MWC	Mandawali Chander Vihar	platforms
+MWD	Mhasavad	regional_name, platforms
+MWE	Mewa Nawada	platforms
+MWF	Magardaha	platforms
+MWG	Mindala	regional_name, platforms
+MWH	Malwan	platforms
+MWJ	Marwasgram	platforms
+MWK	Mordad Tanda	regional_name, platforms
+MWL	Muthirevula Halt	hindi_name, regional_name, coordinates, zone, division, platforms
+MWM	Malleswaram	regional_name, platforms
+MWP	Mahrani Pachhim	platforms
+MWQ	Motari Halt	platforms
+MWR	Mahansar	platforms
+MWRN	Madwarani	platforms
+MWT	Marwar Lohwat	platforms
+MWUE	Mahrawal	platforms
+MWW	Mahwa	platforms
+MWX	Mallanwala Khas	regional_name, platforms
+MWY	Mailaram	regional_name, zone, division, platforms
+MWZ	Mahishadahari	platforms
+MX	Mumbai Mahalakshmi	platforms
+MXA	Marauda	platforms
+MXD	Masor Road	hindi_name, regional_name, coordinates, zone, division, platforms
+MXH	Makhu	regional_name, platforms

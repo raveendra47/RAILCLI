@@ -574,6 +574,13 @@ test("map projection, live interpolation and zone colours are sane", () => {
   assert.ok(x > 0 && y < 0);
   assert.deepEqual(interpolate([77, 28], [78, 29], 0.5), [77.5, 28.5]);
   assert.deepEqual(interpolate([77, 28], [78, 29], 2), [78, 29]); // clamped
+  const { pointAlongPolyline } = RailMapView._test;
+  const bent = [[0, 0], [3, 0], [3, 4]]; // arc lengths 3 + 4
+  assert.deepEqual(pointAlongPolyline(bent, 0), [0, 0]);
+  assert.deepEqual(pointAlongPolyline(bent, 1), [3, 4]);
+  assert.deepEqual(pointAlongPolyline(bent, 0.5), [3, 0.5]); // 3.5 along: 3 + 0.5 up
+  assert.deepEqual(pointAlongPolyline(bent, 2), [3, 4]); // clamped
+  assert.equal(pointAlongPolyline(null, 0.5), null);
   assert.notEqual(zoneColor("NR"), zoneColor("SCR"));
   assert.equal(zoneColor("XX"), zoneColor("Unknown"));
 });

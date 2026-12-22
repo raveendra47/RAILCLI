@@ -1,0 +1,101 @@
+code,station_name,zone,division,district,state,platforms,hindi_name,regional_name,notes
+AA,Ataria,NER,LUCKNOW,Sitapur,Uttar Pradesh,1,अतरिया,,
+AABH,Ambika Bhawani Halt,ECR,SONPUR,Saran,Bihar,,अम्बिका भवानी हाल्ट,,
+AADR,Amb Andaura,NR,AMBALA,Una,Himachal Pradesh,2,अम्ब अंदौरा,,
+AAG,Angar,CR,SOLAPUR,Solapur,Maharashtra,,अनगर,,
+AAH,Itehar,NCR,JHANSI,Bhind,Madhya Pradesh,,इतेहार,,
+AAK,Ankai Kila,CR,BHUSAWAL,Nashik,Maharashtra,2,अंकाई किल्ला,अंकाई किल्ला,division: AI fill
+AAL,Amlai,SECR,BILASPUR,Anuppur,Madhya Pradesh,5,अमलाई,,"district: AI right (Anuppur, Wiki/erail/IRI), ours Shahdol outdated; platforms 5 per IRI/Wiki (RailYatri 3 stale)"
+AAM,Angadippuram,SR,PALGHAT,Malappuram,Kerala,2,अंगाडिपुरम,അങ്ങാടിപ്പുറം തീവണ്ടി നിലയം,
+AAP,Ambiapur,NCR,PRAYAGRAJ,Kanpur Dehat,Uttar Pradesh,,अम्बियापुर,,
+AAR,Adesar,WR,AHMEDABAD,Kutch,Gujarat,,आदेसर,આદેસર,
+AAS,Asranada,NWR,JODHPUR,Jodhpur,Rajasthan,,असारानाडा,,
+AAU,Alapadu,SCR,VIJAYAWADA,Eluru,Andhra Pradesh,,अलापदु,ఆలపాడు,division: AI fill; district: post-2022 Eluru (ex-Krishna); AI right
+AAV,Ambav,WR,VADODARA,Kheda,Gujarat,,अम्बाव,,division: AI fill
+AAY,Aralvaymozhi,SR,THIRUVANANTHAPURAM,Kanyakumari,Tamil Nadu,,आरलवायमोषि,ஆரல்வாய்மொழி,division: AI fill
+AB,Ambur,SR,CHENNAI CENTRAL,Tirupattur,Tamil Nadu,3,आम्बुर,ஆம்பூர் புகைவண்டி நிலையம்,
+ABB,Abada,SER,KHARAGPUR,Howrah,West Bengal,3,अबादा,আবাদা,
+ABD,Ambli Road,WR,AHMEDABAD,Ahmadabad,Gujarat,3,आम्बली रोड़,આંબલી રોડ,
+ABE,Ambikeshwar,NCR,JHANSI,Morena,Madhya Pradesh,,अम्बिकेश्वर,,
+ABEO,Pattaravakkam,SR,CHENNAI,Chennai,Tamil Nadu,,पत्तारावाक्कम,,division: AI fill
+ABFC,Ambari Falakata,NFR,KATIHAR,Jalpaiguri,West Bengal,,आमबाड़ी फालाकाटा,আমবাড়ী ফালাকাটা,
+ABGM,Ambalgram,ER,HOWRAH,Purba Bardhaman,West Bengal,1,अम्बलग्राम,অম্বলগ্রাম,
+ABGT,Arbagatta Halt,SWR,MYSORE,Chitradurga,Karnataka,,अरबगट्टा हाल्ट,,
+ABH,Ambarnath,CR,MUMBAI,Thane,Maharashtra,3,अंबरनाथ,अंबरनाथ,
+ABI,Ambaturai,SR,MADURAI,Dindigul,Tamil Nadu,3,अम्बात्तुरै,அம்பாத்துரை,
+ABKA,Ambika Kalna,ER,HOWRAH,Purba Bardhaman,West Bengal,4,अम्विका कालना,অম্বিকা কালনা,
+ABKP,Ambikapur,SECR,BILASPUR,Surguja,Chhatisgarh,1,अम्बिकापुर,,
+ABLE,Ambale,CR,PUNE,Pune,Maharashtra,3,आंबले,,
+ABM,Ambapuram,SCR,GUNTUR,NTR,Andhra Pradesh,,अंबापुरं,అంబాపురం,division: AI fill; district: post-2022 NTR (ex-Krishna split); AI right
+ABO,Asthal Bohar,NR,DELHI,Rohtak,Haryana,4,अस्थल बोहार,,
+ABP,Akbarpur,NR,LUCKNOW,Ambedkar Nagar,Uttar Pradesh,3,अकबरपुर जंक्शन,,"district: AI right (Wiki/IRI address), ours Kanpur Dehat wrong"
+ABR,Abu Road,NWR,AJMER,Sirohi,Rajasthan,3,आबू रोड़,,
+ABS,Abohar,NR,AMBALA,Fazilka,Punjab,2,अबोहर,ਅਬੋਹਰ,
+ABSA,Ambasa,NFR,LUMDING,Dhalai,Tripura,3,अमबास्सा,আমবাসা,
+ABU,Ambattur,SR,CHENNAI CENTRAL,Chennai,Tamil Nadu,3,अंबात्तूर,அம்பத்தூர் தொடருந்து நிலையம்,
+ABV,Ambuga,SWR,MYSORE,Hassan,Karnataka,,,,"division: AI fill; district/state confirmed (Mapcarta OSM, village records)"
+ABW,Abutara Halt,NFR,ALIPURDUAR,Cooch Behar,West Bengal,,आबुतारा हाल्ट,আবুতারা হল্ট,
+ABX,Ambari,SCR,NANDED,Nanded,Maharashtra,,अंबारी,,
+ABY,Ambivli,CR,MUMBAI,Thane,Maharashtra,,अम्बिविली,आंबिवली,
+ABZ,Adgaon Buzurg,SCR,NANDED,Akola,Maharashtra,1,अडगांव बुजुर्ग,,division: AI fill
+AC,Armemian Ghat C,SER,KHARAGPUR,Kolkata,West Bengal,,,,division: AI fill; division from official indianrail.gov.in claims portal (Div-KGP); district Kolkata probable
+ACAB,A Cabin Bondamunda,SER,CHAKRADHARPUR,Sundargarh,Odisha,,,,division: AI fill; AI row matched wrong station (A Cabin VSPS/Waltair); replaced with Bondamunda SER; division probable
+ACCI,Adichunchanagiri Halt,SWR,BANGALORE CITY,Mandya,Karnataka,1,आदिचुंन्चनागीरी हॉल्ट,,division: AI fill; district: AI Hassan wrong (trainspy copy); Nagamangala taluk is Mandya dist
+ACDA,Ajni Container Depot,CR,NAGPUR,Nagpur,Maharashtra,,,,division: AI fill
+ACG,Achegaon,CR,BHUSAWAL,Jalgaon,Maharashtra,,आचेगांव,,
+ACH,Achalganj,NR,LUCKNOW,Unnao,Uttar Pradesh,1,अचलगंज,,
+ACK,Acharapakkam,SR,CHENNAI CENTRAL,Kanchipuram,Tamil Nadu,,अच्चरपाक्कम,அச்சரப்பாக்கம்,
+ACL,Ancheli,WR,MUMBAI CENTRAL,Navsari,Gujarat,,अंचेली,,
+ACLE,Azimganj City,ER,HOWRAH,Murshidabad,West Bengal,,आजिमगंज सिटी,আজিমগঞ্জ সিটি,
+ACN,Adhichchanur,SR,TRICHY,Tiruvannamalai,Tamil Nadu,,अधीच्चानुर,,"district: AI right (erail/Mapcarta), ours Viluppuram pre-split"
+ACND,Acharya Narendra Dev Nagar,NR,LUCKNOW,Ayodhya,Uttar Pradesh,,आचार्य नरेन्द्र देव नगर,,
+ACOI,Alahabad Chheoki Jn,NCR,PRAYAGRAJ,Prayagraj,Uttar Pradesh,4,प्रयागराज छिवकी,,division: AI fill; platforms 4 confirmed (current IRI map page; upgrade to 6 planned); code renamed PCOI
+ACPR,Archipathar Halt,NFR,RANGIYA,Dhemaji,Assam,,,,
+ACT,Asakalattur,SR,SALEM,Cuddalore,Tamil Nadu,,असकलात्तुर,,"division: AI fill; division filled from RedBus/RailJournal (AI blank); district Cuddalore probable (Tittakudi), Mapcarta Kallakurichi conflicts"
+ACU,Achuara Halt,ECR,DANAPUR,Patna,Bihar,,अछुआरा हाल्ट,,
+ACV,Achchuntanvayal,SR,—,Ramanathapuram,Tamil Nadu,,,,division: AI fill
+ADB,Adilabad,SCR,NANDED,Adilabad,Telangana,,आदिलाबाद,ఆదిలాబాద్,
+ADD,Adas Road,WR,VADODARA,Anand,Gujarat,,अदास रोड,,
+ADE,Adari Road,WR,BHAVNAGAR,Junagadh,Gujarat,,अद्रि रोड़,,
+ADF,Adina,NFR,KATIHAR,Malda,West Bengal,,अदिना,আদিনা,
+ADG,Alamdanga,BR,PAKSEY,Chuadanga,Bangladesh,2,,,division: AI fill; Bangladesh station; platforms=2 & Paksey div confirmed (IRI map + RedBus); district Chuadanga (Wikidata)
+ADH,Andheri,WR,MUMBAI CENTRAL,Mumbai Suburban,Maharashtra,9,अंधेरी रेलवे स्थानक,अंधेरी,
+ADHL,Adihalli,SWR,MYSORE,Hassan,Karnataka,,आदिहल्लि,ಆದಿಹಳ್ಳಿ,
+ADI,Ahmedabad Jn,WR,AHMEDABAD,Ahmadabad,Gujarat,12,अहमदाबाद जंक्शन,અમદાવાદ રેલ્વે સ્ટેશન,"platforms: 12 total (Wikipedia/multiple); AI cell self-contradictory 13/12, 3 closed for HSR"
+ADL,Andul,SER,KHARAGPUR,Howrah,West Bengal,,आन्दुल,আন্দুল,
+ADLP,Adalpur Halt,ER,MALDA TOWN,Darbhanga,Bihar,,,,division: AI fill
+ADP,Ahmadpur Jn,ER,HOWRAH,Birbhum,West Bengal,2,अहमदपुर जंक्शन,আহমদপুর জংশন,division: AI fill
+ADPT,Andipatti,SR,MADURAI,Theni,Tamil Nadu,2,अंडीपत्टि,ஆண்டிப்பட்டி,
+ADQ,Adhikari,NFR,KATIHAR,Darjeeling,West Bengal,2,अधिकारी,অধিকারী,
+ADR,Mandi Adampur,NWR,BIKANER,Hisar,Haryana,,मंड़ी आदमपुर,,
+ADRA,Adra Jn,SER,ADRA,Purulia,West Bengal,4,आद्रा जंक्शन,আদ্রা জংশন,
+ADRE,Adra East Cabin,SER,ADRA,Purulia,West Bengal,,आदरा ईस्ट केविन,,division: AI fill
+ADRL,Adderley,SR,—,Nilgiris,Tamil Nadu,,,,division: AI fill
+ADSR,Adsr,ECR,PT. DEEN DAYAL UPADHYAYA,Rohtas,Bihar,,ए डी एस आर,,division: AI fill
+ADST,Adi Saptagram,ER,HOWRAH,Hooghly,West Bengal,3,आदिसप्तग्राम,আদিসপ্তগ্রাম,
+ADT,Aduturai,SR,TRICHY,Thanjavur,Tamil Nadu,,अडुतुरै,ஆடுதுறை,
+ADTL,Adhartal,WCR,JABALPUR,Jabalpur,Madhya Pradesh,,अधारताल,,
+ADTP,Adityapur,SER,CHAKRADHARPUR,Saraikela Kharsawan,Jharkhand,,आदित्यपुर,,
+ADVI,Adavali,KR,RATNAGIRI,Ratnagiri,Maharashtra,,आडवली,आडवली,division: AI fill
+ADX,Adapur,ECR,SAMASTIPUR,Purba Champaran,Bihar,,आदापुर,,
+AE,Amreli,WR,BHAVNAGAR,Amreli,Gujarat,1,अमरेली,અમરેલી,
+AED,Aulenda,NCR,AGRA,Agra,Uttar Pradesh,,औलेन्दा,,
+AEE,Allachour,NR,FIROZPUR,Shahid Bhagat Singh Nagar,Punjab,,,,division: AI fill
+AEH,Anant Paith,NCR,JHANSI,Gwalior,Madhya Pradesh,,अनन्त पेठ,,
+AEJ,Arnej,WR,BHAVNAGAR,Ahmadabad,Gujarat,,अरनेज,,district: AI Kheda likely wrong; keep Ahmedabad (RailYatri district list)
+AEK,Anekal Road,SWR,BENGALORE CITY,Bangalore,Karnataka,,आनेकल,ಆನೇಕಲ್ ರೋಡ್,
+AEL,Ateli,NWR,JAIPUR,Mahendragarh,Haryana,,अतेली,,
+AEP,Amreli Para,WR,BHAVNAGAR,Amreli,Gujarat,,अमरेली परा,,
+AERH,Agrer Halt,ECR,PT. DEEN DAYAL UPADHYAYA,Rohtas,Bihar,1,अगर्र हाल्ट,,division: AI fill; district: AI Aurangabad wrong; Rohtas confirmed (Wikidata/RailYatri)
+AEX,Adderi,SWR,MYSORE,Shivamogga,Karnataka,,अद्देरी,,
+AF,Agra Fort,NCR,AGRA,Agra,Uttar Pradesh,4,आगरा फ़ोर्ट,,
+AFK,Angamali,SR,THIRUVANANTHAPURAM,Ernakulam,Kerala,3,अंगामाली,അങ്കമാലി തീവണ്ടി നിലയം,division: AI fill
+AFR,Asafpur,NR,MORADABAD,Budaun,Uttar Pradesh,,आसफपुर,,
+AG,Aranghata,ER,SEALDAH,Nadia,West Bengal,2,आड़ंघाटा,আড়ংঘাটা,
+AGA,Agra City,NCR,AGRA,Agra,Uttar Pradesh,,आगरा सिटी,,
+AGAE,Agradwip,ER,HOWRAH,Purba Bardhaman,West Bengal,2,अग्रद्वीप,অগ্রদ্বীপ,
+AGAS,Agas,WR,VADODARA,Anand,Gujarat,1,अगस,,
+AGB,Ambagaon,ECoR,RAYAGADA,Koraput,Odisha,,अम्बागांव,ଆମ୍ବାଗାଁ,"division: AI right, current Rayagada div (erail); ours WALTAIR pre-bifurcation"
+AGC,Agra Cantt,NCR,AGRA,Agra,Uttar Pradesh,6,आगरा छावनी,,
+AGCI,Angadi,WR,VADODARA,Kheda,Gujarat,,अंगाडी,,
+AGD,Agasod,NCR,JHANSI,Sagar,Madhya Pradesh,,अगासोड,,

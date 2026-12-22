@@ -1,0 +1,104 @@
+Batch 007 | stations 601-700 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: BBMN,BBN,BBO,BBPM,BBPR,BBQ,BBR,BBRA,BBRM,BBS,BBSL,BBSN,BBT,BBTR,BBU,BBV,BBW,BBY,BC,BCA,BCB,BCCB,BCD,BCF,BCGM,BCH,BCHL,BCHN,BCHR,BCJ,BCK,BCL,BCM,BCN,BCO,BCOB,BCP,BCPR,BCQ,BCRD,BCS,BCT,BCU,BCW,BCY,BCYN,BD,BDA,BDAG,BDB,BDBA,BDBG,BDBP,BDBS,BDC,BDCR,BDDR,BDE,BDGM,BDGN,BDGP,BDGU,BDH,BDHA,BDHL,BDHN,BDHP,BDHT,BDHY,BDI,BDIH,BDIN,BDJ,BDJR,BDK,BDKD,BDKE,BDKN,BDKT,BDL,BDLC,BDLN,BDLS,BDM,BDMA,BDME,BDMJ,BDN,BDNK,BDNP,BDO,BDP,BDPA,BDPG,BDPK,BDPL,BDPR,BDQ,BDRD,BDRI
+
+code	station_name	missing_fields
+BBMN	Bari Brahman	platforms
+BBN	Barabil	platforms
+BBO	Babugarh	platforms
+BBPM	Balabhadrapuram	platforms
+BBPR	Babupur	platforms
+BBQ	Basin Bridge Jn	platforms
+BBR	Bagh Bazar	platforms
+BBRA	Bbra	hindi_name, regional_name, zone, division, platforms
+BBRM	Baba Bhagwan Ram Halt	zone, division, platforms
+BBS	Bhubaneswar	platforms
+BBSL	Baba Sodhal Nagar	zone, division, platforms
+BBSN	Bhubaneswar New	platforms
+BBT	Birati	platforms
+BBTR	Barbatpur	platforms
+BBU	Bhabua Road	platforms
+BBV	Babhulgoan	regional_name, division, platforms
+BBW	Bodarwar	platforms
+BBY	Bhadroli	platforms
+BC	Bareilly City	platforms
+BCA	Bachwara Jn	platforms
+BCB	Bhowra Jn	platforms
+BCCB	Bilaspur Chord Cabin	district, state, hindi_name, coordinates, zone, division, platforms
+BCD	Bansdih Road	platforms
+BCF	Bankapasi	platforms
+BCGM	Bainchigram	platforms
+BCH	Berchha	platforms
+BCHL	Bacheli	platforms
+BCHN	Bochasan Junction	hindi_name, regional_name, platforms
+BCHR	Bachar	hindi_name, regional_name, coordinates, platforms
+BCJ	Bagahabishunpur	platforms
+BCK	Balichak	platforms
+BCL	Bcl	district, state, hindi_name, coordinates, zone, division, platforms
+BCM	Buranpudi	district, hindi_name, coordinates, division, platforms
+BCN	Bachhrawan	platforms
+BCO	Bhachau	hindi_name, regional_name, coordinates, zone, division, platforms
+BCOB	Bhachau Bg	regional_name, platforms
+BCP	Bichpuri	platforms
+BCPR	Bachharpur Halt	platforms
+BCQ	Barachak	platforms
+BCRD	Barchi Road	platforms
+BCS	Barkuhi	district, state, hindi_name, coordinates, zone, division, platforms
+BCT	Mumbai Central	hindi_name, regional_name, division, platforms
+BCU	Bhuchchu	platforms
+BCW	Bhawi	hindi_name, platforms
+BCY	Varanasi City	platforms
+BCYN	Budhdevchak Y Nagar	platforms
+BD	Badnera Jn	platforms
+BDA	Vadodara C Cabin	regional_name, zone, division, platforms
+BDAG	Bonidanga	platforms
+BDB	Vrindavan	platforms
+BDBA	Badabandha	platforms
+BDBG	Badhai Balamgrh	regional_name, platforms
+BDBP	Basudebpur	platforms
+BDBS	Bindubasini Hal	platforms
+BDC	Bandel Jn	platforms
+BDCR	Bhadrachalam Rd	regional_name, platforms
+BDDR	Badodar	hindi_name, regional_name, platforms
+BDE	Bodeli	regional_name, platforms
+BDGM	Badgam	district, state, platforms
+BDGN	Bhandegaon	hindi_name, regional_name, zone, division, platforms
+BDGP	Badanaguppe	platforms
+BDGU	Budhagumpa	hindi_name, regional_name, platforms
+BDH	Bhedia	platforms
+BDHA	Badhada	regional_name, platforms
+BDHL	Badhal	platforms
+BDHN	Bodhan	regional_name, platforms
+BDHP	Bhudpur	platforms
+BDHT	Bardi Halt	platforms
+BDHY	Budhi	platforms
+BDI	Bhadli	platforms
+BDIH	Bandidih	zone, division, platforms
+BDIN	Bhadaiyan	platforms
+BDJ	Vadakara	platforms
+BDJR	Bhadora Jagir	zone, division, platforms
+BDK	Bedag	regional_name, zone, division, platforms
+BDKD	Bhandarkund	platforms
+BDKE	Bhadsivni	hindi_name, regional_name, platforms
+BDKN	Bandhua Kalan	platforms
+BDKT	Badakhandita	platforms
+BDL	Vindhyachal	platforms
+BDLC	Bonidanga Link Cabin	regional_name, zone, division, platforms
+BDLN	Bordoloni	hindi_name, regional_name, platforms
+BDLS	Badnera Old Steam Loco Shed	hindi_name, regional_name, coordinates, zone, division, platforms
+BDM	Badami	regional_name, platforms
+BDMA	Budhma	platforms
+BDME	Baidyanath Dham	platforms
+BDMJ	Bhodwal Majri	platforms
+BDN	Bhadan	platforms
+BDNK	Bodinayakkanur	platforms
+BDNP	Bidanpur	platforms
+BDO	Bahalda Road	hindi_name, regional_name, platforms
+BDP	Bahadurpur Halt	district, state, hindi_name, coordinates, zone, division, platforms
+BDPA	Badalpur Ph	platforms
+BDPG	Bada Padagaon	platforms
+BDPK	Burhapanka	platforms
+BDPL	Bandarupalle	regional_name, platforms
+BDPR	Brindabanpur	platforms
+BDQ	Budora	zone, division, platforms
+BDRD	Bhadravadi	district, state, hindi_name, coordinates, zone, division, platforms
+BDRI	Bhadrauli Halt	hindi_name, platforms

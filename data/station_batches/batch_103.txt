@@ -1,0 +1,104 @@
+Batch 103 | stations 10201-10300 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: VBC,VBH,VBL,VBM,VBN,VBR,VBU,VBW,VC,VCA,VCH,VCN,VCSV,VCT,VD,VDA,VDD,VDE,VDG,VDGN,VDGT,VDH,VDI,VDK,VDKS,VDL,VDLR,VDM,VDN,VDNP,VDP,VDPD,VDR,VDS,VDU,VDV,VDY,VED,VEER,VEI,VEK,VEL,VELI,VEM,VEN,VEP,VER,VEU,VG,VGA,VGDC,VGE,VGH,VGI,VGL,VGM,VGN,VGP,VGR,VGT,VH,VHCH,VHGN,VHK,VHL,VHU,VI,VID,VINA,VINH,VJ,VJA,VJBA,VJC,VJD,VJF,VJK,VJM,VJP,VJPJ,VJR,VJRD,VK,VKA,VKB,VKBH,VKD,VKDH,VKG,VKH,VKI,VKL,VKM,VKN,VKNR,VKP,VKR,VKT,VKZ,VL
+
+code	station_name	missing_fields
+VBC	Vijayawada Cabin	district, state, hindi_name, coordinates, zone, division, platforms
+VBH	Vishnupur Bathua Halt	platforms
+VBL	Bobbili	platforms
+VBM	Vemvaditalam	hindi_name, regional_name, coordinates, zone, division, platforms
+VBN	Vallabhnagar	platforms
+VBR	Vambori	platforms
+VBU	Vembur	zone, division, platforms
+VBW	Vaibhavwadi Rd	division, platforms
+VC	Vyasa Colony	district, state, hindi_name, platforms
+VCA	Vinchiya	hindi_name, regional_name, coordinates, zone, division, platforms
+VCH	Vachhnad	hindi_name, regional_name, coordinates, zone, division, platforms
+VCN	Virochannagar	regional_name, platforms
+VCSV	Virar Carshed	hindi_name, regional_name, coordinates, zone, division, platforms
+VCT	Victor	hindi_name, regional_name, coordinates, zone, division, platforms
+VD	Vagdiya	regional_name, platforms
+VDA	Vasad Jn	regional_name, platforms
+VDD	Vendodu	regional_name, platforms
+VDE	Vedayapalem	platforms
+VDG	Vadnagar	platforms
+VDGN	Vadgaon Nila	hindi_name, regional_name, division, platforms
+VDGT	Vadala Granthin	hindi_name, regional_name, zone, division, platforms
+VDH	Vedchha	platforms
+VDI	Veldurti	platforms
+VDK	Vadakannikapurm	platforms
+VDKS	Vadanam Kurussi Halt	regional_name, platforms
+VDL	Vithisvarankol	platforms
+VDLR	Mumbai Vadala Road	platforms
+VDM	Vadamadura	regional_name, platforms
+VDN	Vadgaon	platforms
+VDNP	Baijnath Andoli	hindi_name, coordinates, platforms
+VDP	Vadippatti	regional_name, platforms
+VDPD	Vadla Pudi	district, state, hindi_name, coordinates, zone, division, platforms
+VDR	Vandalur	platforms
+VDS	Vidyasagar	platforms
+VDU	Vadavaru	hindi_name, regional_name, coordinates, zone, division, platforms
+VDV	Vadiya Devli	regional_name, platforms
+VDY	Vedaranniyam	hindi_name, regional_name, zone, division, platforms
+VED	Verad	hindi_name, regional_name, coordinates, zone, division, platforms
+VEER	Veer	division, platforms
+VEI	Velliyani	division, platforms
+VEK	Vellarakkad	regional_name, platforms
+VEL	Vellanur	regional_name, platforms
+VELI	Veli	zone, division, platforms
+VEM	Vempalli	regional_name, zone, division, platforms
+VEN	Verna	regional_name, division, platforms
+VEP	Velpuru Road	hindi_name, regional_name, coordinates, division, platforms
+VER	Vellur Halt	regional_name, platforms
+VEU	Veppampattu	platforms
+VG	Viramgam Jn	regional_name, platforms
+VGA	Vepagunta	platforms
+VGDC	Viramgam D Cabin	regional_name, zone, division, platforms
+VGE	Valappadi G Hlt	regional_name, zone, division, platforms
+VGH	Velangi	hindi_name, regional_name, coordinates, platforms
+VGI	Vangani	platforms
+VGL	Vaghli	regional_name, platforms
+VGM	Vinnamangalam	regional_name, platforms
+VGN	Vangaon	platforms
+VGP	Veganpur	hindi_name, regional_name, coordinates, zone, division, platforms
+VGR	Vagra	hindi_name, regional_name, coordinates, zone, division, platforms
+VGT	Unguturu	platforms
+VH	Vakada	hindi_name, regional_name, coordinates, platforms
+VHCH	Block Cabin Chakki	hindi_name, zone, division, platforms
+VHGN	Wihirgaon	regional_name, platforms
+VHK	Vhk	hindi_name, coordinates, zone, division, platforms
+VHL	Vahlyal	hindi_name, regional_name, coordinates, zone, division, platforms
+VHU	Vhu	district, state, hindi_name, coordinates, zone, division, platforms
+VI	Villianur	platforms
+VID	Vilavade	division, platforms
+VINA	Vina	regional_name, zone, division, platforms
+VINH	Vinhere	division, platforms
+VJ	Virinchipuram	regional_name, platforms
+VJA	Vejandla	platforms
+VJBA	Brijbehra	district, state, hindi_name, coordinates, zone, division, platforms
+VJC	Vijayanagara Co	district, state, hindi_name, coordinates, zone, division, platforms
+VJD	Vijpadi Road	regional_name, platforms
+VJF	Vijapur	hindi_name, regional_name, platforms
+VJK	Vejalka	regional_name, platforms
+VJM	Vyasarpadi Jeeva	regional_name, platforms
+VJP	Vijay Pur	platforms
+VJPJ	Vijaypur Jammu	platforms
+VJR	Vijayanagar	regional_name, platforms
+VJRD	Vajirabad	regional_name, zone, division, platforms
+VK	Vikhroli	platforms
+VKA	Verka Jn	platforms
+VKB	Vikarabad Jn	regional_name, platforms
+VKBH	Ibh Between Vm	district, state, hindi_name, coordinates, zone, division, platforms
+VKD	Bakhrabad	platforms
+VKDH	Veer Kunwar Halt	platforms
+VKG	Vavadi Khurd	regional_name, platforms
+VKH	Vikhran Road	regional_name, platforms
+VKI	Venkatagiri	platforms
+VKL	Vankal	regional_name, division, platforms
+VKM	Venkatesapuram	regional_name, platforms
+VKN	Vinukonda	platforms
+VKNR	Valmikinagar Rd	platforms
+VKP	Varakalpattu	regional_name, platforms
+VKR	Venkatnagra	platforms
+VKT	Venkatachalam	platforms
+VKZ	Venkata Narasimha Raju Vari Peta	platforms
+VL	Vilad	platforms

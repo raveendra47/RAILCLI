@@ -1,0 +1,104 @@
+Batch 028 | stations 2701-2800 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: DPS,DPSR,DPT,DPU,DPUR,DPW,DPX,DPZ,DQG,DQH,DQL,DQN,DQR,DQS,DQV,DR,DRA,DRB,DRBR,DRD,DRE,DRG,DRGD,DRGJ,DRGM,DRGU,DRH,DRHI,DRI,DRJ,DRL,DRLA,DRM,DRMT,DRN,DRO,DRPH,DRQ,DRR,DRRN,DRS,DRSA,DRSN,DRTP,DRU,DRV,DRW,DRWN,DRZ,DS,DSA,DSAP,DSB,DSBC,DSBP,DSD,DSEY,DSHI,DSJ,DSK,DSKG,DSL,DSLP,DSM,DSME,DSN,DSNB,DSNI,DSNJ,DSNR,DSO,DSPN,DSPT,DSR,DSRD,DSRP,DSS,DST,DSVS,DSX,DT,DTAE,DTAP,DTC,DTCC,DTD,DTE,DTF,DTG,DTJ,DTK,DTL,DTN,DTO,DTP,DTQ,DTR,DTRA,DTRD,DTT
+
+code	station_name	missing_fields
+DPS	Dangoaposi	platforms
+DPSR	Dapsaura	platforms
+DPT	Dalpat Singhpur	platforms
+DPU	Diphu	regional_name, platforms
+DPUR	Dadpur	platforms
+DPW	Dhapewara	platforms
+DPX	Dadpur	platforms
+DPZ	Devpura	platforms
+DQG	Dhupguri	platforms
+DQH	Daula Kot Bhai	district, state, hindi_name, coordinates, zone, division, platforms
+DQL	Dhalaibil	hindi_name, regional_name, platforms
+DQN	Dhanera	platforms
+DQR	Kacheguda Dbr	platforms
+DQS	Dhansar	hindi_name, coordinates, zone, division, platforms
+DQV	Daula Kot Bhai	regional_name, zone, division, platforms
+DR	Mumbai Dadar Central	platforms
+DRA	Dularia	platforms
+DRB	Debari	platforms
+DRBR	Deoraha Baba Rd	platforms
+DRD	Dahanu Road	platforms
+DRE	Dhogri	regional_name, division, platforms
+DRG	Darshannagar	platforms
+DRGD	Dharangadhra Jn	hindi_name, regional_name, coordinates, zone, division, platforms
+DRGJ	Daraganj	platforms
+DRGM	Deoragram	platforms
+DRGU	Damru Ghutu	platforms
+DRH	Dharhara	platforms
+DRHI	Dagarhkeri	platforms
+DRI	Dumri Juara	platforms
+DRJ	Dadar Jn	district, state, hindi_name, coordinates, zone, division, platforms
+DRL	Derol	regional_name, platforms
+DRLA	Daurala	platforms
+DRM	Dhirasram	district, state, hindi_name, coordinates, zone, division, platforms
+DRMT	Dhrumath	district, state, hindi_name, coordinates, zone, division, platforms
+DRN	Deoranian	platforms
+DRO	Daryaogonj	platforms
+DRPH	Devri Ph	platforms
+DRQ	Dharminiya	platforms
+DRR	Dharur	regional_name, platforms
+DRRN	Dr R K Nagar	zone, division, platforms
+DRS	Dhareshwar	platforms
+DRSA	Darsana	district, state, hindi_name, coordinates, zone, division, platforms
+DRSN	Dhurwasin	platforms
+DRTP	Dasharathpur	platforms
+DRU	Kadur	regional_name, platforms
+DRV	Darauli	platforms
+DRW	Dharewada	regional_name, platforms
+DRWN	Derowan P Halt	platforms
+DRZ	Dalli Rajhara	platforms
+DS	Dasna	platforms
+DSA	Delhi Shahdara	platforms
+DSAP	Delhi Shahdara A Panel	zone, division, platforms
+DSB	Delhi Sadar Bazar	platforms
+DSBC	Delhi Shahdara Block Cabin	zone, division, platforms
+DSBP	Delhi Shahdara B Panel	zone, division, platforms
+DSD	Dosvada	regional_name, platforms
+DSEY	Durgapur Steel	hindi_name, regional_name, coordinates, zone, division, platforms
+DSHI	Doddasiddavanha	regional_name, zone, division, platforms
+DSJ	Delhi Safdarjung	platforms
+DSK	Duskheda	regional_name, platforms
+DSKG	Dsks Nagar Garhpura	hindi_name, coordinates, platforms
+DSL	Deswal	platforms
+DSLP	Deshalpur	hindi_name, regional_name, zone, division, platforms
+DSM	Darasuram	regional_name, platforms
+DSME	Dasara	platforms
+DSN	Darsana	district, state, hindi_name, zone, division, platforms
+DSNB	Darsana Border	district, hindi_name, coordinates, division, platforms
+DSNI	Dausni	platforms
+DSNJ	Darsana Jn Cabin	district, state, hindi_name, coordinates, zone, division, platforms
+DSNR	Dashnagar	platforms
+DSO	Deshnok	platforms
+DSPN	Deshpran Ph	platforms
+DSPT	Danishpet	regional_name, zone, division, platforms
+DSR	Dhansiri	regional_name, platforms
+DSRD	Desar Road	hindi_name, regional_name, zone, division, platforms
+DSRP	Raipur Diesel Loco Shed	district, state, hindi_name, coordinates, zone, division, platforms
+DSS	Dalsingh Sarai	platforms
+DST	Dasampatti	regional_name, zone, division, platforms
+DSVS	Samudravalli	hindi_name, regional_name, platforms
+DSX	Desang	regional_name, platforms
+DT	Daulatpur	district, state, hindi_name, coordinates, zone, division, platforms
+DTAE	Dhatrigram	platforms
+DTAP	Dhatura Alipur	district, state, hindi_name, platforms
+DTC	Ditokcherra	regional_name, platforms
+DTCC	Dativli Chord Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+DTD	Dasalwada A Rd	district, state, hindi_name, coordinates, zone, division, platforms
+DTE	Deulti	platforms
+DTF	Dantla	platforms
+DTG	Dignagar	platforms
+DTJ	Detroj	regional_name, division, platforms
+DTK	Dattapukur	platforms
+DTL	Darritola	platforms
+DTN	Dhamtan Sahib	platforms
+DTO	Daltonganj	platforms
+DTP	Diviti Palli	regional_name, platforms
+DTQ	Dantarda Kalan	platforms
+DTR	Dhamtari	platforms
+DTRA	Dantra	platforms
+DTRD	Diyatara Road	platforms
+DTT	Doddanatta Halt	regional_name, platforms

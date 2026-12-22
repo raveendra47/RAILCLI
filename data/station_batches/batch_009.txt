@@ -1,0 +1,104 @@
+Batch 009 | stations 801-900 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: BGBR,BGD,BGDA,BGDI,BGDS,BGF,BGG,BGH,BGHI,BGHT,BGHU,BGJT,BGK,BGKA,BGKT,BGL,BGLI,BGM,BGMR,BGMU,BGN,BGNA,BGND,BGNP,BGNR,BGO,BGP,BGPA,BGPI,BGPL,BGPR,BGQ,BGR,BGRA,BGRD,BGRM,BGRR,BGS,BGSF,BGTA,BGTN,BGU,BGUA,BGV,BGVN,BGW,BGWD,BGWI,BGX,BGY,BGZ,BH,BHA,BHAD,BHAE,BHAL,BHAN,BHAS,BHAT,BHAU,BHAW,BHB,BHBK,BHBR,BHBT,BHBV,BHC,BHCC,BHCH,BHCL,BHCY,BHD,BHDH,BHDR,BHDY,BHEG,BHEL,BHET,BHG,BHGH,BHGJ,BHGN,BHGP,BHHB,BHHT,BHHZ,BHI,BHJ,BHJA,BHK,BHKA,BHKD,BHKH,BHKL,BHL,BHLA,BHLE,BHLI,BHLK,BHLP
+
+code	station_name	missing_fields
+BGBR	Bagbahra	platforms
+BGD	Bara Gudah	platforms
+BGDA	Bogada	hindi_name, regional_name, division, platforms
+BGDI	Bagadia Ph	platforms
+BGDS	Bhagwanpur Desu	platforms
+BGF	Bagila	platforms
+BGG	Banta Raghunathgarh	platforms
+BGH	Baghauli	platforms
+BGHI	Bagahai Road	platforms
+BGHT	Barkagaon Halt	hindi_name, coordinates, platforms
+BGHU	Borraguhallu	platforms
+BGJT	Bagha Jatin	platforms
+BGK	Bagalkot	regional_name, platforms
+BGKA	Bangurkela	platforms
+BGKT	Bhagat Ki Kothi	platforms
+BGL	Bagula	platforms
+BGLI	Bargolai	regional_name, platforms
+BGM	Belagavi	platforms
+BGMR	Bagumra	regional_name, platforms
+BGMU	Bangarmau	platforms
+BGN	Borgaon	regional_name, platforms
+BGNA	Balgona	platforms
+BGND	Baginadi	hindi_name, regional_name, platforms
+BGNP	Banaganapalli	hindi_name, regional_name, platforms
+BGNR	B G Nagar	hindi_name, regional_name, platforms
+BGO	Bogri Road	platforms
+BGP	Bhagalpur	platforms
+BGPA	Bageshapura	regional_name, platforms
+BGPI	Bogapani	district, state, hindi_name, coordinates, zone, division, platforms
+BGPL	Baghuapal	platforms
+BGPR	Bhagwanpura	division, platforms
+BGQ	Bhongaon	platforms
+BGR	Bhagdara	hindi_name, regional_name, platforms
+BGRA	Baghnapara	platforms
+BGRD	Beliaghata Road	platforms
+BGRM	Biggabas Ramsara	platforms
+BGRR	Bagarpur Halt	platforms
+BGS	Begu Sarai	platforms
+BGSF	Bisugirsharif	regional_name, platforms
+BGTA	Bagra Tawa	platforms
+BGTN	Bhagtanwala	hindi_name, regional_name, platforms
+BGU	Bairgania	platforms
+BGUA	Baiguda	platforms
+BGV	Balegundi	regional_name, zone, division, platforms
+BGVN	Bhigwan	platforms
+BGW	Begdewadi	zone, division, platforms
+BGWD	Bagewadi	regional_name, platforms
+BGWI	Begdaewadi	hindi_name, regional_name, platforms
+BGX	Bagri Sajjanpur	division, platforms
+BGY	Bangriposi	platforms
+BGZ	Bahadurgarh	platforms
+BH	Bharuch Jn	platforms
+BHA	Bhandai	platforms
+BHAD	Barhapur Halt	platforms
+BHAE	Bhadreshwar Gha	hindi_name, regional_name, coordinates, zone, division, platforms
+BHAL	Bhatiel	regional_name, platforms
+BHAN	Bhoyani	regional_name, platforms
+BHAS	Bhojras	platforms
+BHAT	Bhatpura	platforms
+BHAU	Bhalua	platforms
+BHAW	Block Hut A (Bha)	zone, division, platforms
+BHB	Badla Ghat	platforms
+BHBK	Bodhadi Bujrug	regional_name, platforms
+BHBR	Bathua Bazar	platforms
+BHBT	Block Hut Basantpur	regional_name, zone, division, platforms
+BHBV	Block Hut B	zone, division, platforms
+BHC	Bhadrakh	platforms
+BHCC	Bharuch Cabin	district, state, hindi_name, coordinates, zone, division, platforms
+BHCH	Block Cabin Chakki Bank	regional_name, zone, division, platforms
+BHCL	Bahora Chandil	platforms
+BHCY	Bharauch City	district, state, hindi_name, coordinates, zone, division, platforms
+BHD	Badli	platforms
+BHDH	Bahadurpur Halt	platforms
+BHDR	Bhadri	platforms
+BHDY	Budhi	district, state, hindi_name, coordinates, zone, division, platforms
+BHEG	Bhel Khajraha	hindi_name, coordinates, zone, division, platforms
+BHEL	Bhel Halt	district, state, hindi_name, coordinates, platforms
+BHET	Bhestan	hindi_name, platforms
+BHG	Bhaton Ki Gali	platforms
+BHGH	Bhairgachhi	platforms
+BHGJ	Bihariganj	platforms
+BHGN	Bhilgaon	regional_name, platforms
+BHGP	Bhagirathpur	platforms
+BHHB	Bhuli Block Hut	district, state, hindi_name, coordinates, zone, division, platforms
+BHHT	Barhara	hindi_name, platforms
+BHHZ	Behta Hazipur Halt	platforms
+BHI	Baheri	hindi_name, platforms
+BHJ	Barhaj Bazar	platforms
+BHJA	Bheja	platforms
+BHK	Badhari Kalan	platforms
+BHKA	Bahira Kalibari	platforms
+BHKD	Bhurkunda	platforms
+BHKH	Baghoi Kusa	platforms
+BHKL	Bhakrauli	platforms
+BHL	Bhilwara	platforms
+BHLA	Behula	platforms
+BHLE	Barahat Jn	platforms
+BHLI	Bohali	regional_name, division, platforms
+BHLK	Bhalki	regional_name, platforms
+BHLP	Bhulanpur	platforms

@@ -1,0 +1,104 @@
+Batch 029 | stations 2801-2900 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: DTV,DTVL,DTW,DTX,DTZ,DUA,DUAN,DUB,DUBH,DUD,DUE,DUF,DUGD,DUH,DUI,DUJ,DUK,DULP,DUM,DUMK,DUMR,DUN,DUO,DUP,DUQ,DUR,DURE,DURG,DURP,DUS,DUSI,DUT,DUTR,DUU,DUV,DUY,DV,DVA,DVBH,DVD,DVG,DVGM,DVH,DVJ,DVL,DVM,DVN,DVR,DVY,DW,DWA,DWD,DWDI,DWF,DWI,DWJ,DWJN,DWK,DWL,DWLE,DWM,DWNA,DWO,DWP,DWRK,DWT,DWV,DWX,DWZ,DXD,DXG,DXH,DXK,DXN,DXR,DXU,DY,DYD,DYE,DYG,DYK,DYP,DYS,DYU,DYW,DZA,DZB,DZK,DZKT,DZL,DZP,EC28,EC31,EC32,ED,ED-DLS,EDA,EDD,EDG,EDN
+
+code	station_name	missing_fields
+DTV	Dhutra	platforms
+DTVL	Dativli	division, platforms
+DTW	Datewas	regional_name, platforms
+DTX	Dangtal	platforms
+DTZ	Daulatpur College	district, state, hindi_name, coordinates, zone, division, platforms
+DUA	Dhaura	platforms
+DUAN	Duan	platforms
+DUB	Dabtara	platforms
+DUBH	Dubaha	platforms
+DUD	Dudhani	platforms
+DUE	Dudahi	hindi_name, platforms
+DUF	Dubalvel	hindi_name, regional_name, coordinates, zone, division, platforms
+DUGD	Dugda	hindi_name, coordinates, zone, division, platforms
+DUH	Dudda	regional_name, division, platforms
+DUI	Dhuri Jn	platforms
+DUJ	Dubrajpur	platforms
+DUK	Dudia	platforms
+DULP	Daulatpur Haryana	platforms
+DUM	Dhaurmui Jaghna	platforms
+DUMK	Dumka	platforms
+DUMR	Dumra	platforms
+DUN	Duganpur	platforms
+DUO	Dhaursalar	platforms
+DUP	Dhulipalla Halt	regional_name, zone, division, platforms
+DUQ	Dukhnawaran	hindi_name, regional_name, zone, division, platforms
+DUR	Desur	regional_name, platforms
+DURE	Dumraon	platforms
+DURG	Durg	platforms
+DURP	Durgapuri	platforms
+DUS	Dulrasar	hindi_name, coordinates, platforms
+DUSI	Dusi	platforms
+DUT	Dum Duma Town	hindi_name, regional_name, coordinates, platforms
+DUTR	Duriatanr Halt	hindi_name, platforms
+DUU	Dupadu	platforms
+DUV	Dunggarpur Qury	district, state, hindi_name, coordinates, zone, division, platforms
+DUY	Dumiyani	district, state, hindi_name, coordinates, zone, division, platforms
+DV	Dhuva	regional_name, zone, division, platforms
+DVA	Delvada	hindi_name, regional_name, platforms
+DVBH	Makudan Virapandi Block Hut	regional_name, zone, division, platforms
+DVD	Duvvada	platforms
+DVG	Davangere	regional_name, platforms
+DVGM	Devgam	regional_name, platforms
+DVH	Devi Halt	platforms
+DVJ	Dilli Dewan Ganj	platforms
+DVL	Devlali	regional_name, platforms
+DVM	Dalbhumgarh	platforms
+DVN	Devthana	regional_name, platforms
+DVR	Doravari Chatram	platforms
+DVY	Devaliya	regional_name, zone, division, platforms
+DW	Dw	district, state, hindi_name, coordinates, zone, division, platforms
+DWA	Dailwara	platforms
+DWD	Dhekvad	regional_name, platforms
+DWDI	Dighwa Dubauli	platforms
+DWF	Dudh Sagar Water Falls	regional_name, division, platforms
+DWI	Dingwahi	platforms
+DWJ	Dwarkaganj	platforms
+DWJN	Diva Jn Cabin	regional_name, zone, division, platforms
+DWK	Dwarka	regional_name, platforms
+DWL	Dhuwala	platforms
+DWLE	Dhauni	platforms
+DWM	Darwha Moti Bagh Jn	regional_name, platforms
+DWNA	Diwana	platforms
+DWO	Doiwala	platforms
+DWP	Dwarapudi	platforms
+DWRK	Dewri Rukhara	hindi_name, coordinates, zone, division, platforms
+DWT	Dewan Hut	platforms
+DWV	Diwankhavati	division, platforms
+DWX	Dewas	platforms
+DWZ	Dantewara	platforms
+DXD	Digod	platforms
+DXG	Dharangaon	platforms
+DXH	Duhai	platforms
+DXK	Dhana Kherli	platforms
+DXN	Duddhinagar	platforms
+DXR	Digsar	regional_name, platforms
+DXU	Duhru	platforms
+DY	Dumariya	platforms
+DYD	Daryabad	platforms
+DYE	Dayanand Nagar	platforms
+DYG	Dhubri Ghat	hindi_name, regional_name, coordinates, zone, division, platforms
+DYK	Dudhia Khurd	division, platforms
+DYP	Daryapur	platforms
+DYS	Dalapathy Samudram	regional_name, division, platforms
+DYU	Diyuri	platforms
+DYW	Diyawan Halt	platforms
+DZA	Dasuya	regional_name, platforms
+DZB	Dahina Zainabad	platforms
+DZK	Durgachak	platforms
+DZKT	Durga Chak Town	platforms
+DZL	Dhana Ladanpur	platforms
+DZP	Darazpur	platforms
+EC28	Pura Halt	hindi_name, zone, division, platforms
+EC31	Kharuara Halt	zone, division, platforms
+EC32	Imlibhaga Halt	hindi_name, coordinates, zone, division, platforms
+ED	Erode Jn	zone, division, platforms
+ED-DLS	Erode Diesel Loco Shed	hindi_name, regional_name, coordinates, zone, division, platforms
+EDA	Itwan Dundaila	zone, division, platforms
+EDD	Edduladoddi	regional_name, platforms
+EDG	Eden Gardens	platforms
+EDN	Edamann	platforms

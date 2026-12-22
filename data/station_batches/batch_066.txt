@@ -1,0 +1,104 @@
+Batch 066 | stations 6501-6600 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: MRN,MRND,MROA,MRPL,MRPM,MRPR,MRQ,MRR,MRSH,MRT,MRTA,MRTD,MRTL,MRTY,MRU,MRV,MRWS,MRX,MRYA,MRZA,MRZP,MS,MSAE,MSB,MSBR,MSC,MSD,MSDG,MSDH,MSDL,MSDN,MSDR,MSE,MSF,MSG,MSGJ,MSH,MSHF,MSHM,MSHW,MSK,MSL,MSMD,MSMI,MSN,MSO,MSOD,MSP,MSQ,MSR,MSRP,MSS,MSSD,MSSN,MST,MSTH,MSU,MSV,MSVN,MSW,MSWA,MSZ,MT,MTA,MTAP,MTB,MTBG,MTBH,MTC,MTCN,MTD,MTDI,MTDM,MTE,MTF,MTFA,MTGE,MTH,MTHH,MTHP,MTI,MTIP,MTJ,MTJL,MTJR,MTKD,MTKN,MTL,MTLA,MTLP,MTM,MTMI,MTMY,MTN,MTNC,MTND,MTNL,MTO,MTP,MTPC
+
+code	station_name	missing_fields
+MRN	Morwani	platforms
+MRND	Morinda	platforms
+MROA	Mora	hindi_name, platforms
+MRPL	Marampalli	zone, division, platforms
+MRPM	Mathurapur Mor Halt	zone, division, platforms
+MRPR	Mau Ranipur	platforms
+MRQ	Matari	platforms
+MRR	Murarai	platforms
+MRSH	Morshi	regional_name, platforms
+MRT	Mathura Cant	platforms
+MRTA	Muraitha	platforms
+MRTD	Morthad	hindi_name, regional_name, platforms
+MRTL	Mirthal	regional_name, platforms
+MRTY	Murti	regional_name, division, platforms
+MRU	Mumbai Matunga Road	platforms
+MRV	Marsul	regional_name, platforms
+MRWS	Marwar Ranawas	platforms
+MRX	Murud	regional_name, platforms
+MRYA	Meriyana	regional_name, platforms
+MRZA	Mirza	regional_name, platforms
+MRZP	Mirzapur Bangladesh	district, state, hindi_name, coordinates, zone, division, platforms
+MS	Chennai Egmore	platforms
+MSAE	Masagram	platforms
+MSB	Chennai Beach	platforms
+MSBR	Musahibpur	regional_name, zone, division, platforms
+MSC	Chennai Chetpat	platforms
+MSD	Bombay Masjid	platforms
+MSDG	Masoba Dongargaon	regional_name, platforms
+MSDH	Masnadih	platforms
+MSDL	Mahisadal	platforms
+MSDN	Masudan	platforms
+MSDR	Murshadpur	platforms
+MSE	Masani	hindi_name, zone, division, platforms
+MSF	Chennai Fort	platforms
+MSG	Munshiganj	district, state, hindi_name, coordinates, zone, division, platforms
+MSGJ	Maheshganj	zone, division, platforms
+MSH	Mahesana Jn	platforms
+MSHF	Mahesana	hindi_name, regional_name, zone, division, platforms
+MSHM	Mahesana	hindi_name, regional_name, zone, division, platforms
+MSHW	Musharwa Halt	platforms
+MSK	Mahes Khunt	platforms
+MSL	Machhalandapur	platforms
+MSMD	Mahasamund	platforms
+MSMI	Misamari	regional_name, platforms
+MSN	Mursan	platforms
+MSO	Misrod	platforms
+MSOD	Masodha	platforms
+MSP	Mansurpur	platforms
+MSQ	Marwar Ratanpara	platforms
+MSR	Masur	regional_name, platforms
+MSRP	Murhesi Rampur	platforms
+MSS	Masarahalli	regional_name, platforms
+MSSD	Maheshari Sndhn	regional_name, platforms
+MSSN	Maishashan	regional_name, platforms
+MST	Masit	platforms
+MSTH	Misrikh Tirath	platforms
+MSU	Mosur	regional_name, platforms
+MSV	Mustara	platforms
+MSVN	Meswan	hindi_name, regional_name, coordinates, zone, division, platforms
+MSW	Maskanwa	platforms
+MSWA	Masaniwala	platforms
+MSZ	Mansa	platforms
+MT	Matera	hindi_name, platforms
+MTA	Mathela	platforms
+MTAP	Matania Anantapur	division, platforms
+MTB	Matlabpur	platforms
+MTBG	Matia Barghat Halt	platforms
+MTBH	Mahatbania Halt	district, state, platforms
+MTC	Meerut City	platforms
+MTCN	Triplicane	platforms
+MTD	Merta Road Jn	platforms
+MTDI	Maltekdi	regional_name, platforms
+MTDM	Metur Dam	zone, division, platforms
+MTE	Mettur	hindi_name, regional_name, platforms
+MTF	Masulipatam Port	district, state, hindi_name, coordinates, zone, division, platforms
+MTFA	Mertala Phaleya	platforms
+MTGE	Muthani	platforms
+MTH	Mataundh	platforms
+MTHH	Mothala Halt	hindi_name, regional_name, coordinates, zone, division, platforms
+MTHP	Mithapur	hindi_name, regional_name, platforms
+MTI	Mitawal	platforms
+MTIP	Math Nashipur	hindi_name, regional_name, coordinates, platforms
+MTJ	Mathura Jn	platforms
+MTJL	Motijheel	platforms
+MTJR	Moterjhar	regional_name, platforms
+MTKD	Moti Khawdi	hindi_name, regional_name, zone, division, platforms
+MTKN	Motasar Khuni	hindi_name, coordinates, zone, division, platforms
+MTL	Mailam	regional_name, platforms
+MTLA	Mothala	hindi_name, regional_name, zone, division, platforms
+MTLP	Mithila Deep	platforms
+MTM	Machelipatnam	platforms
+MTMI	Motimari	regional_name, platforms
+MTMY	Thirumayilai	platforms
+MTN	Mumbai Matunga	platforms
+MTNC	Mattancheri Halt	district, state, zone, division, platforms
+MTND	Mattagajpur	platforms
+MTNL	Muttarasanallur	regional_name, division, platforms
+MTO	Maitha	platforms
+MTP	Metupalaiyam	division, platforms
+MTPC	Motipura Chauki	platforms

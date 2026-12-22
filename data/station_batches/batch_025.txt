@@ -1,0 +1,104 @@
+Batch 025 | stations 2401-2500 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: DGBH,DGBZ,DGD,DGDG,DGF,DGG,DGHA,DGHL,DGHR,DGHT,DGI,DGJ,DGLE,DGN,DGNH,DGNR,DGO,DGPI,DGPP,DGQ,DGR,DGS,DGT,DGTB,DGU,DGW,DGX,DGY,DGZ,DHA,DHAE,DHBI,DHCA,DHD,DHE,DHF,DHG,DHH,DHI,DHJ,DHK,DHKR,DHL,DHLI,DHM,DHMA,DHMZ,DHN,DHNA,DHND,DHNE,DHNL,DHNR,DHO,DHOA,DHP,DHPD,DHPR,DHQ,DHR,DHRJ,DHRN,DHRR,DHRY,DHS,DHT,DHU,DHVR,DHW,DHWN,DHWS,DHY,DHZM,DI,DIA,DIB,DIBL,DIC,DIE,DIG,DIH,DIL,DIM,DING,DINR,DIP,DIPA,DIQ,DIR,DIS,DISA,DIT,DIU,DIVA,DIW,DIWR,DJ,DJA,DJB,DJD
+
+code	station_name	missing_fields
+DGBH	Digha Bridge Halt	platforms
+DGBZ	Dongri Buzurg	regional_name, platforms
+DGD	Dangidhar	platforms
+DGDG	Durgada Gate	platforms
+DGF	Dhagaria	platforms
+DGG	Dongargarh	platforms
+DGHA	Digha Flag Stn	platforms
+DGHL	Dighal	hindi_name, platforms
+DGHR	Deoghar	platforms
+DGHT	Digha Ghat	hindi_name, coordinates, zone, division, platforms
+DGI	Dungri	hindi_name, regional_name, platforms
+DGJ	Dungar Jn	regional_name, platforms
+DGLE	Dhulian Ganga	platforms
+DGN	Dongargaon	platforms
+DGNH	Dergaon Halt	platforms
+DGNR	Durganagar	platforms
+DGO	Durgauti	platforms
+DGPI	Durgapuri	hindi_name, zone, division, platforms
+DGPP	Dhengli Pp Goan	regional_name, platforms
+DGQ	Dugdol	regional_name, platforms
+DGR	Durgapur	platforms
+DGS	Dagori	platforms
+DGT	Dhulghat	regional_name, division, platforms
+DGTB	Dekargaon	zone, division, platforms
+DGU	Digaru	regional_name, platforms
+DGW	Dhigawara	platforms
+DGX	Dagaon	regional_name, platforms
+DGY	Dighori Buzurg	regional_name, platforms
+DGZ	Deviganj	hindi_name, coordinates, platforms
+DHA	Dheena	platforms
+DHAE	Dainhat	platforms
+DHBI	Dhabauli Halt	platforms
+DHCA	Dhaka Cantt	district, hindi_name, division, platforms
+DHD	Dahod	regional_name, platforms
+DHE	Dodhi Halt	platforms
+DHF	Dahej	hindi_name, regional_name, coordinates, zone, division, platforms
+DHG	Dhrangdhra	platforms
+DHH	Dinhata	platforms
+DHI	Dhule	regional_name, platforms
+DHJ	Dhinoj	regional_name, platforms
+DHK	Dhakuria	platforms
+DHKR	Dhoda Khedi	platforms
+DHL	Devanhalli	regional_name, platforms
+DHLI	Dethli	regional_name, platforms
+DHM	Dadhal Inam	hindi_name, regional_name, coordinates, zone, division, platforms
+DHMA	Dhamarda	regional_name, zone, division, platforms
+DHMZ	Dhola Mazra	platforms
+DHN	Dhanbad Jn	platforms
+DHNA	Dhachana	platforms
+DHND	Dhinda	platforms
+DHNE	Dhone	platforms
+DHNL	Dhanala	regional_name, zone, division, platforms
+DHNR	Dhanora Deccan	regional_name, platforms
+DHO	Dhaulpur	platforms
+DHOA	Dhaulpur	zone, division, platforms
+DHP	Dichpalli	regional_name, platforms
+DHPD	Dhapara Dham	platforms
+DHPR	Dappar	platforms
+DHQ	Dharakhoh	platforms
+DHR	Dharnaoda	platforms
+DHRJ	Dhirganj	platforms
+DHRN	Dhurana	platforms
+DHRR	Dhirera	platforms
+DHRY	Dhalpukhuri	regional_name, platforms
+DHS	Dhavalas	regional_name, platforms
+DHT	Dhamara Ghat	platforms
+DHU	Dhubulia	platforms
+DHVR	Dhanvala Wada	hindi_name, regional_name, zone, division, platforms
+DHW	Dhariwal	regional_name, platforms
+DHWN	Dhaniyawan	hindi_name, platforms
+DHWS	Dhosawas	zone, division, platforms
+DHY	Dharodi	platforms
+DHZM	Dhola Mazra	district, state, hindi_name, coordinates, zone, division, platforms
+DI	Dombivili	platforms
+DIA	Didwana	platforms
+DIB	Dibai	platforms
+DIBL	Dholi Bhal	regional_name, platforms
+DIC	Dahisar	platforms
+DIE	Demai	regional_name, zone, division, platforms
+DIG	Duggirala	platforms
+DIH	Dharuadihi	platforms
+DIL	Dilawarnagar	platforms
+DIM	Dhansimla	platforms
+DING	Ding	platforms
+DINR	Divine Nagar	zone, division, platforms
+DIP	Dipore	regional_name, zone, division, platforms
+DIPA	Dipa	hindi_name, regional_name, coordinates, platforms
+DIQ	Dinagaon	district, state, hindi_name, coordinates, zone, division, platforms
+DIR	Dhanapur Orissa	platforms
+DIS	Dilpasar Road	district, state, hindi_name, coordinates, zone, division, platforms
+DISA	Disa	platforms
+DIT	Dohrighat	hindi_name, platforms
+DIU	Dhing	regional_name, platforms
+DIVA	Diva	platforms
+DIW	Dhilwan	platforms
+DIWR	Digwar Halt	hindi_name, coordinates, platforms
+DJ	Darjeeling	platforms
+DJA	Daotuhaja	regional_name, platforms
+DJB	Dijaobra	regional_name, platforms
+DJD	Didarganj Road	platforms

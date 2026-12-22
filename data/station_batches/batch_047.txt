@@ -1,0 +1,104 @@
+Batch 047 | stations 4601-4700 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: KFV,KFX,KFY,KGA,KGB,KGBC,KGBS,KGD,KGE,KGF,KGFE,KGFL,KGFR,KGG,KGH,KGI,KGIH,KGK,KGKD,KGL,KGLE,KGM,KGMR,KGN,KGNH,KGP,KGPW,KGQ,KGRA,KGS,KGT,KGV,KGVE,KGVL,KGW,KGWD,KGX,KGY,KGZ,KH,KHA,KHAG,KHAI,KHAR,KHAT,KHBJ,KHBV,KHC,KHCN,KHD,KHDA,KHDB,KHDH,KHDI,KHDP,KHDR,KHE,KHED,KHF,KHGP,KHGR,KHH,KHHJ,KHI,KHJ,KHJA,KHKN,KHKT,KHLL,KHM,KHMA,KHMP,KHN,KHNM,KHNP,KHNR,KHOH,KHPA,KHPI,KHPL,KHQ,KHR,KHRA,KHRI,KHRJ,KHRK,KHRS,KHRT,KHRY,KHS,KHSN,KHST,KHT,KHTG,KHTN,KHTU,KHTX,KHU,KHV,KHW
+
+code	station_name	missing_fields
+KFV	Kundara East	platforms
+KFX	Kochewahi	hindi_name, coordinates, platforms
+KFY	Karapgaon	division, platforms
+KGA	Khaga	platforms
+KGB	Kargi Road	platforms
+KGBC	Karimganj Bypass Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+KGBS	Kishangarh Balawas	platforms
+KGD	Kalligudi	regional_name, platforms
+KGE	Katangi	platforms
+KGF	Kathghar	platforms
+KGFE	Kathghar East	zone, division, platforms
+KGFL	Kathghar Left	district, state, hindi_name, coordinates, zone, division, platforms
+KGFR	Kathghar Right Bank	zone, division, platforms
+KGG	Khagaria Jn	platforms
+KGH	Kotegangur	regional_name, zone, division, platforms
+KGI	Kengeri	regional_name, platforms
+KGIH	Kalgurki Halt	regional_name, platforms
+KGK	Kankurgachhi Road	zone, division, platforms
+KGKD	Kang Khurd	regional_name, platforms
+KGL	Kupgal	platforms
+KGLE	Khagraghat Road	platforms
+KGM	Kathgodam	hindi_name, platforms
+KGMR	Kangra Mandir	platforms
+KGN	Kurseong	platforms
+KGNH	Kargaon Halt	hindi_name, regional_name, coordinates, zone, division, platforms
+KGP	Kharagpur Jn	platforms
+KGPW	Kharagpur Workshop	district, state, hindi_name, coordinates, zone, division, platforms
+KGQ	Kasaragod	platforms
+KGRA	Kangra	platforms
+KGS	Khongsara	platforms
+KGT	Kauriyalaghat Halt	hindi_name, coordinates, zone, division, platforms
+KGV	Konagayalli	district, state, hindi_name, coordinates, zone, division, platforms
+KGVE	Konagavalli Halt	regional_name, platforms
+KGVL	Kadagaravalli	regional_name, zone, division, platforms
+KGW	Kariganuru	regional_name, division, platforms
+KGWD	Kagwad	district, state, hindi_name, coordinates, zone, division, platforms
+KGX	Kanginhal	regional_name, platforms
+KGY	Kulgachia	platforms
+KGZ	Karunguzhi	regional_name, platforms
+KH	Kahiliya	platforms
+KHA	Khaigaon	platforms
+KHAG	Kharghar	platforms
+KHAI	Khirai	platforms
+KHAR	Khar	platforms
+KHAT	Khat	regional_name, platforms
+KHBJ	Khanna Banjari	platforms
+KHBV	Kharbao	platforms
+KHC	Khorana	regional_name, platforms
+KHCN	Khinchan	district, state, hindi_name, coordinates, zone, division, platforms
+KHD	Khodiyar	regional_name, platforms
+KHDA	Khandia	district, state, hindi_name, coordinates, zone, division, platforms
+KHDB	Khodiyar	hindi_name, regional_name, zone, division, platforms
+KHDH	Karahdih Halt	platforms
+KHDI	Khanderi	regional_name, platforms
+KHDP	Khudlapur	platforms
+KHDR	Khandrai	hindi_name, coordinates, platforms
+KHE	Kankather	platforms
+KHED	Khed	division, platforms
+KHF	Khantapara	platforms
+KHGP	Khargapur	hindi_name, platforms
+KHGR	Kashinagar Halt	platforms
+KHH	Kichha	hindi_name, platforms
+KHHJ	Khatkar Kalan	regional_name, platforms
+KHI	Kurhani	platforms
+KHJ	Khajraha	platforms
+KHJA	Khanja Halt	platforms
+KHKN	Khera Kalan	platforms
+KHKT	Khotkhoti	regional_name, platforms
+KHLL	Ketohalli	regional_name, platforms
+KHM	Kusmhi	platforms
+KHMA	Khatima	platforms
+KHMP	Khempur	district, state, hindi_name, coordinates, zone, division, platforms
+KHN	Khanyan	platforms
+KHNM	Kunda Harnamgnj	platforms
+KHNP	Khanapur Deccan	regional_name, platforms
+KHNR	Kachnara	hindi_name, platforms
+KHOH	Khoh	platforms
+KHPA	Khapa	hindi_name, regional_name, coordinates, zone, division, platforms
+KHPI	Khopoli	platforms
+KHPL	Khalipali	platforms
+KHQ	Kharik	platforms
+KHR	Khairee Halt	hindi_name, platforms
+KHRA	Khachera	platforms
+KHRI	Kharkhari	platforms
+KHRJ	Kumbhraj	platforms
+KHRK	Kharak	platforms
+KHRS	Khareshwar Road	regional_name, division, platforms
+KHRT	Karhauta	district, state, hindi_name, coordinates, zone, division, platforms
+KHRY	Khairahi	platforms
+KHS	Kharsia	platforms
+KHSN	Khera Sandhan Halt	platforms
+KHST	Kashanatti	hindi_name, regional_name, zone, division, platforms
+KHT	Sri Kalahasti	platforms
+KHTG	Khatgaon	regional_name, platforms
+KHTN	Khutauna	division, platforms
+KHTU	Khatu	platforms
+KHTX	Khed Temple Halt	platforms
+KHU	Khurhand	platforms
+KHV	Karainthi	platforms
+KHW	Kheroda	platforms

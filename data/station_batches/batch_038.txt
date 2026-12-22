@@ -1,0 +1,104 @@
+Batch 038 | stations 3701-3800 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: HMA,HMB,HMBD,HME,HMG,HMH,HMI,HMK,HML,HMO,HMP,HMPR,HMQ,HMR,HMRR,HMT,HMY,HMZ,HN,HNA,HNB,HNC,HND,HNDR,HNEO,HNG,HNGL,HNH,HNHL,HNK,HNL,HNM,HNMN,HNN,HNPA,HNR,HNS,HNSL,HNU,HNZM,HOD,HOH,HOJ,HOL,HOM,HP,HPA,HPG,HPGM,HPH,HPHI,HPI,HPIL,HPKA,HPL,HPLB,HPLE,HPM,HPO,HPP,HPR,HPRD,HPT,HPU,HPUR,HQR,HR,HRB,HRBR,HRD,HRDR,HRE,HRF,HRG,HRGR,HRH,HRI,HRKR,HRLI,HRM,HRN,HRNG,HRNR,HRNS,HRO,HRPG,HRR,HRS,HRSB,HRSN,HRSR,HRT,HRV,HRW,HS,HSA,HSB,HSC,HSD,HSDA
+
+code	station_name	missing_fields
+HMA	Humma	platforms
+HMB	Harebetta	regional_name, zone, division, platforms
+HMBD	Homnanad	hindi_name, regional_name, platforms
+HME	Hamre	district, state, hindi_name, platforms
+HMG	Hamirgarh	platforms
+HMH	Hanumangarh Jn	platforms
+HMI	Himmatana	regional_name, platforms
+HMK	Hindumalkote	platforms
+HML	Helem	hindi_name, regional_name, platforms
+HMO	Hanumangarh Town	platforms
+HMP	Hempur	platforms
+HMPR	Hurmujpur Halt	platforms
+HMQ	Himmatpura	platforms
+HMR	Hamira	platforms
+HMRR	Hamarapur	hindi_name, regional_name, platforms
+HMT	Himmatnagar	regional_name, platforms
+HMY	Harmuti	hindi_name, regional_name, platforms
+HMZ	Hind Motor	platforms
+HN	Hathbandh	hindi_name, platforms
+HNA	Honnavar	regional_name, division, platforms
+HNB	Hasanabad	platforms
+HNC	Hindan Cabin	zone, division, platforms
+HND	Hindol Road	platforms
+HNDR	Hendegir	platforms
+HNEO	Hathbandh	zone, division, platforms
+HNG	Hirangaon	platforms
+HNGL	Hangarahalli Ha	district, state, hindi_name, coordinates, zone, division, platforms
+HNH	Hanumanahalli	regional_name, platforms
+HNHL	Harnahalli	regional_name, platforms
+HNK	Hanakere	regional_name, platforms
+HNL	Hingoli Deccan	regional_name, platforms
+HNM	Hinautaramban	platforms
+HNMN	Hanuman Station	regional_name, platforms
+HNN	Harana Kalan	platforms
+HNPA	Handapa	platforms
+HNR	Hansara	hindi_name, regional_name, platforms
+HNS	Hansi	platforms
+HNSL	Haslang Ph	regional_name, platforms
+HNU	Hanspura	zone, division, platforms
+HNZM	Zz Hazrat Nizamuddin	hindi_name, zone, division, platforms
+HOD	Haldita Bihar	platforms
+HOH	Honaganahalli	regional_name, platforms
+HOJ	Hamitonganj	platforms
+HOL	Hol	regional_name, platforms
+HOM	Chennai Harbour	district, state, hindi_name, coordinates, zone, division, platforms
+HP	Haripur	platforms
+HPA	Hampapura	regional_name, platforms
+HPG	Huppuguda	platforms
+HPGM	Haripur Gram	platforms
+HPH	Hanumapura	regional_name, platforms
+HPHI	Harpanahalli	hindi_name, regional_name, platforms
+HPI	Harapattih	platforms
+HPIL	Hempur Ismile	hindi_name, coordinates, zone, division, platforms
+HPKA	Hinotia Pipalkhera	platforms
+HPL	Haripal	platforms
+HPLB	Hatpuraini	hindi_name, zone, division, platforms
+HPLE	Hatpuraini	platforms
+HPM	Hampapatnam	hindi_name, regional_name, coordinates, platforms
+HPO	Hasanpur Road	platforms
+HPP	Harpalpur	platforms
+HPR	Hirapur	regional_name, platforms
+HPRD	Hapa Road	regional_name, platforms
+HPT	Hospet Jn	platforms
+HPU	Hapur	platforms
+HPUR	Hamrapur	regional_name, platforms
+HQR	Hirenanduru	regional_name, platforms
+HR	Harpalu	platforms
+HRB	Harri	platforms
+HRBR	Harubera	platforms
+HRD	Harsud	division, platforms
+HRDR	Harsar Dehri	platforms
+HRE	Hirodih	platforms
+HRF	Hathras Kila	platforms
+HRG	Hirdagarh	platforms
+HRGR	Har Nagar	hindi_name, coordinates, platforms
+HRH	Harthala	platforms
+HRI	Hardoi	platforms
+HRKR	Hridayapur Kura	district, state, hindi_name, coordinates, zone, division, platforms
+HRLI	Harlaya	district, state, hindi_name, coordinates, platforms
+HRM	Hadmadiya	regional_name, platforms
+HRN	Harauni	platforms
+HRNG	Harpur Nag Halt	platforms
+HRNR	Hira Nagar	platforms
+HRNS	Harinsing	hindi_name, platforms
+HRO	Harua Road	platforms
+HRPG	Harpalganj	platforms
+HRR	Harihar	regional_name, platforms
+HRS	Hathras Jn	platforms
+HRSB	Hiller Shahabad	district, state, hindi_name, platforms
+HRSN	Harisinga	regional_name, platforms
+HRSR	Harish Nagar Halt	platforms
+HRT	Harnaut	platforms
+HRV	Harrad	platforms
+HRW	Harrawala	platforms
+HS	Halsa	district, state, hindi_name, coordinates, zone, division, platforms
+HSA	Hasimara	platforms
+HSB	Hasan Bazar Halt	division, platforms
+HSC	Hasan City	district, state, hindi_name, coordinates, zone, division, platforms
+HSD	Hosdurga Road	regional_name, platforms
+HSDA	Hansdiha	platforms

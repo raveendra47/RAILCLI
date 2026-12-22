@@ -1,0 +1,104 @@
+Batch 093 | stations 9201-9300 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: SQC,SQD,SQE,SQF,SQJ,SQK,SQL,SQN,SQQ,SQR,SQS,SQTS,SQV,SQW,SQZ,SR,SRA,SRAS,SRB,SRBA,SRBG,SRBR,SRBZ,SRC,SRDA,SRDH,SRDR,SRDW,SRE,SRF,SRGD,SRGH,SRGM,SRGP,SRGR,SRGT,SRHA,SRI,SRID,SRJ,SRJK,SRJM,SRJN,SRK,SRKI,SRKN,SRKR,SRKT,SRL,SRM,SRMN,SRMP,SRMR,SRMT,SRN,SRNK,SRNR,SRNT,SRO,SRP,SRPB,SRPJ,SRPM,SRPN,SRPR,SRPU,SRR,SRRA,SRRB,SRRG,SRSI,SRSL,SRSO,SRT,SRTA,SRTE,SRTL,SRTN,SRU,SRUR,SRVA,SRVN,SRVT,SRVX,SRW,SRWN,SRX,SRY,SRZ,SS,SSA,SSB,SSC,SSCR,SSD,SSDP,SSDT,SSF,SSG,SSGJ
+
+code	station_name	missing_fields
+SQC	Santak	hindi_name, regional_name, coordinates, zone, division, platforms
+SQD	Sattirakkudi	regional_name, platforms
+SQE	Samarala Halt	regional_name, platforms
+SQF	Sukritipur	regional_name, platforms
+SQJ	Saila Khurd	regional_name, platforms
+SQK	Shankar	hindi_name, regional_name, platforms
+SQL	Sontalai	platforms
+SQN	Sarai Kansrai	platforms
+SQQ	Salagaon	platforms
+SQR	Sultanpur Lodi	regional_name, platforms
+SQS	Sigsigi	platforms
+SQTS	Saharanpur Qt	district, state, hindi_name, coordinates, zone, division, platforms
+SQV	Sakegav	hindi_name, regional_name, coordinates, zone, division, platforms
+SQW	Sidhwalia	platforms
+SQZ	Vanchangiri	regional_name, zone, division, platforms
+SR	Sabli Road	regional_name, platforms
+SRA	Semra	platforms
+SRAS	Siras	platforms
+SRB	Sarobag	hindi_name, platforms
+SRBA	Saragbundia	platforms
+SRBG	Sarobag	zone, division, platforms
+SRBR	Surbari	regional_name, zone, division, platforms
+SRBZ	Sehara Bazar	platforms
+SRC	Santragachi Jn	platforms
+SRDA	Saradiya	hindi_name, regional_name, coordinates, zone, division, platforms
+SRDH	Sarsadh	zone, division, platforms
+SRDR	Sardarshahr	platforms
+SRDW	Shrimad Dwarakapuri	platforms
+SRE	Saharanpur	platforms
+SRF	Sagar Jambagaru	regional_name, platforms
+SRGD	Saragaon Deori	district, state, zone, division, platforms
+SRGH	Surajgarh	platforms
+SRGM	Srirangam	platforms
+SRGP	Saragipalli	platforms
+SRGR	Saraygarh	hindi_name, platforms
+SRGT	Surendranagar Gate	hindi_name, regional_name, platforms
+SRHA	Sukhpur Roha	hindi_name, regional_name, zone, division, platforms
+SRI	Salmari	platforms
+SRID	Shridham	platforms
+SRJ	Shankargarh	platforms
+SRJK	Suraj Kunda	platforms
+SRJM	Sirjam	platforms
+SRJN	Sirajnagar	platforms
+SRK	Samrau	division, platforms
+SRKI	Semarkheri	platforms
+SRKN	Sherekan	platforms
+SRKR	Salar Khurd	platforms
+SRKT	Sarkantra	zone, division, platforms
+SRL	Sarola	platforms
+SRM	Sarna	platforms
+SRMN	Semraon	division, platforms
+SRMP	Sirsi Mukhdimpur	platforms
+SRMR	Srirampuram	regional_name, platforms
+SRMT	Sirmuttra	platforms
+SRN	Soron	division, platforms
+SRNK	Soron	platforms
+SRNR	Sriramnagar	regional_name, platforms
+SRNT	Sarnath	platforms
+SRO	Sirathu	platforms
+SRP	Serampore	platforms
+SRPB	Srirampur Assam	platforms
+SRPJ	Swarupganj	platforms
+SRPM	Siripuram	regional_name, platforms
+SRPN	Sripani	hindi_name, regional_name, platforms
+SRPR	Sarupsar Jn	platforms
+SRPU	Sripur Halt	hindi_name, regional_name, platforms
+SRR	Shoranur Jn	platforms
+SRRA	Shoranur A Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+SRRB	Shoranur B Cabin	regional_name, zone, division, platforms
+SRRG	Surergoth	platforms
+SRSI	Sarsi	platforms
+SRSL	Sirsala	platforms
+SRSO	Sarsoo	platforms
+SRT	Satur	platforms
+SRTA	Sorta Halt	hindi_name, regional_name, zone, division, platforms
+SRTE	Soorothee	platforms
+SRTL	Shertalai	zone, division, platforms
+SRTN	Sibsagar Town	regional_name, platforms
+SRU	Salempur Jn	platforms
+SRUR	Sirpur Town	regional_name, platforms
+SRVA	Shirva	hindi_name, regional_name, coordinates, zone, division, platforms
+SRVN	Sravanur	regional_name, platforms
+SRVT	Siruvattur	regional_name, zone, division, platforms
+SRVX	Suravali	regional_name, division, platforms
+SRW	Shri Karanpur	platforms
+SRWN	Saraswatinagar	platforms
+SRX	Sura Nussi	platforms
+SRY	Sirari	platforms
+SRZ	Sardargarh	platforms
+SS	Shirsoli	regional_name, platforms
+SSA	Sirsa	platforms
+SSB	Shakurbasti	platforms
+SSC	Shahi	platforms
+SSCR	Sonachara	platforms
+SSD	Shamsabad	platforms
+SSDP	Xxx	hindi_name, regional_name, coordinates, zone, division, platforms
+SSDT	Shamshabad Town	hindi_name, platforms
+SSF	Sirsuphal	regional_name, division, platforms
+SSG	Shiu Sagar Road	platforms
+SSGJ	Sursaraighat Jh	platforms

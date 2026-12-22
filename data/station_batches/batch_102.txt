@@ -1,0 +1,104 @@
+Batch 102 | stations 10101-10200 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: ULB,ULD,ULG,ULL,ULM,ULN,ULNR,ULP,ULR,ULT,ULTL,ULU,UM,UMB,UMD,UMED,UMG,UMH,UML,UMM,UMN,UMNF,UMNR,UMPD,UMR,UMRA,UMRI,UMS,UNA,UNCT,UND,UNDI,UNI,UNIC,UNK,UNL,UNLA,UNWC,UOI,UPA,UPD,UPI,UPL,UPM,UPR,UPW,UQTS,UR,URD,UREN,URG,URGA,URH,URI,URK,URKC,URKM,URL,URMA,URML,URN,URP,URPR,URR,URT,USD,USK,USL,USLP,USRA,UTA,UTD,UTL,UTN,UTP,UTR,UVD,UVSN,UWAN,UWNR,VAA,VAD,VADR,VAE,VAH,VAI,VAJ,VAK,VAL,VAN,VAPI,VAPM,VAR,VARD,VAS,VASO,VAT,VAU,VAY,VB
+
+code	station_name	missing_fields
+ULB	Ulubaria	platforms
+ULD	Achalda	platforms
+ULG	Udalguri	regional_name, platforms
+ULL	Ullal	regional_name, platforms
+ULM	Urlam	platforms
+ULN	Ulna Bhari	platforms
+ULNR	Ulhasnagar	platforms
+ULP	Ullapara	district, state, hindi_name, coordinates, zone, division, platforms
+ULR	Ultadanga Road	district, state, hindi_name, coordinates, zone, division, platforms
+ULT	Kulti	platforms
+ULTL	Kulti Link Cabin	regional_name, zone, division, platforms
+ULU	Ulundurpet	platforms
+UM	Umardashi	platforms
+UMB	Ambala Cant Jn	platforms
+UMD	Usmanabad	regional_name, platforms
+UMED	Umed	platforms
+UMG	Uttangal Mangalam	regional_name, platforms
+UMH	Umreth	regional_name, platforms
+UML	Umalla	hindi_name, regional_name, coordinates, zone, division, platforms
+UMM	Umram	regional_name, platforms
+UMN	Ambliyasan	regional_name, platforms
+UMNF	Ambliyasan Jn	hindi_name, regional_name, zone, division, platforms
+UMNR	Umeshnagar	platforms
+UMPD	Umarpada	hindi_name, regional_name, division, platforms
+UMR	Umaria	platforms
+UMRA	Umra	platforms
+UMRI	Umri	regional_name, platforms
+UMS	Udramsar	platforms
+UNA	Una	regional_name, platforms
+UNCT	Uran City	hindi_name, regional_name, coordinates, zone, division, platforms
+UND	Unchdih	platforms
+UNDI	Undi	platforms
+UNI	Unai Vansada Rd	hindi_name, regional_name, platforms
+UNIC	Vijayawada North	district, state, hindi_name, coordinates, zone, division, platforms
+UNK	Unkal	platforms
+UNL	Unhel	platforms
+UNLA	Unaula	platforms
+UNWC	Vijayawada New	district, state, hindi_name, coordinates, zone, division, platforms
+UOI	Umroli	platforms
+UPA	Uttarpara	platforms
+UPD	Ulavapadu	platforms
+UPI	Uplai	regional_name, division, platforms
+UPL	Uppalur	platforms
+UPM	Urappakkam	platforms
+UPR	Usmanpur	regional_name, platforms
+UPW	Uppalavai	regional_name, platforms
+UQTS	Unnao Quick Transit Service	district, state, hindi_name, coordinates, zone, division, platforms
+UR	Umdanagar	platforms
+URD	Untare Road	platforms
+UREN	Uren	platforms
+URG	Usargaon	platforms
+URGA	Urga	platforms
+URH	Umarha	hindi_name, coordinates, zone, division, platforms
+URI	Uruli	platforms
+URK	Urkura	platforms
+URKC	Urkura Chord Cabin	district, state, hindi_name, coordinates, zone, division, platforms
+URKM	Urkura Main Cabin	district, state, hindi_name, coordinates, zone, division, platforms
+URL	Unjalur	division, platforms
+URMA	Urma	platforms
+URML	Upramal	platforms
+URN	Utran	hindi_name, regional_name, platforms
+URP	Udairampur	platforms
+URPR	Ugrasenpur	platforms
+URR	Umred	regional_name, platforms
+URT	Umrala	hindi_name, regional_name, coordinates, zone, division, platforms
+USD	Ukai Songadh	platforms
+USK	Usia Khas	platforms
+USL	Usalapur	platforms
+USLP	Usilampatti	hindi_name, platforms
+USRA	Usra	regional_name, platforms
+UTA	Umar Tali	platforms
+UTD	Utarsanda	regional_name, platforms
+UTL	Utarlai	platforms
+UTN	Uttar Radhanagar Halt	platforms
+UTP	Utripura	platforms
+UTR	Utrahtia	platforms
+UVD	Udvada	hindi_name, platforms
+UVSN	Unawa Vasan	hindi_name, regional_name, zone, division, platforms
+UWAN	Urwan	hindi_name, coordinates, platforms
+UWNR	Udwant Nagar Halt	division, platforms
+VAA	Bhaga Jn	platforms
+VAD	Velavadar	hindi_name, regional_name, coordinates, zone, division, platforms
+VADR	Warud	regional_name, platforms
+VAE	Vadali	regional_name, platforms
+VAH	Valluru Halt	hindi_name, regional_name, zone, division, platforms
+VAI	Bani	hindi_name, coordinates, zone, division, platforms
+VAJ	Vadapalanji Halt	hindi_name, regional_name, coordinates, platforms
+VAK	Varkala	zone, division, platforms
+VAL	Vadal	regional_name, platforms
+VAN	Vadhvana	regional_name, platforms
+VAPI	Vapi	platforms
+VAPM	Valapattanam	platforms
+VAR	Vidyanagar	platforms
+VARD	Vaikam Road	zone, division, platforms
+VAS	Vasai Dabhla	hindi_name, regional_name, zone, division, platforms
+VASO	Vaso	hindi_name, regional_name, coordinates, division, platforms
+VAT	Vatlur	platforms
+VAU	Vadarilapadu	hindi_name, regional_name, zone, division, platforms
+VAY	Vayalar	regional_name, zone, division, platforms
+VB	Villiyambakkam	regional_name, platforms

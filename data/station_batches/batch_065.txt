@@ -1,0 +1,104 @@
+Batch 065 | stations 6401-6500 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: MONE,MONJ,MONR,MOO,MOP,MOPR,MOR,MORA,MOT,MOTA,MOTC,MOTG,MOTH,MOU,MOW,MOX,MOY,MOZ,MP,MPA,MPC,MPD,MPE,MPF,MPG,MPH,MPI,MPJ,MPK,MPKT,MPL,MPLE,MPLI,MPLM,MPLR,MPLY,MPM,MPML,MPN,MPNH,MPO,MPR,MPRA,MPRD,MPT,MPU,MPUE,MPUR,MPX,MPY,MQ,MQA,MQC,MQE,MQG,MQJ,MQL,MQN,MQO,MQP,MQQ,MQR,MQS,MQTS,MQU,MQW,MQX,MQZ,MR,MRA,MRAJ,MRB,MRBD,MRBL,MRC,MRD,MRDA,MRDD,MRDG,MRDL,MRDP,MRDW,MRE,MRF,MRG,MRGA,MRGM,MRH,MRHA,MRHT,MRIJ,MRJ,MRJD,MRK,MRKL,MRL,MRLA,MRLI,MRLM,MRM
+
+code	station_name	missing_fields
+MONE	Mone	district, state, hindi_name, coordinates, zone, division, platforms
+MONJ	Monglajhora	regional_name, platforms
+MONR	Mohanur	zone, division, platforms
+MOO	Muddanuru	regional_name, platforms
+MOP	Mohitnagar	platforms
+MOPR	Mohanpura	platforms
+MOR	Mor	platforms
+MORA	Moraiya	regional_name, platforms
+MOT	Malout	regional_name, platforms
+MOTA	Mota	platforms
+MOTC	Motichur	platforms
+MOTG	Motiganj	platforms
+MOTH	Moth	platforms
+MOU	Manoharpur	platforms
+MOW	Mananwala	platforms
+MOX	Moran	regional_name, platforms
+MOY	Mohri	platforms
+MOZ	Muzaffarnagar	platforms
+MP	Melappalaiyam	regional_name, division, platforms
+MPA	Manaparai	regional_name, platforms
+MPC	Muttampatti	regional_name, platforms
+MPD	Madpur	platforms
+MPE	Malatipur	platforms
+MPF	Muirpur Road	platforms
+MPG	Manpur Nagaria	platforms
+MPH	Mundha Pande	platforms
+MPI	Melpatti	regional_name, platforms
+MPJ	Madanpur	platforms
+MPK	Chennai Park	platforms
+MPKT	Chennai Park Town	platforms
+MPL	Madanapalle Rd	regional_name, platforms
+MPLE	Mahipal	platforms
+MPLI	Minnampalli	regional_name, zone, division, platforms
+MPLM	Marthipalayam	regional_name, division, platforms
+MPLR	Mahipal Road	platforms
+MPLY	Meppuliyur	regional_name, zone, division, platforms
+MPM	Muktapuram	hindi_name, regional_name, coordinates, zone, division, platforms
+MPML	Mohapani Mal	platforms
+MPN	Madhyampur	platforms
+MPNH	Majnupur Nawada	platforms
+MPO	Manpur Jn	platforms
+MPR	Makarpura	regional_name, platforms
+MPRA	Muhamadpur	hindi_name, regional_name, platforms
+MPRD	Mathurapur Road	platforms
+MPT	Mangalampeta	regional_name, platforms
+MPU	Medapadu	platforms
+MPUE	Mainpuri Kachri	platforms
+MPUR	New Madanpur	platforms
+MPX	Merpanaikkadu	hindi_name, regional_name, coordinates, zone, division, platforms
+MPY	Murarpur	platforms
+MQ	Mannargudi	platforms
+MQA	Matoda	regional_name, zone, division, platforms
+MQC	Mundka	platforms
+MQE	Mohammadkhera	platforms
+MQG	Milangarh	platforms
+MQJ	Maradam Halt	zone, division, platforms
+MQL	Mirkhal	regional_name, platforms
+MQN	Manyamkonda	regional_name, platforms
+MQO	Munroturuttu	zone, division, platforms
+MQP	Makrandpur	platforms
+MQQ	Markahandi U Halt	platforms
+MQR	Malkhaid Road	regional_name, platforms
+MQS	Malsian Shahkot	regional_name, platforms
+MQTS	Moradabad Qts	district, state, hindi_name, coordinates, zone, division, platforms
+MQU	Murukkampuzha	zone, division, platforms
+MQW	Mallannagar	hindi_name, coordinates, platforms
+MQX	Meralgram	platforms
+MQZ	Mota Jadra	regional_name, platforms
+MR	Martur	regional_name, platforms
+MRA	Morena	platforms
+MRAJ	Marwar Jn	hindi_name, coordinates, zone, division, platforms
+MRB	Munirabad	regional_name, platforms
+MRBD	Moinarband	hindi_name, regional_name, coordinates, platforms
+MRBL	Muribahal	platforms
+MRC	Marichethal	regional_name, platforms
+MRD	Manund	hindi_name, regional_name, division, platforms
+MRDA	Maroda	regional_name, platforms
+MRDD	Mordar	division, platforms
+MRDG	Maradanga	platforms
+MRDL	Meramandolil	platforms
+MRDP	Muradpur Halt	hindi_name, coordinates, platforms
+MRDW	Murdeshwar	regional_name, division, platforms
+MRE	Manauri	platforms
+MRF	Marpalli	regional_name, platforms
+MRG	Margherita	regional_name, platforms
+MRGA	Miryalaguda	regional_name, platforms
+MRGM	Maurigram	platforms
+MRH	Marmagao	regional_name, zone, division
+MRHA	Murahara	platforms
+MRHT	Moranhat	regional_name, platforms
+MRIJ	Murliganj	platforms
+MRJ	Miraj Jn	platforms
+MRJD	Marajdwa	platforms
+MRK	Markapur Road	regional_name, platforms
+MRKL	Marikal	hindi_name, regional_name, platforms
+MRL	Maroli	hindi_name, platforms
+MRLA	Mariyal Gangava	district, state, hindi_name, platforms
+MRLI	Murli Halt	division, platforms
+MRLM	Marudalam	regional_name, zone, division, platforms
+MRM	Mamanduru	regional_name, platforms

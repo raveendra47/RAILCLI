@@ -1,0 +1,104 @@
+Batch 032 | stations 3101-3200 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: GDHA,GDI,GDJ,GDK,GDKP,GDL,GDM,GDN,GDO,GDP,GDPL,GDPT,GDQ,GDR,GDRA,GDS,GDU,GDV,GDW,GDX,GDY,GDYA,GDZ,GEA,GEB,GED,GEDE,GEG,GEK,GELA,GEOR,GER,GFAE,GFB,GG,GGA,GGAR,GGB,GGC,GGD,GGG,GGGS,GGH,GGJ,GGKR,GGLE,GGM,GGN,GGNC,GGNP,GGO,GGP,GGR,GGS,GGSY,GGT,GGTA,GGV,GGVT,GGWA,GGY,GH,GHA,GHAA,GHAI,GHAT,GHB,GHD,GHE,GHER,GHG,GHGL,GHH,GHI,GHJ,GHL,GHLE,GHLU,GHN,GHNA,GHNH,GHPU,GHQ,GHR,GHRI,GHS,GHSR,GHT,GHTI,GHUM,GHX,GHY,GHZ,GI,GIBP,GID,GIF,GIG,GIHT,GII
+
+code	station_name	missing_fields
+GDHA	Godha	platforms
+GDI	Gudgeri	regional_name, platforms
+GDJ	Gunda Road Jn	hindi_name, regional_name, zone, division, platforms
+GDK	Gonda Kachahri	platforms
+GDKP	Ghundankhapa	platforms
+GDL	Gondal	regional_name, platforms
+GDM	Gudma	regional_name, platforms
+GDN	Gangaikondan	regional_name, platforms
+GDO	Goverdhan	platforms
+GDP	Gudupulli	platforms
+GDPL	Gundla Pochampalli	regional_name, platforms
+GDPT	Gudaparti	zone, division, platforms
+GDQ	Godamgura	regional_name, platforms
+GDR	Gudur Jn	platforms
+GDRA	Gangadhara	hindi_name, regional_name, platforms
+GDS	Giddapahar Siding	hindi_name, regional_name, coordinates, zone, division, platforms
+GDU	Gudru Halt	platforms
+GDV	Gudivada Jn	platforms
+GDW	Gadhwala	platforms
+GDX	Ghoksadanga	platforms
+GDY	Guindy	platforms
+GDYA	Ghoradongri	platforms
+GDZ	Gundardehi	platforms
+GEA	Ghatera	platforms
+GEB	Garh Baruari	platforms
+GED	Guledagudda Rd	regional_name, platforms
+GEDE	Gede	platforms
+GEG	Gir Gadhara	regional_name, platforms
+GEK	Gegal Akhri	platforms
+GELA	Ghadela	platforms
+GEOR	Gunjaria	platforms
+GER	Geratpur	regional_name, platforms
+GFAE	Garifa	platforms
+GFB	Gofurabad	district, state, hindi_name, coordinates, zone, division, platforms
+GG	Gandhigram	platforms
+GGA	Ghoga	platforms
+GGAR	Gangadhara	regional_name, platforms
+GGB	Garhmuktesar Br	platforms
+GGC	Gangapur City	platforms
+GGD	Gullaguda	regional_name, platforms
+GGG	Gangagarh Halt	platforms
+GGGS	Garha	hindi_name, platforms
+GGH	Ghogardiha	platforms
+GGJ	Goshainganj	platforms
+GGKR	Govindgarh Khokhar	regional_name, platforms
+GGLE	Gangatikuri	platforms
+GGM	Gora Ghuma	regional_name, zone, division, platforms
+GGN	Gurgaon	platforms
+GGNC	Ganapur City Gd	district, state, hindi_name, coordinates, zone, division, platforms
+GGNP	Ganganapalle	hindi_name, regional_name, zone, division, platforms
+GGO	Goram Ghat	platforms
+GGP	Gangnapur	platforms
+GGR	Gangrar	platforms
+GGS	Ghugus	hindi_name, regional_name, coordinates, zone, division, platforms
+GGSY	Ganga Sahai	platforms
+GGT	Ghunghuti	platforms
+GGTA	Ghoraghata	platforms
+GGV	Ghovarash Ghona	platforms
+GGVT	Gangavathi	hindi_name, regional_name, platforms
+GGWA	Gangwara	hindi_name, coordinates, platforms
+GGY	Gagariya	platforms
+GH	Ghughuli	platforms
+GHA	Golehwala	regional_name, platforms
+GHAA	Ghaghra	platforms
+GHAI	Ghatigaon	platforms
+GHAT	Ghatingaon	hindi_name, coordinates, zone, division, platforms
+GHB	Gahri Bhagi	regional_name, platforms
+GHD	Garwa Road	platforms
+GHE	Ghevra	platforms
+GHER	Gher	zone, division, platforms
+GHG	Ghagghar	platforms
+GHGL	Ghagwal	platforms
+GHH	Garhi Harsaru	platforms
+GHI	Gambhirpura	hindi_name, regional_name, coordinates, zone, division, platforms
+GHJ	Gursahaiganj	platforms
+GHL	Golhalli	regional_name, platforms
+GHLE	Gadadharpur	platforms
+GHLU	Ghallu	regional_name, platforms
+GHN	Ghorparan	zone, division, platforms
+GHNA	Gohana	platforms
+GHNH	Ghantikhal Nidhipur	platforms
+GHPU	Gandhipuram Halt	regional_name, platforms
+GHQ	Garhwa	platforms
+GHR	Gidhaur	platforms
+GHRI	Ghori Halt	platforms
+GHS	Guru Harsahai	regional_name, platforms
+GHSR	Ghasara Halt	platforms
+GHT	Ghaghara Ghat	platforms
+GHTI	Ghantoli	hindi_name, regional_name, coordinates, zone, division, platforms
+GHUM	Ghum	platforms
+GHX	Garhara	platforms
+GHY	Guwahati	platforms
+GHZ	Garhara Goods M	district, state, hindi_name, coordinates, zone, division, platforms
+GI	Guduvancheri	platforms
+GIBP	Ghoghi Bariarpur	platforms
+GID	Giddalur	regional_name, platforms
+GIF	Gani Dham Halt	platforms
+GIG	Gohari Gram Halt	district, state, platforms
+GIHT	Gaighat Halt	hindi_name, coordinates, platforms
+GII	Gidni	platforms

@@ -1,0 +1,104 @@
+Batch 008 | stations 701-800 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: BDRL,BDRN,BDRW,BDS,BDSR,BDSW,BDT,BDTS,BDU,BDUA,BDV,BDVL,BDVR,BDVT,BDW,BDWA,BDWD,BDWH,BDWL,BDWS,BDX,BDXT,BDXX,BDY,BDYD,BDYK,BDYP,BDYR,BDYX,BDZ,BE,BEA,BEAS,BEB,BEC,BECN,BED,BEDM,BEE,BEF,BEG,BEH,BEHI,BEHJ,BEHR,BEHS,BEHT,BEI,BEJ,BEK,BELA,BELD,BELG,BELT,BEM,BEML,BEN,BENA,BENL,BEO,BEP,BEPR,BEQ,BER,BERO,BES,BESY,BET,BETI,BEU,BEW,BEX,BEY,BEZ,BF,BFB,BFD,BFE,BFF,BFG,BFJ,BFM,BFN,BFP,BFPA,BFQ,BFR,BFS,BFT,BFV,BFW,BFX,BFY,BFZ,BG,BGA,BGAE,BGAN,BGAR,BGB
+
+code	station_name	missing_fields
+BDRL	Byadarahalli	regional_name, platforms
+BDRN	Bhadran	hindi_name, regional_name, division, platforms
+BDRW	Badnera Wagon Repair Workshop	hindi_name, regional_name, coordinates, zone, division, platforms
+BDS	Baradighi	platforms
+BDSR	Bdsr	district, state, hindi_name, zone, division, platforms
+BDSW	Budhsinghwala	platforms
+BDT	Bordubi Road	regional_name, platforms
+BDTS	Mumbai Bandra Terminus	platforms
+BDU	Badnapur	regional_name, platforms
+BDUA	Basudeopur Chandel Halt	platforms
+BDV	Badanavalu	regional_name, division, platforms
+BDVL	Budvel	regional_name, platforms
+BDVR	Bodavara	platforms
+BDVT	Bhadravati	regional_name, platforms
+BDW	Bandanwara	platforms
+BDWA	Badhwa Bara	platforms
+BDWD	Bodwad	regional_name, platforms
+BDWH	Bhandewadi Halt	district, state, hindi_name, coordinates, zone, division, platforms
+BDWL	Biradhwal	platforms
+BDWS	Badarwas	platforms
+BDX	Badnera Yard	hindi_name, regional_name, coordinates, zone, division, platforms
+BDXT	Basai Dhankot	platforms
+BDXX	Bade Arapur	platforms
+BDY	Buddireddippati	regional_name, zone, division, platforms
+BDYD	Bhilai H Cabin	hindi_name, coordinates, zone, division, platforms
+BDYK	Bindayaka	platforms
+BDYP	Bidyadharpur	platforms
+BDYR	Bidyadabri	regional_name, platforms
+BDYX	Badnera Jn Yard	hindi_name, regional_name, coordinates, zone, division, platforms
+BDZ	Badkulla	platforms
+BE	Bareilly	platforms
+BEA	Bihiya	platforms
+BEAS	Beas	platforms
+BEB	Beldanga	platforms
+BEC	Berach Jn Cabin	zone, division, platforms
+BECN	Bikaner East	zone, division, platforms
+BED	Baseri	platforms
+BEDM	Bedham	platforms
+BEE	Bebejia	regional_name, platforms
+BEF	Bhupdeopur	platforms
+BEG	Behtagokul	platforms
+BEH	Bagdihi	platforms
+BEHI	Bennehalli	hindi_name, regional_name, platforms
+BEHJ	Behj	platforms
+BEHR	Beohari	platforms
+BEHS	Bihar Sharif	platforms
+BEHT	Bihat Halt	platforms
+BEI	Shimoga Bidare	regional_name, zone, division, platforms
+BEJ	Beniganj	platforms
+BEK	Bundki	platforms
+BELA	Bela	platforms
+BELD	Belkhera	platforms
+BELG	Beliaghata Cross Sliding	hindi_name, regional_name, coordinates, zone, division, platforms
+BELT	Bela Halt	platforms
+BEM	Budaun	platforms
+BEML	Beml Nagar	regional_name, platforms
+BEN	Benepole	district, state, hindi_name, coordinates, zone, division, platforms
+BENA	Belonia	platforms
+BENL	Benl	regional_name, platforms
+BEO	Birohe	platforms
+BEP	Bheerpur	platforms
+BEPR	Belapur Cbd	platforms
+BEQ	Belur	platforms
+BER	Beawar	platforms
+BERO	Bero	platforms
+BES	Bes	hindi_name, coordinates, platforms
+BESY	Belur Scrap Yar	district, state, hindi_name, coordinates, zone, division, platforms
+BET	Bareth	platforms
+BETI	Bhetasi	regional_name, platforms
+BEU	Bisheshwarganj	platforms
+BEW	Betavad	platforms
+BEX	Belboni	platforms
+BEY	B Cement Nagar	regional_name, platforms
+BEZ	Bejerdanga	district, state, hindi_name, coordinates, zone, division, platforms
+BF	Bagetar	hindi_name, regional_name, coordinates, division, platforms
+BFB	Bihubar	hindi_name, regional_name, coordinates, zone, division, platforms
+BFD	Borhat	regional_name, platforms
+BFE	Bahawal Basi	regional_name, platforms
+BFF	Barabhati	regional_name, platforms
+BFG	Bagthar	platforms
+BFJ	Bhoras Budrukh	regional_name, platforms
+BFM	Bhalui	platforms
+BFN	Bugana	division, platforms
+BFP	Bilochpura Agra	platforms
+BFPA	Bhopatpur	platforms
+BFQ	Bendi	zone, division, platforms
+BFR	Bekal Fort	platforms
+BFS	Bharawas	zone, division, platforms
+BFT	Bhabta	platforms
+BFV	Bahelia Buzurg	platforms
+BFW	Byatrayanhalli	regional_name, platforms
+BFX	Baghi Ghauspur	platforms
+BFY	Bhesana	division, platforms
+BFZ	Bhandartikuri	platforms
+BG	Bhongir	platforms
+BGA	Bagalia	platforms
+BGAE	Balagarh	platforms
+BGAN	Bangain	platforms
+BGAR	Bangari	platforms
+BGB	Budge Budge	hindi_name, regional_name, platforms

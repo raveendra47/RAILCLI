@@ -1,0 +1,104 @@
+Batch 094 | stations 9301-9400 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: SSGR,SSHT,SSI,SSIA,SSKA,SSKL,SSL,SSM,SSN,SSNG,SSNH,SSNR,SSNS,SSP,SSPD,SSPH,SSPN,SSPR,SSR,SSRD,SSRH,SSU,SSV,SSW,SSZ,ST,STA,STAR,STB,STBB,STBD,STBJ,STBR,STC,STD,STDA,STDB,STDR,STE,STF,STH,STHL,STJT,STKT,STKW,STL,STLB,STLI,STLR,STM,STN,STNC,STNL,STNR,STP,STPD,STPM,STPT,STR,STRB,STRC,STRD,STRK,STRM,STSN,STT,STUR,STVA,STW,STZ,SU,SUA,SUAL,SUBL,SUBR,SUC,SUCH,SUD,SUDR,SUDV,SUF,SUH,SUI,SUIA,SUJ,SUJH,SUJR,SUK,SUKP,SUKU,SUL,SULH,SUM,SUMA,SUMR,SUNC,SUND,SUNE,SUNM,SUNN
+
+code	station_name	missing_fields
+SSGR	Sisai Gulabrai	platforms
+SSHT	Saghar Sultanpur Halt	hindi_name, coordinates, platforms
+SSI	Shirsai	platforms
+SSIA	Suisa	platforms
+SSKA	Sisarka	platforms
+SSKL	Suskal	regional_name, platforms
+SSL	Sirsaul	platforms
+SSM	Sasaram	platforms
+SSN	Sason	platforms
+SSNG	Shri Sharada Na	district, state, hindi_name, coordinates, zone, division, platforms
+SSNH	Sree Saradanagar Halt	regional_name, platforms
+SSNR	Satsang Nagar Halt	platforms
+SSNS	Shaheed S N Singh Halt	platforms
+SSP	Santoshpur	platforms
+SSPD	Sadashivapet Rd	regional_name, platforms
+SSPH	Satish Samanta P H	platforms
+SSPN	Satya Sai P Nilayam	platforms
+SSPR	Sadashibapur	platforms
+SSR	Sareri	platforms
+SSRD	Shasan Road	platforms
+SSRH	Shasan Halt	platforms
+SSU	Sasa Musa	platforms
+SSV	Sasvad Road	platforms
+SSW	Sarsawa	platforms
+SSZ	Sadda Singhwala	regional_name, platforms
+ST	Surat	platforms
+STA	Satna	platforms
+STAR	Satar Halt	district, state, hindi_name, coordinates, zone, division, platforms
+STB	Shantipur	platforms
+STBB	Satberia	platforms
+STBD	Sultanabad	hindi_name, regional_name, platforms
+STBJ	Sitabinj	platforms
+STBR	Satbariya Halt	hindi_name, regional_name, coordinates, zone, division, platforms
+STC	Santa Cruz	platforms
+STD	Satrod	platforms
+STDA	Satarda	district, state, hindi_name, coordinates, zone, division, platforms
+STDB	Sitafalmandi B	regional_name, zone, division, platforms
+STDR	Satadhar	regional_name, platforms
+STE	Sagarkatte	regional_name, platforms
+STF	Sikta	platforms
+STH	Sethal	platforms
+STHL	Sinthal Halt	hindi_name, coordinates, zone, division, platforms
+STJT	Sathajagat	platforms
+STKT	Sasthankotta	zone, division, platforms
+STKW	Sultanpur Kalia	platforms
+STL	Simultala	platforms
+STLB	Sitalpur Bengal	platforms
+STLI	Sithouli	platforms
+STLR	Sitalpur	hindi_name, platforms
+STM	St Thomas Mount	platforms
+STN	Sitarampur	platforms
+STNC	Sitarampur Link Cabin	zone, division, platforms
+STNL	Satnali	platforms
+STNR	Sitalnagar	platforms
+STP	Sitapur	platforms
+STPD	Sitafal Mandi	platforms
+STPM	S Narayanapuram	division, platforms
+STPT	Sitampet	zone, division, platforms
+STR	Satara	platforms
+STRB	Santir Bazar	platforms
+STRC	Satara Oa	district, state, hindi_name, coordinates, zone, division, platforms
+STRD	Shitala Road	district, state, hindi_name, zone, division, platforms
+STRK	Sitapur Kutchery Halt	platforms
+STRM	Sitaramapuram	regional_name, zone, division, platforms
+STSN	Shaitan Singh Nagar	platforms
+STT	Sookerating	hindi_name, regional_name, coordinates, zone, division, platforms
+STUR	Satulur	regional_name, platforms
+STVA	Satyavada	platforms
+STW	Sahatwar	platforms
+STZ	Satraon	platforms
+SU	Surapur	hindi_name, coordinates, zone, division, platforms
+SUA	Sardiha	platforms
+SUAL	Saundal	hindi_name, regional_name, coordinates, zone, division, platforms
+SUBL	Hubli South	regional_name, zone, division, platforms
+SUBR	Subhagpur	platforms
+SUC	Sunak	regional_name, platforms
+SUCH	Suchindram	hindi_name, regional_name, division, platforms
+SUD	Sudhani	platforms
+SUDR	Sunderpur Halt	hindi_name, coordinates, platforms
+SUDV	Summadevi	platforms
+SUF	Sesapani	regional_name, zone, division, platforms
+SUH	Sulehalli	regional_name, zone, division, platforms
+SUI	Sui	platforms
+SUIA	Suraincha	platforms
+SUJ	Sarju	platforms
+SUJH	Sujangarh	hindi_name, platforms
+SUJR	Sujra	platforms
+SUK	Sukhpur	regional_name, zone, division, platforms
+SUKP	Sukhpur	hindi_name, regional_name, coordinates, zone, division, platforms
+SUKU	Suku	platforms
+SUL	Suladhal	regional_name, platforms
+SULH	Sulhani	regional_name, platforms
+SUM	Summit	regional_name, platforms
+SUMA	Solu Majra Halt	hindi_name, coordinates, zone, division, platforms
+SUMR	Sumer	platforms
+SUNC	Surendranagar Halt	district, state, hindi_name, coordinates, zone, division, platforms
+SUND	Sundarna	hindi_name, regional_name, coordinates, zone, division, platforms
+SUNE	Sune	regional_name, zone, division, platforms
+SUNM	Sunamai Halt	platforms
+SUNN	Surendranagar Halt	district, state, hindi_name, coordinates, zone, division, platforms

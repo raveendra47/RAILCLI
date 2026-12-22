@@ -1,0 +1,104 @@
+Batch 069 | stations 6801-6900 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: NBK,NBKH,NBL,NBM,NBN,NBP,NBPH,NBQ,NBQY,NBR,NBRL,NBRN,NBS,NBT,NBU,NBUB,NBUE,NBUJ,NBVJ,NBX,NCA,NCBD,NCBD2,NCE,NCH,NCJ,NCN,NCP,NCPM,NCR,NCU,ND,NDAE,NDAZ,NDB,NDBT,NDD,NDE,NDF,NDG,NDGJ,NDH,NDIM,NDJ,NDK,NDKD,NDKH,NDKR,NDL,NDLH,NDM,NDN,NDNI,NDO,NDON,NDPL,NDPR,NDPU,NDR,NDRT,NDT,NDU,NDV,NDW,NDY,NDZ,NEA,NEC,NED,NEHL,NEI,NEM,NEMA,NEO,NEP,NERH,NERI,NES,NET,NEU,NEUA,NEW,NEWC,NEYT,NF,NFK,NFKA,NFKB,NFKN,NFKS,NG,NGA,NGAN,NGB,NGBG,NGC,NGD,NGDM,NGE,NGF
+
+code	station_name	missing_fields
+NBK	Nungambakkam	platforms
+NBKH	Naba Gram Kanku	platforms
+NBL	Nimbal	regional_name, platforms
+NBM	Navabpalem	platforms
+NBN	Navaron	district, state, hindi_name, zone, division, platforms
+NBP	Nibhapur	platforms
+NBPH	New Balrampur H	platforms
+NBQ	New Bongaigaon	platforms
+NBQY	New Bongaigaon Yard	regional_name, zone, division, platforms
+NBR	Namburu	platforms
+NBRL	Nani Baral	hindi_name, regional_name, coordinates, zone, division, platforms
+NBRN	Naba Raynagar Halt	platforms
+NBS	New Baneswar	platforms
+NBT	Nayabagirthipur	platforms
+NBU	Narasambudhi	hindi_name, platforms
+NBUB	Nibkaror	district, state, hindi_name, coordinates, zone, division, platforms
+NBUE	Nibkarori	platforms
+NBUJ	New Bhuj	district, state, hindi_name, coordinates, zone, division, platforms
+NBVJ	New Bhuj	district, state, hindi_name, coordinates, zone, division, platforms
+NBX	Nizbarganj	hindi_name, regional_name, platforms
+NCA	Nizchatia	hindi_name, regional_name, platforms
+NCBD	New Changrabandha	platforms
+NCBD2	Ncbd2	district, state, hindi_name, coordinates, zone, division, platforms
+NCE	Nalacheruvu East	regional_name, platforms
+NCH	Nakachari	regional_name, platforms
+NCJ	Nagercoil Jn	division, platforms
+NCN	Nachinda Ph	platforms
+NCP	Nishchindapur	platforms
+NCPM	Nishchindapur Market Halt	platforms
+NCR	Nagore	regional_name, platforms
+NCU	Nallacheruvu	regional_name, platforms
+ND	Nadiad Jn	regional_name, platforms
+NDAE	Nabadwip Dham	platforms
+NDAZ	Naya Azadpur	zone, division, platforms
+NDB	Nandurbar	regional_name, platforms
+NDBT	Nandpur Bhatauli	platforms
+NDD	Nidadavolu Jn	platforms
+NDE	Nandre	regional_name, platforms
+NDF	Nabadwip Ghat	platforms
+NDG	Nadgam	hindi_name, regional_name, coordinates, zone, division, platforms
+NDGJ	Nandahganja	platforms
+NDH	Nindhar Benar	platforms
+NDIM	Nandaigram Halt	platforms
+NDJ	Nandganj	platforms
+NDK	Nankhas	platforms
+NDKD	Nadikode	platforms
+NDKH	Nandarkha	hindi_name, regional_name, coordinates, zone, division, platforms
+NDKR	Nandakumar Ph	platforms
+NDL	Nandyal	platforms
+NDLH	Nandlalee Halt	hindi_name, coordinates, platforms
+NDM	Nidamanuru	platforms
+NDN	Nardana	hindi_name, regional_name, platforms
+NDNI	Nidhani	platforms
+NDO	Nidubrolu	platforms
+NDON	Nadaon Halt	platforms
+NDPL	Nandipalli	regional_name, zone, division, platforms
+NDPR	Nandapur	hindi_name, regional_name, platforms
+NDPU	Nudurupadu	regional_name, platforms
+NDR	Nandesari	platforms
+NDRT	Nangal Degrota	platforms
+NDT	Nathdwara	hindi_name, platforms
+NDU	Nadauj	platforms
+NDV	Nidvanda	regional_name, platforms
+NDW	Nadwan	platforms
+NDY	Nandi Halt	regional_name, platforms
+NDZ	Nidigallu	regional_name, platforms
+NEA	Neykkarapatti	zone, division, platforms
+NEC	Nemilicherry Halt	platforms
+NED	Huzur Sahib Nanded	platforms
+NEHL	Nethranahalli H	regional_name, zone, division, platforms
+NEI	Neoli	regional_name, division, platforms
+NEM	Nemem	division, platforms
+NEMA	Neema Halt	platforms
+NEO	Neora	platforms
+NEP	Nenpur	regional_name, platforms
+NERH	Ner Halt	platforms
+NERI	Neri	platforms
+NES	Natesar	platforms
+NET	Netrang	hindi_name, regional_name, coordinates, zone, division, platforms
+NEU	Nerul	platforms
+NEUA	Nemua Halt	hindi_name, coordinates, platforms
+NEW	Nivari	platforms
+NEWC	New West Cabin	zone, division, platforms
+NEYT	Ntpc Exchange Yard Talcher	regional_name, zone, division, platforms
+NF	Nagaur Mela	district, state, hindi_name, coordinates, zone, division, platforms
+NFK	New Farakka Jn	platforms
+NFKA	New Farakka A Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+NFKB	New Farakka B Cabin	zone, division, platforms
+NFKN	New Farakka Cabin	district, state, hindi_name, coordinates, zone, division, platforms
+NFKS	New Farakka Cabin	district, state, hindi_name, coordinates, zone, division, platforms
+NG	Nagari	platforms
+NGA	Ningala Jn	regional_name, platforms
+NGAN	Nagaon	regional_name, platforms
+NGB	Nawabganj Gonda	platforms
+NGBG	New Ganga Bridge	district, state, hindi_name, coordinates, zone, division, platforms
+NGC	New Guwahati	regional_name, zone, division, platforms
+NGD	Nagardevla	regional_name, platforms
+NGDM	Nadradham Ph	hindi_name, regional_name, coordinates, platforms
+NGE	Nagar	platforms
+NGF	Nagarnabi	platforms

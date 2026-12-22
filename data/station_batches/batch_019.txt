@@ -1,0 +1,104 @@
+Batch 019 | stations 1801-1900 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: CBN,CBP,CBR,CBS,CBSA,CBT,CBU,CBX,CBY,CBZ,CC,CCA,CCAB,CCB,CCBG,CCD,CCH,CCHR,CCI,CCK,CCL,CCLW,CCO,CCP,CCR,CCRL,CCSJ,CCT,CCTA,CD,CDA,CDAE,CDB,CDBH,CDBN,CDD,CDG,CDGR,CDH,CDI,CDK,CDL,CDLD,CDM,CDMA,CDMR,CDO,CDP,CDQ,CDRA,CDRL,CDS,CDSL,CDV,CE,CED,CEL,CEM,CEME,CEU,CFG,CG,CGA,CGE,CGF,CGH,CGHD,CGI,CGKP,CGKR,CGL,CGLA,CGN,CGO,CGON,CGR,CGS,CGT,CGTA,CGV,CGX,CGY,CH,CHA,CHAF,CHAH,CHAR,CHAS,CHB,CHBJ,CHBN,CHBR,CHBS,CHBT,CHC,CHCR,CHD,CHDA,CHDN,CHDX
+
+code	station_name	missing_fields
+CBN	Chit Baragaon	platforms
+CBP	Chik Ballapur	regional_name, platforms
+CBR	Chaubepur	platforms
+CBS	Chunbhati	district, state, hindi_name, coordinates, zone, division, platforms
+CBSA	Chaibasa	platforms
+CBT	Charbatia	platforms
+CBU	Chinna Babu Samudram	regional_name, platforms
+CBX	Chand Bhan	regional_name, platforms
+CBY	Khambhat	hindi_name, regional_name, platforms
+CBZ	Churaibari	platforms
+CC	Chauri Chaura	platforms
+CCA	Chigicherla	regional_name, platforms
+CCAB	Bmy C Cabin	zone, division, platforms
+CCB	Mumbai Carnac Bundar	district, state, hindi_name, coordinates, zone, division, platforms
+CCBG	Chicholi Buzurg	regional_name, platforms
+CCD	Chichonda	platforms
+CCH	Chinchvad	platforms
+CCHR	Chhachhar	district, state, hindi_name, coordinates, zone, division, platforms
+CCI	Chinnekuntapali	regional_name, platforms
+CCK	Chichaki	platforms
+CCL	Chanchelav	regional_name, platforms
+CCLW	Cclink West	regional_name, zone, division, platforms
+CCO	Chicholi	regional_name, platforms
+CCP	Chhuchhapura Jn	regional_name, platforms
+CCR	Chinchuria	platforms
+CCRL	Cc Rly Link Cab	zone, division, platforms
+CCSJ	Jamtara Siding	district, state, hindi_name, coordinates, zone, division, platforms
+CCT	Kakinada Town	platforms
+CCTA	Concor Container Terminal	hindi_name, regional_name, coordinates, zone, division, platforms
+CD	Chandrapur	regional_name, platforms
+CDA	Chuda	regional_name, platforms
+CDAE	Chandanpur	platforms
+CDB	Chaudhribandh	platforms
+CDBH	Chandrabanda Halt	hindi_name, regional_name, coordinates, zone, division, platforms
+CDBN	Chedhabanni Halt	platforms
+CDD	Chandod	regional_name, platforms
+CDG	Chandigarh	platforms
+CDGR	Chandrakona Rd	platforms
+CDH	Chakdaha	platforms
+CDI	Chandni	platforms
+CDK	Chandkhera Road	regional_name, platforms
+CDL	Chodiala	platforms
+CDLD	Chandlodiya	hindi_name, regional_name, coordinates, division, platforms
+CDM	Chidambaram	platforms
+CDMA	Chandeshwar Sth	hindi_name, coordinates, platforms
+CDMR	Chandauli Mjhwr	platforms
+CDO	Chandipur Bh	district, state, hindi_name, coordinates, zone, division, platforms
+CDP	Chandpara	platforms
+CDQ	Chadotar	regional_name, division, platforms
+CDRA	Chandera	platforms
+CDRL	Chhandrauli	platforms
+CDS	Chandisar	regional_name, platforms
+CDSL	Chandresal	platforms
+CDV	Chandarwa	hindi_name, regional_name, platforms
+CE	Chharodi	regional_name, platforms
+CED	Cossipore Road	hindi_name, regional_name, coordinates, zone, division, platforms
+CEL	Chebrol	platforms
+CEM	Cheekateegalplm	regional_name, platforms
+CEME	Chegro	zone, division, platforms
+CEU	Chiheru	platforms
+CFG	Chakiting	regional_name, platforms
+CG	Canning	platforms
+CGA	Chengel	platforms
+CGE	Charghat Pipari	zone, division, platforms
+CGF	Charali	regional_name, platforms
+CGH	Cholang	regional_name, platforms
+CGHD	Chinnadagudi	platforms
+CGI	Chandragiri	regional_name, platforms
+CGKP	Chandagirikopal	regional_name, division, platforms
+CGKR	Chandagirikopal	hindi_name, regional_name, platforms
+CGL	Chengalpattu	platforms
+CGLA	Changotola	platforms
+CGN	Chirgaon	platforms
+CGO	Chhidgaon	division, platforms
+CGON	Chaygaon	regional_name, platforms
+CGR	Chandan Nagar	platforms
+CGS	Changsari	regional_name, platforms
+CGT	Chengutia	district, state, hindi_name, coordinates, zone, division, platforms
+CGTA	Chegunta	regional_name, platforms
+CGV	Chingavanam	regional_name, zone, division, platforms
+CGX	Chargola	regional_name, platforms
+CGY	Changanaseri	zone, division, platforms
+CH	Chandausi Jn	platforms
+CHA	Chawapall	platforms
+CHAF	Chaf Halt	platforms
+CHAH	Chailaha Halt	platforms
+CHAR	Charmal	platforms
+CHAS	Chass	zone, division, platforms
+CHB	Chabua	regional_name, platforms
+CHBJ	Channai Brijala	district, state, hindi_name, coordinates, zone, division, platforms
+CHBN	Chandkhira Bagn	regional_name, platforms
+CHBR	Chaure Bazar	platforms
+CHBS	Chaubisi	platforms
+CHBT	Chakarbhatha	platforms
+CHC	Chanchai	platforms
+CHCR	Chacher	regional_name, platforms
+CHD	Chandia Road	platforms
+CHDA	Chanda (Halt)	platforms
+CHDN	Chandan	hindi_name, coordinates, zone, division, platforms
+CHDX	Chhada	zone, division, platforms

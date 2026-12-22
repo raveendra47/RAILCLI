@@ -34,6 +34,32 @@
     return [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f];
   }
 
+  // Point at arc-length fraction `frac` along a world-space polyline.
+  function pointAlongPolyline(pts, frac) {
+    if (!pts || !pts.length) return null;
+    const f = Math.max(0, Math.min(1, Number(frac) || 0));
+    if (pts.length === 1 || f === 0) return pts[0];
+    if (f === 1) return pts[pts.length - 1];
+    let total = 0;
+    const lens = [];
+    for (let i = 1; i < pts.length; i++) {
+      const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
+      lens.push(d);
+      total += d;
+    }
+    if (!total) return pts[0];
+    let target = f * total;
+    for (let i = 0; i < lens.length; i++) {
+      if (target <= lens[i] || i === lens.length - 1) {
+        const t = lens[i] ? target / lens[i] : 0;
+        return [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * t,
+                pts[i][1] + (pts[i + 1][1] - pts[i][1]) * t];
+      }
+      target -= lens[i];
+    }
+    return pts[pts.length - 1];
+  }
+
   function dataBase() {
     if (typeof document === "undefined") return "data/";
     const meta = document.querySelector('meta[name="rail-data-base"]')?.content || "data/";
@@ -82,7 +108,7 @@
           const bRes = await fetch(new URL("india-states.json", base), { headers: { Accept: "application/json" } });
           if (bRes.ok) boundaries = normalizeBoundaries(await bRes.json());
         } catch { /* borders are decorative; network still draws */ }
-        return { nodes, edges: edgesJson.edges || [], boundaries };
+        return { nodes, edges: edgesJson.edges || [], edgeGeom: edgesJson.edgeGeom || [], boundaries };
       })();
     }
     return dataPromise;
@@ -99,6 +125,8 @@
       this.routeIdx = [];
       this.routeCodes = [];
       this.live = null; // {prevIdx, nextIdx, frac, label}
+      this.edgeGeom = null; // per-edge world-space polylines (HOTOSM-matched) or null
+      this.geomByPair = new Map();
       this.zoneMode = false;
       this.boundaries = [];
       this.stateBorders = true;
@@ -185,9 +213,16 @@
       this._resize();
     }
 
-    setData(nodes, edges) {
+    setData(nodes, edges, edgeGeom) {
       this.nodes = nodes;
       this.edges = edges;
+      // Pre-project HOTOSM track geometries once; key by unordered node pair.
+      this.edgeGeom = (edgeGeom || []).map((g) => (g && g.length > 1 ? g.map(([lon, lat]) => project(lon, lat)) : null));
+      this.geomByPair = new Map();
+      this.edges.forEach((e, i) => {
+        const g = this.edgeGeom[i];
+        if (g) this.geomByPair.set(e[0] < e[1] ? `${e[0]},${e[1]}` : `${e[1]},${e[0]}`, g);
+      });
       this.byCode = new Map(nodes.map((n) => [n.code, n.idx]));
       this._bounds = this._computeBounds(nodes.map((n) => n.idx));
       this.fit(null);
@@ -309,6 +344,7 @@
       return {
         nodes: this.nodes.length, edges: this.edges.length,
         routeStops: this.routeIdx.length, routeCodes: [...this.routeCodes],
+        edgeGeoms: this.edgeGeom ? this.edgeGeom.filter(Boolean).length : 0,
         live: !!this.live, zoneMode: this.zoneMode,
         boundaries: this.boundaries.length, stateBorders: this.stateBorders,
         selected: this.selectedIdx !== null ? this.nodes[this.selectedIdx]?.code : null
@@ -327,6 +363,28 @@
     _screen(node) {
       const [x, y] = project(node.lng, node.lat);
       return [x * this.view.scale + this.view.tx, y * this.view.scale + this.view.ty];
+    }
+
+    _geomFor(aIdx, bIdx) {
+      return this.geomByPair.get(aIdx < bIdx ? `${aIdx},${bIdx}` : `${bIdx},${aIdx}`) || null;
+    }
+
+    _worldToScreen([wx, wy]) {
+      return [wx * this.view.scale + this.view.tx, wy * this.view.scale + this.view.ty];
+    }
+
+    // Append one edge to the current path: real track polyline if matched, else straight.
+    _strokeEdge(ctx, aIdx, bIdx, pa, pb) {
+      const geom = this._geomFor(aIdx, bIdx);
+      if (!geom) {
+        ctx.moveTo(pa[0], pa[1]);
+        ctx.lineTo(pb[0], pb[1]);
+        return;
+      }
+      geom.forEach((w, i) => {
+        const [sx, sy] = this._worldToScreen(w);
+        if (i === 0) ctx.moveTo(sx, sy); else ctx.lineTo(sx, sy);
+      });
     }
 
     _pick(event) {
@@ -408,7 +466,7 @@
           for (const [a, b] of list) {
             const pa = pts[a], pb = pts[b];
             if (!pa || !pb) continue;
-            ctx.moveTo(pa[0], pa[1]); ctx.lineTo(pb[0], pb[1]);
+            this._strokeEdge(ctx, a, b, pa, pb);
           }
           ctx.stroke();
         }
@@ -420,7 +478,7 @@
         for (const [a, b] of this.edges) {
           const pa = pts[a], pb = pts[b];
           if (!pa || !pb) continue;
-          ctx.moveTo(pa[0], pa[1]); ctx.lineTo(pb[0], pb[1]);
+          this._strokeEdge(ctx, a, b, pa, pb);
         }
         ctx.stroke();
         ctx.globalAlpha = 1;
@@ -445,10 +503,22 @@
         ctx.lineWidth = 2.6;
         ctx.lineJoin = "round"; ctx.lineCap = "round";
         ctx.beginPath();
+        let started = false;
+        const pushPt = (p) => {
+          if (!started) { ctx.moveTo(p[0], p[1]); started = true; } else ctx.lineTo(p[0], p[1]);
+        };
         this.routeIdx.forEach((idx, i) => {
           const p = pts[idx];
           if (!p) return;
-          if (i === 0) ctx.moveTo(p[0], p[1]); else ctx.lineTo(p[0], p[1]);
+          if (i === 0) { pushPt(p); return; }
+          const prevIdx = this.routeIdx[i - 1];
+          const geom = this._geomFor(prevIdx, idx);
+          if (geom) {
+            const seq = prevIdx < idx ? geom : [...geom].reverse();
+            seq.forEach((w) => pushPt(this._worldToScreen(w)));
+          } else {
+            pushPt(p);
+          }
         });
         ctx.stroke();
         ctx.font = "600 10px system-ui, sans-serif";
@@ -484,8 +554,10 @@
       if (this.live) {
         const a = this.nodes[this.live.prevIdx], b = this.nodes[this.live.nextIdx];
         if (a && b) {
-          const [lon, lat] = interpolate([a.lng, a.lat], [b.lng, b.lat], this.live.frac);
-          const [x, y] = project(lon, lat);
+          const geom = this._geomFor(this.live.prevIdx, this.live.nextIdx);
+          const [x, y] = geom
+            ? pointAlongPolyline(geom, this.live.prevIdx < this.live.nextIdx ? this.live.frac : 1 - this.live.frac)
+            : project(...interpolate([a.lng, a.lat], [b.lng, b.lat], this.live.frac));
           const sx = x * this.view.scale + this.view.tx;
           const sy = y * this.view.scale + this.view.ty;
           ctx.fillStyle = accent;
@@ -508,7 +580,7 @@
   const root = typeof window !== "undefined" ? window : globalThis;
   const api = {
     MapView, loadData,
-    _test: { project, interpolate, zoneColor, normalizeBoundaries, zoneIndex: (z) => ZONE_ORDER.indexOf(z), ZONE_ORDER, ZONE_LABELS, LON_SCALE }
+    _test: { project, interpolate, pointAlongPolyline, zoneColor, normalizeBoundaries, zoneIndex: (z) => ZONE_ORDER.indexOf(z), ZONE_ORDER, ZONE_LABELS, LON_SCALE }
   };
   root.RailMapView = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;

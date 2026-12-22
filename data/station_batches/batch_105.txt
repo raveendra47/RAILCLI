@@ -1,0 +1,104 @@
+Batch 105 | stations 10401-10500 of 10687 incomplete (by code) | total missing-fields stations=10687, batches=107
+Codes: VRLF,VRLI,VRLR,VRM,VRN,VRO,VRPD,VRQ,VRR,VRS,VRT,VRU,VRV,VRVL,VRX,VS,VSD,VSG,VSH,VSI,VSKP,VSP,VSPR,VSR,VST,VSU,VSV,VSW,VT,VTA,VTDI,VTE,VTG,VTJ,VTK,VTL,VTM,VTN,VTP,VTV,VU,VUL,VV,VVA,VVB,VVBH,VVD,VVE,VVG,VVKN,VVKP,VVL,VVM,VVN,VVR,VVV,VWA,VWG,VWP,VXD,VXM,VY,VYA,VYK,VYN,VYP,VYS,VZ,VZM,VZP,VZPH,VZR,VZT,WAB,WAD,WADI,WADO,WAIR,WANI,WAT,WATW,WB,WC,WCB,WCN,WD,WDA,WDC,WDG,WDHR,WDJ,WDL,WDLN,WDM,WDN,WDR,WDS,WDY,WEL,WEN
+
+code	station_name	missing_fields
+VRLF	Veraval Mg	regional_name, zone, division, platforms
+VRLI	Veravali	hindi_name, regional_name, zone, division, platforms
+VRLR	Virani Alur	division, platforms
+VRM	Varnama	regional_name, platforms
+VRN	Vanganur	regional_name, platforms
+VRO	Vajdi Road	hindi_name, regional_name, coordinates, zone, division, platforms
+VRPD	Virapandy Road	zone, division, platforms
+VRQ	Virarakkiyam	regional_name, division, platforms
+VRR	Virpur	hindi_name, regional_name, platforms
+VRS	Virsad	hindi_name, regional_name, coordinates, platforms
+VRT	Vriddhachalm Tn	regional_name, platforms
+VRU	Valiveru	zone, division, platforms
+VRV	Viravada	regional_name, platforms
+VRVL	Viravalli	platforms
+VRX	Varahi	regional_name, platforms
+VS	Vishvamitri	hindi_name, regional_name, platforms
+VSD	Vasind	platforms
+VSG	Vasco Da Gama	regional_name, platforms
+VSH	Vashi	hindi_name, regional_name, coordinates, platforms
+VSI	Vishvamitri	hindi_name, regional_name, coordinates, division, platforms
+VSKP	Visakhapatnam	platforms
+VSP	Wasanapura	regional_name, zone, division, platforms
+VSPR	Bishnupriya	platforms
+VSR	Vasundhara	district, state, hindi_name, coordinates, zone, division, platforms
+VST	Bijaysota	platforms
+VSU	Bishnupur	platforms
+VSV	Vasadva	regional_name, zone, division, platforms
+VSW	Visavadar	regional_name, platforms
+VT	Vellore Town	regional_name, platforms
+VTA	Vatva	regional_name, platforms
+VTDI	Varetha	hindi_name, regional_name, coordinates, platforms
+VTE	Venkatagiri Kote Halt	regional_name, platforms
+VTG	Bhetaguri	platforms
+VTJ	Vartej	regional_name, platforms
+VTK	Vallathol Nagar	zone, division, platforms
+VTL	Vadtal Swaminarayan	division, platforms
+VTM	Vetapalemu	platforms
+VTN	Vaitarna	platforms
+VTP	Vastrapur	regional_name, platforms
+VTV	Valantaraval	regional_name, platforms
+VU	Vaghpura	regional_name, platforms
+VUL	Virul	hindi_name, regional_name, division, platforms
+VV	Valivade	regional_name, platforms
+VVA	Varvala	regional_name, division, platforms
+VVB	Viveka Vihar	platforms
+VVBH	Ibh Between Vgm	district, state, hindi_name, coordinates, zone, division, platforms
+VVD	Vavdi	regional_name, platforms
+VVE	Valivade	hindi_name, regional_name, coordinates, zone, division, platforms
+VVG	Vv Giri Halt	platforms
+VVKN	Vivekananda Nagar	regional_name, zone, division, platforms
+VVKP	Vivekanand Puri Halt	division, platforms
+VVL	Vadviyala	hindi_name, regional_name, coordinates, zone, division, platforms
+VVM	Viravasaram	platforms
+VVN	Vikravandi	regional_name, platforms
+VVR	Viravanallur	hindi_name, regional_name, platforms
+VVV	Vavera	regional_name, platforms
+VWA	Viduraswattha	regional_name, platforms
+VWG	Viswanathganj	hindi_name, coordinates, zone, division, platforms
+VWP	Vishwanath Puri	hindi_name, coordinates, zone, division, platforms
+VXD	Vadod	regional_name, platforms
+VXM	Vellipalayam	regional_name, platforms
+VY	Vatva Yard	hindi_name, regional_name, coordinates, zone, division, platforms
+VYA	Vyara	platforms
+VYK	Vilayatkalan Rd	platforms
+VYN	Vyasnagar	platforms
+VYP	Virapandiynpatnam	hindi_name, regional_name, coordinates, zone, division, platforms
+VYS	Vyasanakeri	hindi_name, regional_name, platforms
+VZ	Vijayamangalam	zone, division, platforms
+VZM	Vizianagram Jn	platforms
+VZP	Vishakhapatnam Port	hindi_name, regional_name, coordinates, zone, division, platforms
+VZPH	Vazeerpur Halt	platforms
+VZR	Bhanjpur	platforms
+VZT	Vishakhapatinam	district, state, hindi_name, coordinates, zone, division, platforms
+WAB	Balwa	regional_name, platforms
+WAD	Wadali	district, state, hindi_name, coordinates, zone, division, platforms
+WADI	Wadi	platforms
+WADO	Wadoda	regional_name, platforms
+WAIR	Wair	platforms
+WANI	Wani	regional_name, platforms
+WAT	Waltair	district, state, hindi_name, zone, division, platforms
+WATW	Waltair Wagon S	district, state, hindi_name, coordinates, zone, division, platforms
+WB	Mumbai (Wadi Bandar)	district, state, hindi_name, coordinates, zone, division, platforms
+WC	Wadhwan City	hindi_name, regional_name, platforms
+WCB	West Cabin Gaya	zone, division, platforms
+WCN	Wimco Nagar	platforms
+WD	Wadi	district, state, hindi_name, coordinates, zone, division, platforms
+WDA	Wadrengdisa	regional_name, platforms
+WDC	Wadi Chord Cabin	hindi_name, regional_name, coordinates, zone, division, platforms
+WDG	Wadegaon	regional_name, platforms
+WDHR	Wadharva	regional_name, zone, division, platforms
+WDJ	Wander Jatana	regional_name, platforms
+WDL	Wandal	regional_name, platforms
+WDLN	Wadwal Nagnath	regional_name, platforms
+WDM	Wyndhamganj	platforms
+WDN	Vadgaon Nila	regional_name, platforms
+WDR	Wadiaram	regional_name, platforms
+WDS	Wadsinge	regional_name, platforms
+WDY	Wadi Goods Yard	district, state, hindi_name, coordinates, zone, division, platforms
+WEL	Wellington	division, platforms
+WEN	Wena	hindi_name, coordinates, zone, division, platforms
