@@ -5,6 +5,7 @@ from src.cli.station import cli_station
 from src.cli.trains import cli_trains
 from src.cli.peak import cli_peak
 from src.cli.pnr import cli_pnr
+from src.cli.coach import cli_coach, USAGE_COACH
 
 __all__ = [
     "cli_fare", "USAGE_FARE",
@@ -12,4 +13,5 @@ __all__ = [
     "cli_status", "cli_station", "cli_trains",
     "cli_peak",
     "cli_pnr",
+    "cli_coach", "USAGE_COACH",
 ]

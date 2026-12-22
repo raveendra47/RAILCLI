@@ -569,7 +569,7 @@ test("station info tab shows the insights block first, schedule below", () => {
 });
 
 test("map projection, live interpolation and zone colours are sane", () => {
-  const { project, interpolate, zoneColor } = RailMapView._test;
+  const { project, interpolate, zoneColor, stateTint, scaleBarKm, graticuleLines, gradeMinScale, composeSegmentGeom } = RailMapView._test;
   const [x, y] = project(77.22, 28.64); // NDLS
   assert.ok(x > 0 && y < 0);
   assert.deepEqual(interpolate([77, 28], [78, 29], 0.5), [77.5, 28.5]);
@@ -581,8 +581,39 @@ test("map projection, live interpolation and zone colours are sane", () => {
   assert.deepEqual(pointAlongPolyline(bent, 0.5), [3, 0.5]); // 3.5 along: 3 + 0.5 up
   assert.deepEqual(pointAlongPolyline(bent, 2), [3, 4]); // clamped
   assert.equal(pointAlongPolyline(null, 0.5), null);
+  // composeSegmentGeom: direct edge wins; missing direct edge composes via intermediates
+  const cNodes = [[0, 0], [1, 0], [1, 1], [2, 1], [9, 9]];
+  const cEdges = [[0, 1], [1, 3], [1, 2], [0, 3]];
+  const cGeoms = [null, [[1, 0], [2, 0], [2, 1]], [[1, 0], [1, 1]], null]; // direct 0-3 edge exists but has no geometry
+  const directSeg = composeSegmentGeom(cEdges, cGeoms, cNodes, 1, 3);
+  assert.equal(directSeg.composed, false);
+  assert.deepEqual(directSeg.pts, [[1, 0], [2, 0], [2, 1]]);
+  const compSeg = composeSegmentGeom(cEdges, cGeoms, cNodes, 0, 3);
+  assert.equal(compSeg.composed, true);
+  assert.deepEqual(compSeg.pts, [[0, 0], [1, 0], [2, 0], [2, 1]]);
+  const revSeg = composeSegmentGeom(cEdges, cGeoms, cNodes, 3, 0);
+  assert.deepEqual(revSeg.pts, [[2, 1], [2, 0], [1, 0], [0, 0]]);
+  assert.equal(composeSegmentGeom(cEdges, cGeoms, cNodes, 0, 4), null); // isolated node
+  assert.equal(stateTint("Goa"), stateTint("Goa")); // deterministic per-state tint
+  assert.match(stateTint("Goa"), /^#[0-9a-f]{6}$/i);
+  const sb = scaleBarKm(30, 20);
+  assert.ok([10, 20, 50, 100, 200, 250, 500, 1000, 2000].includes(sb.km));
+  assert.ok(sb.px > 30 && sb.px <= 190);
+  const gr = graticuleLines(68.5, 97.2, 8.5, 35.4, 2);
+  assert.equal(gr.lons[0], 70);
+  assert.equal(gr.lats[0], 10);
+  assert.ok(gr.lats.includes(34));
+  assert.ok(gradeMinScale("A+") < gradeMinScale("A") && gradeMinScale("A") < gradeMinScale("O"));
   assert.notEqual(zoneColor("NR"), zoneColor("SCR"));
   assert.equal(zoneColor("XX"), zoneColor("Unknown"));
+});
+
+test("network map defaults to zone colours", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const html = read("railtools-web/index.html");
+  const mv = read("railtools-web/map-view.js");
+  assert.match(html, /id="map-zone-toggle" checked/);
+  assert.match(mv, /this\.zoneMode = true/);
 });
 
 test("state boundaries normalize Polygon/MultiPolygon with label points", () => {

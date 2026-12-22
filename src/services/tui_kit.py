@@ -58,6 +58,7 @@ NAV_MODULES = [
     ("f4", "station", "F4", "Station"),
     ("f5", "trains", "F5", "Trains"),
     ("f6", "pnr", "F6", "PNR"),
+    ("f7", "coach", "F7", "Coach"),
 ]
 
 

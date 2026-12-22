@@ -344,6 +344,17 @@ class FareCalculator:
             return val["amount"], False
         return val, True
 
+    def _debit_pg_rate(self, gateway, pg_base):
+        """Domestic debit-card PG rate (%) by transaction slab: <=2000 -> 0.4, above -> 0.9."""
+        pg = self.surcharges["payment_gateway_charges"]
+        gateways = pg.get("_gateways", {})
+        key = "domestic_debit_above_2000" if (pg_base or 0) > 2000 else "domestic_debit_up_to_2000"
+        for gw in (gateway or pg.get("_default_gateway", "irctc_ipay"), pg.get("_default_gateway", "irctc_ipay")):
+            res = self._pg_charge_for_method(gateways.get(gw, {}), key)
+            if res is not None:
+                return res[0]
+        return 0.4
+
     def calc_surcharges(self, class_code: str, category: str, payment_method: str = "upi", gateway: str | None = None, payment_mode: int | None = None) -> dict:
         sur = self.surcharges
         cls = _class_alias(class_code)
@@ -380,6 +391,8 @@ class FareCalculator:
             "rupay": "rupay_debit",
             "rupay_debit": "rupay_debit",
             "debit": "domestic_debit_up_to_2000",
+            "domestic_debit_up_to_2000": "domestic_debit_up_to_2000",
+            "domestic_debit_above_2000": "domestic_debit_above_2000",
             "credit": "domestic_credit",
             "domestic_credit": "domestic_credit",
             "net_banking": "net_banking",
@@ -506,6 +519,8 @@ class FareCalculator:
         pg_charge = surcharges["pg_charge"]
         if pg_percent:
             pg_base = base_total + tatkal_total + superfast_total + reservation_total + rounding_adj + surcharges["convenience_fee"]
+            if (payment_method or "").lower() == "debit":
+                pg_charge = self._debit_pg_rate(gateway, pg_base)
             pg_charge = round(pg_base * pg_charge / 100)
         surcharges["pg_charge"] = pg_charge
         pg_gst = round(pg_charge * 0.18, 2) if pg_charge > 0 else 0.0

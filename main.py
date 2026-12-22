@@ -13,8 +13,9 @@ from prompt_toolkit.layout.controls import BufferControl, FormattedTextControl
 from prompt_toolkit.layout.layout import Layout
 from prompt_toolkit.styles import Style
 
-from src.cli import cli_cancel, cli_fare, cli_peak, cli_pnr, cli_refund, cli_station, cli_status, cli_trains
+from src.cli import cli_cancel, cli_coach, cli_fare, cli_peak, cli_pnr, cli_refund, cli_station, cli_status, cli_trains
 from src.interactive import (
+    interactive_coach,
     interactive_fare,
     interactive_pnr,
     interactive_refund,
@@ -103,7 +104,17 @@ _MENU_ITEMS = [
         "python main.py pnr <10-digit-pnr> --watch",
     ),
     (
-        "7", "exit", "Exit", "",
+        "7", "coach", "Coach Position", "rake, platform & your coach",
+        [
+            "Engine-to-guard rake strip",
+            "Your coach highlighted on platform",
+            "Formation flips at reversal stations",
+            "Platform number where published",
+        ],
+        "python main.py coach <train> --rake --coach B2",
+    ),
+    (
+        "8", "exit", "Exit", "",
         [
             "Close RAILCLI cleanly",
             "All local recents saved automatically",
@@ -658,6 +669,7 @@ def main():
         elif cmd == "trains": cli_trains(rest)
         elif cmd == "peak": cli_peak(rest)
         elif cmd == "pnr": cli_pnr(rest)
+        elif cmd == "coach": cli_coach(rest)
         else:
             print("Usage:")
             print("  python main.py fare <train> <from> <to> <class> [quota] [payment] [gateway] [peak] [date] [pmode] [adults] [children]")
@@ -668,6 +680,7 @@ def main():
             print("  python main.py trains <from> <to> [category]")
             print("  python main.py peak <train>")
             print("  python main.py pnr <number> [--watch|-w] [--interval N] [--trigger rac_to_cnf|to_cnf|any_change] [--max-polls N] [--raw]")
+            print("  python main.py coach <train> [--station CODE] [--coach CODE] [--rake]")
             print("  python main.py                                (interactive menu)")
         return
 
@@ -679,6 +692,7 @@ def main():
         "station": interactive_station,
         "trains": interactive_trains,
         "pnr": interactive_pnr,
+        "coach": interactive_coach,
     }
 
     pending_action: dict | None = None
@@ -708,7 +722,7 @@ def main():
                 res = handler(initial_station=action.get("station"))
             elif mod == "trains" and "initial_from" in sig:
                 res = handler(initial_from=action.get("from"), initial_to=action.get("to"))
-            elif mod in ("fare", "refund") and "initial_train" in sig:
+            elif mod in ("fare", "refund", "coach") and "initial_train" in sig:
                 res = handler(initial_train=action.get("train"))
             else:
                 res = handler()

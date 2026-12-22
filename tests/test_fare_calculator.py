@@ -148,6 +148,32 @@ class TestFareCalculatorRules(unittest.TestCase):
         self.assertIn("error", self.fc.calculate_fare("10103", "CSMT", "MAO", "1A", quota="TATKAL"))
         self.assertIn("error", self.fc.calculate_fare("12123", "CSMT", "PUNE", "EV", quota="TATKAL"))
 
+    def test_debit_pg_slab_by_transaction_amount(self):
+        def pg_base_of(res):
+            return (res["base_total"] + res["tatkal_total"] + res["superfast_total"]
+                    + res["reservation_total"] + res["rounding_adjustment"] + res["convenience_fee"])
+
+        # Under Rs 2000: 0.4% slab
+        under = self.fc.calculate_fare("10103", "CSMT", "PNVL", "SL", quota="GN", payment_method="debit")
+        self.assertNotIn("error", under)
+        self.assertLessEqual(pg_base_of(under), 2000)
+        self.assertEqual(under["payment_gateway_charge"], round(pg_base_of(under) * 0.4 / 100))
+
+        # Over Rs 2000: 0.9% slab
+        over = self.fc.calculate_fare("12627", "SBC", "NDLS", "3A", quota="GN", payment_method="debit")
+        self.assertNotIn("error", over)
+        self.assertGreater(pg_base_of(over), 2000)
+        self.assertEqual(over["payment_gateway_charge"], round(pg_base_of(over) * 0.9 / 100))
+
+        # UPI untouched (nil on iPay)
+        upi = self.fc.calculate_fare("12627", "SBC", "NDLS", "3A", quota="GN", payment_method="upi")
+        self.assertEqual(upi["payment_gateway_charge"], 0)
+
+        # Helper slab boundaries incl. default-gateway fallback (amex has no debit keys)
+        self.assertEqual(self.fc._debit_pg_rate("irctc_ipay", 2000), 0.4)
+        self.assertEqual(self.fc._debit_pg_rate("irctc_ipay", 2001), 0.9)
+        self.assertEqual(self.fc._debit_pg_rate("amex", 5000), 0.9)
+
     def test_refund_no_refund_cases_return_zero(self):
         # Confirmed Tatkal, Premium Tatkal, and <8h confirmed must yield 0 net refund
         for quota, hrs, status in [("TATKAL", 24, "confirmed"), ("PREMIUM_TATKAL", 80, "confirmed"), ("GN", 4, "confirmed")]:

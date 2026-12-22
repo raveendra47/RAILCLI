@@ -1223,6 +1223,7 @@ def build_map_data(
     route_names: dict[str, str],
     enrichment: dict[str, dict],
     map_edges: set[tuple[str, str]],
+    train_meta: dict[str, tuple[str, str]] | None = None,
 ) -> None:
     """Write map-nodes.json / map-edges.json for the schematic network map.
 
@@ -1296,8 +1297,16 @@ def build_map_data(
             )
             or state_zone_code.get(norm_key(rec.get("state") or ""), "Unknown")
         )
+        grade = "O"
+        if train_meta:
+            ld_numbers = {
+                str(number)
+                for number, *_rest in stops.get(code, {}).values()
+                if is_long_distance_train(*train_meta.get(number, ("", "Other")))
+            }
+            grade = station_grade(len(ld_numbers))
         index_of[code] = len(nodes)
-        nodes.append([code, route_names.get(code, code), round(lat, 4), round(lng, 4), zone])
+        nodes.append([code, route_names.get(code, code), round(lat, 4), round(lng, 4), zone, grade])
 
     edges: set[tuple[int, int]] = set()
     for a, b in map_edges:
@@ -1477,7 +1486,7 @@ def build(
         overrides,
         do_transliterate=do_transliterate,
     )
-    build_map_data(output_dir, stops, route_names, enrichment, map_edges)
+    build_map_data(output_dir, stops, route_names, enrichment, map_edges, train_meta=train_meta)
 
 
 def main() -> None:

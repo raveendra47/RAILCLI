@@ -2453,6 +2453,8 @@
         const dl = $("map-search-list");
         if (dl) dl.innerHTML = data.nodes.map((n) => `<option value="${esc(n.code)}">${esc(n.name)}</option>`).join("");
         buildZoneLegend();
+        const legend0 = $("map-zone-legend");
+        if (legend0) legend0.hidden = !$("map-zone-toggle")?.checked;
         $("map-zone-toggle")?.addEventListener("change", (e) => {
           overlayMapView.setZoneMode(e.target.checked);
           const legend = $("map-zone-legend");
