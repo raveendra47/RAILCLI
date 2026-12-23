@@ -521,6 +521,143 @@
     return results;
   }
 
+  // One-change itineraries AAA -> HUB -> BBB via static timetable graph.
+  // Leg2 candidates are indexed by hub from destination trains; leg1 walks
+  // origin trains' stops and matches hubs with dep >= arr + buffer.
+  async function findConnectionsBetween(fromStation, toStation, { getTrain, getStationTrains, category = null, minBufferMins = 25, maxLayoverMins = 720, maxResults = 10 } = {}) {
+    const fromCode = String(fromStation || "").trim().toUpperCase();
+    const toCode = String(toStation || "").trim().toUpperCase();
+    if (!fromCode || !toCode || fromCode === toCode) return [];
+
+    const [fromStops, toStops] = await Promise.all([getStationTrains(fromCode), getStationTrains(toCode)]);
+    const fromNumbers = [...new Set((fromStops || []).map((e) => String(e[0])))];
+    const toNumbers = [...new Set((toStops || []).map((e) => String(e[0])))];
+    if (!fromNumbers.length || !toNumbers.length) return [];
+
+    const [fromTrains, toTrains] = await Promise.all([
+      Promise.all(fromNumbers.map((n) => getTrain(n))),
+      Promise.all(toNumbers.map((n) => getTrain(n)))
+    ]);
+
+    const stopCode = (s) => String(s?.station_code || "").trim().toUpperCase();
+    const absTime = (stop, fields) => {
+      for (const f of fields) {
+        const m = parseTimeMinutes(stop?.[f]);
+        if (m !== null) return m;
+      }
+      return null;
+    };
+    // Monotonic absolute-time series per train: some timetable entries have
+    // inconsistent "(Day N)" suffixes (time appears to go backwards); repair
+    // by rolling forward a day at a time so durations stay sane.
+    const seriesCache = new Map();
+    const seriesFor = (train) => {
+      const num = String(train.train_number || "");
+      if (seriesCache.has(num)) return seriesCache.get(num);
+      const route = train.route || [];
+      const mk = (fields) => {
+        const out = [];
+        let prev = null;
+        route.forEach((stop) => {
+          let t = absTime(stop, fields);
+          if (t !== null && prev !== null && t < prev) t += 1440 * Math.ceil((prev - t) / 1440);
+          out.push(t);
+          if (t !== null) prev = t;
+        });
+        return out;
+      };
+      const s = { arr: mk(["arrival", "departure"]), dep: mk(["departure", "arrival"]) };
+      seriesCache.set(num, s);
+      return s;
+    };
+
+    const legView = (train, fIdx, tIdx) => {
+      const route = train.route || [];
+      const ser = seriesFor(train);
+      const depAbs = ser.dep[fIdx];
+      const arrAbs = ser.arr[tIdx];
+      return {
+        train_number: String(train.train_number || ""),
+        train_name: train.train_name || "",
+        category: train.category || "",
+        classes: train.classes || [],
+        from_station: stopCode(route[fIdx]),
+        to_station: stopCode(route[tIdx]),
+        from_arrival: route[fIdx].arrival || "",
+        from_departure: route[fIdx].departure || "",
+        to_arrival: route[tIdx].arrival || "",
+        to_departure: route[tIdx].departure || "",
+        distance_km: Math.abs(Number(route[tIdx].distance_km || 0) - Number(route[fIdx].distance_km || 0)),
+        duration: durationString(depAbs, arrAbs),
+      };
+    };
+
+    const byHub = new Map();
+    toTrains.forEach((train) => {
+      if (!train) return;
+      if (category && train.category !== category) return;
+      const route = train.route || [];
+      const toIdx = route.findIndex((s) => stopCode(s) === toCode);
+      if (toIdx < 0) return;
+      for (let h = 0; h < toIdx; h++) {
+        const hub = stopCode(route[h]);
+        if (!hub || hub === fromCode || hub === toCode) continue;
+        const depAbs = seriesFor(train).dep[h];
+        if (depAbs === null) continue;
+        if (!byHub.has(hub)) byHub.set(hub, []);
+        byHub.get(hub).push({ train, hubIdx: h, toIdx, depAbs });
+      }
+    });
+    if (!byHub.size) return [];
+
+    const results = [];
+    const seen = new Set();
+    fromTrains.forEach((train) => {
+      if (!train) return;
+      if (category && train.category !== category) return;
+      const route = train.route || [];
+      const fromIdx = route.findIndex((s) => stopCode(s) === fromCode);
+      if (fromIdx < 0) return;
+      const depOriginAbs = seriesFor(train).dep[fromIdx];
+      if (depOriginAbs === null) return;
+      for (let h = fromIdx + 1; h < route.length; h++) {
+        const hub = stopCode(route[h]);
+        if (!hub || hub === toCode) continue;
+        const leg2s = byHub.get(hub);
+        if (!leg2s) continue;
+        const arrAbs = seriesFor(train).arr[h];
+        if (arrAbs === null) continue;
+        for (const leg2 of leg2s) {
+          if (String(leg2.train.train_number) === String(train.train_number)) continue;
+          const layover = leg2.depAbs - arrAbs;
+          if (layover < minBufferMins || layover > maxLayoverMins) continue;
+          const arrDestAbs = seriesFor(leg2.train).arr[leg2.toIdx];
+          if (arrDestAbs === null) continue;
+          const key = `${train.train_number}|${hub}|${leg2.train.train_number}`;
+          if (seen.has(key)) continue;
+          seen.add(key);
+          const l1 = legView(train, fromIdx, h);
+          const l2 = legView(leg2.train, leg2.hubIdx, leg2.toIdx);
+          results.push({
+            hub,
+            hub_name: route[h].station_name || hub,
+            leg1: l1,
+            leg2: l2,
+            layover_mins: layover,
+            duration_mins: arrDestAbs - depOriginAbs,
+            distance_km: l1.distance_km + l2.distance_km,
+            dep_abs: depOriginAbs,
+            leg2_dep_abs: leg2.depAbs,
+            arr_abs: arrDestAbs,
+          });
+        }
+      }
+    });
+
+    results.sort((a, b) => a.duration_mins - b.duration_mins || a.dep_abs - b.dep_abs);
+    return results.slice(0, maxResults);
+  }
+
   function createStaticApi({ baseURL, fetchImpl = globalThis.fetch } = {}) {
     const rootURL = baseURL || new URL("data/", globalThis.document?.baseURI || "http://localhost/");
     let catalogPromise;
@@ -582,6 +719,9 @@
       findTrainsBetween(from, to, category = null) {
         return findTrainsBetween(from, to, { getTrain: loadTrain, getStationTrains: loadStationTrains, category });
       },
+      findConnectionsBetween(from, to, category = null) {
+        return findConnectionsBetween(from, to, { getTrain: loadTrain, getStationTrains: loadStationTrains, category });
+      },
       async calculateFare(params) {
         await loadConfig();
         return engine.calculateFare(params);
@@ -593,5 +733,5 @@
     };
   }
 
-  return { createFareEngine, createStaticApi, pyRound, findTrainsBetween };
+  return { createFareEngine, createStaticApi, pyRound, findTrainsBetween, findConnectionsBetween };
 });

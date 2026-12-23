@@ -3972,6 +3972,8 @@ button.train-no-pill:hover {
 .map-zone-legend[hidden] { display: none; }
 .map-zone-legend span { display: inline-flex; align-items: center; gap: 6px; }
 .map-zone-legend i { width: 9px; height: 9px; border-radius: 50%; background: var(--zone-color); }
+.connection-leg { padding: 4px 0; }
+.connection-change { margin: 10px 0 10px 18px; padding: 6px 10px; border-left: 3px solid var(--accent, #f59e0b); color: var(--text, #e5e7eb); font-size: 13px; }
 .map-overlay-status { padding: 8px 16px 12px; color: var(--muted); font-size: 12px; min-height: 14px; }
 
 .rsb-zero-note { margin: 6px 0 0; color: var(--muted); font-size: 11px; }

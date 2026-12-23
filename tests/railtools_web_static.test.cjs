@@ -2,7 +2,7 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const test = require("node:test");
-const { createFareEngine, pyRound, findTrainsBetween } = require("../railtools-web/static-api.js");
+const { createFareEngine, pyRound, findTrainsBetween, findConnectionsBetween } = require("../railtools-web/static-api.js");
 const { createAvailabilityClient, shortformStatus, normalizeTrainItem } = require("../railtools-web/availability-api.js");
 const { createLiveTrainClient, normalizeLivePayload, istDateString, distanceFraction } = require("../railtools-web/live-train-api.js");
 const RailCoachPosition = require("../railtools-web/coach-position.js");
@@ -151,6 +151,44 @@ test("findTrainsBetween honors direction, distance, duration and rank sort", asy
   assert.deepEqual(filtered.map((t) => t.train_number), ["11111"]);
 
   assert.deepEqual(await findTrainsBetween("NDLS", "NDLS", deps), []);
+});
+
+test("findConnectionsBetween finds buffered one-change itineraries only", async () => {
+  const trains = {
+    "10001": { train_number: "10001", train_name: "LEG1", category: "Express/Mail", classes: ["SL"], route: [
+      { station_code: "AAA", station_name: "A", arrival: "-", departure: "08:00 (Day 1)", distance_km: 0 },
+      { station_code: "HUB", station_name: "Hub", arrival: "10:00 (Day 1)", departure: "10:05 (Day 1)", distance_km: 100 },
+      { station_code: "CCC", station_name: "C", arrival: "12:00 (Day 1)", departure: "-", distance_km: 200 } ] },
+    "10002": { train_number: "10002", train_name: "TIGHT", category: "Express/Mail", classes: ["SL"], route: [
+      { station_code: "HUB", station_name: "Hub", arrival: "-", departure: "10:20 (Day 1)", distance_km: 0 },
+      { station_code: "BBB", station_name: "B", arrival: "12:20 (Day 1)", departure: "-", distance_km: 120 } ] },
+    "10003": { train_number: "10003", train_name: "GOOD", category: "Express/Mail", classes: ["SL"], route: [
+      { station_code: "HUB", station_name: "Hub", arrival: "-", departure: "11:00 (Day 1)", distance_km: 0 },
+      { station_code: "BBB", station_name: "B", arrival: "13:00 (Day 1)", departure: "-", distance_km: 120 } ] },
+    "10004": { train_number: "10004", train_name: "DAYBUG", category: "Express/Mail", classes: ["SL"], route: [
+      { station_code: "AAA", station_name: "A", arrival: "-", departure: "08:00 (Day 2)", distance_km: 0 },
+      { station_code: "HUB", station_name: "Hub", arrival: "10:00 (Day 1)", departure: "10:05 (Day 1)", distance_km: 100 } ] },
+    "10005": { train_number: "10005", train_name: "REPAIRED", category: "Express/Mail", classes: ["SL"], route: [
+      { station_code: "HUB", station_name: "Hub", arrival: "-", departure: "11:30 (Day 2)", distance_km: 0 },
+      { station_code: "BBB", station_name: "B", arrival: "13:30 (Day 2)", departure: "-", distance_km: 120 } ] }
+  };
+  const stationTrains = async (code) => ({
+    AAA: [["10001"], ["10004"]], BBB: [["10002"], ["10003"], ["10005"]],
+    HUB: [["10001"], ["10002"], ["10003"], ["10004"], ["10005"]], CCC: [["10001"]]
+  }[String(code).toUpperCase()] || []);
+  const getTrain = async (n) => trains[String(n)] || null;
+  const conns = await findConnectionsBetween("AAA", "BBB", { getTrain, getStationTrains: stationTrains });
+  assert.equal(conns.length, 2); // 20-min buffer connection rejected, 60-min accepted
+  assert.equal(conns[0].hub, "HUB");
+  assert.equal(conns[0].leg1.train_number, "10001");
+  assert.equal(conns[0].leg2.train_number, "10003");
+  assert.equal(conns[0].layover_mins, 60);
+  // Day-suffix time travel in 10004 repaired monotonic: dep Day2 08:00 -> arr Day1 10:00 +1 day
+  const repaired = conns.find((c) => c.leg1.train_number === "10004");
+  assert.ok(repaired);
+  assert.equal(repaired.leg2.train_number, "10005");
+  assert.equal(repaired.duration_mins, 330);
+  assert.ok(conns.every((c) => c.duration_mins > 0));
 });
 
 test("shortformStatus matches the Python seat status rules", () => {

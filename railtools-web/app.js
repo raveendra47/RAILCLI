@@ -2810,10 +2810,75 @@
       };
       if (trains.length) saveRecentRoute(fromCode, toCode);
       renderTrainsResults(lastTrainsSearch);
+      (async () => {
+        const mount = document.createElement("div");
+        mount.id = "trains-connections";
+        mount.innerHTML = `<div class="avail-box">Finding 1-connection options…</div>`;
+        result.appendChild(mount);
+        try {
+          const conns = await STATIC.findConnectionsBetween(fromCode, toCode, category);
+          if (token !== trainsReqToken) return;
+          if (!conns.length) { mount.remove(); return; }
+          mount.innerHTML = renderConnections(conns, searchDate);
+          mount.querySelectorAll("[data-conn-cls]").forEach((button) => {
+            button.addEventListener("click", () => {
+              const card = button.closest(".train-item");
+              card?.querySelectorAll(".chip-btn.is-active").forEach((o) => o.classList.remove("is-active"));
+              button.classList.add("is-active");
+              const legMount = button.closest(".connection-leg")?.querySelector(".avail-mount");
+              fetchInlineAvailability(button.dataset.train, button.dataset.from, button.dataset.to, button.dataset.date, button.dataset.connCls, searchQuota, legMount);
+            });
+          });
+        } catch (e) { mount.remove(); }
+      })();
     } catch (error) {
       if (token !== trainsReqToken) return;
       result.innerHTML = `<div class="result-card error">${esc(error.message)}</div>`;
     }
+  }
+
+  function fmtMins(m) {
+    if (m < 0) return "—";
+    const h = Math.floor(m / 60), mm = m % 60;
+    return h ? `${h}h ${String(mm).padStart(2, "0")}m` : `${mm}m`;
+  }
+
+  function renderConnections(conns, baseDateStr) {
+    const baseParts = String(baseDateStr || "").split("-").map(Number);
+    const base = baseParts.length === 3 ? new Date(baseParts[0], baseParts[1] - 1, baseParts[2]) : new Date();
+    const dateAfter = (days) => {
+      const d = new Date(base);
+      d.setDate(d.getDate() + days);
+      const pad = (n) => String(n).padStart(2, "0");
+      return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+    };
+    const legHtml = (leg, legDate) => `
+      <div class="connection-leg">
+        <div class="boarding-title" style="font-size:15px">
+          <span class="train-no-pill">${esc(leg.train_number)}</span>
+          <strong>${esc(leg.train_name)}</strong>
+          ${leg.category ? `<span class="status-badge badge-info">${esc(leg.category)}</span>` : ""}
+          <span style="margin-left:8px">${esc(leg.from_departure || leg.from_arrival)} ${esc(leg.from_station)} → ${esc(leg.to_arrival || leg.to_departure)} ${esc(leg.to_station)}</span>
+        </div>
+        <div class="chip-row" style="margin-top:8px">
+          <span class="chip-label">Availability:</span>
+          ${(leg.classes || []).map((cls) => `<button type="button" class="chip-btn" data-conn-cls="${esc(cls)}" data-train="${esc(leg.train_number)}" data-from="${esc(leg.from_station)}" data-to="${esc(leg.to_station)}" data-date="${legDate}">${esc(cls)}</button>`).join("") || `<span class="chip-label">Classes not listed</span>`}
+        </div>
+        <div class="avail-mount"></div>
+      </div>`;
+    return `<div class="boarding-card" style="margin-top:14px">
+      <div class="boarding-head"><div class="boarding-title"><span>1 connection</span></div></div>
+      ${conns.map((c) => {
+        const off2 = Math.max(0, Math.floor((c.leg2_dep_abs - c.dep_abs) / 1440));
+        return `<div class="train-item connection-item">
+          ${legHtml(c.leg1, baseDateStr)}
+          <div class="connection-change">⇄ Change at <strong>${esc(c.hub_name)} (${esc(c.hub)})</strong> · wait ${fmtMins(c.layover_mins)}</div>
+          ${legHtml(c.leg2, dateAfter(off2))}
+          <div class="meta-pill" style="margin-top:8px;display:inline-block">Total ${fmtMins(c.duration_mins)} · ${c.distance_km} km</div>
+        </div>`;
+      }).join("")}
+      <p style="color:var(--muted);font-size:12.5px;margin:8px 2px 0">Connections from static timetables — check each leg's availability for its travel date.</p>
+    </div>`;
   }
 
   function availabilityBadge(status) {
@@ -2862,8 +2927,8 @@
     </div>`;
   }
 
-  async function fetchInlineAvailability(trainNo, fromCode, toCode, dateStr, clsCode, quota) {
-    const mount = document.getElementById(`avail-${trainNo}`);
+  async function fetchInlineAvailability(trainNo, fromCode, toCode, dateStr, clsCode, quota, mountEl = null) {
+    const mount = mountEl || document.getElementById(`avail-${trainNo}`);
     if (!mount) return;
     const reqId = String((Number(mount.dataset.reqId) || 0) + 1);
     mount.dataset.reqId = reqId;
