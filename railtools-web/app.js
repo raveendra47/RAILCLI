@@ -2654,7 +2654,7 @@
       <div class="trains-list">
         ${rawList
           .map((train) => {
-            const classes = train.classes && train.classes.length ? train.classes : ["1A", "2A", "3A", "SL"];
+            const classes = train.classes || [];
             return `<div class="train-item" data-train-row="${esc(train.train_number)}">
               <div class="train-flight-grid">
                 <div>
@@ -2688,12 +2688,9 @@
 
               <div class="chip-row" style="margin-top:12px">
                 <span class="chip-label">6-day seat availability:</span>
-                ${classes
-                  .map(
-                    (cls) =>
-                      `<button type="button" class="chip-btn" data-check-cls="${esc(cls)}" data-train="${esc(train.train_number)}">${esc(cls)}</button>`
-                  )
-                  .join("")}
+                ${classes.length
+                  ? classes.map((cls) => `<button type="button" class="chip-btn" data-check-cls="${esc(cls)}" data-train="${esc(train.train_number)}">${esc(cls)}</button>`).join("")
+                  : `<span class="chip-label">Classes not listed — use All Classes</span>`}
               </div>
               <div class="avail-mount" id="avail-${esc(train.train_number)}"></div>
             </div>`;
@@ -2831,7 +2828,7 @@
         const prob = pct !== null ? `${pct}% odds` : dt.cp_perc || dt.cp_prob || "";
         return `<div class="avail-tile ${availabilityTileClass(dt.status)}">
           <div class="avail-tile-date">${esc(dt.date_label || dt.date || "")}</div>
-          <div class="avail-tile-status"><span class="status-badge ${availabilityBadge(dt.status)}">${esc(dt.status || dt.raw_status || "—")}</span></div>
+          <div class="avail-tile-status"><span class="status-badge ${availabilityBadge(dt.status)}">${esc(dt.status && dt.status !== "—" ? dt.status : dt.raw_status || "—")}</span></div>
           <div class="avail-tile-meta">
             <span>${dt.total_fare ? inr(dt.total_fare) : "Fare N/A"}</span>
             ${prob ? `<span style="font-size:11px;color:var(--muted)">${esc(prob)}</span>` : ""}
@@ -2859,7 +2856,16 @@
     try {
       if (clsCode === "ALL") {
         const train = (lastTrainsSearch?.trains || []).find((item) => item.train_number === trainNo);
-        const classes = train && train.classes && train.classes.length ? train.classes : ["1A", "2A", "3A", "SL"];
+        let classes = train && train.classes && train.classes.length ? train.classes : [];
+        if (!classes.length) {
+          const route = await AVAIL.searchRoute(fromCode, toCode, dateStr, quota);
+          if (mount.dataset.reqId !== reqId) return;
+          classes = (route.by_train || {})[trainNo]?.classes || [];
+        }
+        if (!classes.length) {
+          mount.innerHTML = `<div class="avail-box">Classes not listed for this train</div>`;
+          return;
+        }
         const byClass = await AVAIL.getAllClasses(trainNo, fromCode, toCode, dateStr, classes, quota);
         if (mount.dataset.reqId !== reqId) return;
         mount.innerHTML = `<div class="avail-box">${Object.entries(byClass)

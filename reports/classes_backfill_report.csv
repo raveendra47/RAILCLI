@@ -1,0 +1,448 @@
+train,train_name,file,category,classes,action
+13065,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+13066,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+14627,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+14628,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+14663,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+14664,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+15133,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+15134,AMRIT BHARA EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+15293,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+15671,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+15672,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+15674,CHZ AMRIT BHARAT,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+15949,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+15950,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+16107,SRC AMRIT BHARAT,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+16108,TBM AMRIT BHARAT,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+16121,TVC AMRIT BHARAT,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+16122,TBM AMRIT BHARAT,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+16330,NCJ AMRIT BHARAT,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+16357,CHZ AMRIT BHARAT,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+16598,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+16601,JBN AMRIT BHARAT,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+16602,AMRIT BHARAT,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+16619,DHN AMRIT BHARAT,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+16620,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+17042,CHZ AMRIT BHARAT,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+19021,BAM AMRIT BHARAT,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+19022,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+19623,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+19624,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+20603,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+20604,NJP AMRIT BHARAT,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+20609,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+20610,NJP AMRIT BHARAT,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+22587,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+22588,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+22589,AMRIT BHARAT EXP,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+17041,TVCN AMRITBHART,Amrit_Bharat.json,Amrit Bharat,SL|2S,filled_category_mode
+06013,TVC MDJN SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06028,PTJ MAS SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+01042,SNSI DR SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+01265,MML ABKP SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+01266,ABKP JBP SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+01271,ET BPL SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+01272,BPL ET SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+01595,KAWR MAO SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+01596,MAO KAWR SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+01909,ASV AGC SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+01910,AGC ASV SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+02847,SRC DGHA SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+02848,DGHA SRC SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+03182,SHTT KOAA SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+04113,PRYJ UBL SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+04114,UBL PRYJ SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+04127,CNB GHY SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+04128,GHY CNB SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+04131,CNB SMVB SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+04132,SMVB CNB SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+04136,YPR SFG SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+04149,PRYJ YPR SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+04150,YPR PRYJ SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+04151,PRYJ SMVB SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+04165,PRYJ ASV SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+04166,ASV PRYJ SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+04171,SFG SMVB SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+04507,NDLS BEAS SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+04508,BEAS NDLS SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+05013,RANIKHET SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+05089,CPR LKU SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+05090,LKU CPR SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+05541,DBG YPR SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+05542,YPR DBG SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+05909,DBRG LGH EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06052,BNRS CAPE KTSSPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06055,MAS BNRS KTS SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06083,MAS QLN SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06084,QLN MAS SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06085,ERS PNBE SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06086,PNBE ERS SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06117,MS QLN SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06118,QLN MS SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06119,MAS QLN SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06120,QLN MAS SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06121,MS QLN SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06122,QLN MAS SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06231,MAQ QLN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06232,KLBG SMVB SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06523,SMVB TVCN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06524,TVCN SMVB SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06547,SMVB TVCN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06548,TVCN SMVB SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06555,SMVB TVCN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+06556,TVCN SMVB SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07001,CHZ TNM SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07002,TNM CHZ SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07013,CHZ TPTY SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07027,CHZ BAM SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07028,BAM CHZ SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07037,CHZ CHE SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07038,CHE CHZ SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07039,SC CCT SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07040,CCT SC SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07041,CHZ SSM SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07042,SSM CHZ SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07087,CHZ PRTN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07088,PRTN CHZ SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07091,HYB DNR SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07092,DNR HYB SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07097,HYB MAQ SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07098,MAQ HYB SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07113,CHZ QLN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07114,QLN CHZ SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07115,CHZ CHE SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07172,QLN HYB SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07173,COA QLN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07174,QLN HYB SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07180,CHZ QLN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07181,QLN CHZ SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07195,CHZ QLN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07196,QLN CHZ SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07197,CHZ QLN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07198,QLN CHZ SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07199,CHZ QLN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07200,QLN CHZ SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07233,CCT QLN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07234,QLN CCT SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07313,UBL QLN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07314,QLN UBL SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07355,UBL RMM EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07356,RMM UBL SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07371,UBL KWP SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07372,KWP UBL EXP SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07687,NED QLN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07688,KGP CHZ SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07691,CHZ QLN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07692,QLN CHZ SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07814,J TPTY SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+07815,TPTY J SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+08509,TPTY VSKP SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+08510,VSKP TPTY SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+08539,CHE QLN SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+08540,QLN CHE SPECIAL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+08615,SHM RNC SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+08616,RNC SHM SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+08637,HTE SMVB SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+08638,SMVB HTE SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+09165,SABARMATI EXP SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+09167,SABARMATI EXP SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+09451,GIMB BGP SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+09452,BGP GIMB SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+09465,ADI DBG SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+09466,DBG ADI SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+09595,JUNAGADH CHALALA SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+09596,CHALALA JUNAGADH SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+09813,KOTA HISAR ESPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+09823,SGAC DNR SPL EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+09824,DNR SGAC SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+11313,ANAKAPALLE EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+11314,AKP SUR SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+11419,PUNE KOP EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+11420,KOP PUNE EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+11429,HDP HARANGUL EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+11430,HARANGUL HDP EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+11433,PUNE BEED EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+11434,BEED PUNE EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+11665,RKMP AGTL EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+11666,AGTL RKMP EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+11754,REWA NITR EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+13255,PPTA CDG EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+13256,CDG PPTA EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14055,MAU ANVT EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14056,ANVT MAU EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14153,CNB ANVT EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14154,ANVT CNB EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14225,BSB LKO INTERCITY,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14226,LKO BSB INTERCITY,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14623,S G VARNASI EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14624,S G VARANASI EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14669,CNB JAT EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14670,JAT CNB EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14687,SVDK BDGM EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14688,BDGM SVDK EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14711,BKN BDTS SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14712,BDTS BKN EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14723,HSR TPTY SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+14724,TPTY HSR EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15087,CSMT SWV EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15088,SWV CSMT EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15093,AH TPU EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15094,TPU AH EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15301,SBC LKU EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15302,LKU SBC EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15307,HARYANA EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15308,HARYANA EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15309,DDN RMR EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15310,RMR DDN EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15311,KUMAON EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15312,KSJ ASH EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15595,SARYU KAMLA EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15596,SARAYU KAMALA EX,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15637,AGTL KGBP EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15638,KGBP AGTL EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+15778,APDJ NJP TOURIST,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+16281,MYS AII EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+16282,AII MYS EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17031,CHZ AGTL EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17032,AGTL CHZ EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17068,BBSN CHZ EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17077,CHZ TPJ EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17078,TPJ CHZ EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17079,HYB JP EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17080,JP HYB EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17241,NS NSL EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17242,NSL NS EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17291,NS TNM WEEKLY EX,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17292,TNM NS EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17293,NS SMVB EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17294,SMVB NS EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17321,VSG JSME EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17322,JSME VSG EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17364,YNRK UBL EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17601,KCG SGNR EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17602,SGNR KCG EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17631,NED TPU EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17632,TPU NED EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17637,J TCNR EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17638,TCNR J EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17663,RC PBN EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17664,NED RC EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17665,NED LTT EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17667,NED LTT EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17685,KCG AP EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+17686,KACHEGUDA EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+18044,BAGHA JATIN EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+18061,SRC KWP EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+18062,KWP SRC EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+18250,HASDEO EXP SPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+18261,BSP YNK EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+18262,YNK BSP EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+18407,PURI KORAPUT EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+18408,KORAPUT PURI EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+18501,VSKP QLN EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+18502,QLN VSKP EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+19017,LOKSHAKTI EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+19018,LOKSHAKTI EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+19055,BDTS UDN EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+19056,UDN BDTS EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+19407,SBIB LGH EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+19408,LGH SBIB EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+19419,ADI TPJ EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+19420,TPJ ADI EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+19435,ADI ASN EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+19436,ASN ADI EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+19525,HAPA NHLN EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+19526,NHLN HAPA EXPRESS,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+19723,JP BDTS HSPL,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+19724,BDTS JP EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+22980,KK HISAR SF EXP,Express_Mail.json,Express/Mail,,skip_heterogeneous_category
+02545,DJ GHUM JOYRIDE,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+02546,GHUM DJ JOYRIDE,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+03547,JSME BAKA PGR SPL,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+03548,BAKA JSME PGR SPL,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+04849,RTGH CUR DEMU SPL,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+04850,CUR RTGH DEMU SPL,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+04851,MTD RTGH DEMU SPL,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+04852,RTGH MTD DEMU SPL,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+05311,BC PBE DEMU SPL,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+05312,PBE BS DEMU SPL,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+06269,MYS SMVB EXP SPL,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+06270,SMVB MYS EXP SPL,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+06525,SBC AP MEMU SPL,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+06526,AP SBC MEMU SPL,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+07343,HPT ASK UR DEMU SPL,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+07344,ASK HPT UR DEMU SPL,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+52261,NNP MLN PASSENGER,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+52262,MLN NNP PASSENGER,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+52965,PTP KKD PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+52966,KKD PTP PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+54767,HMH SDLP PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+54768,SDLP HMH PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+54879,BME MBF PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+54880,MBF BME PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+55523,SHC SPJ PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+55524,SPJ SHC PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+56531,YPR HUP PASSENGER,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+56532,HUP YPR PASSENGER,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+56937,BGM MRJ PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+56938,MRJ BGM PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+57407,GTL MRK PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+57408,MRK GTL PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+57661,RC BJP PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+59237,GG BTD PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+59238,BTD GG PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+59633,RE RGS PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+59634,RGS RE PASS,Passenger_Local.json,Passenger/Local,,skip_passenger_name_guard
+61625,BINA RTA MEMU,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+61626,RTA BINA MEMU,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+61629,DVNR CHRT MEMU,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+61630,CHRT DVNR MEMU,Passenger_Local.json,Passenger/Local,2S|UG,filled_category_mode
+01006,TN CSMT SPECIAL,Superfast.json,Superfast,,skip_heterogeneous_category
+04163,NPBR SSB SPL,Superfast.json,Superfast,,skip_heterogeneous_category
+04164,SSB NPBR SPL,Superfast.json,Superfast,,skip_heterogeneous_category
+04189,PRYJ BL SPL,Superfast.json,Superfast,,skip_heterogeneous_category
+04190,BL PRYJ SFSPL,Superfast.json,Superfast,,skip_heterogeneous_category
+08045,SHM CHZ SPL,Superfast.json,Superfast,,skip_heterogeneous_category
+12205,SBIB BSB SF EXP,Superfast.json,Superfast,,skip_heterogeneous_category
+12206,BSB SBIB SF EXP,Superfast.json,Superfast,,skip_heterogeneous_category
+12527,CPR ANVT SF EXP,Superfast.json,Superfast,,skip_heterogeneous_category
+12528,ANVT CPR SF EXP,Superfast.json,Superfast,,skip_heterogeneous_category
+20105,KHADKI DKBJ EXP,Superfast.json,Superfast,,skip_heterogeneous_category
+20106,DKBJ KK SF EXP,Superfast.json,Superfast,,skip_heterogeneous_category
+20159,CBE JBP SF EXP,Superfast.json,Superfast,,skip_heterogeneous_category
+20160,JBP CBE SF EXP,Superfast.json,Superfast,,skip_heterogeneous_category
+20161,PUNE JBP SF,Superfast.json,Superfast,,skip_heterogeneous_category
+20163,BDTS JBP SF EXP,Superfast.json,Superfast,,skip_heterogeneous_category
+20164,JBP BDTS SF EXP,Superfast.json,Superfast,,skip_heterogeneous_category
+22365,DNR SMVB EXP,Superfast.json,Superfast,,skip_heterogeneous_category
+22366,SMVB DNR SF EXPRESS,Superfast.json,Superfast,,skip_heterogeneous_category
+22479,INTERCITY EXP,Superfast.json,Superfast,,skip_heterogeneous_category
+22480,SARBAT DA BHALA,Superfast.json,Superfast,,skip_heterogeneous_category
+22979,HSR KK SUPERFAST,Superfast.json,Superfast,,skip_heterogeneous_category
+12461,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+12462,JU VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20101,SC VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20102,NGP VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20171,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20172,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20173,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20174,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20175,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20627,MS NCJ VB EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20628,NCJ MS VB EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20631,MAQ TVC VB EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20632,TVC MAQ VB EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20641,CBE VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20661,DWR VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20662,SBC VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20663,MAS VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20666,MS VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20669,UBL PUNE VB EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20671,MDU BNC VB EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20672,MDU VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20702,SC VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20704,KCG VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20708,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20825,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20826,BSP VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20830,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20833,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20834,VANDE BHARAT EX,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20835,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20836,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20841,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20842,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20871,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20872,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20887,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20888,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20891,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20892,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20893,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20894,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20897,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20898,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20901,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20902,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+20912,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+21893,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+21894,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+21895,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+21896,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22225,SUR VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22227,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22228,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22229,MAO VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22233,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22234,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22301,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22302,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22303,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22304,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22309,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22310,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22345,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22346,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22347,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22348,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22349,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22350,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22415,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22416,VANDE BHARAT EX,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22425,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22426,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22435,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22436,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22439,SVDK VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22440,SVDK VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22457,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22458,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22469,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22470,VANDE BHARAT EX,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22477,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22478,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22487,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22488,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22489,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22490,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22499,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22500,VANDE BHARAT EX,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22545,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22546,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22549,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22550,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22895,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22896,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22925,OKHA VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22926,SBT VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22961,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+22962,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26301,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26302,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26401,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26402,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26403,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26404,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26405,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26406,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26461,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26462,VANDE BHARAT EX,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26471,DEC VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26472,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26482,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26501,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26502,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26505,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26506,VANDE BHARAT EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26652,SBC VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26751,SBC VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26752,BGM VANDE BHARAT,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26963,UDZ ASV VB EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+26964,ASV UDZ VB EXP,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+27575,VANDE BHARAT SL,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+27576,VANDE BHARAT SL,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+94801,NAMO BHARAT RAPID RAIL,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+94802,NAMO BHARAT RAPID RAIL,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+94803,NAMO BHARAT RAPID RAIL,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode
+94804,NAMO BHARAT RAPID RAIL,Vande_Bharat.json,Vande Bharat,CC|EC,filled_category_mode

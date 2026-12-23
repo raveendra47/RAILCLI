@@ -614,6 +614,14 @@ test("network map defaults to single-colour lines", () => {
   assert.match(mv, /this\.zoneMode = false;/);
 });
 
+test("trains tab does not invent classes when static data has none", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const app = read("railtools-web/app.js");
+  assert.doesNotMatch(app, /classes\.length \? train\.classes : \["1A"/);
+  assert.match(app, /Classes not listed for this train/);
+  assert.match(app, /dt\.status !== "—"/);
+});
+
 test("state boundaries normalize Polygon/MultiPolygon with label points", () => {
   const { normalizeBoundaries } = RailMapView._test;
   const out = normalizeBoundaries({
