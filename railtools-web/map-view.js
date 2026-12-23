@@ -19,19 +19,6 @@
   ];
   const LON_SCALE = 0.9135; // cos(24°): equirectangular aspect correction for India
 
-  // Pastel state tints (poster-style), assigned deterministically by name hash.
-  const STATE_PASTELS = [
-    "#f4d8a7", "#bfe3c0", "#f6c6c6", "#bcd7f2", "#e4cff0", "#f9e7ae", "#bfe8dd", "#f8cda9",
-    "#d3e5b8", "#f3b8d8", "#b8e0ef", "#e8d9b0", "#c3d4f5", "#f5c6a5", "#cdeac0", "#f2d3e0",
-    "#bcd8c9", "#e9e3b8", "#d8c8ee", "#f7ddc4", "#b8ddd3", "#eec9c9", "#c8dcf0", "#d9ecc8",
-    "#f4e3b2", "#c9e7f2", "#eed3f0", "#bfe3c0", "#f6d8b8", "#d0e4f7",
-  ];
-  function stateTint(name) {
-    let h = 0;
-    for (let i = 0; i < (name || "").length; i++) h = (h * 31 + name.charCodeAt(i)) >>> 0;
-    return STATE_PASTELS[h % STATE_PASTELS.length];
-  }
-
   // Minimum view scale (px per world unit) at which a station grade gets labelled.
   const GRADE_MIN_SCALE = { "A+": 60, "A": 160, "B": 400, "C": 1000, "D": 2500, "E": 5000, "O": 10000 };
   function gradeMinScale(grade) {
@@ -272,7 +259,7 @@
       this.geomByPair = new Map();
       this.nodePts = [];
       this.segmentCache = new Map();
-      this.zoneMode = true;
+      this.zoneMode = false;
       this.boundaries = [];
       this.stateBorders = true;
       this.selectedIdx = null;
@@ -604,18 +591,14 @@
 
       const pts = this.nodes.map((n) => this._screen(n));
 
-      // State/UT borders: pastel poster tints (deterministic per state name)
+      // State/UT borders: single muted fill (no per-state colours)
       if (this.stateBorders && this.boundaries.length) {
         ctx.lineWidth = 1;
-        for (const b of this.boundaries) {
-          ctx.beginPath();
-          this._tracePolygons(ctx, b.polygons);
-          ctx.fillStyle = stateTint(b.name);
-          ctx.fill("evenodd");
-        }
-        ctx.strokeStyle = "rgba(20,26,32,0.55)";
         ctx.beginPath();
         for (const b of this.boundaries) this._tracePolygons(ctx, b.polygons);
+        ctx.fillStyle = inset;
+        ctx.fill("evenodd");
+        ctx.strokeStyle = line;
         ctx.stroke();
       }
 
@@ -689,7 +672,7 @@
         ctx.font = "600 10px system-ui, sans-serif";
         ctx.textAlign = "center";
         if (this.stateBorders && this.boundaries.length) {
-          ctx.fillStyle = "#2b3440";
+          ctx.fillStyle = muted;
           for (const b of this.boundaries) {
             if (!isFinite(b.lat) || !isFinite(b.lng)) continue;
             const [wx, wy] = project(b.lng, b.lat);
@@ -756,7 +739,7 @@
           if (drawnLabels.some(([x, y]) => Math.abs(x - lx) < 64 && Math.abs(y - ly) < 14)) continue;
           drawnLabels.push([lx, ly]);
           drawn += 1;
-          ctx.fillStyle = this.boundaries.length ? "#263238" : ink;
+          ctx.fillStyle = ink;
           ctx.fillText(titleCase(node.name), lx, ly);
         }
       }
@@ -812,7 +795,7 @@
           ctx.beginPath(); ctx.arc(sx, sy, 4.6, 0, Math.PI * 2); ctx.stroke();
           if (this.live.label) {
             ctx.font = "700 11px system-ui, sans-serif";
-            ctx.fillStyle = this.boundaries.length ? "#263238" : ink;
+            ctx.fillStyle = ink;
             ctx.fillText(this.live.label, sx + 8, sy - 8);
           }
         }
@@ -823,7 +806,7 @@
   const root = typeof window !== "undefined" ? window : globalThis;
   const api = {
     MapView, loadData,
-    _test: { project, interpolate, pointAlongPolyline, composeSegmentGeom, zoneColor, normalizeBoundaries, stateTint, scaleBarKm, graticuleLines, gradeMinScale, zoneIndex: (z) => ZONE_ORDER.indexOf(z), ZONE_ORDER, ZONE_LABELS, LON_SCALE }
+    _test: { project, interpolate, pointAlongPolyline, composeSegmentGeom, zoneColor, normalizeBoundaries, scaleBarKm, graticuleLines, gradeMinScale, zoneIndex: (z) => ZONE_ORDER.indexOf(z), ZONE_ORDER, ZONE_LABELS, LON_SCALE }
   };
   root.RailMapView = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;

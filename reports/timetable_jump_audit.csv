@@ -1,0 +1,203 @@
+train,train_name,file,index,a_code,a_name_route,a_name_master,b_code,b_name_route,b_name_master,haversine_km,km_field_a,km_field_b,classification
+20606,TCN MS SF EXP,Superfast.json,7,SVV,SRIVAIKUNTAM,Srivaikuntam,TTO,TARN TARAN,Tarn Taran,2557,34.0,40.0,inserted_consistent
+20606,TCN MS SF EXP,Superfast.json,8,TTO,TARN TARAN,Tarn Taran,SDNR,SEYDUNGANALLUR,Seydunganallur,2555,40.0,46.0,inserted_consistent
+13008,U A TOOFAN EXP,Express_Mail.json,106,HWH,HOWRAH JN,Howrah Jn,BTI,BHATINDA JN,Bathinda Jn,1580,1978.0,127.0,code_collision_suspect
+13173,KANCHANJUNGA EXP,Express_Mail.json,269,BMA,BAGMAR,Bagmar,UDPU,UDAIPUR TRIPURA,Udaipur Tripura,1563,1580.0,1589.0,inserted_consistent
+13174,KANCHANJUNGA EXP,Express_Mail.json,7,UDPU,UDAIPUR TRIPURA,Udaipur Tripura,BMA,BAGMAR,Bagmar,1563,70.0,79.0,inserted_consistent
+13173,KANCHANJUNGA EXP,Express_Mail.json,268,BHRM,BISRAMGANJ,Bisramganj,BMA,BAGMAR,Bagmar,1552,1572.0,1580.0,inserted_consistent
+13174,KANCHANJUNGA EXP,Express_Mail.json,8,BMA,BAGMAR,Bagmar,BHRM,BISRAMGANJ,Bisramganj,1552,79.0,87.0,inserted_consistent
+26402,VANDE BHARAT EXP,Vande_Bharat.json,11,BAHL,BANIHAL,Banihal,KHRI,KHARKHARI,Kharkhari,1522,79.0,92.0,inserted_consistent
+26402,VANDE BHARAT EXP,Vande_Bharat.json,12,KHRI,KHARKHARI,Kharkhari,SMBR,SUMBER,,1516,92.0,106.0,inserted_consistent
+57402,UBL TPTY PASSENGER,Passenger_Local.json,8,LKT,HULKOTI,Hulkoti,KIT,KHALLIKOT,Khallikot,1118,46.0,52.0,inserted_consistent
+57402,UBL TPTY PASSENGER,Passenger_Local.json,9,KIT,KHALLIKOT,Khallikot,GDG,GADAG JN,Gadag Jn,1107,52.0,59.0,inserted_consistent
+11409,DD NZB DEMU EXP,Express_Mail.json,45,KMV,KARMAD,Karmad,GOL,GOILKERA,Goilkera,1061,381.0,389.0,inserted_consistent
+11409,DD NZB DEMU EXP,Express_Mail.json,46,GOL,GOILKERA,Goilkera,BDU,BADNAPUR,Badnapur,1043,389.0,396.0,inserted_consistent
+19204,VRL BDTS EXP,Express_Mail.json,49,MOA,MANOPAD,Manopad,MORA,MORAIYA,Moraiya,963,407.0,414.0,inserted_consistent
+12945,BANARAS SF EXP,Superfast.json,49,MOA,MANOPAD,Manopad,MORA,MORAIYA,Moraiya,963,410.0,416.0,inserted_consistent
+19204,VRL BDTS EXP,Express_Mail.json,48,VLA,BAVLA,Bavla,MOA,MANOPAD,Manopad,959,401.0,407.0,inserted_consistent
+12945,BANARAS SF EXP,Superfast.json,48,VLA,BAVLA,Bavla,MOA,MANOPAD,Manopad,959,405.0,410.0,inserted_consistent
+14621,NED FZR EXPRESS,Express_Mail.json,205,LDCY,LODI COLONY,Lodi Colony,SOJN,SIHOR GUJARAT,Sihor Gujarat,928,1630.0,1633.0,inserted_consistent
+20423,PATALKOT SF EXP,Superfast.json,157,LDCY,LODI COLONY,Lodi Colony,SOJN,SIHOR GUJARAT,Sihor Gujarat,928,1095.0,1101.0,inserted_consistent
+20957,INDB HSR SUP,Superfast.json,120,LDCY,LODI COLONY,Lodi Colony,SOJN,SIHOR GUJARAT,Sihor Gujarat,928,836.0,842.0,inserted_consistent
+14621,NED FZR EXPRESS,Express_Mail.json,206,SOJN,SIHOR GUJARAT,Sihor Gujarat,DSJ,DELHI SAFDARJUNG,Delhi Safdarjung,926,1633.0,1635.0,inserted_consistent
+20423,PATALKOT SF EXP,Superfast.json,158,SOJN,SIHOR GUJARAT,Sihor Gujarat,DSJ,DELHI SAFDARJUNG,Delhi Safdarjung,926,1101.0,1106.0,inserted_consistent
+20957,INDB HSR SUP,Superfast.json,121,SOJN,SIHOR GUJARAT,Sihor Gujarat,DSJ,DELHI SAFDARJUNG,Delhi Safdarjung,926,842.0,847.0,inserted_consistent
+09705,BDTS NONSTOP SF,Superfast.json,0,JP,JAIPUR,Jaipur,BDTS,BANDRA TERMINUS,Mumbai Bandra Terminus,924,0.0,1152.0,code_collision_suspect
+15673,KYQ AMRITBHARAT,Amrit_Bharat.json,443,SGRL,SINGRAULI,Singrauli,BOKO,BOKO,Boko,886,2488.0,2497.0,inserted_consistent
+15673,KYQ AMRITBHARAT,Amrit_Bharat.json,442,DPRA,DHUP DHARA,Dhup Dhara,SGRL,SINGRAULI,Singrauli,871,2478.0,2488.0,inserted_consistent
+11201,NGP SDL EXPRESS,Express_Mail.json,15,SASR,SAUSAR,Sausar,RMR,RAMNAGAR,Ramnagar,860,79.0,85.0,inserted_consistent
+11755,ITR REWA EXP,Express_Mail.json,14,SASR,SAUSAR,Sausar,RMR,RAMNAGAR,Ramnagar,860,75.0,81.0,inserted_consistent
+11201,NGP SDL EXPRESS,Express_Mail.json,16,RMR,RAMNAGAR,Ramnagar,DVH,DEVI HALT,Devi Halt,855,85.0,91.0,inserted_consistent
+11755,ITR REWA EXP,Express_Mail.json,15,RMR,RAMNAGAR,Ramnagar,DVH,DEVI HALT,Devi Halt,855,81.0,87.0,inserted_consistent
+19344,PANCHVALLEY EXP,Express_Mail.json,39,KRTH,KIRATGARH,Kiratgarh,JUP,JHUNPA,Jhunpa,729,374.0,378.0,inserted_consistent
+19344,PANCHVALLEY EXP,Express_Mail.json,40,JUP,JHUNPA,Jhunpa,JUH,JUJHARPUR,Jujharpur,722,378.0,381.0,inserted_consistent
+09706,BDTS JP SF SPL,Superfast.json,0,BDTS,BANDRA TERMINUS,Mumbai Bandra Terminus,RTM,RATLAM JN,Ratlam Jn,528,0.0,642.0,code_collision_suspect
+04151,PRYJ SMVB SPL,Express_Mail.json,7,RJAK,RAJNAGAR K H,Rajnagar,DAYG,DARIYAGANJ,Dariyaganj,495,303.0,329.0,code_collision_suspect
+11043,DR BALLIA EXP,Express_Mail.json,173,DAYG,DARIYAGANJ,Dariyaganj,KURJ,KHAJURAHO,Khajuraho,494,1185.0,1195.0,inserted_consistent
+11044,BUI DR EXP,Express_Mail.json,83,KURJ,KHAJURAHO,Khajuraho,DAYG,DARIYAGANJ,Dariyaganj,494,604.0,614.0,inserted_consistent
+11047,DR GORAKHPUR EXP,Express_Mail.json,173,DAYG,DARIYAGANJ,Dariyaganj,KURJ,KHAJURAHO,Khajuraho,494,1198.0,1208.0,inserted_consistent
+11048,GKP DR EXP,Express_Mail.json,92,KURJ,KHAJURAHO,Khajuraho,DAYG,DARIYAGANJ,Dariyaganj,494,674.0,684.0,inserted_consistent
+11841,KURJ KKDE EXP,Express_Mail.json,0,KURJ,KHAJURAHO,Khajuraho,DAYG,DARIYAGANJ,Dariyaganj,494,0.0,11.0,inserted_consistent
+11842,KKDE KURJ EXP,Express_Mail.json,113,DAYG,DARIYAGANJ,Dariyaganj,KURJ,KHAJURAHO,Khajuraho,494,813.0,823.0,inserted_consistent
+14115,DADN PRYJ EXP,Express_Mail.json,80,DAYG,DARIYAGANJ,Dariyaganj,KURJ,KHAJURAHO,Khajuraho,494,622.0,633.0,inserted_consistent
+14116,PRYJ DADN EXP,Express_Mail.json,35,KURJ,KHAJURAHO,Khajuraho,DAYG,DARIYAGANJ,Dariyaganj,494,318.0,329.0,inserted_consistent
+19483,ADI SHC EXP,Express_Mail.json,195,DAYG,DARIYAGANJ,Dariyaganj,KURJ,KHAJURAHO,Khajuraho,494,1326.0,1337.0,inserted_consistent
+19484,SHC ADI EXP,Express_Mail.json,161,KURJ,KHAJURAHO,Khajuraho,DAYG,DARIYAGANJ,Dariyaganj,494,947.0,958.0,inserted_consistent
+04149,PRYJ YPR SPL,Express_Mail.json,7,KURJ,KHAJURAHO,Khajuraho,DAYG,DARIYAGANJ,Dariyaganj,494,318.0,329.0,inserted_consistent
+04150,YPR PRYJ SPL,Express_Mail.json,25,DAYG,DARIYAGANJ,Dariyaganj,KURJ,KHAJURAHO,Khajuraho,494,2014.0,2026.0,inserted_consistent
+04107,PRYJ HDP SPL,Passenger_Local.json,7,KURJ,KHAJURAHO,Khajuraho,DAYG,DARIYAGANJ,Dariyaganj,494,318.0,329.0,inserted_consistent
+04108,HDP PRYJ SPL,Passenger_Local.json,13,DAYG,DARIYAGANJ,Dariyaganj,KURJ,KHAJURAHO,Khajuraho,494,1241.0,1253.0,inserted_consistent
+51817,KURJ LAR PASSENGER,Passenger_Local.json,0,KURJ,KHAJURAHO,Khajuraho,DAYG,DARIYAGANJ,Dariyaganj,494,0.0,11.0,inserted_consistent
+51818,LAR KURJ PASSENGER,Passenger_Local.json,12,DAYG,DARIYAGANJ,Dariyaganj,KURJ,KHAJURAHO,Khajuraho,494,154.0,165.0,inserted_consistent
+64609,KURJ VGLJ MEMU,Passenger_Local.json,0,KURJ,KHAJURAHO,Khajuraho,DAYG,DARIYAGANJ,Dariyaganj,494,0.0,11.0,inserted_consistent
+64610,VGLJ KURJ MEMU,Passenger_Local.json,23,DAYG,DARIYAGANJ,Dariyaganj,KURJ,KHAJURAHO,Khajuraho,494,243.0,254.0,inserted_consistent
+22163,MAHAMANA EXPRESS,Superfast.json,10,DAYG,DARIYAGANJ,Dariyaganj,KURJ,KHAJURAHO,Khajuraho,494,356.0,368.0,inserted_consistent
+22164,MAHAMANA EXP,Superfast.json,0,KURJ,KHAJURAHO,Khajuraho,DAYG,DARIYAGANJ,Dariyaganj,494,0.0,12.0,inserted_consistent
+19435,ADI ASN EXP,Suvidha.json,196,DAYG,DARIYAGANJ,Dariyaganj,KURJ,KHAJURAHO,Khajuraho,494,1326.0,1337.0,inserted_consistent
+19436,ASN ADI EXP,Suvidha.json,193,KURJ,KHAJURAHO,Khajuraho,DAYG,DARIYAGANJ,Dariyaganj,494,996.0,1007.0,inserted_consistent
+22469,VANDE BHARAT EXP,Vande_Bharat.json,0,KURJ,KHAJURAHO,Khajuraho,DAYG,DARIYAGANJ,Dariyaganj,494,0.0,11.0,inserted_consistent
+22470,VANDE BHARAT EX,Vande_Bharat.json,81,DAYG,DARIYAGANJ,Dariyaganj,KURJ,KHAJURAHO,Khajuraho,494,649.0,659.0,inserted_consistent
+19422,PNBE ADI EXP,Express_Mail.json,92,BRGA,BARGARH ROAD,Bargarh Road,KTDD,KATAIYA DANDI,Kataiya Dandi,482,425.0,432.0,inserted_consistent
+12792,SECUNDERABAD EXP,Superfast.json,89,BRGA,BARGARH ROAD,Bargarh Road,KTDD,KATAIYA DANDI,Kataiya Dandi,482,412.0,419.0,inserted_consistent
+20934,DNR UDHNA EXP,Superfast.json,89,BRGA,BARGARH ROAD,Bargarh Road,KTDD,KATAIYA DANDI,Kataiya Dandi,482,415.0,423.0,inserted_consistent
+19422,PNBE ADI EXP,Express_Mail.json,91,MJHR,MAJHIARI,Majhiari,BRGA,BARGARH ROAD,Bargarh Road,480,418.0,425.0,inserted_consistent
+12792,SECUNDERABAD EXP,Superfast.json,88,MJHR,MAJHIARI,Majhiari,BRGA,BARGARH ROAD,Bargarh Road,480,405.0,412.0,inserted_consistent
+20934,DNR UDHNA EXP,Superfast.json,88,MJHR,MAJHIARI,Majhiari,BRGA,BARGARH ROAD,Bargarh Road,480,408.0,415.0,inserted_consistent
+11043,DR BALLIA EXP,Express_Mail.json,172,BSRI,BASARI,Basari,DAYG,DARIYAGANJ,Dariyaganj,475,1174.0,1185.0,inserted_consistent
+11044,BUI DR EXP,Express_Mail.json,84,DAYG,DARIYAGANJ,Dariyaganj,BSRI,BASARI,Basari,475,614.0,625.0,inserted_consistent
+11047,DR GORAKHPUR EXP,Express_Mail.json,172,BSRI,BASARI,Basari,DAYG,DARIYAGANJ,Dariyaganj,475,1187.0,1198.0,inserted_consistent
+11048,GKP DR EXP,Express_Mail.json,93,DAYG,DARIYAGANJ,Dariyaganj,BSRI,BASARI,Basari,475,684.0,695.0,inserted_consistent
+11841,KURJ KKDE EXP,Express_Mail.json,1,DAYG,DARIYAGANJ,Dariyaganj,BSRI,BASARI,Basari,475,11.0,21.0,inserted_consistent
+11842,KKDE KURJ EXP,Express_Mail.json,112,BSRI,BASARI,Basari,DAYG,DARIYAGANJ,Dariyaganj,475,802.0,813.0,inserted_consistent
+14115,DADN PRYJ EXP,Express_Mail.json,79,BSRI,BASARI,Basari,DAYG,DARIYAGANJ,Dariyaganj,475,612.0,622.0,inserted_consistent
+14116,PRYJ DADN EXP,Express_Mail.json,36,DAYG,DARIYAGANJ,Dariyaganj,BSRI,BASARI,Basari,475,329.0,339.0,inserted_consistent
+19483,ADI SHC EXP,Express_Mail.json,194,BSRI,BASARI,Basari,DAYG,DARIYAGANJ,Dariyaganj,475,1316.0,1326.0,inserted_consistent
+19484,SHC ADI EXP,Express_Mail.json,162,DAYG,DARIYAGANJ,Dariyaganj,BSRI,BASARI,Basari,475,958.0,968.0,inserted_consistent
+51817,KURJ LAR PASSENGER,Passenger_Local.json,1,DAYG,DARIYAGANJ,Dariyaganj,BSRI,BASARI,Basari,475,11.0,18.0,inserted_consistent
+51818,LAR KURJ PASSENGER,Passenger_Local.json,11,BSRI,BASARI,Basari,DAYG,DARIYAGANJ,Dariyaganj,475,147.0,154.0,inserted_consistent
+64609,KURJ VGLJ MEMU,Passenger_Local.json,1,DAYG,DARIYAGANJ,Dariyaganj,BSRI,BASARI,Basari,475,11.0,18.0,inserted_consistent
+64610,VGLJ KURJ MEMU,Passenger_Local.json,22,BSRI,BASARI,Basari,DAYG,DARIYAGANJ,Dariyaganj,475,236.0,243.0,inserted_consistent
+19435,ADI ASN EXP,Suvidha.json,195,BSRI,BASARI,Basari,DAYG,DARIYAGANJ,Dariyaganj,475,1316.0,1326.0,inserted_consistent
+19436,ASN ADI EXP,Suvidha.json,194,DAYG,DARIYAGANJ,Dariyaganj,BSRI,BASARI,Basari,475,1007.0,1017.0,inserted_consistent
+22469,VANDE BHARAT EXP,Vande_Bharat.json,1,DAYG,DARIYAGANJ,Dariyaganj,BSRI,BASARI,Basari,475,11.0,21.0,inserted_consistent
+22470,VANDE BHARAT EX,Vande_Bharat.json,80,BSRI,BASARI,Basari,DAYG,DARIYAGANJ,Dariyaganj,475,638.0,649.0,inserted_consistent
+04149,PRYJ YPR SPL,Express_Mail.json,8,DAYG,DARIYAGANJ,Dariyaganj,MCSC,CHHATARPUR,Chhatarpur,468,329.0,349.0,inserted_consistent
+04150,YPR PRYJ SPL,Express_Mail.json,24,MCSC,CHHATARPUR,Chhatarpur,DAYG,DARIYAGANJ,Dariyaganj,468,1994.0,2014.0,inserted_consistent
+04151,PRYJ SMVB SPL,Express_Mail.json,8,DAYG,DARIYAGANJ,Dariyaganj,MCSC,CHHATARPUR,Chhatarpur,468,329.0,349.0,inserted_consistent
+04107,PRYJ HDP SPL,Passenger_Local.json,8,DAYG,DARIYAGANJ,Dariyaganj,MCSC,CHHATARPUR,Chhatarpur,468,329.0,349.0,inserted_consistent
+04108,HDP PRYJ SPL,Passenger_Local.json,12,MCSC,CHHATARPUR,Chhatarpur,DAYG,DARIYAGANJ,Dariyaganj,468,1221.0,1241.0,inserted_consistent
+22163,MAHAMANA EXPRESS,Superfast.json,9,MCSC,CHHATARPUR,Chhatarpur,DAYG,DARIYAGANJ,Dariyaganj,468,336.0,356.0,inserted_consistent
+22164,MAHAMANA EXP,Superfast.json,1,DAYG,DARIYAGANJ,Dariyaganj,MCSC,CHHATARPUR,Chhatarpur,468,12.0,32.0,inserted_consistent
+02431,TVC NZM RAJ EXP,Rajdhani.json,16,BRC,VADODARA JN,Vadodara Jn,KOTA,KOTA JN,Kota Jn,425,1858.0,2385.0,inserted_consistent
+02432,NZM TVC RAJ SPL,Rajdhani.json,1,KOTA,KOTA JN,Kota Jn,BRC,VADODARA JN,Vadodara Jn,425,458.0,986.0,inserted_consistent
+14001,DLI ATTARI EXP,Express_Mail.json,0,DLI,DELHI,Old Delhi,ATT,ATARI,Atari,412,0.0,472.0,code_collision_suspect
+14002,ATTARI DLI EXP,Express_Mail.json,0,ATT,ATARI,Atari,DLI,DELHI,Old Delhi,412,0.0,472.0,code_collision_suspect
+09706,BDTS JP SF SPL,Superfast.json,1,RTM,RATLAM JN,Ratlam Jn,JP,JAIPUR,Jaipur,405,642.0,1152.0,inserted_consistent
+02431,TVC NZM RAJ EXP,Rajdhani.json,17,KOTA,KOTA JN,Kota Jn,NZM,H NIZAMUDDIN,Delhi H Nizamuddin,398,2385.0,2844.0,code_collision_suspect
+02432,NZM TVC RAJ SPL,Rajdhani.json,0,NZM,H NIZAMUDDIN,Delhi H Nizamuddin,KOTA,KOTA JN,Kota Jn,398,0.0,458.0,code_collision_suspect
+12423,DBRT NDLS RAJDHANI,Rajdhani.json,141,CNB,KANPUR CENTRAL,Kanpur Central,NDLS,NEW DELHI,New Delhi,393,1983.0,2421.0,inserted_consistent
+22823,BBS RAJDHANI EXP,Rajdhani.json,118,CNB,KANPUR CENTRAL,Kanpur Central,NDLS,NEW DELHI,New Delhi,393,1360.0,1801.0,inserted_consistent
+12393,S KRANTI SUP EX,Superfast.json,85,CNB,KANPUR CENTRAL,Kanpur Central,NDLS,NEW DELHI,New Delhi,393,562.0,1003.0,inserted_consistent
+02563,BJU NDLS SPL,Suvidha.json,8,CNB,KANPUR CENTRAL,Kanpur Central,NDLS,NEW DELHI,New Delhi,393,742.0,1182.0,inserted_consistent
+02564,NDLS BJU SPL,Suvidha.json,0,NDLS,NEW DELHI,New Delhi,CNB,KANPUR CENTRAL,Kanpur Central,393,0.0,441.0,inserted_consistent
+02569,DBG NDLS SPL,Suvidha.json,9,CNB,KANPUR CENTRAL,Kanpur Central,NDLS,NEW DELHI,New Delhi,393,728.0,1169.0,inserted_consistent
+02570,NDLS DBG SF SPL,Suvidha.json,0,NDLS,NEW DELHI,New Delhi,CNB,KANPUR CENTRAL,Kanpur Central,393,0.0,441.0,inserted_consistent
+03639,DHN SSB SPL,Express_Mail.json,12,GOY,GOVINDPURI,Govindpuri,DLI,DELHI,Old Delhi,391,751.0,1182.0,code_collision_suspect
+03640,SSB DHN SPL,Express_Mail.json,1,DLI,DELHI,Old Delhi,GOY,GOVINDPURI,Govindpuri,391,11.0,442.0,code_collision_suspect
+03293,PNBE NDLS SPL,Express_Mail.json,6,GOY,GOVINDPURI,Govindpuri,NDLS,NEW DELHI,New Delhi,390,561.0,998.0,inserted_consistent
+03294,NDLS PNBE SPL,Express_Mail.json,0,NDLS,NEW DELHI,New Delhi,GOY,GOVINDPURI,Govindpuri,390,0.0,437.0,inserted_consistent
+12289,CSMT NGP DURONTO,Duronto.json,0,CSMT,C SHIVAJI TERM MUMBAI,Mumbai Csmt,BSL,BHUSAVAL JN,Bhusaval Jn,387,0.0,445.0,code_collision_suspect
+12290,NGP CSMT DURONTO,Duronto.json,2,BSL,BHUSAVAL JN,Bhusaval Jn,CSMT,C SHIVAJI TERM MUMBAI,Mumbai Csmt,387,393.0,837.0,code_collision_suspect
+14019,ANVT SUNDARI EXP,Express_Mail.json,17,CNB,KANPUR CENTRAL,Kanpur Central,ANVT,ANAND VIHAR TRM,Anand Vihar Trm,386,2057.0,2483.0,inserted_consistent
+14020,AGTL SUNDRI EXP,Express_Mail.json,0,ANVT,ANAND VIHAR TRM,Anand Vihar Trm,CNB,KANPUR CENTRAL,Kanpur Central,386,0.0,427.0,inserted_consistent
+04069,SHK ANVT SPL,Express_Mail.json,13,GOY,GOVINDPURI,Govindpuri,ANVT,ANAND VIHAR TRM,Anand Vihar Trm,383,678.0,1102.0,inserted_consistent
+04070,SHK SUMMER SPL,Express_Mail.json,0,ANVT,ANAND VIHAR TRM,Anand Vihar Trm,GOY,GOVINDPURI,Govindpuri,383,0.0,424.0,inserted_consistent
+05219,MFP ANVT SPL,Express_Mail.json,9,GOY,GOVINDPURI,Govindpuri,ANVT,ANAND VIHAR TRM,Anand Vihar Trm,383,632.0,1056.0,inserted_consistent
+05220,MFP SUMMER SPL,Express_Mail.json,0,ANVT,ANAND VIHAR TRM,Anand Vihar Trm,GOY,GOVINDPURI,Govindpuri,383,0.0,424.0,inserted_consistent
+03257,DNR ANVT SPL,Superfast.json,5,GOY,GOVINDPURI,Govindpuri,ANVT,ANAND VIHAR TRM,Anand Vihar Trm,383,551.0,975.0,inserted_consistent
+03258,ANVT DNR SUM SPL,Superfast.json,0,ANVT,ANAND VIHAR TRM,Anand Vihar Trm,GOY,GOVINDPURI,Govindpuri,383,0.0,424.0,inserted_consistent
+06509,SBC DNR HUMSAFAR,Humsafar.json,5,PER,PERAMBUR,Perambur,BZA,VIJAYAWADA JN,Vijayawada Jn,381,356.0,741.0,inserted_consistent
+06510,DNR SBC HUMSAFAR,Humsafar.json,10,BZA,VIJAYAWADA JN,Vijayawada Jn,PER,PERAMBUR,Perambur,381,1908.0,2343.0,inserted_consistent
+04065,ANVT SUMMER SPL,Express_Mail.json,24,GOY,GOVINDPURI,Govindpuri,GZB,GHAZIABAD,Ghaziabad,375,1328.0,1739.0,inserted_consistent
+04066,KUR SUMMER SPL,Express_Mail.json,1,GZB,GHAZIABAD,Ghaziabad,GOY,GOVINDPURI,Govindpuri,375,13.0,424.0,inserted_consistent
+04151,CNB LTT SF HSPL,Superfast.json,10,BSL,BHUSAVAL JN,Bhusaval Jn,LTT,LOKMANYATILAK T,Lokmanya Tilak Term,374,1114.0,1542.0,code_collision_suspect
+04152,LTT CNB SF SPL,Superfast.json,0,LTT,LOKMANYATILAK T,Lokmanya Tilak Term,BSL,BHUSAVAL JN,Bhusaval Jn,374,0.0,429.0,code_collision_suspect
+16688,NAVYUG EXPRESS,Express_Mail.json,66,MAQ,MANGALORE CNTL,Mangalore Cntl,ED,ERODE JN,Erode Jn,357,3685.0,3179.0,scrambled
+17305,NZM LINK EXP,Superfast.json,3,LD,LONDA JN,Londa Jn,PUNE,PUNE JN,Pune Jn,349,91.0,558.0,inserted_consistent
+22885,ANTYODAYA EXP,Express_Mail.json,3,BSL,BHUSAVAL JN,Bhusaval Jn,NGP,NAGPUR,Nagpur,343,428.0,822.0,inserted_consistent
+22886,ANTYODAYA EXP,Express_Mail.json,9,NGP,NAGPUR,Nagpur,BSL,BHUSAVAL JN,Bhusaval Jn,343,877.0,1270.0,inserted_consistent
+06081,TVCN SRC SPECIAL,Express_Mail.json,26,VZM,VIZIANAGRAM JN,Vizianagram Jn,KUR,KHURDA ROAD JN,Khurda Road Jn,333,1693.0,2055.0,inserted_consistent
+06082,SRC TVCN SPL,Express_Mail.json,6,KUR,KHURDA ROAD JN,Khurda Road Jn,VZM,VIZIANAGRAM JN,Vizianagram Jn,333,451.0,814.0,inserted_consistent
+74648,JUC LDH DMU,Passenger_Local.json,3,TYK,THABALKE,Thabalke,SQK,SHANKAR,Shankar,328,28.0,30.0,inserted_consistent
+74941,NRO JUC DEMU,Passenger_Local.json,1,SQK,SHANKAR,Shankar,TYK,THABALKE,Thabalke,328,2.0,4.0,inserted_consistent
+74942,JUC NRO DEMU,Passenger_Local.json,3,TYK,THABALKE,Thabalke,SQK,SHANKAR,Shankar,328,28.0,30.0,inserted_consistent
+74943,NRO JUC DEMU,Passenger_Local.json,1,SQK,SHANKAR,Shankar,TYK,THABALKE,Thabalke,328,2.0,4.0,inserted_consistent
+74944,JUC NRO DEMU,Passenger_Local.json,3,TYK,THABALKE,Thabalke,SQK,SHANKAR,Shankar,328,28.0,30.0,inserted_consistent
+74945,NRO JUC DEMU,Passenger_Local.json,1,SQK,SHANKAR,Shankar,TYK,THABALKE,Thabalke,328,2.0,4.0,inserted_consistent
+74946,JUC NRO DEMU,Passenger_Local.json,3,TYK,THABALKE,Thabalke,SQK,SHANKAR,Shankar,328,28.0,30.0,inserted_consistent
+74947,NRO JUC DEMU,Passenger_Local.json,1,SQK,SHANKAR,Shankar,TYK,THABALKE,Thabalke,328,2.0,4.0,inserted_consistent
+74948,JUC NRO DEMU,Passenger_Local.json,3,TYK,THABALKE,Thabalke,SQK,SHANKAR,Shankar,328,28.0,30.0,inserted_consistent
+02431,TVC NZM RAJ EXP,Rajdhani.json,15,BSR,VASAI ROAD,Vasai Road,BRC,VADODARA JN,Vadodara Jn,328,1512.0,1858.0,inserted_consistent
+02432,NZM TVC RAJ SPL,Rajdhani.json,2,BRC,VADODARA JN,Vadodara Jn,BSR,VASAI ROAD,Vasai Road,328,986.0,1331.0,inserted_consistent
+74648,JUC LDH DMU,Passenger_Local.json,4,SQK,SHANKAR,Shankar,NRO,NAKODAR JN,Nakodar Jn,326,30.0,32.0,inserted_consistent
+74941,NRO JUC DEMU,Passenger_Local.json,0,NRO,NAKODAR JN,Nakodar Jn,SQK,SHANKAR,Shankar,326,0.0,2.0,inserted_consistent
+74942,JUC NRO DEMU,Passenger_Local.json,4,SQK,SHANKAR,Shankar,NRO,NAKODAR JN,Nakodar Jn,326,30.0,32.0,inserted_consistent
+74943,NRO JUC DEMU,Passenger_Local.json,0,NRO,NAKODAR JN,Nakodar Jn,SQK,SHANKAR,Shankar,326,0.0,2.0,inserted_consistent
+74944,JUC NRO DEMU,Passenger_Local.json,4,SQK,SHANKAR,Shankar,NRO,NAKODAR JN,Nakodar Jn,326,30.0,32.0,inserted_consistent
+74945,NRO JUC DEMU,Passenger_Local.json,0,NRO,NAKODAR JN,Nakodar Jn,SQK,SHANKAR,Shankar,326,0.0,2.0,inserted_consistent
+74946,JUC NRO DEMU,Passenger_Local.json,4,SQK,SHANKAR,Shankar,NRO,NAKODAR JN,Nakodar Jn,326,30.0,32.0,inserted_consistent
+74947,NRO JUC DEMU,Passenger_Local.json,0,NRO,NAKODAR JN,Nakodar Jn,SQK,SHANKAR,Shankar,326,0.0,2.0,inserted_consistent
+74948,JUC NRO DEMU,Passenger_Local.json,4,SQK,SHANKAR,Shankar,NRO,NAKODAR JN,Nakodar Jn,326,30.0,32.0,inserted_consistent
+09065,ST CPR SPL,Humsafar.json,4,JBP,JABALPUR,Jabalpur,PCOI,PRAYAGRAJ CHHEOKI,Prayagraj Chheoki Jn,313,888.0,1246.0,inserted_consistent
+09066,CPR ST SPECIAL,Humsafar.json,4,PCOI,PRAYAGRAJ CHHEOKI,Prayagraj Chheoki Jn,JBP,JABALPUR,Jabalpur,313,444.0,802.0,inserted_consistent
+15057,GKP ANVT EXP,Express_Mail.json,4,LKO,LUCKNOW NR,Lucknow,MB,MORADABAD,Moradabad,308,271.0,597.0,code_collision_suspect
+15058,ANVT GKP EXP,Express_Mail.json,2,MB,MORADABAD,Moradabad,LKO,LUCKNOW NR,Lucknow,308,154.0,480.0,code_collision_suspect
+04651,JYG ASR SPL,Humsafar.json,11,LKO,LUCKNOW NR,Lucknow,MB,MORADABAD,Moradabad,308,737.0,1063.0,code_collision_suspect
+04652,ASR JYG SPL,Humsafar.json,5,MB,MORADABAD,Moradabad,LKO,LUCKNOW NR,Lucknow,308,608.0,933.0,code_collision_suspect
+12557,SAPT KRANTI EXP,Superfast.json,16,LKO,LUCKNOW NR,Lucknow,MB,MORADABAD,Moradabad,308,580.0,906.0,code_collision_suspect
+12558,SAPT KRANTI EXP,Superfast.json,1,MB,MORADABAD,Moradabad,LKO,LUCKNOW NR,Lucknow,308,154.0,480.0,code_collision_suspect
+02613,TEJAS EXPRESS,Suvidha.json,0,MS,CHENNAI EGMORE,Chennai Egmore,TPJ,TIRUCHCHIRAPALI,Tiruchirappalli,306,0.0,337.0,code_collision_suspect
+02614,TEJAS EXP,Suvidha.json,2,TPJ,TIRUCHCHIRAPALI,Tiruchirappalli,MS,CHENNAI EGMORE,Chennai Egmore,306,157.0,493.0,code_collision_suspect
+06597,YPR YNRK SPL,Express_Mail.json,10,NGP,NAGPUR,Nagpur,BPL,BHOPAL JN,Bhopal Jn,292,1194.0,1589.0,inserted_consistent
+06598,YNRK YPR SPL,Express_Mail.json,13,BPL,BHOPAL JN,Bhopal Jn,NGP,NAGPUR,Nagpur,292,967.0,1355.0,inserted_consistent
+04113,PRYJ UBL SPL,Express_Mail.json,10,BPL,BHOPAL JN,Bhopal Jn,NGP,NAGPUR,Nagpur,292,935.0,1324.0,inserted_consistent
+04114,UBL PRYJ SPL,Express_Mail.json,18,NGP,NAGPUR,Nagpur,BPL,BHOPAL JN,Bhopal Jn,292,1653.0,2048.0,inserted_consistent
+22126,ASR NGP AC EXP,Superfast.json,84,BPL,BHOPAL JN,Bhopal Jn,NGP,NAGPUR,Nagpur,292,1149.0,1537.0,inserted_consistent
+01223,ERS DURONTO SPL,Duronto.json,2,MAO,MADGAON,Madgaon,MAJN,MANGALORE JN,Mangalore Jn,284,564.0,877.0,inserted_consistent
+12223,LTT ERS DURONTO,Duronto.json,3,MAO,MADGAON,Madgaon,MAJN,MANGALORE JN,Mangalore Jn,284,750.0,1180.0,inserted_consistent
+12224,ERS LTT DURONTO,Duronto.json,2,MAJN,MANGALORE JN,Mangalore Jn,MAO,MADGAON,Madgaon,284,415.0,846.0,inserted_consistent
+20643,CBE VANDEBHARAT,Vande_Bharat.json,0,MAS,CHENNAI CENTRAL,Mgr Chennai Central,SA,SALEM JN,Salem Jn,282,0.0,334.0,code_collision_suspect
+20644,MAS VANDEBHARAT,Vande_Bharat.json,3,SA,SALEM JN,Salem Jn,MAS,CHENNAI CENTRAL,Mgr Chennai Central,282,164.0,497.0,code_collision_suspect
+14889,JU MBF LINK EXP,Express_Mail.json,0,BGKT,BHAGAT KI KOTHI,Bhagat Ki Kothi,MBF,MUNABAO,Munabao,279,0.0,325.0,inserted_consistent
+14890,MBF BGKT EXP,Express_Mail.json,0,MBF,MUNABAO,Munabao,BGKT,BHAGAT KI KOTHI,Bhagat Ki Kothi,279,0.0,325.0,inserted_consistent
+22201,DURONTO EXPRESS,Duronto.json,1,KGP,KHARAGPUR JN,Kharagpur Jn,BBS,BHUBANESWAR,Bhubaneswar,277,136.0,459.0,inserted_consistent
+22202,DURONTO EXPRESS,Duronto.json,1,BBS,BHUBANESWAR,Bhubaneswar,KGP,KHARAGPUR JN,Kharagpur Jn,277,63.0,387.0,inserted_consistent
+12761,TPTY KRMR  EXP,Superfast.json,3,GDR,GUDUR JN,Gudur Jn,BZA,VIJAYAWADA JN,Vijayawada Jn,276,93.0,386.0,inserted_consistent
+12762,KRMR TPTY EXP,Superfast.json,7,BZA,VIJAYAWADA JN,Vijayawada Jn,GDR,GUDUR JN,Gudur Jn,276,326.0,619.0,inserted_consistent
+01143,LTT DNR SPL,Express_Mail.json,4,BSL,BHUSAVAL JN,Bhusaval Jn,ET,ITARSI JN,Itarsi Jn,268,429.0,736.0,inserted_consistent
+01144,DNR LTT SPL,Express_Mail.json,9,ET,ITARSI JN,Itarsi Jn,BSL,BHUSAVAL JN,Bhusaval Jn,268,950.0,1257.0,inserted_consistent
+01449,PUNE DNR SPECIAL,Express_Mail.json,5,BSL,BHUSAVAL JN,Bhusaval Jn,ET,ITARSI JN,Itarsi Jn,268,492.0,799.0,inserted_consistent
+01450,DNR HDP SPL,Express_Mail.json,9,ET,ITARSI JN,Itarsi Jn,BSL,BHUSAVAL JN,Bhusaval Jn,268,950.0,1257.0,inserted_consistent
+04155,SFG UDN SPL,Express_Mail.json,9,ET,ITARSI JN,Itarsi Jn,BSL,BHUSAVAL JN,Bhusaval Jn,268,793.0,1100.0,inserted_consistent
+04156,UDN SFG SPL,Express_Mail.json,5,BSL,BHUSAVAL JN,Bhusaval Jn,ET,ITARSI JN,Itarsi Jn,268,332.0,638.0,inserted_consistent
+19435,ADI ASN EXP,Express_Mail.json,8,BSL,BHUSAVAL JN,Bhusaval Jn,ET,ITARSI JN,Itarsi Jn,268,564.0,871.0,inserted_consistent
+19436,ASN ADI EXP,Express_Mail.json,20,ET,ITARSI JN,Itarsi Jn,BSL,BHUSAVAL JN,Bhusaval Jn,268,1455.0,1762.0,inserted_consistent
+09065,ST CPR SPL,Humsafar.json,2,BSL,BHUSAVAL JN,Bhusaval Jn,ET,ITARSI JN,Itarsi Jn,268,336.0,642.0,inserted_consistent
+09066,CPR ST SPECIAL,Humsafar.json,6,ET,ITARSI JN,Itarsi Jn,BSL,BHUSAVAL JN,Bhusaval Jn,268,1047.0,1354.0,inserted_consistent
+04107,PRYJ HDP SPL,Passenger_Local.json,14,ET,ITARSI JN,Itarsi Jn,BSL,BHUSAVAL JN,Bhusaval Jn,268,777.0,1083.0,inserted_consistent
+04108,HDP PRYJ SPL,Passenger_Local.json,6,BSL,BHUSAVAL JN,Bhusaval Jn,ET,ITARSI JN,Itarsi Jn,268,487.0,794.0,inserted_consistent
+01923,HDP VGLJ SF SPL,Superfast.json,5,BSL,BHUSAVAL JN,Bhusaval Jn,ET,ITARSI JN,Itarsi Jn,268,485.0,792.0,inserted_consistent
+01924,VGLJ HDP SF SPL,Superfast.json,3,ET,ITARSI JN,Itarsi Jn,BSL,BHUSAVAL JN,Bhusaval Jn,268,383.0,690.0,inserted_consistent
+04101,PRYJ LTT SF SPL,Superfast.json,5,ET,ITARSI JN,Itarsi Jn,BSL,BHUSAVAL JN,Bhusaval Jn,268,612.0,919.0,inserted_consistent
+04102,LTT PRYJ SPECIAL,Superfast.json,4,BSL,BHUSAVAL JN,Bhusaval Jn,ET,ITARSI JN,Itarsi Jn,268,429.0,736.0,inserted_consistent
+04151,CNB LTT SF HSPL,Superfast.json,9,ET,ITARSI JN,Itarsi Jn,BSL,BHUSAVAL JN,Bhusaval Jn,268,807.0,1114.0,inserted_consistent
+04152,LTT CNB SF SPL,Superfast.json,1,BSL,BHUSAVAL JN,Bhusaval Jn,ET,ITARSI JN,Itarsi Jn,268,429.0,736.0,inserted_consistent
+04189,PRYJ BL SPL,Superfast.json,5,ET,ITARSI JN,Itarsi Jn,BSL,BHUSAVAL JN,Bhusaval Jn,268,612.0,919.0,inserted_consistent
+04190,BL PRYJ SFSPL,Superfast.json,6,BSL,BHUSAVAL JN,Bhusaval Jn,ET,ITARSI JN,Itarsi Jn,268,394.0,701.0,inserted_consistent
+12515,CBE SCL SF EXP,Superfast.json,7,PER,PERAMBUR,Perambur,OGL,ONGOLE,Ongole,267,491.0,783.0,inserted_consistent
+03311,DHN CDG SPL,Express_Mail.json,9,BSB,VARANASI JN,Varanasi Jn,LKO,LUCKNOW NR,Lucknow,265,419.0,702.0,code_collision_suspect
+03312,CDG DHN SPL,Express_Mail.json,10,LKO,LUCKNOW NR,Lucknow,BSB,VARANASI JN,Varanasi Jn,265,752.0,1035.0,code_collision_suspect
+07075,HYB GKP SPL,Express_Mail.json,6,CD,CHANDRAPUR,Chandrapur,BZU,BETUL,Betul,259,390.0,778.0,inserted_consistent
+07076,GKP HYB SPL,Express_Mail.json,13,BZU,BETUL,Betul,CD,CHANDRAPUR,Chandrapur,259,1060.0,1447.0,inserted_consistent
+02751,JAT HUMSAFAR SPL,Humsafar.json,5,MKU,MALKAPUR,Malkapur,ET,ITARSI JN,Itarsi Jn,250,328.0,677.0,inserted_consistent
+02752,NED HUMSAFAR SPL,Humsafar.json,15,ET,ITARSI JN,Itarsi Jn,MKU,MALKAPUR,Malkapur,250,1426.0,1776.0,inserted_consistent

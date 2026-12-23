@@ -569,7 +569,7 @@ test("station info tab shows the insights block first, schedule below", () => {
 });
 
 test("map projection, live interpolation and zone colours are sane", () => {
-  const { project, interpolate, zoneColor, stateTint, scaleBarKm, graticuleLines, gradeMinScale, composeSegmentGeom } = RailMapView._test;
+  const { project, interpolate, zoneColor, scaleBarKm, graticuleLines, gradeMinScale, composeSegmentGeom } = RailMapView._test;
   const [x, y] = project(77.22, 28.64); // NDLS
   assert.ok(x > 0 && y < 0);
   assert.deepEqual(interpolate([77, 28], [78, 29], 0.5), [77.5, 28.5]);
@@ -594,8 +594,6 @@ test("map projection, live interpolation and zone colours are sane", () => {
   const revSeg = composeSegmentGeom(cEdges, cGeoms, cNodes, 3, 0);
   assert.deepEqual(revSeg.pts, [[2, 1], [2, 0], [1, 0], [0, 0]]);
   assert.equal(composeSegmentGeom(cEdges, cGeoms, cNodes, 0, 4), null); // isolated node
-  assert.equal(stateTint("Goa"), stateTint("Goa")); // deterministic per-state tint
-  assert.match(stateTint("Goa"), /^#[0-9a-f]{6}$/i);
   const sb = scaleBarKm(30, 20);
   assert.ok([10, 20, 50, 100, 200, 250, 500, 1000, 2000].includes(sb.km));
   assert.ok(sb.px > 30 && sb.px <= 190);
@@ -608,12 +606,12 @@ test("map projection, live interpolation and zone colours are sane", () => {
   assert.equal(zoneColor("XX"), zoneColor("Unknown"));
 });
 
-test("network map defaults to zone colours", () => {
+test("network map defaults to single-colour lines", () => {
   const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
   const html = read("railtools-web/index.html");
   const mv = read("railtools-web/map-view.js");
-  assert.match(html, /id="map-zone-toggle" checked/);
-  assert.match(mv, /this\.zoneMode = true/);
+  assert.doesNotMatch(html, /id="map-zone-toggle" checked/);
+  assert.match(mv, /this\.zoneMode = false;/);
 });
 
 test("state boundaries normalize Polygon/MultiPolygon with label points", () => {

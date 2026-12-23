@@ -1326,6 +1326,15 @@ def build_map_data(
         geoms_by_pair = read_json(geom_src).get("geoms") or {}
         for i, (ia, ib) in enumerate(edge_list):
             edge_geom[i] = geoms_by_pair.get(f"{nodes[ia][0]}|{nodes[ib][0]}")
+    # Drop still-unmatched mega-edges (corrupt/sparse timetable jumps):
+    # legit consecutive-station gaps are well under 250 km straight-line.
+    kept = [(e, g) for e, g in zip(edge_list, edge_geom)
+            if g or haversine_km(nodes[e[0]][2], nodes[e[0]][3], nodes[e[1]][2], nodes[e[1]][3]) <= 250]
+    dropped = len(edge_list) - len(kept)
+    if dropped:
+        print(f"map data: dropped {dropped} unmatched edges >250km (bogus/sparse timetable pairs)")
+    edge_list = [e for e, _g in kept]
+    edge_geom = [g for _e, g in kept]
     write_json(output_dir / "data" / "map-edges.json", {"edges": edge_list, "edgeGeom": edge_geom})
 
     # State/UT boundaries (Natural Earth, public domain; prepared by
@@ -1336,7 +1345,7 @@ def build_map_data(
     else:
         print("warning: india-states-simplified.geojson missing; state borders skipped")
 
-    print(f"map data: {len(nodes)} nodes, {len(edges)} edges, "
+    print(f"map data: {len(nodes)} nodes, {len(edge_list)} edges, "
           f"{sum(1 for g in edge_geom if g)} with track geometry")
 
 
