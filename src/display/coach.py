@@ -181,17 +181,15 @@ def _format_distance(value) -> str:
     return f"{int(number)}m" if number.is_integer() else f"{number:g}m"
 
 
-def rake_lines(data: dict, selected_code: str = "") -> list[Text]:
-    """Styled rake-strip lines (engine to guard) with optional selected coach."""
+def _rake_units(data: dict, selected_code: str = "") -> tuple[list[dict], dict | None]:
     coaches = list(data.get("coaches") or [])
     selected = str(selected_code or "").strip().upper()
     selected_coach = next(
         (coach for coach in coaches if str(coach.get("code") or "").upper() == selected), None,
     ) if selected else None
-    max_width = _terminal_content_width()
     units = []
     if data.get("front_loco"):
-        units.append({"label": "[LOCO]", "coach": None, "style": "bold #94a3b8"})
+        units.append({"label": "[LOCO]", "coach": None, "style": "bold #94a3b8", "code": "LOCO", "selected": False})
     for coach in coaches:
         code = str(coach.get("code") or "?").upper()
         is_selected = bool(selected_coach and coach is selected_coach)
@@ -199,9 +197,26 @@ def rake_lines(data: dict, selected_code: str = "") -> list[Text]:
             "label": f"[★ {code} ★]" if is_selected else f"[{code}]",
             "coach": coach,
             "style": "bold black on bright_cyan" if is_selected else "#cbd5e1",
+            "code": code,
+            "selected": is_selected,
         })
     if data.get("rear_loco"):
-        units.append({"label": "[LOCO]", "coach": None, "style": "bold #94a3b8"})
+        units.append({"label": "[LOCO]", "coach": None, "style": "bold #94a3b8", "code": "LOCO", "selected": False})
+    return units, selected_coach
+
+
+def rake_tokens(data: dict, selected_code: str = "", max_width: int | None = None) -> list[list[dict]]:
+    """Packed rake rows of token dicts (label/code/selected/coach) for renderers."""
+    if max_width is None:
+        max_width = _terminal_content_width()
+    units, _sel = _rake_units(data, selected_code)
+    return _pack_tokens(units, max_width, "=")
+
+
+def rake_lines(data: dict, selected_code: str = "") -> list[Text]:
+    """Styled rake-strip lines (engine to guard) with optional selected coach."""
+    units, selected_coach = _rake_units(data, selected_code)
+    max_width = _terminal_content_width()
     lines: list[Text] = []
     for row, group in _token_rows(units, max_width, "="):
         lines.append(row)

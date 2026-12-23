@@ -238,6 +238,20 @@ class TestRakeLinesAndStatus(unittest.TestCase):
         self.assertNotIn("★", plain)
         self.assertIn("[B2]", plain)
 
+    def test_rake_tokens_packing_and_selection(self):
+        rows = coach_display.rake_tokens(self._coach_data(), "B2", max_width=40)
+        flat = [t for row in rows for t in row]
+        sel = [t for t in flat if t.get("selected")]
+        self.assertEqual([t["code"] for t in sel], ["B2"])
+        self.assertTrue(any(t["label"] == "[★ B2 ★]" for t in flat))
+        for row in rows:
+            joined = "=".join(t["label"] for t in row)
+            self.assertTrue(len(joined) <= 40 or len(row) == 1)
+
+    def test_rake_tokens_unselected(self):
+        rows = coach_display.rake_tokens(self._coach_data(), "", max_width=120)
+        self.assertFalse(any(t.get("selected") for row in rows for t in row))
+
     def _status_result(self):
         def stn(code, name, km, arr, dep):
             return {"station_code": code, "station_name": name, "distance_km": km,

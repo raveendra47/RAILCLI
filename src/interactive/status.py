@@ -12,6 +12,7 @@ from prompt_toolkit.layout.layout import Layout
 from prompt_toolkit.styles import Style
 
 from src.display.status import print_status_result, _formation_station
+from src.display.coach import rake_tokens
 from src.services.coach_position import CoachPosition
 from src.services.live_status import LiveStatus
 from src.services.tui_kit import (
@@ -183,7 +184,8 @@ def interactive_status(initial_train: str | None = None, initial_day: int = 0) -
     frame_w = min(term_w, 146)
     inner_w = frame_w - 4
     inspector_h = 5
-    map_h = max(9, min(17, term_h - 12))
+    coach_h = 5
+    map_h = max(7, min(17, term_h - 17))
 
     state = {
         "train_no": start_train,
@@ -197,6 +199,9 @@ def interactive_status(initial_train: str | None = None, initial_day: int = 0) -
         "auto_refresh": True,
         "countdown": _REFRESH_SECS,
         "stop_threads": False,
+        "coach_data": None,
+        "coach_cache": {},
+        "coach_idx": 0,
         "nav_action": None,
     }
 
@@ -252,6 +257,26 @@ def interactive_status(initial_train: str | None = None, initial_day: int = 0) -
                         str(res.get("train_name") or ""),
                         _overall_delay(stations),
                     )
+            if "error" not in res:
+                _station = _formation_station(res)
+                _key = (val, _station)
+                with lock:
+                    _cdata = state["coach_cache"].get(_key, False)
+                if _cdata is False:
+                    try:
+                        _fetched = CoachPosition().get_coach_position(val, _station)
+                        _cdata = _fetched if _fetched and not _fetched.get("error") else None
+                    except Exception:
+                        _cdata = None
+                    with lock:
+                        if state["fetch_id"] == my_id:
+                            state["coach_cache"][_key] = _cdata
+                with lock:
+                    if state["fetch_id"] == my_id and not state["stop_threads"]:
+                        state["coach_data"] = _cdata
+                        _n = len((_cdata or {}).get("coaches") or [])
+                        if state["coach_idx"] > _n:
+                            state["coach_idx"] = 0
             if auto_focus_map and app_ref[0] is not None:
                 app_ref[0].layout.focus(map_win)
             _invalidate()
@@ -314,7 +339,7 @@ def interactive_status(initial_train: str | None = None, initial_day: int = 0) -
 
     def _outer_bottom():
         th = get_theme()
-        lbl = " [<-/->] Inspect Stop | [T] Switch Train | [D] Day | [R] Refresh | [F] Fare | [Ctrl+K] Command | [Esc] Back "
+        lbl = " [<-/->] Inspect Stop | [T] Switch Train | [C] Coach | [D] Day | [R] Refresh | [F] Fare | [Ctrl+K] Command | [Esc] Back "
         clean = trunc(lbl, frame_w - 6)
         dashes = max(0, frame_w - 2 - len(clean))
         ld = dashes // 2
@@ -445,6 +470,47 @@ def interactive_status(initial_train: str | None = None, initial_day: int = 0) -
         row2 = [(th["border"], V + " ")] + fit(line2, inner_w) + [(th["border"], " " + V)]
         row3 = [(th["border"], V + " ")] + fit(left3 + [("", " " * gap3)] + right3, inner_w) + [(th["border"], " " + V)]
         return lines_to_ft([row2, row3])
+
+    def _render_coach():
+        th = get_theme()
+        with lock:
+            cdata = state["coach_data"]
+            mode = state["mode"]
+            cidx = state["coach_idx"]
+            train_no = state["train_no"]
+
+        rows: list[list[tuple[str, str]]] = []
+        coaches = (cdata or {}).get("coaches") or []
+        if cdata and coaches:
+            station = str(cdata.get("formation_station") or "")
+            sel_code = str(coaches[cidx - 1].get("code") or "") if 1 <= cidx <= len(coaches) else ""
+            rows.append([(th["dim"], f"  Coach rake (from {station}):" if station else "  Coach rake:")])
+            for group in rake_tokens(cdata, sel_code, inner_w):
+                frags: list[tuple[str, str]] = []
+                for j, item in enumerate(group):
+                    if j:
+                        frags.append((th["dim"], "="))
+                    frags.append((th["sel_bg"] if item.get("selected") else th["text"], item["label"]))
+                rows.append(frags)
+                sel_i = next((i for i, it in enumerate(group) if it.get("selected")), None)
+                if sel_i is not None:
+                    center = sum(len(it["label"]) + 1 for it in group[:sel_i]) + len(group[sel_i]["label"]) // 2
+                    sel_coach = coaches[cidx - 1]
+                    helper = f"← YOU ARE HERE · {sel_coach.get('code')} · {sel_coach.get('label') or sel_coach.get('chip') or 'Coach'}"
+                    start = min(center, max(0, inner_w - len(helper)))
+                    rows.append([("", " " * start), (th["accent"], helper)])
+        elif mode == "loading":
+            rows = [[(th["dim"], "  Coach rake: loading…")]]
+        elif mode == "ready":
+            rows = [[(th["dim"], "  Coach composition unavailable for this train")]]
+        else:
+            rows = [[(th["dim"], "  Coach rake will appear here once a train is loaded.")]]
+
+        while len(rows) < coach_h:
+            rows.append([])
+        rows = rows[:coach_h]
+        framed = [[(th["border"], V + " ")] + fit(r, inner_w) + [(th["border"], " " + V)] for r in rows]
+        return lines_to_ft(framed)
 
     def _render_map():
         th = get_theme()
@@ -675,6 +741,7 @@ def interactive_status(initial_train: str | None = None, initial_day: int = 0) -
             Window(FormattedTextControl(_hdr1_right, show_cursor=False), width=max(20, frame_w - 17), height=1, dont_extend_width=True, dont_extend_height=True),
         ]),
         Window(FormattedTextControl(_hdr_telemetry, show_cursor=False), width=frame_w, height=2, dont_extend_width=True, dont_extend_height=True),
+        Window(FormattedTextControl(_render_coach, show_cursor=False), width=frame_w, height=coach_h, dont_extend_width=True, dont_extend_height=True),
         map_win,
         Window(FormattedTextControl(_render_inspector, show_cursor=False), width=frame_w, height=inspector_h, dont_extend_width=True, dont_extend_height=True),
         Window(FormattedTextControl(_outer_bottom, show_cursor=False), width=frame_w, height=1, dont_extend_width=True, dont_extend_height=True),
@@ -721,6 +788,20 @@ def interactive_status(initial_train: str | None = None, initial_day: int = 0) -
             stns = (state["data"] or {}).get("stations") or []
             if stns:
                 state["inspect_idx"] = min(len(stns) - 1, state["inspect_idx"] + state["grid_cols"])
+        e.app.invalidate()
+
+    @kb.add("c", filter=not_in_input)
+    def _(e):
+        with lock:
+            n = len((state["coach_data"] or {}).get("coaches") or [])
+            state["coach_idx"] = (state["coach_idx"] + 1) % (n + 1) if n else 0
+        e.app.invalidate()
+
+    @kb.add("C", filter=not_in_input)
+    def _(e):
+        with lock:
+            n = len((state["coach_data"] or {}).get("coaches") or [])
+            state["coach_idx"] = (state["coach_idx"] - 1) % (n + 1) if n else 0
         e.app.invalidate()
 
     @kb.add("d", filter=not_in_input)
