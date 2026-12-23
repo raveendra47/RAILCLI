@@ -181,6 +181,44 @@ def _format_distance(value) -> str:
     return f"{int(number)}m" if number.is_integer() else f"{number:g}m"
 
 
+def rake_lines(data: dict, selected_code: str = "") -> list[Text]:
+    """Styled rake-strip lines (engine to guard) with optional selected coach."""
+    coaches = list(data.get("coaches") or [])
+    selected = str(selected_code or "").strip().upper()
+    selected_coach = next(
+        (coach for coach in coaches if str(coach.get("code") or "").upper() == selected), None,
+    ) if selected else None
+    max_width = _terminal_content_width()
+    units = []
+    if data.get("front_loco"):
+        units.append({"label": "[LOCO]", "coach": None, "style": "bold #94a3b8"})
+    for coach in coaches:
+        code = str(coach.get("code") or "?").upper()
+        is_selected = bool(selected_coach and coach is selected_coach)
+        units.append({
+            "label": f"[★ {code} ★]" if is_selected else f"[{code}]",
+            "coach": coach,
+            "style": "bold black on bright_cyan" if is_selected else "#cbd5e1",
+        })
+    if data.get("rear_loco"):
+        units.append({"label": "[LOCO]", "coach": None, "style": "bold #94a3b8"})
+    lines: list[Text] = []
+    for row, group in _token_rows(units, max_width, "="):
+        lines.append(row)
+        selected_index = next(
+            (i for i, item in enumerate(group) if item.get("coach") is selected_coach and selected_coach is not None),
+            None,
+        )
+        if selected_index is not None:
+            center = sum(len(item["label"]) + 1 for item in group[:selected_index]) + len(group[selected_index]["label"]) // 2
+            helper = f"← YOU ARE HERE · {selected_coach.get('code')} · {selected_coach.get('label') or selected_coach.get('chip') or 'Coach'}"
+            start = min(center, max(0, max_width - len(helper)))
+            pointer = Text(" " * start)
+            pointer.append(helper, style="bold bright_cyan")
+            lines.append(pointer)
+    return lines
+
+
 def _compose_lines(data: dict, selected_code: str = "") -> list[Text]:
     """Compose the screenshot-style display as styled Rich text lines."""
     max_width = _terminal_content_width()
@@ -232,35 +270,10 @@ def _compose_lines(data: dict, selected_code: str = "") -> list[Text]:
         lines.append(warning)
 
     # Horizontal engine-to-guard rake.
-    units = []
-    if data.get("front_loco"):
-        units.append({"label": "[LOCO]", "coach": None, "style": "bold #94a3b8"})
-    for coach in coaches:
-        code = str(coach.get("code") or "?").upper()
-        is_selected = bool(selected_coach and coach is selected_coach)
-        units.append({
-            "label": f"[{code}]",
-            "coach": coach,
-            "style": "bold black on bright_cyan" if is_selected else "#cbd5e1",
-        })
-    if data.get("rear_loco"):
-        units.append({"label": "[LOCO]", "coach": None, "style": "bold #94a3b8"})
-
-    if units:
+    _rake = rake_lines(data, selected)
+    if _rake:
         lines.append(Text("HORIZONTAL RAKE · ENGINE TO GUARD", style="bold #7dd3fc"))
-        for row, group in _token_rows(units, max_width, ""):
-            lines.append(row)
-            selected_index = next(
-                (i for i, item in enumerate(group) if item.get("coach") is selected_coach and selected_coach is not None),
-                None,
-            )
-            if selected_index is not None:
-                center = sum(len(item["label"]) for item in group[:selected_index]) + len(group[selected_index]["label"]) // 2
-                helper = f"← YOU ARE HERE · {selected_coach.get('code')} · {selected_coach.get('label') or selected_coach.get('chip') or 'Coach'}"
-                start = min(center, max(0, max_width - len(helper)))
-                pointer = Text(" " * start)
-                pointer.append(helper, style="bold bright_cyan")
-                lines.append(pointer)
+        lines.extend(_rake)
 
     # Platform marker map. Without verified platform geometry, markers are
     # explicitly labelled as coach-order references, not physical FOB markers.
@@ -293,13 +306,31 @@ def _compose_lines(data: dict, selected_code: str = "") -> list[Text]:
                 "label": f"[{marker_number}]",
                 "style": "bold black on bright_cyan" if is_selected_marker else "#cbd5e1",
             })
-        for marker_row, _group in _token_rows(markers, max_width, "─"):
-            lines.append(marker_row)
+        marker_rows = _token_rows(markers, max_width, "─")
+        for row_idx, (marker_row, _group) in enumerate(marker_rows):
+            decorated = Text()
+            if row_idx == 0:
+                decorated.append("┌─", style="dim #718096")
+            decorated.append_text(marker_row)
+            if row_idx == len(marker_rows) - 1:
+                decorated.append("─┐", style="dim #718096")
+            lines.append(decorated)
 
-        zone_labels = [label for _start, _end, label in _zone_spans([c.get("kind", "general") for c in coaches])]
-        if zone_labels:
+        spans = _zone_spans([c.get("kind", "general") for c in coaches])
+        if spans and len(marker_rows) == 1:
+            zone_line = Text()
+            for span_idx, (s, e, label) in enumerate(spans):
+                segw = sum(len(f"[{m}]") + 1 for m in range(s + 1, e + 1)) - 1
+                txt = f"← {label} →" if segw >= len(label) + 4 else label[:segw]
+                left_pad = max(0, (segw - len(txt)) // 2)
+                right_pad = max(0, segw - len(txt) - left_pad)
+                zone_line.append(" " * left_pad + txt + " " * right_pad, style="dim #94a3b8")
+                if span_idx < len(spans) - 1:
+                    zone_line.append("|", style="dim")
+            lines.append(zone_line)
+        elif spans:
             zone_line = Text("← ", style="dim")
-            zone_line.append(" | ".join(zone_labels), style="dim #94a3b8")
+            zone_line.append(" | ".join(label for _s, _e, label in spans), style="dim #94a3b8")
             zone_line.append(" →", style="dim")
             lines.append(zone_line)
         lines.append(Text(marker_subtitle, style="dim italic"))
@@ -308,20 +339,20 @@ def _compose_lines(data: dict, selected_code: str = "") -> list[Text]:
         lines.append(Text("", style="dim"))
         fob = layout.get("fob_stairs") if layout else None
         if fob:
-            fob_text = f"▲ {fob['name']}: Marker #{fob['marker']}"
+            fob_text = f"[▲ {fob['name']}: Marker #{fob['marker']}]"
             fob_style = "bold #cbd5e1"
         else:
-            fob_text = "▲ Main FOB Stairs: Not mapped"
+            fob_text = "[▲ Main FOB Stairs: Not mapped]"
             fob_style = "yellow"
 
         if wait_point:
-            wait_text = f"▲ Wait Here: Marker #{wait_point['marker']} for Coach {selected}"
+            wait_text = f"[▲ Wait Here: Marker #{wait_point['marker']} for Coach {selected}]"
             wait_style = "bold bright_cyan"
         elif selected_coach:
-            wait_text = f"▲ Wait Here: Not verified for Coach {selected}"
+            wait_text = f"[▲ Wait Here: Not verified for Coach {selected}]"
             wait_style = "yellow"
         else:
-            wait_text = "▲ Select a coach to show its waiting marker"
+            wait_text = "[▲ Select a coach to show its waiting marker]"
             wait_style = "dim"
 
         guide_line = Text()

@@ -675,7 +675,7 @@ def main():
             print("  python main.py fare <train> <from> <to> <class> [quota] [payment] [gateway] [peak] [date] [pmode] [adults] [children]")
             print("  python main.py cancel <base> <class> <hours> [quota] [status]")
             print("  python main.py refund <train> <from> <to> <class> [quota] [payment] [gateway] [peak] [date] [hours] [status] [pax] [pmode]")
-            print("  python main.py status <train> [date] [-w|--live]")
+            print("  python main.py status <train> [date] [-w|--live] [--coach CODE]")
             print("  python main.py station <code> [hours] [-w|--live]")
             print("  python main.py trains <from> <to> [category]")
             print("  python main.py peak <train>")

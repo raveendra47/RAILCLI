@@ -9,7 +9,9 @@ from unittest import mock
 from rich.console import Console
 
 from src.cli.coach import cli_coach
+from src.cli.status import cli_status
 from src.display import coach as coach_display
+from src.display import status as status_display
 from src.services import platform_layout
 from src.services.coach_position import CoachPosition, kind_for, normalize_railradar
 
@@ -187,6 +189,9 @@ class TestDisplayAndCli(unittest.TestCase):
         self.assertIn("Platform: 3", text)
         self.assertIn("from Engine", text)
         self.assertIn("Coach-order reference only", text)  # no verified layout on disk path
+        self.assertIn("[★ B2 ★]", text)
+        self.assertIn("┌─", text)
+        self.assertIn("[▲ Main FOB Stairs: Not mapped]", text)
 
     def test_verified_layout_wait_point_rendered(self):
         layout = {"marker_count": 22,
@@ -215,6 +220,81 @@ class TestDisplayAndCli(unittest.TestCase):
                 with redirect_stdout(buf):
                     cli_coach(["12626", "--station", "NDLS", "--coach", "B2", "--rake"])
             self.assertIn("YOU ARE HERE", buf.getvalue())
+
+
+class TestRakeLinesAndStatus(unittest.TestCase):
+    def _coach_data(self):
+        payload = {"data": {"trainNumber": "12626", "trainName": "Kerala Express",
+                            "rake": STANDARD_RAKE,
+                            "stationVariations": {"stops": {"NDLS": {"platform": "3"}}}}}
+        return normalize_railradar(payload, "12626", "NDLS")
+
+    def test_rake_lines_selected_and_unselected(self):
+        data = self._coach_data()
+        selected = "\n".join(line.plain for line in coach_display.rake_lines(data, "B2"))
+        self.assertIn("[★ B2 ★]", selected)
+        self.assertIn("YOU ARE HERE", selected)
+        plain = "\n".join(line.plain for line in coach_display.rake_lines(data, ""))
+        self.assertNotIn("★", plain)
+        self.assertIn("[B2]", plain)
+
+    def _status_result(self):
+        def stn(code, name, km, arr, dep):
+            return {"station_code": code, "station_name": name, "distance_km": km,
+                    "scheduled_arrival": arr, "scheduled_departure": dep,
+                    "actual_arrival": "", "actual_departure": "",
+                    "delay_arrival": 0, "delay_departure": 0, "day": 1, "platform": "3"}
+        return {"train_number": "12626", "train_name": "KERALA EXPRESS", "date": "24-12-2026",
+                "train_status": "running", "current_station_code": "NDLS",
+                "stations": [stn("NDLS", "NEW DELHI", 0, "-", "20:10"),
+                             stn("AGC", "AGRA CANTT", 195, "22:05", "22:07"),
+                             stn("BPL", "BHOPAL JN", 701, "01:05", "01:10")]}
+
+    def test_status_panel_includes_rake_when_coach_given(self):
+        buf = io.StringIO()
+        with mock.patch.object(status_display, "_rich_console",
+                               Console(file=buf, width=120, force_terminal=False)):
+            status_display.print_status_result(self._status_result(),
+                                               coach_data=self._coach_data(), selected_coach="B2")
+        text = buf.getvalue()
+        self.assertIn("Coach rake (from NDLS)", text)
+        self.assertIn("[★ B2 ★]", text)
+        self.assertIn("YOU ARE HERE", text)
+
+    def test_status_panel_without_coach_unchanged(self):
+        buf = io.StringIO()
+        with mock.patch.object(status_display, "_rich_console",
+                               Console(file=buf, width=120, force_terminal=False)):
+            status_display.print_status_result(self._status_result())
+        self.assertNotIn("YOU ARE HERE", buf.getvalue())
+
+    def test_cli_status_json_includes_coach_position(self):
+        richbuf, outbuf = io.StringIO(), io.StringIO()
+        with mock.patch("src.cli.status.LiveStatus") as ML, \
+             mock.patch("src.cli.status.CoachPosition") as MC, \
+             mock.patch.object(status_display, "_rich_console",
+                               Console(file=richbuf, width=120, force_terminal=False)):
+            ML.return_value.get_status.return_value = self._status_result()
+            MC.return_value.get_coach_position.return_value = self._coach_data()
+            with redirect_stdout(outbuf):
+                cli_status(["12626", "--coach", "B2"])
+        out = json.loads(outbuf.getvalue())
+        self.assertIn("B2", [c["code"] for c in out["coach_position"]["coaches"]])
+        self.assertIn("[★ B2 ★]", richbuf.getvalue())
+
+    def test_cli_status_coach_failure_degrades(self):
+        richbuf, outbuf = io.StringIO(), io.StringIO()
+        with mock.patch("src.cli.status.LiveStatus") as ML, \
+             mock.patch("src.cli.status.CoachPosition") as MC, \
+             mock.patch.object(status_display, "_rich_console",
+                               Console(file=richbuf, width=120, force_terminal=False)):
+            ML.return_value.get_status.return_value = self._status_result()
+            MC.return_value.get_coach_position.return_value = {"error": "boom"}
+            with redirect_stdout(outbuf):
+                cli_status(["12626", "--coach", "B2"])
+        out = json.loads(outbuf.getvalue())
+        self.assertNotIn("coach_position", out)
+        self.assertNotIn("YOU ARE HERE", richbuf.getvalue())
 
 
 if __name__ == "__main__":

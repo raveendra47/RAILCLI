@@ -3,6 +3,7 @@ from rich.panel import Panel
 from rich.text import Text
 
 from src.services.ui import _rich_console
+from src.display.coach import rake_lines
 
 DOT = "\u25cf"          # ● passed
 NOW = "\u25c9"          # ◉ current
@@ -266,6 +267,20 @@ def _find_current(stations, cur_code):
     return current, nxt
 
 
+def _formation_station(result):
+    """Station whose marshalled formation applies at the current journey state."""
+    stations = result.get("stations") or []
+    cur = str(result.get("current_station_code") or "")
+    if cur:
+        return cur
+    st = result.get("train_status") or ""
+    if st == "yet_to_start" and stations:
+        return str(stations[0].get("station_code") or "")
+    if st == "reached_destination" and stations:
+        return str(stations[-1].get("station_code") or "")
+    return ""
+
+
 def _format_train_name(name):
     cleaned = name.strip().upper()
     for sep in (" - ", " \u2013 ", " \u2014 "):
@@ -390,7 +405,7 @@ def _print_panel(body, border="cyan"):
     ))
 
 
-def print_status_result(result):
+def print_status_result(result, coach_data=None, selected_coach=""):
     if "error" in result:
         body = Text(result["error"], style="bold red")
         if result.get("train_name"):
@@ -446,6 +461,13 @@ def print_status_result(result):
     body.append("\n")
     body.append_text(_telemetry_line(nxt, delay, pct, st, width))
 
+    if coach_data and not coach_data.get("error"):
+        body.append("\n\n")
+        body.append_text(Text(f"Coach rake (from {coach_data.get('formation_station') or cur}):", style="dim"))
+        for _line in rake_lines(coach_data, selected_coach):
+            body.append("\n")
+            body.append_text(_line)
+
     if stations:
         body.append("\n\n")
         route_cur = None if st == "yet_to_start" else cur
@@ -454,14 +476,20 @@ def print_status_result(result):
     _print_panel(body, border="red" if st == "cancelled" else "cyan")
 
 
-def live_status_loop(ls, tnum, start_day=0):
+def live_status_loop(ls, tnum, start_day=0, coach_code="", coach_fetcher=None):
     import time
     from src.services.banner import clear_screen
     try:
         while True:
             result = ls.get_status(tnum, start_day=start_day)
             clear_screen()
-            print_status_result(result)
+            coach_data = None
+            if coach_fetcher and result and "error" not in result:
+                try:
+                    coach_data = coach_fetcher(result)
+                except Exception:
+                    coach_data = None
+            print_status_result(result, coach_data=coach_data, selected_coach=coach_code)
             _rich_console.print(Text("  refreshing every 60s \u00b7 Ctrl+C to stop", style="dim"))
             time.sleep(60)
     except KeyboardInterrupt:

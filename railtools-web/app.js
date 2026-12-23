@@ -2639,7 +2639,7 @@
         <div>
           <div class="boarding-title"><span>${esc(search.from)} → ${esc(search.to)}</span></div>
           <div class="meta-badges">
-            <span class="meta-pill">${rawList.length} direct train${rawList.length === 1 ? "" : "s"}</span>
+            <span class="meta-pill">${rawList.length} direct train${rawList.length === 1 ? "" : "s"}${esc(search.dateFilterNote || "")}</span>
             <span class="meta-pill" id="trains-meta-date">Date: ${esc(activeDate())}</span>
             <span class="meta-pill" id="trains-meta-quota">Quota: ${esc(activeQuota())}</span>
           </div>
@@ -2786,12 +2786,27 @@
       const trains = await STATIC.findTrainsBetween(fromCode, toCode, category);
       if (token !== trainsReqToken) return;
       currentTrainsSort = "default";
+      const searchDate = $("trains-date").value || tomorrowDateValue();
+      const searchQuota = $("trains-quota").value || "GN";
+      let trainsToShow = trains;
+      let dateFilterNote = "";
+      try {
+        const route = await AVAIL.searchRoute(fromCode, toCode, searchDate, searchQuota);
+        if (token !== trainsReqToken) return;
+        const byTrain = route.by_train || {};
+        if (!route.error && Object.keys(byTrain).length) {
+          trainsToShow = trains.filter((t) => byTrain[t.train_number]);
+        } else {
+          dateFilterNote = " — showing all trains (date filter unavailable)";
+        }
+      } catch (e) { /* keep the unfiltered static list */ }
       lastTrainsSearch = {
         from: fromCode,
         to: toCode,
-        date: $("trains-date").value || tomorrowDateValue(),
-        quota: $("trains-quota").value || "GN",
-        trains
+        date: searchDate,
+        quota: searchQuota,
+        trains: trainsToShow,
+        dateFilterNote
       };
       if (trains.length) saveRecentRoute(fromCode, toCode);
       renderTrainsResults(lastTrainsSearch);

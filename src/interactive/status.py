@@ -11,7 +11,8 @@ from prompt_toolkit.layout.controls import BufferControl, FormattedTextControl
 from prompt_toolkit.layout.layout import Layout
 from prompt_toolkit.styles import Style
 
-from src.display.status import print_status_result
+from src.display.status import print_status_result, _formation_station
+from src.services.coach_position import CoachPosition
 from src.services.live_status import LiveStatus
 from src.services.tui_kit import (
     BL, BR, BULLET, DEST, DOT, EM, H, NAV_MODULES, TL, TR, V,
@@ -824,5 +825,12 @@ def interactive_status(initial_train: str | None = None, initial_day: int = 0) -
         return nav
 
     if state["data"]:
-        print_status_result(state["data"])
+        _coach = None
+        try:
+            _res = CoachPosition().get_coach_position(state["train_no"], _formation_station(state["data"]))
+            if _res and not _res.get("error"):
+                _coach = _res
+        except Exception:
+            _coach = None
+        print_status_result(state["data"], coach_data=_coach)
     return None

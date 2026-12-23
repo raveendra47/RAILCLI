@@ -1,22 +1,54 @@
 import json
+import re
 from datetime import datetime, date
 from src.services.live_status import LiveStatus
-from src.display.status import print_status_result, live_status_loop
+from src.services.coach_position import CoachPosition
+from src.display.status import print_status_result, live_status_loop, _formation_station
 from src.services.validators import validate_train, validate_date
+
+USAGE = "Usage: python main.py status <train> [date] [-w|--live] [--coach CODE]"
+
+
+def _fetch_coach(tnum, result, cache=None):
+    """Coach composition as marshalled from the current station (cached per station)."""
+    station = _formation_station(result)
+    if cache is not None and station and cache.get("station") == station:
+        return cache.get("data")
+    try:
+        data = CoachPosition().get_coach_position(tnum, station)
+    except Exception:
+        return None
+    if not data or data.get("error"):
+        return None
+    if cache is not None:
+        cache.update(station=station, data=data)
+    return data
 
 
 def cli_status(args):
     live = "-w" in args or "--live" in args
     args = [a for a in args if a not in ("-w", "--live")]
 
+    coach_code = ""
+    if "--coach" in args:
+        i = args.index("--coach")
+        if i + 1 >= len(args):
+            print(f"Error: --coach needs a value\n{USAGE}")
+            return
+        coach_code = args[i + 1].strip().upper()
+        if not re.fullmatch(r"[A-Z0-9]{1,5}", coach_code):
+            print(f"Error: coach code must be alphanumeric (e.g. B2)\n{USAGE}")
+            return
+        args = args[:i] + args[i + 2:]
+
     ls = LiveStatus()
     if len(args) < 1 or not args[0]:
-        print("Usage: python main.py status <train> [date] [-w|--live]")
+        print(USAGE)
         return
 
     ok, val = validate_train(args[0])
     if not ok:
-        print("Error: " + val + "\nUsage: python main.py status <train> [date] [-w|--live]")
+        print("Error: " + val + f"\n{USAGE}")
         return
     tnum = val
 
@@ -35,7 +67,9 @@ def cli_status(args):
         sd = 0
 
     if live:
-        live_status_loop(ls, tnum, start_day=int(sd))
+        cache = {}
+        live_status_loop(ls, tnum, start_day=int(sd), coach_code=coach_code,
+                         coach_fetcher=lambda res: _fetch_coach(tnum, res, cache))
         return
 
     result = ls.get_status(tnum, start_day=int(sd))
@@ -46,6 +80,9 @@ def cli_status(args):
         err = result.get("error", "Unknown error")
         print(json.dumps({"error": err}))
         return
-    print_status_result(result)
+    coach_data = _fetch_coach(tnum, result)
+    print_status_result(result, coach_data=coach_data, selected_coach=coach_code)
     print()
+    if coach_data:
+        result = {**result, "coach_position": coach_data}
     print(json.dumps(result, indent=2))

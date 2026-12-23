@@ -620,6 +620,8 @@ test("trains tab does not invent classes when static data has none", () => {
   assert.doesNotMatch(app, /classes\.length \? train\.classes : \["1A"/);
   assert.match(app, /Classes not listed for this train/);
   assert.match(app, /dt\.status !== "—"/);
+  assert.match(app, /AVAIL\.searchRoute\(fromCode, toCode, searchDate, searchQuota\)/);
+  assert.match(app, /date filter unavailable/);
 });
 
 test("state boundaries normalize Polygon/MultiPolygon with label points", () => {
