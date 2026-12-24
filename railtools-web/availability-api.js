@@ -273,25 +273,34 @@
       return new Date(value.getFullYear(), value.getMonth(), value.getDate());
     }
 
-    async function fetchSearchRoute(frm, to, targetDate, quota) {
+    // --- CHANGED: accepts forceRefresh to bypass upstream cache ---
+    async function fetchSearchRoute(frm, to, targetDate, quota, forceRefresh = false) {
       const params = new URLSearchParams({
         sourceStationCode: frm,
         destinationStationCode: to,
         dateOfJourney: apiDate(targetDate),
-        addAvailabilityCache: "true",
+        // forceRefresh -> false so ConfirmTkt performs a fresh enquiry
+        addAvailabilityCache: forceRefresh ? "false" : "true",
         excludeMultiTicketAlternates: "true",
         excludeBoostAlternates: "true",
         sortBy: "DEFAULT",
         enableNearby: "false",
         quota
       });
+      // Cache-buster: makes the URL unique so browser / CDN can't reuse
+      if (forceRefresh) params.set("_", String(Date.now()));
+
       const url = `${SEARCH_URL}?${params}`;
       let lastError = "";
       let payload = null;
 
       for (let attempt = 0; attempt <= retries; attempt++) {
         try {
-          const response = await fetchImpl(url, { headers: { Accept: "application/json" } });
+          const response = await fetchImpl(url, {
+            headers: { Accept: "application/json" },
+            // forceRefresh -> tell the browser not to serve a cached response
+            cache: forceRefresh ? "no-store" : "default"
+          });
           if (response.status === 200) {
             try {
               payload = await response.json();
@@ -361,7 +370,8 @@
       if (!forceRefresh && cached && Date.now() < cached.expiresAt) return cached.promise;
       if (forceRefresh) cache.delete(key);
 
-      const promise = fetchSearchRoute(frm, to, targetDate, q).then((result) => {
+      // --- CHANGED: pass forceRefresh down to fetchSearchRoute ---
+      const promise = fetchSearchRoute(frm, to, targetDate, q, forceRefresh).then((result) => {
         if (result.error) cache.delete(key);
         return result;
       }).catch((error) => {
@@ -372,7 +382,8 @@
       return promise;
     }
 
-    async function getAvailability(trainNo, fromStn, toStn, dateValue, classCode, quota = "GN", { days = 6 } = {}) {
+    // --- CHANGED: accept forceRefresh option, pass through to searchRoute ---
+    async function getAvailability(trainNo, fromStn, toStn, dateValue, classCode, quota = "GN", { days = 6, forceRefresh = false } = {}) {
       const tnum = String(trainNo || "").trim();
       const cls = String(classCode || "").trim().toUpperCase();
       const q = String(quota || "GN").trim().toUpperCase();
@@ -381,7 +392,7 @@
 
       const dayList = Array.from({ length: Math.max(1, days) }, (_, i) => addDays(startDate, i));
       const dayResults = await Promise.all(
-        dayList.map((day) => searchRoute(fromStn, toStn, day, q))
+        dayList.map((day) => searchRoute(fromStn, toStn, day, q, { forceRefresh }))
       );
 
       let firstError = null;
@@ -414,17 +425,29 @@
       };
     }
 
-    async function getAllClasses(trainNo, fromStn, toStn, dateValue, classes, quota = "GN") {
+    // --- CHANGED: accept forceRefresh option, pass through ---
+    async function getAllClasses(trainNo, fromStn, toStn, dateValue, classes, quota = "GN", { forceRefresh = false } = {}) {
       const entries = await Promise.all(
         (classes || []).map(async (cls) => [
           cls,
-          await getAvailability(trainNo, fromStn, toStn, dateValue, cls, quota)
+          await getAvailability(trainNo, fromStn, toStn, dateValue, cls, quota, { forceRefresh })
         ])
       );
       return Object.fromEntries(entries);
     }
 
-    return { searchRoute, getAvailability, getAllClasses, clearCache: () => cache.clear() };
+    // --- NEW: convenience helper — one-shot fresh fetch for a route ---
+    function refreshRoute(fromStn, toStn, dateValue, quota = "GN") {
+      return searchRoute(fromStn, toStn, dateValue, quota, { forceRefresh: true });
+    }
+
+    return {
+      searchRoute,
+      getAvailability,
+      getAllClasses,
+      refreshRoute,
+      clearCache: () => cache.clear()
+    };
   }
 
   return { createAvailabilityClient, shortformStatus, normalizeTrainItem, parseAvailEntry, SEARCH_URL };
