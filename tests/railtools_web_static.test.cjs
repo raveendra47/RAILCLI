@@ -829,3 +829,38 @@ test("PNR result renders the digital ticket (Concept 01)", () => {
   assert.doesNotMatch(css, /\.pnr-stub-/);
   assert.doesNotMatch(app, /pnr-stub-/);
 });
+
+test("trains + seats shows running days (frequency pill + day strip)", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const app = read("railtools-web/app.js");
+  const css = read("railtools-web/styles.css");
+  const availApi = read("railtools-web/availability-api.js");
+
+  // The availability client already parses ConfirmTKT runningDays.
+  assert.match(availApi, /running_days: String\(trainRaw\.runningDays/);
+  assert.match(availApi, /run_days: runningDaysDict\(trainRaw\.runningDays\)/);
+
+  // Direct-train search merges run days from the live route result.
+  assert.match(app, /run_days: live\.run_days, running_days: live\.running_days/);
+
+  // Shared helpers: frequency from rrRunDays, pill + M T W T F S S strip,
+  // and the searched-date weekday marker.
+  assert.match(app, /function runsInfo\(trainLike\)/);
+  assert.match(app, /function runsHtml\(trainLike, selectedWeekday = -1\)/);
+  assert.match(app, /class="runs-pill"/);
+  assert.match(app, /class="runs-strip"/);
+  assert.match(app, /function weekdayMonFirst\(isoDate\)/);
+  assert.match(app, /runsHtml\(train, selectedWeekday\)/);
+
+  // No run data (static-only fallback) renders nothing.
+  assert.match(app, /if \(!info\) return "";/);
+
+  // Connection legs get slots filled from one grouped searchRoute per
+  // unique (from, to, legDate) pair.
+  assert.match(app, /data-runs-slot/);
+  assert.match(app, /slot\.innerHTML = runsHtml\(live, weekdayMonFirst\(date\)\)/);
+
+  assert.match(css, /\.runs-pill \{/);
+  assert.match(css, /\.runs-strip i\.is-on/);
+  assert.match(css, /\.runs-strip i\.is-selected/);
+});

@@ -2855,6 +2855,45 @@
     return (h ? Number(h[1]) * 60 : 0) + (m ? Number(m[1]) : 0) || 99999;
   }
 
+  /* ---------- RUNNING DAYS (Trains + Seats) ---------- */
+  const RUN_DAYS_ORDER = ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"];
+  const RUN_DAY_LETTER = ["M", "T", "W", "T", "F", "S", "S"];
+
+  function runsInfo(trainLike) {
+    if (!trainLike) return null;
+    let active = null;
+    const dict = trainLike.run_days;
+    if (dict && typeof dict === "object" && !Array.isArray(dict)) {
+      active = RUN_DAYS_ORDER.map((d) => Boolean(dict[d] || dict[d[0] + d.slice(1).toLowerCase()]));
+    }
+    if (!active || !active.some(Boolean)) {
+      const raw = String(trainLike.running_days || "");
+      if (/^[01]{7}$/.test(raw)) active = [...raw].map((c) => c === "1");
+    }
+    if (!active || !active.some(Boolean)) return null;
+    const dayNames = RUN_DAYS_ORDER.filter((_, i) => active[i]).map((d) => d[0] + d.slice(1).toLowerCase());
+    const { days, freq } = rrRunDays(dayNames);
+    return { active, days, freq };
+  }
+
+  function runsHtml(trainLike, selectedWeekday = -1) {
+    const info = runsInfo(trainLike);
+    if (!info) return "";
+    const letters = RUN_DAY_LETTER.map((letter, i) => {
+      const cls = [info.active[i] ? "is-on" : "", i === selectedWeekday ? "is-selected" : ""].filter(Boolean).join(" ");
+      return `<i${cls ? ` class="${cls}"` : ""}>${letter}</i>`;
+    }).join("");
+    const title = `Runs on ${info.days.join(", ")}`;
+    return `<span class="runs-pill" title="${esc(title)}" aria-label="${esc(title)}">${esc(info.freq)}</span><span class="runs-strip" aria-hidden="true">${letters}</span>`;
+  }
+
+  function weekdayMonFirst(isoDate) {
+    const match = String(isoDate || "").match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (!match) return -1;
+    const day = new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3])).getDay();
+    return (day + 6) % 7;
+  }
+
   function renderTrainsResults(search) {
     const result = $("trains-result");
     const rawList = [...(search.trains || [])];
@@ -2874,6 +2913,7 @@
 
     const activeDate = () => $("trains-date")?.value || search.date || tomorrowDateValue();
     const activeQuota = () => $("trains-quota")?.value || search.quota || "GN";
+    const selectedWeekday = weekdayMonFirst(activeDate());
 
     result.innerHTML = `<div class="boarding-card">
       <div class="boarding-head">
@@ -2903,6 +2943,7 @@
                     <button type="button" class="train-no-pill" data-open-fare="${esc(train.train_number)}" title="Open in Fare calculator">${esc(train.train_number)}</button>
                     <strong>${esc(train.train_name)}</strong>
                     ${train.category ? `<span class="status-badge badge-info">${esc(train.category)}</span>` : ""}
+                    ${runsHtml(train, selectedWeekday)}
                   </div>
                 </div>
 
@@ -3036,7 +3077,12 @@
         if (token !== trainsReqToken) return;
         const byTrain = route.by_train || {};
         if (!route.error && Object.keys(byTrain).length) {
-          trainsToShow = trains.filter((t) => byTrain[t.train_number]);
+          trainsToShow = trains
+            .filter((t) => byTrain[t.train_number])
+            .map((t) => {
+              const live = byTrain[t.train_number];
+              return { ...t, run_days: live.run_days, running_days: live.running_days };
+            });
         } else {
           dateFilterNote = " — showing all trains (date filter unavailable)";
         }
@@ -3061,6 +3107,28 @@
           if (token !== trainsReqToken) return;
           if (!conns.length) { mount.remove(); return; }
           mount.innerHTML = renderConnections(conns, searchDate);
+          (async () => {
+            const slots = [...mount.querySelectorAll("[data-runs-slot]")];
+            if (!slots.length) return;
+            const groups = new Map();
+            slots.forEach((slot) => {
+              const key = `${slot.dataset.from}|${slot.dataset.to}|${slot.dataset.date}`;
+              if (!groups.has(key)) groups.set(key, []);
+              groups.get(key).push(slot);
+            });
+            await Promise.all([...groups.entries()].map(async ([key, groupSlots]) => {
+              const [from, to, date] = key.split("|");
+              try {
+                const route = await AVAIL.searchRoute(from, to, date, searchQuota);
+                if (token !== trainsReqToken || route.error) return;
+                const byTrain = route.by_train || {};
+                groupSlots.forEach((slot) => {
+                  const live = byTrain[slot.dataset.train];
+                  if (live) slot.innerHTML = runsHtml(live, weekdayMonFirst(date));
+                });
+              } catch { /* keep the slot empty */ }
+            }));
+          })();
           mount.querySelectorAll("[data-conn-cls]").forEach((button) => {
             button.addEventListener("click", () => {
               const card = button.closest(".train-item");
@@ -3099,6 +3167,7 @@
           <span class="train-no-pill">${esc(leg.train_number)}</span>
           <strong>${esc(leg.train_name)}</strong>
           ${leg.category ? `<span class="status-badge badge-info">${esc(leg.category)}</span>` : ""}
+          <span class="runs-slot" data-runs-slot data-train="${esc(leg.train_number)}" data-from="${esc(leg.from_station)}" data-to="${esc(leg.to_station)}" data-date="${legDate}"></span>
           <span style="margin-left:8px">${esc(leg.from_departure || leg.from_arrival)} ${esc(leg.from_station)} → ${esc(leg.to_arrival || leg.to_departure)} ${esc(leg.to_station)}</span>
         </div>
         <div class="chip-row" style="margin-top:8px">
