@@ -5,10 +5,12 @@
 })(typeof globalThis === "undefined" ? this : globalThis, function () {
   "use strict";
 
-  // JS port of src/services/seat_availability.py (ConfirmTkt route search).
-  // The search endpoint allows cross-origin reads (access-control-allow-origin: *),
-  // so no proxy is needed; a plain fetch with no custom headers is used.
   const SEARCH_URL = "https://cttrainsapi.confirmtkt.com/api/v1/trains/search";
+
+  const FETCH_AVAILABILITY_HOSTS = [
+    "https://cttrainsapi.confirmtkt.com",
+    "https://securedapi.confirmtkt.com"
+  ];
 
   const STATUS_SHORT = {
     "NOT AVAILABLE": "REGRET",
@@ -273,13 +275,11 @@
       return new Date(value.getFullYear(), value.getMonth(), value.getDate());
     }
 
-    // --- CHANGED: accepts forceRefresh to bypass upstream cache ---
     async function fetchSearchRoute(frm, to, targetDate, quota, forceRefresh = false) {
       const params = new URLSearchParams({
         sourceStationCode: frm,
         destinationStationCode: to,
         dateOfJourney: apiDate(targetDate),
-        // forceRefresh -> false so ConfirmTkt performs a fresh enquiry
         addAvailabilityCache: forceRefresh ? "false" : "true",
         excludeMultiTicketAlternates: "true",
         excludeBoostAlternates: "true",
@@ -287,10 +287,9 @@
         enableNearby: "false",
         quota
       });
-      // Cache-buster: makes the URL unique so browser / CDN can't reuse
       if (forceRefresh) params.set("_", String(Date.now()));
-
       const url = `${SEARCH_URL}?${params}`;
+
       let lastError = "";
       let payload = null;
 
@@ -298,7 +297,6 @@
         try {
           const response = await fetchImpl(url, {
             headers: { Accept: "application/json" },
-            // forceRefresh -> tell the browser not to serve a cached response
             cache: forceRefresh ? "no-store" : "default"
           });
           if (response.status === 200) {
@@ -370,62 +368,260 @@
       if (!forceRefresh && cached && Date.now() < cached.expiresAt) return cached.promise;
       if (forceRefresh) cache.delete(key);
 
-      // --- CHANGED: pass forceRefresh down to fetchSearchRoute ---
-      const promise = fetchSearchRoute(frm, to, targetDate, q, forceRefresh).then((result) => {
-        if (result.error) cache.delete(key);
-        return result;
-      }).catch((error) => {
-        cache.delete(key);
-        return { error: String(error && error.message ? error.message : error), trains: [], by_train: {} };
-      });
+      const promise = fetchSearchRoute(frm, to, targetDate, q, forceRefresh)
+        .then((result) => {
+          if (result.error) cache.delete(key);
+          return result;
+        })
+        .catch((error) => {
+          cache.delete(key);
+          return { error: String(error && error.message ? error.message : error), trains: [], by_train: {} };
+        });
       cache.set(key, { promise, expiresAt: Date.now() + cacheTtlMs });
       return promise;
     }
 
-    // --- CHANGED: accept forceRefresh option, pass through to searchRoute ---
-    async function getAvailability(trainNo, fromStn, toStn, dateValue, classCode, quota = "GN", { days = 6, forceRefresh = false } = {}) {
-      const tnum = String(trainNo || "").trim();
-      const cls = String(classCode || "").trim().toUpperCase();
-      const q = String(quota || "GN").trim().toUpperCase();
-      const startDate = parseDateInput(dateValue);
-      if (!startDate) return { error: `Invalid date: ${dateValue}`, class: cls, quota: q };
+    // ============================================================
+    // fetchAvailability (POST) — returns avlDayList for the 6-day grid
+    // ============================================================
+    function parseAvlDayListPayload(payload, startDate, days, cls) {
+      if (!payload || typeof payload !== "object") {
+        return { error: "Invalid fetchAvailability response" };
+      }
+      const dataNode = payload.data && typeof payload.data === "object" ? payload.data : payload;
+      if (!dataNode || typeof dataNode !== "object") {
+        return { error: "Invalid fetchAvailability data" };
+      }
+      const errMsg = String(dataNode.errorMessage || payload.errorMessage || payload.message || "").trim();
+      const list = Array.isArray(dataNode.avlDayList) ? dataNode.avlDayList : null;
+      if (!list || !list.length) {
+        if (errMsg) return { error: errMsg };
+        return { error: "No avlDayList in response" };
+      }
 
-      const dayList = Array.from({ length: Math.max(1, days) }, (_, i) => addDays(startDate, i));
-      const dayResults = await Promise.all(
-        dayList.map((day) => searchRoute(fromStn, toStn, day, q, { forceRefresh }))
+      const timestamp = String(dataNode.timeStamp || "").trim();
+      const fromCache = Number(dataNode.fromCache) === 1 || dataNode.fromCache === true;
+      const fareInfo = dataNode.fareInfo && typeof dataNode.fareInfo === "object" ? dataNode.fareInfo : {};
+      const defaultFare = parseIntSafe(
+        fareInfo.totalFare ?? fareInfo.totalCollectibleAmount ?? fareInfo.baseFare,
+        0
       );
 
-      let firstError = null;
-      let anyOk = false;
-      let trainMeta = null;
-      const dates = dayResults.map((res, i) => {
-        const day = dayList[i];
-        if (res.error) {
-          if (firstError === null) firstError = res.error;
-          return { ...emptyTile(day, String(res.error)), status: "ERR" };
+      const byDate = {};
+      for (const item of list) {
+        if (!item || typeof item !== "object") continue;
+        const rawDate = String(
+          item.availablityDate || item.availabilityDate || item.dateOfJourney || ""
+        ).trim();
+        if (rawDate) byDate[rawDate] = item;
+      }
+
+      const dayList = Array.from({ length: Math.max(1, days) }, (_, i) => addDays(startDate, i));
+      const dates = dayList.map((d) => {
+        const key = plainDate(d);
+        const item = byDate[key];
+        if (!item) return emptyTile(d, "NO DATA");
+
+        const rawStatus = String(
+          item.availablityStatus || item.availabilityStatus || item.availabilityDisplayName || ""
+        ).trim();
+        const displayName = String(item.availabilityDisplayName || "").trim();
+        const short = shortformStatus(rawStatus || displayName);
+
+        const pctRaw = item.predictionPercentage;
+        let pct = null;
+        if (pctRaw !== undefined && pctRaw !== null && pctRaw !== "") {
+          const n = Number(pctRaw);
+          if (Number.isFinite(n)) pct = Math.trunc(n);
         }
-        anyOk = true;
-        const trainObj = (res.by_train || {})[tnum];
-        if (!trainObj) return emptyTile(day, "TRAIN NOT RUNNING");
-        if (!trainMeta) trainMeta = trainObj;
-        const entry = (trainObj.availability || {})[cls];
-        return entry ? { ...entry } : emptyTile(day, "CLASS NOT OFFERED");
+
+        let seatCount = null;
+        const cm = short.match(/(\d+)/);
+        if ((short.startsWith("AVBL") || short.startsWith("CURR")) && cm) {
+          seatCount = parseInt(cm[1], 10);
+        }
+
+        const fare = parseIntSafe(item.fare ?? defaultFare, defaultFare);
+
+        return {
+          date: key,
+          date_label: dateLabel(d),
+          status: short,
+          raw_status: rawStatus || displayName,
+          seat_count: seatCount,
+          cp_percentage: pct,
+          cp_perc: pct !== null ? `${pct}%` : "",
+          cp_prob: String(item.predictionDisplayName || item.prediction || ""),
+          confirm_status: String(item.confirmTktStatus || ""),
+          cache_time: timestamp,
+          from_cache: fromCache,
+          ticket_fare: fare,
+          catering_charge: 0,
+          total_fare: fare
+        };
       });
 
-      if (!anyOk && firstError) return { error: firstError, class: cls, quota: q };
+      return {
+        dates,
+        train_name: String(dataNode.trainName || "").trim(),
+        from_stn_name: String(dataNode.fromStationName || "").trim(),
+        to_stn_name: String(dataNode.toStationName || "").trim(),
+        cache_time: timestamp,
+        from_cache: fromCache,
+        distance_km: parseIntSafe(dataNode.distance, 0),
+        fare_info: fareInfo
+      };
+    }
+
+    async function fetchAvailabilitySixDays(tnum, frm, to, startDate, cls, quota, days) {
+      const params = new URLSearchParams({
+        trainNo: tnum,
+        travelClass: cls,
+        quota,
+        sourceStationCode: frm,
+        destinationStationCode: to,
+        dateOfJourney: apiDate(startDate),
+        enableTG: "false",
+        tGPlan: "",
+        showTGPrediction: "false",
+        tgColor: "DEFAULT",
+        showPredictionGlobal: "true",
+        showNewMealOptions: "true",
+        showNewAlternates: "false",
+        showNewAltText: "true",
+        _: String(Date.now())
+      });
+
+      let lastError = "";
+      for (const host of FETCH_AVAILABILITY_HOSTS) {
+        const url = `${host}/api/v1/availability/fetchAvailability?${params}`;
+        for (let attempt = 0; attempt <= retries; attempt++) {
+          try {
+            const response = await fetchImpl(url, {
+              method: "POST",
+              headers: { Accept: "application/json", "Content-Type": "application/json" },
+              cache: "no-store"
+            });
+            if (response.status === 200) {
+              let payload = null;
+              try {
+                payload = await response.json();
+              } catch {
+                lastError = "Invalid JSON response";
+              }
+              if (payload && typeof payload === "object") {
+                const parsed = parseAvlDayListPayload(payload, startDate, days, cls);
+                if (parsed.error) {
+                  lastError = parsed.error;
+                } else {
+                  return parsed;
+                }
+              }
+            } else {
+              lastError = `ConfirmTkt fetchAvailability HTTP ${response.status}`;
+              if (!RETRYABLE.has(response.status)) break;
+            }
+          } catch (e) {
+            lastError = `Request failed: ${e && e.message ? e.message : e}`;
+          }
+          if (attempt < retries) await sleep(retryDelayMs);
+        }
+      }
+      return { fallback: true, error: lastError || "fetchAvailability failed" };
+    }
+
+    async function getAvailability(trainNo, fromStn, toStn, dateValue, classCode, quota = "GN", { days = 6, forceRefresh = false } = {}) {
+      const tnum = String(trainNo || "").trim();
+      const c = String(classCode || "").trim().toUpperCase();
+      const q = String(quota || "GN").trim().toUpperCase();
+      const frm = String(fromStn || "").trim().toUpperCase();
+      const to = String(toStn || "").trim().toUpperCase();
+      const sd = parseDateInput(dateValue);
+      if (!sd) return { error: `Invalid date: ${dateValue}`, class: c, quota: q };
+
+      const dayList = Array.from({ length: Math.max(1, days) }, (_, i) => addDays(sd, i));
+
+      if (forceRefresh) {
+        // Primary: single POST to fetchAvailability -> avlDayList
+        const direct = await fetchAvailabilitySixDays(tnum, frm, to, sd, c, q, days);
+        if (direct && !direct.fallback && Array.isArray(direct.dates)) {
+          return {
+            train_number: tnum,
+            train_name: direct.train_name || "",
+            from_stn_name: direct.from_stn_name || "",
+            to_stn_name: direct.to_stn_name || "",
+            class: c,
+            quota: q,
+            run_days: {},
+            from_cache: direct.from_cache,
+            cache_time: direct.cache_time,
+            dates: direct.dates
+          };
+        }
+
+        // Fallback: searchRoute force-refresh (per day)
+        const dr = await Promise.all(
+          dayList.map((d) => searchRoute(fromStn, toStn, d, q, { forceRefresh: true }))
+        );
+        let fe = null, aok = false, tm = null;
+        const dates = dr.map((r, i) => {
+          const d = dayList[i];
+          if (r.error) {
+            if (fe === null) fe = r.error;
+            return { ...emptyTile(d, String(r.error)), status: "ERR" };
+          }
+          aok = true;
+          const to2 = (r.by_train || {})[tnum];
+          if (!to2) return emptyTile(d, "TRAIN NOT RUNNING");
+          if (!tm) tm = to2;
+          const e = (to2.availability || {})[c];
+          return e ? { ...e } : emptyTile(d, "CLASS NOT OFFERED");
+        });
+        if (!aok && fe) return { error: fe, class: c, quota: q };
+        return {
+          train_number: tnum,
+          train_name: tm?.train_name || "",
+          from_stn_name: tm?.from_stn_name || "",
+          to_stn_name: tm?.to_stn_name || "",
+          class: c,
+          quota: q,
+          run_days: tm?.run_days || {},
+          dates
+        };
+      }
+
+      // Normal path: searchRoute (cached)
+      const dr = await Promise.all(
+        dayList.map((d) => searchRoute(fromStn, toStn, d, q, { forceRefresh: false }))
+      );
+      let fe = null, aok = false, tm = null;
+      const dates = dr.map((r, i) => {
+        const d = dayList[i];
+        if (r.error) {
+          if (fe === null) fe = r.error;
+          return { ...emptyTile(d, String(r.error)), status: "ERR" };
+        }
+        aok = true;
+        const to2 = (r.by_train || {})[tnum];
+        if (!to2) return emptyTile(d, "TRAIN NOT RUNNING");
+        if (!tm) tm = to2;
+        const e = (to2.availability || {})[c];
+        return e ? { ...e } : emptyTile(d, "CLASS NOT OFFERED");
+      });
+
+      if (!aok && fe) return { error: fe, class: c, quota: q };
       return {
         train_number: tnum,
-        train_name: trainMeta?.train_name || "",
-        from_stn_name: trainMeta?.from_stn_name || "",
-        to_stn_name: trainMeta?.to_stn_name || "",
-        class: cls,
+        train_name: tm?.train_name || "",
+        from_stn_name: tm?.from_stn_name || "",
+        to_stn_name: tm?.to_stn_name || "",
+        class: c,
         quota: q,
-        run_days: trainMeta?.run_days || {},
+        run_days: tm?.run_days || {},
         dates
       };
     }
 
-    // --- CHANGED: accept forceRefresh option, pass through ---
     async function getAllClasses(trainNo, fromStn, toStn, dateValue, classes, quota = "GN", { forceRefresh = false } = {}) {
       const entries = await Promise.all(
         (classes || []).map(async (cls) => [
@@ -436,7 +632,6 @@
       return Object.fromEntries(entries);
     }
 
-    // --- NEW: convenience helper — one-shot fresh fetch for a route ---
     function refreshRoute(fromStn, toStn, dateValue, quota = "GN") {
       return searchRoute(fromStn, toStn, dateValue, quota, { forceRefresh: true });
     }
@@ -450,5 +645,35 @@
     };
   }
 
-  return { createAvailabilityClient, shortformStatus, normalizeTrainItem, parseAvailEntry, SEARCH_URL };
+  let _lastClient = null;
+
+  function _trackedCreate(opts) {
+    const client = createAvailabilityClient(opts);
+    _lastClient = client;
+    return client;
+  }
+
+  const factory = {
+    createAvailabilityClient: _trackedCreate,
+    shortformStatus,
+    normalizeTrainItem,
+    parseAvailEntry,
+    SEARCH_URL,
+    __getLastClient: () => _lastClient,
+    __seatRefreshReady: true
+  };
+
+  ["searchRoute", "getAvailability", "getAllClasses", "refreshRoute", "clearCache"]
+    .forEach((name) => {
+      Object.defineProperty(factory, name, {
+        configurable: true,
+        enumerable: false,
+        get() {
+          const c = _lastClient;
+          return c && typeof c[name] === "function" ? c[name].bind(c) : undefined;
+        }
+      });
+    });
+
+  return factory;
 });
