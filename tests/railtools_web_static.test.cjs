@@ -681,6 +681,7 @@ test("pnr input is round circles without 3-7 grouping, ticket result has no bran
   assert.doesNotMatch(html, /pnr-sep/);
   assert.match(css, /\.pnr-slot \{[^}]*border-radius:\s*50%/s);
   assert.match(css, /\.pnr-slot\.is-next/);
+  assert.match(css, /\.pnr-info-card \{[^}]*padding/);
   assert.match(app, /refreshPnrNext/);
   assert.match(app, /pnr-ticket/);
   assert.doesNotMatch(app, /Powered by|ConfirmTKT returned|Could not reach ConfirmTKT|ConfirmTKT sent/);
