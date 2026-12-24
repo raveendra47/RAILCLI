@@ -54,15 +54,29 @@ Pick your platform:
   <tr>
     <td valign="top">
       <h3>🎫 PNR</h3>
-      PNR status and optional PNR watch notifications.
+      PNR status as a digital ticket with journey timeline, coach/berth, chart and fare — plus optional watch notifications.
     </td>
     <td valign="top">
       <h3>🔎 Search</h3>
-      Trains-between-stations search and seat availability.
+      Trains-between-stations search (with running days) and seat availability.
     </td>
     <td valign="top">
       <h3>🖥️ Two interfaces</h3>
       Interactive terminal interface and JSON CLI output.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>💺 Coach Position</h3>
+      Engine-to-guard rake with per-station formations and your coach highlighted (CLI <code>--coach</code>, TUI, and the web Live tab).
+    </td>
+    <td valign="top">
+      <h3>🌐 RailTools Web</h3>
+      Static web app (deployed to GitHub Pages on push to <code>main</code>): fare, refund, PNR ticket, station boards, live train map, and trains + seats with connections.
+    </td>
+    <td valign="top">
+      <h3>📅 Running Days</h3>
+      Daily / weekly frequency pill and Mon–Sun strip on every train in Trains + Seats.
     </td>
   </tr>
 </table>
@@ -95,7 +109,7 @@ flowchart LR
 
 - Python 3.10 or newer
 - Windows PowerShell is used by the included setup examples
-- Dependencies installed from `requirements.txt`, when present
+- Pinned dependencies installed from `requirements.txt`
 
 ## Quick Start
 
@@ -128,6 +142,7 @@ python main.py
 | See a station's departures/arrivals | `python main.py station DJ 12` |
 | Find trains between two stations | `python main.py trains DJ GHUM` |
 | Look up a PNR | `python main.py pnr <10-digit-pnr>` |
+| See a train's coach rake | `python main.py coach 15910 --rake --coach B4` |
 
 <details open>
 <summary><b>💳 Fare calculation</b></summary>
@@ -289,8 +304,14 @@ Review apply reports and backups before committing large dataset changes.
 ## Tests
 
 ```powershell
-python -m unittest discover -s tests
+# Python suites (fare, live services, live server, coach, PNR alerts)
+python -m pytest tests/test_fare_calculator.py tests/test_live_services.py tests/test_live_server.py tests/test_coach_position.py tests/test_pnr_alert.py -q
+
+# RailTools web suite
+node --test tests/railtools_web_static.test.cjs
 ```
+
+Both suites also run in CI (`.github/workflows/test.yml`) on every push and pull request.
 
 ## Architecture
 

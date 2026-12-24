@@ -41,7 +41,7 @@ Two dispatch paths:
 | `python main.py fare <train> …` | CLI | `json.dumps()` |
 | `python main.py` (no args) | Interactive | `rich` Panels / TUI |
 
-Interactive runs a `while True` loop: `rounded_menu()` choice → `interactive_*()` → `pause_prompt()` → loop.
+Interactive runs a `while True` loop: the custom `_run_launcher()` prompt_toolkit screen (module menu, recent/saved pane, alert-channel toggles, Ctrl+K command palette) chooses a module → `interactive_*()` → `pause_prompt()` → loop. Modules can also jump to each other (e.g. PNR ticket → Coach Position → Live Train Status) via pending actions.
 
 ---
 
@@ -59,6 +59,7 @@ Each CLI function receives `sys.argv[2:]`, validates via `src/services/validator
 | `cli_trains(args)` | `python main.py trains <from> <to> [category]` | `TrainsBetweenStations.find_trains()` |
 | `cli_peak(args)` | `python main.py peak <train>` | `FareCalculator.peak_lean_summary()` |
 | `cli_pnr(args)` | `python main.py pnr <number> [--watch]` | `PNRLookup` + optional `watch_pnr()` |
+| `cli_coach(args)` | `python main.py coach <train> [--station CODE] [--coach CODE] [--rake]` | `CoachPosition.get_coach_position()` |
 
 Validators all return `(bool, value_or_error)` tuples. Errors print a message with usage hint and exit.
 
@@ -75,6 +76,8 @@ Uses `prompt_toolkit` (custom `rounded_menu`, `multi_column_select`, `_date_pick
 | `interactive_status()` | Train (5-digit), date (today/yesterday/day-before) | `questionary.select` |
 | `interactive_station()` | Station code, time window (12/6/4/2h) | `questionary.select` |
 | `interactive_trains()` | From/to station (autocomplete), date, quota | `_station_pair_prompt` (with `StationCompleter`), `_date_picker`, `_quota_dropdown` |
+| `interactive_pnr()` | 10-digit PNR, optional watch (interval/trigger/channels) | `multi_column_select`, `questionary` |
+| `interactive_coach()` | Train, optional station/coach highlight | `questionary.select`, date/station prompts |
 
 `interactive_trains()` is the most complex: shows a table of matching trains, lets user pick one, then batch-fetches availability across classes × quotas via `ThreadPoolExecutor(5)` with `rich.progress` bar.
 
@@ -127,7 +130,8 @@ Jan_Shatabdi → Jan_Shatabdi table
 Mail/Express AC → Mail_Express_AC table
 Mail/Express NonAC → Mail_Express_NonAC table
 Ordinary → Ordinary_NonSuburban table
-Humsafar/Mahamana → Humsafar table (identical tables)
+Humsafar → Humsafar table (SL, 3A only)
+Mahamana → Mahamana table
 Garib Rath → Garib_Rath table
 Antyodaya → Antyodaya table
 Amrit Bharat → Amrit_Bharat table
@@ -141,7 +145,7 @@ AC Vistadome (EV) → AC_Vistadome table
 - "NAMO BHARAT" → Namo_Bharat_RRTS table
 - "TEJAS" (in Rajdhani) → Tejas_Rajdhani table
 - "ANTYODAYA" → Antyodaya table
-- "MAHAMANA" → Mahamana table (same as Humsafar)
+- "MAHAMANA" → Mahamana table
 
 ### CancellationCalculator (`refund.py`)
 
@@ -223,6 +227,24 @@ Valid seat quotas: `GN`, `TQ`, `LD`, `SS`, `PH`, `DP`. The fare calculator uses 
 
 `GET /api/fare` adds `peak_lean` when any class on the train has peak/lean slabs. That object is the same mid-route sample `peak` prints: class, fare table, peak fare, lean fare.
 
+### PNRLookup (`pnr_lookup.py`)
+
+```python
+class PNRLookup:
+    def get_pnr_data(pnr) → dict   # ConfirmTKT ctpro/mweb, GET /api/v1/pnr fallback
+```
+
+Parses the ConfirmTKT node (`_parse_confirmtkt_node`): train, stations (`"CODE | Name"`), journey date, class/quota, chart-prepared flag, and per-passenger booking/current status (`norm_status`/`norm_kind`: CNF/RAC/WL/CAN), coach/berth (stripped for WL, berth stripped for RAC), and WL/RAC confirmation predictions. `pnr_alert.py` adds watching: transition detection (`find_transitions`, triggers `rac_to_cnf`/`to_cnf`/`any_change`) with console/Telegram/email notifiers and persisted state.
+
+### CoachPosition (`coach_position.py`)
+
+```python
+class CoachPosition:
+    def get_coach_position(train_no, station_code="") → dict
+```
+
+Fetches RailRadar's keyless coaches backend and normalizes the rake (`kind_for`, `detect_rake_profile`: standard/push-pull/vande-bharat aero ends, front/rear locos). Per-station formations flip at reversal stations (`select_formation`). Used by `cli_coach`, `interactive_coach`, and the `--coach` flag on live status (highlight your coach, optionally with platform-layout rendering from `platform_layout.py`).
+
 ---
 
 ## Layer 4: Display (`src/display/`)
@@ -250,6 +272,12 @@ All output via `_rich_console` (a `rich.console.Console(file=sys.__stdout__, for
 | `_prompt_payment()` | Three-step: mode → payment type → gateway selection, gateway filtered by mode |
 
 ---
+
+## Web — RailTools
+
+`railtools-web/` is a dependency-free static PWA (vanilla JS: `app.js`, `static-api.js` fare/refund/trains engine, `availability-api.js`, `live-train-api.js`, `coach-position.js`, `map-view.js`) with seven tabs: Fare, Refund, PNR Status (digital-ticket result), Station board, Station Info, Live Train, and Trains + Seats (direct trains with running-days pill/strip, plus 1-connection itineraries). `scripts/build_railtools_pages.py` generates the static data shards (train index/shards, station shards, map geometry, config) into `.pages-build/`; `.github/workflows/deploy-railtools-web.yml` builds and deploys that to GitHub Pages on push to `main`. Live data comes from the same third-party APIs the CLI uses (ConfirmTKT, RailRadar, RailYatri), called directly from the browser.
+
+`live_server.py` is the optional local bridge (port 8765) serving the legacy `web/` frontend plus `/api/catalog|train|station|fare|refund|trains|availability|live|station-live|pnr` JSON endpoints over the Python services. `live-api/api/` holds serverless station/coach handlers, and `cloudflare-coach-worker/` is a small CORS/proxy worker for the coach endpoint. Tests: `node --test tests/railtools_web_static.test.cjs` and the Python suites under `tests/` (CI: `.github/workflows/test.yml`).
 
 ## Data Storage
 
@@ -320,6 +348,8 @@ Loaded once, held in memory for the lifetime of the service instance. No databas
 | RailYatri Live Status | `GET www.railyatri.in/live-train-status/{no}` | `LiveStatus` | None (cloudscraper) |
 | RailYatri Seat Availability | `GET sa.railyatri.in/api/v3/seat/availability/{train}/{date}/{from}/{to}/{class}/{quota}.json` | `SeatAvailability` | `user_id=-2345434` (hardcoded) |
 | erail.in Station Live | `GET erail.in/station-live/{CODE}` | `StationLive` | None (requests + Chrome UA) |
+| ConfirmTKT PNR | `POST cttrainsapi.confirmtkt.com/api/v2/ctpro/mweb/{pnr}` | `PNRLookup` | None (browser-like headers) |
+| RailRadar Coaches | `GET railradar.in/app/v1/trains/{no}/coaches` | `CoachPosition` / web `coach-position.js` | None |
 
 All three are read-only with no authentication tokens, no captcha, no CSRF dance.
 
@@ -419,17 +449,17 @@ Flat charges and percentage rates per class in `surcharges.json["cancellation"]`
 main.py
   ├── src.services.ui           (rounded_menu, _make_output, pause_prompt)
   ├── src.services.banner       (show_banner)
-  ├── src.cli.*                 (8 CLI handlers, including peak and pnr)
-  ├── src.interactive.*         (6 interactive handlers, including pnr)
+  ├── src.cli.*                 (9 CLI handlers, including peak, pnr and coach)
+  ├── src.interactive.*         (7 interactive handlers, including pnr and coach)
   └── live_server.py            (web UI on :8765; same services)
 
 src/cli/*.py
-  ├── src.services.*            (all 6 service classes)
+  ├── src.services.*            (all service classes)
   ├── src.services.validators   (14 validate_* functions)
   └── src.display.*             (print_* functions)
 
 src/interactive/*.py
-  ├── src.services.*            (all 6 service classes)
+  ├── src.services.*            (all service classes)
   ├── src.display.*             (print_* functions)
   ├── src.services.ui           (widget helpers)
   └── src.services.validators

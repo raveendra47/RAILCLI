@@ -1,11 +1,12 @@
 import json
 import unittest
-from unittest.mock import MagicMock, patch
+from datetime import date
+from unittest.mock import MagicMock, PropertyMock, patch
 import requests
 
 from src.services.live_status import LiveStatus
 from src.services.station_live import StationLive
-from src.services.seat_availability import SeatAvailability, _shortform
+from src.services.seat_availability import SeatAvailability, _normalize_train_item, _shortform
 
 
 class TestLiveStatus(unittest.TestCase):
@@ -277,44 +278,52 @@ class TestSeatAvailability(unittest.TestCase):
 
     def test_get_availability_parses_dates_and_handles_null_date_format(self):
         sa = SeatAvailability()
-        payload = {
-            "train_name": "Cocanada SF Express",
-            "from_stn_name": "BEGAMPET",
-            "to_stn_name": "TANUKU",
-            "run_days": {"MON": True},
-            "seat_availibility": [
-                {
-                    "Date (DD-MM-YYYY)": "09-12-2026",
-                    "date_format": None,
-                    "availablity_status": "GNWL 5/WL 4",
-                    "seat_avl": 4,
-                    "ticket_fare": 785,
-                    "catering_charge": 0,
-                    "total_fare": 785,
+        raw = {
+            "trainNumber": "12776",
+            "trainName": "Cocanada SF Express",
+            "fromStnCode": "BMT",
+            "toStnCode": "TNKU",
+            "fromStnName": "BEGAMPET",
+            "toStnName": "TANUKU",
+            "runningDays": "1000000",
+            "avlClasses": ["3E"],
+            "availabilityCache": {
+                "3E": {
+                    "availability": "GNWL 5/WL 4",
+                    "availabilityDisplayName": "GNWL 5/WL 4",
+                    "fare": 785,
+                    "quota": "GN",
                 }
-            ],
+            },
         }
-        with patch.object(sa, "_query", return_value=payload):
+        norm = _normalize_train_item(raw, date(2026, 12, 9), "GN")
+        route_result = {"error": None, "trains": [norm], "by_train": {"12776": norm}}
+        with patch.object(sa, "search_route", return_value=route_result):
             res = sa.get_availability("12776", "2026-12-09", "BMT", "TNKU", "3E", "GN")
         self.assertEqual(res["train_name"], "Cocanada SF Express")
         self.assertEqual(res["dates"][0]["status"], "WL 4")
-        self.assertEqual(res["dates"][0]["date_label"], "")
+        self.assertEqual(res["dates"][0]["date_label"], "09 Dec")
         self.assertEqual(res["dates"][0]["total_fare"], 785)
+        self.assertTrue(res["run_days"]["MON"])
+        self.assertFalse(res["run_days"]["TUE"])
 
     def test_network_and_json_errors(self):
         sa = SeatAvailability()
         mock_sess = MagicMock()
         mock_sess.get.side_effect = requests.ConnectionError("offline")
-        sa._session = mock_sess
-        res = sa.get_availability("12776", "2026-12-09", "BMT", "TNKU", "3E", "GN")
+        with patch.object(SeatAvailability, "session", new_callable=PropertyMock, return_value=mock_sess):
+            res = sa.get_availability("12776", "2026-12-09", "BMT", "TNKU", "3E", "GN")
         self.assertIn("error", res)
+        self.assertIn("offline", res["error"])
 
         bad_resp = MagicMock(status_code=200)
         bad_resp.json.side_effect = ValueError("not json")
         mock_sess.get.side_effect = None
         mock_sess.get.return_value = bad_resp
-        res2 = sa.get_availability("12776", "2026-12-09", "BMT", "TNKU", "3E", "GN")
-        self.assertEqual(res2["error"], "Invalid JSON response")
+        with patch.object(SeatAvailability, "session", new_callable=PropertyMock, return_value=mock_sess):
+            res2 = sa.get_availability("12776", "2026-12-09", "BMT", "TNKU", "3E", "GN")
+        self.assertIn("error", res2)
+        self.assertIn("not json", res2["error"])
 
 
 if __name__ == "__main__":

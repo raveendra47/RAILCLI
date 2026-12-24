@@ -1,0 +1,11 @@
+# RAILCLI runtime dependencies (pinned to the versions the suite is verified against)
+prompt_toolkit==3.0.52
+rich==14.0.0
+requests==2.32.3
+cloudscraper==1.2.71
+beautifulsoup4==4.12.3
+lxml==6.0.2
+colorama==0.4.6
+
+# Test runner (python -m pytest tests/)
+pytest==9.1.1

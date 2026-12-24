@@ -111,21 +111,23 @@ class TestTransitions(unittest.TestCase):
 
 
 class TestParseResults(unittest.TestCase):
-    SAMPLE = """
-    <html><body>
-    <div>Train No. 12345</div><div>Train Name: TEST EXPRESS</div>
-    <div>Journey Date: 01-Dec-2026</div><div>From: ABC</div><div>To: XYZ</div>
-    <div>Class: 3A</div><div>Chart Prepared</div>
-    <table>
-      <tr><th>Passenger</th><th>Booking Status</th><th>Current Status</th><th>Coach</th><th>Berth</th></tr>
-      <tr><td>1</td><td>RAC 5</td><td>CNF</td><td>B3</td><td>12</td></tr>
-      <tr><td>2</td><td>WL 3</td><td>RAC 2</td><td>B3</td><td>14</td></tr>
-    </table>
-    </body></html>
-    """
+    NODE = {
+        "trainNumber": "12345",
+        "trainName": "TEST EXPRESS",
+        "doj": "01-12-2026",
+        "fromStnCode": "ABC",
+        "toStnCode": "XYZ",
+        "class": "3A",
+        "quota": "GN",
+        "chartPrepared": True,
+        "passengerStatus": [
+            {"number": 1, "bookingStatus": "RAC 5", "currentStatus": "CNF B3 12", "coach": "B3", "berth": 12},
+            {"number": 2, "bookingStatus": "WL 3", "currentStatus": "RAC 2", "coach": "B3", "berth": 14},
+        ],
+    }
 
     def test_parse_synthetic(self):
-        d = PNRLookup()._parse_results(self.SAMPLE)
+        d = PNRLookup()._parse_confirmtkt_node(self.NODE)
         self.assertEqual(d["train_number"], "12345")
         self.assertEqual(d["train_name"], "TEST EXPRESS")
         self.assertEqual(d["source_station"], "ABC")
@@ -144,88 +146,78 @@ class TestParseResults(unittest.TestCase):
         self.assertEqual(p2["booking_status"], "WL 3")
         self.assertEqual(p2["current_status"], "RAC 2")
         self.assertEqual(p2["coach"], "B3")
-        self.assertEqual(p2["berth"], "14")
+        self.assertIsNone(p2["berth"])
         self.assertIn(CNF, d["statuses"])
         self.assertIn("RAC 5", d["statuses"])
 
     def test_chart_not_prepared(self):
-        d = PNRLookup()._parse_results("<div>Chart Not Prepared</div>")
+        d = PNRLookup()._parse_confirmtkt_node({"chartPrepared": False, "passengerStatus": []})
         self.assertFalse(d["chart_prepared"])
+        unknown = PNRLookup()._parse_confirmtkt_node({"passengerStatus": []})
+        self.assertIsNone(unknown["chart_prepared"])
 
-    def test_next_data_fallback(self):
-        html = """
-        <html><body>
-        <script id="__NEXT_DATA__" type="application/json">
-        {"props":{"pageProps":{"pnrData":{"trainNo":"12951","trainName":"MUMBAI RAJDHANI","src":"MMCT","dest":"NDLS","journeyClass":"2A","quota":"GN"}}}}
-        </script>
-        </body></html>
-        """
-        d = PNRLookup()._parse_results(html)
+    def test_extract_confirmtkt_node(self):
+        node = {
+            "trainNumber": "12951",
+            "trainName": "MUMBAI RAJDHANI",
+            "doj": "02-12-2026",
+            "fromStnCode": "MMCT",
+            "fromStnName": "MUMBAI CENTRAL",
+            "toStnCode": "NDLS",
+            "toStnName": "NEW DELHI",
+            "class": "2A",
+            "quota": "GN",
+            "chartPrepared": False,
+            "passengerStatus": [
+                {"number": 1, "bookingStatus": "WL 5", "currentStatus": "WL 5", "coach": "B2", "berth": 44},
+            ],
+        }
+        payload = {"data": {"pnrResponse": node}}
+        extracted = PNRLookup()._extract_pnr_node(payload)
+        self.assertIs(extracted, node)
+        d = PNRLookup()._parse_confirmtkt_node(extracted)
         self.assertEqual(d["train_number"], "12951")
         self.assertEqual(d["train_name"], "MUMBAI RAJDHANI")
-        self.assertEqual(d["source_station"], "MMCT")
-        self.assertEqual(d["destination_station"], "NDLS")
+        self.assertEqual(d["source_station"], "MMCT | MUMBAI CENTRAL")
+        self.assertEqual(d["destination_station"], "NDLS | NEW DELHI")
         self.assertEqual(d["travel_class"], "2A")
         self.assertEqual(d["quota"], "GN")
+        self.assertFalse(d["chart_prepared"])
+        # Waitlisted passengers carry no coach/berth allotment.
+        self.assertEqual(d["passengers"][0]["kind"], WL)
+        self.assertIsNone(d["passengers"][0]["coach"])
+        self.assertIsNone(d["passengers"][0]["berth"])
 
-    def test_parse_railyatri_dom(self):
-        html = """
-        <html><body>
-        <div class="pnr-search-result-blk">
-          <div class="pnr-search-result-title">
-            <p class="chart-status-txt">NOT PREPARED</p>
-          </div>
-          <div class="pnr-search-result-info">
-            <div class="train-info">
-              <p class="pnr-normal-font"><span class="nameTitle">TRAIN NAME :</span>
-                <a href="/time-table/12776"><span>12776 <span>&#8210; Cocanada SF Express</span></span></a>
-              </p>
-            </div>
-            <div class="train-route">
-              <div><p class="pnr-normal-font">FROM</p><p class="pnr-bold-txt">BEGAMPET | BMT</p></div>
-              <div><p class="pnr-normal-font">TO</p><p class="pnr-bold-txt">TANUKU | TNKU</p></div>
-            </div>
-            <div class="boarding-detls">
-              <div><p class="pnr-normal-font">DAY OF BOARDING</p><p class="pnr-bold-txt">09-12-2026</p></div>
-              <div><p class="pnr-normal-font">CLASS</p><p class="pnr-bold-txt">3E</p></div>
-            </div>
-          </div>
-          <div id="status">
-            <ul class="pasListUL">
-              <li class="PNRPasList">
-                <span class="paxListCount">1.</span>
-                <div class="chart-stats PNR_status">
-                  <div><p class="pnr-bold-txt statusType">RAC/10</p></div>
-                  <div><p class="pnr-bold-txt statusType">RAC/10</p></div>
-                  <div><p class="pnr-bold-txt statusType">--</p></div>
-                </div>
-              </li>
-              <li class="PNRPasList">
-                <span class="paxListCount">2.</span>
-                <div class="chart-stats PNR_status">
-                  <div><p class="pnr-bold-txt statusType">WL/5</p></div>
-                  <div><p class="pnr-bold-txt statusType">CNF</p></div>
-                  <div><p class="pnr-bold-txt statusType">B2/44</p></div>
-                </div>
-              </li>
-            </ul>
-          </div>
-        </div>
-        <div>Footer text mentioning CAN RAC WL</div>
-        </body></html>
-        """
-        d = PNRLookup()._parse_results(html)
+    def test_parse_confirmtkt_full_node(self):
+        node = {
+            "trainNumber": "12776",
+            "trainName": "Cocanada SF Express",
+            "doj": "09-12-2026",
+            "fromStnCode": "BMT",
+            "fromStnName": "BEGAMPET",
+            "toStnCode": "TNKU",
+            "toStnName": "TANUKU",
+            "class": "3E",
+            "quota": "GN",
+            "chartPrepared": False,
+            "passengerStatus": [
+                {"number": 1, "bookingStatus": "RAC/10", "currentStatus": "RAC/10", "coach": "B2", "berth": 44},
+                {"number": 2, "bookingStatus": "WL/5", "currentStatus": "CNF", "coach": "B2", "berth": 44},
+            ],
+        }
+        d = PNRLookup()._parse_confirmtkt_node(node)
         self.assertEqual(d["train_number"], "12776")
         self.assertEqual(d["train_name"], "Cocanada SF Express")
-        self.assertEqual(d["source_station"], "BEGAMPET | BMT")
-        self.assertEqual(d["destination_station"], "TANUKU | TNKU")
+        self.assertEqual(d["source_station"], "BMT | BEGAMPET")
+        self.assertEqual(d["destination_station"], "TNKU | TANUKU")
         self.assertEqual(d["journey_date"], "09-12-2026")
         self.assertEqual(d["travel_class"], "3E")
         self.assertFalse(d["chart_prepared"])
         self.assertEqual(len(d["passengers"]), 2)
         self.assertEqual(d["passengers"][0]["current_status"], "RAC 10")
         self.assertEqual(d["passengers"][0]["kind"], RAC)
-        self.assertIsNone(d["passengers"][0]["coach"])
+        self.assertEqual(d["passengers"][0]["coach"], "B2")
+        self.assertIsNone(d["passengers"][0]["berth"])
         self.assertEqual(d["passengers"][1]["current_status"], CNF)
         self.assertEqual(d["passengers"][1]["coach"], "B2")
         self.assertEqual(d["passengers"][1]["berth"], "44")
@@ -242,7 +234,7 @@ class TestDisplayPnr(unittest.TestCase):
         orig = pnr_display._rich_console
         pnr_display._rich_console = Console(file=buf, force_terminal=False, width=100)
         try:
-            parsed = PNRLookup()._parse_results(TestParseResults.SAMPLE)
+            parsed = PNRLookup()._parse_confirmtkt_node(TestParseResults.NODE)
             parsed.update({"pnr": "1234567890", "found": True})
             pnr_display.print_pnr_result(parsed)
             pnr_display.print_pnr_result({"pnr": "1234567890", "found": False, "error": "Not found"})

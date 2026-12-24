@@ -71,7 +71,7 @@ class TestLiveServer(unittest.TestCase):
     def test_static_web_assets_served(self):
         for path, needle in [
             ("/", "RailTools"),
-            ("/styles.css", "--navy-700"),
+            ("/styles.css", "--navy:"),
             ("/icons.js", "RailIcons"),
             ("/animation.js", "RailAnim"),
             ("/app.js", "API_BASE"),
