@@ -858,13 +858,27 @@ input:focus {
 }
 
 .pnr-slot {
-  flex: 1;
-  min-width: 0;
-  height: 50px !important;
+  flex: none;
+  width: min(50px, 8.2vw) !important;
+  height: min(50px, 8.2vw) !important;
   padding: 0 !important;
   text-align: center;
   font: 700 19px var(--mono) !important;
-  border-radius: 10px !important;
+  border-radius: 50% !important;
+  border: 2px solid var(--line);
+  background: transparent;
+  color: var(--text);
+}
+
+.pnr-slot:focus {
+  border-color: #f0a832;
+  box-shadow: 0 0 0 3px rgba(240, 168, 50, 0.25);
+  outline: none;
+}
+
+.pnr-slot.is-next {
+  border-color: #f0a832;
+  box-shadow: 0 0 0 3px rgba(240, 168, 50, 0.18);
 }
 
 .pnr-slot.filled {
@@ -874,11 +888,34 @@ input:focus {
   text-shadow: 0 0 10px var(--amber-glow);
 }
 
-.pnr-sep {
-  font: 700 18px var(--mono);
-  color: var(--faint);
-  padding: 0 4px;
-}
+/* Ticket-style PNR result (light stub + dark cards) */
+.pnr-ticket { background: linear-gradient(135deg, #b8e2f7, #8fc7ea); color: #0b2a3d; border-radius: 20px; padding: 18px 20px 16px; margin-top: 14px; }
+.pnr-stub-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-weight: 700; font-size: 15px; }
+.pnr-stub-brand { display: inline-flex; align-items: center; gap: 7px; }
+.pnr-stub-route { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-top: 14px; }
+.pnr-stub-end { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pnr-stub-end-r { text-align: right; align-items: flex-end; }
+.pnr-stub-city { font-size: 12.5px; opacity: .85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 190px; }
+.pnr-stub-code { font-size: 30px; font-weight: 800; line-height: 1.05; letter-spacing: .5px; }
+.pnr-stub-time { font-size: 12.5px; opacity: .85; }
+.pnr-stub-line { flex: 1; border-top: 2px dotted rgba(11, 42, 61, .55); margin-top: 22px; display: flex; justify-content: center; }
+.pnr-stub-line svg { background: #9fd0ee; padding: 0 8px; margin-top: -11px; color: #0b2a3d; }
+.pnr-stub-pax { font-size: 13px; font-weight: 600; margin-top: 10px; opacity: .9; }
+.pnr-stub-grid { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 12px; }
+.pnr-stub-grid > div { display: flex; flex-direction: column; gap: 2px; }
+.pnr-stub-grid span { font-size: 11.5px; opacity: .75; }
+.pnr-stub-grid strong { font-size: 15px; }
+.pnr-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.pnr-pill { border: 0; border-radius: 999px; padding: 10px 18px; background: #2c2c2e; color: #f2f2f7; font: inherit; font-weight: 600; font-size: 13.5px; cursor: pointer; }
+.pnr-pill:active { transform: scale(.98); }
+.pnr-pill-primary { background: #2f7cf6; color: #fff; }
+.pnr-info-card { margin-top: 14px; }
+.pnr-card-title { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+.pnr-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 7px 0; font-size: 14px; }
+.pnr-row > span { color: var(--muted); }
+.pnr-row > strong { font-weight: 600; text-align: right; }
+.pnr-refreshed { text-align: right; color: var(--muted); font-size: 12px; margin-top: 10px; }
+.pnr-note { color: var(--muted); font-size: 13px; line-height: 1.5; margin: 6px 0; }
 
 .chip-row {
   display: flex;
@@ -2479,7 +2516,8 @@ button.train-no-pill:hover {
     gap: 3px;
   }
   .pnr-slot {
-    height: 42px !important;
+    width: min(42px, 8.2vw) !important;
+    height: min(42px, 8.2vw) !important;
     font-size: 15px !important;
   }
 }

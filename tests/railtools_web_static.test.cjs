@@ -453,10 +453,10 @@ test("bento restyle hooks are present in the web assets", () => {
   const html = read("railtools-web/index.html");
 
   assert.match(html, /JetBrains\+Mono/);
-  assert.match(css, /\.pnr-bento/);
+  assert.match(css, /\.pnr-ticket/);
   assert.match(css, /\.bento-tiles/);
   assert.match(css, /\.st-row/);
-  assert.match(app, /pnr-bento/);
+  assert.match(app, /pnr-ticket/);
   assert.match(app, /bento-tiles/);
   assert.match(app, /data-st-filter/);
   assert.match(app, /bindStationFilters/);
@@ -670,6 +670,20 @@ test("trains tab does not invent classes when static data has none", () => {
   assert.match(app, /dt\.status !== "—"/);
   assert.match(app, /AVAIL\.searchRoute\(fromCode, toCode, searchDate, searchQuota\)/);
   assert.match(app, /date filter unavailable/);
+});
+
+test("pnr input is round circles without 3-7 grouping, ticket result has no brand footer", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const html = read("railtools-web/index.html");
+  const app = read("railtools-web/app.js");
+  const css = read("railtools-web/styles.css");
+  assert.doesNotMatch(html, /3 \+ 7 format/);
+  assert.doesNotMatch(html, /pnr-sep/);
+  assert.match(css, /\.pnr-slot \{[^}]*border-radius:\s*50%/s);
+  assert.match(css, /\.pnr-slot\.is-next/);
+  assert.match(app, /refreshPnrNext/);
+  assert.match(app, /pnr-ticket/);
+  assert.doesNotMatch(app, /Powered by|ConfirmTKT returned|Could not reach ConfirmTKT|ConfirmTKT sent/);
 });
 
 test("state boundaries normalize Polygon/MultiPolygon with label points", () => {
