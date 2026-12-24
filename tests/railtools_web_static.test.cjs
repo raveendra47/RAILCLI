@@ -540,7 +540,7 @@ test("coach strip sits above the halt timeline in both themes, RailRadar only", 
   const slotAt = app.indexOf('id="rr-coach-host"');
   const gridAt = app.indexOf('class="rr-live-grid"');
   assert.ok(slotAt > 0 && gridAt > slotAt, "coach slot must precede the halt timeline grid");
-  assert.match(app, /RailCoachPosition\.mount\(document\.getElementById\("rr-coach-host"\), data\)/);
+  assert.match(app, /RailCoachPosition\.mount\(document\.getElementById\("rr-coach-host"\), data,/);
   assert.match(css, /#rr-coach-host\s*\{\s*min-width:\s*0;/);
   assert.match(css, /\.coach-strip-scroll::-webkit-scrollbar-thumb/);
   assert.match(css, /\.coach-strip-train::after/);
@@ -863,4 +863,22 @@ test("trains + seats shows running days (frequency pill + day strip)", () => {
   assert.match(css, /\.runs-pill \{/);
   assert.match(css, /\.runs-strip i\.is-on/);
   assert.match(css, /\.runs-strip i\.is-selected/);
+});
+
+test("PNR coach position button highlights the passenger coach in the live rake", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const app = read("railtools-web/app.js");
+  const coachJs = read("railtools-web/coach-position.js");
+
+  // PNR button stashes the first allotted coach, Live mount consumes it once.
+  assert.match(app, /pendingCoachHighlight = \(passengers\.find\(\(p\) => p\.coach\)\?\.coach \|\| null\)/);
+  assert.match(app, /highlightCoach: pendingCoachHighlight/);
+  assert.match(app, /pendingCoachHighlight = null;/);
+
+  // mount/render accept and apply the highlight by coach code.
+  assert.match(coachJs, /function mount\(host, data, options = \{\}\)/);
+  assert.match(coachJs, /options\?\.highlightCoach/);
+  assert.match(coachJs, /function render\(host, data, highlightCoach = null\)/);
+  assert.match(coachJs, /c\.code === String\(highlightCoach\)\.trim\(\)\.toUpperCase\(\)/);
+  assert.match(coachJs, /selectCoach\(highlighted\.position\)/);
 });

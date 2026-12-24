@@ -189,7 +189,7 @@
     </div>`;
   }
 
-  function render(host, data) {
+  function render(host, data, highlightCoach = null) {
     const old = host.querySelector(".coach-strip");
     if (old) old.remove();
     const card = document.createElement("section");
@@ -269,23 +269,33 @@
     }
     train.innerHTML = units.join("");
 
+    const selectCoach = (pos) => {
+      selectedPos = Number(pos);
+      train.querySelectorAll(".coach-unit").forEach((el) => el.classList.toggle("is-selected", Number(el.dataset.pos) === selectedPos));
+      const c = data.coaches.find((x) => x.position === selectedPos);
+      if (!c) return;
+      const cabNote = isAero
+        ? (c.position === 1 ? " · Front Driving Cab" : c.position === data.coaches.length ? " · Rear Driving Cab" : "")
+        : "";
+      detail.innerHTML = `<strong>${esc(c.code)} · Coach ${c.position} of ${data.coaches.length}</strong><span>${esc(c.label)}${cabNote}${c.detail ? ` · ${esc(c.detail)}` : ""}</span>`;
+    };
+
     train.querySelectorAll(".coach-unit[data-pos]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        selectedPos = Number(btn.dataset.pos);
-        train.querySelectorAll(".coach-unit").forEach((el) => el.classList.toggle("is-selected", Number(el.dataset.pos) === selectedPos));
-        const c = data.coaches.find((x) => x.position === selectedPos);
-        if (!c) return;
-        const cabNote = isAero
-          ? (c.position === 1 ? " · Front Driving Cab" : c.position === data.coaches.length ? " · Rear Driving Cab" : "")
-          : "";
-        detail.innerHTML = `<strong>${esc(c.code)} · Coach ${c.position} of ${data.coaches.length}</strong><span>${esc(c.label)}${cabNote}${c.detail ? ` · ${esc(c.detail)}` : ""}</span>`;
-      });
+      btn.addEventListener("click", () => selectCoach(btn.dataset.pos));
     });
+
+    const highlighted = highlightCoach
+      ? data.coaches.find((c) => c.code === String(highlightCoach).trim().toUpperCase())
+      : null;
+    if (highlighted) {
+      selectCoach(highlighted.position);
+      train.querySelector(`.coach-unit[data-pos="${highlighted.position}"]`)?.scrollIntoView({ inline: "center", block: "nearest" });
+    }
 
     host.append(card);
   }
 
-  function mount(host, data) {
+  function mount(host, data, options = {}) {
     const number = String(data?.train_number || "").replace(/\D/g, "");
     if (!host || !/^\d{5}$/.test(number) || host.querySelector(".coach-strip")) return;
     const stationCode = String(data?.current_station_code || data?.current_location?.station_code || "");
@@ -298,7 +308,7 @@
     shell.innerHTML = '<div class="coach-strip-empty">Loading coach sequence…</div>';
     host.append(shell);
     load(number, stationCode, undefined, meta)
-      .then((result) => { shell.remove(); render(host, result); })
+      .then((result) => { shell.remove(); render(host, result, options?.highlightCoach || null); })
       .catch((error) => {
         shell.innerHTML = `<div class="coach-strip-empty"><strong>Coach position unavailable</strong><br>${esc(error.message)}<br><br>Coach data has not been guessed or substituted.</div>`;
       });

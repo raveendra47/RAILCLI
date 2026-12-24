@@ -21,6 +21,7 @@
   const routeReqToken = { fare: 0, refund: 0 };
   const calcReqToken = { fare: 0, refund: 0 };
   let pnrReqToken = 0;
+  let pendingCoachHighlight = null;
   let liveReqToken = 0;
   let trainsReqToken = 0;
   let trainInfoReqToken = 0;
@@ -1924,11 +1925,12 @@
           toast("Train number unavailable for coach position");
           return;
         }
+        pendingCoachHighlight = (passengers.find((p) => p.coach)?.coach || null);
         setTab("live");
         const input = $("live-train");
         if (input) input.value = train;
         $("live-form")?.requestSubmit();
-        toast(`Coach position for ${train} loads with the live status`);
+        toast(pendingCoachHighlight ? `Highlighting coach ${pendingCoachHighlight} on ${train}` : `Coach position for ${train} loads with the live status`);
       });
 
       $("pnr-act-share")?.addEventListener("click", async () => {
@@ -3696,7 +3698,10 @@
       $("rr-current-row")?.scrollIntoView({ behavior: "smooth", block: "center" });
     });
 
-    if (window.RailCoachPosition) window.RailCoachPosition.mount(document.getElementById("rr-coach-host"), data);
+    if (window.RailCoachPosition) {
+      window.RailCoachPosition.mount(document.getElementById("rr-coach-host"), data, pendingCoachHighlight ? { highlightCoach: pendingCoachHighlight } : undefined);
+      pendingCoachHighlight = null;
+    }
     mountLiveMap(result, data);
 
     result.querySelectorAll("[data-live-station]").forEach((button) => {
