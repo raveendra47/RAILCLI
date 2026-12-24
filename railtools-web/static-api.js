@@ -592,6 +592,17 @@
       };
     };
 
+    // A hub only counts where BOTH trains actually halt for passengers
+    // (>=2 min), except origin/terminus stops which are legitimate changes.
+    const haltOk = (train, idx) => {
+      const route = train.route || [];
+      if (idx === 0 || idx === route.length - 1) return true;
+      const ser = seriesFor(train);
+      const arr = ser.arr[idx], dep = ser.dep[idx];
+      if (arr === null || dep === null) return true;
+      return dep - arr >= 2;
+    };
+
     const byHub = new Map();
     toTrains.forEach((train) => {
       if (!train) return;
@@ -603,7 +614,7 @@
         const hub = stopCode(route[h]);
         if (!hub || hub === fromCode || hub === toCode) continue;
         const depAbs = seriesFor(train).dep[h];
-        if (depAbs === null) continue;
+        if (depAbs === null || !haltOk(train, h)) continue;
         if (!byHub.has(hub)) byHub.set(hub, []);
         byHub.get(hub).push({ train, hubIdx: h, toIdx, depAbs });
       }
@@ -626,7 +637,7 @@
         const leg2s = byHub.get(hub);
         if (!leg2s) continue;
         const arrAbs = seriesFor(train).arr[h];
-        if (arrAbs === null) continue;
+        if (arrAbs === null || !haltOk(train, h)) continue;
         for (const leg2 of leg2s) {
           if (String(leg2.train.train_number) === String(train.train_number)) continue;
           const layover = leg2.depAbs - arrAbs;
@@ -654,8 +665,19 @@
       }
     });
 
-    results.sort((a, b) => a.duration_mins - b.duration_mins || a.dep_abs - b.dep_abs);
-    return results.slice(0, maxResults);
+    // One card per train pair: keep the hub with the safest (longest) buffer.
+    const byPair = new Map();
+    for (const r of results) {
+      const key = `${r.leg1.train_number}|${r.leg2.train_number}`;
+      const prev = byPair.get(key);
+      if (!prev || r.layover_mins > prev.layover_mins ||
+          (r.layover_mins === prev.layover_mins && r.duration_mins < prev.duration_mins)) {
+        byPair.set(key, r);
+      }
+    }
+    const deduped = [...byPair.values()];
+    deduped.sort((a, b) => a.duration_mins - b.duration_mins || a.dep_abs - b.dep_abs);
+    return deduped.slice(0, maxResults);
   }
 
   function createStaticApi({ baseURL, fetchImpl = globalThis.fetch } = {}) {

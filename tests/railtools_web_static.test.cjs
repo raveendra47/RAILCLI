@@ -157,14 +157,20 @@ test("findConnectionsBetween finds buffered one-change itineraries only", async 
   const trains = {
     "10001": { train_number: "10001", train_name: "LEG1", category: "Express/Mail", classes: ["SL"], route: [
       { station_code: "AAA", station_name: "A", arrival: "-", departure: "08:00 (Day 1)", distance_km: 0 },
+      { station_code: "PX", station_name: "PassThrough", arrival: "09:00 (Day 1)", departure: "09:00 (Day 1)", distance_km: 50 },
       { station_code: "HUB", station_name: "Hub", arrival: "10:00 (Day 1)", departure: "10:05 (Day 1)", distance_km: 100 },
+      { station_code: "HUB2", station_name: "Hub2", arrival: "10:30 (Day 1)", departure: "10:35 (Day 1)", distance_km: 150 },
       { station_code: "CCC", station_name: "C", arrival: "12:00 (Day 1)", departure: "-", distance_km: 200 } ] },
     "10002": { train_number: "10002", train_name: "TIGHT", category: "Express/Mail", classes: ["SL"], route: [
       { station_code: "HUB", station_name: "Hub", arrival: "-", departure: "10:20 (Day 1)", distance_km: 0 },
       { station_code: "BBB", station_name: "B", arrival: "12:20 (Day 1)", departure: "-", distance_km: 120 } ] },
     "10003": { train_number: "10003", train_name: "GOOD", category: "Express/Mail", classes: ["SL"], route: [
       { station_code: "HUB", station_name: "Hub", arrival: "-", departure: "11:00 (Day 1)", distance_km: 0 },
+      { station_code: "HUB2", station_name: "Hub2", arrival: "11:25 (Day 1)", departure: "11:30 (Day 1)", distance_km: 60 },
       { station_code: "BBB", station_name: "B", arrival: "13:00 (Day 1)", departure: "-", distance_km: 120 } ] },
+    "10006": { train_number: "10006", train_name: "PASSTHROUGH", category: "Express/Mail", classes: ["SL"], route: [
+      { station_code: "PX", station_name: "PassThrough", arrival: "-", departure: "09:30 (Day 1)", distance_km: 0 },
+      { station_code: "BBB", station_name: "B", arrival: "11:30 (Day 1)", departure: "-", distance_km: 180 } ] },
     "10004": { train_number: "10004", train_name: "DAYBUG", category: "Express/Mail", classes: ["SL"], route: [
       { station_code: "AAA", station_name: "A", arrival: "-", departure: "08:00 (Day 2)", distance_km: 0 },
       { station_code: "HUB", station_name: "Hub", arrival: "10:00 (Day 1)", departure: "10:05 (Day 1)", distance_km: 100 } ] },
@@ -173,8 +179,9 @@ test("findConnectionsBetween finds buffered one-change itineraries only", async 
       { station_code: "BBB", station_name: "B", arrival: "13:30 (Day 2)", departure: "-", distance_km: 120 } ] }
   };
   const stationTrains = async (code) => ({
-    AAA: [["10001"], ["10004"]], BBB: [["10002"], ["10003"], ["10005"]],
-    HUB: [["10001"], ["10002"], ["10003"], ["10004"], ["10005"]], CCC: [["10001"]]
+    AAA: [["10001"], ["10004"]], BBB: [["10002"], ["10003"], ["10005"], ["10006"]],
+    HUB: [["10001"], ["10002"], ["10003"], ["10004"], ["10005"]],
+    HUB2: [["10001"], ["10003"]], PX: [["10001"], ["10006"]], CCC: [["10001"]]
   }[String(code).toUpperCase()] || []);
   const getTrain = async (n) => trains[String(n)] || null;
   const conns = await findConnectionsBetween("AAA", "BBB", { getTrain, getStationTrains: stationTrains });
@@ -184,6 +191,9 @@ test("findConnectionsBetween finds buffered one-change itineraries only", async 
   assert.equal(conns[0].leg2.train_number, "10003");
   assert.equal(conns[0].layover_mins, 60);
   // Day-suffix time travel in 10004 repaired monotonic: dep Day2 08:00 -> arr Day1 10:00 +1 day
+  // Same pair via HUB and HUB2 collapses to one card; 0-min pass-through hubPX rejected
+  assert.equal(conns.filter((c) => c.leg1.train_number === "10001" && c.leg2.train_number === "10003").length, 1);
+  assert.ok(!conns.some((c) => c.leg2.train_number === "10006"));
   const repaired = conns.find((c) => c.leg1.train_number === "10004");
   assert.ok(repaired);
   assert.equal(repaired.leg2.train_number, "10005");
