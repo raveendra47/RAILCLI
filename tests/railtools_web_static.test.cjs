@@ -453,7 +453,7 @@ test("bento restyle hooks are present in the web assets", () => {
   const html = read("railtools-web/index.html");
 
   assert.match(html, /JetBrains\+Mono/);
-  assert.match(css, /\.pnr-ticket/);
+  assert.match(css, /\.pnr-pass \{/);
   assert.match(css, /\.bento-tiles/);
   assert.match(css, /\.st-row/);
   assert.match(app, /pnr-ticket/);
@@ -681,9 +681,9 @@ test("pnr input is round circles without 3-7 grouping, ticket result has no bran
   assert.doesNotMatch(html, /pnr-sep/);
   assert.match(css, /\.pnr-slot \{[^}]*border-radius:\s*50%/s);
   assert.match(css, /\.pnr-slot\.is-next/);
-  assert.match(css, /\.pnr-info-card \{[^}]*padding/);
+  assert.match(css, /\.pnr-pass \{[^}]*max-width:\s*460px/);
   assert.match(app, /refreshPnrNext/);
-  assert.match(app, /pnr-ticket/);
+  assert.match(app, /pnr-pass/);
   assert.doesNotMatch(app, /Powered by|ConfirmTKT returned|Could not reach ConfirmTKT|ConfirmTKT sent/);
 });
 
@@ -784,4 +784,48 @@ test("network map is wired into Train Info, overlay and the page builder", () =>
   assert.doesNotMatch(app, /rr-corridor/);
   assert.match(html, /id="map-overlay"/);
   assert.match(html, /map-view\.js/);
+});
+
+test("PNR result renders the digital ticket (Concept 01)", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const app = read("railtools-web/app.js");
+  const css = read("railtools-web/styles.css");
+
+  // Ticket structure: status pill, route timeline, copyable PNR strip,
+  // perforation, passenger/chart/fare blocks, and the four mockup actions.
+  assert.match(app, /class="pnr-pass"/);
+  assert.match(app, /pnr-status-pill \$\{overallClass\}/);
+  assert.match(app, /id="pnr-copy-number"/);
+  assert.match(app, /id="pnr-act-running">Live Train Status/);
+  assert.match(app, /id="pnr-act-coach">Coach Position/);
+  assert.match(app, /id="pnr-act-schedule">Train Schedule/);
+  assert.match(app, /id="pnr-act-share">Share Ticket/);
+  assert.match(app, /navigator\.share/);
+
+  // ConfirmTKT payload fields the ticket relies on.
+  assert.match(app, /"currentBerthCode", "bookingBerthCode"/);
+  assert.match(app, /"ticketFare", "bookingFare"/);
+  assert.match(app, /"destinationDoj"/);
+  assert.match(app, /"arrivalTime", "arrTime"/);
+  assert.match(app, /"expectedPlatformNo"/);
+
+  // Helpers: overall status, berth-type and class/quota labels, route times
+  // with static-timetable fallback for anything the payload omits.
+  assert.match(app, /function pnrOverallStatus\(passengers\)/);
+  assert.match(app, /"CNF": "CNF • CONFIRMED"/);
+  assert.match(app, /"LB": "Lower Berth"/);
+  assert.match(app, /"3A": "AC 3-Tier"/);
+  assert.match(app, /async function pnrRouteTimes\(data, srcCode, dstCode\)/);
+  assert.match(app, /STATIC\.loadTrain\(trainNumber\)/);
+
+  // Fare block renders only when the payload carries a fare.
+  assert.match(app, /const fareBlock = data\.fare \?/);
+
+  // Ticket CSS replaces the old blue stub; dead bento styles are gone.
+  assert.match(css, /\.pnr-pass \{/);
+  assert.match(css, /\.pnr-pass-perf::before/);
+  assert.match(css, /\.pnr-status-pill\.is-cnf|\.pnr-status-pill \{/);
+  assert.doesNotMatch(css, /\.pnr-bento/);
+  assert.doesNotMatch(css, /\.pnr-stub-/);
+  assert.doesNotMatch(app, /pnr-stub-/);
 });
