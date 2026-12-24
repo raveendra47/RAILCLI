@@ -2067,7 +2067,16 @@
       "name": "Alahabad Chheoki Jn",
       "district": "Prayagraj",
       "state": "Uttar Pradesh",
-      "trains_passing": 65
+      "trains_passing": 65,
+      "zone": "NCR",
+      "zone_source": "manual-verified",
+      "division": "PRAYAGRAJ",
+      "division_source": "manual-verified",
+      "coordinates": {
+        "lat": 25.400292,
+        "lon": 81.853595
+      },
+      "coordinates_source": "manual-verified"
     },
     {
       "code": "ALAI",
@@ -2586,7 +2595,9 @@
         "lat": 25.442410000000002,
         "lon": 81.829736
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "VARANASI",
+      "division_source": "manual-verified"
     },
     {
       "code": "ALD",
@@ -2600,7 +2611,9 @@
       },
       "coordinates_source": "station_enrichment.json",
       "zone": "NCR",
-      "zone_source": "manual-fix"
+      "zone_source": "manual-fix",
+      "division": "PRAYAGRAJ",
+      "division_source": "manual-verified"
     },
     {
       "code": "ALLP",
@@ -10046,7 +10059,9 @@
       },
       "coordinates_source": "station_enrichment.json",
       "zone": "CR",
-      "zone_source": "railgrid_stations.json"
+      "zone_source": "railgrid_stations.json",
+      "division": "BHOPAL",
+      "division_source": "manual-verified"
     },
     {
       "code": "BGU",
@@ -48979,7 +48994,9 @@
         "lat": 18.5278209233,
         "lon": 73.893448392
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "PUNE",
+      "division_source": "manual-verified"
     },
     {
       "code": "GIT",
@@ -53448,7 +53465,9 @@
       },
       "coordinates_source": "station_enrichment.json",
       "zone": "CR",
-      "zone_source": "railgrid_stations.json"
+      "zone_source": "railgrid_stations.json",
+      "division": "BHOPAL",
+      "division_source": "manual-verified"
     },
     {
       "code": "HBE",
@@ -63642,7 +63661,9 @@
         "lat": 25.443585,
         "lon": 78.55298499999999
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "JHANSI",
+      "division_source": "manual-verified"
     },
     {
       "code": "JPH",
@@ -79272,7 +79293,9 @@
         "lat": 8.509254,
         "lon": 76.8961
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "TVC",
+      "division_source": "manual-verified"
     },
     {
       "code": "KAG",
@@ -93818,7 +93841,9 @@
         "lat": 25.300001,
         "lon": 82.972079
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "VARANASI",
+      "division_source": "manual-verified"
     },
     {
       "code": "MNDA",
@@ -106626,7 +106651,9 @@
         "lat": 27.275029999999997,
         "lon": 83.08829899999999
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "LUCKNOW",
+      "division_source": "manual-verified"
     },
     {
       "code": "NLH",
@@ -116479,7 +116506,9 @@
         "lat": 25.5874,
         "lon": 85.2379
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "DANAPUR",
+      "division_source": "manual-verified"
     },
     {
       "code": "PNBE",
@@ -120665,7 +120694,9 @@
         "lat": 25.4444324,
         "lon": 81.8805617
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "PRAYAGRAJ",
+      "division_source": "manual-verified"
     },
     {
       "code": "PYQ",
@@ -131254,7 +131285,9 @@
         "lat": 21.4779003477,
         "lon": 83.9757114679
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified"
     },
     {
       "code": "SHTS",
@@ -140489,7 +140522,9 @@
         "lat": 27.559468,
         "lon": 80.698784
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "LUCKNOW",
+      "division_source": "manual-verified"
     },
     {
       "code": "SPC",
@@ -143793,7 +143828,9 @@
         "lat": 30.130335000000002,
         "lon": 75.808761
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "AMBALA",
+      "division_source": "manual-verified"
     },
     {
       "code": "SFMU",
@@ -162301,7 +162338,16 @@
       "name": "Alahabad Chheoki Jn",
       "district": "Prayagraj",
       "state": "Uttar Pradesh",
-      "trains_passing": 65
+      "trains_passing": 65,
+      "zone": "NCR",
+      "zone_source": "manual-verified",
+      "division": "PRAYAGRAJ",
+      "division_source": "manual-verified",
+      "coordinates": {
+        "lat": 25.400292,
+        "lon": 81.853595
+      },
+      "coordinates_source": "manual-verified"
     },
     "ALAI": {
       "code": "ALAI",
@@ -162820,7 +162866,9 @@
         "lat": 25.442410000000002,
         "lon": 81.829736
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "VARANASI",
+      "division_source": "manual-verified"
     },
     "ALD": {
       "code": "ALD",
@@ -162833,8 +162881,10 @@
         "lon": 81.828816
       },
       "coordinates_source": "station_enrichment.json",
-      "zone": "ECR",
-      "zone_source": "railgrid_stations.json"
+      "zone": "NCR",
+      "zone_source": "manual-fix",
+      "division": "PRAYAGRAJ",
+      "division_source": "manual-verified"
     },
     "ALLP": {
       "code": "ALLP",
@@ -170280,7 +170330,9 @@
       },
       "coordinates_source": "station_enrichment.json",
       "zone": "CR",
-      "zone_source": "railgrid_stations.json"
+      "zone_source": "railgrid_stations.json",
+      "division": "BHOPAL",
+      "division_source": "manual-verified"
     },
     "BGU": {
       "code": "BGU",
@@ -209213,7 +209265,9 @@
         "lat": 18.5278209233,
         "lon": 73.893448392
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "PUNE",
+      "division_source": "manual-verified"
     },
     "GIT": {
       "code": "GIT",
@@ -213682,7 +213736,9 @@
       },
       "coordinates_source": "station_enrichment.json",
       "zone": "CR",
-      "zone_source": "railgrid_stations.json"
+      "zone_source": "railgrid_stations.json",
+      "division": "BHOPAL",
+      "division_source": "manual-verified"
     },
     "HBE": {
       "code": "HBE",
@@ -223876,7 +223932,9 @@
         "lat": 25.443585,
         "lon": 78.55298499999999
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "JHANSI",
+      "division_source": "manual-verified"
     },
     "JPH": {
       "code": "JPH",
@@ -239506,7 +239564,9 @@
         "lat": 8.509254,
         "lon": 76.8961
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "TVC",
+      "division_source": "manual-verified"
     },
     "KAG": {
       "code": "KAG",
@@ -254052,7 +254112,9 @@
         "lat": 25.300001,
         "lon": 82.972079
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "VARANASI",
+      "division_source": "manual-verified"
     },
     "MNDA": {
       "code": "MNDA",
@@ -266860,7 +266922,9 @@
         "lat": 27.275029999999997,
         "lon": 83.08829899999999
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "LUCKNOW",
+      "division_source": "manual-verified"
     },
     "NLH": {
       "code": "NLH",
@@ -276713,7 +276777,9 @@
         "lat": 25.5874,
         "lon": 85.2379
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "DANAPUR",
+      "division_source": "manual-verified"
     },
     "PNBE": {
       "code": "PNBE",
@@ -280899,7 +280965,9 @@
         "lat": 25.4444324,
         "lon": 81.8805617
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "PRAYAGRAJ",
+      "division_source": "manual-verified"
     },
     "PYQ": {
       "code": "PYQ",
@@ -291488,7 +291556,9 @@
         "lat": 21.4779003477,
         "lon": 83.9757114679
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified"
     },
     "SHTS": {
       "code": "SHTS",
@@ -300723,7 +300793,9 @@
         "lat": 27.559468,
         "lon": 80.698784
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "LUCKNOW",
+      "division_source": "manual-verified"
     },
     "SPC": {
       "code": "SPC",
@@ -304027,7 +304099,9 @@
         "lat": 30.130335000000002,
         "lon": 75.808761
       },
-      "coordinates_source": "station_enrichment.json"
+      "coordinates_source": "station_enrichment.json",
+      "division": "AMBALA",
+      "division_source": "manual-verified"
     },
     "SFMU": {
       "code": "SFMU",
