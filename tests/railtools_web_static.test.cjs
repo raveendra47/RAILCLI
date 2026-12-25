@@ -812,7 +812,8 @@ test("PNR result renders the digital ticket (Concept 01)", () => {
   // Helpers: overall status, berth-type and class/quota labels, route times
   // with static-timetable fallback for anything the payload omits.
   assert.match(app, /function pnrOverallStatus\(passengers\)/);
-  assert.match(app, /"CNF": "CNF • CONFIRMED"/);
+  assert.match(app, /label: "CNF • CONFIRMED"/);
+  assert.match(app, /PARTIAL CNF •/);
   assert.match(app, /"LB": "Lower Berth"/);
   assert.match(app, /"3A": "AC 3-Tier"/);
   assert.match(app, /async function pnrRouteTimes\(data, srcCode, dstCode\)/);
@@ -823,11 +824,30 @@ test("PNR result renders the digital ticket (Concept 01)", () => {
 
   // Ticket CSS replaces the old blue stub; dead bento styles are gone.
   assert.match(css, /\.pnr-pass \{/);
-  assert.match(css, /\.pnr-pass-perf::before/);
+  assert.match(css, /\.pnr-pass-seam-line \{/);
+  assert.match(css, /\.pnr-pass-notch\.is-top \{/);
+  assert.match(css, /@media \(min-width: 1024px\) \{[^}]*\.pnr-pass \{ max-width: 980px; \}/s);
   assert.match(css, /\.pnr-status-pill\.is-cnf|\.pnr-status-pill \{/);
   assert.doesNotMatch(css, /\.pnr-bento/);
   assert.doesNotMatch(css, /\.pnr-stub-/);
   assert.doesNotMatch(app, /pnr-stub-/);
+
+  // Responsive themed ticket: stacked base, side-by-side stub/detail/footer
+  // at >=1024px, duration pill + copy label desktop-only, pax chips/scroll.
+  assert.match(app, /class="pnr-pass-main"/);
+  assert.match(app, /class="pnr-pass-stub"/);
+  assert.match(app, /class="pnr-pass-seam"/);
+  assert.match(app, /class="pnr-pass-detail"/);
+  assert.match(app, /class="pnr-pass-footer"/);
+  assert.match(app, /pnr-pass-duration/);
+  assert.match(app, /pnr-pax-chip/);
+  assert.match(app, /Side Lower \(Shared\)/);
+  assert.match(app, /Expected by .*IST today\./);
+  assert.match(app, /Auto-refund if unconfirmed/);
+  assert.match(css, /--pnr-bg: var\(--surface\)/);
+  assert.match(css, /--pnr-live-bg: var\(--accent\)/);
+  assert.match(css, /\.pnr-pass-paxlist::-webkit-scrollbar/);
+  assert.doesNotMatch(css, /\.pnr-pass \{[^}]*#f7f8fa/);
 });
 
 test("trains + seats shows running days (frequency pill + day strip)", () => {
@@ -881,4 +901,49 @@ test("PNR coach position button highlights the passenger coach in the live rake"
   assert.match(coachJs, /function render\(host, data, highlightCoach = null\)/);
   assert.match(coachJs, /c\.code === String\(highlightCoach\)\.trim\(\)\.toUpperCase\(\)/);
   assert.match(coachJs, /selectCoach\(highlighted\.position\)/);
+});
+
+test("topbar flip clock is well-formed and themed", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const html = read("railtools-web/index.html");
+  const css = read("railtools-web/styles.css");
+  const app = read("railtools-web/app.js");
+
+  assert.match(html, /id="flip-clock-host" data-compact="true"/);
+  assert.match(html, /<script src="flip-clock\.js"><\/script>/);
+  assert.doesNotMatch(html, /id="ist-clock"/);
+  assert.doesNotMatch(app, /updateIstClock/);
+
+  // The IST tag must not be stranded outside .ist-pill by a premature close.
+  const pillAt = html.indexOf('class="ist-pill"');
+  const hostAt = html.indexOf('id="flip-clock-host"');
+  const tagAt = html.indexOf('class="ist-tag"');
+  assert.ok(pillAt > 0 && hostAt > pillAt, "flip-clock host must sit inside .ist-pill");
+  assert.ok(tagAt === -1 || tagAt > hostAt, "ist-tag, if present, must follow the host inside the pill");
+
+  // Default (dark) theme gets the gold clock vars; light theme overrides.
+  assert.match(css, /:root:not\(\[data-theme="light"\]\) \.flip-clock/);
+  assert.match(css, /\[data-theme="light"\] \.flip-clock/);
+  assert.match(css, /\.ist-pill \{ width: auto; height: auto;/);
+
+  // Compact Stacked: meta row (date + dot/IST), 21x26 tiles, hinge seam and
+  // notches, muted seconds, and a year-less date line.
+  const flipJs = read("railtools-web/flip-clock.js");
+  assert.match(flipJs, /className = "fc-meta"/);
+  assert.match(flipJs, /className = "fc-status"/);
+  assert.match(flipJs, /<span class="fc-tz">IST<\/span>/);
+  assert.doesNotMatch(flipJs, /\$\{year\} IST/);
+  assert.match(flipJs, /msToNextSecond/);
+  assert.match(css, /\.fc-digit \{[^}]*width: 21px;[^}]*height: 26px;/s);
+  assert.match(css, /\.fc-digit::after \{/);
+  assert.match(css, /\.fc-digit::before \{/);
+  assert.match(css, /\.fc-group\[data-group="ss"\] \.fc-digit \{/);
+  assert.match(css, /\.ist-pill:has\(> #flip-clock-host\)/);
+
+  // Light clock tracks the Daylight theme tokens, not cool slate literals.
+  assert.match(css, /\[data-theme="light"\] \.flip-clock \{[^}]*--clock-bg: var\(--surface\)/s);
+  assert.match(css, /--clock-border: var\(--line\)/);
+  assert.match(css, /--clock-digit: var\(--ink\)/);
+  assert.match(css, /--clock-digit-sec: var\(--accent\)/);
+  assert.doesNotMatch(css, /--clock-bg: #f8fafc|--clock-digit: #0f172a|--clock-border: #cbd5e1|--flap-notch: #94a3b8/);
 });

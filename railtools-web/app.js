@@ -36,25 +36,6 @@
       '"': "&quot;"
     }[c]));
 
-  /* ---------- LIVE IST STATION CLOCK ---------- */
-  function updateIstClock() {
-    const el = $("ist-clock");
-    if (!el) return;
-    try {
-      el.textContent = new Intl.DateTimeFormat("en-GB", {
-        timeZone: "Asia/Kolkata",
-        hour: "2-digit",
-        minute: "2-digit",
-        second: "2-digit",
-        hour12: false
-      }).format(new Date());
-    } catch {
-      el.textContent = new Date().toTimeString().slice(0, 8);
-    }
-  }
-  updateIstClock();
-  setInterval(updateIstClock, 1000);
-
   /* ---------- OBSIDIAN / DAYLIGHT THEME TOGGLE ---------- */
   function syncThemeToggle() {
     const btn = $("theme-toggle");
@@ -1454,17 +1435,32 @@
   }
 
   function pnrOverallStatus(passengers) {
-    const rank = { "CAN": 4, "WL": 3, "RAC": 2, "CNF": 1, "UNKNOWN": 0 };
-    const labels = {
-      "CNF": "CNF • CONFIRMED", "RAC": "RAC", "WL": "WL",
-      "CAN": "CANCELLED", "UNKNOWN": "STATUS UNKNOWN"
-    };
-    let kind = "UNKNOWN";
-    for (const passenger of passengers || []) {
-      const k = String(passenger?.kind || "").toUpperCase() || ctKind(passenger?.current_status || passenger?.booking_status || "");
-      if ((rank[k] || 0) > (rank[kind] || 0)) kind = k;
+    const list = passengers || [];
+    const kindOf = (p) => String(p?.kind || "").toUpperCase() || ctKind(p?.current_status || p?.booking_status || "");
+    const counts = { CNF: 0, RAC: 0, WL: 0, CAN: 0, UNKNOWN: 0 };
+    list.forEach((p) => {
+      const k = kindOf(p);
+      counts[k] = (counts[k] || 0) + 1;
+    });
+    if (counts.CAN) return { kind: "CAN", label: "CANCELLED" };
+    if (list.length && counts.CNF === list.length) return { kind: "CNF", label: "CNF • CONFIRMED" };
+    if (counts.CNF) {
+      const parts = [
+        counts.CNF ? `${counts.CNF} CNF` : null,
+        counts.RAC ? `${counts.RAC} RAC` : null,
+        counts.WL ? `${counts.WL} WL` : null
+      ].filter(Boolean).join(" / ");
+      return { kind: "MIXED", label: `PARTIAL CNF • ${parts}` };
     }
-    return { kind, label: labels[kind] || labels.UNKNOWN };
+    if (counts.WL) {
+      const first = list.find((p) => kindOf(p) === "WL");
+      return { kind: "WL", label: `${first?.current_status || "WL"} • WAITLISTED` };
+    }
+    if (counts.RAC) {
+      const first = list.find((p) => kindOf(p) === "RAC");
+      return { kind: "RAC", label: `${first?.current_status || "RAC"} • PARTIALLY CONFIRMED` };
+    }
+    return { kind: "UNKNOWN", label: "STATUS UNKNOWN" };
   }
 
   function formatPnrDate(raw) {
@@ -1526,11 +1522,33 @@
       }
     }
 
+    const clockMins = (value) => {
+      const match = String(value || "").match(/^(\d{1,2}):(\d{2})$/);
+      return match ? Number(match[1]) * 60 + Number(match[2]) : null;
+    };
+    const toAbsMins = (iso, clock) => {
+      const mins = clockMins(clock);
+      if (!iso || mins === null) return null;
+      const [y, mo, d] = iso.split("-").map(Number);
+      if (!y || !mo || !d) return null;
+      return Date.UTC(y, mo - 1, d) / 60000 + mins;
+    };
+    const depAbs = toAbsMins(departureIso, departureTime);
+    const arrAbs = toAbsMins(arrivalIso, arrivalTime);
+    let duration = "";
+    if (depAbs !== null && arrAbs !== null && arrAbs >= depAbs) {
+      const totalMins = Math.round(arrAbs - depAbs);
+      duration = `${Math.floor(totalMins / 60)}h ${String(totalMins % 60).padStart(2, "0")}m`;
+    }
+
     return {
       departureTime,
       arrivalTime,
       departureDate: formatPnrDate(departureIso) || formatPnrDate(data.journey_date),
-      arrivalDate: formatPnrDate(arrivalIso) || formatPnrDate(data.journey_date)
+      arrivalDate: formatPnrDate(arrivalIso) || formatPnrDate(data.journey_date),
+      departureIso,
+      arrivalIso,
+      duration
     };
   }
 
@@ -1737,16 +1755,25 @@
       };
       const whenLine = (time, label) => [time, label].filter(Boolean).join(" • ");
 
+      const paxKindOf = (passenger) => String(passenger?.kind || "").toUpperCase() || ctKind(passenger?.current_status || passenger?.booking_status || "");
+      const paxSubParts = (passenger, pi) => {
+        const berthLabel = pnrBerthTypeLabel(passenger.berth_type);
+        const berthText = berthLabel && paxKindOf(passenger) === "RAC" && berthLabel === "Side Lower" ? "Side Lower (Shared)" : berthLabel;
+        const parts = [berthText, pnrClassLabel(data.travel_class), pnrQuotaLabel(data.quota)].filter(Boolean);
+        if (pi === 0 && data.platform) parts.push(`Platform ${data.platform}`);
+        if (passenger.age) parts.push(`Age ${passenger.age}`);
+        if (passenger.gender) parts.push(passenger.gender);
+        return parts;
+      };
+      const paxHeadline = (passenger) => passenger.coach && passenger.berth
+        ? `COACH ${passenger.coach} • BERTH ${passenger.berth}`
+        : paxKindOf(passenger) === "CNF" && passenger.coach
+          ? `COACH ${passenger.coach}`
+          : passenger.current_status || passenger.kind || "-";
+
       const passengerBlocks = passengers.length ? passengers.map((passenger, pi) => {
-        const subParts = [pnrBerthTypeLabel(passenger.berth_type), pnrClassLabel(data.travel_class), pnrQuotaLabel(data.quota)].filter(Boolean);
-        if (pi === 0 && data.platform) subParts.push(`Platform ${data.platform}`);
-        if (passenger.age) subParts.push(`Age ${passenger.age}`);
-        if (passenger.gender) subParts.push(passenger.gender);
-        const headline = passenger.coach && passenger.berth
-          ? `COACH ${passenger.coach} • BERTH ${passenger.berth}`
-          : passenger.coach
-            ? `COACH ${passenger.coach}`
-            : passenger.current_status || passenger.kind || "-";
+        const subParts = paxSubParts(passenger, pi);
+        const headline = paxHeadline(passenger);
         const bookedNote = passenger.booking_status && passenger.booking_status !== passenger.current_status
           ? `<span class="pnr-pass-booked">Booked: ${esc(passenger.booking_status)}</span>`
           : "";
@@ -1763,68 +1790,113 @@
       }).join("")
         : `<div class="pnr-pass-pax"><div class="pnr-pass-pax-main"><span class="pnr-pass-label">PASSENGER</span><strong class="pnr-pass-headline">${esc((data.statuses || []).join(", ") || "—")}</strong></div></div>`;
 
+      const passengerSection = passengers.length > 1
+        ? `<div class="pnr-pass-paxlist">${passengers.map((passenger, pi) => {
+            const k = paxKindOf(passenger);
+            const chipCls = k === "CNF" ? "is-cnf" : k === "CAN" ? "is-can" : k === "UNKNOWN" ? "is-unknown" : "is-wait";
+            const parts = paxSubParts(passenger, pi);
+            return `<div class="pnr-pass-pax is-row">
+              <div class="pnr-pass-pax-main">
+                <span class="pnr-pass-label">PASSENGER ${esc(passenger.number)}</span>
+                <strong class="pnr-pass-headline">${esc(paxHeadline(passenger))}</strong>
+                ${parts.length ? `<span class="pnr-pass-sub">${esc(parts.join(" • "))}</span>` : ""}
+              </div>
+              <span class="pnr-pax-chip ${chipCls}">${esc(passenger.current_status || passenger.kind || "-")}</span>
+            </div>`;
+          }).join("")}</div>`
+        : passengerBlocks;
+
+      const chartSubText = data.chart_prepared
+        ? "Coach and berth are allotted as shown above."
+        : (() => {
+            const depIso = routeTimes.departureIso;
+            const depClock = String(routeTimes.departureTime || "").match(/^(\d{1,2}):(\d{2})$/);
+            if (!depIso || !depClock) return "Typically prepared 4 hours before departure.";
+            const [yy, mm, dd] = depIso.split("-").map(Number);
+            const chartDate = new Date(Date.UTC(yy, mm - 1, dd, Number(depClock[1]), Number(depClock[2])) - 4 * 3600000);
+            const hh = String(chartDate.getUTCHours()).padStart(2, "0");
+            const mi = String(chartDate.getUTCMinutes()).padStart(2, "0");
+            const chartIso = `${chartDate.getUTCFullYear()}-${String(chartDate.getUTCMonth() + 1).padStart(2, "0")}-${String(chartDate.getUTCDate()).padStart(2, "0")}`;
+            const todayIso = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+            return chartIso === todayIso ? `Expected by ${hh}:${mi} IST today.` : `Expected by ${formatPnrDate(chartIso)} ${hh}:${mi} IST.`;
+          })();
       const chartBlock = data.chart_prepared === true || data.chart_prepared === false ? `
-        <div class="pnr-pass-section">
+        <div class="pnr-pass-section is-chart">
           <div class="pnr-pass-section-main">
             <span class="pnr-pass-label">CHART STATUS:</span>
             <strong class="pnr-pass-section-value">${data.chart_prepared ? "Chart Prepared" : "Chart Not Prepared"}</strong>
-            <span class="pnr-pass-note">${data.chart_prepared ? "Coach and berth are allotted as shown above." : "Typically prepared 4 hours before departure."}</span>
+            <span class="pnr-pass-note">${esc(chartSubText)}</span>
           </div>
           <div class="pnr-pass-icon" aria-hidden="true">${clockSvg}</div>
         </div>` : "";
 
+      const fareSubText = passengers.length > 1
+        ? `${passengers.length} passengers${data.travel_class ? ` • ${data.travel_class}` : ""}`
+        : paxKindOf(passengers[0] || {}) === "WL"
+          ? "Auto-refund if unconfirmed"
+          : "Total breakdown";
       const fareBlock = data.fare ? `
-        <div class="pnr-pass-section pnr-pass-fare">
+        <div class="pnr-pass-section pnr-pass-fare is-fare">
           <div class="pnr-pass-section-main">
             <span class="pnr-pass-label">FARE DETAILS:</span>
-            <span class="pnr-pass-note">Total breakdown${data.convenience_fee ? ` • Incl. convenience fee ${esc(fareText(data.convenience_fee))}` : ""}</span>
+            <span class="pnr-pass-note">${esc(fareSubText)}${data.convenience_fee && fareSubText === "Total breakdown" ? ` • Incl. convenience fee ${esc(fareText(data.convenience_fee))}` : ""}</span>
           </div>
           <strong class="pnr-pass-fare-amount">${esc(fareText(data.fare))}</strong>
         </div>` : "";
 
       const trainTitle = [data.train_number, String(data.train_name || "").toUpperCase()].filter(Boolean).join(" • ");
 
+      const badgeIcon = overallClass === "is-cnf" ? checkSvg : clockSvg;
       result.innerHTML = `
       <div class="pnr-pass">
-        <div class="pnr-pass-head">
-          <span class="pnr-status-pill ${overallClass}">${checkSvg}<span>${esc(overall.label)}</span></span>
-          <div class="pnr-pass-train">${trainSvg}<strong>${esc(trainTitle || "Train")}</strong></div>
-          <div class="pnr-pass-route">
-            <div class="pnr-pass-end">
-              <span class="pnr-pass-code">${esc(src.code)}</span>
-              <span class="pnr-pass-city">${esc(src.name || src.code)}</span>
-              <span class="pnr-pass-when">${esc(whenLine(routeTimes.departureTime, routeTimes.departureDate))}</span>
+        <div class="pnr-pass-main">
+          <section class="pnr-pass-stub">
+            <span class="pnr-status-pill ${overallClass}">${badgeIcon}<span>${esc(overall.label)}</span></span>
+            <div class="pnr-pass-train">${trainSvg}<strong>${esc(trainTitle || "Train")}</strong></div>
+            <div class="pnr-pass-route">
+              <div class="pnr-pass-end">
+                <span class="pnr-pass-code">${esc(src.code)}</span>
+                <span class="pnr-pass-city">${esc(src.name || src.code)}</span>
+                <span class="pnr-pass-when">${esc(whenLine(routeTimes.departureTime, routeTimes.departureDate))}</span>
+              </div>
+              <div class="pnr-pass-linewrap">
+                ${routeTimes.duration ? `<span class="pnr-pass-duration">${esc(routeTimes.duration)}</span>` : ""}
+                <div class="pnr-pass-line" aria-hidden="true"><span class="pnr-pass-dot is-src"></span><span class="pnr-pass-track">${routeTrainSvg}</span><span class="pnr-pass-dot is-dst"></span></div>
+              </div>
+              <div class="pnr-pass-end pnr-pass-end-r">
+                <span class="pnr-pass-code">${esc(dst.code)}</span>
+                <span class="pnr-pass-city">${esc(dst.name || dst.code)}</span>
+                <span class="pnr-pass-when">${esc(whenLine(routeTimes.arrivalTime, routeTimes.arrivalDate))}</span>
+              </div>
             </div>
-            <div class="pnr-pass-line" aria-hidden="true"><span class="pnr-pass-dot is-src"></span><span class="pnr-pass-track">${routeTrainSvg}</span><span class="pnr-pass-dot is-dst"></span></div>
-            <div class="pnr-pass-end pnr-pass-end-r">
-              <span class="pnr-pass-code">${esc(dst.code)}</span>
-              <span class="pnr-pass-city">${esc(dst.name || dst.code)}</span>
-              <span class="pnr-pass-when">${esc(whenLine(routeTimes.arrivalTime, routeTimes.arrivalDate))}</span>
+            <div class="pnr-pass-strip">
+              <span class="pnr-pass-number"><span class="pnr-pass-number-label">PNR</span>${esc(data.pnr)}</span>
+              <button type="button" class="pnr-copy-btn" id="pnr-copy-number" aria-label="Copy PNR number" title="Copy PNR number">${copySvg}<span class="pnr-copy-label">Copy</span></button>
             </div>
-          </div>
-          <div class="pnr-pass-strip">
-            <span class="pnr-pass-number">PNR ${esc(data.pnr)}</span>
-            <button type="button" class="pnr-copy-btn" id="pnr-copy-number" aria-label="Copy PNR number" title="Copy PNR number">${copySvg}</button>
-          </div>
+          </section>
+          <div class="pnr-pass-seam" aria-hidden="true"><span class="pnr-pass-seam-line"></span><span class="pnr-pass-notch is-top"></span><span class="pnr-pass-notch is-bottom"></span></div>
+          <section class="pnr-pass-detail">
+            ${passengerSection}
+            <div class="pnr-pass-cards">
+              ${chartBlock}
+              ${fareBlock}
+            </div>
+          </section>
         </div>
-        <div class="pnr-pass-perf" aria-hidden="true"></div>
-        <div class="pnr-pass-body">
-          ${passengerBlocks}
-          ${chartBlock}
-          ${fareBlock}
+        <div class="pnr-pass-footer">
           <div class="pnr-pass-actions">
             <button type="button" class="pnr-pass-btn is-primary" id="pnr-act-running">Live Train Status</button>
             <button type="button" class="pnr-pass-btn" id="pnr-act-coach">Coach Position</button>
             <button type="button" class="pnr-pass-btn" id="pnr-act-schedule">Train Schedule</button>
             <button type="button" class="pnr-pass-btn" id="pnr-act-share">Share Ticket</button>
           </div>
+          <div class="pnr-pass-utils">
+            <button type="button" class="pnr-pass-util" id="pnr-jump-fare">Calculate Exact Fare</button>
+            <button type="button" class="pnr-pass-util" id="pnr-jump-refund">Estimate Refund</button>
+            <button type="button" class="pnr-pass-util" id="pnr-copy">Copy Summary</button>
+            <button type="button" class="pnr-pass-util is-recheck" id="pnr-act-refresh">Re-check PNR</button>
+          </div>
         </div>
-      </div>
-      <div class="pnr-actions pnr-pass-secondary">
-        <button type="button" class="pnr-pill" id="pnr-jump-fare">Calculate Exact Fare</button>
-        <button type="button" class="pnr-pill" id="pnr-jump-refund">Estimate Refund</button>
-        <button type="button" class="pnr-pill" id="pnr-copy">Copy Summary</button>
-        <button type="button" class="pnr-pill pnr-pill-primary" id="pnr-act-refresh">Re-check PNR</button>
       </div>
       <p class="pnr-note pnr-pass-note-outside">Last refreshed: ${esc(fetchedLabel)} · Your ticket shows the latest berth allotted at enquiry time; coach and berth can change after chart preparation. Confirm your coach position on the platform display board on travel day and re-check PNR status close to departure.</p>`;
 
@@ -1916,7 +1988,17 @@
         .join("; ")}${data.fare ? ` | Fare ${fareText(data.fare)}` : ""}`;
 
       $("pnr-copy-number")?.addEventListener("click", async () => {
-        toast((await copyText(String(data.pnr))) ? "PNR number copied" : "Could not copy PNR number");
+        const btn = $("pnr-copy-number");
+        if (await copyText(String(data.pnr))) {
+          toast("PNR number copied");
+          if (btn) {
+            const original = btn.innerHTML;
+            btn.innerHTML = `${checkSvg}<span class="pnr-copy-label">Copied</span>`;
+            setTimeout(() => { btn.innerHTML = original; }, 1600);
+          }
+        } else {
+          toast("Could not copy PNR number");
+        }
       });
 
       $("pnr-act-coach")?.addEventListener("click", () => {

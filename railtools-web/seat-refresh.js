@@ -59,6 +59,7 @@
         const opts = args[4] || {};
         if (!opts.forceRefresh) {
           state.lastCall = { kind: "searchRoute", args: args.slice(0, 4), options: { ...opts } };
+          updateButtonState();
         }
         return orig.apply(this, args);
       };
@@ -69,6 +70,7 @@
         const opts = args[6] || {};
         if (!opts.forceRefresh) {
           state.lastCall = { kind: "getAvailability", args: args.slice(0, 6), options: { ...opts } };
+          updateButtonState();
         }
         return orig.apply(this, args);
       };
@@ -79,6 +81,7 @@
         const opts = args[6] || {};
         if (!opts.forceRefresh) {
           state.lastCall = { kind: "getAllClasses", args: args.slice(0, 6), options: { ...opts } };
+          updateButtonState();
         }
         return orig.apply(this, args);
       };
@@ -160,11 +163,39 @@
     }
   }
 
-  function ensureInlineButton() {
-    if (document.getElementById(CONFIG.buttonId)) return true;
-    const host = findHost();
-    if (!host) return false;
+  // ---------- locate the seat-availability results block ----------
+  function findSeatResultsContainer(host) {
+    const sels = [
+      '.seat-availability', '.seat-avail', '.seat-results', '.seat-tiles',
+      '.availability-grid', '.availability-tiles', '.availability-container',
+      '#seat-results', '#seat-availability', '#availability-results',
+      '[data-seat-results]', '[data-availability-results]'
+    ];
+    for (const sel of sels) {
+      try {
+        const el = host.querySelector(sel);
+        if (el && isVisible(el)) return el;
+      } catch (_) {}
+    }
+    // heading inside results with "seat"/"avail" text
+    const headings = host.querySelectorAll('h1,h2,h3,h4,.section-title,.card-title,.tool-title');
+    for (const h of headings) {
+      if (/(seat|availab)/i.test(h.textContent || '')) {
+        return h.parentElement || h;
+      }
+    }
+    // any element whose id/class mentions seat + avail/result/tile/grid
+    const all = host.querySelectorAll('[id],[class]');
+    for (const el of all) {
+      if (!isVisible(el)) continue;
+      const sig = (el.id || '') + ' ' + (el.className || '');
+      if (/seat/i.test(sig) && /(avail|result|tile|grid)/i.test(sig)) return el;
+    }
+    return null;
+  }
 
+  // ---------- button creation (unchanged) ----------
+  function createRefreshButton() {
     const btn = document.createElement("button");
     btn.id = CONFIG.buttonId;
     btn.type = "button";
@@ -172,26 +203,57 @@
     btn.textContent = CONFIG.buttonLabel;
     btn.title = "Reload live seat availability (bypass cache)";
     btn.addEventListener("click", () => doRefresh(btn));
+    btn.disabled = !state.lastCall;
+    if (!state.lastCall) btn.title = "Run a seat search first";
+    return btn;
+  }
+  
+  // ---------- button state (disabled until a search has run) ----------
+  function updateButtonState() {
+    for (const id of [CONFIG.buttonId, CONFIG.buttonId + "-float"]) {
+      const b = document.getElementById(id);
+      if (!b) continue;
+      b.disabled = !state.lastCall;
+      b.title = state.lastCall
+        ? "Reload live seat availability (bypass cache)"
+        : "Run a seat search first";
+    }
+  }
+  
 
-    // ---- FIX: insert relative to heading's parent, not host ----
+  // ---------- placement: near results, not above the form ----------
+  function ensureInlineButton() {
+    if (document.getElementById(CONFIG.buttonId)) return true;
+    const host = findHost();
+    if (!host) return false;
+    const btn = createRefreshButton();
+
+    // 1) Preferred: place near the seat-availability results block
+    const results = findSeatResultsContainer(host);
+    if (results) {
+      // if the results block starts with a heading, put the button after it
+      const h = results.querySelector('h1,h2,h3,h4,.section-title,.card-title');
+      if (h && h.parentElement) {
+        try { h.parentElement.insertBefore(btn, h.nextSibling); updateButtonState(); return true; } catch (_) {}
+      }
+      // otherwise insert just before the results container
+      if (results.parentElement) {
+        try { results.parentElement.insertBefore(btn, results); updateButtonState(); return true; } catch (_) {}
+      }
+      // as a last resort, prepend inside the results container
+      try { results.insertBefore(btn, results.firstChild); updateButtonState(); return true; } catch (_) {}
+    }
+
+    // 2) Fallback: after the panel heading (old behavior)
     const heading = host.querySelector("h1, h2, h3, .panel-header, .tab-header");
     if (heading && heading.parentElement) {
-      try {
-        heading.parentElement.insertBefore(btn, heading.nextSibling);
-        return true;
-      } catch (_) {
-        // fall through to fallback
-      }
+      try { heading.parentElement.insertBefore(btn, heading.nextSibling); updateButtonState(); return true; } catch (_) {}
     }
-    // Fallback: prepend directly to host
-    try {
-      host.insertBefore(btn, host.firstChild);
-      return true;
-    } catch (_) {
-      // Last resort: append
-      host.appendChild(btn);
-      return true;
-    }
+    // 3) Fallback: prepend / append to host
+    try { host.insertBefore(btn, host.firstChild); updateButtonState(); return true; } catch (_) {}
+    host.appendChild(btn);
+    updateButtonState();
+    return true;
   }
 
   function showFloatingButton() {
