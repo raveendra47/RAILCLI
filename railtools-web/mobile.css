@@ -55,6 +55,21 @@
      below their content size instead of stretching the page. */
   .tool > *,
   .rr-live > * { min-width: 0; }
+
+  /* PNR digit circles: shrink to fit the card instead of overflowing it.
+     The base sizing in styles.css is vw-driven with !important, so the
+     override needs !important too; aspect-ratio keeps the circles round. */
+  .pnr-bar { grid-template-columns: minmax(0, 1fr); }
+  .pnr-input-group { min-width: 0; }
+  .pnr-slots { width: 100%; }
+  .pnr-slot {
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto !important;
+    height: auto !important;
+    max-width: 50px;
+    aspect-ratio: 1;
+  }
   .table-scroll { overflow-x: auto; max-width: 100%; }
 
   /* 24h halting chart: bars shrink to the card instead of clipping

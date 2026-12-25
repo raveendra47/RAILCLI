@@ -579,11 +579,21 @@ test("mobile structural stylesheet is scoped to small screens only", () => {
   const mobileCss = read("railtools-web/mobile.css");
   const app = read("railtools-web/app.js");
 
-  assert.match(html, /<link rel="stylesheet" href="mobile\.css" media="screen and \(max-width: 820px\)">/);
+  assert.match(html, /<link rel="stylesheet" href="mobile\.css\?v=[^"]*" media="screen and \(max-width: 820px\)">/);
+  assert.match(html, /href="styles\.css\?v=[^"]*"/);
+  const stylesLinkAt = html.indexOf('href="styles.css');
+  const mobileLinkAt = html.indexOf('href="mobile.css');
   assert.ok(
-    html.indexOf('href="styles.css') < html.indexOf('href="mobile.css"'),
+    stylesLinkAt !== -1 && mobileLinkAt !== -1 && stylesLinkAt < mobileLinkAt,
     "mobile.css must load after styles.css for cascade order"
   );
+
+  // PNR digit circles shrink to fit the card instead of overflowing it.
+  assert.match(mobileCss, /\.pnr-bar\s*\{[^}]*grid-template-columns:\s*minmax\(0,\s*1fr\)/);
+  assert.match(mobileCss, /\.pnr-slots\s*\{[^}]*width:\s*100%/);
+  assert.match(mobileCss, /\.pnr-slot\s*\{[^}]*flex:\s*1 1 0/);
+  assert.match(mobileCss, /\.pnr-slot\s*\{[^}]*aspect-ratio:\s*1/);
+  assert.match(mobileCss, /\.pnr-slot\s*\{[^}]*width:\s*auto !important/);
   assert.match(mobileCss, /\.tabs\s*\{[^}]*overflow-x:\s*auto/);
   assert.match(mobileCss, /\.tab\s*\{[^}]*flex:\s*0 0 auto/);
   assert.match(mobileCss, /font-size:\s*16px/);
