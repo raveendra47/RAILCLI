@@ -36,3 +36,12 @@ data/Trains/*.bak-prerepair-*
 # Keep project source, data, web UI, and tests
 # Separate PNR watcher repository
 pnr_watcher/
+
+# station enrichment intermediates and backups
+data/processed/*.bak-*
+data/processed/stations_master_enriched*.json
+data/processed/stations.json
+data/processed/incomplete_stations.*
+data/processed/incomplete_classified/
+railgrid_stations.*
+folder_tree.txt

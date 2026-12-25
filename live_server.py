@@ -1,9 +1,11 @@
 """Local web server and API bridge for the RailTools interactive web UI.
 
-Serves static frontend files from ``web/`` on http://127.0.0.1:8765 and exposes
-JSON endpoints backed by the local railway datasets and ``src.services.*``:
+Serves the current RailTools frontend from ``.pages-build/`` when a Pages
+build exists (``python scripts/build_railtools_pages.py``), otherwise the
+legacy ``web/`` frontend, on http://127.0.0.1:8765, and exposes JSON
+endpoints backed by the local railway datasets and ``src.services.*``:
 
-    GET /                  -> web/index.html
+    GET /                  -> <web dir>/index.html
     GET /ping              -> health check
     GET /api/catalog       -> compressed station, train, rule, and fare-config catalog
     GET /api/train         -> full train metadata & timetable (?number=12301)
@@ -61,6 +63,14 @@ from src.services.validators import (
 from src.utils import load_json
 
 WEB_DIR = os.path.join(PROJECT_ROOT, "web")
+PAGES_BUILD_DIR = os.path.join(PROJECT_ROOT, ".pages-build")
+
+
+def _default_web_dir() -> str:
+    """Prefer a built RailTools Pages output (current UI); fall back to legacy web/."""
+    if os.path.isfile(os.path.join(PAGES_BUILD_DIR, "index.html")):
+        return PAGES_BUILD_DIR
+    return WEB_DIR
 
 _MIME_TYPES = {
     ".html": "text/html; charset=utf-8",
@@ -1122,12 +1132,15 @@ def main() -> None:
     parser.add_argument("--host", default="127.0.0.1", help="Bind host (default 127.0.0.1)")
     parser.add_argument("--port", type=int, default=8765, help="Port to listen on (default 8765)")
     parser.add_argument("--open", action="store_true", help="Open the UI in the default browser")
-    parser.add_argument("--web", default=None, help="Folder to serve as the web page (default: ./web)")
+    parser.add_argument("--web", default=None, help="Folder to serve as the web page (default: ./.pages-build if built, else ./web)")
     args = parser.parse_args()
     if args.web:
         WEB_DIR = os.path.abspath(args.web)
         if not os.path.isfile(os.path.join(WEB_DIR, "index.html")):
             parser.error(f"--web folder has no index.html: {WEB_DIR}")
+    else:
+        WEB_DIR = _default_web_dir()
+    print(f"Serving web UI from {WEB_DIR}")
     run_server(host=args.host, port=args.port, open_browser=args.open)
 
 

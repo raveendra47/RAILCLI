@@ -1,6 +1,8 @@
 import gzip
 import io
 import json
+import os
+import tempfile
 import unittest
 from http import HTTPStatus
 from unittest.mock import patch
@@ -86,6 +88,14 @@ class TestLiveServer(unittest.TestCase):
             self.assertEqual(img_status, 200, img_path)
             self.assertEqual(img_hdrs.get("Content-Type"), "image/png", img_path)
             self.assertTrue(img_raw.startswith(b"\x89PNG"), img_path)
+
+    def test_default_web_dir_prefers_pages_build(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with patch.object(live_server, "PAGES_BUILD_DIR", tmp):
+                self.assertEqual(live_server._default_web_dir(), live_server.WEB_DIR)
+                with open(os.path.join(tmp, "index.html"), "w", encoding="utf-8") as fh:
+                    fh.write("<html></html>")
+                self.assertEqual(live_server._default_web_dir(), tmp)
 
     def test_static_path_traversal_blocked(self):
         status, _, _ = _dispatch("/../main.py")
