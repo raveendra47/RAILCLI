@@ -34,6 +34,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MASTER = ROOT / "data" / "processed" / "stations_master.json"
 ENRICHED_ZONES = ROOT / "data" / "processed" / "stations_enriched.json"
 ENRICHMENT_COORDS = ROOT / "data" / "reference" / "station_enrichment.json"
+RAILGRID_GEO_COORDS = ROOT / "data" / "reference" / "railgrid_geo_coords.json"
 MASTER_CSV = ROOT / "data" / "processed" / "station_data_master.csv"
 TRAINS_DIR = ROOT / "data" / "Trains"
 
@@ -532,6 +533,19 @@ def main() -> None:
                 changed = True
         if changed:
             stats["verified_fixes_applied"] += 1
+
+    # 3c. Backfill missing coordinates (fill-only, India bounds) from railgrid_geo_coords.json
+    if RAILGRID_GEO_COORDS.exists():
+        rg_coords: dict[str, dict] = json.loads(RAILGRID_GEO_COORDS.read_text(encoding="utf-8"))
+        for code, info in rg_coords.items():
+            rec = by_code.get(code.upper())
+            if not rec or not is_missing(rec.get("coordinates")):
+                continue
+            coords = valid_india_coords(info.get("lat"), info.get("lng"))
+            if coords:
+                rec["coordinates"] = coords
+                rec["coordinates_source"] = "railgrid_geo.json"
+                stats["coords_filled_railgrid_geo"] += 1
 
     def add_record(code: str, rec: dict) -> None:
         stations.append(rec)

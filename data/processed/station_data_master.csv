@@ -3,7 +3,7 @@ AA,Ataria,Sitapur,Uttar Pradesh,hi,अतरिया,,27.172456999999998,80.861
 AABH,Ambika Bhawani Halt,Saran,Bihar,hi,अम्बिका भवानी हाल्ट,,25.751433665,84.9690033484,ECR,SONPUR,,"regional_name, platforms",1,,passenger
 AADR,Amb Andaura,Una,Himachal Pradesh,hi,अम्ब अंदौरा,,31.670727,76.110391,NR,AMBALA,2,regional_name,1,,passenger
 AAG,Angar,Solapur,Maharashtra,mr,अनगर,,17.954256,75.599875,CR,SOLAPUR,,"regional_name, platforms",1,,passenger
-AAGH,Antagarh,,Chhatisgarh,,,,,,SECR,RAIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+AAGH,Antagarh,,Chhatisgarh,,,,20.093498,81.13917,SECR,RAIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 AAH,Itehar,Bhind,Madhya Pradesh,hi,इतेहार,,26.562635,78.683783,NCR,JHANSI,,"regional_name, platforms",1,,passenger
 AAK,Ankai Kila,Nashik,Maharashtra,mr,अंकाई किल्ला,अंकाई किल्ला,20.183180430100002,74.4368553961,CR,BHUSAWAL,2,,1,Batch-1: division: AI fill,passenger
 AAL,Amlai,Anuppur,Madhya Pradesh,hi,अमलाई,,23.173469,81.593507,SECR,BILASPUR,5,regional_name,1,"Batch-1: district: AI right (Anuppur, Wiki/erail/IRI), ours Shahdol outdated; platforms 5 per IRI/Wiki (RailYatri 3 stale)",passenger
@@ -54,7 +54,7 @@ ACN,Adhichchanur,Tiruvannamalai,Tamil Nadu,ta,अधीच्चानुर,,12
 ACND,Acharya Narendra Dev Nagar,Ayodhya,Uttar Pradesh,hi,आचार्य नरेन्द्र देव नगर,,26.774576,82.156997,NR,LUCKNOW,,"regional_name, platforms",1,,passenger
 ACOI,Alahabad Chheoki Jn,Prayagraj,Uttar Pradesh,hi,प्रयागराज छिवकी,,25.400292,81.853595,NCR,PRAYAGRAJ,4,"regional_name, coordinates",1,Batch-1: division: AI fill; platforms 4 confirmed (current IRI map page; upgrade to 6 planned); code renamed PCOI,passenger
 ACPR,Archipathar Halt,Dhemaji,Assam,as,,,27.6557446,94.7797716,NFR,RANGIYA,,"hindi_name, regional_name, platforms",1,,passenger
-ACRN,Achirne,Sindhudurg,Maharashtra,,,,,,KR,RN,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+ACRN,Achirne,Sindhudurg,Maharashtra,,,,16.433286,73.742981,KR,RN,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 ACT,Asakalattur,Cuddalore,Tamil Nadu,hi,असकलात्तुर,,,,SR,SALEM,,"regional_name, coordinates, platforms",1,"Batch-1: division: AI fill; division filled from RedBus/RailJournal (AI blank); district Cuddalore probable (Tittakudi), Mapcarta Kallakurichi conflicts",invalid_unmatched
 ACU,Achuara Halt,Patna,Bihar,hi,अछुआरा हाल्ट,,25.45273,85.661087,ECR,DANAPUR,,"regional_name, platforms",1,,passenger
 ACV,Achchuntanvayal,Ramanathapuram,Tamil Nadu,ta,,,,,SR,,,"hindi_name, regional_name, coordinates, platforms",1,Batch-1: division: AI fill,passenger
@@ -184,7 +184,7 @@ AKIP,Akaipur Halt,Nadia,West Bengal,bn,आकाईपुर हाल्ट,আ
 AKJ,Akbarganj,Rae Bareli,Uttar Pradesh,hi,अकबरगंज,,26.531456000000002,81.501628,NR,LUCKNOW,,"regional_name, platforms",,,passenger
 AKK,Akkihebbalu,Mandya,Karnataka,kn,अक्कि हेब्बालु,,12.62489,76.37759799999999,SWR,MYSORE,,"regional_name, platforms",,,passenger
 AKL,Anakhol,Gandhinagar,Gujarat,gu,,,23.2764584,72.4100828,WR,,,"hindi_name, regional_name, division, platforms",,,passenger
-AKLA,Aklera,,Rajasthan,,,,,,WCR,KOTA,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+AKLA,Aklera,,Rajasthan,,,,24.416204,76.546426,WCR,KOTA,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 AKM,Arambakkam,Thiruvallur,Tamil Nadu,ta,आरम्बक्कम,ஆரம்பாக்கம் தொடருந்து நிலையம்,13.532686,80.074371,SR,CHENNAI CENTRAL,,platforms,,,passenger
 AKN,Akbarnagar,Bhagalpur,Bihar,hi,अकबर नगर,,25.234880766899998,86.8345333624,ER,MALDA,,"regional_name, platforms",,,passenger
 AKNR,Adhyatmik Nagar,Ghaziabad,Uttar Pradesh,hi,आध्यात्मिक नगर,,28.679874,77.49972700000001,NR,MORADABAD,,"regional_name, platforms",,,passenger
@@ -235,7 +235,7 @@ ALQ,Aulant,Rewari,Haryana,hi,,,,,NWR,,,"hindi_name, regional_name, coordinates, 
 ALS,Amlori Sarsar,Siwan,Bihar,hi,अम्लोरी सरसर,,26.2947140024,84.3455775659,NER,BANARAS,,"regional_name, platforms",,,passenger
 ALSR,Alisagar,,,hi,,,,,SCR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
 ALU,Ariyalur,Ariyalur,Tamil Nadu,ta,अरियलूर,அரியலூர் புகைவண்டி நிலையம்,11.150035,79.06831799999999,SR,TRICHY,,platforms,,,passenger
-ALUH,Alauli,,Bihar,,,,,,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+ALUH,Alauli,,Bihar,,,,25.64572,86.411249,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 ALUR,Alur Halt,Hassan,Karnataka,kn,आलुर हाल्ट,,12.98251226,75.99049337,SWR,,,"regional_name, division, platforms",,,passenger
 ALV,Anklav,Anand,Gujarat,gu,आंकलाव,,22.392856,72.999264,WR,VADODARA,,"regional_name, platforms",,,passenger
 ALW,Alwal,Medchal Malkajgiri,Telangana,te,अलवर,ఆల్వాల్ రైల్వే స్టేషను,17.505779,78.515006,SCR,HYDERABAD,,platforms,,,passenger
@@ -267,7 +267,7 @@ AMLX,Amla Yard,Betul,Madhya Pradesh,hi,,,,,CR,,,"hindi_name, regional_name, coor
 AMM,Atirampattinam,Thanjavur,Tamil Nadu,ta,अदिरामपट्टिनम,அதிராமப்பட்டினம் தொடருந்து நிலையம்,10.332285228976446,79.38580758869648,SR,TRICHY,,platforms,,,passenger
 AMN,Amin,Kurukshetra,Haryana,hi,,,,,NR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 AMNA,Aman Lodge,,,hi,अमन लॉज,,19.00122,73.281603,CR,,,"district, state, regional_name, zone, division, platforms",,,invalid_unmatched
-AMNE,Amalner Bhandyache,,Maharashtra,,,,,,CR,PUNE,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+AMNE,Amalner Bhandyache,,Maharashtra,,,,18.932197,75.330654,CR,PUNE,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 AMNR,Ammanur,Thiruvarur,Tamil Nadu,ta,,,10.630494,79.640719,SR,TRICHY,,"hindi_name, regional_name, coordinates, platforms",,,passenger
 AMO,Amolwa,Pashchim Champaran,Bihar,hi,अमोल्वा,,27.211161,84.478487,ECR,SPJ,,"regional_name, division, platforms",,,passenger
 AMOD,Amod,Bharuch,Gujarat,gu,आमोद,,21.990791167399735,72.86546467803419,WR,Vadodara,,"regional_name, division, platforms",,,passenger
@@ -276,7 +276,7 @@ AMPA,Ambalapuzha,Alappuzha,Kerala,ml,अम्बालाप्पुझा,അ
 AMPL,Ammapalli Halt,Bhagalpur,Bihar,hi,अम्मापल्ली हाल्ट,,25.2724414889,87.4585745682,ER,MALDA,,"regional_name, platforms",,,passenger
 AMPR,Amarpura Rathan,Hanumangarh,Rajasthan,hi,अमरपुरा रथन,,29.483399000000002,74.078953,NWR,BIKANER,,"regional_name, platforms",,,passenger
 AMQ,Ammuguda,Hyderabad,Telangana,te,अम्मुगुड़ा,అమ్ముగూడ రైల్వే స్టేషను,17.487039,78.527215,SCR,HYDERABAD,,platforms,,,passenger
-AMRA,Amha Pipra,,Bihar,,,,,,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+AMRA,Amha Pipra,,Bihar,,,,26.14536,86.796117,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 AMRI,Anaj Mandi,Rewari,Haryana,hi,अनाज मंड़ी,,28.187504999999998,76.605319,NWR,Jaipur,,"regional_name, zone, division, platforms",,,passenger
 AMRO,Amroha,Amroha,Uttar Pradesh,hi,अमरोहा,,28.892688,78.474329,NR,MORADABAD,,"regional_name, platforms",,,passenger
 AMS,Amausi,Lucknow,Uttar Pradesh,hi,अमौसी,,26.77443,80.841544,NR,LUCKNOW,,"regional_name, platforms",,,passenger
@@ -317,7 +317,7 @@ ANL,Antroli,Vadodara,Gujarat,gu,,,,,WR,Vadodara,,"hindi_name, regional_name, coo
 ANLG,Aman Lodge,,Maharashtra,,,,,,CR,MUMBAI,,"district, latitude, longitude",,stations_enriched.json,passenger
 ANM,Anaimalai Road,Coimbatore,Tamil Nadu,ta,एस.जी. पुगुर,,10.624894,76.935071,SR,PALGHAT,,"regional_name, platforms",,,passenger
 ANMD,Arang Mahanadi,Raipur,Chhatisgarh,hi,अरंग महानदी,,21.189614,81.955513,ECOR,SAMBALPUR,,"regional_name, platforms",,,passenger
-ANMP,Arjun Nagar Halt,,West Bengal,,,,,,ER,ASANSOL,,"district, latitude, longitude",,stations_enriched.json,passenger
+ANMP,Arjun Nagar Halt,,West Bengal,,,,24.386791,86.632489,ER,ASANSOL,,"district, latitude, longitude",,stations_enriched.json,passenger
 ANND,Anand Jn,Anand,Gujarat,gu,आणंद जंक्शन,આણંદ જંકશન રેલ્વે સ્ટેશન,22.561307,72.965733,WR,VADODARA,,platforms,,,passenger
 ANNR,Annanur,Thiruvallur,Tamil Nadu,ta,अन्नानौर,அண்ணனூர் தொடருந்து நிலையம்,13.116018,80.126743,SR,CHENNAI CENTRAL,,platforms,,,passenger
 ANO,Anjani,Ratnagiri,Maharashtra,mr,अंजनी,अंजणी,17.620604999999998,73.399308,KR,RN,,"division, platforms",,,passenger
@@ -353,9 +353,9 @@ APH,Anupgarh,Ganganagar,Rajasthan,hi,अनुपगढ़,,29.1968977,73.204564
 API,Akkaraippatti,Dindigul,Tamil Nadu,ta,अक्करैप्पट्टी,,10.3998079865,77.92262799379999,SR,MADURAI,,"regional_name, platforms",,,passenger
 APJ,Amarpur Jorasi,Mahendragarh,Haryana,hi,अमरपुर जौरासी,,28.02178,76.07610899999999,NWR,JAIPUR,,"regional_name, platforms",,,passenger
 APK,Aruppukkottai,Virudhunagar,Tamil Nadu,ta,अरुप्पक्कोट्टई,அருப்புக்கோட்டை இரயில்நிலையம்,9.524631680999999,78.10189147,SR,MADURAI,,platforms,,,passenger
-APKH,Asanpur Kupha Halt,,Bihar,,,,,,ECR,SAMASTIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+APKH,Asanpur Kupha Halt,,Bihar,,,,26.299013,86.629364,ECR,SAMASTIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 APL,Appikatla,Guntur,Andhra Pradesh,te,अप्पिकट्ला,అప్పికట్ల,15.970371,80.514466,SCR,VIJAYAWADA,,platforms,,,passenger
-APMR,Appaipalli,Medak,Telangana,,,,,,SCR,HYDERABAD,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+APMR,Appaipalli,Medak,Telangana,,,,17.856284,78.570326,SCR,HYDERABAD,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 APN,Ayodhyapattanam,Salem,Tamil Nadu,ta,अयोध्यापट्टनम,,11.671392,78.233642,SR,SA,,"regional_name, zone, division, platforms",,,passenger
 APP,Ambapendarpur Halt,Nalanda,Bihar,hi,अम्बापेंढरपुर हाल्ट,,25.2669627882,85.5297094055,ECR,DANAPUR,,"regional_name, platforms",,,passenger
 APQ,Aditpara,Porbandar,Gujarat,gu,अडीत्परा,,21.67359117,69.6779178894,WR,Bhavnagar Para,,"regional_name, zone, division, platforms",,,passenger
@@ -449,7 +449,7 @@ ATP,Anantapur,Anantapur,Andhra Pradesh,te,अनंतपुर,అనంతప�
 ATPA,Awantipura,,Jammu And Kashmir,hi,अवन्तिपोरा,,33.8879,74.9919,NR,FEROZPUR,,"district, state, regional_name, platforms",,,passenger
 ATQ,Arantangi,Pudukkottai,Tamil Nadu,ta,अरंतांगी,அறந்தாங்கி தொடருந்து நிலையம்,10.164469056963739,78.99684813804924,SR,TRICHY,,platforms,,,passenger
 ATR,Attar,Khandwa,Madhya Pradesh,hi,अत्तर,,21.998734000000002,76.204918,WR,RATLAM,,"regional_name, platforms",,,passenger
-ATRI,Atri PH,,Odisha,,,,,,ECOR,KHURDA ROAD,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+ATRI,Atri PH,,Odisha,,,,20.201409,85.513611,ECOR,KHURDA ROAD,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 ATRR,Atraura,Bhadohi,Uttar Pradesh,hi,अतरौरा,,25.316112,82.314016,NER,BANARAS,,"regional_name, platforms",,,passenger
 ATRU,Atru,Baran,Rajasthan,hi,अटरु,,24.8821354,76.6702185,WCR,KOTA,,"regional_name, platforms",,,passenger
 ATS,Attabira,Bargarh,Odisha,or,अताबिरा,ଅତାବିରା,21.388039,83.792637,ECOR,SAMBALPUR,,platforms,,,passenger
@@ -521,11 +521,11 @@ BA,Bandra,Mumbai Suburban,Maharashtra,mr,बांद्रा,वांद्�
 BAA,Barala,Murshidabad,West Bengal,bn,बाराला,বারালা,24.300532,88.039851,ER,HOWRAH,,platforms,,,passenger
 BAAR,Bandar P H,Purba Medinipur,West Bengal,bn,बन्दर,বন্দর,22.052122,88.086816,SER,KHARAGPUR,,platforms,,,passenger
 BAB,Babina,Jhansi,Uttar Pradesh,hi,बबीना,,25.237832,78.451748,NCR,JHANSI,,"regional_name, platforms",,,passenger
-BABH,Behlba Halt,,Haryana,,,,,,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+BABH,Behlba Halt,,Haryana,,,,28.931116,76.30849,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 BABR,Balanagar,Ranga Reddy,Telangana,te,बालानगर,,16.947622000000003,78.188891,SCR,HYDERABAD,,"regional_name, platforms",,,passenger
 BAC,Bargachia,Howrah,West Bengal,bn,बड़गाछिया,বড়গাছিয়া,22.6668087,88.1383538,SER,KHARAGPUR,,platforms,,,passenger
 BAD,Baad,Mathura,Uttar Pradesh,hi,बआद,,27.3959406,77.68965184,NCR,AGRA,,"regional_name, platforms",,,passenger
-BADA,Bardha Halt,,Bihar,,,,,,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+BADA,Bardha Halt,,Bihar,,,,26.239614,87.383545,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 BADH,Barhauna Halt,Nalanda,Bihar,hi,बरहाउना,,25.2978195,85.4238081,ECR,DANAPUR,,"regional_name, platforms",,,passenger
 BADK,Barka,Baghpat,Uttar Pradesh,hi,बरका,,29.0725646906,77.2733021582,NR,DELHI,,"regional_name, platforms",,,passenger
 BADR,Bhader,Amreli,Gujarat,gu,भादेर,,21.36507,70.928979,WR,BHAVNAGAR,,"regional_name, platforms",,,passenger
@@ -632,7 +632,7 @@ BBPR,Babupur,Sitapur,Uttar Pradesh,hi,बाबूपुर,,27.349971,81.070314
 BBQ,Basin Bridge Jn,Chennai,Tamil Nadu,ta,बेसिन ब्रिज,பேசின் பாலம்,13.102361,80.27122100000001,SR,CHENNAI CENTRAL,,platforms,,,passenger
 BBR,Bagh Bazar,Kolkata,West Bengal,bn,बागबाजार,বাগবাজার,22.60512587,88.36524556,ER,SEALDAH,,platforms,,,passenger
 BBRA,Bbra,West Godavari,Andhra Pradesh,te,,,16.549141,81.53283,SCR,,,"hindi_name, regional_name, zone, division, platforms",,,passenger
-BBRI,Banshbari Halt,Araria,Bihar,,,,,,NFR,KATIHAR,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+BBRI,Banshbari Halt,Araria,Bihar,,,,26.171646,87.436874,NFR,KATIHAR,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 BBRM,Baba Bhagwan Ram Halt,Varanasi,Uttar Pradesh,hi,बाबा भगवान राम हाल्ट,,25.315887671800002,83.0384061804,NR,Lucknow Charbagh NR,,"regional_name, zone, division, platforms",,,passenger
 BBS,Bhubaneswar,Khordha,Odisha,or,भुवनेश्वर,ଭୁବନେଶ୍ଵର,20.265388,85.84259499999999,ECOR,KHURDA ROAD,,platforms,,,passenger
 BBSL,Baba Sodhal Nagar,Jalandhar,Punjab,pa,बाबा सोधाल नगर,ਬਾਬਾ ਸੋਢਲ ਨਗਰ,31.3530203474,75.5648681348,NR,Firozpur,,"zone, division, platforms",,,passenger
@@ -680,7 +680,7 @@ BDB,Vrindavan,Mathura,Uttar Pradesh,hi,वृन्दावन,,27.5762,77.6939
 BDBA,Badabandha,Jagatsinghapur,Odisha,or,बड़ाबन्धा रोड,ବଡ଼ବନ୍ଧ,20.276721000000002,86.519951,ECoR,KHURDA ROAD,,platforms,,,passenger
 BDBG,Badhai Balamgrh,Sri Muktsar Sahib,Punjab,pa,बधाई बालमगढ़ हाल्ट,,30.459894,74.460168,NR,FEROZPUR,,"regional_name, platforms",,,passenger
 BDBP,Basudebpur,Murshidabad,West Bengal,bn,बासुदेवपुर हाल्ट,বাসুদেবপুর হল্ট,24.6355270351,87.98253549799999,ER,MALDA,,platforms,,,passenger
-BDBR,Bhogdbar Halt,,Bihar,,,,,,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+BDBR,Bhogdbar Halt,,Bihar,,,,26.403759,88.085931,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 BDBS,Bindubasini Hal,Murshidabad,West Bengal,bn,बिन्दुबासिनी हाल्ट,বিন্দুবাসিনী হল্ট,24.792848,87.859263,ER,MALDA,,platforms,,,passenger
 BDC,Bandel Jn,Hooghly,West Bengal,bn,बेन्डेल जंक्शन,ব্যাণ্ডেল জংশন,22.9236565,88.3793623,ER,HOWRAH,,platforms,,,passenger
 BDCR,Bhadrachalam Rd,Bhadradri Kothagudem,Telangana,te,भद्राचलम रोड़,,17.550365,80.616024,SCR,SECUNDERABAD,,"regional_name, platforms",,,passenger
@@ -919,7 +919,7 @@ BHHB,Bhuli Block Hut,,,hi,,,,,ECR,,,"district, state, hindi_name, regional_name,
 BHHT,Barhara,Madhubani,Bihar,hi,,,26.4414546,86.3652554,ECR,SAMASTIPUR,,"hindi_name, regional_name, platforms",,,passenger
 BHHZ,Behta Hazipur Halt,Ghaziabad,Uttar Pradesh,hi,बेहता हाजीपुर हाल्ट,,28.719730000000002,77.304041,NR,DELHI,,"regional_name, platforms",,,passenger
 BHI,Baheri,Bareilly,Uttar Pradesh,hi,,,28.777391,79.5003221,NER,IZZATNAGAR,,"hindi_name, regional_name, platforms",,,passenger
-BHID,Bhidi,,Maharashtra,,,,,,CR,NAGPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+BHID,Bhidi,,Maharashtra,,,,20.57256,78.414658,CR,NAGPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 BHJ,Barhaj Bazar,Deoria,Uttar Pradesh,hi,बरहज बाजार,,26.283912,83.731497,NER,BANARAS,,"regional_name, platforms",,,passenger
 BHJA,Bheja,Koraput,Odisha,or,भेजा,ଭେଜା,18.47264914,82.68546380999999,ECoR,WALTAIR,,platforms,,,passenger
 BHK,Badhari Kalan,Kasganj,Uttar Pradesh,hi,बदहरी कलां,,27.799053,78.734589,NER,IZZATNAGAR,,"regional_name, platforms",,,passenger
@@ -992,7 +992,7 @@ BIF,Bhaironpur,Hoshangabad,Madhya Pradesh,hi,भैंरोपुर,,22.432086
 BIG,Belgahna,Bilaspur,Chhatisgarh,hi,बेलगहना,,22.431085,82.032374,SECR,BILASPUR,,"regional_name, platforms",,,passenger
 BIGA,Bigga,Bikaner,Rajasthan,hi,बिग्गा,,28.0474529072,74.20137015629999,NWR,BIKANER,,"regional_name, platforms",,,passenger
 BIGH,Bagrigram Halt,Bhagalpur,Bihar,hi,बगरीग्राम हाल्ट,,25.391339123,86.9852379138,ECR,SONPUR,,"regional_name, platforms",,,passenger
-BIGJ,Bibiganj,,Bihar,,,,,,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+BIGJ,Bibiganj,,Bihar,,,,26.360558,87.64879,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 BIGN,Baigani,Darbhanga,Bihar,,,,,,ECR,,,"latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 BIH,Bairagarh,Bhopal,Madhya Pradesh,hi,,,23.273607199999997,77.33622,CR,BHOPAL,,"hindi_name, regional_name, zone, division, platforms",,,passenger
 BII,Boridra,Bharuch,Gujarat,gu,,,,,WR,Vadodara,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
@@ -1045,7 +1045,7 @@ BJN,Bejnal,Rajsamand,Rajasthan,hi,बेजनल,,24.983198,73.914959,NWR,AJMER
 BJNR,Bijainagar,Ajmer,Rajasthan,hi,बिजैनगर,,25.931003,74.65305889999999,NWR,AJMER,,"regional_name, platforms",,,passenger
 BJO,Bijnor,Bijnor,Uttar Pradesh,hi,बिजनौर,,29.3856298,78.14680469999999,NR,MORADABAD,,"regional_name, platforms",,,passenger
 BJP,Vijayapura,Bangalore Rural,Karnataka,kn,बीजापुर,ಬಿಜಾಪುರ ರೈಲ್ವೆ ನಿಲ್ದಾಣ,16.8310603,75.7400012,SWR,HUBBALLI,,platforms,,,passenger
-BJPD,Bajipara,,Odisha,,,,,,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
+BJPD,Bajipara,,Odisha,,,,20.540017,86.363755,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
 BJPL,Baijnath Paprola,Kangra,Himachal Pradesh,hi,बैजनाथ पापरोला,,32.050368999999996,76.632508,NR,FEROZPUR,,"regional_name, platforms",,,passenger
 BJPR,Bijaipur Road,Morena,Madhya Pradesh,hi,बिजैपुर रोड,,26.196877,77.305586,NCR,JHANSI,,"regional_name, platforms",,,passenger
 BJQ,Baghora,Sagar,Madhya Pradesh,hi,बघोरा,,24.1358767,78.2603362,WCR,JABALPUR,,"regional_name, platforms",,,passenger
@@ -1107,7 +1107,7 @@ BKTB,Bindukuri,Sonitpur,Assam,as,बिन्दुकुरी,,26.709021999999
 BKTH,Baikunth,Raipur,Chhatisgarh,hi,बैकुण्ठ,,21.4976724,81.7800294,SECR,RAIPUR,,"regional_name, platforms",,,passenger
 BKTL,Baktal,Sehore,Madhya Pradesh,hi,बकताल,,23.234083000000002,77.038514,WR,RATLAM,,"regional_name, platforms",,,passenger
 BKTS,Bakothikhas,Kanpur Nagar,Uttar Pradesh,hi,बकोठी खास,,26.87806,80.03776699999999,NER,IZZATNAGAR,,"regional_name, platforms",,,passenger
-BKTU,Bari Khatu,,Rajasthan,,,,,,NWR,JODHPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+BKTU,Bari Khatu,,Rajasthan,,,,27.114635,74.330929,NWR,JODHPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 BKTW,Baikunth,Raipur,Chhatisgarh,hi,,,21.489690999999997,81.777975,SECR,,,"hindi_name, regional_name, zone, division, platforms",,,passenger
 BKU,Bhiknur,Kamareddy,Telangana,te,भीकनूर,,18.1644907169,78.39915082280001,SCR,HYDERABAD,,"regional_name, platforms",,,passenger
 BKV,Bendikonda,Srikakulam,Andhra Pradesh,te,,,,,ECOR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
@@ -1350,25 +1350,25 @@ BORT,Bolagarh Town Ph,Khordha,Odisha,or,,,20.163756,85.288405,ECOR,KHURDA ROAD,,
 BOT,Boroti,Solapur,Maharashtra,mr,बोरोटी,,17.395018500000003,76.2535626,CR,SOLAPUR,,"regional_name, platforms",,,passenger
 BOTI,Baori Thikria,Sikar,Rajasthan,hi,बावरी ठिकरिया,,27.41454869,75.511335,NWR,JAIPUR,,"regional_name, platforms",,,passenger
 BOTR,Bhavdhari,Jhunjhunu,Rajasthan,hi,,,28.3835068,75.7973308,NWR,JAIPUR,,"hindi_name, regional_name, platforms",,,passenger
-BOUH,Boudh,,Odisha,,,,,,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+BOUH,Boudh,,Odisha,,,,20.803396,84.300449,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 BOV,Bhatgaon,Raipur,Chhatisgarh,hi,भातगांव,,21.171626,81.71272400000001,SECR,,,"regional_name, division, platforms",,,passenger
 BOW,Borawar,Nagaur,Rajasthan,hi,बोरावड़,,27.0283068063,74.66939656189999,NWR,JODHPUR,,"regional_name, platforms",,,passenger
 BOX,Bhojasar,Jhunjhunu,Rajasthan,hi,,,,,NWR,,,"hindi_name, regional_name, coordinates, division, platforms",,,passenger
 BOY,Bhadohi,Bhadohi,Uttar Pradesh,hi,भदौही,,25.3952636,82.5583597,NR,LUCKNOW,,"regional_name, platforms",,,passenger
-BOYA,Bothiya,,Maharashtra,,,,,,SECR,NAGPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+BOYA,Bothiya,,Maharashtra,,,,22.383893,79.952064,SECR,NAGPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 BOZ,Bolarum Bazar,Medchal Malkajgiri,Telangana,te,बोलारूम बाजार,బొల్లారం బజార్ రైల్వే స్టేషను,17.517847537100003,78.5159651358,SCR,HYDERABAD,,platforms,,,passenger
 BP,Barrackpore,North 24 Parganas,West Bengal,bn,बैरकपुर,ব্যারাকপুর,22.7610653,88.371428,ER,SEALDAH,5,,,,passenger
 BPA,Belampalli,Mancherial,Telangana,te,बेल्लमपल्ली,,19.053689199999997,79.4863374,SCR,SECUNDERABAD,,"regional_name, platforms",,,passenger
 BPAE,Begumpur,Hooghly,West Bengal,bn,बेगमपुर,বেগমপুর,22.737627,88.255644,ER,HOWRAH,,platforms,,,passenger
 BPAH,Benipur,Darbhanga,Bihar,hi,,,26.060959,86.163588,ECR,SAMASTIPUR,,"hindi_name, regional_name, coordinates, platforms",,,passenger
 BPB,Badarpur Jn,Karimganj,Assam,as,बदरपुर,,24.865177499999998,92.5563227,NFR,LUMDING,,"regional_name, platforms",,,passenger
-BPBS,Ballalpur,,West Bengal,,,,,,ER,MALDA,,"district, latitude, longitude",,stations_enriched.json,passenger
+BPBS,Ballalpur,,West Bengal,,,,24.754792,87.911262,ER,MALDA,,"district, latitude, longitude",,stations_enriched.json,passenger
 BPC,Berhampore Crt,Murshidabad,West Bengal,bn,बहरमपुर कोर्ट,বহরমপুর কোর্ট,24.0890841,88.263642,ER,SEALDAH,,platforms,,,passenger
 BPD,Bahadurpur,Nadia,West Bengal,bn,बहादुरपुर,বাহাদুরপুর,23.438519499999998,88.4633792,ER,SEALDAH,,platforms,,,passenger
 BPE,Benapur,Paschim Medinipur,West Bengal,bn,बेनापुर,বেনাপুর,22.271352309999997,87.37624084000001,SER,KHARAGPUR,,platforms,,,passenger
 BPF,Banapura,Hoshangabad,Madhya Pradesh,hi,बानापुरा,,22.4703575471,77.4807316095,WCR,BHOPAL,,"regional_name, platforms",,,passenger
 BPG,Badurpur Ghat,Karimganj,Assam,as,बदुरपुर घाट,,24.872902,92.581099,NFR,LUMDING,,"regional_name, platforms",,,passenger
-BPGJ,Bharpura Pahleja Ghat Jn,Saran,Bihar,,,,,,ECR,SONPUR,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+BPGJ,Bharpura Pahleja Ghat Jn,Saran,Bihar,,,,25.699646,85.135272,ECR,SONPUR,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 BPGR,Benipurgram Halt,Muzaffarpur,Bihar,hi,बेनीपुरग्राम हाल्ट,,26.317241,85.481349,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
 BPH,Belpahar,Jharsuguda,Odisha,or,बेलपहाड़,ବେଲପାହାଡ଼,21.827212300000003,83.84907630000001,SECR,BILASPUR,,platforms,,,passenger
 BPHB,Bhilai Power House,Durg,Chhatisgarh,hi,भिलाई पावर हाउस,,21.208119,81.375901,SECR,RAIPUR,,"regional_name, platforms",,,passenger
@@ -1392,7 +1392,7 @@ BPRS,Bhogpur Sirwal,Jalandhar,Punjab,pa,भोगपुर सिरवाल,,3
 BPS,Banpas,Purba Bardhaman,West Bengal,bn,बनपास,বনপাস,23.40073073,87.74725106999999,ER,HOWRAH,,platforms,,,passenger
 BPTP,Bhanupratappur,Uttar Bastar Kanker,Chhatisgarh,hi,,,20.2975,81.0646,SECR,RAIPUR,,"hindi_name, regional_name, platforms",,,passenger
 BPU,Bhaupur,Kanpur Nagar,Uttar Pradesh,hi,भाऊपुर,,26.46811536,80.12429014,NCR,PRAYAGRAJ,,"regional_name, platforms",,,passenger
-BPUR,Baidpur,,Uttar Pradesh,,,,,,NCR,PRAYAGRAJ,,"district, latitude, longitude",,stations_enriched.json,passenger
+BPUR,Baidpur,,Uttar Pradesh,,,,26.875095,78.980048,NCR,PRAYAGRAJ,,"district, latitude, longitude",,stations_enriched.json,passenger
 BPV,Bhotpatti,Jalpaiguri,West Bengal,bn,भोतेपाट्टि,ভোটপাট্টি,26.470962,88.8513601,NFR,ALIPURDUAR,,platforms,,,passenger
 BPW,Burhpura,Jhansi,Uttar Pradesh,hi,बुर्हपुरा,,25.211179,78.42955,NCR,JHANSI,,"regional_name, platforms",,,passenger
 BPY,Badampudi,West Godavari,Andhra Pradesh,te,बादमपुडि,బాదంపూడి రైల్వే స్టేషను,16.828104,81.473751,SCR,VIJAYAWADA,,platforms,,,passenger
@@ -1506,7 +1506,7 @@ BRRZ,Barara Buzurg,Rae Bareli,Uttar Pradesh,hi,बरारा बुर्ज�
 BRS,Birsinghpur,Satna,Madhya Pradesh,hi,बिरसिंहपुर,,23.367211700000002,81.0433529,SECR,BILASPUR,,"regional_name, platforms",,,passenger
 BRSA,Barwa Kalan,Maharajganj,Uttar Pradesh,hi,बरवा कलां,,27.391265999999998,83.408343,NER,LUCKNOW,,"regional_name, platforms",,,passenger
 BRSQ,Brar Square,New Delhi,Delhi,hi,बराड़ स्क्वायर,,28.613526,77.14079000000001,NR,DELHI,,"regional_name, platforms",,,passenger
-BRSR,Biranarsinghpur,,Odisha,,,,,,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+BRSR,Biranarsinghpur,,Odisha,,,,20.73547,84.349103,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 BRST,Bir Purushottampur,Puri,Odisha,or,बीर पुरूषोत्तम,ବୀରପୁରୁଷୋତ୍ତମପୁର,19.99039983,85.80635131,ECOR,KHURDA ROAD,,platforms,,,passenger
 BRT,Brahmavart,Kanpur Nagar,Uttar Pradesh,hi,ब्रह्मावर्त,,26.6035,80.2727,NER,IZZATNAGAR,,"regional_name, platforms",,,passenger
 BRTA,Bartara,Shahjahanpur,Uttar Pradesh,hi,बरतारा,,27.837593,80.007541,NR,MB,,"regional_name, zone, division, platforms",,,passenger
@@ -1531,7 +1531,7 @@ BSAE,Bansh Baria,Hooghly,West Bengal,bn,बाँसबेड़िया,বা
 BSAR,Bhaiyasar,,,hi,,,,,WR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
 BSB,Varanasi Jn,Varanasi,Uttar Pradesh,hi,वाराणसी जंक्शन,,25.327281,82.986468,NR,LUCKNOW,,"regional_name, platforms",,,passenger
 BSBA,Varanasi Jn,,,hi,,,,,NER,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
-BSBH,Bsbh,,Chhatisgarh,,,,,,SECR,RAIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+BSBH,Bsbh,,Chhatisgarh,,,,20.695563,81.127122,SECR,RAIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 BSBN,Bhusawal B Cabin,Jalgaon,Maharashtra,mr,भुसावल बी केविन,,21.049919000000003,75.822458,CR,,,"regional_name, zone, division, platforms",,,signaling
 BSBP,Bir Shibpur,Howrah,West Bengal,bn,बीर शिवपुर,বীর শিবপুর,22.473359000000002,88.053112,SER,KHARAGPUR,,platforms,,,passenger
 BSBR,Banshlai Bridge,Birbhum,West Bengal,bn,बांसलै ब्रिज,বাঁশলৈ ব্রিজ,24.502610999999998,87.862439,ER,HOWRAH,,platforms,,,passenger
@@ -1567,7 +1567,7 @@ BSLX,Bhusaval Yard,,,hi,,,,,CR,Bhusaval,,"district, state, hindi_name, regional_
 BSM,Bisanattam,Kolar,Karnataka,kn,बिसनत्तम,,12.84262771,78.25031624,SWR,BENGALORE CITY,,"regional_name, platforms",,,passenger
 BSMH,Birshamunda Halt,Bankura,West Bengal,bn,बिरसामुंडा हाल्ट,বিরসামুণ্ডা হল্ট,23.0459911,87.3638037,ER,HOWRAH,,platforms,,,passenger
 BSN,Banasandra,Tumakuru,Karnataka,kn,बाणसंद्रा,,13.265332,76.659317,SWR,MYSORE,,"regional_name, platforms",,,passenger
-BSNP,Bishunpur,,Bihar,,,,,,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+BSNP,Bishunpur,,Bihar,,,,25.543928,86.422995,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 BSP,Bilaspur Jn,Bilaspur,Chhatisgarh,hi,बिलासपुर जंक्शन,,22.057473,82.167585,SECR,BILASPUR,,"regional_name, platforms",,,passenger
 BSPC,Steel Auth Bhilai Power House,,,hi,,,,,SECR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,industrial_siding
 BSPD,Biaspind,Jalandhar,Punjab,pa,ब्यासपिंड,,31.459179,75.632658,NR,Firozpur,,"regional_name, zone, division, platforms",,,passenger
@@ -1614,7 +1614,7 @@ BTGA,Bhutgoria,,,hi,,,,,SER,,,"district, state, hindi_name, regional_name, coord
 BTGH,Bettadnagenhali,Chitradurga,Karnataka,kn,बेट्टदनागेनाहल्लि,,14.1738302683,76.2593350818,SWR,MYSORE,,"regional_name, platforms",,,passenger
 BTH,Bettiah,Pashchim Champaran,Bihar,hi,बेतिया,,26.8058847,84.5229561,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
 BTHL,Bithauli,Vaishali,Bihar,hi,बिथौली,,25.817069,85.29179,ECR,SONPUR,,"regional_name, platforms",,,passenger
-BTHN,Bithan,,Bihar,,,,,,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+BTHN,Bithan,,Bihar,,,,25.698386,86.280836,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 BTI,Bathinda Jn,Bathinda,Punjab,pa,बठिंडा जंक्शन,ਬਠਿੰਡਾ ਜੰਕਸ਼ਨ,30.209488,74.932083,NR,AMBALA,7,,,,passenger
 BTIA,Bhatinda A Cabin,Bathinda,Punjab,pa,,,,,NR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,signaling
 BTIB,Bhatinda B Cabin,Bathinda,Punjab,pa,भटिंडा बी केविन,,30.150805,74.940231,NR,,,"regional_name, zone, division, platforms",,,signaling
@@ -1664,7 +1664,7 @@ BTZ,Balimara,Dibrugarh,Assam,as,बालिमारा,,27.236867999999998,95.
 BU,Baswa,Dausa,Rajasthan,hi,बसवा,,27.149686000000003,76.575644,NWR,JAIPUR,,"regional_name, platforms",,,passenger
 BUA,Baradwar,Janjgir Champa,Chhatisgarh,hi,बाराद्वार,,22.011725000000002,82.813724,SECR,BILASPUR,,"regional_name, platforms",,,passenger
 BUB,Bissau,Jhunjhunu,Rajasthan,hi,बिस्सौ,,28.2401014,75.0612084,NWR,JAIPUR,,"regional_name, platforms",,,passenger
-BUBA,Bijubigha Halt,,Bihar,,,,,,ECR,DANAPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+BUBA,Bijubigha Halt,,Bihar,,,,25.443724,85.138681,ECR,DANAPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 BUBR,Bhutakia Bhimsa,Kutch,Gujarat,gu,भुताकिआ भीमसा,,23.533540000000002,70.908462,WR,AHMEDABAD,,"regional_name, platforms",,,passenger
 BUBT,Buraha Bhartha,Firozabad,Uttar Pradesh,hi,बुढ़ा भरतरा,,27.108219,78.67032900000001,NCR,PRAYAGRAJ,,"regional_name, platforms",,,passenger
 BUD,Badlapur,Thane,Maharashtra,mr,बदलापुर,बदलापूर,19.166388299999998,73.2390496,CR,MUMBAI,,platforms,,,passenger
@@ -1682,7 +1682,7 @@ BUGY,Bugia Halt,Ganganagar,Rajasthan,hi,बुगिआ हाल्ट,,29.3804
 BUH,Burhar,Shahdol,Madhya Pradesh,hi,बुढ़ार,,23.213203999999998,81.528406,SECR,BILASPUR,,"regional_name, platforms",,,passenger
 BUI,Ballia,Ballia,Uttar Pradesh,hi,बलिया,,25.76057,84.15311999999999,NER,BANARAS,,"regional_name, platforms",,,passenger
 BUJ,Barauni Flag,Begusarai,Bihar,hi,बरौनी फ्लेग,,25.4735905867,85.96507848819999,ECR,SONPUR,,"regional_name, platforms",,,passenger
-BUJA,Bhujia,,Uttar Pradesh,,,,,,NCR,PRAYAGRAJ,,"district, latitude, longitude",,stations_enriched.json,passenger
+BUJA,Bhujia,,Uttar Pradesh,,,,27.089573,78.969194,NCR,PRAYAGRAJ,,"district, latitude, longitude",,stations_enriched.json,passenger
 BUL,Bhalulata,Sundargarh,Odisha,or,भालूलाटा,ଭାଲୁଲତା,22.266491,85.060382,SER,CHAKRADHARPUR,,platforms,,,passenger
 BUM,Bommasamudram,Vellore,Tamil Nadu,ta,बोम्मसमुद्रम,,13.044566,79.176067,SCR,GUNTAKAL,,"regional_name, platforms",,,passenger
 BUP,Bariarpur,Munger,Bihar,hi,बरियारपुर,,25.2810286076,86.5740372229,ER,MALDA,,"regional_name, platforms",,,passenger
@@ -1832,7 +1832,7 @@ BZZ,Bagdigi Halt,,,hi,,,,,ECR,,,"district, state, hindi_name, regional_name, coo
 C,Kidderpore Dock,,,hi,,,,,,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,industrial_siding
 CAA,Chakia,Purba Champaran,Bihar,hi,चाकिया,,26.417182,85.04636,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
 CABN,Bhilai Cabin,Durg,Chhatisgarh,hi,भिलाई केविन,,21.236052,81.499084,SECR,,,"regional_name, zone, division, platforms",,,signaling
-CAC,Chandpipar Halt,,Bihar,,,,,,ECR,SAMASTIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+CAC,Chandpipar Halt,,Bihar,,,,26.265468,86.713238,ECR,SAMASTIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 CAE,Chandameta,,,hi,,,,,SECR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
 CAER,Chhanera,Khandwa,Madhya Pradesh,hi,छनेरा,,21.963965,76.707775,WCR,BHOPAL,,"regional_name, platforms",,,passenger
 CAF,Chanda Fort,Chandrapur,Maharashtra,mr,चांदा फोर्ट,,19.9400612,79.3122585,SECR,NAGPUR,,"regional_name, platforms",,,passenger
@@ -1955,7 +1955,7 @@ CGX,Chargola,Karimganj,Assam,as,चारगोला,,24.845883999999998,92.416
 CGY,Changanaseri,Kottayam,Kerala,ml,चन्गनाशेरी,ചങ്ങനാശ്ശേരി തീവണ്ടിനിലയം,9.449881,76.54841400000001,SR,TVC,,"zone, division, platforms",,,passenger
 CH,Chandausi Jn,Sambhal,Uttar Pradesh,hi,चन्दौसी,,28.458626000000002,78.780268,NR,MORADABAD,,"regional_name, platforms",,,passenger
 CHA,Chawapall,Ludhiana,Punjab,pa,चावापाल्ल,ਚਾਵਾ ਪੈਲ,30.7594625741,76.127464975,NR,AMBALA,,platforms,,,passenger
-CHAA,Chapar,,Assam,,,,,,NFR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+CHAA,Chapar,,Assam,,,,26.274838,90.437432,NFR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 CHAF,Chaf Halt,Kushinagar,Uttar Pradesh,hi,चाफ हाल्ट,,26.8285100187,84.0939686646,NER,BANARAS,,"regional_name, platforms",,,passenger
 CHAH,Chailaha Halt,Purba Champaran,Bihar,hi,चैलाहा हाल्ट,,26.6748122335,84.89464732670001,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
 CHAP,Chhattarpur,Udham Singh Nagar,Uttarakhand,,,,,,,,,"latitude, longitude, zone, division",,manual-verified (Section 1 web review),passenger
@@ -2039,7 +2039,7 @@ CIH,Chilhia,Siddharthnagar,Uttar Pradesh,hi,चिलहिआ,,27.35207,82.9908
 CII,Chettiyapatti,Tiruchirappalli,Tamil Nadu,ta,चेट्टियपट्टि,,10.575644554,78.3662318384,SR,MADURAI,,"regional_name, platforms",,,passenger
 CIK,Chiksana,Bharatpur,Rajasthan,hi,चिकसाना,,27.199896,77.663925,NCR,AGRA,,"regional_name, platforms",,,passenger
 CIKA,Chikana,Nanded,Maharashtra,mr,,,18.929080555,77.756688888,SCR,Hyderabad,,"hindi_name, regional_name, zone, division, platforms",,,passenger
-CIKR,Chandikhole Road,,Odisha,,,,,,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
+CIKR,Chandikhole Road,,Odisha,,,,20.707404,86.146244,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
 CIL,Chilbila Jn,Pratapgarh,Uttar Pradesh,hi,चिलबिला जंक्शन,,25.947331,82.004241,NR,LUCKNOW,,"regional_name, platforms",,,passenger
 CIM,Chettipalayam,,,,,,10.915341,77.033429,,,,"district, state, zone, division",,,passenger
 CIN,Chintakunta,Y.S.R.,Andhra Pradesh,te,चिंतकुंट,,14.7197004131,78.3238797852,SCoR,Guntakal,,"regional_name, zone, division, platforms",,,passenger
@@ -2466,10 +2466,10 @@ DEEG,Deeg,Bharatpur,Rajasthan,hi,डीग,,27.48655053,77.32451142,NCR,AGRA,,"r
 DEG,Delang,Puri,Odisha,or,डेलां,ଡେଲାଙ୍ଗ,20.038474,85.76695,ECOR,KHURDA ROAD,,platforms,,,passenger
 DEH,Diara,Hooghly,West Bengal,bn,,,,,ER,Howrah,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 DEHR,Dehu Road,Pune,Maharashtra,mr,देहू रोड़,देहू रोड,18.680176,73.734169,CR,PUNE,,platforms,,,passenger
-DEIA,Deoria,,Bihar,,,,,,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+DEIA,Deoria,,Bihar,,,,26.182777,84.99837,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 DEIT,Dehit,Bundi,Rajasthan,hi,देहित,,25.300468743099998,75.85015269780001,WCR,Kota,,"regional_name, zone, division, platforms",,,passenger
 DEL,Denduluru,West Godavari,Andhra Pradesh,te,देन्दुलुरु,దెందులూరు రైల్వే స్టేషను,16.781406,81.18047200000001,SCR,VIJAYAWADA,,platforms,,,passenger
-DELI,Deoli,Wardha,Maharashtra,,,,,,CR,NAGPUR,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+DELI,Deoli,Wardha,Maharashtra,,,,20.647684,78.500371,CR,NAGPUR,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 DELO,Deorakot,Ayodhya,Uttar Pradesh,hi,देवराकोट,,26.754368,81.90635800000001,NR,LUCKNOW,,"regional_name, platforms",,,passenger
 DEMU,Demu,Latehar,Jharkhand,hi,डेमु,,23.69708,84.52562,ECR,DHANBAD,,"regional_name, platforms",,,passenger
 DEO,Deokali,Lakhimpur Kheri,Uttar Pradesh,hi,देवकाली,,27.977317000000003,80.705156,NER,LUCKNOW,,"regional_name, platforms",,,passenger
@@ -2777,7 +2777,7 @@ DOZ,Daurai,Ajmer,Rajasthan,hi,दौराई,,26.395604000000002,74.619546,NWR,
 DPA,Durgapura,Jaipur,Rajasthan,hi,दुर्गापुरा,,26.855947,75.786436,NWR,JAIPUR,,"regional_name, platforms",,,passenger
 DPC,Darliput,Koraput,Odisha,or,दरलिपुत,ଦାର୍ଲିପୁଟ,18.365186,82.74651899999999,ECoR,WALTAIR,,platforms,,,passenger
 DPD,Dosapadu,Krishna,Andhra Pradesh,te,दोसपाडु,దోసపాడు రైల్వే స్టేషను,16.468807,80.938771,SCR,VIJAYAWADA,,platforms,,,passenger
-DPDH,Dhanpatdih,,West Bengal,,,,,,ER,ASANSOL,,"district, latitude, longitude",,stations_enriched.json,passenger
+DPDH,Dhanpatdih,,West Bengal,,,,24.417198,86.914069,ER,ASANSOL,,"district, latitude, longitude",,stations_enriched.json,passenger
 DPDP,Dhapdhapi,South 24 Parganas,West Bengal,bn,धपधापि,ধপধপি,22.315994,88.459855,ER,SEALDAH,,platforms,,,passenger
 DPE,Devarapalle,Anantapur,Andhra Pradesh,te,देवरपल्ले,,13.723806590299999,77.512236488,SWR,BENGALORE CITY,,"regional_name, platforms",,,passenger
 DPF,Dabpal,Dakshin Bastar Dantewada,Chhatisgarh,hi,,,,,ECOR,Waltair,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
@@ -2865,7 +2865,7 @@ DSNI,Dausni,Haridwar,Uttarakhand,hi,डौसनी,,29.784745,77.979636,NR,MORA
 DSNJ,Darsana Jn Cabin,,,hi,,,,,,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,signaling
 DSNR,Dashnagar,Howrah,West Bengal,bn,दासनगर,দাশনগর,22.5986336217,88.3078029926,SER,KHARAGPUR,,platforms,,,passenger
 DSO,Deshnok,Bikaner,Rajasthan,hi,देशनोक,,27.791303,73.338483,NWR,JODHPUR,,"regional_name, platforms",,,passenger
-DSPL,Daspalla,,Odisha,,,,,,ECOR,KHURDA ROAD,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+DSPL,Daspalla,,Odisha,,,,20.345126,84.854581,ECOR,KHURDA ROAD,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 DSPN,Deshpran Ph,Purba Medinipur,West Bengal,bn,देशप्राण,দেশপ্রাণ,22.029346999999998,87.817047,SER,KHARAGPUR,,platforms,,,passenger
 DSPR,Dhansiripar,,Nagaland,,,,,,NFR,LUMDING,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 DSPT,Danishpet,Salem,Tamil Nadu,ta,डेनिशपेट,,11.858919162400001,78.1382563446,SR,SA,,"regional_name, zone, division, platforms",,,passenger
@@ -2908,7 +2908,7 @@ DUBH,Dubaha,Muzaffarpur,Bihar,hi,दुबाहा,,25.948784999999997,85.61710
 DUD,Dudhani,Solapur,Maharashtra,mr,दुधनी,दुधनी,17.362420999999998,76.37871,CR,SOLAPUR,,platforms,,,passenger
 DUE,Dudahi,Kushinagar,Uttar Pradesh,hi,,,26.8008621515,84.139379776,NER,BANARAS,,"hindi_name, regional_name, platforms",,,passenger
 DUF,Dubalvel,Washim,Maharashtra,mr,,,,,SCR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
-DUGA,Dugga,,Jammu And Kashmir,,,,,,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+DUGA,Dugga,,Jammu And Kashmir,,,,33.177679,74.938308,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 DUGD,Dugda,Bokaro,Jharkhand,hi,,,,,ECR,Dhanbad,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 DUH,Dudda,Hassan,Karnataka,kn,दुद्दा,,13.08842214,76.2042468,SWR,,,"regional_name, division, platforms",,,passenger
 DUI,Dhuri Jn,Sangrur,Punjab,pa,धुरी जंक्शन,ਧੂਰੀ ਜੰਕਸ਼ਨ,30.372740999999998,75.86660300000001,NR,AMBALA,,platforms,,,passenger
@@ -3089,7 +3089,7 @@ FKG,Furkating Jn,Golaghat,Assam,as,फुरकाटिंग,,26.4656520000000
 FKK,Farakka,Murshidabad,West Bengal,bn,,,,,NFR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 FKM,Fakiragram Jn,Kokrajhar,Assam,as,फकिराग्राम जंक्शन,ফকিৰাগ্ৰাম জংছন ৰেল ষ্টেচন,26.365237,90.186189,NFR,ALIPURDUAR,,platforms,,,passenger
 FL,Phulera Jn,Jaipur,Rajasthan,hi,फुलेरा जंक्शन,,26.872814,75.24545599999999,NWR,JAIPUR,,"regional_name, platforms",,,passenger
-FLCK,Fazalchak,Patna,Bihar,,,,,,ECR,DANAPUR,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+FLCK,Fazalchak,Patna,Bihar,,,,25.436345,85.163964,ECR,DANAPUR,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 FLD,Phulad,Pali,Rajasthan,hi,फुलाद,,25.623979,73.81311799999999,NWR,AJMER,,"regional_name, platforms",,,passenger
 FLK,Falakata,Alipurduar,West Bengal,bn,फलकाटा,ফালাকাটা,26.5383964616,89.19227488279999,NFR,ALIPURDUAR,,platforms,,,passenger
 FLM,Falimari,Cooch Behar,West Bengal,bn,फालिमारी,ফলিমারী,26.0707762,89.5868746,NFR,ALIPURDUAR,,platforms,,,passenger
@@ -3162,7 +3162,7 @@ GAQ,Ganj Khawaja,Chandauli,Uttar Pradesh,hi,गंज खवाजा,,25.273922
 GAR,Gadarwara,Narsinghpur,Madhya Pradesh,hi,गाडरवारा,,22.899459,78.79173399999999,WCR,JABALPUR,,"regional_name, platforms",,,passenger
 GARA,Garha,Sitamarhi,Bihar,hi,गढ़ा,,26.426289,85.52096599999999,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
 GATD,Gautamdhara,Ranchi,Jharkhand,hi,गौतमधारा,,23.3498809788,85.6329945703,SER,RANCHI,,"regional_name, platforms",,,passenger
-GATL,Ghatoli,,Rajasthan,,,,,,WCR,KOTA,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+GATL,Ghatoli,,Rajasthan,,,,24.308313,76.512778,WCR,KOTA,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 GAU,Gaur,Basti,Uttar Pradesh,hi,,,,,NER,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 GAUR,Gaur,Basti,Uttar Pradesh,hi,गौर,,26.913411,82.56115799999999,NER,LUCKNOW,,"regional_name, platforms",,,passenger
 GAV,Gavadaka,,,hi,,,,,WR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
@@ -3182,7 +3182,7 @@ GBJ,Golbathan,,,hi,,,,,,,,"district, state, hindi_name, regional_name, coordinat
 GBK,Gopalpur Balkda,Cuttack,Odisha,or,गोपालपुर बालिकुडा़,ଗୋପାଳପୁର ବାଲିକୁଦା,20.432634999999998,85.87790899999999,ECOR,KHURDA ROAD,,platforms,,,passenger
 GBN,Garh Banaili,Purnia,Bihar,hi,गढ़ बनाईलि,,25.915091,87.535041,NFR,KATIHAR,,"regional_name, platforms",,,passenger
 GBP,Gulabpura,Bhilwara,Rajasthan,hi,गुलाबपुरा,,25.9027951891,74.65595449829999,NWR,AJMER,,"regional_name, platforms",,,passenger
-GBPM,Garhi Barhi,,Uttar Pradesh,,,,,,NCR,AGRA,,"district, latitude, longitude",,stations_enriched.json,passenger
+GBPM,Garhi Barhi,,Uttar Pradesh,,,,27.319872,77.70263,NCR,AGRA,,"district, latitude, longitude",,stations_enriched.json,passenger
 GBQ,Godbhaga,Bargarh,Odisha,or,गोडभगा,ଗୋଡ଼ଭଗା,21.416457,83.856969,ECOR,SAMBALPUR,,platforms,,,passenger
 GBRA,Gobra,Hooghly,West Bengal,bn,गोबरा,গোবরা,22.695504,88.279274,ER,HOWRAH,,platforms,,,passenger
 GBRI,Gobarwahi,Bhandara,Maharashtra,mr,गोबरवाही,,21.514747,79.723237,SECR,NAGPUR,,"regional_name, platforms",,,passenger
@@ -3232,7 +3232,7 @@ GDYA,Ghoradongri,Betul,Madhya Pradesh,hi,घोड़ाडोंगरी,,22.1
 GDZ,Gundardehi,Balod,Chhatisgarh,hi,गुनदारदेही,,20.948836,81.302351,SECR,RAIPUR,,"regional_name, platforms",,,passenger
 GEA,Ghatera,Damoh,Madhya Pradesh,hi,घटेरा,,23.8293873,79.6733909,WCR,JABALPUR,,"regional_name, platforms",,,passenger
 GEB,Garh Baruari,Saharsa,Bihar,hi,गढ़ बरुआरी,,26.019349,86.605596,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
-GEBL,Gorebal,,Karnataka,,,,,,SWR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+GEBL,Gorebal,,Karnataka,,,,15.682014,76.739035,SWR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 GED,Guledagudda Rd,Bagalkot,Karnataka,kn,गुलेदगुड्ड रोड़,,16.069516,75.69565899999999,SWR,HUBBALLI,,"regional_name, platforms",,,passenger
 GEDE,Gede,Nadia,West Bengal,bn,गेदे,গেদে,23.491197,88.786737,ER,SEALDAH,,platforms,,,passenger
 GEG,Gir Gadhara,Gir Somnath,Gujarat,gu,गिर गढ़डा,,20.906347,70.919246,WR,BHAVNAGAR,,"regional_name, platforms",,,passenger
@@ -3407,7 +3407,7 @@ GN,Gopal Nagar,Nadia,West Bengal,bn,गोपाल नगर,গোপালন
 GNA,Goneana,Bathinda,Punjab,pa,गोनेअना,,30.318715,74.90948,NR,FEROZPUR,,"regional_name, platforms",,,passenger
 GNAN,Gonda Jn,Gonda,Uttar Pradesh,hi,,,27.153922,81.97761799999999,NER,Lucknow NER,,"hindi_name, regional_name, zone, division, platforms",,,passenger
 GNB,Jnana Bharti Halt,Bangalore,Karnataka,kn,ज्ञानभारती हाल्ट,,12.935329000000001,77.511242,SWR,BENGALORE CITY,,"regional_name, platforms",,,passenger
-GNBA,Gaon Baroda,,Delhi,,,,,,NR,DELHI,,"district, latitude, longitude",,stations_enriched.json,passenger
+GNBA,Gaon Baroda,,Delhi,,,,29.43073,76.205538,NR,DELHI,,"district, latitude, longitude",,stations_enriched.json,passenger
 GNC,Gandhinagar Capital,Gandhinagar,Gujarat,gu,गांधीनगर राजधानी,ગાંધીનગર રેલ્વે સ્ટેશન,23.233379,72.62916200000001,WR,AHMEDABAD,,platforms,,,passenger
 GNCN,Gurla N Cabin,Bundi,Rajasthan,hi,गुरला एन केविन,,25.2972303873,75.9046559998,WCR,Kota,,"regional_name, zone, division, platforms",,,signaling
 GND,Govindgarh Malk,Jaipur,Rajasthan,hi,गोबिन्दगढ़ मलिकपुर,,27.240582,75.64500100000001,NWR,JAIPUR,,"regional_name, platforms",,,passenger
@@ -3447,7 +3447,7 @@ GNU,Ganaur,Sonipat,Haryana,hi,गनौर,,29.130776,77.01074999999999,NR,DELHI
 GNV,Gandevi,Navsari,Gujarat,gu,,,,,WR,MUMBAI CENTRAL,,"hindi_name, regional_name, coordinates, platforms",,,passenger
 GNVR,Gondwanavisapur,Chandrapur,Maharashtra,mr,गोण्डवाना विसापुर,,19.8826389297,79.3287230096,CR,NAGPUR,,"regional_name, platforms",,,passenger
 GNW,Gangiwara,Chhindwara,Madhya Pradesh,hi,गांगीवाडा,,22.097988,78.846139,CR,NAGPUR,,"regional_name, platforms",,,passenger
-GNWA,Ghunwara,,Madhya Pradesh,,,,,,WCR,JABALPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+GNWA,Ghunwara,,Madhya Pradesh,,,,24.133948,80.629692,WCR,JABALPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 GNZ,Gahndran,Jalandhar,Punjab,pa,गांधरां हाल्ट,,31.117935,75.424279,NR,,,"regional_name, division, platforms",,,passenger
 GO,Ghoti,Nashik,Maharashtra,mr,घोटी,,19.722911,73.63594400000001,CR,BHUSAWAL,,"regional_name, platforms",,,passenger
 GOA,Gohad Road,Bhind,Madhya Pradesh,hi,गोहद रोड,,26.480421000000003,78.439153,NCR,JHANSI,,"regional_name, platforms",,,passenger
@@ -3499,7 +3499,7 @@ GPK,Gopalapatnam Ca,Visakhapatnam,Andhra Pradesh,te,,,,,ECOR,,,"hindi_name, regi
 GPL,Gopalpur,Cooch Behar,West Bengal,bn,,,26.345,89.52,NFR,Alipurduar,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 GPLG,Gopalpurgram,Birbhum,West Bengal,bn,गोपालपुरग्राम,গোপালপুর গ্রাম,23.8202415,87.7800657,ER,HOWRAH,,platforms,,,passenger
 GPMA,Gop Mota,,,hi,,,,,WR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
-GPNB,Gopinathpur Nilgiri,,West Bengal,,,,,,SER,KHARAGPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+GPNB,Gopinathpur Nilgiri,,West Bengal,,,,21.481085,86.785799,SER,KHARAGPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 GPPR,Gopalpur,Kutch,Gujarat,gu,गोपालपुर,,23.083595579100002,70.1030164429,WR,ADI,,"regional_name, zone, division, platforms",,,passenger
 GPR,Ghorpuri,Pune,Maharashtra,mr,घोरपड़ी,घोरपडी,18.5278209233,73.893448392,CR,PUNE,2,division,,,passenger
 GPRW,Ghorpuri West,Pune,Maharashtra,mr,घोरपड़ी पश्चिम,,18.531687546900002,73.8917897095,CR,,,"regional_name, zone, division, platforms",,,passenger
@@ -3534,7 +3534,7 @@ GRF,Gambhiri Road,Chittorgarh,Rajasthan,hi,गम्भीरी रोड़,,2
 GRFB,Gambhir Br,Ujjain,Madhya Pradesh,hi,गम्भीर बी आर,,23.226323,75.637187,WR,,,"regional_name, zone, division, platforms",,,passenger
 GRG,Guwarighat,Jabalpur,Madhya Pradesh,hi,ग्वारीघाट,,23.110295,79.92761300000001,SECR,NAGPUR,,"regional_name, platforms",,,passenger
 GRH,Ghorasahan,Purba Champaran,Bihar,hi,घोडासहन,,26.82028731,85.12762727,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
-GRHI,Garhi,,Haryana,,,,,,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+GRHI,Garhi,,Haryana,,,,29.063631,76.004308,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 GRHM,Gir Hadmatiya,Gir Somnath,Gujarat,gu,गिर हडमतिया,,20.988488,70.687208,WR,BHAVNAGAR,,"regional_name, platforms",,,passenger
 GRHX,Garra,Balaghat,Madhya Pradesh,hi,गार्रा,,21.7999,80.1471,SECR,NAG,,"regional_name, zone, division, platforms",,,passenger
 GRI,Guriya,Pali,Rajasthan,hi,गुडिया,,25.998261,73.955291,NWR,AJMER,,"regional_name, platforms",,,passenger
@@ -3579,7 +3579,7 @@ GSNG,Gosain Gram,,,hi,,,,,ER,,,"district, state, hindi_name, regional_name, coor
 GSO,Ghaso,Jind,Haryana,hi,घासो,,29.531288,76.14336899999999,NR,DELHI,,"regional_name, platforms",,,passenger
 GSP,Gurdaspur,Gurdaspur,Punjab,pa,गुरूदासपुर,ਗੁਰਦਾਸਪੁਰ,32.044111,75.420769,NR,FEROZPUR,,platforms,,,passenger
 GSPR,Gosalpur,Jabalpur,Madhya Pradesh,hi,गोसलपुर,,23.381806,80.059225,WCR,JABALPUR,,"regional_name, platforms",,,passenger
-GSPU,Gauspur Halt,,Bihar,,,,,,ECR,DANAPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+GSPU,Gauspur Halt,,Bihar,,,,25.429214,85.193485,ECR,DANAPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 GSQ,Guir Saranga,Purba Bardhaman,West Bengal,bn,गुईर सरंगा,গুইর সারঙ্গ,23.1262908,87.7533603,SER,ADRA,,platforms,,,passenger
 GSR,Garhshankar,Hoshiarpur,Punjab,pa,गढ़ शंकर,,31.21799,76.14241700000001,NR,FEROZPUR,,"regional_name, platforms",,,passenger
 GSRM,Gauri Sriram,Kushinagar,Uttar Pradesh,hi,गौरी श्रीराम,,26.7699800293,84.1867607922,NER,BANARAS,,"regional_name, platforms",,,passenger
@@ -3594,7 +3594,7 @@ GTE,Gothaj,Kheda,Gujarat,gu,गोथाज,,22.759953846400002,72.8013557965,WR
 GTF,Gumthal,Moradabad,Uttar Pradesh,hi,गुमथाल,,28.484002,78.757645,NR,MORADABAD,,"regional_name, platforms",,,passenger
 GTG,Gitaldaha,Cooch Behar,West Bengal,bn,,,,,NFR,Alipur Duar,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 GTH,Ghanta,,,hi,,,,,WR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
-GTHT,Ghataro,,Bihar,,,,,,ECR,SONPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+GTHT,Ghataro,,Bihar,,,,25.792782,85.204639,ECR,SONPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 GTI,Ghutai,Mahoba,Uttar Pradesh,hi,घुटाई,,25.289429766,79.4413220264,NCR,JHANSI,,"regional_name, platforms",,,passenger
 GTJT,Getor Jagatpura,Jaipur,Rajasthan,hi,गेटोर जगतपुरा,,26.836925,75.832384,NWR,JAIPUR,,"regional_name, platforms",,,passenger
 GTK,Ghutku,Bilaspur,Chhatisgarh,hi,घुटकु,,22.16819,82.085321,SECR,BILASPUR,,"regional_name, platforms",,,passenger
@@ -3672,7 +3672,7 @@ GWV,Gowdavalli,Hyderabad,Telangana,te,गौडवल्ली,,17.609541,78.468
 GWYR,Greenways Road,Chennai,Tamil Nadu,ta,ग्रीनवेज रोड़,பசுமைவழிச் சாலை தொடருந்து நிலையம்,13.0202759,80.25171539,SR,CHENNAI CENTRAL,,platforms,,,passenger
 GXG,Geong,Kaithal,Haryana,hi,गियोंग,,29.8223584375,76.466397041,NR,DELHI,,"regional_name, platforms",,,passenger
 GY,Gooty Jn,Anantapur,Andhra Pradesh,te,गुति जंक्शन,,15.149208,77.625823,SCR,GUNTAKAL,,"regional_name, platforms",,,passenger
-GYF,Gooty Fort,Anantapur,Andhra Pradesh,,,,,,SCR,GUNTAKAL,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+GYF,Gooty Fort,Anantapur,Andhra Pradesh,,,,15.138283,77.647187,SCR,GUNTAKAL,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 GYJ,Gooty Junction Cabin,Anantapur,Andhra Pradesh,te,गुत्ती जंक्शन केविन,,15.140041,77.650955,SCR,,,"regional_name, zone, division, platforms",,,signaling
 GYL,Gharyala,Tarn Taran,Punjab,pa,,,31.2232701,74.73305,NR,FEROZPUR,,"hindi_name, regional_name, platforms",,,passenger
 GYM,Gudiyattam,Vellore,Tamil Nadu,ta,गुडियत्तम,,12.937470999999999,78.916157,SR,CHENNAI CENTRAL,,"regional_name, platforms",,,passenger
@@ -3700,7 +3700,7 @@ HAK,Hadala Khari,Surendranagar,Gujarat,gu,,,,,WR,,,"hindi_name, regional_name, c
 HAM,Hamirhati,Bankura,West Bengal,bn,हामिरहाटी,হামিরহাটী,23.3222457,87.3600324,SER,ADRA,,platforms,,,passenger
 HAN,Hindaun City,Karauli,Rajasthan,hi,हिण्डौन सिटी,,26.756164000000002,77.03168600000001,WCR,KOTA,,"regional_name, platforms",,,passenger
 HAPA,Hapa,Jamnagar,Gujarat,gu,हापा,,22.468974,70.11814,WR,RAJKOT,,"regional_name, platforms",,,passenger
-HAPR,Hanamapur,,Karnataka,,,,,,SWR,HUBBALLI,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+HAPR,Hanamapur,,Karnataka,,,,15.632096,76.059643,SWR,HUBBALLI,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 HAQ,Hastavarmu,Y.S.R.,Andhra Pradesh,te,हस्तवरम,,14.218403,79.1216,SCR,GUNTAKAL,,"regional_name, platforms",,,passenger
 HAR,Hamirpur Road,Hamirpur,Uttar Pradesh,hi,हमीरपुर रोड,,26.016513,80.190689,NCR,JHANSI,,"regional_name, platforms",,,passenger
 HAS,Hassan,Hassan,Karnataka,kn,हासन जंक्शन,,13.003182,76.117359,SWR,MYSORE,,"regional_name, platforms",,,passenger
@@ -3710,7 +3710,7 @@ HATI,Hati,Satna,Madhya Pradesh,hi,हाटी,,24.68924,80.843299,WCR,JABALPUR,
 HAUR,Haur,Purba Medinipur,West Bengal,bn,हाऊर,হাউর,22.365254,87.655069,SER,KHARAGPUR,,platforms,,,passenger
 HAY,Hautley,,Assam,,,,,,NFR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 HB,Habra,North 24 Parganas,West Bengal,bn,हाबरा,হাবরা,22.840869,88.657583,ER,SEALDAH,,platforms,,,passenger
-HBB,Hendlaso Bhokta Bagicha,,Jharkhand,,,,,,SER,RANCHI,,"district, latitude, longitude",,stations_enriched.json,passenger
+HBB,Hendlaso Bhokta Bagicha,,Jharkhand,,,,23.511118,84.720624,SER,RANCHI,,"district, latitude, longitude",,stations_enriched.json,passenger
 HBD,Hoshangabad,Hoshangabad,Madhya Pradesh,hi,नर्मदापुरम,,22.75274,77.715594,WCR,BHOPAL,,"regional_name, platforms",,,passenger
 HBE,Habibpur,Nadia,West Bengal,bn,हबीबपुर,হবিবপুর,23.211966999999998,88.538423,ER,SEALDAH,,platforms,,,passenger
 HBF,Hadobhangi,Gajapati,Odisha,or,हादोभांगी हाल्ट,ହାଡୁଭାଙ୍ଗି ହଲ୍ଟ,18.8219370968,83.94176085389999,ECoR,WALTAIR,,platforms,,,passenger
@@ -3907,7 +3907,7 @@ HRH,Harthala,Moradabad,Uttar Pradesh,hi,हरथला,,28.8719872056,78.735595
 HRI,Hardoi,Hardoi,Uttar Pradesh,hi,हरदोई,,27.399414,80.147877,NR,MORADABAD,,"regional_name, platforms",,,passenger
 HRKR,Hridayapur Kura,,,hi,,,,,NR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
 HRLI,Harlaya,,Rajasthan,hi,,,26.8674124,72.7208476,NWR,JODHPUR,,"district, state, hindi_name, regional_name, coordinates, platforms",,,passenger
-HRLT,Harlatanr,Dumka,Jharkhand,,,,,,ER,ASANSOL,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+HRLT,Harlatanr,Dumka,Jharkhand,,,,24.530723,86.92018,ER,ASANSOL,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 HRM,Hadmadiya,Gir Somnath,Gujarat,gu,हदमड़िया,,20.934947,70.841154,WR,BHAVNAGAR,,"regional_name, platforms",,,passenger
 HRN,Harauni,Lucknow,Uttar Pradesh,hi,हरौनी,,26.70651,80.74800300000001,NR,LUCKNOW,,"regional_name, platforms",,,passenger
 HRNG,Harpur Nag Halt,Purba Champaran,Bihar,hi,हरपुर नाग हाल्ट,,26.386419,85.07713600000001,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
@@ -3918,11 +3918,11 @@ HRPG,Harpalganj,Jaunpur,Uttar Pradesh,hi,हरपालगंज,,25.9475829999
 HRR,Harihar,Davanagere,Karnataka,kn,हरिहर,,14.515431,75.812314,SWR,MYSORE,,"regional_name, platforms",,,passenger
 HRS,Hathras Jn,Hathras,Uttar Pradesh,hi,हाथरस जंक्शन,,27.62483,78.13706699999999,NCR,PRAYAGRAJ,,"regional_name, platforms",,,passenger
 HRSB,Hiller Shahabad,,Jammu And Kashmir,hi,,,33.5675451,75.1921201,NR,FEROZPUR,,"district, state, hindi_name, regional_name, platforms",,,passenger
-HRSG,Harsingra Halt,,,,,,,,,,,"district, state, latitude, longitude, zone, division",,,passenger
+HRSG,Harsingra Halt,,,,,,25.076348,85.224295,,,,"district, state, latitude, longitude, zone, division",,,passenger
 HRSN,Harisinga,Udalguri,Assam,as,हरीसिंगा,,26.72438,91.985001,NFR,RANGIYA,,"regional_name, platforms",,,passenger
 HRSR,Harish Nagar Halt,Nadia,West Bengal,bn,हरीशनगर,হরিশনগর,23.469777,88.77798899999999,ER,SEALDAH,,platforms,,,passenger
 HRT,Harnaut,Nalanda,Bihar,hi,हरनौत,,25.371762836200002,85.5407224109,ECR,DANAPUR,,"regional_name, platforms",,,passenger
-HRTK,Hortoki,,Mizoram,,,,,,NFR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+HRTK,Hortoki,,Mizoram,,,,24.077789,92.628275,NFR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 HRV,Harrad,Anuppur,Madhya Pradesh,hi,हर्रड,,23.161136,81.90404000000001,SECR,BILASPUR,,"regional_name, platforms",,,passenger
 HRW,Harrawala,Dehradun,Uttarakhand,hi,हर्रावाला,,30.260892,78.097705,NR,MORADABAD,,"regional_name, platforms",,,passenger
 HS,Halsa,,,hi,,,,,,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
@@ -3954,7 +3954,7 @@ HTGR,Hathigadh,Amreli,Gujarat,gu,हाथीगढ़,,21.620099999999997,71.44
 HTJ,Hathras Road,Hathras,Uttar Pradesh,hi,हाथरस रोड,,27.622436999999998,78.136899,NER,IZZATNAGAR,,"regional_name, platforms",,,passenger
 HTK,Hatkanagale,Kolhapur,Maharashtra,mr,हातकणंगले,हातकणंगले,16.748424,74.42206700000001,CR,PUNE,,platforms,,,passenger
 HTL,Hatikhali,Dima Hasao,Assam,as,हातिखाली,,25.611069999999998,93.09084800000001,NFR,LUMDING,,"regional_name, platforms",,,passenger
-HTLA,Hatola,,Maharashtra,,,,,,CR,PUNE,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+HTLA,Hatola,,Maharashtra,,,,18.958912,75.262935,CR,PUNE,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 HTN,Hatna Pur,Betul,Madhya Pradesh,hi,हतना पुर,,21.761852,78.334344,CR,NAGPUR,,"regional_name, platforms",,,passenger
 HTNL,Hitnal,Koppal,Karnataka,kn,हिट्नाल,,15.335637,76.291469,SWR,HUBBALLI,,"regional_name, platforms",,,passenger
 HTR,Hatkarota Halt,Munger,Bihar,hi,,,,,ER,Malda Town,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
@@ -3964,7 +3964,7 @@ HTZ,Hathidah Jn,Patna,Bihar,hi,हाथीदा जंक्शन,,25.367027,
 HTZU,Hathidah Upper,Patna,Bihar,hi,हाथीदा अपर,,25.351823,85.987422,ECR,DNR,,"regional_name, zone, division, platforms",,,passenger
 HUD,Hudukula,,Karnataka,hi,,,13.071797,78.155331,SWR,BENGALORE CITY,,"district, state, hindi_name, regional_name, coordinates, platforms",,,passenger
 HUDU,Hundur Halt,Ranchi,Jharkhand,hi,,,23.47736,85.396692,ECR,DHANBAD,,"hindi_name, regional_name, coordinates, platforms",,,passenger
-HUFP,Harauli Fatehpur,,Bihar,,,,,,ECR,SONPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+HUFP,Harauli Fatehpur,,Bihar,,,,25.76032,85.220089,ECR,SONPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 HUK,Holambi Kalan,North West,Delhi,hi,होलाम्बी कलांं,,28.801187,77.102334,NR,DELHI,,"regional_name, platforms",,,passenger
 HUN,Hunsenahalli,Bangalore Rural,Karnataka,kn,हुणसेनहल्लि,,13.399832,77.94645,SWR,BENGALORE CITY,,"regional_name, platforms",,,passenger
 HUP,Hindupur,Anantapur,Andhra Pradesh,te,हिन्दूपुर जंक्शन,హిందూపూర్ జంక్షన్ రైల్వే స్టేషను,13.819144000000001,77.500362,SWR,BENGALORE CITY,,platforms,,,passenger
@@ -4109,7 +4109,7 @@ JAIC,Jais City,Amethi,Uttar Pradesh,,,,26.257189,81.539941,NR,LUCKNOW,,,,renamed
 JAIS,Jais,Rae Bareli,Uttar Pradesh,hi,जैस,,26.262162,81.51914,NR,LUCKNOW,,"regional_name, platforms",,,passenger
 JAJ,Jhajha,Jamui,Bihar,hi,झाझा,,24.779456,86.399854,ECR,DANAPUR,,"regional_name, platforms",,,passenger
 JAK,Jakanur,Bagalkot,Karnataka,kn,जाकानुर,,15.845019,75.650291,SWR,Hubballi,,"regional_name, division, platforms",,,passenger
-JAKA,Junakhera,,Rajasthan,,,,,,WCR,KOTA,,"district, latitude, longitude",,stations_enriched.json,passenger
+JAKA,Junakhera,,Rajasthan,,,,24.457748,76.301378,WCR,KOTA,,"district, latitude, longitude",,stations_enriched.json,passenger
 JAL,Jawali,Pali,Rajasthan,hi,जवाली,,25.462722,73.39687099999999,NWR,AJMER,,"regional_name, platforms",,,passenger
 JALD,Jaliya Devani,Jamnagar,Gujarat,gu,जालिया देवाणी,,22.420182999999998,70.399597,WR,RAJKOT,,"regional_name, platforms",,,passenger
 JAM,Jamnagar,Jamnagar,Gujarat,gu,जामनगर,,22.493992,70.053879,WR,RAJKOT,,"regional_name, platforms",,,passenger
@@ -4164,7 +4164,7 @@ JDD,Jerthi Dadhia,Sikar,Rajasthan,hi,जेरठी दधिया,,27.7316180
 JDDA,Jatha,Janjgir Champa,Chhatisgarh,hi,जेठा,,22.0159803866,82.875333703,SECR,BILASPUR,,"regional_name, platforms",,,passenger
 JDGP,Jamaldah Gopalpur,Cooch Behar,West Bengal,bn,जामालदह गोपालपुर,জামালদহ গোপালপুর,26.455709933,89.043336172,NFR,ALIPURDUAR,,platforms,,,passenger
 JDH,Jam Jodhpur Jn,Jamnagar,Gujarat,gu,जाम जोधपुर जंक्शन,,21.906659,70.03138700000001,WR,BHAVNAGAR,,"regional_name, platforms",,,passenger
-JDHH,Jandhera Halt,,Delhi,,,,,,NR,DELHI,,"district, latitude, longitude",,stations_enriched.json,passenger
+JDHH,Jandhera Halt,,Delhi,,,,29.862415,77.484939,NR,DELHI,,"district, latitude, longitude",,stations_enriched.json,passenger
 JDI,Jharradih,Raigarh,Chhatisgarh,hi,झाराडीह,,21.999876,83.050747,SECR,BILASPUR,,"regional_name, platforms",,,passenger
 JDK,Jandoke,Amritsar,Punjab,pa,,,31.3783199,74.8850175,NR,Firozpur,,"hindi_name, regional_name, zone, division, platforms",,,passenger
 JDL,Jagdevwala,Bikaner,Rajasthan,hi,,,28.3108582783,73.455749812,NWR,BIKANER,,"hindi_name, regional_name, platforms",,,passenger
@@ -4262,7 +4262,7 @@ JKA,Jakhvada,Ahmadabad,Gujarat,gu,जखवाडा,,23.0872076126,72.135381315
 JKAR,Jaklair,Mahabubnagar,Telangana,te,,,16.5782963,77.6073066,SCR,HYDERABAD,,"hindi_name, regional_name, platforms",,,passenger
 JKB,Jakhalabandha,Nagaon,Assam,as,जाखालाबंधा,,26.563801,92.991109,NFR,LUMDING,,"regional_name, platforms",,,passenger
 JKDA,Jamkundia,,,,,,22.114438888,85.523016666,,,,"district, state, zone, division",,,passenger
-JKDK,Jharkhand Dham Halt,Giridih,Jharkhand,,,,,,ECR,DHANBAD,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+JKDK,Jharkhand Dham Halt,Giridih,Jharkhand,,,,24.410561,86.048212,ECR,DHANBAD,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 JKDN,Janakpur Dham,,Nepal,,,,,,,,,"district, latitude, longitude, zone, division",,manual-verified (Section 1 web review: Nepal),border_interchange
 JKDP,Jankidaipur,Puri,Odisha,or,जानकीदाईपुर,ଜାନକୀଦେଈପୁର,19.888365,85.81927,ECOR,KHURDA ROAD,,platforms,,,passenger
 JKE,Jukehi,Satna,Madhya Pradesh,hi,झुकेही,,23.986873000000003,80.432389,WCR,JABALPUR,,"regional_name, platforms",,,passenger
@@ -4362,7 +4362,7 @@ JO,Jo Jagabor,Sabarkantha,Gujarat,gu,जो जगाबोर,,23.7394529999999
 JOA,Janwal,Latur,Maharashtra,mr,जानवल,,18.559639999999998,76.75514700000001,SCR,SECUNDERABAD,,"regional_name, platforms",,,passenger
 JOB,Asalpur Jobner,Jaipur,Rajasthan,hi,असालपुर जोबनेर,,26.900084,75.423467,NWR,JAIPUR,,"regional_name, platforms",,,passenger
 JOBA,Joba,Sidhi,Madhya Pradesh,hi,जोबा,,24.096599,81.762682,WCR,JABALPUR,,"regional_name, platforms",,,passenger
-JOBT,Jobat,,Madhya Pradesh,,,,,,WR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+JOBT,Jobat,,Madhya Pradesh,,,,22.413774,74.59103,WR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 JOC,Joychandi Pahar,Purulia,West Bengal,bn,जयचंड़ी पहाड जंक्शन,জয়চণ্ডী পাহাড়,23.516393,86.68033899999999,SER,ADRA,,platforms,,,passenger
 JOH,Juharpura,Churu,Rajasthan,hi,जुहारपुरा,,28.199319000000003,74.84733,NWR,BIKANER,,"regional_name, platforms",,,passenger
 JOI,Jamtoil Jn,,,hi,,,,,,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
@@ -4413,7 +4413,7 @@ JRKT,Jadarama Kunte,Bagalkot,Karnataka,kn,जर्डामकुंटी,,16.
 JRL,Jharili,Jhajjar,Haryana,hi,झाड़ली,,28.50653,76.374648,NWR,BIKANER,,"regional_name, platforms",,,passenger
 JRLE,Jangipur Road,Murshidabad,West Bengal,bn,जंगीपुर रोड,জঙ্গীপুর রোড,24.459515,88.04076,ER,MALDA,,platforms,,,passenger
 JRLI,Jaroli,Kendujhar,Odisha,or,जारोली,ଜରୋଲି,21.952769,85.419294,SER,CHAKRADHARPUR,,platforms,,,passenger
-JRMA,Jharmunda,,Odisha,,,,,,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+JRMA,Jharmunda,,Odisha,,,,20.772229,84.093928,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 JRMG,Jairamnagar,Bilaspur,Chhatisgarh,hi,जयरामनगर,,22.034344,82.29651100000001,SECR,BILASPUR,,"regional_name, platforms",,,passenger
 JRNA,Jirania,West Tripura,Tripura,bn,जिरानीया,জিরাণীয়া,23.827373,91.43198600000001,NFR,LUMDING,,platforms,,,passenger
 JRO,Jiron,Lalitpur,Uttar Pradesh,hi,जीरोन,,24.608534000000002,78.361937,NCR,JHANSI,,"regional_name, platforms",,,passenger
@@ -4424,7 +4424,7 @@ JRR,Jugaur,Lucknow,Uttar Pradesh,hi,जुगौर,,26.881922122,81.08856127690
 JRRI,Jrri,Chandauli,Uttar Pradesh,hi,जे आर आर आई,,25.308243,83.17854700000001,ECR,,,"regional_name, zone, division, platforms",,,passenger
 JRS,Joravasan,Navsari,Gujarat,gu,जोरावासण,,20.729778,72.96576,WR,MUMBAI CENTRAL,,"regional_name, platforms",,,passenger
 JRT,Jarti,Koraput,Odisha,or,जारति,ଜରଟି,18.890456,82.66510099999999,ECOR,WALTAIR,,platforms,,,passenger
-JRTB,Jhartarbha,,Odisha,,,,,,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+JRTB,Jhartarbha,,Odisha,,,,20.74948,83.709879,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 JRTR,Jurtara,Seoni,Madhya Pradesh,hi,जुरतारा,,22.253004999999998,79.76127199999999,SECR,NAGPUR,,"regional_name, platforms",,,passenger
 JRU,Chikjajur Jn,Chitradurga,Karnataka,kn,चिकजाजुर जंक्शन,,14.126112,76.138705,SWR,MYSORE,,"regional_name, platforms",,,passenger
 JRV,Juna Rajuvadiya,Bharuch,Gujarat,gu,,,,,WR,Vadodara,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
@@ -4472,7 +4472,7 @@ JTK,Jhitkia,Uttar Dinajpur,West Bengal,bn,झिटकिया,ঝিটকি�
 JTKN,Jaitpur Kalan Halt,Etawah,Uttar Pradesh,hi,,,26.8349424,78.7105298,NCR,AGRA,,"hindi_name, regional_name, platforms",,,passenger
 JTL,Jhapater Dhal,Purba Bardhaman,West Bengal,bn,झापटेर ढाल,ঝাপটের ঢাল,23.367646,87.750181,ER,HOWRAH,,platforms,,,passenger
 JTN,Jotana,Mahesana,Gujarat,gu,जोटाणा,,23.459001999999998,72.29427,WR,AHMEDABAD,,"regional_name, platforms",,,passenger
-JTNU,Jatnandur,,Maharashtra,,,,,,CR,PUNE,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+JTNU,Jatnandur,,Maharashtra,,,,18.927076,75.414951,CR,PUNE,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 JTO,Jutogh,Shimla,Himachal Pradesh,hi,जतोग़,,31.100734,77.122043,NR,AMBALA,,"regional_name, platforms",,,passenger
 JTP,Jetpur,Rajkot,Gujarat,gu,जेतपुर,,21.735312999999998,70.615184,WR,BHAVNAGAR,,"regional_name, platforms",,,passenger
 JTR,Jatkanhar,Rajnandgaon,Chhatisgarh,hi,जाटकांहार,,21.1798,80.821965,SECR,NAGPUR,,"regional_name, platforms",,,passenger
@@ -4525,9 +4525,9 @@ JYP,Jeypore,Koraput,Odisha,or,जैपोर,ଜୟପୁର,18.896375,82.55467
 JYR,Joydebpur,,,hi,,,,,,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
 K,Block Hut K,,,hi,,,,,NCR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,signaling
 KAA,Kaurara,Firozabad,Uttar Pradesh,hi,कौरारा,,27.029,78.664813,NCR,PRAYAGRAJ,,"regional_name, platforms",,,passenger
-KAC,Kasap,,,,,,,,,,,"district, state, latitude, longitude, zone, division",,,passenger
+KAC,Kasap,,,,,,25.514466,84.623089,,,,"district, state, latitude, longitude, zone, division",,,passenger
 KAD,Khandala,Pune,Maharashtra,mr,खंडाला,खंडाळा,18.755087,73.377469,CR,MUMBAI,,platforms,,,passenger
-KADA,Khandala MP,,Madhya Pradesh,,,,,,WR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+KADA,Khandala MP,,Madhya Pradesh,,,,22.35591,74.472344,WR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 KADH,Khairadih Halt,Rohtas,Bihar,hi,खैराडीह हाल्ट,,25.035047,84.054715,ECR,,,"regional_name, division, platforms",,,passenger
 KADI,Kadi,Mahesana,Gujarat,gu,कड़ी,,23.292133,72.326105,WR,AHMEDABAD,,"regional_name, platforms",,,passenger
 KADL,Kumradol,Godda,Jharkhand,hi,कुमरादोल,,24.695170582,87.075560105,ER,MALDA,,"regional_name, platforms",,,passenger
@@ -4535,21 +4535,21 @@ KADM,Kukkadam,Nalgonda,Telangana,te,,,16.921061,79.4757434,SCR,Guntur,,"hindi_na
 KADR,Kadiyadra,Sabarkantha,Gujarat,gu,कादियाद्र,,23.885219,73.057502,WR,Ahmedabad,,"regional_name, division, platforms",,,passenger
 KAG,Kodaganur,Davanagere,Karnataka,kn,कोडगनूर,,14.3305086886,76.033542879,SWR,MYSORE,,"regional_name, platforms",,,passenger
 KAGA,Kurhagada,Hazaribagh,Jharkhand,hi,,,24.198591,85.285766,ECR,DHANBAD,,"hindi_name, regional_name, coordinates, platforms",,,passenger
-KAGJ,Kaliaganj,,Bihar,,,,,,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+KAGJ,Kaliaganj,,Bihar,,,,26.297601,87.416433,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 KAGR,Kagangarh,Mansa,Punjab,pa,कागनगढ़,,29.839460000000003,75.739115,NR,DELHI,,"regional_name, platforms",,,passenger
 KAH,Kalhar,Vidisha,Madhya Pradesh,hi,कल्हार,,23.978071,78.05717800000001,WCR,BHOPAL,,"regional_name, platforms",,,passenger
-KAHL,Karhal,,Uttar Pradesh,,,,,,NCR,PRAYAGRAJ,,"district, latitude, longitude",,stations_enriched.json,passenger
+KAHL,Karhal,,Uttar Pradesh,,,,27.013532,78.936049,NCR,PRAYAGRAJ,,"district, latitude, longitude",,stations_enriched.json,passenger
 KAI,Kairla,Pali,Rajasthan,hi,कैरला,,25.8474354519,73.1955095032,NWR,JODHPUR,,"regional_name, platforms",,,passenger
 KAJ,Kaliyanganj,Uttar Dinajpur,West Bengal,bn,कालियागंज,কালিয়াগঞ্জ,25.6393,88.330404,NFR,KATIHAR,,platforms,,,passenger
 KAJG,Karanjgaon,Aurangabad,Maharashtra,mr,करंजगांव,,19.9493826187,74.9240362146,SCR,NANDED,,"regional_name, platforms",,,passenger
 KAK,Khakhi Jaliya,Rajkot,Gujarat,gu,,,,,WR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
-KAKI,Kakni,,Jharkhand,,,,,,ER,ASANSOL,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+KAKI,Kakni,,Jharkhand,,,,24.542675,86.997408,ER,ASANSOL,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 KAKN,Kaimarkalan,Sheopur,Madhya Pradesh,hi,कैमारकलां,,26.176561,77.22272699999999,NCR,JHANSI,,"regional_name, platforms",,,passenger
 KAL,Kallal,Sivaganga,Tamil Nadu,ta,कल्लल,,9.977293,78.670312,SR,MADURAI,,"regional_name, platforms",,,passenger
 KALD,Kalanad,Kasaragod,Kerala,ml,,,,,SR,,,"hindi_name, regional_name, coordinates, division, platforms",,,passenger
 KALE,Kalay,South Goa,Goa,gom,,,,,KR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 KALI,Kaili,Hapur,Uttar Pradesh,hi,कैली,,28.785394,77.75277,NR,MORADABAD,,"regional_name, platforms",,,passenger
-KALM,Kalamb,,Maharashtra,,,,,,CR,NAGPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+KALM,Kalamb,,Maharashtra,,,,20.433769,78.33665,CR,NAGPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 KALN,Kalana,Hanumangarh,Rajasthan,hi,,,29.0067149,75.1719233,NWR,BIKANER,,"hindi_name, regional_name, platforms",,,passenger
 KALS,Kalas Halt,Dharwad,Karnataka,kn,कलस हाल्ट,,15.08644671,75.3899776996,SWR,HUBBALLI,,"regional_name, platforms",,,passenger
 KAMA,Kamta Halt,Nalanda,Bihar,hi,कामता,,25.336743948,85.27791552000001,ECR,DANAPUR,,"regional_name, platforms",,,passenger
@@ -4563,7 +4563,7 @@ KANG,Karan Nagar,Gandhinagar,Gujarat,gu,,,23.2813808,72.3865152,WR,,,"hindi_name
 KANJ,Kanil,Kheda,Gujarat,gu,कनिल,,22.867203999999997,72.705473,WR,VADODARA,,"regional_name, platforms",,,passenger
 KANL,Khana Link Cabin,Purba Bardhaman,West Bengal,bn,,,,,ER,Asansol,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,signaling
 KANO,Kanoh,Hamirpur,Himachal Pradesh,hi,कनोह,,30.992082999999997,77.11800600000001,NR,AMBALA,,"regional_name, platforms",,,passenger
-KANR,Kukanur,,Karnataka,,,,,,SWR,HUBBALLI,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+KANR,Kukanur,,Karnataka,,,,15.487095,75.987363,SWR,HUBBALLI,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 KANS,Kansiya Nes,Junagadh,Gujarat,gu,कंसिया नेस,,21.244101999999998,70.64004200000001,WR,BHAVNAGAR,,"regional_name, platforms",,,passenger
 KAO,Kalubathan,Dhanbad,Jharkhand,hi,कालुबाथन,,23.758149,86.661294,ER,ASANSOL,,"regional_name, platforms",,,passenger
 KAOT,Kaotha,Wardha,Maharashtra,mr,कवठा,,20.737041,78.376203,CR,NAGPUR,,"regional_name, platforms",,,passenger
@@ -4571,7 +4571,7 @@ KAP,Kalianpur,Kanpur Nagar,Uttar Pradesh,hi,कल्याणपुर,,26.5034
 KAPE,Kakapore,,Jammu And Kashmir,hi,काकापोरा,,33.9531,74.9136,NR,FEROZPUR,,"district, state, regional_name, platforms",,,passenger
 KAPG,Kalupara Ghat,Khordha,Odisha,or,कालुपाड़ा घाट,କାଲୁପଡ଼ା ଘାଟ,19.896585,85.40365100000001,ECOR,KHURDA ROAD,,platforms,,,passenger
 KAPP,Khariapipra Halt,Munger,Bihar,hi,खड़ियापीपरा हॉल्ट,,25.243589,86.627487,ER,MALDA,,"regional_name, platforms",,,passenger
-KAPU,Kiratpur,,Uttar Pradesh,,,,,,NCR,PRAYAGRAJ,,"district, latitude, longitude",,stations_enriched.json,passenger
+KAPU,Kiratpur,,Uttar Pradesh,,,,27.150928,78.982939,NCR,PRAYAGRAJ,,"district, latitude, longitude",,stations_enriched.json,passenger
 KAQ,Kolanukonda,Krishna,Andhra Pradesh,te,कोलनुकोंडा,కొలనుకొండ రైల్వే స్టేషను,16.448173,80.604782,SCR,VIJAYAWADA,,platforms,,,passenger
 KAR,Karna,Hardoi,Uttar Pradesh,hi,कर्ना,,27.32161,80.19623499999999,NR,MORADABAD,,"regional_name, platforms",,,passenger
 KARD,Kaman Road,Thane,Maharashtra,mr,कामन रोड़,कामण रोड,19.33655,72.919123,CR,MUMBAI,,platforms,,,passenger
@@ -4663,7 +4663,7 @@ KCY,Koichor,Purba Bardhaman,West Bengal,bn,कैचर हाल्ट,কৈ�
 KCYN,Kachhiyana Halt,Sheikhpura,Bihar,hi,कच्छियाना हाल्ट,,25.1331170814,85.98011055180001,ECR,DANAPUR,,"regional_name, platforms",,,passenger
 KCZ,Kairon,Tarn Taran,Punjab,pa,,,31.3359887,74.8687354,NR,FEROZPUR,,"hindi_name, regional_name, platforms",,,passenger
 KD,Kundarkhi,Moradabad,Uttar Pradesh,hi,कुन्दरखी,,28.680444428799998,78.7880650638,NR,MORADABAD,,"regional_name, platforms",,,passenger
-KDAA,Kada,,Maharashtra,,,,,,CR,SOLAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+KDAA,Kada,,Maharashtra,,,,18.903428,75.080565,CR,SOLAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 KDAG,Kyatsandra Goods Terminal,Tumakuru,Karnataka,kn,,,,,SWR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,freight_terminal
 KDBA,Kodimbala Halt,Dakshina Kannada,Karnataka,kn,कोडिंबाला हाल्ट,,12.718252,75.476631,SWR,MYSORE,,"regional_name, platforms",,,passenger
 KDBM,Khed Brahma,Sabarkantha,Gujarat,gu,खेड ब्रह्मा,ખેડબ્રહ્મા રેલ્વે સ્ટેશન,24.029405999999998,73.041259,WR,ADI,,"division, platforms",,,passenger
@@ -4677,7 +4677,7 @@ KDG,Kedgaon,Pune,Maharashtra,mr,केडगांव,केडगांव,18.4
 KDGH,Kodigehalli,Bangalore,Karnataka,kn,कोडिगेहल्लि,,13.063357741399999,77.57597160489999,SWR,BENGALORE CITY,,"regional_name, platforms",,,passenger
 KDGI,Kudgi,Vijayapura,Karnataka,kn,कुडगि,,16.530215,75.811482,SWR,HUBBALLI,,"regional_name, platforms",,,passenger
 KDGL,Kondrapol,Nalgonda,Telangana,te,काँंड्रापोल,,16.785299045400002,79.6010754456,SCoR,Guntur,,"regional_name, zone, division, platforms",,,passenger
-KDGO,Kadogaon Halt,,Bihar,,,,,,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+KDGO,Kadogaon Halt,,Bihar,,,,26.362088,88.030997,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 KDH,Khardaha,North 24 Parganas,West Bengal,bn,खडदह,খড়দা,22.725065,88.37715700000001,ER,SEALDAH,,platforms,,,passenger
 KDHA,Karchha,Ujjain,Madhya Pradesh,hi,करछा,,23.1048189579,75.9098425183,WR,RATLAM,,"regional_name, platforms",,,passenger
 KDHI,Kaladehi,Jabalpur,Madhya Pradesh,hi,कालादेही,,22.879170000000002,79.83489,SECR,NAGPUR,,"regional_name, platforms",,,passenger
@@ -4685,7 +4685,7 @@ KDHL,Kundhela,Vadodara,Gujarat,gu,कुंढ़ेला,,22.227958,73.28142,W
 KDHN,Kandharan Halt,Churu,Rajasthan,hi,कांधारन हाल्ट,,28.594924,75.45245,NWR,BIKANER,,"regional_name, platforms",,,passenger
 KDI,Kundli,Botad,Gujarat,gu,कुंडली,,22.2788440574,71.68394941769999,WR,BHAVNAGAR,,"regional_name, platforms",,,passenger
 KDJ,Khudaganj,Farrukhabad,Uttar Pradesh,hi,खुदागंज,,27.184464000000002,79.666264,NER,IZZATNAGAR,,"regional_name, platforms",,,passenger
-KDJB,Khudaganj Bazar,,Bihar,,,,,,ECR,DANAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+KDJB,Khudaganj Bazar,,Bihar,,,,25.098347,85.220861,ECR,DANAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 KDJR,Kendujhargarh,Kendujhar,Odisha,or,केंदुझार्गढ़,କେନ୍ଦୁଝର,21.66029,85.62690500000001,ECoR,KHURDA ROAD,,platforms,,,passenger
 KDK,Kohdad,Khandwa,Madhya Pradesh,hi,कोहदाद,,21.7026228941,76.36547849,CR,BHUSAWAL,,"regional_name, platforms",,,passenger
 KDKC,Kandivli Emu Shed,Mumbai Suburban,Maharashtra,mr,,,,,WR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,technical_unmatched
@@ -4722,7 +4722,7 @@ KDTY,Kaduturutti Halt,Kottayam,Kerala,ml,कडुतुरुत्ती ह�
 KDU,Kadambur,Thoothukkudi,Tamil Nadu,ta,कडम्बुर,,9.002019,77.86363300000001,SR,MADURAI,,"regional_name, platforms",,,passenger
 KDUH,Kunduru,East Godavari,Andhra Pradesh,te,,,,,SCR,VIJAYAWADA,,"hindi_name, regional_name, coordinates, platforms",,,passenger
 KDV,Khadavli,Thane,Maharashtra,mr,खडावली,खडवली,19.35621892,73.21871043,CR,MUMBAI,,platforms,,,passenger
-KDVI,Kadavai,Ratnagiri,Maharashtra,,,,,,KR,RN,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+KDVI,Kadavai,Ratnagiri,Maharashtra,,,,17.258859,73.555248,KR,RN,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 KDX,Kadabari Hat,Jalpaiguri,West Bengal,bn,कादबरी हाट,কাদো বাড়ী হল্ট,26.476201,88.73098599999999,NFR,KATIHAR,,platforms,,,passenger
 KDY,Kettandapatti,Tirupattur,Tamil Nadu,ta,केतांडपट्टी,கேட்டாண்டப்பட்டி இ,12.626458,78.57149100000001,SR,CHENNAI CENTRAL,,platforms,,,passenger
 KDYA,Kadarpur,Mahesana,Gujarat,gu,,,23.9209269,72.6591914,WR,,,"hindi_name, regional_name, zone, division, platforms",,,passenger
@@ -4745,7 +4745,7 @@ KEMK,Khem Karan,Tarn Taran,Punjab,pa,,,31.1397825,74.5534594,NR,FEROZPUR,,"hindi
 KEMP,Kempalsad,Nagpur,Maharashtra,mr,केमपालसाड हाल्ट,,21.087653,79.263378,SECR,NAGPUR,,"regional_name, platforms",,,passenger
 KEMR,Kemri,Rampur,Uttar Pradesh,hi,केमरी,,28.809864,79.19779600000001,NER,IZZATNAGAR,,"regional_name, platforms",,,passenger
 KEN,Kotala,Chittoor,Andhra Pradesh,te,कोटाला,,13.6063213389,79.2872542792,SCR,GUNTAKAL,,"regional_name, platforms",,,passenger
-KENP,Kendrapara,,Odisha,,,,,,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
+KENP,Kendrapara,,Odisha,,,,20.496254,86.411929,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
 KEP,Kelanpur,Vadodara,Gujarat,gu,केलनपुर,,22.233139,73.277017,WR,VADODARA,,"regional_name, platforms",,,passenger
 KEPR,Koiripur,Sultanpur,Uttar Pradesh,hi,कौरीपुर,,26.02164,82.33959499999999,NR,LUCKNOW,,"regional_name, platforms",,,passenger
 KEQ,Kachhpura,Jabalpur,Madhya Pradesh,hi,कछपुरा,,23.168783,79.903128,WCR,Jabalpur,,"regional_name, division, platforms",,,passenger
@@ -4754,7 +4754,7 @@ KERD,Kujang Erasama,Jagatsinghapur,Odisha,or,,,,,ECOR,,,"hindi_name, regional_na
 KES,Kesri,Ambala,Haryana,hi,केसरी,,30.264574,76.933887,NR,AMBALA,,"regional_name, platforms",,,passenger
 KESR,Kesri Singhpur,Ganganagar,Rajasthan,hi,केसरी सिंहपुर,,29.950588999999997,73.61854,NWR,BIKANER,,"regional_name, platforms",,,passenger
 KETI,Keoti,Uttar Bastar Kanker,Chhatisgarh,hi,,,20.224507,81.081697,SECR,RAIPUR,,"hindi_name, regional_name, coordinates, platforms",,,passenger
-KEU,Kettur,,Maharashtra,,,,,,,,,"district, latitude, longitude, zone, division",,manual-verified (Section 1 web review),passenger
+KEU,Kettur,,Maharashtra,,,,18.290045,74.953589,,,,"district, latitude, longitude, zone, division",,manual-verified (Section 1 web review),passenger
 KEV,Kela Devi,Bharatpur,Rajasthan,hi,केला देवी,,27.015612,77.329069,WCR,KOTA,,"regional_name, platforms",,,passenger
 KEX,Khekra,Baghpat,Uttar Pradesh,hi,खेकडा,,28.871499999999997,77.288916,NR,DELHI,,"regional_name, platforms",,,passenger
 KEY,Kagankarai,Tirupattur,Tamil Nadu,ta,कगणकारै,,12.412541,78.510114,SR,SA,,"regional_name, zone, division, platforms",,,passenger
@@ -4780,7 +4780,7 @@ KFY,Karapgaon,Narsinghpur,Madhya Pradesh,hi,करपगाँव,,22.9155569073
 KGA,Khaga,Fatehpur,Uttar Pradesh,hi,खागा,,25.761853,81.102658,NCR,PRAYAGRAJ,,"regional_name, platforms",,,passenger
 KGB,Kargi Road,Bilaspur,Chhatisgarh,hi,कार्गी रोड,,22.297935,82.026832,SECR,BILASPUR,,"regional_name, platforms",,,passenger
 KGBC,Karimganj Bypass Cabin,Karimganj,Assam,as,,,,,NFR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,signaling
-KGBP,Khongsang,,Assam,,,,,,NFR,LUMDING,,"district, latitude, longitude",,stations_enriched.json,passenger
+KGBP,Khongsang,,Assam,,,,24.83578,93.488262,NFR,LUMDING,,"district, latitude, longitude",,stations_enriched.json,passenger
 KGBS,Kishangarh Balawas,Rewari,Haryana,hi,किशनगढ़ बालावास,,28.262787,76.571554,NWR,BIKANER,,"regional_name, platforms",,,passenger
 KGD,Kalligudi,Madurai,Tamil Nadu,ta,कल्लिगुडि,,9.695381000000001,77.97402,SR,MADURAI,,"regional_name, platforms",,,passenger
 KGE,Katangi,Balaghat,Madhya Pradesh,hi,कटांगी,,21.7655,79.8098,SECR,NAGPUR,,"regional_name, platforms",,,passenger
@@ -4816,7 +4816,7 @@ KGY,Kulgachia,Howrah,West Bengal,bn,कूलगाछिया,কুলগা�
 KGZ,Karunguzhi,Chengalpattu,Tamil Nadu,ta,करुंगुषि,,12.531918999999998,79.91149,SR,CHENNAI CENTRAL,,"regional_name, platforms",,,passenger
 KH,Kahiliya,Shahjahanpur,Uttar Pradesh,hi,कहिलिया,,27.775896,79.960138,NR,MORADABAD,,"regional_name, platforms",,,passenger
 KHA,Khaigaon,Khandwa,Madhya Pradesh,hi,खैगाँव,,22.011786,76.48125700000001,WCR,BHOPAL,,"regional_name, platforms",,,passenger
-KHAA,Kharaiadih,,Jharkhand,,,,,,ER,ASANSOL,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+KHAA,Kharaiadih,,Jharkhand,,,,24.508053,86.828863,ER,ASANSOL,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 KHAG,Kharghar,Raigad,Maharashtra,mr,खारघर,खारघर,19.025833,73.059167,CR,MUMBAI,,platforms,,,passenger
 KHAI,Khirai,Purba Medinipur,West Bengal,bn,क्षीराइ,ক্ষীরাই,22.374504,87.69662799999999,SER,KHARAGPUR,,platforms,,,passenger
 KHAR,Khar,Mumbai Suburban,Maharashtra,mr,खार रोड़,खार रोड,19.069166,72.840078,WR,MUMBAI CENTRAL,,platforms,,,passenger
@@ -4856,7 +4856,7 @@ KHOH,Khoh,Chitrakoot,Uttar Pradesh,hi,खोह,,25.209491000000003,80.979976,NC
 KHPA,Khapa,Nagpur,Maharashtra,mr,,,,,SECR,Nagpur,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 KHPI,Khopoli,Raigad,Maharashtra,mr,खोपोली,खोपोली,18.7884484,73.3460214,CR,MUMBAI,,platforms,,,passenger
 KHPL,Khalipali,Balangir,Odisha,or,खालियापली,ଖଲିଆପାଲି,20.950218,83.536231,ECOR,SAMBALPUR,,platforms,,,passenger
-KHPR,Khalipur,Patan,Gujarat,,,,,,WR,AHMEDABAD,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+KHPR,Khalipur,Patan,Gujarat,,,,23.881282,72.067331,WR,AHMEDABAD,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 KHQ,Kharik,Bhagalpur,Bihar,hi,खारिक,,25.388883,87.014958,ECR,SONPUR,,"regional_name, platforms",,,passenger
 KHR,Khairee Halt,Seoni,Madhya Pradesh,hi,,,22.343556,79.860374,SECR,NAGPUR,,"hindi_name, regional_name, platforms",,,passenger
 KHRA,Khachera,Sikar,Rajasthan,hi,कछेरा,,27.530759924999998,75.6489122412,NWR,JAIPUR,,"regional_name, platforms",,,passenger
@@ -4871,12 +4871,12 @@ KHSN,Khera Sandhan Halt,Agra,Uttar Pradesh,hi,खेरा संधान ह�
 KHST,Kashanatti,Dharwad,Karnataka,kn,,,15.4642781905,74.8295941504,SWR,,,"hindi_name, regional_name, zone, division, platforms",,,passenger
 KHT,Sri Kalahasti,Chittoor,Andhra Pradesh,te,श्री कालहस्ती,శ్రీకాళహస్తి రైల్వే స్టేషను,13.7463618318,79.6830412451,SCR,GUNTAKAL,,platforms,,,passenger
 KHTG,Khatgaon,Nandurbar,Maharashtra,mr,खाटगांव,,21.26417,73.992081,WR,MUMBAI CENTRAL,,"regional_name, platforms",,,passenger
-KHTI,Kushtagi,,Karnataka,,,,,,SWR,HUBBALLI,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+KHTI,Kushtagi,,Karnataka,,,,15.731408,76.1847,SWR,HUBBALLI,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 KHTN,Khutauna,Madhubani,Bihar,hi,खुटौना,,26.494365000000002,86.397414,ECR,SPJ,,"regional_name, division, platforms",,,passenger
 KHTU,Khatu,Nagaur,Rajasthan,hi,खाटू,,27.116118,74.331631,NWR,JODHPUR,,"regional_name, platforms",,,passenger
 KHTX,Khed Temple Halt,Barmer,Rajasthan,hi,खेड़ मंदिर हाल्ट,,25.886233999999998,72.109226,NWR,JODHPUR,,"regional_name, platforms",,,passenger
 KHU,Khurhand,Banda,Uttar Pradesh,hi,खुरहंड,,25.352584,80.49498,NCR,JHANSI,,"regional_name, platforms",,,passenger
-KHUH,Kharuara Halt,,Bihar,,,,,,ECR,DANAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+KHUH,Kharuara Halt,,Bihar,,,,25.407612,85.545575,ECR,DANAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 KHV,Karainthi,Rohtak,Haryana,hi,करैंथी,,29.0138203113,76.4817815491,NR,DELHI,,"regional_name, platforms",,,passenger
 KHW,Kheroda,Udaipur,Rajasthan,hi,खेरोदा,,24.570580999999997,74.06853600000001,NWR,AJMER,,"regional_name, platforms",,,passenger
 KHXB,Khakhrechi,Morbi,Gujarat,gu,खखरेछी,,23.056445,70.90346000000001,WR,,,"regional_name, zone, division, platforms",,,passenger
@@ -5010,7 +5010,7 @@ KLAT,Khelpatta,Amravati,Maharashtra,mr,खेलपट्टा,,21.274489000000
 KLB,Kiraoli,Agra,Uttar Pradesh,hi,किरौली,,27.133898,77.78581199999999,NCR,AGRA,,"regional_name, platforms",,,passenger
 KLBA,Kalambha,Nagpur,Maharashtra,mr,कलंभा,,21.344635,78.558413,CR,NAGPUR,,"regional_name, platforms",,,passenger
 KLBG,Kalaburagi Junction,Kalaburagi,Karnataka,kn,,,17.3149291,76.8256326,CR,SOLAPUR,,"hindi_name, regional_name, coordinates, platforms",,,passenger
-KLBN,Kalambani Budruk,Ratnagiri,Maharashtra,,,,,,KR,RN,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+KLBN,Kalambani Budruk,Ratnagiri,Maharashtra,,,,17.753561,73.423058,KR,RN,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 KLBR,Kolida Beri,Sikar,Rajasthan,hi,,,,,NWR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 KLCR,Katlicherra,Hailakandi,Assam,as,कतलीछेड़ा,,24.453018,92.547042,NFR,LUMDING,,"regional_name, platforms",,,passenger
 KLD,Khalilabad,Sant Kabir Nagar,Uttar Pradesh,hi,खलीलाबाद,,26.77453,83.055073,NER,LUCKNOW,,"regional_name, platforms",,,passenger
@@ -5019,7 +5019,7 @@ KLDI,Kaldhari,West Godavari,Andhra Pradesh,te,काल्दरी,కాల్
 KLDK,Kalladaka,,,hi,,,,,SWR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
 KLE,Kaithal,Kaithal,Haryana,hi,कैथल,,29.792735,76.397796,NR,DELHI,,"regional_name, platforms",,,passenger
 KLG,Kalunga,Sundargarh,Odisha,or,कालुंगा,କଲୁଙ୍ଗା,22.222144,84.73367300000001,SER,CHAKRADHARPUR,,platforms,,,passenger
-KLGA,Kalaghar,,Odisha,,,,,,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
+KLGA,Kalaghar,,Odisha,,,,20.382048,86.510391,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
 KLGD,Kollengode,Palakkad,Kerala,ml,कोल्लंगोड,കൊല്ലങ്കോട് തീവണ്ടി നിലയം,10.626984,76.697715,SR,PALGHAT,,platforms,,,passenger
 KLGM,Kallagam,Ariyalur,Tamil Nadu,ta,कल्लगम,,11.0256145326,79.00542629819999,SR,TRICHY,,"regional_name, platforms",,,passenger
 KLGN,Kalangani,Namakkal,Tamil Nadu,ta,कलंगानी,கலங்காணி தொடருந்து நிலையம்,11.33158333,78.17613889,SR,SA,,"zone, division, platforms",,,passenger
@@ -5102,7 +5102,7 @@ KMEZ,Kumar Maranga,Bastar,Chhatisgarh,hi,कुमार मारांगा,,
 KMGE,Kumahu,Rohtas,Bihar,hi,कुम्हऊ,,24.976944,83.946305,ECR,DEEN DAYAL UPADHYAYA,,"regional_name, platforms",,,passenger
 KMGH,Kamarganj,Munger,Bihar,hi,कमरगंज,,25.2369518098,86.6457233716,ER,MALDA,,"regional_name, platforms",,,passenger
 KMH,Kalamalia,Y.S.R.,Andhra Pradesh,te,कलमल्ला,,14.667107,78.470174,SCR,GUNTAKAL,,"regional_name, platforms",,,passenger
-KMHN,Kamathan,,Bihar,,,,,,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+KMHN,Kamathan,,Bihar,,,,25.543928,86.422995,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 KMHT,Karmahat,Ramgarh,Jharkhand,hi,कर्माहाट,,23.712696086799998,85.5410748871,ECR,DHANBAD,,"regional_name, platforms",,,passenger
 KMI,Kumhari,Durg,Chhatisgarh,hi,कुमहारी,,21.243782,81.516054,SECR,RAIPUR,,"regional_name, platforms",,,passenger
 KMJ,Kaimganj,Farrukhabad,Uttar Pradesh,hi,कायमगंज,,27.5409770085,79.3272155493,NER,IZZATNAGAR,,"regional_name, platforms",,,passenger
@@ -5380,7 +5380,7 @@ KRJN,Karanjali Halt,South 24 Parganas,West Bengal,bn,,,,,ER,,,"hindi_name, regio
 KRJR,Karjara,Gaya,Bihar,hi,करजारा,,24.808297,85.151844,ECR,DANAPUR,,"regional_name, platforms",,,passenger
 KRJT,Karanja Town,Washim,Maharashtra,mr,,,20.4863063,77.4916974,CR,BHUSAWAL,,"hindi_name, regional_name, platforms",,,passenger
 KRKD,Karakkad,Palakkad,Kerala,ml,करक्कड़,,10.782804,76.227856,SR,PALGHAT,,"regional_name, platforms",,,passenger
-KRKH,Kharkara Halt,,Haryana,,,,,,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+KRKH,Kharkara Halt,,Haryana,,,,28.908348,76.424962,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 KRKM,Khara Kameri,Rajsamand,Rajasthan,hi,खारा कामेरी,,25.427702,73.929025,NWR,AJMER,,"regional_name, platforms",,,passenger
 KRKN,Karkend,Dhanbad,Jharkhand,hi,कारकेन्ड,,23.765615,86.369799,SER,ADRA,,"regional_name, platforms",,,passenger
 KRKP,Kyarkop,Dharwad,Karnataka,kn,क्यारकोप,,15.442249,74.96794799999999,SWR,HUBBALLI,,"regional_name, platforms",,,passenger
@@ -5414,7 +5414,7 @@ KRP,Krishnapur,Murshidabad,West Bengal,bn,कृष्णपुर,কৃষ্�
 KRPA,Khariapipra Halt,Munger,Bihar,hi,,,25.242819,86.626717,ER,,,"hindi_name, regional_name, zone, division, platforms",,,passenger
 KRPB,Koraput B Cabin Bh,Koraput,Odisha,or,कोरापुट बी केविन बी एच,,18.797786,82.72400599999999,ECOR,,,"regional_name, zone, division, platforms",,,signaling
 KRPC,Kharia Pipra Halt,Koraput,Odisha,or,खारिया पिपरा हाल्ट,ଖଡ଼ିଆ ପିପରା ହଲ୍ଟ,18.807373000000002,82.724227,ECoR,,,"zone, division, platforms",,,passenger
-KRPN,Kharepatan Road,Sindhudurg,Maharashtra,,,,,,KR,RN,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+KRPN,Kharepatan Road,Sindhudurg,Maharashtra,,,,16.580447,73.652043,KR,RN,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 KRPP,Kuruppanthara,Kottayam,Kerala,ml,कुरूप्पनतरा,,9.734535000000001,76.51060899999999,SR,TVC,,"regional_name, zone, division, platforms",,,passenger
 KRPR,Karepur,Latur,Maharashtra,mr,कारेपुर,,18.589152000000002,76.681135,SCR,SECUNDERABAD,,"regional_name, platforms",,,passenger
 KRPU,Koraput,Koraput,Odisha,or,कोरापुट,କୋରାପୁଟ,18.792189999999998,82.719436,ECOR,WALTAIR,,platforms,,,passenger
@@ -5525,7 +5525,7 @@ KTES,Katni South,Katni,Madhya Pradesh,hi,कटनी दक्षिण जं�
 KTF,Kot Fatteh,Bathinda,Punjab,pa,कोट फतेह,,30.120715999999998,75.087931,NR,DELHI,,"regional_name, platforms",,,passenger
 KTGA,Keutguda,Rayagada,Odisha,or,केवटगुडा,କେଉଟଗୁଡ଼ା,19.303471000000002,83.368072,ECOR,WALTAIR,,platforms,,,passenger
 KTGD,Koth Gangad,Ahmadabad,Gujarat,gu,कोठ गंगाड,,22.6282749467,72.3016887134,WR,BHAVNAGAR,,"regional_name, platforms",,,passenger
-KTGG,Karatagi,,Karnataka,,,,,,SWR,HUBBALLI,,"district, latitude, longitude",,stations_enriched.json,passenger
+KTGG,Karatagi,,Karnataka,,,,15.619668,76.67797,SWR,HUBBALLI,,"district, latitude, longitude",,stations_enriched.json,passenger
 KTGM,Kayasthagram,Karimganj,Assam,as,कायस्थग्राम,,24.721172,92.353216,NFR,LUMDING,,"regional_name, platforms",,,passenger
 KTGN,Kotla Gujran,Amritsar,Punjab,pa,,,31.8112076,74.9433527,NR,Firozpur,,"hindi_name, regional_name, zone, division, platforms",,,passenger
 KTGO,Kotgaon,Chandrapur,Maharashtra,mr,कोटगांव,,20.625413,79.674577,SECR,NAGPUR,,"regional_name, platforms",,,passenger
@@ -5534,7 +5534,7 @@ KTHA,Khutaha,Satna,Madhya Pradesh,hi,खुटहा,,24.802248,80.86085,WCR,JAB
 KTHD,Kothari Road,Korba,Chhatisgarh,hi,कोठारी रोड,,22.156964000000002,82.70858000000001,SECR,BILASPUR,,"regional_name, platforms",,,passenger
 KTHE,Katahri,Ayodhya,Uttar Pradesh,hi,कटहरी,,26.4952,82.44776399999999,NR,LUCKNOW,,"regional_name, platforms",,,passenger
 KTHL,Kathola,Gonda,Uttar Pradesh,hi,कथोला,,27.1465555756,81.8556626477,NER,LUCKNOW,,"regional_name, platforms",,,passenger
-KTHN,Kathoun,,Jharkhand,,,,,,ER,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+KTHN,Kathoun,,Jharkhand,,,,24.769185,87.189958,ER,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 KTHU,Kathua,Kathua,Jammu And Kashmir,ur,कथुआ,کٹھوعہ,32.397897,75.551922,NR,FEROZPUR,,platforms,,,passenger
 KTHY,Kathuruthy Halt,Kollam,Kerala,ml,,,8.969725,77.097663,SR,MADURAI,,"hindi_name, regional_name, coordinates, platforms",,,passenger
 KTI,Kanti,Muzaffarpur,Bihar,hi,कांती,,26.198944,85.285092,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
@@ -5573,7 +5573,7 @@ KTR,Kothar,Pali,Rajasthan,hi,कोठार,,24.980982,73.123647,NWR,AJMER,,"re
 KTRA,Kotra,Datia,Madhya Pradesh,hi,कोटरा,,25.811253999999998,78.381661,NCR,JHANSI,,"regional_name, platforms",,,passenger
 KTRD,Katosan Road,Ahmadabad,Gujarat,gu,काटोसन रोड़,,23.409181,72.246237,WR,AHMEDABAD,,"regional_name, platforms",,,passenger
 KTRH,Katareah,Bhagalpur,Bihar,hi,कटरिया,,25.400488,87.19483600000001,ECR,SONPUR,,"regional_name, platforms",,,passenger
-KTRI,Kateri,,Bihar,,,,,,ECR,DANAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+KTRI,Kateri,,Bihar,,,,25.026506,85.241117,ECR,DANAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 KTRK,Kutrukhamar Ph,Kalahandi,Odisha,or,,କୁଟୃଖମାର ପି. ଏଚ.,19.903911111,83.058458333,ECOR,SAMBALPUR,,"hindi_name, platforms",,,passenger
 KTRR,Kathara Road,Kanpur Nagar,Uttar Pradesh,hi,कठारा रोड़,,26.310011,80.228735,NCR,JHANSI,,"regional_name, platforms",,,passenger
 KTSC,Kota Jn South C,Kota,Rajasthan,hi,कोटा दक्षिण केबिन,,25.198051,75.88511100000001,WCR,,,"regional_name, zone, division, platforms",,,passenger
@@ -5696,10 +5696,10 @@ KWKC,Kherwa Kocha,Ranchi,Jharkhand,hi,खेरवा कोचा,,23.360567527
 KWM,Kampur,Nagaon,Assam,as,कामपुर,,26.1606011328,92.6577872687,NFR,LUMDING,,"regional_name, platforms",,,passenger
 KWMD,Kumbhawas Munda,Rewari,Haryana,hi,कुम्भावास मुंड़ा,,28.255391,76.660871,NR,DELHI,,"regional_name, platforms",,,passenger
 KWN,Kachewani,Gondia,Maharashtra,mr,काचेवानी,,21.430310000000002,79.981657,SECR,NAGPUR,,"regional_name, platforms",,,passenger
-KWNI,Kawnpui,,Mizoram,,,,,,NFR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+KWNI,Kawnpui,,Mizoram,,,,23.995251,92.645149,NFR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 KWO,Karauta,Patna,Bihar,hi,करौटा,,25.468639,85.46824000000001,ECR,DANAPUR,,"regional_name, platforms",,,passenger
 KWP,Khatipura,Jaipur,Rajasthan,hi,खाटीपुरा,,26.835709,75.89049800000001,NWR,JAIPUR,,"regional_name, platforms",,,passenger
-KWPR,Khawaspur Halt,,Bihar,,,,,,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+KWPR,Khawaspur Halt,,Bihar,,,,26.181537,87.429625,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 KWR,Koelwar,Bhojpur,Bihar,hi,कोइलवर,,25.5687,84.792055,ECR,DANAPUR,,"regional_name, platforms",,,passenger
 KWT,Khanalampura Wt,Saharanpur,Uttar Pradesh,hi,खानालामपुरा वेस्ट,,29.946672222,77.561919444,NR,Ambala,,"regional_name, zone, division, platforms",,,passenger
 KWV,Kurduvadi,Solapur,Maharashtra,mr,कुर्डुवाडी जंक्शन,कुर्डुवाडी,18.091348,75.41711799999999,CR,SOLAPUR,,platforms,,,passenger
@@ -5885,7 +5885,7 @@ LKBL,Lakhabawal,Jamnagar,Gujarat,gu,लाखाबावल,,22.409215,69.99951
 LKBR,Lakshmi Bai Nagar,Indore,Madhya Pradesh,hi,,,22.741887,75.85816200000001,WR,Ratlam,,"hindi_name, regional_name, zone, division, platforms",,,passenger
 LKCB,Lakjura Cabin,,,hi,,,,,SECR,Bilaspur,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,signaling
 LKD,Lakodara,Vadodara,Gujarat,gu,लाकोद्रा देथाण,,21.991872,73.09899399999999,WR,VADODARA,,"regional_name, platforms",,,passenger
-LKDM,Lakdaram,,Telangana,,,,,,SCR,HYDERABAD,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+LKDM,Lakdaram,,Telangana,,,,17.929081,78.857799,SCR,HYDERABAD,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 LKDU,Lankalakoderu,West Godavari,Andhra Pradesh,te,लंकलकोडेरु,లంకలకోడేరు,16.534517,81.68124399999999,SCR,VIJAYAWADA,,platforms,,,passenger
 LKE,Lakheri,Bundi,Rajasthan,hi,लाखेरी,,25.639864,76.192147,WCR,KOTA,,"regional_name, platforms",,,passenger
 LKF,Lake Gardens,Kolkata,West Bengal,bn,लेक गार्डन्स,লেক গার্ডেন্স,22.50794733,88.35237095000001,ER,SEALDAH,,platforms,,,passenger
@@ -5922,12 +5922,12 @@ LLH,Liluah,Howrah,West Bengal,bn,लिलुया,লিলুয়া,22.621
 LLHW,Liluah Workshop,Howrah,West Bengal,bn,,,,,ER,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,departmental_depot
 LLI,Lalgudi,Tiruchirappalli,Tamil Nadu,ta,लालगुडि,இலால்குடி தொடருந்து நிலையம்,10.875733,78.813672,SR,TRICHY,,platforms,,,passenger
 LLJ,Lalganj,Rae Bareli,Uttar Pradesh,hi,लालगंज,,26.172392000000002,80.973175,NR,LUCKNOW,,"regional_name, platforms",,,passenger
-LLJP,Lalganj Pakri,,Bihar,,,,,,ECR,SONPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+LLJP,Lalganj Pakri,,Bihar,,,,25.852736,85.192795,ECR,SONPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 LLKN,Lal Kalan,Ludhiana,Punjab,pa,लाल कलां,ਲੱਲ ਕਲਾਂ,30.827548999999998,76.101493,NR,AMBALA,,platforms,,,passenger
 LLP,Lalitgram,Supaul,Bihar,hi,ललितग्राम,,26.35666473117378,87.01226592063904,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
 LLPR,Lalit Lakshmipr,Madhubani,Bihar,hi,ललित लक्ष्मीपुर,,26.436785,86.1562,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
 LLR,Lalpur,Kanpur Dehat,Uttar Pradesh,hi,,,26.318818,79.948516,NCR,JHANSI,,"hindi_name, regional_name, platforms",,,passenger
-LLTG,Lalitgiri,,Odisha,,,,,,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
+LLTG,Lalitgiri,,Odisha,,,,20.597742,86.287262,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
 LLU,Lalru,Patiala,Punjab,pa,लालरु,ਲਾਲੜੂ,30.479756,76.7941,NR,AMBALA,,platforms,,,passenger
 LM,Limbdi,Surendranagar,Gujarat,gu,,,22.566039999999997,71.789599,WR,BHAVNAGAR,,"hindi_name, regional_name, platforms",,,passenger
 LMA,Lambiya,Bhilwara,Rajasthan,hi,लम्बिया,,25.578333999999998,74.58561499999999,NWR,AJMER,,"regional_name, platforms",,,passenger
@@ -5949,7 +5949,7 @@ LMTD,Latemda,,,hi,,,,,SER,,,"district, state, hindi_name, regional_name, coordin
 LMU,Limarua,Mandla,Madhya Pradesh,hi,लिमारूआ,,22.524250000000002,80.349702,SECR,NAGPUR,,"regional_name, platforms",,,passenger
 LMY,Laimekuri,Dhemaji,Assam,as,,,27.7507684,95.0760932,NFR,RANGIYA,,"hindi_name, regional_name, platforms",,,passenger
 LNA,Lamana,Ajmer,Rajasthan,hi,लमाना,,26.244934,74.46563,NWR,AII,,"regional_name, division, platforms",,,passenger
-LNBI,Linganabandi,,Karnataka,,,,,,SWR,HUBBALLI,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+LNBI,Linganabandi,,Karnataka,,,,15.698512,76.158618,SWR,HUBBALLI,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 LNH,Lachhmangarh Sk,Sikar,Rajasthan,hi,लक्ष्मणगढ़ सीकर,,27.832586,75.034114,NWR,JAIPUR,,"regional_name, platforms",,,passenger
 LNJ,Langhna,Mahesana,Gujarat,gu,,,23.4573944,72.4933867,WR,Ahmedabad,,"hindi_name, regional_name, zone, division, platforms",,,passenger
 LNK,Lohian Khas Jn,Jalandhar,Punjab,pa,लोहियां खास जंक्शन,ਲੋਹੀਆਂ ਖਾਸ ਜੰਕਸ਼ਨ,31.165462,75.196445,NR,FEROZPUR,,platforms,,,passenger
@@ -6044,7 +6044,7 @@ LWR,Alnavar Jn,Dharwad,Karnataka,kn,अलनावर जंक्शन,,15.42
 LWS,Lukwasa,Shivpuri,Madhya Pradesh,hi,लुकवासा,,25.110195,77.590102,WCR,BHOPAL,,"regional_name, platforms",,,passenger
 LXA,Lakswa,Sivasagar,Assam,as,लक्षवा,,27.004637018300002,94.8439823962,NFR,TINSUKIA,,"regional_name, platforms",,,passenger
 LXD,Lakshannath Road,Balasore,Odisha,or,लक्षननाथ रोड,ଲକ୍ଷ୍ମଣନାଥ ରୋଡ଼,21.842011,87.25095300000001,SER,KHARAGPUR,,platforms,,,passenger
-LXMP,Lakxmipur,,Bihar,,,,,,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+LXMP,Lakxmipur,,Bihar,,,,26.192689,87.420716,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 LXR,Lunseriya,Rajkot,Gujarat,gu,लुणसरिया,,22.585491,71.036258,WR,RAJKOT,,"regional_name, platforms",,,passenger
 LYD,Layabad,Dhanbad,Jharkhand,hi,लायाबाद,,23.773417,86.351907,SER,ADRA,,"regional_name, platforms",,,passenger
 MA,Madha,Solapur,Maharashtra,mr,माढा,माढा,18.029712,75.546507,CR,SOLAPUR,,platforms,,,passenger
@@ -6057,7 +6057,7 @@ MABG,Matana Buzurg,Ujjain,Madhya Pradesh,hi,मताना बुजुर्�
 MABM,MAB Dham Akbarganj,Rae Bareli,Uttar Pradesh,,,,26.531456000000002,81.501628,NR,LUCKNOW,,,,renamed_from:AKJ,passenger
 MABN,Maban,Guna,Madhya Pradesh,hi,माबन,,24.641196,77.371542,WCR,BHOPAL,,"regional_name, platforms",,,passenger
 MAC,Machiyala,,,hi,,,,,WR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
-MACI,Marachi Halt,,Bihar,,,,,,ECR,DANAPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+MACI,Marachi Halt,,Bihar,,,,25.4487,85.115197,ECR,DANAPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 MACR,Manguli Chowdwar,Cuttack,Odisha,or,मांगुली चौद्वार,ମଙ୍ଗୁଳି ଚୌଦ୍ୱାର,20.529594,85.943313,ECOR,KHURDA ROAD,,platforms,,,passenger
 MAD,Maddur,Mandya,Karnataka,kn,मददूर,,12.604742,77.049522,SWR,BENGALORE CITY,,"regional_name, platforms",,,passenger
 MADA,Maonda,Sikar,Rajasthan,hi,मांवडा,,27.809478,75.827673,NWR,JAIPUR,,"regional_name, platforms",,,passenger
@@ -6073,14 +6073,14 @@ MAGH,Manikgarh,Chandrapur,Maharashtra,mr,मानिकगढ़,,19.787693,79.
 MAH,Madhoganj,Hardoi,Uttar Pradesh,hi,माधोगंज,,27.117963000000003,80.135457,NR,MORADABAD,,"regional_name, platforms",,,passenger
 MAHD,Mohadi Praganel,Bhandara,Maharashtra,mr,,,21.294083,79.726457,CR,,,"hindi_name, regional_name, zone, division, platforms",,,passenger
 MAHE,Mahe,Mahe,Puduchery,hi,माहि,,11.699226999999999,75.546967,SR,PALGHAT,,"regional_name, platforms",,,passenger
-MAHI,Mahipur,,Odisha,,,,,,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
-MAHM,Meham,,Haryana,,,,,,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+MAHI,Mahipur,,Odisha,,,,20.170177,85.009579,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
+MAHM,Meham,,Haryana,,,,28.981289,76.258556,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 MAHO,Maholi,Sitapur,Uttar Pradesh,hi,महोली,,27.64872,80.47707299999999,NR,MORADABAD,,"regional_name, platforms",,,passenger
 MAI,Mehsi,Purba Champaran,Bihar,hi,मेहसी,,26.354898000000002,85.096319,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
 MAJ,Majhergram,Nadia,West Bengal,bn,माझेर ग्राम,মাঝেরগ্রাম,23.1091365,88.6881047,ER,SEALDAH,,platforms,,,passenger
 MAJN,Mangalore Jn,Dakshina Kannada,Karnataka,kn,मंगलोर जंक्शन,ಮಂಗಳೂರು ಜಂಕ್ಷನ್,12.866193,74.88006,SR,PALGHAT,,platforms,,,passenger
 MAK,Mallikpur,South 24 Parganas,West Bengal,bn,मल्लिकपुर,মল্লিকপুর,22.396985,88.43331500000001,ER,SEALDAH,,platforms,,,passenger
-MAKG,Maulkhang,,Mizoram,,,,,,NFR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+MAKG,Maulkhang,,Mizoram,,,,23.900724,92.664312,NFR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 MAKH,Mokhampura,Ajmer,Rajasthan,hi,मोखामपुरा,,26.030315,74.68323000000001,NWR,AJMER,,"regional_name, platforms",,,passenger
 MAKM,Mararikulam,Alappuzha,Kerala,ml,मारारिक्कुलम,മാരാരിക്കുളം തീവണ്ടി നിലയം,9.597994,76.31801800000001,SR,TVC,,"zone, division, platforms",,,passenger
 MAKP,Manikpura Halt,Agra,Uttar Pradesh,hi,,,26.9366134,78.3904286,NCR,AGRA,,"hindi_name, regional_name, platforms",,,passenger
@@ -6133,7 +6133,7 @@ MBCA,Mahananda A Cabin,Malda,West Bengal,bn,,,,,ER,,,"hindi_name, regional_name,
 MBCB,Mahananda B Cabin,Malda,West Bengal,bn,,,,,ER,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,signaling
 MBCT,Moradabad City,Moradabad,Uttar Pradesh,hi,,,,,NR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 MBD,Mustabada,Krishna,Andhra Pradesh,te,मुस्ताबादा,ముస్తాబాద రైల్వే స్టేషను,16.546882,80.73176799999999,SCR,VIJAYAWADA,,platforms,,,passenger
-MBDD,Maa Barahi Devi Dham,,Uttar Pradesh,,,,,,NR,LUCKNOW,,"district, latitude, longitude",,stations_enriched.json,passenger
+MBDD,Maa Barahi Devi Dham,,Uttar Pradesh,,,,25.802654,82.041028,NR,LUCKNOW,,"district, latitude, longitude",,stations_enriched.json,passenger
 MBDP,Ma Belhadevi Pratapgarh Jn,Pratapgarh,Uttar Pradesh,,,,25.913308,82.001778,NR,LUCKNOW,,,,renamed_from:PBH,passenger
 MBE,Mirzapur Bankipur,Hooghly,West Bengal,bn,मिर्जापुर बांकिपुर,মির্জ্জাপুর বাঁকিপুর,22.78738,88.224626,ER,HOWRAH,,platforms,,,passenger
 MBF,Munabao,Barmer,Rajasthan,hi,मुनाबाव,,25.742614,70.276543,NWR,JODHPUR,,"regional_name, platforms",,,passenger
@@ -6351,7 +6351,7 @@ MHLT,Mahesh Leta Halt,Lakhisarai,Bihar,hi,महेश लेटा हाल्
 MHMB,Mahimba,Nanded,Maharashtra,mr,महिम्बा,,19.419884999999997,78.076322,SCR,NANDED,,"regional_name, platforms",,,passenger
 MHN,Mahanadi,Darjeeling,West Bengal,bn,महानदी,মহানদী,26.882301000000002,88.318628,NFR,KATIHAR,,platforms,,,passenger
 MHND,Mohandi,Durg,Chhatisgarh,hi,,,,,ECOR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
-MHNR,Mahesh Nagar Halt,,Rajasthan,,,,,,NWR,JODHPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+MHNR,Mahesh Nagar Halt,,Rajasthan,,,,25.872763,72.728704,NWR,JODHPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 MHO,Mahpur,Ghazipur,Uttar Pradesh,hi,महपुर,,25.605166,83.246984,NER,BANARAS,,"regional_name, platforms",,,passenger
 MHOW,Mhow,Indore,Madhya Pradesh,hi,डॉ॰ आंबेडकर नगर,,22.55518,75.771097,WR,Ratlam,,"regional_name, division, platforms",,,passenger
 MHP,Muhammadpur,Darbhanga,Bihar,hi,मुहम्मदपुर,,26.236878,85.852798,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
@@ -6383,7 +6383,7 @@ MIG,Midghat,Hoshangabad,Madhya Pradesh,hi,मिडघाट,,22.828141000000002
 MIH,Mihrawan,Jaunpur,Uttar Pradesh,hi,मिहरवां,,25.871178,82.694333,NR,LUCKNOW,,"regional_name, platforms",,,passenger
 MIJ,Majhdia,Nadia,West Bengal,bn,माजदिया,মাঝদিয়া,23.414561999999997,88.719031,ER,SEALDAH,,platforms,,,passenger
 MIK,Manikul,Saraikela Kharsawan,Jharkhand,hi,मानिकुल,,22.919528,86.066359,SER,CHAKRADHARPUR,,"regional_name, platforms",,,passenger
-MIKD,Mahikhand Halt,,Bihar,,,,,,ECR,SAMASTIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+MIKD,Mahikhand Halt,,Bihar,,,,25.73675,87.010887,ECR,SAMASTIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 MIL,Milak,Rampur,Uttar Pradesh,hi,मिलाक,,28.612475,79.16411699999999,NR,MORADABAD,,"regional_name, platforms",,,passenger
 MILA,Milakpur Halt,Shahjahanpur,Uttar Pradesh,hi,मिलाकपुर हाल्ट,,27.988261374,79.71796182739999,NR,,,"regional_name, zone, division, platforms",,,passenger
 MILE,Mile Fiveb,Kolkata,West Bengal,bn,,,22.509943999999997,88.343231,ER,,,"hindi_name, regional_name, zone, division, platforms",,,passenger
@@ -6444,7 +6444,7 @@ MKDI,Makudi,Chandrapur,Maharashtra,mr,मकूड़ी,,19.592555,79.44826,SCR
 MKDM,Maa Kalikan Dham,Amethi,Uttar Pradesh,,,,26.114370421700002,81.84839619259999,NR,LUCKNOW,,,,renamed_from:MFL,passenger
 MKDN,Morkadhana,Chhindwara,Madhya Pradesh,hi,मडकाढाना,,22.11073,78.501566,CR,NAGPUR,,"regional_name, platforms",,,passenger
 MKG,Manak Nagar,Lucknow,Uttar Pradesh,hi,मानक नगर,,26.810176,80.890615,NR,LUCKNOW,,"regional_name, platforms",,,passenger
-MKGD,Manikagoda,,Odisha,,,,,,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+MKGD,Manikagoda,,Odisha,,,,20.156665,85.17877,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 MKH,Malakhera,Alwar,Rajasthan,hi,मालाखेड़ा,,27.390236,76.618982,NWR,JAIPUR,,"regional_name, platforms",,,passenger
 MKHI,Makhi,Unnao,Uttar Pradesh,hi,मखी,,26.661427,80.46113700000001,NR,MORADABAD,,"regional_name, platforms",,,passenger
 MKHR,Marwar Khara,Jodhpur,Rajasthan,hi,मारवाड़ खारा,,27.060569440800002,72.1300715057,NWR,JODHPUR,,"regional_name, platforms",,,passenger
@@ -6455,7 +6455,7 @@ MKK,Kodambakam,Chennai,Tamil Nadu,ta,कोडम्बाक्कम,கோட
 MKL,Maklidrug,Bangalore Rural,Karnataka,kn,माकलीदुर्ग,,13.4095451686,77.50903739809999,SWR,BENGALORE CITY,,"regional_name, platforms",,,passenger
 MKLI,Makrauli,Rohtak,Haryana,hi,मकरौली,,28.946971,76.62755,NR,DELHI,,"regional_name, platforms",,,passenger
 MKM,Marikuppam,Kolar,Karnataka,kn,मारिकुप्पम,,12.918968,78.263789,SWR,BENGALORE CITY,,"regional_name, platforms",,,passenger
-MKMN,Mokhra-Madina,,Haryana,,,,,,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+MKMN,Mokhra-Madina,,Haryana,,,,28.905955,76.447762,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 MKMP,Mokhampura,Jaipur,Rajasthan,hi,,,,,NWR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 MKN,Makrana Jn,Nagaur,Rajasthan,hi,मकराना जंक्शन,,27.037532,74.72314899999999,NWR,JODHPUR,,"regional_name, platforms",,,passenger
 MKO,Markona,Balasore,Odisha,or,मारकोना,ମାର୍କୋଣା,21.195555,86.596117,SER,KHARAGPUR,,platforms,,,passenger
@@ -6472,7 +6472,7 @@ MKS,Muktsar,Sri Muktsar Sahib,Punjab,pa,मुक्तसर,ਸ਼੍ਰੀ �
 MKSP,Mukhasa Parur,Cuddalore,Tamil Nadu,ta,मुखासापरूर,,11.566638000000001,79.240919,SR,SA,,"regional_name, zone, division, platforms",,,passenger
 MKSR,Mokalsar,Barmer,Rajasthan,hi,मोकालसर,,25.625350216,72.5180445245,NWR,JODHPUR,,"regional_name, platforms",,,passenger
 MKT,Mukhtiar Balwar,Indore,Madhya Pradesh,hi,मुख्तियार बलवाडा,,22.398362,75.973751,WR,RATLAM,,"regional_name, platforms",,,passenger
-MKTL,Makthal,,Telangana,,,,,,SCR,HYDERABAD,,"district, latitude, longitude",,stations_enriched.json,passenger
+MKTL,Makthal,,Telangana,,,,16.513421,77.501916,SCR,HYDERABAD,,"district, latitude, longitude",,stations_enriched.json,passenger
 MKTP,Muketashwar,Khordha,Odisha,or,मुक्तेश्र्वर,ମୁକ୍ତେଶ୍ୱର,19.919138,85.437914,ECOR,KHURDA ROAD,,platforms,,,passenger
 MKU,Malkapur,Buldhana,Maharashtra,mr,मलकापुर,,20.891974,76.202946,CR,BHUSAWAL,,"regional_name, platforms",,,passenger
 MKWI,Makadwali,Ajmer,Rajasthan,hi,,,26.549743,74.639786,NWR,AJMER,,"hindi_name, regional_name, coordinates, platforms",,,passenger
@@ -6504,7 +6504,7 @@ MLJ,Mohanlalganj,Lucknow,Uttar Pradesh,hi,मोहनलालगंज,,26.687
 MLK,Malkapuram,Kurnool,Andhra Pradesh,te,मलकापुरम,,15.368943999999999,77.96755599999999,SCR,GUNTAKAL,,"regional_name, platforms",,,passenger
 MLKA,Maluka,Pashchimi Singhbhum,Jharkhand,hi,मालुका,,22.202912,85.672936,SER,CHAKRADHARPUR,,"regional_name, platforms",,,passenger
 MLKH,Mulewal Khaihra,Jalandhar,Punjab,pa,मुलेवाल खैहरा,,31.102966,75.29969399999999,NR,FEROZPUR,,"regional_name, platforms",,,passenger
-MLKN,Mundhal Kalan,,Haryana,,,,,,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+MLKN,Mundhal Kalan,,Haryana,,,,28.998928,76.199956,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 MLKP,Malikpur,Farrukhabad,Uttar Pradesh,hi,मल्किपुर,,27.161781,79.690181,NER,IZZATNAGAR,,"regional_name, platforms",,,passenger
 MLM,Malthan,Pune,Maharashtra,mr,मलठन,,18.3689511683,74.7243673877,CR,SOLAPUR,,"regional_name, platforms",,,passenger
 MLMG,Mallemadugu,Y.S.R.,Andhra Pradesh,te,मल्लेमदुगु,,17.3251381906,80.1605882117,SCR,SECUNDERABAD,,"regional_name, platforms",,,passenger
@@ -6525,7 +6525,7 @@ MLSA,Mallasandra,Tumakuru,Karnataka,kn,मल्लासंद्रा,,13.335
 MLSR,Malsar,Vadodara,Gujarat,gu,मलसर,,21.88940753391553,73.31641039811075,WR,VADODARA,,"regional_name, platforms",,,passenger
 MLSU,Malsailu,Hingoli,Maharashtra,mr,मालसैलू,,19.8680489165,77.1232376385,SCR,NANDED,,"regional_name, platforms",,,passenger
 MLT,Malatipatpur,Puri,Odisha,or,मालातीपाटपुर,ମାଳତିପାଟପୁର,19.865258,85.83177,ECOR,KHURDA ROAD,,platforms,,,passenger
-MLTI,Malti,,Bihar,,,,,,ECR,DANAPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+MLTI,Malti,,Bihar,,,,25.189727,85.561656,ECR,DANAPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 MLTR,Melattur,Malappuram,Kerala,ml,मेलाट्टुर,മേലാറ്റൂർ തീവണ്ടി നിലയം,11.06543,76.272805,SR,PALGHAT,,platforms,,,passenger
 MLU,Malugur,Anantapur,Andhra Pradesh,te,मलुगुर,,13.866614,77.531591,SWR,BENGALORE CITY,,"regional_name, platforms",,,passenger
 MLV,Mallarpur,Birbhum,West Bengal,bn,मल्लारपुर,মল্লারপুর,24.080029,87.726275,ER,HOWRAH,,platforms,,,passenger
@@ -6576,7 +6576,7 @@ MNCR,Monacherra,Hailakandi,Assam,as,मोनाछेड़ा,,24.611951,92.55
 MND,Munderwa,Basti,Uttar Pradesh,hi,मुंडेरवा,,26.776435,82.903373,NER,LUCKNOW,,"regional_name, platforms",,,passenger
 MNDA,Mandura,Akola,Maharashtra,mr,मंडुरा,,20.78015,77.52258400000001,CR,BHUSAWAL,,"regional_name, platforms",,,passenger
 MNDH,Mandir Hasaud,Raipur,Chhatisgarh,hi,मन्दिर हासौद,,21.226191999999998,81.772807,SECR,RAIPUR,,"regional_name, platforms",,,passenger
-MNDK,Maganur,,Telangana,,,,,,SCR,HYDERABAD,,"district, latitude, longitude",,stations_enriched.json,passenger
+MNDK,Maganur,,Telangana,,,,16.466559,77.421197,SCR,HYDERABAD,,"district, latitude, longitude",,stations_enriched.json,passenger
 MNDP,Mendi Pathar,,Meghalaya,hi,मेँडिपथार,,25.915144,90.633933,NFR,RANGIYA,,"district, state, regional_name, platforms",,,passenger
 MNDR,Mandi Dhanaura,Amroha,Uttar Pradesh,hi,मंडी धनौरा,,28.953119,78.26149799999999,NR,MORADABAD,,"regional_name, platforms",,,passenger
 MNDU,Mandu,Ramgarh,Jharkhand,hi,,,23.806436,85.472796,ECR,DHANBAD,,"hindi_name, regional_name, coordinates, platforms",,,passenger
@@ -6783,7 +6783,7 @@ MSE,Masani,Mathura,Uttar Pradesh,hi,,,27.5182953,77.6711358,NCR,Kota,,"hindi_nam
 MSF,Chennai Fort,Chennai,Tamil Nadu,ta,चेन्नई फोर्ट,சென்னை கோட்டை தொடருந்து நிலையம்,13.08354,80.28293599999999,SR,CHENNAI CENTRAL,,platforms,,,passenger
 MSG,Munshiganj,,,hi,,,,,,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
 MSGJ,Maheshganj,Nadia,West Bengal,bn,महेशगंज,মহেশগঞ্জ,23.416133,88.400006,ER,,,"zone, division, platforms",,,passenger
-MSGR,Marshaghai Road,,Odisha,,,,,,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
+MSGR,Marshaghai Road,,Odisha,,,,20.451447,86.466809,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
 MSH,Mahesana Jn,Mahesana,Gujarat,gu,मेहसाणा,મહેસાણા,23.602623,72.388708,WR,AHMEDABAD,,platforms,,,passenger
 MSHF,Mahesana,Mahesana,Gujarat,gu,,,23.603326,72.38937,WR,,,"hindi_name, regional_name, zone, division, platforms",,,passenger
 MSHM,Mahesana,Mahesana,Gujarat,gu,,,23.606146717799998,72.38875601560001,WR,Ahmedabad,,"hindi_name, regional_name, zone, division, platforms",,,passenger
@@ -6836,7 +6836,7 @@ MTJL,Motijheel,Gwalior,Madhya Pradesh,hi,मोतीझील,,26.2497430000000
 MTJR,Moterjhar,Dhubri,Assam,as,मोटेरझाड,,26.133968,89.864509,NFR,ALIPURDUAR,,"regional_name, platforms",,,passenger
 MTKD,Moti Khawdi,Jamnagar,Gujarat,gu,,,22.384776,69.8636318,WR,Rajkot,,"hindi_name, regional_name, zone, division, platforms",,,passenger
 MTKN,Motasar Khuni,Bikaner,Rajasthan,hi,,,,,NWR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
-MTKR,Matokhar,,Bihar,,,,,,ECR,DANAPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+MTKR,Matokhar,,Bihar,,,,25.131687,85.806371,ECR,DANAPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 MTL,Mailam,Viluppuram,Tamil Nadu,ta,मैलम,,12.160501,79.60220000000001,SR,CHENNAI CENTRAL,,"regional_name, platforms",,,passenger
 MTLA,Mothala,Kutch,Gujarat,gu,,,23.1899887,69.1099002,WR,,,"hindi_name, regional_name, zone, division, platforms",,,passenger
 MTLP,Mithila Deep,Madhubani,Bihar,hi,मिथिला दीप,,26.2367,86.3121,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
@@ -7020,7 +7020,7 @@ NAG,Nagargali,Belagavi,Karnataka,kn,नागरगाली,,15.424554374700001
 NAGC,Nagargali,Raigad,Maharashtra,mr,,,18.815609,73.36014800000001,CR,Mumbai CSM Terminus,,"hindi_name, regional_name, zone, division, platforms",,,passenger
 NAGD,Nagod,,Madhya Pradesh,,,,,,WCR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 NAH,Nahiyer,,,hi,,,,,WR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
-NAHT,New Ashti,Beed,Maharashtra,,,,,,CR,PUNE,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+NAHT,New Ashti,Beed,Maharashtra,,,,18.837788,75.181893,CR,PUNE,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 NAI,Nangi,Howrah,West Bengal,bn,नांगी,নুঙ্গী,22.500255999999997,88.223984,ER,SEALDAH,,platforms,,,passenger
 NAK,Naksalbari,Darjeeling,West Bengal,bn,नक्शालबाड़ी,নকশালবাড়ি,26.682578,88.20223499999999,NFR,KATIHAR,,platforms,,,passenger
 NAKD,Naik Dih,Ghazipur,Uttar Pradesh,hi,नाइक डीह,,25.847026,83.466008,NER,BANARAS,,"regional_name, platforms",,,passenger
@@ -7113,7 +7113,7 @@ NDLS,New Delhi,Central,Delhi,hi,नई दिल्ली,,28.642314,77.22000399
 NDM,Nidamanuru,Krishna,Andhra Pradesh,te,निडमानूरु,నిడమానూరు,16.507237,80.730551,SCR,VIJAYAWADA,,platforms,,,passenger
 NDN,Nardana,Dhule,Maharashtra,mr,,,21.178209,74.82874699999999,WR,MUMBAI CENTRAL,,"hindi_name, regional_name, platforms",,,passenger
 NDNI,Nidhani,Seoni,Madhya Pradesh,hi,निधानी,,22.576568,80.008415,SECR,NAGPUR,,"regional_name, platforms",,,passenger
-NDNR,New Dhanora,,Maharashtra,,,,,,CR,SOLAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+NDNR,New Dhanora,,Maharashtra,,,,18.914958,75.008773,CR,SOLAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 NDO,Nidubrolu,Guntur,Andhra Pradesh,te,निडुब्रोलु,నిడుబ్రోలు రైల్వే స్టేషను,16.067904,80.557243,SCR,VIJAYAWADA,,platforms,,,passenger
 NDON,Nadaon Halt,Buxar,Bihar,hi,नादौन हाल्ट,,25.5667268,84.0085512,ECR,DANAPUR,,"regional_name, platforms",,,passenger
 NDPL,Nandipalli,Kurnool,Andhra Pradesh,te,नंदीपल्लि,,15.456312,78.520612,SCoR,,,"regional_name, zone, division, platforms",,,passenger
@@ -7293,7 +7293,7 @@ NLKR,Nilokheri,Karnal,Haryana,hi,नीलोखेड़ी,,29.831492,76.92549
 NLKT,Nalkata,Dhalai,Tripura,bn,नालकाटा,নালকাটা,24.0683888436,91.999618396,NFR,LUMDING,,platforms,,,passenger
 NLL,Nalli,Virudhunagar,Tamil Nadu,ta,नल्ली,,9.269174,77.92223899999999,SR,,,"regional_name, zone, division, platforms",,,passenger
 NLN,Nailalung,Karbi Anglong,Assam,as,नाइलालुंग,,25.7743785055,93.3888097504,NFR,LUMDING,,"regional_name, platforms",,,passenger
-NLNI,New Loni,,Maharashtra,,,,,,CR,SOLAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+NLNI,New Loni,,Maharashtra,,,,18.946102,74.865759,CR,SOLAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 NLNR,Nulemuru Halt,Chitradurga,Karnataka,kn,नुलेनूर हाल्ट,,14.007537361799999,76.12580920779999,SWR,MYSORE,,"regional_name, platforms",,,passenger
 NLO,Xxx,,,hi,,,,,NWR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
 NLP,North Lakhimpur,Lakhimpur,Assam,as,नार्थ लखिमपुर,,27.2543,94.1108,NFR,RANGIYA,,"regional_name, platforms",,,passenger
@@ -7377,7 +7377,7 @@ NOR,Neora Naddi,Kalimpong,West Bengal,bn,नेउरानदी,নেওর�
 NOSM,Nossam,Y.S.R.,Andhra Pradesh,te,,,14.9794552,78.3965122,SCR,GUNTAKAL,,"hindi_name, regional_name, platforms",,,passenger
 NOY,Noyal,Erode,Tamil Nadu,ta,नोयल,,11.060239,77.93176899999999,SR,Salem,,"regional_name, zone, division, platforms",,,passenger
 NPB,Nagapattinam Beach,Nagapattinam,Tamil Nadu,ta,नागपट्टिनम बीच,,10.764487,79.848443,SR,,,"regional_name, division, platforms",,,passenger
-NPBR,Narayanpur Bazar,Mirzapur,Uttar Pradesh,,,,,,NCR,PRAYAGRAJ,,"latitude, longitude",,manual-verified (erail.in),passenger
+NPBR,Narayanpur Bazar,Mirzapur,Uttar Pradesh,,,,25.196661,83.019476,NCR,PRAYAGRAJ,,"latitude, longitude",,manual-verified (erail.in),passenger
 NPD,Nawapara Road,Nuapada,Odisha,or,नवापाडा रोड,ନୂଆପଡ଼ା ରୋଡ଼,20.809717,82.562564,ECOR,SAMBALPUR,,platforms,,,passenger
 NPH,Nurpura,Dholpur,Rajasthan,hi,नूरपूरा,,26.709463000000003,77.852085,NCR,AGRA,,"regional_name, platforms",,,passenger
 NPHR,New Pandharpavni,Chandrapur,Maharashtra,mr,,,19.7597047,79.3022424,SECR,Nagpur,,"hindi_name, regional_name, zone, division, platforms",,,passenger
@@ -7426,7 +7426,7 @@ NRLM,Nirolgram,Purba Bardhaman,West Bengal,bn,,,,,ER,Howrah,,"hindi_name, region
 NRLN,Neral Jn,Raigad,Maharashtra,,,,19.027113,73.318955,CR,MUMBAI,,,,renamed_from:NRL,passenger
 NRLR,Norla Road,Kalahandi,Odisha,or,नोरला रोड,ନରଲା ରୋଡ଼,20.041394,83.373301,ECOR,SAMBALPUR,,platforms,,,passenger
 NRM,Nurmahal,Jalandhar,Punjab,pa,नूरमहल,,31.081588999999997,75.601431,NR,FEROZPUR,,"regional_name, platforms",,,passenger
-NRMH,Naya Raipur,,Chhatisgarh,,,,,,SECR,RAIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+NRMH,Naya Raipur,,Chhatisgarh,,,,21.217833,81.800778,SECR,RAIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 NRN,Narhan,Samastipur,Bihar,hi,नरहन,,25.746997,85.975081,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
 NRNR,Nurnagar,Meerut,Uttar Pradesh,hi,नूरनगर,,28.915414000000002,77.71298900000001,NR,MORADABAD,,"regional_name, platforms",,,passenger
 NRO,Nakodar Jn,Jalandhar,Punjab,pa,नकोदर जंक्शन,,31.111697,75.47560800000001,NR,FEROZPUR,,"regional_name, platforms",,,passenger
@@ -7457,7 +7457,7 @@ NSBG,New Sisiborgaon,,Assam,hi,,,27.535756,94.6847976,NFR,TINSUKIA,,"district, s
 NSCL,New Silchar,Cachar,Assam,as,,,24.847952777,92.771897222,NFR,LUMDING,,"hindi_name, regional_name, platforms",,,passenger
 NSD,Nasirabad,Ajmer,Rajasthan,hi,नसीराबाद,,26.294459999999997,74.71699100000001,NWR,AJMER,,"regional_name, platforms",,,passenger
 NSF,Nasibpur,Hooghly,West Bengal,bn,नसीबपुर,নসিবপুর,22.804834999999997,88.262036,ER,HOWRAH,,platforms,,,passenger
-NSGR,Narasinghgarh,,Odisha,,,,,,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+NSGR,Narasinghgarh,,Odisha,,,,20.805972,83.762102,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 NSI,Nikursini,Paschim Medinipur,West Bengal,bn,नेकुरसेनि,নেকুরসেনি,22.004654000000002,87.30618600000001,SER,KHARAGPUR,,platforms,,,passenger
 NSK,Nagsankar,Sonitpur,Assam,as,,,,,NFR,Rangiya,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 NSKL,Naskhal,Jangaon,Telangana,te,नष्कल,,17.898101,79.426237,SCR,SC,,"regional_name, zone, division, platforms",,,passenger
@@ -7493,7 +7493,7 @@ NU,Narsinghpur,Narsinghpur,Madhya Pradesh,hi,नरसिंहपुर,,22.943
 NUA,Nua,Jhunjhunu,Rajasthan,hi,नूआ,,28.058125832368518,75.28570594266057,NWR,JAIPUR,,"regional_name, platforms",,,passenger
 NUB,Nurabad,Morena,Madhya Pradesh,hi,नूराबाद,,26.406043999999998,78.078092,NCR,JHANSI,,"regional_name, platforms",,,passenger
 NUD,Navagadh,Rajkot,Gujarat,gu,,,21.764344,70.61672100000001,WR,BHAVNAGAR,,"hindi_name, regional_name, platforms",,,passenger
-NUGN,Nuagan,,Odisha,,,,,,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
+NUGN,Nuagan,,Odisha,,,,20.364053,86.560959,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
 NUH,Naugarh,Siddharthnagar,Uttar Pradesh,hi,नौगढ़,,27.275029999999997,83.08829899999999,NER,LUCKNOW,,"regional_name, division, platforms",,,passenger
 NUIH,Neuri Halt,Darbhanga,Bihar,hi,,,26.001079,86.192358,ECR,SAMASTIPUR,,"hindi_name, regional_name, coordinates, platforms",,,passenger
 NUJ,Nujella,Krishna,Andhra Pradesh,te,नूजेल्ला,నూజెళ్ళ రైల్వే స్టేషను,16.386599,81.022402,SCR,VIJAYAWADA,,platforms,,,passenger
@@ -7533,10 +7533,10 @@ NWU,Navapur,Nandurbar,Maharashtra,mr,,,21.166844,73.771183,WR,MUMBAI CENTRAL,,"h
 NXH,Nidaghatta,Mandya,Karnataka,kn,निडघट्टा,,12.6253503,77.0880662097,SWR,,,"regional_name, zone, division, platforms",,,passenger
 NXL,Nirol,Purba Bardhaman,West Bengal,bn,निरोल,নিরল,23.7314438,88.0159023,ER,HOWRAH,,platforms,,,passenger
 NXN,Nuagaon,Sundargarh,Odisha,or,नवगांव,ନୂଆଗାଁ,22.386583,84.94203300000001,SER,CHAKRADHARPUR,,platforms,,,passenger
-NXNR,Nuagaon,,Odisha,,,,,,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
+NXNR,Nuagaon,,Odisha,,,,20.265265,84.95695,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
 NXR,Nagsar,Ghazipur,Uttar Pradesh,hi,,,25.4999548,83.6451878,ECR,DANAPUR,,"hindi_name, regional_name, coordinates, platforms",,,passenger
 NYA,Narayangarh,Paschim Medinipur,West Bengal,bn,नारायणगड़,নারায়ণগড়,22.174233,87.380456,SER,KHARAGPUR,,platforms,,,passenger
-NYDO,Narayandoho,,Maharashtra,,,,,,CR,SOLAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+NYDO,Narayandoho,,Maharashtra,,,,19.02108,74.801221,CR,SOLAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 NYG,Nayagarh,Nayagarh,Odisha,or,,,21.839609,85.433342,ECOR,KHURDA ROAD,,"hindi_name, regional_name, platforms",,,passenger
 NYGT,Nayagarh Town,Nayagarh,Odisha,or,नयागढ़ टाउन,ନୟାଗଡ଼ ଟାଉନ,20.1439,85.1151,ECOR,KHURDA ROAD,,platforms,,,passenger
 NYH,Nayandahalli,Bangalore,Karnataka,kn,नायन्डहल्लि,,12.941162,77.520696,SWR,BENGALORE CITY,,"regional_name, platforms",,,passenger
@@ -7576,7 +7576,7 @@ OEL,Oel,Lakhimpur Kheri,Uttar Pradesh,hi,ओयल,,27.819798,80.74816,NER,LUCKN
 OGL,Ongole,Prakasam,Andhra Pradesh,te,ओंगोले,ఒంగోలు రైల్వే స్టేషను,15.498064000000001,80.057404,SCR,VIJAYAWADA,,platforms,,,passenger
 OGM,Oorgaum,Kolar,Karnataka,kn,उरगम,,12.95409,78.259747,SWR,BENGALORE CITY,,"regional_name, platforms",,,passenger
 OHAN,Ohancabin,Chitrakoot,Uttar Pradesh,hi,ओहन केविन,,25.102455000000003,81.017247,NCR,,,"regional_name, zone, division, platforms",,,signaling
-OHV,Odhava,Banas Kantha,Gujarat,,,,,,NWR,JODHPUR,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+OHV,Odhava,Banas Kantha,Gujarat,,,,24.293285,72.033246,NWR,JODHPUR,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 OKA,Okhla,East,Delhi,hi,औखला,,28.559332,77.264825,NR,DELHI,,"regional_name, platforms",,,passenger
 OKAC,Okhla Cabin,East,Delhi,hi,,,,,NR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,signaling
 OKD,Okha Madhi,Devbhoomi Dwarka,Gujarat,gu,ओखा मढी,,22.0956416097,69.1038005835,WR,RAJKOT,,"regional_name, platforms",,,passenger
@@ -7593,7 +7593,7 @@ ON,Unnao Jn,Unnao,Uttar Pradesh,hi,उन्नाव,,26.548354,80.486199,NR,LU
 OND,Aunlajori Jn,Mayurbhanj,Odisha,or,ओंलाजोड़ी जंक्शन,ଅଁଳାଯୋଡ଼ି ଜଙ୍କସନ,22.440956,86.16420749999999,SER,CHAKRADHARPUR,,platforms,,,passenger
 ONR,Coonoor,Nilgiris,Tamil Nadu,ta,कुन्नूर,குன்னூர்,11.343714,76.791337,SR,SA,,"division, platforms",,,passenger
 OPL,Uppal,Karimnagar,Telangana,te,उप्पल,,18.183408,79.48098,SCR,SECUNDERABAD,,"regional_name, platforms",,,passenger
-OPM,Onnupuram,,Tamil Nadu,,,,,,SR,TRICHY,,"district, latitude, longitude",,stations_enriched.json,passenger
+OPM,Onnupuram,,Tamil Nadu,,,,12.712715,79.179491,SR,TRICHY,,"district, latitude, longitude",,stations_enriched.json,passenger
 OPN,Onnupuram Halt,Tiruvannamalai,Tamil Nadu,ta,ओन्नुपुरम हाल्ट,,12.711563669599999,79.17972008790001,SR,,,"regional_name, zone, division, platforms",,,passenger
 ORAI,Orai,Jalaun,Uttar Pradesh,hi,उराइ,,25.9825370076,79.459533963,NCR,JHANSI,,"regional_name, platforms",,,passenger
 ORC,Orchha,Tikamgarh,Madhya Pradesh,hi,ओरछा,,25.401119,78.644228,NCR,JHANSI,,"regional_name, platforms",,,passenger
@@ -7632,7 +7632,7 @@ PAI,Pabai,Vidisha,Madhya Pradesh,hi,पबई,,23.767491,77.931259,WCR,BHOPAL,,"
 PAIL,Pali A,Patna,Bihar,hi,पाली हाल्ट,,25.5573094,84.8134285,ECR,DANAPUR,,"regional_name, platforms",,,passenger
 PAJ,Paraj,Purba Bardhaman,West Bengal,bn,पाराज,পারাজ,23.387863,87.62750500000001,ER,ASANSOL,,platforms,,,passenger
 PAK,Pakala Jn,Chittoor,Andhra Pradesh,te,पाकाला जंक्शन,పాకాల జంక్షన్ రైల్వే స్టేషను,13.451133,79.11408,SCR,GUNTAKAL,,platforms,,,passenger
-PAKI,Pawakhali,,Bihar,,,,,,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+PAKI,Pawakhali,,Bihar,,,,26.336211,87.950082,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 PAKM,Panahkulam,,,hi,,,,,SR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
 PAL,Palasner,Harda,Madhya Pradesh,hi,पलासनेर,,22.304246,77.050174,WCR,BHOPAL,,"regional_name, platforms",,,passenger
 PALI,Pali,Rewari,Haryana,hi,पाली,,28.177004,76.450856,NWR,,,"regional_name, division, platforms",,,passenger
@@ -7995,7 +7995,7 @@ PNME,Parasnath,Giridih,Jharkhand,hi,पारसनाथ,,23.987971,86.037862,E
 PNN,Pani Mines,Panchmahal,Gujarat,gu,,,,,WR,Vadodara,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,industrial_siding
 PNO,Pandu,Kamrup Metropolitan,Assam,as,पांडु,,26.1713,91.6861,NFR,Lumding,,"regional_name, zone, division, platforms",,,passenger
 PNP,Panipat Jn,Panipat,Haryana,hi,पानीपत,,29.388948,76.96379300000001,NR,DELHI,,"regional_name, platforms",,,passenger
-PNPI,Purunapani,,Odisha,,,,,,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+PNPI,Purunapani,,Odisha,,,,20.807353,83.926139,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 PNPL,Panpali,Jharsuguda,Odisha,or,पनपाली,ପାନପାଲି,21.915685999999997,84.139173,SER,CHAKRADHARPUR,,platforms,,,passenger
 PNPN,Panpana,Balasore,Odisha,or,पनपना,ପଣପଣା,21.358714999999997,86.790524,SER,KHARAGPUR,,platforms,,,passenger
 PNPR,Punnapura,Alappuzha,Kerala,ml,,,9.449651,76.333771,SR,TVC,,"hindi_name, regional_name, division, platforms",,,passenger
@@ -8100,7 +8100,7 @@ PRAE,Palla Road,Purba Bardhaman,West Bengal,bn,पाल्ला रोड,প�
 PRAR,Paror,Kangra,Himachal Pradesh,hi,परोर,,32.08098,76.460155,NR,FEROZPUR,,"regional_name, platforms",,,passenger
 PRB,Parbati,Shajapur,Madhya Pradesh,hi,पार्वती,,23.250527,77.012393,WR,RATLAM,,"regional_name, platforms",,,passenger
 PRBG,Pratap Bagh,Gondia,Maharashtra,mr,,,21.52729,80.204825,SECR,NAGPUR,,"hindi_name, regional_name, coordinates, platforms",,,passenger
-PRBR,Parsa Basauri,,Bihar,,,,,,ECR,SAMASTIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+PRBR,Parsa Basauri,,Bihar,,,,26.293651,86.512582,ECR,SAMASTIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 PRBZ,Parsa Bazar,Patna,Bihar,hi,पारसा बाजार,,25.550023,85.11887899999999,ECR,DANAPUR,,"regional_name, platforms",,,passenger
 PRCA,Perecherla,Guntur,Andhra Pradesh,te,पेरिचर्ला,,16.319601000000002,80.339519,SCR,GUNTUR,,"regional_name, platforms",,,passenger
 PRCY,Parvatsar Mela,Nagaur,Rajasthan,hi,,,,,NWR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
@@ -8253,13 +8253,13 @@ PUF,Pauta,Pilibhit,Uttar Pradesh,hi,पौता,,28.4516032684,79.8118731085,NE
 PUG,Punggudi,Tiruchirappalli,Tamil Nadu,ta,पुंग्गुडि,,10.748083000000001,78.620151,SR,MADURAI,,"regional_name, platforms",,,passenger
 PUHT,Pushkar Terminus,Ajmer,Rajasthan,hi,पुष्कर,,26.4907,74.5378,NWR,AJMER,,"regional_name, platforms",,,passenger
 PUK,Pudukad,Thrissur,Kerala,ml,पुतुक्काड,പുതുക്കാട് തീവണ്ടി നിലയം,10.420507,76.26070700000001,SR,TVC,,"zone, division, platforms",,,passenger
-PUKK,Purunakatak,,Odisha,,,,,,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
-PUKS,Paru Khas,,Bihar,,,,,,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+PUKK,Purunakatak,,Odisha,,,,20.640415,84.422914,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+PUKS,Paru Khas,,Bihar,,,,26.081343,85.056395,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 PUL,Rampura Phul,Bathinda,Punjab,pa,रामपुरा फुल,,30.269357000000003,75.23737999999999,NR,AMBALA,,"regional_name, platforms",,,passenger
 PUM,Pallippuram,Palakkad,Kerala,ml,पल्लिप्पुरम,,10.8413738184,76.1123604352,SR,PALGHAT,,"regional_name, platforms",,,passenger
 PUMU,Penumarru,Guntur,Andhra Pradesh,te,पेनुमर्रु,పెనుమర్రు రైల్వే స్టేషను,16.131433,80.77586000000001,SCR,GUNTUR,,platforms,,,passenger
 PUN,Pundi,Srikakulam,Andhra Pradesh,te,पुंडि,పూండి,18.665917999999998,84.370679,ECOR,WALTAIR,,platforms,,,passenger
-PUNA,Pauniyan,,Maharashtra,,,,,,SECR,NAGPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+PUNA,Pauniyan,,Maharashtra,,,,21.719527,79.722376,SECR,NAGPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 PUNE,Pune Jn,Pune,Maharashtra,mr,पुणे जंक्शन,पुणे,18.529378,73.873086,CR,PUNE,6,,,,passenger
 PUO,Pir Umrod,Shajapur,Madhya Pradesh,hi,पीर उमरोद,,23.2558608677,76.2299643091,WR,RATLAM,,"regional_name, platforms",,,passenger
 PUPR,Punnapra,Alappuzha,Kerala,ml,पुन्नाप्रा,പുന്നപ്ര തീവണ്ടി നിലയം,9.423187,76.342348,SR,,,"division, platforms",,,passenger
@@ -8397,7 +8397,7 @@ RCT,Raipur City,Raipur,Chhatisgarh,hi,रायपुर सिटी,,21.2533,8
 RCTC,Raghunathpur,Jagatsinghapur,Odisha,or,रघुनाथपुर,ରଘୁନାଥପୁର,20.351679,86.14960500000001,ECoR,KHURDA ROAD,,platforms,,,passenger
 RD,Ram Dayalu Nagar,Muzaffarpur,Bihar,hi,राम दयालु नगर,,26.097367,85.38359600000001,ECR,SONPUR,,"regional_name, platforms",,,passenger
 RDA,Rupdia,,,hi,,,,,,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
-RDBR,Randia Baudpur,Bhadrak,Odisha,,,,,,ECOR,KHURDA ROAD,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+RDBR,Randia Baudpur,Bhadrak,Odisha,,,,21.062933,86.462735,ECOR,KHURDA ROAD,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 RDD,Rikhabdev Road,Udaipur,Rajasthan,hi,ऋिखाब देव रोड़,,23.997173,73.74805500000001,NWR,AJMER,,"regional_name, platforms",,,passenger
 RDDE,Rathdhana,Sonipat,Haryana,hi,राठधना,,28.904132,77.05914800000001,NR,DELHI,,"regional_name, platforms",,,passenger
 RDE,Rundhi,Palwal,Haryana,hi,रूंधी,,28.067751,77.350991,NCR,AGRA,,"regional_name, platforms",,,passenger
@@ -8444,7 +8444,7 @@ RG,Rajghat Narora,Bulandshahr,Uttar Pradesh,hi,राजघाट नरोर�
 RGA,Rajgoda,Purba Medinipur,West Bengal,bn,राजगोदा,রাজগোদা,22.324313,87.866472,SER,KHARAGPUR,,platforms,,,passenger
 RGB,Ramganga,Bareilly,Uttar Pradesh,hi,,,28.298118,79.375029,NR,MORADABAD,,"hindi_name, regional_name, platforms",,,passenger
 RGBD,Ramganga,Bareilly,Uttar Pradesh,hi,रामगंगा,,28.297728,79.37463899999999,NER,Izzatnagar,,"regional_name, zone, division, platforms",,,passenger
-RGBP,Rani Gaidinliu,,Assam,,,,,,NFR,LUMDING,,"district, latitude, longitude",,stations_enriched.json,passenger
+RGBP,Rani Gaidinliu,,Assam,,,,24.74218,93.237085,NFR,LUMDING,,"district, latitude, longitude",,stations_enriched.json,passenger
 RGCR,Ratanagarh Jn Cabin,Churu,Rajasthan,hi,,,,,NWR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,signaling
 RGD,Rajgir,Nalanda,Bihar,hi,राजगीर,,25.033068999999998,85.41469699999999,ECR,DANAPUR,,"regional_name, platforms",,,passenger
 RGDA,Rayagada,Rayagada,Odisha,or,रायगड़ा,ରାୟଗଡ଼ା,19.175642,83.410505,ECOR,WALTAIR,,platforms,,,passenger
@@ -8474,7 +8474,7 @@ RHE,Rakha Mines,Purbi Singhbhum,Jharkhand,hi,राखा माइन्स,,22
 RHG,Rajgarh,Churu,Rajasthan,hi,राजगढ़,,27.240827,76.607541,NWR,JAIPUR,,"regional_name, platforms",,,passenger
 RHI,Rakhi,Barmer,Rajasthan,hi,राखी,,25.6871480115,72.5544692444,NWR,JODHPUR,,"regional_name, platforms",,,passenger
 RHMA,Rahama,Jagatsinghapur,Odisha,or,रहामा,ରାହାମା,20.298605,86.405224,ECoR,KHURDA ROAD,,platforms,,,passenger
-RHMP,Rahamatpur,,Bihar,,,,,,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+RHMP,Rahamatpur,,Bihar,,,,26.145268,87.440435,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 RHN,Roshanpur,Moradabad,Uttar Pradesh,hi,रोशनपुर,,29.046556,78.887727,NER,IZZATNAGAR,,"regional_name, platforms",,,passenger
 RHNE,Rohini,Jalgaon,Maharashtra,mr,रोहिणी,,20.3628714458,74.859800722,CR,Bhusaval,,"regional_name, zone, division, platforms",,,passenger
 RHO,Rohna Halt,Wardha,Maharashtra,mr,,,20.8489629,78.3292273,CR,Nagpur,,"hindi_name, regional_name, zone, division, platforms",,,passenger
@@ -8501,7 +8501,7 @@ RJD,Raj Pardi,Bharuch,Gujarat,gu,,,,,WR,Vadodara,,"hindi_name, regional_name, co
 RJG,Rajgram,Birbhum,West Bengal,bn,राजग्राम,রাজগ্রাম,24.544607,87.86763599999999,ER,HOWRAH,,platforms,,,passenger
 RJGR,Rajthagarh,Cuttack,Odisha,or,रजथागढ़,ରାଜ ଆଠଗଡ଼,20.576104,85.741633,ECOR,KHURDA ROAD,,platforms,,,passenger
 RJI,Rajawari,Ghazipur,Uttar Pradesh,hi,रजवारी,,25.497689,83.130772,NER,BANARAS,,"regional_name, platforms",,,passenger
-RJIN,Rajuri Navgan,,Maharashtra,,,,,,CR,PUNE,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+RJIN,Rajuri Navgan,,Maharashtra,,,,18.993294,75.655679,CR,PUNE,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 RJJN,Rajajan Halt,Samastipur,Bihar,hi,राजाजन हाल्ट,,25.6149631854,85.6709042426,ECR,SONPUR,,"regional_name, platforms",,,passenger
 RJK,Raja Ka Sahaspur,Moradabad,Uttar Pradesh,hi,राजा का सहासपुर,,28.626216,78.780097,NR,MORADABAD,,"regional_name, platforms",,,passenger
 RJL,Rajmahal,Sahibganj,Jharkhand,hi,राजमहल,,25.052535,87.831451,ER,MALDA,,"regional_name, platforms",,,passenger
@@ -8580,7 +8580,7 @@ RMN,Raman,Bathinda,Punjab,pa,,,29.959833999999997,74.96208800000001,NWR,BIKANER,
 RMNP,Ramannapet,Yadadri Bhuvanagiri,Telangana,te,रामन्नापेट,,17.282344000000002,79.087023,SCR,GUNTUR,,"regional_name, platforms",,,passenger
 RMNR,Rahmat Nagar,Lucknow,Uttar Pradesh,hi,रहमत नगर,,26.744797359499998,81.1558950446,NR,LUCKNOW,,"regional_name, platforms",,,passenger
 RMO,Ramakona,Chhindwara,Madhya Pradesh,hi,रामाकोना,,21.684348999999997,78.826509,SECR,NAGPUR,,"regional_name, platforms",,,passenger
-RMOA,Raimoha,,Maharashtra,,,,,,CR,PUNE,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+RMOA,Raimoha,,Maharashtra,,,,18.987524,75.501138,CR,PUNE,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 RMP,Rahimatpur,Satara,Maharashtra,mr,रहिमतपुर,,17.612152,74.17217,CR,PUNE,,"regional_name, platforms",,,passenger
 RMPB,Rampur Bazar,Dakshin Dinajpur,West Bengal,bn,रामपुर बाजार,রামপুর বাজার,25.358763,88.60611,NFR,KATIHAR,,platforms,,,passenger
 RMPH,Rampahari,Morena,Madhya Pradesh,hi,रामपहाड़ी,,26.2365,77.357146,NCR,JHANSI,,"regional_name, platforms",,,passenger
@@ -8652,7 +8652,7 @@ ROS,Rajosi,Ajmer,Rajasthan,hi,राजोसी,,26.312897,74.671814,NWR,AJMER,
 ROU,Rourkela,Sundargarh,Odisha,or,राउरकेला,ରାଉରକେଲା ଜଙ୍କସନ,22.22844,84.86313200000001,SER,CHAKRADHARPUR,,platforms,,,passenger
 ROZA,Roza Jn,Shahjahanpur,Uttar Pradesh,hi,रोजा जंक्शन,,27.853121,79.956038,NR,MB,,"regional_name, zone, division, platforms",,,passenger
 RPAN,Rangapara North,Sonitpur,Assam,as,रंगापाडा नार्थ जंक्शन,ৰঙাপাৰা নৰ্থ জংছন,26.8215934,92.682658,NFR,RANGIYA,,platforms,,,passenger
-RPAP,Ratnipora Halt,Pulwama,Jammu And Kashmir,,,,,,NR,,,"latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+RPAP,Ratnipora Halt,Pulwama,Jammu And Kashmir,,,,33.926632,74.959124,NR,,,"latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 RPAR,Rupnagar,Rupnagar,Punjab,pa,रूपनगर,,30.972816,76.533241,NR,AMBALA,,"regional_name, platforms",,,passenger
 RPB,Rupasibari,Cachar,Assam,as,रूपाषीबाड़ी,,24.855344,92.529502,NFR,LUMDING,,"regional_name, platforms",,,passenger
 RPBC,Rayanapadu B Cabin,,Andhra Pradesh,hi,,,,,SCR,Vijayawada,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,signaling
@@ -8842,13 +8842,13 @@ SANK,Sank,Morena,Madhya Pradesh,hi,संक,,26.430519999999998,78.059751,NCR,J
 SANR,Sardarnagar,Gorakhpur,Uttar Pradesh,hi,सरदार नगर,,26.700858999999998,83.494054,NER,BANARAS,,"regional_name, platforms",,,passenger
 SAO,Sagoni,Damoh,Madhya Pradesh,hi,सगौनी,,23.811896152499997,79.8114389709,WCR,JABALPUR,,"regional_name, platforms",,,passenger
 SAP,Sattenapalle,Guntur,Andhra Pradesh,te,सत्तेनपल्ली,సత్తెనపల్లి రైల్వే స్టేషను,16.405018,80.152704,SCR,GUNTUR,,platforms,,,passenger
-SAPD,Sanapadar PH,,Odisha,,,,,,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+SAPD,Sanapadar PH,,Odisha,,,,20.175615,85.393918,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 SAPE,Sape Wamne,Raigad,Maharashtra,mr,सापे वामने,सापे वामणे,18.085549,73.356471,KR,RN,,"division, platforms",,,passenger
 SAPR,Sarangpur Road,Botad,Gujarat,gu,सारंगपुर रोड़,,22.236682000000002,71.748617,WR,BHAVNAGAR,,"regional_name, platforms",,,passenger
 SAPT,Sugapahari,Deoghar,Jharkhand,hi,सुगापहाड़ी,,24.278919666,86.5687357202,ER,ASANSOL,,"regional_name, platforms",,,passenger
 SAR,Shahzad Nagar,Rampur,Uttar Pradesh,hi,शाहजाद नगर,,28.750033000000002,79.05214699999999,NR,MORADABAD,,"regional_name, platforms",,,passenger
 SARR,Sidhauna Rampur Halt,Ghazipur,Uttar Pradesh,hi,,,25.5224038,83.1407614,NER,BANARAS,,"hindi_name, regional_name, coordinates, platforms",,,passenger
-SARY,Saraiya Halt,,Bihar,,,,,,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+SARY,Saraiya Halt,,Bihar,,,,26.021698,85.118746,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 SAS,Shivdaspura Padampura,Jaipur,Rajasthan,hi,शिवदासपुरा पदमपुरा,,26.71363,75.88328200000001,NWR,JAIPUR,,"regional_name, platforms",,,passenger
 SASG,Sasan Gir,Junagadh,Gujarat,gu,सासण गिर,,21.168995000000002,70.602443,WR,BHAVNAGAR,,"regional_name, platforms",,,passenger
 SASN,Sas Nagar Mohali,S.A.S. Nagar,Punjab,pa,एस ए एस नगर मोहाली,ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਮੋਹਾਲੀ,30.666125,76.739952,NR,AMBALA,,platforms,,,passenger
@@ -8874,7 +8874,7 @@ SBDR,Sonbhadra,Sonbhadra,Uttar Pradesh,hi,सोनभद्रा,,24.683136,83
 SBE,Sorbhog Jn,Barpeta,Assam,as,सोरभोग जंक्शन,,26.494286000000002,90.88828099999999,NFR,RANGIYA,,"regional_name, platforms",,,passenger
 SBG,Sahibganj Jn,Sahibganj,Jharkhand,hi,साहिबगंज जंक्शन,,25.241391999999998,87.63457700000001,ER,MALDA,,"regional_name, platforms",,,passenger
 SBGA,Shravanbelagola,Hassan,Karnataka,kn,,,12.8713513,76.4656686,SWR,BENGALORE CITY,,"hindi_name, regional_name, platforms",,,passenger
-SBGB,Sutei Badagan,,West Bengal,,,,,,SER,KHARAGPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+SBGB,Sutei Badagan,,West Bengal,,,,21.491496,86.880242,SER,KHARAGPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 SBGN,Sisibargaon,Dhemaji,Assam,as,,,27.567713,94.683775,NFR,RANGIYA,,"hindi_name, regional_name, coordinates, platforms",,,passenger
 SBGR,Subhas Gram,Kolkata,West Bengal,bn,सुभाषग्राम,সুভাষগ্রাম,22.413546,88.433753,ER,SEALDAH,,platforms,,,passenger
 SBH,Sulebhavi,Belagavi,Karnataka,kn,सुलेभावि,,15.912563,74.641724,SWR,HUBBALLI,,"regional_name, platforms",,,passenger
@@ -9034,7 +9034,7 @@ SGBJ,Surgaon Banjari,Khandwa,Madhya Pradesh,hi,सुरगाँव बंज�
 SGC,Saongi,Balaghat,Madhya Pradesh,hi,,,21.7968548,79.9980079,SECR,NAGPUR,,"hindi_name, regional_name, coordinates, platforms",,,passenger
 SGD,Songadh,Tapi,Gujarat,gu,,,21.728936,71.886759,WR,BHAVNAGAR,,"hindi_name, regional_name, platforms",,,passenger
 SGDM,Sigadam,Srikakulam,Andhra Pradesh,te,सिगडाम,సిగడాం,18.360601,83.68144099999999,ECOR,WALTAIR,,platforms,,,passenger
-SGDN,Sangaldan,Ramban,Jammu And Kashmir,,,,,,NR,JAMMU,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+SGDN,Sangaldan,Ramban,Jammu And Kashmir,,,,33.244319,75.087173,NR,JAMMU,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 SGDP,Sagadapata,Kendujhar,Odisha,or,सगादापाता,ଶଗଡ଼ପଟା,21.244692,85.909396,ECoR,KHURDA ROAD,,platforms,,,passenger
 SGDV,Soma Guddu,Chitradurga,Karnataka,kn,सोमा गुड्डु,,14.288569,76.633302,SWR,,,"regional_name, zone, division, platforms",,,passenger
 SGE,Sankaridurg,Salem,Tamil Nadu,ta,शंकरीदुर्ग,சங்கரி துர்க்கம் தொடருந்து நிலையம்,11.445732,77.870439,SR,SA,,"zone, division, platforms",,,passenger
@@ -9049,7 +9049,7 @@ SGLM,Sengulam,Tirunelveli,Tamil Nadu,ta,सेन्गुलम,,8.607001,77.68
 SGM,Solgampatti,Tiruchirappalli,Tamil Nadu,ta,सोलंगपट्टी,,10.785689,78.858717,SR,TRICHY,,"regional_name, platforms",,,passenger
 SGN,Singia,,,hi,,,,,,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
 SGND,Shrigonda Road,Ahmednagar,Maharashtra,mr,श्रीगोंदा रोड़,श्रीगोंदा रोड,18.598243,74.641466,CR,SOLAPUR,,platforms,,,passenger
-SGNL,Sanganal,,Karnataka,,,,,,SWR,HUBBALLI,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+SGNL,Sanganal,,Karnataka,,,,15.57193,75.983631,SWR,HUBBALLI,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 SGNR,Shri Ganganagar,Ganganagar,Rajasthan,hi,श्री गंगानगर,,29.931792,73.87141700000001,NWR,BIKANER,,"regional_name, platforms",,,passenger
 SGO,Saugor,Sagar,Madhya Pradesh,hi,सागर,,23.84735,78.74292,WCR,JABALPUR,,"regional_name, platforms",,,passenger
 SGP,Sohagpur,Hoshangabad,Madhya Pradesh,hi,सुहागपुर,,22.693813,78.194338,WCR,JABALPUR,,"regional_name, platforms",,,passenger
@@ -9094,7 +9094,7 @@ SHHT,Singhaul Halt,Begusarai,Bihar,hi,सिंघौल हाल्ट,,25.435
 SHI,Singanallur,Coimbatore,Tamil Nadu,ta,सिंगानल्लूर,சிங்காநல்லூர் தொடருந்து நிலையம்,11.012921,77.03945900000001,SR,SA,,"zone, division, platforms",,,passenger
 SHIG,Singanallur Goods,,,hi,,,,,SR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,freight_terminal
 SHIH,Sarhari,Saran,Bihar,hi,,,26.125567,84.593243,NER,BANARAS,,"hindi_name, regional_name, coordinates, platforms",,,passenger
-SHIT,Shit,,Chhatisgarh,,,,,,SECR,RAIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+SHIT,Shit,,Chhatisgarh,,,,20.500877,81.075095,SECR,RAIPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 SHIV,Shindawane,Pune,Maharashtra,mr,सिंदवने,,18.434555000000003,74.163601,CR,PUNE,,"regional_name, platforms",,,passenger
 SHJ,Sahaspur Road,Bankura,West Bengal,bn,साहसपुर रोड,সাহসপুর রোড,23.1325135,87.6762038,SER,ADRA,,platforms,,,passenger
 SHJP,Sahajipur Halt,Amethi,Uttar Pradesh,hi,शाहजीपुर हाल्ट,,26.096303,81.864192,NR,LUCKNOW,,"regional_name, platforms",,,passenger
@@ -9136,7 +9136,7 @@ SIBR,Sribar,Cachar,Assam,as,,,24.816512,93.009905,NFR,LUMDING,,"hindi_name, regi
 SIC,Sonik,Unnao,Uttar Pradesh,hi,सोनिक,,26.586191,80.559833,NR,LUCKNOW,,"regional_name, platforms",,,passenger
 SICY,Shaheed Ishwar Chowdhary Halt,Gaya,Bihar,hi,शहीद इश्वर चौधरी हाल्ट,,24.80741419,85.01490964999999,ECR,DEEN DAYAL UPADHYAYA,,"regional_name, platforms",,,passenger
 SID,Siddhpur,Patan,Gujarat,gu,सिद्धपुर,સિદ્ધપુર રેલ્વે સ્ટેશન,23.918067,72.367959,WR,AHMEDABAD,,platforms,,,passenger
-SIDG,Siddapur Grama,,Karnataka,,,,,,SWR,HUBBALLI,,"district, latitude, longitude",,stations_enriched.json,passenger
+SIDG,Siddapur Grama,,Karnataka,,,,15.522343,76.639767,SWR,HUBBALLI,,"district, latitude, longitude",,stations_enriched.json,passenger
 SIDP,Siddapur Halt,Tumakuru,Karnataka,kn,,,15.5223623,76.6396374,SWR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 SIE,Siddampalli,Chittoor,Andhra Pradesh,te,सिद्दंपल्लि,,13.160644999999999,79.137135,SCR,GUNTAKAL,,"regional_name, platforms",,,passenger
 SIF,Sirli,Hingoli,Maharashtra,mr,सिरली,,19.5087818977,77.21222487729999,SCR,NANDED,,"regional_name, platforms",,,passenger
@@ -9145,7 +9145,7 @@ SIHI,Shihori,,,,,,23.9667,71.8167,,,,"district, state, zone, division",,,passeng
 SIHO,Siho,Muzaffarpur,Bihar,hi,सिहो,,26.00841,85.50594000000001,ECR,SONPUR,,"regional_name, platforms",,,passenger
 SIHT,Sameli Halt,Katihar,Bihar,,,,,,ECR,SONPUR,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 SII,Sitimani,Bagalkot,Karnataka,kn,सीतिमनि,,16.31992,75.865598,SWR,HUBBALLI,,"regional_name, platforms",,,passenger
-SIJU,Siju,,Odisha,,,,,,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
+SIJU,Siju,,Odisha,,,,20.311403,86.593708,ECOR,KHURDA ROAD,,"district, latitude, longitude",,stations_enriched.json,passenger
 SIK,Sikkampatti Halt,Madurai,Tamil Nadu,ta,,,,,SR,Madurai,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 SIKA,Sikka,Jamnagar,Gujarat,gu,,,22.4349111,69.8391105,WR,Rajkot,,"hindi_name, regional_name, zone, division, platforms",,,passenger
 SIKD,Sikroda Kwanri,Morena,Madhya Pradesh,hi,सिकरौदा क्वांरी,,26.569564,77.96285300000001,NCR,JHANSI,,"regional_name, platforms",,,passenger
@@ -9430,7 +9430,7 @@ SNP,Sonipat,Sonipat,Haryana,hi,सोनीपत जंक्शन,,28.9894230
 SNPH,Shankapur Halt,Medak,Telangana,te,शंकापुर हाल्ट,,18.0661191061,78.4021040503,SCR,Hyderabad,,"regional_name, zone, division, platforms",,,passenger
 SNPR,Singarpur,Agra,Uttar Pradesh,hi,सिंगारपुर,,27.116202,77.72370699999999,NCR,AGRA,,"regional_name, platforms",,,passenger
 SNPT,Sannasipatti,Tiruchirappalli,Tamil Nadu,ta,,,,,SR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
-SNPU,Sonepur,,Odisha,,,,,,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+SNPU,Sonepur,,Odisha,,,,20.838362,83.872905,ECOR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 SNQ,Sankarpur,Deoghar,Jharkhand,hi,शंकरपुर,,24.427623,86.637552,ER,ASANSOL,,"regional_name, platforms",,,passenger
 SNR,Shyamnagar,North 24 Parganas,West Bengal,bn,शामनगर,শ্যামনগর,22.828781,88.380423,ER,SEALDAH,,platforms,,,passenger
 SNRA,Sanwara,Ballia,Uttar Pradesh,hi,सानवारा,,25.845461,83.910076,NER,BANARAS,,"regional_name, platforms",,,passenger
@@ -9538,7 +9538,7 @@ SPT,Sompeta,Srikakulam,Andhra Pradesh,te,सोम्पेटा,సోంప�
 SPTR,Silapathar,Dhemaji,Assam,as,,,27.5928197,94.7179539,NFR,RANGIYA,,"hindi_name, regional_name, platforms",,,passenger
 SPV,Sivapur,Chikkamagaluru,Karnataka,kn,शिवपुर,,13.647065,75.939298,SWR,MYSORE,,"regional_name, platforms",,,passenger
 SPVM,Sarpavaram,East Godavari,Andhra Pradesh,te,,,17.0065203,82.2028747,SCoR,Vijayawada,,"hindi_name, regional_name, zone, division, platforms",,,passenger
-SPWI,Solapurwadi,,Maharashtra,,,,,,CR,SOLAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+SPWI,Solapurwadi,,Maharashtra,,,,18.911435,74.932263,CR,SOLAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 SPX,Sapatgram,Dhubri,Assam,as,सप्तग्राम,,26.334709,90.10955799999999,NFR,ALIPURDUAR,,"regional_name, platforms",,,passenger
 SPY,Sarsonpuri,Dhamtari,Chhatisgarh,hi,सरसौंपुरी,,20.780632,81.638003,SECR,RAIPUR,,"regional_name, platforms",,,passenger
 SPYA,Sipaya,Gopalganj,Bihar,hi,सिपाया,,26.564981,84.326498,NER,BANARAS,,"regional_name, platforms",,,passenger
@@ -9565,7 +9565,7 @@ SRAS,Siras,Tonk,Rajasthan,hi,सिरस,,26.2571138478,76.00108138670001,NWR,J
 SRB,Sarobag,Munger,Bihar,hi,,,25.273371220999998,86.4765552539,ER,MALDA,,"hindi_name, regional_name, platforms",,,passenger
 SRBA,Saragbundia,Korba,Chhatisgarh,hi,सारगबुंदिया,,22.212297,82.732324,SECR,BILASPUR,,"regional_name, platforms",,,passenger
 SRBG,Sarobag,Munger,Bihar,hi,सारोबाग हॉल्ट,,25.272851221,86.4760352539,ER,,,"regional_name, zone, division, platforms",,,passenger
-SRBH,Shaheed Ramphal Balhara Halt,,Haryana,,,,,,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+SRBH,Shaheed Ramphal Balhara Halt,,Haryana,,,,28.895176,76.467965,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 SRBR,Surbari,Kutch,Gujarat,gu,सुरबारी,,23.231063000000002,70.696477,WR,,,"regional_name, zone, division, platforms",,,passenger
 SRBZ,Sehara Bazar,Purba Bardhaman,West Bengal,bn,सेहराबाजर,সেহারাবাজার,23.1099426,87.8044503,SER,ADRA,,platforms,,,passenger
 SRC,Santragachi Jn,Kolkata,West Bengal,bn,सांतरागाछी जंक्शन,সাঁতরাগাছি জংশন,22.58393,88.284011,SER,KHARAGPUR,,platforms,,,passenger
@@ -9602,7 +9602,7 @@ SRMR,Srirampuram,Nalgonda,Telangana,te,श्रीरामपुरम,,17.117
 SRMT,Sirmuttra,Dholpur,Rajasthan,hi,सिरमथरा,,26.518904,77.375168,NCR,AGRA,,"regional_name, platforms",,,passenger
 SRN,Soron,Kasganj,Uttar Pradesh,hi,सोरों,,27.883694,78.748798,NER,Izzatnagar,,"regional_name, division, platforms",,,passenger
 SRNK,Soron,Kasganj,Uttar Pradesh,hi,सोरों,,27.883353999999997,78.748458,NER,IZZATNAGAR,,"regional_name, platforms",,,passenger
-SRNM,Sriramanagar H,,Karnataka,,,,,,SWR,HUBBALLI,,"district, latitude, longitude",,stations_enriched.json,passenger
+SRNM,Sriramanagar H,,Karnataka,,,,15.492604,76.616958,SWR,HUBBALLI,,"district, latitude, longitude",,stations_enriched.json,passenger
 SRNR,Sriramnagar,Ranga Reddy,Telangana,te,श्रीरामनगर,,16.306568,77.865894,SCR,HYDERABAD,,"regional_name, platforms",,,passenger
 SRNT,Sarnath,Varanasi,Uttar Pradesh,hi,सारनाथ,,25.375998,83.032634,NER,BANARAS,,"regional_name, platforms",,,passenger
 SRO,Sirathu,Kaushambi,Uttar Pradesh,hi,सिराथू,,25.650642,81.31786,NCR,PRAYAGRAJ,,"regional_name, platforms",,,passenger
@@ -9653,7 +9653,7 @@ SSHT,Saghar Sultanpur Halt,Saran,Bihar,hi,,,26.155068,84.725412,NER,BANARAS,,"hi
 SSI,Shirsai,Pune,Maharashtra,mr,सिरसाई,शिरसाई,18.314695999999998,74.578044,CR,PUNE,,platforms,,,passenger
 SSIA,Suisa,Purulia,West Bengal,bn,सूईसा,সুইসা,23.196775,85.909013,SER,RANCHI,,platforms,,,passenger
 SSKA,Sisarka,Budaun,Uttar Pradesh,hi,सिसरका,,28.431279,78.846279,NR,MORADABAD,,"regional_name, platforms",,,passenger
-SSKI,Sarsoki,,Uttar Pradesh,,,,,,NCR,JHANSI,,"district, latitude, longitude",,stations_enriched.json,passenger
+SSKI,Sarsoki,,Uttar Pradesh,,,,26.012639,79.528529,NCR,JHANSI,,"district, latitude, longitude",,stations_enriched.json,passenger
 SSKL,Suskal,Panchmahal,Gujarat,gu,सुस्काल,,22.316377000000003,73.806077,WR,VADODARA,,"regional_name, platforms",,,passenger
 SSL,Sirsaul,Kanpur Nagar,Uttar Pradesh,hi,सरसौल,,26.297301,80.462852,NCR,PRAYAGRAJ,,"regional_name, platforms",,,passenger
 SSM,Sasaram,Rohtas,Bihar,hi,सासाराम जंक्शन,,24.955926,84.019423,ECR,DEEN DAYAL UPADHYAYA,,"regional_name, platforms",,,passenger
@@ -9662,7 +9662,7 @@ SSNG,Shri Sharada Na,,,hi,,,,,SWR,,,"district, state, hindi_name, regional_name,
 SSNH,Sree Saradanagar Halt,Tumakuru,Karnataka,kn,श्री शारदानगर हाल्ट,,13.260739,76.454627,SWR,MYSORE,,"regional_name, platforms",,,passenger
 SSNR,Satsang Nagar Halt,Deoghar,Jharkhand,hi,सतसंग नगर हाल्ट,,24.49030743,86.68168063,ER,ASANSOL,,"regional_name, platforms",,,passenger
 SSNS,Shaheed S N Singh Halt,Darbhanga,Bihar,hi,शहीद एस एन सिंह हाल्ट,,26.2010198369,86.04289692260001,ECR,SAMASTIPUR,,"regional_name, platforms",,,passenger
-SSNT,Sirsa Nunthar Halt,,West Bengal,,,,,,ER,ASANSOL,,"district, latitude, longitude",,stations_enriched.json,passenger
+SSNT,Sirsa Nunthar Halt,,West Bengal,,,,24.471208,86.826003,ER,ASANSOL,,"district, latitude, longitude",,stations_enriched.json,passenger
 SSP,Santoshpur,Howrah,West Bengal,bn,सन्तोषपुर,সন্তোষপুর,22.524414,88.272502,ER,SEALDAH,,platforms,,,passenger
 SSPD,Sadashivapet Rd,Sangareddy,Telangana,te,सदाशिवपेट रोड़,,17.4835646427,77.8728203638,SCR,SECUNDERABAD,,"regional_name, platforms",,,passenger
 SSPH,Satish Samanta P H,Purba Medinipur,West Bengal,bn,सतीश सामन्त,সতীশ সামন্ত হল্ট,22.194485,87.987567,SER,KHARAGPUR,,platforms,,,passenger
@@ -9826,7 +9826,7 @@ SWF,Sathin Road,Jodhpur,Rajasthan,hi,साथिन रोड़,,26.48978,73.5
 SWG,Sidhwan,Jalandhar,Punjab,pa,सिधवां,,31.095558,75.54695000000001,NR,FEROZPUR,,"regional_name, platforms",,,passenger
 SWI,Swamimalai,Thanjavur,Tamil Nadu,ta,स्वामीमलाई,,10.942234,79.32878500000001,SR,TRICHY,,"regional_name, platforms",,,passenger
 SWJ,Siajuli,Lakhimpur,Assam,as,,,27.356886,94.11954,NFR,RANGIYA,,"hindi_name, regional_name, coordinates, platforms",,,passenger
-SWKE,Sawalkote,,Jammu And Kashmir,,,,,,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+SWKE,Sawalkote,,Jammu And Kashmir,,,,33.16955,75.04123,NR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 SWLN,Surwadi,,Maharashtra,hi,,,18.020231,74.335027,CR,PUNE,,"district, state, hindi_name, regional_name, coordinates, platforms",,,passenger
 SWM,Sawai Madhopur,Sawai Madhopur,Rajasthan,hi,सवाई माधोपुर रेलवे स्टेशन व जंक्शन,,26.018279,76.35622,WCR,KOTA,,"regional_name, platforms",,,passenger
 SWMD,Sawai Madhopur D,Sawai Madhopur,Rajasthan,hi,,,26.023661999999998,76.362376,WCR,,,"hindi_name, regional_name, zone, division, platforms",,,passenger
@@ -9961,7 +9961,7 @@ TDLE,Tildanga,Murshidabad,West Bengal,bn,तिलड़ांंगा,তি�
 TDMS,Tuglakabad Mine,South,Delhi,hi,,,,,NR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,industrial_siding
 TDN,Tiruparankndrm,Madurai,Tamil Nadu,ta,तिरुप्परंकुन्ड्रम,திருப்பரங்குன்றம் தொடருந்து நிலையம்,9.879446999999999,78.065958,SR,MADURAI,,platforms,,,passenger
 TDO,Tanda Urmar,Hoshiarpur,Punjab,pa,टांडा उरमार,,31.672179,75.637595,NR,FEROZPUR,,"regional_name, platforms",,,passenger
-TDOK,Taroki,,Chhatisgarh,,,,,,SECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+TDOK,Taroki,,Chhatisgarh,,,,19.971905,81.152671,SECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 TDP,Todarpur,Hardoi,Uttar Pradesh,hi,टोडरपुर,,27.579601,80.020029,NR,MORADABAD,,"regional_name, platforms",,,passenger
 TDPM,Todikkapulam Halt,Malappuram,Kerala,ml,तोडियप्पुलम,,11.153243999999999,76.268569,SR,PALGHAT,,"regional_name, platforms",,,passenger
 TDPR,Tirupadripulyur,Cuddalore,Tamil Nadu,ta,तिरूपद्रीप्पुलियुर,திருப்பாதிரிப்புலியூர் தொடருந்து நிலையம்,11.748883,79.753349,SR,TRICHY,,platforms,,,passenger
@@ -9988,8 +9988,8 @@ TETA,Telta,Katihar,Bihar,hi,तेलता,,25.806579,87.84221,NFR,KATIHAR,,"re
 TFGN,Tufanganj,Cooch Behar,West Bengal,bn,तुफानगंज,তুফানগঞ্জ,26.303308,89.667639,NFR,ALIPURDUAR,,platforms,,,passenger
 TGA,Teghra,Begusarai,Bihar,hi,तेघरा,,25.511020000000002,85.941774,ECR,SONPUR,,"regional_name, platforms",,,passenger
 TGB,Tangarbasuli,Ranchi,Jharkhand,hi,टांगारबासुलि,,23.3740319962,85.0638054443,SER,RANCHI,,"regional_name, platforms",,,passenger
-TGBP,Thingou,,Assam,,,,,,NFR,LUMDING,,"district, latitude, longitude",,stations_enriched.json,passenger
-TGCH,Teragachh,,Bihar,,,,,,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+TGBP,Thingou,,Assam,,,,24.808395,93.405213,NFR,LUMDING,,"district, latitude, longitude",,stations_enriched.json,passenger
+TGCH,Teragachh,,Bihar,,,,26.339376,87.580759,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 TGDE,Thangundi,Yadgir,Karnataka,kn,थाणगुंडी,,16.803814,77.068276,SCR,GUNTAKAL,,"regional_name, platforms",,,passenger
 TGE,Thekeraguri,Morigaon,Assam,as,ठेकरागुड़ी,,26.199171,92.40385900000001,NFR,LUMDING,,"regional_name, platforms",,,passenger
 TGG,Tiger Hill,Koriya,Chhatisgarh,hi,,,23.2402788,82.3892976,SECR,,,"hindi_name, regional_name, zone, division, platforms",,,passenger
@@ -10138,7 +10138,7 @@ TLHR,Talcher,Angul,Odisha,or,तालचेर,ତାଳଚେର,20.932262,85.
 TLI,Tulwara Jhil,Banswara,Rajasthan,hi,,,29.5117883,74.5870506,NWR,BIKANER,,"hindi_name, regional_name, platforms",,,passenger
 TLJ,Taljhari,Sahibganj,Jharkhand,hi,तालझारी,,25.0823504143,87.7416879089,ER,MALDA,,"regional_name, platforms",,,passenger
 TLKH,Talakhajuri,Amethi,Uttar Pradesh,hi,तालाखजूरी,,26.1769257746,81.7361317209,NR,LUCKNOW,,"regional_name, platforms",,,passenger
-TLKL,Talakal,Koppal,Karnataka,,,,,,SWR,HUBBALLI,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+TLKL,Talakal,Koppal,Karnataka,,,,15.398618,75.987007,SWR,HUBBALLI,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 TLL,Talap,Tinsukia,Assam,as,,,27.6731524,95.5632056,NFR,TINSUKIA,,"hindi_name, regional_name, platforms",,,passenger
 TLM,Trisulam,Chennai,Tamil Nadu,ta,तिरूसुलम,திரிசூலம் தொடருந்து நிலையம்,12.98064,80.166111,SR,CHENNAI CENTRAL,,platforms,,,passenger
 TLMD,Trilochan Mahdo,Jaunpur,Uttar Pradesh,hi,त्रिलोचन महादेव,,25.564702,82.804378,NR,LUCKNOW,,"regional_name, platforms",,,passenger
@@ -10154,7 +10154,7 @@ TLPR,Telapur,Hyderabad,Telangana,te,,,17.474861111,78.284930555,SCR,SECUNDERABAD
 TLR,Tulsipur,Balrampur,Uttar Pradesh,hi,,,27.531769928899998,82.4114096783,NER,LUCKNOW,,"hindi_name, regional_name, platforms",,,passenger
 TLRA,Talara,Kangra,Himachal Pradesh,hi,तलारा,,32.239023,75.903937,NR,FEROZPUR,,"regional_name, platforms",,,passenger
 TLS,Bettahalsoor,Bangalore,Karnataka,kn,बेट्टहलसूरू,,13.166875999999998,77.60618600000001,SWR,BENGALORE CITY,,"regional_name, platforms",,,passenger
-TLSI,Tulsia Halt,,Bihar,,,,,,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+TLSI,Tulsia Halt,,Bihar,,,,26.383812,87.753117,NFR,KATIHAR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 TLT,Tilati,Solapur,Maharashtra,mr,तिलाटी,,17.503553,76.069348,CR,SOLAPUR,,"regional_name, platforms",,,passenger
 TLTM,Talcher Thermal,Angul,Odisha,or,तालचेर थर्मल,ତାଳଚେର ଥର୍ମାଲ,20.91053519,85.21416081,ECoR,,,"zone, division, platforms",,,industrial_siding
 TLU,Tarlupadu,Prakasam,Andhra Pradesh,te,तर्लुपाडु,,15.660536,79.21946200000001,SCR,GUNTUR,,"regional_name, platforms",,,passenger
@@ -10171,7 +10171,7 @@ TMD,Talmadla,Kamareddy,Telangana,te,तालमडला,,18.239215,78.356638,S
 TME,Tuti Melur,Thoothukkudi,Tamil Nadu,ta,तुत्ति मेलूर,தூத்துக்குடி-மேலூர் தொடருந்து நிலையம்,8.808373999999999,78.145808,SR,MADURAI,,platforms,,,passenger
 TMGN,Thamla Mogana,Rajsamand,Rajasthan,hi,थामला मोगाना,,24.875571,73.93477800000001,NWR,AJMER,,"regional_name, platforms",,,passenger
 TMH,Tin Mile Hat,Uttar Dinajpur,West Bengal,bn,तीन माईल हाट,তিনমাইল হাট,26.436601,88.279995,NFR,KATIHAR,,platforms,,,passenger
-TMHA,Thumha,,Bihar,,,,,,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
+TMHA,Thumha,,Bihar,,,,26.163727,86.715143,ECR,,,"district, latitude, longitude, division",,manual-verified (Section 1 web review),passenger
 TMJ,Tamara Kulam,,,hi,,,,,SR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
 TMKA,Tomka,Jajpur,Odisha,or,टोमका,ଟମକା,21.107333,85.975352,ECoR,KHURDA ROAD,,platforms,,,passenger
 TML,Tenmalai,Kollam,Kerala,ml,तेनमला,തെന്മല തീവണ്ടി നിലയം,8.968771,77.0704503,SR,MADURAI,,platforms,,,passenger
@@ -10265,7 +10265,7 @@ TPO,Tantpur,Agra,Uttar Pradesh,hi,तांतपुर,,26.83193514,77.47803025
 TPP,Toppur,Dharmapuri,Tamil Nadu,ta,तोप्पूर,,11.931538000000002,78.070201,SWR,BENGALORE CITY,,"regional_name, platforms",,,passenger
 TPPI,Tipparthi,Nalgonda,Telangana,te,तिप्पर्ती,,17.006536999999998,79.42309800000001,SCR,GUNTUR,,"regional_name, platforms",,,passenger
 TPQ,Topokal,Bastar,Chhatisgarh,hi,टोपोकाल,,19.007080000000002,81.878645,ECoR,WALTAIR,,"regional_name, platforms",,,passenger
-TPSA,Top Sarthua,,Bihar,,,,,,ECR,DANAPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+TPSA,Top Sarthua,,Bihar,,,,25.420943,85.246234,ECR,DANAPUR,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 TPT,Tirupattur Jn,Tirupattur,Tamil Nadu,ta,तिरुप्पत्तुर,திருப்பத்தூர்,12.497951,78.561419,SR,SA,,"zone, division, platforms",,,passenger
 TPTN,Tiruchirapali Town,Tiruchirappalli,Tamil Nadu,ta,तिरुचिरापल्ली टाउन,திருச்சிராப்பள்ளி டவுன்,10.829084,78.702834,SR,TRICHY,,platforms,,,passenger
 TPTY,Tirupati Main,Chittoor,Andhra Pradesh,te,तिरुपति,తిరుపతి రైల్వే స్టేషను,13.62763,79.418968,SCR,GUNTAKAL,,platforms,,,passenger
@@ -10287,7 +10287,7 @@ TRAH,Taranga Hill,Mahesana,Gujarat,gu,,,23.9590661,72.7110221,WR,,,"hindi_name, 
 TRAN,Torang,Purulia,West Bengal,bn,तोरंग,তোরাং,23.26814,85.858638,SER,RANCHI,,platforms,,,passenger
 TRB,Tiruverumbur,Tiruchirappalli,Tamil Nadu,ta,तिरुवेरुम्बुर,,10.787167,78.776419,SR,TRICHY,,"regional_name, platforms",,,passenger
 TRBE,Tarabari,Nagaon,Assam,as,ताराबाड़ी,,26.436293,92.68336699999999,NFR,LUMDING,,"regional_name, platforms",,,passenger
-TRBI,Taraboi PH,,Odisha,,,,,,ECOR,KHURDA ROAD,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+TRBI,Taraboi PH,,Odisha,,,,20.15459,85.60389,ECOR,KHURDA ROAD,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 TRDI,Tirodi,Balaghat,Madhya Pradesh,hi,तिरोड़ी,,21.688066,79.724564,SECR,NAGPUR,,"regional_name, platforms",,,passenger
 TRE,Tikri,Gonda,Uttar Pradesh,hi,टिकरी,,27.116135,82.070639,NER,LUCKNOW,,"regional_name, platforms",,,passenger
 TRF,Taropa,Narmada,Gujarat,gu,,,,,WR,Vadodara,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
@@ -10391,7 +10391,7 @@ TWS,Tisco Works Si,Purbi Singhbhum,Jharkhand,hi,,,,,SER,,,"hindi_name, regional_
 TWV,Thuwavi,Vadodara,Gujarat,gu,थुवावी,,22.153761,73.381517,WR,VADODARA,,"regional_name, platforms",,,passenger
 TXD,Tyada,Visakhapatnam,Andhra Pradesh,te,त्याडा,త్యాడ,18.217966999999998,83.04218999999999,ECoR,,,"division, platforms",,,passenger
 TXM,Tandavapura,Mysuru,Karnataka,kn,तांडवपुरा,ತಾಂಡವಪುರ ರೈಲ್ವೆ ನಿಲ್ದಾಣ,12.168831,76.678489,SWR,MYSORE,,platforms,,,passenger
-TXR,Thirunallaru,Karaikal,Puduchery,,,,,,SR,TRICHY,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
+TXR,Thirunallaru,Karaikal,Puduchery,,,,10.931667,79.7925,SR,TRICHY,,"latitude, longitude",,manual-verified (Section 1 web review),passenger
 TY,Tulukapati,Virudhunagar,Tamil Nadu,ta,तुलुक्कपट्टि,,9.467438999999999,77.936903,SR,MADURAI,,"regional_name, platforms",,,passenger
 TYAE,Tenya,Murshidabad,West Bengal,bn,टेंया,টেঁয়া,23.822157,88.148864,ER,HOWRAH,,platforms,,,passenger
 TYK,Thabalke,Jalandhar,Punjab,pa,,,31.1820906,75.5871434,NR,FEROZPUR,,"hindi_name, regional_name, platforms",,,passenger
@@ -10516,7 +10516,7 @@ UPI,Uplai,Solapur,Maharashtra,mr,उपलाई,,18.184369,75.642724,CR,,,"regi
 UPL,Uppalur,Krishna,Andhra Pradesh,te,उप्पलुरु,ఉప్పలూరు,16.492803000000002,80.780125,SCR,VIJAYAWADA,,platforms,,,passenger
 UPM,Urappakkam,Chennai,Tamil Nadu,ta,ऊरपक्कम,ஊரப்பாக்கம் தொடருந்து நிலையம்,12.867247,80.07175099999999,SR,CHENNAI CENTRAL,,platforms,,,passenger
 UPR,Usmanpur,Jalna,Maharashtra,mr,उसमानपुर,,19.532217,76.27447,SCR,NANDED,,"regional_name, platforms",,,passenger
-UPRD,Usmanpur Dehat Halt,,Delhi,,,,,,NR,DELHI,,"district, latitude, longitude",,stations_enriched.json,passenger
+UPRD,Usmanpur Dehat Halt,,Delhi,,,,29.546095,77.375688,NR,DELHI,,"district, latitude, longitude",,stations_enriched.json,passenger
 UPW,Uppalavai,Kamareddy,Telangana,te,उप्पलवाई,,18.424892,78.316108,SCR,HYDERABAD,,"regional_name, platforms",,,passenger
 UQTS,Unnao Quick Transit Service,,,hi,,,,,NR,,,"district, state, hindi_name, regional_name, coordinates, zone, division, platforms",,,invalid_unmatched
 UR,Umdanagar,Hyderabad,Telangana,te,उम्दा नगर,ఉందానగర్ రైల్వేస్టేషన్,17.262932000000003,78.393143,SCR,HYDERABAD,,platforms,,,passenger
@@ -10524,7 +10524,7 @@ URD,Untare Road,Palamu,Jharkhand,hi,उंतरे रोड,,24.34094,83.83449
 UREN,Uren,Lakhisarai,Bihar,hi,उरैन,,25.1712379405,86.2142016541,ER,MALDA,,"regional_name, platforms",,,passenger
 URG,Usargaon,Jalaun,Uttar Pradesh,hi,उस्रगांव,,26.080448999999998,79.680325,NCR,JHANSI,,"regional_name, platforms",,,passenger
 URGA,Urga,Korba,Chhatisgarh,hi,उरगा,,22.265791999999998,82.736062,SECR,BILASPUR,,"regional_name, platforms",,,passenger
-URGR,Udayagiri Ratnagiri Road,,Odisha,,,,,,,,,"district, latitude, longitude, zone, division",,manual-verified (Section 1 web review),passenger
+URGR,Udayagiri Ratnagiri Road,,Odisha,,,,20.637011,86.206788,,,,"district, latitude, longitude, zone, division",,manual-verified (Section 1 web review),passenger
 URH,Umarha,Varanasi,Uttar Pradesh,hi,,,,,NER,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
 URI,Uruli,Pune,Maharashtra,mr,उरुली,उरुळी,18.494237,74.13682,CR,PUNE,,platforms,,,passenger
 URK,Urkura,Raipur,Chhatisgarh,hi,उरकुरा,,21.289034,81.644569,SECR,RAIPUR,,"regional_name, platforms",,,passenger
@@ -10732,9 +10732,9 @@ VNP,Venpura,Mahesana,Gujarat,gu,,,,,WR,AHMEDABAD,,"hindi_name, regional_name, co
 VNR,Devanur,Chikkamagaluru,Karnataka,kn,देवनूर,,13.439281999999999,76.08846,SWR,MYSORE,,"regional_name, platforms",,,passenger
 VNRD,Vani Road,Ahmadabad,Gujarat,gu,वानी रोड़,,23.0950624331,72.0035287323,WR,RAJKOT,,"regional_name, platforms",,,passenger
 VNT,Vyankatpura,Vadodara,Gujarat,gu,,,22.4106423,73.3703783,WR,Vadodara,,"hindi_name, regional_name, zone, division, platforms",,,passenger
-VNTD,Vantada Halt,,,,,,,,,,,"district, state, latitude, longitude, zone, division",,,passenger
+VNTD,Vantada Halt,,,,,,23.612746,73.079692,,,,"district, state, latitude, longitude, zone, division",,,passenger
 VNUP,Vishnupuram,Nalgonda,Telangana,te,विष्णुपुरम,,16.7045104904,79.6387859326,SCR,GUNTUR,,"regional_name, platforms",,,passenger
-VNWI,Vighanwadi,,Maharashtra,,,,,,CR,PUNE,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+VNWI,Vighanwadi,,Maharashtra,,,,19.007593,75.454493,CR,PUNE,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 VO,Vellodu,Dindigul,Tamil Nadu,ta,वेल्लोडु,,10.317775999999999,77.951415,SR,,,"regional_name, zone, division, platforms",,,passenger
 VOC,Voc Nagar,Chennai,Tamil Nadu,ta,वी ओ सी नगर,வ. உ. சி. நகர் தொடருந்து நிலையம்,13.140301627300001,80.28745678409999,SR,CHENNAI CENTRAL,,platforms,,,passenger
 VOL,Virol,Anand,Gujarat,gu,,,,,WR,,,"hindi_name, regional_name, coordinates, division, platforms",,,passenger
@@ -10796,7 +10796,7 @@ VS,Vishvamitri,Vadodara,Gujarat,gu,,,22.283932999999998,73.178656,WR,VADODARA,,"
 VSD,Vasind,Thane,Maharashtra,mr,वाशिंद,वाशिंद,19.406422,73.26768899999999,CR,MUMBAI,,platforms,,,passenger
 VSG,Vasco Da Gama,South Goa,Goa,gom,वास्को द गामा,,15.397241000000001,73.813425,SWR,HUBBALLI,,"regional_name, platforms",,,passenger
 VSH,Vashi,Thane,Maharashtra,mr,,,19.066,72.998,CR,MUMBAI,,"hindi_name, regional_name, coordinates, platforms",,,passenger
-VSHI,Vaishali,,Bihar,,,,,,ECR,SONPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+VSHI,Vaishali,,Bihar,,,,25.967922,85.138792,ECR,SONPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 VSI,Vishvamitri,Vadodara,Gujarat,gu,,,,,WR,Vadodara,,"hindi_name, regional_name, coordinates, division, platforms",,,passenger
 VSKP,Visakhapatnam,Visakhapatnam,Andhra Pradesh,te,विशाखापट्टनम,విశాఖపట్నం జంక్షన్ రైల్వే స్టేషను,17.72159,83.289514,ECOR,WALTAIR,,platforms,,,passenger
 VSP,Wasanapura,Chandrapur,Maharashtra,mr,वसनापुरा,,19.884978,79.327833,WR,,,"regional_name, zone, division, platforms",,,passenger
@@ -10899,7 +10899,7 @@ WJP,Vejpur,Vadodara,Gujarat,gu,,,22.7425911,73.3534142,WR,,,"hindi_name, regiona
 WJR,Walajah Road Jn,Vellore,Tamil Nadu,ta,वालाजाह रोड़ जंक्शन,,12.970676,79.360511,SR,CHENNAI CENTRAL,,"regional_name, platforms",,,passenger
 WKA,Vakav,Solapur,Maharashtra,mr,वाकव,,17.988187,75.579724,CR,SOLAPUR,,"regional_name, platforms",,,passenger
 WKI,Wadakancheri,Thrissur,Kerala,ml,वडक्कांचेरि,വടക്കാഞ്ചേരി തീവണ്ടി നിലയം,10.648956,76.237041,SR,TVC,,"zone, division, platforms",,,passenger
-WKND,Wanabar H,,Bihar,,,,,,ECR,DANAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
+WKND,Wanabar H,,Bihar,,,,25.062072,84.975654,ECR,DANAPUR,,"district, latitude, longitude",,stations_enriched.json,passenger
 WKR,Wankaner Jn,Morbi,Gujarat,gu,वांकानेर जंक्शन,,22.622552,70.96561700000001,WR,RAJKOT,,"regional_name, platforms",,,passenger
 WKRC,Wankaner City,Morbi,Gujarat,gu,वांकानेर सिटी,,22.611810000000002,70.956182,WR,,,"regional_name, division, platforms",,,passenger
 WL,Warangal,Warangal Urban,Telangana,te,वारंगल,వరంగల్ రైల్వే స్టేషను,17.972477,79.604929,SCR,SECUNDERABAD,,platforms,,,passenger
@@ -10936,7 +10936,7 @@ WTJ,Jam Wanthali,Jamnagar,Gujarat,gu,जामवणथली,,22.429409,70.3218
 WTP,Water Pipe,Raigad,Maharashtra,mr,वाटर पाईप,वॉटर पाईप,19.009064,73.290406,CR,,,"zone, division, platforms",,,passenger
 WTR,Wathar,Satara,Maharashtra,mr,वाठार,,17.89054,74.135767,CR,PUNE,,"regional_name, platforms",,,passenger
 WTS,Sorath Vanthil,Junagadh,Gujarat,gu,,,,,WR,,,"hindi_name, regional_name, coordinates, zone, division, platforms",,,passenger
-WTWI,Wetalwadi,,Maharashtra,,,,,,CR,PUNE,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+WTWI,Wetalwadi,,Maharashtra,,,,18.903225,75.196998,CR,PUNE,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 WW,Wanabar Halt,Gaya,Bihar,hi,वानावर,,25.006278000000002,84.97751000000001,ECR,,,"regional_name, division, platforms",,,passenger
 WWA,Vavaniya,Morbi,Gujarat,gu,ववनिया,,23.0072062075,70.61468985409999,WR,RAJKOT,,"regional_name, platforms",,,passenger
 WZJ,Wazerganj,Gaya,Bihar,hi,वजीरगंज,,24.813122,85.225637,ECR,DANAPUR,,"regional_name, platforms",,,passenger
@@ -11032,7 +11032,7 @@ YGM,Yadugram Bh,Gaya,Bihar,hi,यदुग्राम बिहार,,24.54328
 YJUD,Yamunanagar Jagadhari,Yamunanagar,Haryana,hi,यमुनानगर जगाधरी,,30.1174255334,77.28757996649999,NR,AMBALA,,"regional_name, platforms",,,passenger
 YKA,Yakutpura Kacheguda,Hyderabad,Telangana,te,याकुतपुरा कचेगुडा,యాకుత్పురా రైల్వే స్టేషను,17.359554,78.49171100000001,SCR,HYDERABAD,,platforms,,,passenger
 YL,Yeola,Nashik,Maharashtra,mr,येवला,येवला,20.043188999999998,74.503246,CR,SOLAPUR,,platforms,,,passenger
-YLBA,Yelburga,,Karnataka,,,,,,SWR,HUBBALLI,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
+YLBA,Yelburga,,Karnataka,,,,15.612671,76.02982,SWR,HUBBALLI,,"district, latitude, longitude",,manual-verified (Section 1 web review),passenger
 YLG,Yalvigi,Haveri,Karnataka,kn,यलविगि,,15.0342535867,75.4094012659,SWR,HUBBALLI,,"regional_name, platforms",,,passenger
 YLK,Yellakaru,Sri Potti Sriramulu Nellore,Andhra Pradesh,te,येल्लाकारु,,13.84646,79.65057200000001,SCR,GUNTAKAL,,"regional_name, platforms",,,passenger
 YLM,Ellamanchili,Visakhapatnam,Andhra Pradesh,te,एलमंचिलि,ఎలమంచిలి రైల్వే స్టేషను,17.553652000000003,82.85262,SCR,VIJAYAWADA,,platforms,,,passenger
