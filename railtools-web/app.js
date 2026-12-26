@@ -55,6 +55,7 @@
     else root.removeAttribute("data-theme");
     localStorage.setItem("railtools-theme", next);
     syncThemeToggle();
+    window.dispatchEvent(new Event("railtools:themechange"));
   });
 
   function inr(value) {
@@ -617,15 +618,47 @@
   }
 
   /* ---------- TAB SWITCHING & POLLING LIFECYCLE ---------- */
+  let mapExplorer = null;
+
+  function ensureMapExplorer() {
+    const host = $("map-tool");
+    if (!host || !window.RailMapExplorer) return null;
+    if (!mapExplorer) {
+      mapExplorer = new window.RailMapExplorer.MapExplorer(host, {
+        loadData: () => ensureMapData(),
+        onOpenInfo: (code) => openStationByCode(code),
+        onOpenDepartures: (code, name) => {
+          setTab("station");
+          const input = $("station-code");
+          if (input) input.value = name ? `${code} - ${name}` : code;
+          showStation({ code, name: name || code });
+        },
+        onOpenTrainsFrom: (code, name) => {
+          setTab("trains");
+          const fromInput = $("trains-from");
+          if (fromInput) fromInput.value = name ? `${code} - ${name}` : code;
+          $("trains-to")?.focus();
+        }
+      });
+    }
+    return mapExplorer;
+  }
+
   function setTab(tab, updateHash = true) {
     const validTabs = ["fare", "refund", "pnr", "station", "station-info", "live", "trains"];
     if ($("train-tool")) validTabs.push("train");
+    if ($("map-tool")) validTabs.push("map");
     const valid = validTabs.includes(tab) ? tab : "fare";
     document.querySelectorAll(".tab").forEach((button) => {
       button.classList.toggle("active", button.dataset.tab === valid);
     });
     document.querySelectorAll(".tool").forEach((tool) => tool.classList.remove("active"));
     $(`${valid}-tool`)?.classList.add("active");
+    document.querySelector(".app-shell")?.classList.toggle("is-map-tab", valid === "map");
+
+    if (valid === "map") {
+      ensureMapExplorer()?.init();
+    }
 
     if (valid !== "live") {
       pauseLiveTimer();
