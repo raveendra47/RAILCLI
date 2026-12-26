@@ -126,6 +126,14 @@
     ],
     "classes": [
       "GS"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
     ]
   },
   "94802": {
@@ -255,6 +263,14 @@
     ],
     "classes": [
       "GS"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
     ]
   },
   "94803": {
@@ -348,6 +364,14 @@
     ],
     "classes": [
       "GS"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
     ]
   },
   "94804": {
@@ -441,6 +465,14 @@
     ],
     "classes": [
       "GS"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sun"
     ]
   }
 }

@@ -964,6 +964,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20608": {
@@ -1940,6 +1948,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20633": {
@@ -2988,6 +3004,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20634": {
@@ -4036,6 +4060,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20642": {
@@ -4499,6 +4531,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20643": {
@@ -4557,6 +4597,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20644": {
@@ -4664,6 +4712,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20646": {
@@ -11865,6 +11921,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22223": {
@@ -11932,6 +11996,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22224": {
@@ -11999,6 +12071,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22226": {
@@ -12948,6 +13028,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22230": {
@@ -13042,6 +13130,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Sat",
+      "Sun"
     ]
   },
   "22231": {
@@ -13703,6 +13799,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Sat",
+      "Sun"
     ]
   },
   "22232": {
@@ -14391,6 +14495,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22447": {
@@ -14962,6 +15074,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22448": {
@@ -15533,6 +15653,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "26101": {
@@ -15654,6 +15782,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "26102": {
@@ -15775,6 +15911,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "26481": {
@@ -15887,6 +16031,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "26651": {
@@ -16872,6 +17024,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "26901": {
@@ -17416,6 +17576,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "26902": {
@@ -17960,6 +18128,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "12461": {
@@ -18648,6 +18824,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "12462": {
@@ -20105,6 +20289,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20102": {
@@ -20874,6 +21066,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20171": {
@@ -30428,6 +30628,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20702": {
@@ -30504,6 +30712,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20704": {
@@ -30580,6 +30796,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20708": {
@@ -31673,6 +31897,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20825": {
@@ -32379,6 +32611,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sun"
     ]
   },
   "20826": {
@@ -33085,6 +33325,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sun"
     ]
   },
   "20830": {
@@ -34016,6 +34264,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20833": {
@@ -34092,6 +34348,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20834": {
@@ -35194,6 +35458,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20835": {
@@ -35306,6 +35578,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20836": {
@@ -35418,6 +35698,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20841": {
@@ -36034,6 +36322,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20842": {
@@ -36650,6 +36946,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20871": {
@@ -36771,6 +37075,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20872": {
@@ -37549,6 +37861,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20887": {
@@ -37643,6 +37963,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20888": {
@@ -37737,6 +38065,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20891": {
@@ -38533,6 +38869,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20892": {
@@ -39320,6 +39664,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20893": {
@@ -39414,6 +39766,12 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
     ]
   },
   "20894": {
@@ -39508,6 +39866,12 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
     ]
   },
   "20897": {
@@ -40349,6 +40713,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20898": {
@@ -41190,6 +41562,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20901": {
@@ -42292,6 +42672,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20902": {
@@ -43394,6 +43782,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "20912": {
@@ -44199,6 +44595,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
     ]
   },
   "21893": {
@@ -44293,6 +44697,9 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Sun"
     ]
   },
   "21894": {
@@ -44387,6 +44794,9 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon"
     ]
   },
   "21895": {
@@ -44481,6 +44891,9 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon"
     ]
   },
   "21896": {
@@ -44575,6 +44988,9 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Sun"
     ]
   },
   "22225": {
@@ -45524,6 +45940,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22227": {
@@ -51352,6 +51776,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22415": {
@@ -52463,6 +52895,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22416": {
@@ -53574,6 +54014,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22425": {
@@ -54442,6 +54890,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22426": {
@@ -55310,6 +55766,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22435": {
@@ -56421,6 +56885,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22436": {
@@ -57532,6 +58004,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22439": {
@@ -58499,6 +58979,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22440": {
@@ -59466,6 +59954,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22457": {
@@ -59551,6 +60047,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22458": {
@@ -59636,6 +60140,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22469": {
@@ -60396,6 +60908,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22470": {
@@ -61156,6 +61676,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22477": {
@@ -62123,6 +62651,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22478": {
@@ -63090,6 +63626,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22487": {
@@ -63166,6 +63710,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Sat",
+      "Sun"
     ]
   },
   "22488": {
@@ -63242,6 +63794,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Sat",
+      "Sun"
     ]
   },
   "22489": {
@@ -63318,6 +63878,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22490": {
@@ -63394,6 +63962,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22499": {
@@ -63479,6 +64055,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22500": {
@@ -63564,6 +64148,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22545": {
@@ -63631,6 +64223,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22546": {
@@ -63698,6 +64298,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22549": {
@@ -64458,6 +65066,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sun"
     ]
   },
   "22550": {
@@ -64525,6 +65141,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sun"
     ]
   },
   "22895": {
@@ -64619,6 +65243,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22896": {
@@ -64713,6 +65345,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22925": {
@@ -64816,6 +65456,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22926": {
@@ -64919,6 +65567,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "22961": {
@@ -65949,6 +66605,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
     ]
   },
   "22962": {
@@ -66979,6 +67643,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
     ]
   },
   "26301": {
@@ -67257,6 +67929,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "26401": {
@@ -71794,6 +72474,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "26751": {
@@ -71879,6 +72567,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "26752": {
@@ -71964,6 +72660,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "26963": {
@@ -72022,6 +72726,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "26964": {
@@ -72080,6 +72792,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "27575": {
@@ -73830,6 +74550,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "27576": {
@@ -75580,6 +76308,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "94801": {
@@ -76034,6 +76770,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
     ]
   },
   "94802": {
@@ -76479,6 +77223,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
     ]
   },
   "94803": {
@@ -76573,6 +77325,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
     ]
   },
   "94804": {
@@ -76667,6 +77427,14 @@
     "classes": [
       "CC",
       "EC"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sun"
     ]
   }
 }
