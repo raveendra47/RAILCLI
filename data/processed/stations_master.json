@@ -130,7 +130,12 @@
       "zone_source": "stations_enriched.json",
       "division": "RAIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.093498,
+        "lon": 81.13917
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "AAH",
@@ -1002,7 +1007,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "RN",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 16.433286,
+        "lon": 73.742981
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "ACT",
@@ -3261,7 +3271,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KOTA",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.416204,
+        "lon": 76.546426
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "AKM",
@@ -4127,7 +4142,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.64572,
+        "lon": 86.411249
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "ALUR",
@@ -4656,7 +4676,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.932197,
+        "lon": 75.330654
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "AMNR",
@@ -4812,7 +4837,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.14536,
+        "lon": 86.796117
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "AMRI",
@@ -5510,7 +5540,12 @@
       "zone_source": "stations_enriched.json",
       "division": "ASANSOL",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.386791,
+        "lon": 86.632489
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "ANND",
@@ -6143,7 +6178,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SAMASTIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.299013,
+        "lon": 86.629364
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "APL",
@@ -6175,7 +6215,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HYDERABAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 17.856284,
+        "lon": 78.570326
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "APN",
@@ -7817,7 +7862,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KHURDA ROAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.201409,
+        "lon": 85.513611
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "ATRR",
@@ -9062,7 +9112,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 28.931116,
+        "lon": 76.30849
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BABR",
@@ -9130,7 +9185,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.239614,
+        "lon": 87.383545
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BADH",
@@ -10997,7 +11057,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.171646,
+        "lon": 87.436874
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BBRM",
@@ -11815,7 +11880,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.403759,
+        "lon": 88.085931
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BDBS",
@@ -15927,7 +15997,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "NAGPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.57256,
+        "lon": 78.414658
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BHJ",
@@ -17201,7 +17276,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.360558,
+        "lon": 87.64879
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BIGN",
@@ -18132,7 +18212,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.540017,
+        "lon": 86.363755
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BJPL",
@@ -19212,7 +19297,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "JODHPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 27.114635,
+        "lon": 74.330929
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BKTW",
@@ -23414,7 +23504,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.803396,
+        "lon": 84.300449
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BOV",
@@ -23491,7 +23586,12 @@
       "zone_source": "stations_enriched.json",
       "division": "NAGPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 22.383893,
+        "lon": 79.952064
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BOZ",
@@ -23613,7 +23713,12 @@
       "zone_source": "stations_enriched.json",
       "division": "MALDA",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.754792,
+        "lon": 87.911262
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BPC",
@@ -23717,7 +23822,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "SONPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.699646,
+        "lon": 85.135272
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BPGR",
@@ -24133,7 +24243,12 @@
       "zone_source": "stations_enriched.json",
       "division": "PRAYAGRAJ",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.875095,
+        "lon": 78.980048
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BPV",
@@ -26112,7 +26227,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.73547,
+        "lon": 84.349103
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BRST",
@@ -26530,7 +26650,12 @@
       "zone_source": "stations_enriched.json",
       "division": "RAIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.695563,
+        "lon": 81.127122
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BSBN",
@@ -27145,7 +27270,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.543928,
+        "lon": 86.422995
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BSP",
@@ -27950,7 +28080,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.698386,
+        "lon": 86.280836
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BTI",
@@ -28819,7 +28954,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DANAPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.443724,
+        "lon": 85.138681
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BUBR",
@@ -29139,7 +29279,12 @@
       "zone_source": "stations_enriched.json",
       "division": "PRAYAGRAJ",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 27.089573,
+        "lon": 78.969194
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "BUL",
@@ -31684,7 +31829,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SAMASTIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.265468,
+        "lon": 86.713238
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "CAE",
@@ -33760,7 +33910,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NFR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.274838,
+        "lon": 90.437432
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "CHAF",
@@ -35181,7 +35336,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.707404,
+        "lon": 86.146244
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "CIL",
@@ -42515,7 +42675,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.182777,
+        "lon": 84.99837
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "DEIT",
@@ -42565,7 +42730,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "NAGPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.647684,
+        "lon": 78.500371
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "DELO",
@@ -47934,7 +48104,12 @@
       "zone_source": "stations_enriched.json",
       "division": "ASANSOL",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.417198,
+        "lon": 86.914069
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "DPDP",
@@ -49419,7 +49594,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KHURDA ROAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.345126,
+        "lon": 84.854581
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "DSPN",
@@ -50138,7 +50318,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 33.177679,
+        "lon": 74.938308
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "DUGD",
@@ -53164,7 +53349,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DANAPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.436345,
+        "lon": 85.163964
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "FLD",
@@ -54405,7 +54595,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KOTA",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.308313,
+        "lon": 76.512778
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "GAU",
@@ -54722,7 +54917,12 @@
       "zone_source": "stations_enriched.json",
       "division": "AGRA",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 27.319872,
+        "lon": 77.70263
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "GBQ",
@@ -55571,7 +55771,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "SWR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.682014,
+        "lon": 76.739035
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "GED",
@@ -58608,7 +58813,12 @@
       "zone_source": "stations_enriched.json",
       "division": "DELHI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 29.43073,
+        "lon": 76.205538
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "GNC",
@@ -59301,7 +59511,12 @@
       "zone_source": "stations_enriched.json",
       "division": "JABALPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.133948,
+        "lon": 80.629692
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "GNZ",
@@ -60163,7 +60378,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHARAGPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 21.481085,
+        "lon": 86.785799
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "GPPR",
@@ -60751,7 +60971,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 29.063631,
+        "lon": 76.004308
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "GRHM",
@@ -61534,7 +61759,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DANAPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.429214,
+        "lon": 85.193485
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "GSQ",
@@ -61786,7 +62016,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SONPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.792782,
+        "lon": 85.204639
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "GTI",
@@ -63146,7 +63381,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "GUNTAKAL",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.138283,
+        "lon": 77.647187
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "GYJ",
@@ -63623,7 +63863,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HUBBALLI",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.632096,
+        "lon": 76.059643
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "HAQ",
@@ -63793,7 +64038,12 @@
       "zone_source": "stations_enriched.json",
       "division": "RANCHI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 23.511118,
+        "lon": 84.720624
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "HBD",
@@ -67207,7 +67457,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "ASANSOL",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.530723,
+        "lon": 86.92018
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "HRM",
@@ -67397,7 +67652,12 @@
       "state": "",
       "trains_passing": 2,
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.076348,
+        "lon": 85.224295
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "HRSN",
@@ -67463,7 +67723,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NFR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.077789,
+        "lon": 92.628275
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "HRV",
@@ -68015,7 +68280,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.958912,
+        "lon": 75.262935
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "HTN",
@@ -68187,7 +68457,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SONPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.76032,
+        "lon": 85.220089
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "HUK",
@@ -70671,7 +70946,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KOTA",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.457748,
+        "lon": 76.301378
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "JAL",
@@ -71603,7 +71883,12 @@
       "zone_source": "stations_enriched.json",
       "division": "DELHI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 29.862415,
+        "lon": 77.484939
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "JDI",
@@ -73299,7 +73584,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DHANBAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.410561,
+        "lon": 86.048212
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "JKDN",
@@ -75037,7 +75327,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 22.413774,
+        "lon": 74.59103
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "JOC",
@@ -75922,7 +76217,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.772229,
+        "lon": 84.093928
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "JRMG",
@@ -76103,7 +76403,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.74948,
+        "lon": 83.709879
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "JRTR",
@@ -76915,7 +77220,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.927076,
+        "lon": 75.414951
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "JTO",
@@ -77835,7 +78145,12 @@
       "state": "",
       "trains_passing": 2,
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.514466,
+        "lon": 84.623089
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KAD",
@@ -77865,7 +78180,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 22.35591,
+        "lon": 74.472344
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KADH",
@@ -78003,7 +78323,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.297601,
+        "lon": 87.416433
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KAGR",
@@ -78053,7 +78378,12 @@
       "zone_source": "stations_enriched.json",
       "division": "PRAYAGRAJ",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 27.013532,
+        "lon": 78.936049
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KAI",
@@ -78132,7 +78462,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "ASANSOL",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.542675,
+        "lon": 86.997408
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KAKN",
@@ -78222,7 +78557,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "NAGPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.433769,
+        "lon": 78.33665
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KALN",
@@ -78458,7 +78798,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HUBBALLI",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.487095,
+        "lon": 75.987363
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KANS",
@@ -78599,7 +78944,12 @@
       "zone_source": "stations_enriched.json",
       "division": "PRAYAGRAJ",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 27.150928,
+        "lon": 78.982939
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KAQ",
@@ -80209,7 +80559,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SOLAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.903428,
+        "lon": 75.080565
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KDAG",
@@ -80434,7 +80789,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.362088,
+        "lon": 88.030997
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KDH",
@@ -80574,7 +80934,12 @@
       "zone_source": "stations_enriched.json",
       "division": "DANAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.098347,
+        "lon": 85.220861
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KDJR",
@@ -81206,7 +81571,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "RN",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 17.258859,
+        "lon": 73.555248
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KDX",
@@ -81612,7 +81982,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.496254,
+        "lon": 86.411929
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KEP",
@@ -81759,7 +82134,12 @@
       "trains_passing": 12,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.290045,
+        "lon": 74.953589
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KEV",
@@ -82209,7 +82589,12 @@
       "zone_source": "stations_enriched.json",
       "division": "LUMDING",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.83578,
+        "lon": 93.488262
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KGBS",
@@ -82814,7 +83199,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "ASANSOL",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.508053,
+        "lon": 86.828863
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KHAG",
@@ -83502,7 +83892,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "AHMEDABAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 23.881282,
+        "lon": 72.067331
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KHQ",
@@ -83759,7 +84154,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HUBBALLI",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.731408,
+        "lon": 76.1847
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KHTN",
@@ -83845,7 +84245,12 @@
       "zone_source": "stations_enriched.json",
       "division": "DANAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.407612,
+        "lon": 85.545575
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KHV",
@@ -86168,7 +86573,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "RN",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 17.753561,
+        "lon": 73.423058
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KLBR",
@@ -86305,7 +86715,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.382048,
+        "lon": 86.510391
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KLGD",
@@ -87701,7 +88116,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.543928,
+        "lon": 86.422995
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KMHT",
@@ -92471,7 +92891,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 28.908348,
+        "lon": 76.424962
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KRKM",
@@ -93059,7 +93484,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "RN",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 16.580447,
+        "lon": 73.652043
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KRPP",
@@ -94956,7 +95386,12 @@
       "zone_source": "stations_enriched.json",
       "division": "HUBBALLI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.619668,
+        "lon": 76.67797
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KTGM",
@@ -95112,7 +95547,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ER",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.769185,
+        "lon": 87.189958
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KTHU",
@@ -95777,7 +96217,12 @@
       "zone_source": "stations_enriched.json",
       "division": "DANAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.026506,
+        "lon": 85.241117
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KTRK",
@@ -97873,7 +98318,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NFR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 23.995251,
+        "lon": 92.645149
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KWO",
@@ -97923,7 +98373,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.181537,
+        "lon": 87.429625
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "KWR",
@@ -101160,7 +101615,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HYDERABAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 17.929081,
+        "lon": 78.857799
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "LKDU",
@@ -101794,7 +102254,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SONPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.852736,
+        "lon": 85.192795
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "LLKN",
@@ -101880,7 +102345,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.597742,
+        "lon": 86.287262
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "LLU",
@@ -102254,7 +102724,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HUBBALLI",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.698512,
+        "lon": 76.158618
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "LNH",
@@ -103904,7 +104379,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.192689,
+        "lon": 87.420716
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "LXR",
@@ -104128,7 +104608,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DANAPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.4487,
+        "lon": 85.115197
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "MACR",
@@ -104408,7 +104893,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.170177,
+        "lon": 85.009579
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "MAHM",
@@ -104420,7 +104910,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 28.981289,
+        "lon": 76.258556
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "MAHO",
@@ -104522,7 +105017,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NFR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 23.900724,
+        "lon": 92.664312
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "MAKH",
@@ -105412,7 +105912,12 @@
       "zone_source": "stations_enriched.json",
       "division": "LUCKNOW",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.802654,
+        "lon": 82.041028
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "MBDP",
@@ -109210,7 +109715,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "JODHPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.872763,
+        "lon": 72.728704
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "MHO",
@@ -109762,7 +110272,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SAMASTIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.73675,
+        "lon": 87.010887
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "MIL",
@@ -110826,7 +111341,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.156665,
+        "lon": 85.17877
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "MKH",
@@ -111018,7 +111538,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 28.905955,
+        "lon": 76.447762
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "MKMP",
@@ -111313,7 +111838,12 @@
       "zone_source": "stations_enriched.json",
       "division": "HYDERABAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 16.513421,
+        "lon": 77.501916
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "MKTP",
@@ -111849,7 +112379,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 28.998928,
+        "lon": 76.199956
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "MLKP",
@@ -112214,7 +112749,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DANAPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.189727,
+        "lon": 85.561656
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "MLTR",
@@ -113118,7 +113658,12 @@
       "zone_source": "stations_enriched.json",
       "division": "HYDERABAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 16.466559,
+        "lon": 77.421197
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "MNDP",
@@ -116711,7 +117256,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.451447,
+        "lon": 86.466809
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "MSH",
@@ -117635,7 +118185,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DANAPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.131687,
+        "lon": 85.806371
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "MTL",
@@ -120829,7 +121384,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.837788,
+        "lon": 75.181893
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "NAI",
@@ -122416,7 +122976,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SOLAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.914958,
+        "lon": 75.008773
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "NDO",
@@ -125478,7 +126043,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SOLAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.946102,
+        "lon": 74.865759
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "NLNR",
@@ -126922,7 +127492,12 @@
       "division": "PRAYAGRAJ",
       "division_source": "manual-verified (erail.in)",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.196661,
+        "lon": 83.019476
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "NPD",
@@ -127781,7 +128356,12 @@
       "zone_source": "stations_enriched.json",
       "division": "RAIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 21.217833,
+        "lon": 81.800778
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "NRN",
@@ -128327,7 +128907,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.805972,
+        "lon": 83.762102
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "NSI",
@@ -128941,7 +129526,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.364053,
+        "lon": 86.560959
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "NUH",
@@ -129632,7 +130222,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.265265,
+        "lon": 84.95695
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "NXR",
@@ -129682,7 +130277,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SOLAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 19.02108,
+        "lon": 74.801221
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "NYG",
@@ -130387,7 +130987,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "JODHPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.293285,
+        "lon": 72.033246
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "OKA",
@@ -130682,7 +131287,12 @@
       "zone_source": "stations_enriched.json",
       "division": "TRICHY",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 12.712715,
+        "lon": 79.179491
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "OPN",
@@ -131346,7 +131956,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.336211,
+        "lon": 87.950082
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "PAKM",
@@ -137621,7 +138236,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.807353,
+        "lon": 83.926139
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "PNPL",
@@ -139458,7 +140078,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SAMASTIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.293651,
+        "lon": 86.512582
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "PRBZ",
@@ -142117,7 +142742,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.640415,
+        "lon": 84.422914
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "PUKS",
@@ -142129,7 +142759,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.081343,
+        "lon": 85.056395
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "PUL",
@@ -142215,7 +142850,12 @@
       "zone_source": "stations_enriched.json",
       "division": "NAGPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 21.719527,
+        "lon": 79.722376
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "PUNE",
@@ -144598,7 +145238,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KHURDA ROAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 21.062933,
+        "lon": 86.462735
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "RDD",
@@ -145412,7 +146057,12 @@
       "zone_source": "stations_enriched.json",
       "division": "LUMDING",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.74218,
+        "lon": 93.237085
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "RGCR",
@@ -145929,7 +146579,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.145268,
+        "lon": 87.440435
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "RHN",
@@ -146390,7 +147045,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.993294,
+        "lon": 75.655679
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "RJJN",
@@ -147781,7 +148441,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.987524,
+        "lon": 75.501138
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "RMP",
@@ -149021,7 +149686,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 33.926632,
+        "lon": 74.959124
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "RPAR",
@@ -152258,7 +152928,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.175615,
+        "lon": 85.393918
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "SAPE",
@@ -152360,7 +153035,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.021698,
+        "lon": 85.118746
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "SAS",
@@ -152813,7 +153493,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHARAGPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 21.491496,
+        "lon": 86.880242
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "SBGN",
@@ -155612,7 +156297,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "JAMMU",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 33.244319,
+        "lon": 75.087173
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "SGDP",
@@ -155860,7 +156550,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HUBBALLI",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.57193,
+        "lon": 75.983631
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "SGNR",
@@ -156637,7 +157332,12 @@
       "zone_source": "stations_enriched.json",
       "division": "RAIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.500877,
+        "lon": 81.075095
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "SHIV",
@@ -157380,7 +158080,12 @@
       "zone_source": "stations_enriched.json",
       "division": "HUBBALLI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.522343,
+        "lon": 76.639767
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "SIDP",
@@ -157528,7 +158233,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.311403,
+        "lon": 86.593708
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "SIK",
@@ -162488,7 +163198,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.838362,
+        "lon": 83.872905
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "SNQ",
@@ -164332,7 +165047,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SOLAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.911435,
+        "lon": 74.932263
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "SPX",
@@ -164791,7 +165511,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 28.895176,
+        "lon": 76.467965
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "SRBR",
@@ -165428,7 +166153,12 @@
       "zone_source": "stations_enriched.json",
       "division": "HUBBALLI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.492604,
+        "lon": 76.616958
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "SRNR",
@@ -166311,7 +167041,12 @@
       "zone_source": "stations_enriched.json",
       "division": "JHANSI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.012639,
+        "lon": 79.528529
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "SSKL",
@@ -166462,7 +167197,12 @@
       "zone_source": "stations_enriched.json",
       "division": "ASANSOL",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.471208,
+        "lon": 86.826003
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "SSP",
@@ -169253,7 +169993,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 33.16955,
+        "lon": 75.04123
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "SWLN",
@@ -171580,7 +172325,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "SECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 19.971905,
+        "lon": 81.152671
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "TDP",
@@ -172053,7 +172803,12 @@
       "zone_source": "stations_enriched.json",
       "division": "LUMDING",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.808395,
+        "lon": 93.405213
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "TGCH",
@@ -172067,7 +172822,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.339376,
+        "lon": 87.580759
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "TGDE",
@@ -174657,7 +175417,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HUBBALLI",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.398618,
+        "lon": 75.987007
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "TLL",
@@ -174935,7 +175700,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.383812,
+        "lon": 87.753117
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "TLT",
@@ -175226,7 +175996,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.163727,
+        "lon": 86.715143
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "TMJ",
@@ -176822,7 +177597,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DANAPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.420943,
+        "lon": 85.246234
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "TPT",
@@ -177201,7 +177981,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KHURDA ROAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.15459,
+        "lon": 85.60389
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "TRDI",
@@ -178956,7 +179741,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "TRICHY",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 10.931667,
+        "lon": 79.7925
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "TY",
@@ -181094,7 +181884,12 @@
       "zone_source": "stations_enriched.json",
       "division": "DELHI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 29.546095,
+        "lon": 77.375688
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "UPW",
@@ -181223,7 +182018,12 @@
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.637011,
+        "lon": 86.206788
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "URH",
@@ -184716,7 +185516,12 @@
       "state": "",
       "trains_passing": 5,
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 23.612746,
+        "lon": 73.079692
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "VNUP",
@@ -184748,7 +185553,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 19.007593,
+        "lon": 75.454493
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "VO",
@@ -185756,7 +186566,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SONPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.967922,
+        "lon": 85.138792
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "VSI",
@@ -187449,7 +188264,12 @@
       "zone_source": "stations_enriched.json",
       "division": "DANAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.062072,
+        "lon": 84.975654
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "WKR",
@@ -188059,7 +188879,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.903225,
+        "lon": 75.196998
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "WW",
@@ -189347,7 +190172,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HUBBALLI",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.612671,
+        "lon": 76.02982
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     {
       "code": "YLG",
@@ -190082,7 +190912,12 @@
       "zone_source": "stations_enriched.json",
       "division": "RAIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.093498,
+        "lon": 81.13917
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "AAH": {
       "code": "AAH",
@@ -190954,7 +191789,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "RN",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 16.433286,
+        "lon": 73.742981
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "ACT": {
       "code": "ACT",
@@ -193213,7 +194053,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KOTA",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.416204,
+        "lon": 76.546426
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "AKM": {
       "code": "AKM",
@@ -194079,7 +194924,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.64572,
+        "lon": 86.411249
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "ALUR": {
       "code": "ALUR",
@@ -194608,7 +195458,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.932197,
+        "lon": 75.330654
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "AMNR": {
       "code": "AMNR",
@@ -194764,7 +195619,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.14536,
+        "lon": 86.796117
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "AMRI": {
       "code": "AMRI",
@@ -195462,7 +196322,12 @@
       "zone_source": "stations_enriched.json",
       "division": "ASANSOL",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.386791,
+        "lon": 86.632489
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "ANND": {
       "code": "ANND",
@@ -196095,7 +196960,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SAMASTIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.299013,
+        "lon": 86.629364
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "APL": {
       "code": "APL",
@@ -196127,7 +196997,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HYDERABAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 17.856284,
+        "lon": 78.570326
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "APN": {
       "code": "APN",
@@ -197769,7 +198644,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KHURDA ROAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.201409,
+        "lon": 85.513611
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "ATRR": {
       "code": "ATRR",
@@ -199014,7 +199894,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 28.931116,
+        "lon": 76.30849
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BABR": {
       "code": "BABR",
@@ -199082,7 +199967,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.239614,
+        "lon": 87.383545
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BADH": {
       "code": "BADH",
@@ -200949,7 +201839,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.171646,
+        "lon": 87.436874
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BBRM": {
       "code": "BBRM",
@@ -201767,7 +202662,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.403759,
+        "lon": 88.085931
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BDBS": {
       "code": "BDBS",
@@ -205879,7 +206779,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "NAGPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.57256,
+        "lon": 78.414658
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BHJ": {
       "code": "BHJ",
@@ -207153,7 +208058,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.360558,
+        "lon": 87.64879
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BIGN": {
       "code": "BIGN",
@@ -208084,7 +208994,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.540017,
+        "lon": 86.363755
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BJPL": {
       "code": "BJPL",
@@ -209164,7 +210079,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "JODHPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 27.114635,
+        "lon": 74.330929
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BKTW": {
       "code": "BKTW",
@@ -213366,7 +214286,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.803396,
+        "lon": 84.300449
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BOV": {
       "code": "BOV",
@@ -213443,7 +214368,12 @@
       "zone_source": "stations_enriched.json",
       "division": "NAGPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 22.383893,
+        "lon": 79.952064
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BOZ": {
       "code": "BOZ",
@@ -213565,7 +214495,12 @@
       "zone_source": "stations_enriched.json",
       "division": "MALDA",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.754792,
+        "lon": 87.911262
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BPC": {
       "code": "BPC",
@@ -213669,7 +214604,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "SONPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.699646,
+        "lon": 85.135272
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BPGR": {
       "code": "BPGR",
@@ -214085,7 +215025,12 @@
       "zone_source": "stations_enriched.json",
       "division": "PRAYAGRAJ",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.875095,
+        "lon": 78.980048
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BPV": {
       "code": "BPV",
@@ -216064,7 +217009,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.73547,
+        "lon": 84.349103
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BRST": {
       "code": "BRST",
@@ -216482,7 +217432,12 @@
       "zone_source": "stations_enriched.json",
       "division": "RAIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.695563,
+        "lon": 81.127122
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BSBN": {
       "code": "BSBN",
@@ -217097,7 +218052,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.543928,
+        "lon": 86.422995
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BSP": {
       "code": "BSP",
@@ -217902,7 +218862,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.698386,
+        "lon": 86.280836
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BTI": {
       "code": "BTI",
@@ -218771,7 +219736,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DANAPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.443724,
+        "lon": 85.138681
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BUBR": {
       "code": "BUBR",
@@ -219091,7 +220061,12 @@
       "zone_source": "stations_enriched.json",
       "division": "PRAYAGRAJ",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 27.089573,
+        "lon": 78.969194
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "BUL": {
       "code": "BUL",
@@ -221636,7 +222611,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SAMASTIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.265468,
+        "lon": 86.713238
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "CAE": {
       "code": "CAE",
@@ -223712,7 +224692,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NFR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.274838,
+        "lon": 90.437432
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "CHAF": {
       "code": "CHAF",
@@ -225133,7 +226118,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.707404,
+        "lon": 86.146244
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "CIL": {
       "code": "CIL",
@@ -232467,7 +233457,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.182777,
+        "lon": 84.99837
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "DEIT": {
       "code": "DEIT",
@@ -232517,7 +233512,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "NAGPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.647684,
+        "lon": 78.500371
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "DELO": {
       "code": "DELO",
@@ -237886,7 +238886,12 @@
       "zone_source": "stations_enriched.json",
       "division": "ASANSOL",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.417198,
+        "lon": 86.914069
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "DPDP": {
       "code": "DPDP",
@@ -239371,7 +240376,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KHURDA ROAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.345126,
+        "lon": 84.854581
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "DSPN": {
       "code": "DSPN",
@@ -240090,7 +241100,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 33.177679,
+        "lon": 74.938308
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "DUGD": {
       "code": "DUGD",
@@ -243116,7 +244131,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DANAPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.436345,
+        "lon": 85.163964
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "FLD": {
       "code": "FLD",
@@ -244357,7 +245377,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KOTA",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.308313,
+        "lon": 76.512778
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "GAU": {
       "code": "GAU",
@@ -244674,7 +245699,12 @@
       "zone_source": "stations_enriched.json",
       "division": "AGRA",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 27.319872,
+        "lon": 77.70263
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "GBQ": {
       "code": "GBQ",
@@ -245523,7 +246553,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "SWR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.682014,
+        "lon": 76.739035
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "GED": {
       "code": "GED",
@@ -248560,7 +249595,12 @@
       "zone_source": "stations_enriched.json",
       "division": "DELHI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 29.43073,
+        "lon": 76.205538
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "GNC": {
       "code": "GNC",
@@ -249253,7 +250293,12 @@
       "zone_source": "stations_enriched.json",
       "division": "JABALPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.133948,
+        "lon": 80.629692
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "GNZ": {
       "code": "GNZ",
@@ -250115,7 +251160,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHARAGPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 21.481085,
+        "lon": 86.785799
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "GPPR": {
       "code": "GPPR",
@@ -250703,7 +251753,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 29.063631,
+        "lon": 76.004308
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "GRHM": {
       "code": "GRHM",
@@ -251486,7 +252541,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DANAPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.429214,
+        "lon": 85.193485
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "GSQ": {
       "code": "GSQ",
@@ -251738,7 +252798,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SONPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.792782,
+        "lon": 85.204639
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "GTI": {
       "code": "GTI",
@@ -253098,7 +254163,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "GUNTAKAL",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.138283,
+        "lon": 77.647187
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "GYJ": {
       "code": "GYJ",
@@ -253575,7 +254645,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HUBBALLI",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.632096,
+        "lon": 76.059643
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "HAQ": {
       "code": "HAQ",
@@ -253745,7 +254820,12 @@
       "zone_source": "stations_enriched.json",
       "division": "RANCHI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 23.511118,
+        "lon": 84.720624
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "HBD": {
       "code": "HBD",
@@ -257159,7 +258239,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "ASANSOL",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.530723,
+        "lon": 86.92018
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "HRM": {
       "code": "HRM",
@@ -257349,7 +258434,12 @@
       "state": "",
       "trains_passing": 2,
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.076348,
+        "lon": 85.224295
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "HRSN": {
       "code": "HRSN",
@@ -257415,7 +258505,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NFR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.077789,
+        "lon": 92.628275
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "HRV": {
       "code": "HRV",
@@ -257967,7 +259062,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.958912,
+        "lon": 75.262935
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "HTN": {
       "code": "HTN",
@@ -258139,7 +259239,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SONPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.76032,
+        "lon": 85.220089
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "HUK": {
       "code": "HUK",
@@ -260623,7 +261728,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KOTA",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.457748,
+        "lon": 76.301378
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "JAL": {
       "code": "JAL",
@@ -261555,7 +262665,12 @@
       "zone_source": "stations_enriched.json",
       "division": "DELHI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 29.862415,
+        "lon": 77.484939
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "JDI": {
       "code": "JDI",
@@ -263251,7 +264366,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DHANBAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.410561,
+        "lon": 86.048212
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "JKDN": {
       "code": "JKDN",
@@ -264989,7 +266109,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 22.413774,
+        "lon": 74.59103
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "JOC": {
       "code": "JOC",
@@ -265874,7 +266999,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.772229,
+        "lon": 84.093928
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "JRMG": {
       "code": "JRMG",
@@ -266055,7 +267185,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.74948,
+        "lon": 83.709879
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "JRTR": {
       "code": "JRTR",
@@ -266867,7 +268002,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.927076,
+        "lon": 75.414951
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "JTO": {
       "code": "JTO",
@@ -267787,7 +268927,12 @@
       "state": "",
       "trains_passing": 2,
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.514466,
+        "lon": 84.623089
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KAD": {
       "code": "KAD",
@@ -267817,7 +268962,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 22.35591,
+        "lon": 74.472344
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KADH": {
       "code": "KADH",
@@ -267955,7 +269105,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.297601,
+        "lon": 87.416433
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KAGR": {
       "code": "KAGR",
@@ -268005,7 +269160,12 @@
       "zone_source": "stations_enriched.json",
       "division": "PRAYAGRAJ",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 27.013532,
+        "lon": 78.936049
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KAI": {
       "code": "KAI",
@@ -268084,7 +269244,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "ASANSOL",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.542675,
+        "lon": 86.997408
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KAKN": {
       "code": "KAKN",
@@ -268174,7 +269339,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "NAGPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.433769,
+        "lon": 78.33665
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KALN": {
       "code": "KALN",
@@ -268410,7 +269580,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HUBBALLI",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.487095,
+        "lon": 75.987363
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KANS": {
       "code": "KANS",
@@ -268551,7 +269726,12 @@
       "zone_source": "stations_enriched.json",
       "division": "PRAYAGRAJ",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 27.150928,
+        "lon": 78.982939
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KAQ": {
       "code": "KAQ",
@@ -270161,7 +271341,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SOLAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.903428,
+        "lon": 75.080565
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KDAG": {
       "code": "KDAG",
@@ -270386,7 +271571,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.362088,
+        "lon": 88.030997
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KDH": {
       "code": "KDH",
@@ -270526,7 +271716,12 @@
       "zone_source": "stations_enriched.json",
       "division": "DANAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.098347,
+        "lon": 85.220861
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KDJR": {
       "code": "KDJR",
@@ -271158,7 +272353,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "RN",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 17.258859,
+        "lon": 73.555248
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KDX": {
       "code": "KDX",
@@ -271564,7 +272764,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.496254,
+        "lon": 86.411929
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KEP": {
       "code": "KEP",
@@ -271711,7 +272916,12 @@
       "trains_passing": 12,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.290045,
+        "lon": 74.953589
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KEV": {
       "code": "KEV",
@@ -272161,7 +273371,12 @@
       "zone_source": "stations_enriched.json",
       "division": "LUMDING",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.83578,
+        "lon": 93.488262
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KGBS": {
       "code": "KGBS",
@@ -272766,7 +273981,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "ASANSOL",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.508053,
+        "lon": 86.828863
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KHAG": {
       "code": "KHAG",
@@ -273454,7 +274674,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "AHMEDABAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 23.881282,
+        "lon": 72.067331
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KHQ": {
       "code": "KHQ",
@@ -273711,7 +274936,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HUBBALLI",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.731408,
+        "lon": 76.1847
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KHTN": {
       "code": "KHTN",
@@ -273797,7 +275027,12 @@
       "zone_source": "stations_enriched.json",
       "division": "DANAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.407612,
+        "lon": 85.545575
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KHV": {
       "code": "KHV",
@@ -276120,7 +277355,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "RN",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 17.753561,
+        "lon": 73.423058
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KLBR": {
       "code": "KLBR",
@@ -276257,7 +277497,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.382048,
+        "lon": 86.510391
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KLGD": {
       "code": "KLGD",
@@ -277653,7 +278898,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.543928,
+        "lon": 86.422995
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KMHT": {
       "code": "KMHT",
@@ -282423,7 +283673,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 28.908348,
+        "lon": 76.424962
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KRKM": {
       "code": "KRKM",
@@ -283011,7 +284266,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "RN",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 16.580447,
+        "lon": 73.652043
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KRPP": {
       "code": "KRPP",
@@ -284908,7 +286168,12 @@
       "zone_source": "stations_enriched.json",
       "division": "HUBBALLI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.619668,
+        "lon": 76.67797
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KTGM": {
       "code": "KTGM",
@@ -285064,7 +286329,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ER",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.769185,
+        "lon": 87.189958
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KTHU": {
       "code": "KTHU",
@@ -285729,7 +286999,12 @@
       "zone_source": "stations_enriched.json",
       "division": "DANAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.026506,
+        "lon": 85.241117
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KTRK": {
       "code": "KTRK",
@@ -287825,7 +289100,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NFR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 23.995251,
+        "lon": 92.645149
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KWO": {
       "code": "KWO",
@@ -287875,7 +289155,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.181537,
+        "lon": 87.429625
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "KWR": {
       "code": "KWR",
@@ -291112,7 +292397,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HYDERABAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 17.929081,
+        "lon": 78.857799
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "LKDU": {
       "code": "LKDU",
@@ -291746,7 +293036,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SONPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.852736,
+        "lon": 85.192795
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "LLKN": {
       "code": "LLKN",
@@ -291832,7 +293127,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.597742,
+        "lon": 86.287262
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "LLU": {
       "code": "LLU",
@@ -292206,7 +293506,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HUBBALLI",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.698512,
+        "lon": 76.158618
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "LNH": {
       "code": "LNH",
@@ -293856,7 +295161,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.192689,
+        "lon": 87.420716
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "LXR": {
       "code": "LXR",
@@ -294080,7 +295390,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DANAPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.4487,
+        "lon": 85.115197
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "MACR": {
       "code": "MACR",
@@ -294360,7 +295675,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.170177,
+        "lon": 85.009579
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "MAHM": {
       "code": "MAHM",
@@ -294372,7 +295692,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 28.981289,
+        "lon": 76.258556
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "MAHO": {
       "code": "MAHO",
@@ -294474,7 +295799,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NFR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 23.900724,
+        "lon": 92.664312
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "MAKH": {
       "code": "MAKH",
@@ -295364,7 +296694,12 @@
       "zone_source": "stations_enriched.json",
       "division": "LUCKNOW",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.802654,
+        "lon": 82.041028
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "MBDP": {
       "code": "MBDP",
@@ -299162,7 +300497,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "JODHPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.872763,
+        "lon": 72.728704
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "MHO": {
       "code": "MHO",
@@ -299714,7 +301054,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SAMASTIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.73675,
+        "lon": 87.010887
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "MIL": {
       "code": "MIL",
@@ -300778,7 +302123,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.156665,
+        "lon": 85.17877
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "MKH": {
       "code": "MKH",
@@ -300970,7 +302320,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 28.905955,
+        "lon": 76.447762
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "MKMP": {
       "code": "MKMP",
@@ -301265,7 +302620,12 @@
       "zone_source": "stations_enriched.json",
       "division": "HYDERABAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 16.513421,
+        "lon": 77.501916
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "MKTP": {
       "code": "MKTP",
@@ -301801,7 +303161,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 28.998928,
+        "lon": 76.199956
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "MLKP": {
       "code": "MLKP",
@@ -302166,7 +303531,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DANAPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.189727,
+        "lon": 85.561656
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "MLTR": {
       "code": "MLTR",
@@ -303070,7 +304440,12 @@
       "zone_source": "stations_enriched.json",
       "division": "HYDERABAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 16.466559,
+        "lon": 77.421197
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "MNDP": {
       "code": "MNDP",
@@ -306663,7 +308038,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.451447,
+        "lon": 86.466809
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "MSH": {
       "code": "MSH",
@@ -307587,7 +308967,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DANAPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.131687,
+        "lon": 85.806371
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "MTL": {
       "code": "MTL",
@@ -310781,7 +312166,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.837788,
+        "lon": 75.181893
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "NAI": {
       "code": "NAI",
@@ -312368,7 +313758,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SOLAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.914958,
+        "lon": 75.008773
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "NDO": {
       "code": "NDO",
@@ -315430,7 +316825,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SOLAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.946102,
+        "lon": 74.865759
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "NLNR": {
       "code": "NLNR",
@@ -316874,7 +318274,12 @@
       "division": "PRAYAGRAJ",
       "division_source": "manual-verified (erail.in)",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.196661,
+        "lon": 83.019476
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "NPD": {
       "code": "NPD",
@@ -317733,7 +319138,12 @@
       "zone_source": "stations_enriched.json",
       "division": "RAIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 21.217833,
+        "lon": 81.800778
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "NRN": {
       "code": "NRN",
@@ -318279,7 +319689,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.805972,
+        "lon": 83.762102
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "NSI": {
       "code": "NSI",
@@ -318893,7 +320308,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.364053,
+        "lon": 86.560959
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "NUH": {
       "code": "NUH",
@@ -319584,7 +321004,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.265265,
+        "lon": 84.95695
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "NXR": {
       "code": "NXR",
@@ -319634,7 +321059,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SOLAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 19.02108,
+        "lon": 74.801221
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "NYG": {
       "code": "NYG",
@@ -320339,7 +321769,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "JODHPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.293285,
+        "lon": 72.033246
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "OKA": {
       "code": "OKA",
@@ -320634,7 +322069,12 @@
       "zone_source": "stations_enriched.json",
       "division": "TRICHY",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 12.712715,
+        "lon": 79.179491
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "OPN": {
       "code": "OPN",
@@ -321298,7 +322738,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.336211,
+        "lon": 87.950082
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "PAKM": {
       "code": "PAKM",
@@ -327573,7 +329018,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.807353,
+        "lon": 83.926139
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "PNPL": {
       "code": "PNPL",
@@ -329410,7 +330860,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SAMASTIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.293651,
+        "lon": 86.512582
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "PRBZ": {
       "code": "PRBZ",
@@ -332069,7 +333524,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.640415,
+        "lon": 84.422914
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "PUKS": {
       "code": "PUKS",
@@ -332081,7 +333541,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.081343,
+        "lon": 85.056395
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "PUL": {
       "code": "PUL",
@@ -332167,7 +333632,12 @@
       "zone_source": "stations_enriched.json",
       "division": "NAGPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 21.719527,
+        "lon": 79.722376
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "PUNE": {
       "code": "PUNE",
@@ -334550,7 +336020,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KHURDA ROAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 21.062933,
+        "lon": 86.462735
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "RDD": {
       "code": "RDD",
@@ -335364,7 +336839,12 @@
       "zone_source": "stations_enriched.json",
       "division": "LUMDING",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.74218,
+        "lon": 93.237085
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "RGCR": {
       "code": "RGCR",
@@ -335881,7 +337361,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.145268,
+        "lon": 87.440435
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "RHN": {
       "code": "RHN",
@@ -336342,7 +337827,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.993294,
+        "lon": 75.655679
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "RJJN": {
       "code": "RJJN",
@@ -337733,7 +339223,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.987524,
+        "lon": 75.501138
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "RMP": {
       "code": "RMP",
@@ -338973,7 +340468,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 33.926632,
+        "lon": 74.959124
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "RPAR": {
       "code": "RPAR",
@@ -342210,7 +343710,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.175615,
+        "lon": 85.393918
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "SAPE": {
       "code": "SAPE",
@@ -342312,7 +343817,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.021698,
+        "lon": 85.118746
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "SAS": {
       "code": "SAS",
@@ -342765,7 +344275,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHARAGPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 21.491496,
+        "lon": 86.880242
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "SBGN": {
       "code": "SBGN",
@@ -345564,7 +347079,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "JAMMU",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 33.244319,
+        "lon": 75.087173
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "SGDP": {
       "code": "SGDP",
@@ -345812,7 +347332,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HUBBALLI",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.57193,
+        "lon": 75.983631
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "SGNR": {
       "code": "SGNR",
@@ -346589,7 +348114,12 @@
       "zone_source": "stations_enriched.json",
       "division": "RAIPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.500877,
+        "lon": 81.075095
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "SHIV": {
       "code": "SHIV",
@@ -347332,7 +348862,12 @@
       "zone_source": "stations_enriched.json",
       "division": "HUBBALLI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.522343,
+        "lon": 76.639767
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "SIDP": {
       "code": "SIDP",
@@ -347480,7 +349015,12 @@
       "zone_source": "stations_enriched.json",
       "division": "KHURDA ROAD",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.311403,
+        "lon": 86.593708
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "SIK": {
       "code": "SIK",
@@ -352440,7 +353980,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECOR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.838362,
+        "lon": 83.872905
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "SNQ": {
       "code": "SNQ",
@@ -354284,7 +355829,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SOLAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.911435,
+        "lon": 74.932263
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "SPX": {
       "code": "SPX",
@@ -354743,7 +356293,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 28.895176,
+        "lon": 76.467965
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "SRBR": {
       "code": "SRBR",
@@ -355380,7 +356935,12 @@
       "zone_source": "stations_enriched.json",
       "division": "HUBBALLI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.492604,
+        "lon": 76.616958
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "SRNR": {
       "code": "SRNR",
@@ -356263,7 +357823,12 @@
       "zone_source": "stations_enriched.json",
       "division": "JHANSI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.012639,
+        "lon": 79.528529
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "SSKL": {
       "code": "SSKL",
@@ -356414,7 +357979,12 @@
       "zone_source": "stations_enriched.json",
       "division": "ASANSOL",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.471208,
+        "lon": 86.826003
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "SSP": {
       "code": "SSP",
@@ -359205,7 +360775,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 33.16955,
+        "lon": 75.04123
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "SWLN": {
       "code": "SWLN",
@@ -361532,7 +363107,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "SECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 19.971905,
+        "lon": 81.152671
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "TDP": {
       "code": "TDP",
@@ -362005,7 +363585,12 @@
       "zone_source": "stations_enriched.json",
       "division": "LUMDING",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 24.808395,
+        "lon": 93.405213
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "TGCH": {
       "code": "TGCH",
@@ -362019,7 +363604,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.339376,
+        "lon": 87.580759
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "TGDE": {
       "code": "TGDE",
@@ -364609,7 +366199,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HUBBALLI",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.398618,
+        "lon": 75.987007
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "TLL": {
       "code": "TLL",
@@ -364887,7 +366482,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KATIHAR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.383812,
+        "lon": 87.753117
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "TLT": {
       "code": "TLT",
@@ -365178,7 +366778,12 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 26.163727,
+        "lon": 86.715143
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "TMJ": {
       "code": "TMJ",
@@ -366774,7 +368379,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "DANAPUR",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.420943,
+        "lon": 85.246234
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "TPT": {
       "code": "TPT",
@@ -367153,7 +368763,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "KHURDA ROAD",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.15459,
+        "lon": 85.60389
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "TRDI": {
       "code": "TRDI",
@@ -368908,7 +370523,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "TRICHY",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 10.931667,
+        "lon": 79.7925
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "TY": {
       "code": "TY",
@@ -371046,7 +372666,12 @@
       "zone_source": "stations_enriched.json",
       "division": "DELHI",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 29.546095,
+        "lon": 77.375688
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "UPW": {
       "code": "UPW",
@@ -371175,7 +372800,12 @@
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 20.637011,
+        "lon": 86.206788
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "URH": {
       "code": "URH",
@@ -374668,7 +376298,12 @@
       "state": "",
       "trains_passing": 5,
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 23.612746,
+        "lon": 73.079692
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "VNUP": {
       "code": "VNUP",
@@ -374700,7 +376335,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 19.007593,
+        "lon": 75.454493
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "VO": {
       "code": "VO",
@@ -375708,7 +377348,12 @@
       "zone_source": "stations_enriched.json",
       "division": "SONPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.967922,
+        "lon": 85.138792
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "VSI": {
       "code": "VSI",
@@ -377401,7 +379046,12 @@
       "zone_source": "stations_enriched.json",
       "division": "DANAPUR",
       "division_source": "stations_enriched.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 25.062072,
+        "lon": 84.975654
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "WKR": {
       "code": "WKR",
@@ -378011,7 +379661,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "PUNE",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 18.903225,
+        "lon": 75.196998
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "WW": {
       "code": "WW",
@@ -379299,7 +380954,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "division": "HUBBALLI",
       "division_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "coordinates": {
+        "lat": 15.612671,
+        "lon": 76.02982
+      },
+      "coordinates_source": "railgrid_geo.json"
     },
     "YLG": {
       "code": "YLG",

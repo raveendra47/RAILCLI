@@ -1,0 +1,832 @@
+{
+  "AAGH": {
+    "lat": 20.093498,
+    "lng": 81.13917,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "ACRN": {
+    "lat": 16.433286,
+    "lng": 73.742981,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "AKLA": {
+    "lat": 24.416204,
+    "lng": 76.546426,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "ALUH": {
+    "lat": 25.64572,
+    "lng": 86.411249,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "AMNE": {
+    "lat": 18.932197,
+    "lng": 75.330654,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "AMRA": {
+    "lat": 26.14536,
+    "lng": 86.796117,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "ANMP": {
+    "lat": 24.386791,
+    "lng": 86.632489,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "APKH": {
+    "lat": 26.299013,
+    "lng": 86.629364,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "APMR": {
+    "lat": 17.856284,
+    "lng": 78.570326,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "ATRI": {
+    "lat": 20.201409,
+    "lng": 85.513611,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BABH": {
+    "lat": 28.931116,
+    "lng": 76.30849,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BADA": {
+    "lat": 26.239614,
+    "lng": 87.383545,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BBRI": {
+    "lat": 26.171646,
+    "lng": 87.436874,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BDBR": {
+    "lat": 26.403759,
+    "lng": 88.085931,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BHID": {
+    "lat": 20.57256,
+    "lng": 78.414658,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BIGJ": {
+    "lat": 26.360558,
+    "lng": 87.64879,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BJPD": {
+    "lat": 20.540017,
+    "lng": 86.363755,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BKTU": {
+    "lat": 27.114635,
+    "lng": 74.330929,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BOUH": {
+    "lat": 20.803396,
+    "lng": 84.300449,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BOYA": {
+    "lat": 22.383893,
+    "lng": 79.952064,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BPBS": {
+    "lat": 24.754792,
+    "lng": 87.911262,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BPGJ": {
+    "lat": 25.699646,
+    "lng": 85.135272,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BPUR": {
+    "lat": 26.875095,
+    "lng": 78.980048,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BRSR": {
+    "lat": 20.73547,
+    "lng": 84.349103,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BSBH": {
+    "lat": 20.695563,
+    "lng": 81.127122,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BSNP": {
+    "lat": 25.543928,
+    "lng": 86.422995,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BTHN": {
+    "lat": 25.698386,
+    "lng": 86.280836,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BUBA": {
+    "lat": 25.443724,
+    "lng": 85.138681,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "BUJA": {
+    "lat": 27.089573,
+    "lng": 78.969194,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "CAC": {
+    "lat": 26.265468,
+    "lng": 86.713238,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "CHAA": {
+    "lat": 26.274838,
+    "lng": 90.437432,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "CIKR": {
+    "lat": 20.707404,
+    "lng": 86.146244,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "DEIA": {
+    "lat": 26.182777,
+    "lng": 84.99837,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "DELI": {
+    "lat": 20.647684,
+    "lng": 78.500371,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "DPDH": {
+    "lat": 24.417198,
+    "lng": 86.914069,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "DSPL": {
+    "lat": 20.345126,
+    "lng": 84.854581,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "DUGA": {
+    "lat": 33.177679,
+    "lng": 74.938308,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "FLCK": {
+    "lat": 25.436345,
+    "lng": 85.163964,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "GATL": {
+    "lat": 24.308313,
+    "lng": 76.512778,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "GBPM": {
+    "lat": 27.319872,
+    "lng": 77.70263,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "GEBL": {
+    "lat": 15.682014,
+    "lng": 76.739035,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "GNBA": {
+    "lat": 29.43073,
+    "lng": 76.205538,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "GNWA": {
+    "lat": 24.133948,
+    "lng": 80.629692,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "GPNB": {
+    "lat": 21.481085,
+    "lng": 86.785799,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "GRHI": {
+    "lat": 29.063631,
+    "lng": 76.004308,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "GSPU": {
+    "lat": 25.429214,
+    "lng": 85.193485,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "GTHT": {
+    "lat": 25.792782,
+    "lng": 85.204639,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "GYF": {
+    "lat": 15.138283,
+    "lng": 77.647187,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "HAPR": {
+    "lat": 15.632096,
+    "lng": 76.059643,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "HBB": {
+    "lat": 23.511118,
+    "lng": 84.720624,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "HRLT": {
+    "lat": 24.530723,
+    "lng": 86.92018,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "HRSG": {
+    "lat": 25.076348,
+    "lng": 85.224295,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "HRTK": {
+    "lat": 24.077789,
+    "lng": 92.628275,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "HTLA": {
+    "lat": 18.958912,
+    "lng": 75.262935,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "HUFP": {
+    "lat": 25.76032,
+    "lng": 85.220089,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "JAKA": {
+    "lat": 24.457748,
+    "lng": 76.301378,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "JDHH": {
+    "lat": 29.862415,
+    "lng": 77.484939,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "JKDK": {
+    "lat": 24.410561,
+    "lng": 86.048212,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "JOBT": {
+    "lat": 22.413774,
+    "lng": 74.59103,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "JRMA": {
+    "lat": 20.772229,
+    "lng": 84.093928,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "JRTB": {
+    "lat": 20.74948,
+    "lng": 83.709879,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "JTNU": {
+    "lat": 18.927076,
+    "lng": 75.414951,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KAC": {
+    "lat": 25.514466,
+    "lng": 84.623089,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KADA": {
+    "lat": 22.35591,
+    "lng": 74.472344,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KAGJ": {
+    "lat": 26.297601,
+    "lng": 87.416433,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KAHL": {
+    "lat": 27.013532,
+    "lng": 78.936049,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KAKI": {
+    "lat": 24.542675,
+    "lng": 86.997408,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KALM": {
+    "lat": 20.433769,
+    "lng": 78.33665,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KANR": {
+    "lat": 15.487095,
+    "lng": 75.987363,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KAPU": {
+    "lat": 27.150928,
+    "lng": 78.982939,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KDAA": {
+    "lat": 18.903428,
+    "lng": 75.080565,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KDGO": {
+    "lat": 26.362088,
+    "lng": 88.030997,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KDJB": {
+    "lat": 25.098347,
+    "lng": 85.220861,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KDVI": {
+    "lat": 17.258859,
+    "lng": 73.555248,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KENP": {
+    "lat": 20.496254,
+    "lng": 86.411929,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KEU": {
+    "lat": 18.290045,
+    "lng": 74.953589,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KGBP": {
+    "lat": 24.83578,
+    "lng": 93.488262,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KHAA": {
+    "lat": 24.508053,
+    "lng": 86.828863,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KHPR": {
+    "lat": 23.881282,
+    "lng": 72.067331,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KHTI": {
+    "lat": 15.731408,
+    "lng": 76.1847,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KHUH": {
+    "lat": 25.407612,
+    "lng": 85.545575,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KLBN": {
+    "lat": 17.753561,
+    "lng": 73.423058,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KLGA": {
+    "lat": 20.382048,
+    "lng": 86.510391,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KMHN": {
+    "lat": 25.543928,
+    "lng": 86.422995,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KRKH": {
+    "lat": 28.908348,
+    "lng": 76.424962,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KRPN": {
+    "lat": 16.580447,
+    "lng": 73.652043,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KTGG": {
+    "lat": 15.619668,
+    "lng": 76.67797,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KTHN": {
+    "lat": 24.769185,
+    "lng": 87.189958,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KTRI": {
+    "lat": 25.026506,
+    "lng": 85.241117,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KWNI": {
+    "lat": 23.995251,
+    "lng": 92.645149,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "KWPR": {
+    "lat": 26.181537,
+    "lng": 87.429625,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "LKDM": {
+    "lat": 17.929081,
+    "lng": 78.857799,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "LLJP": {
+    "lat": 25.852736,
+    "lng": 85.192795,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "LLTG": {
+    "lat": 20.597742,
+    "lng": 86.287262,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "LNBI": {
+    "lat": 15.698512,
+    "lng": 76.158618,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "LXMP": {
+    "lat": 26.192689,
+    "lng": 87.420716,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "MACI": {
+    "lat": 25.4487,
+    "lng": 85.115197,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "MAHI": {
+    "lat": 20.170177,
+    "lng": 85.009579,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "MAHM": {
+    "lat": 28.981289,
+    "lng": 76.258556,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "MAKG": {
+    "lat": 23.900724,
+    "lng": 92.664312,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "MBDD": {
+    "lat": 25.802654,
+    "lng": 82.041028,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "MHNR": {
+    "lat": 25.872763,
+    "lng": 72.728704,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "MIKD": {
+    "lat": 25.73675,
+    "lng": 87.010887,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "MKGD": {
+    "lat": 20.156665,
+    "lng": 85.17877,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "MKMN": {
+    "lat": 28.905955,
+    "lng": 76.447762,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "MKTL": {
+    "lat": 16.513421,
+    "lng": 77.501916,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "MLKN": {
+    "lat": 28.998928,
+    "lng": 76.199956,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "MLTI": {
+    "lat": 25.189727,
+    "lng": 85.561656,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "MNDK": {
+    "lat": 16.466559,
+    "lng": 77.421197,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "MSGR": {
+    "lat": 20.451447,
+    "lng": 86.466809,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "MTKR": {
+    "lat": 25.131687,
+    "lng": 85.806371,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "NAHT": {
+    "lat": 18.837788,
+    "lng": 75.181893,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "NDNR": {
+    "lat": 18.914958,
+    "lng": 75.008773,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "NLNI": {
+    "lat": 18.946102,
+    "lng": 74.865759,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "NPBR": {
+    "lat": 25.196661,
+    "lng": 83.019476,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "NRMH": {
+    "lat": 21.217833,
+    "lng": 81.800778,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "NSGR": {
+    "lat": 20.805972,
+    "lng": 83.762102,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "NUGN": {
+    "lat": 20.364053,
+    "lng": 86.560959,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "NXNR": {
+    "lat": 20.265265,
+    "lng": 84.95695,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "NYDO": {
+    "lat": 19.02108,
+    "lng": 74.801221,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "OHV": {
+    "lat": 24.293285,
+    "lng": 72.033246,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "OPM": {
+    "lat": 12.712715,
+    "lng": 79.179491,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "PAKI": {
+    "lat": 26.336211,
+    "lng": 87.950082,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "PNPI": {
+    "lat": 20.807353,
+    "lng": 83.926139,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "PRBR": {
+    "lat": 26.293651,
+    "lng": 86.512582,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "PUKK": {
+    "lat": 20.640415,
+    "lng": 84.422914,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "PUKS": {
+    "lat": 26.081343,
+    "lng": 85.056395,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "PUNA": {
+    "lat": 21.719527,
+    "lng": 79.722376,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "RDBR": {
+    "lat": 21.062933,
+    "lng": 86.462735,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "RGBP": {
+    "lat": 24.74218,
+    "lng": 93.237085,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "RHMP": {
+    "lat": 26.145268,
+    "lng": 87.440435,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "RJIN": {
+    "lat": 18.993294,
+    "lng": 75.655679,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "RMOA": {
+    "lat": 18.987524,
+    "lng": 75.501138,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "RPAP": {
+    "lat": 33.926632,
+    "lng": 74.959124,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "SAPD": {
+    "lat": 20.175615,
+    "lng": 85.393918,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "SARY": {
+    "lat": 26.021698,
+    "lng": 85.118746,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "SBGB": {
+    "lat": 21.491496,
+    "lng": 86.880242,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "SGDN": {
+    "lat": 33.244319,
+    "lng": 75.087173,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "SGNL": {
+    "lat": 15.57193,
+    "lng": 75.983631,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "SHIT": {
+    "lat": 20.500877,
+    "lng": 81.075095,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "SIDG": {
+    "lat": 15.522343,
+    "lng": 76.639767,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "SIJU": {
+    "lat": 20.311403,
+    "lng": 86.593708,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "SNPU": {
+    "lat": 20.838362,
+    "lng": 83.872905,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "SPWI": {
+    "lat": 18.911435,
+    "lng": 74.932263,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "SRBH": {
+    "lat": 28.895176,
+    "lng": 76.467965,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "SRNM": {
+    "lat": 15.492604,
+    "lng": 76.616958,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "SSKI": {
+    "lat": 26.012639,
+    "lng": 79.528529,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "SSNT": {
+    "lat": 24.471208,
+    "lng": 86.826003,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "SWKE": {
+    "lat": 33.16955,
+    "lng": 75.04123,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "TDOK": {
+    "lat": 19.971905,
+    "lng": 81.152671,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "TGBP": {
+    "lat": 24.808395,
+    "lng": 93.405213,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "TGCH": {
+    "lat": 26.339376,
+    "lng": 87.580759,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "TLKL": {
+    "lat": 15.398618,
+    "lng": 75.987007,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "TLSI": {
+    "lat": 26.383812,
+    "lng": 87.753117,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "TMHA": {
+    "lat": 26.163727,
+    "lng": 86.715143,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "TPSA": {
+    "lat": 25.420943,
+    "lng": 85.246234,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "TRBI": {
+    "lat": 20.15459,
+    "lng": 85.60389,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "TXR": {
+    "lat": 10.931667,
+    "lng": 79.7925,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "UPRD": {
+    "lat": 29.546095,
+    "lng": 77.375688,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "URGR": {
+    "lat": 20.637011,
+    "lng": 86.206788,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "VNTD": {
+    "lat": 23.612746,
+    "lng": 73.079692,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "VNWI": {
+    "lat": 19.007593,
+    "lng": 75.454493,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "VSHI": {
+    "lat": 25.967922,
+    "lng": 85.138792,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "WKND": {
+    "lat": 25.062072,
+    "lng": 84.975654,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "WTWI": {
+    "lat": 18.903225,
+    "lng": 75.196998,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  },
+  "YLBA": {
+    "lat": 15.612671,
+    "lng": 76.02982,
+    "verification": "VERIFIED_SINGLE_SOURCE"
+  }
+}
