@@ -208,9 +208,9 @@
       title: "No fare calculated yet",
       desc: "Select a train, boarding station, destination, and travel class above—or try a sample route below.",
       samples: [
-        { label: "12301 · Howrah Rajdhani", train: "12301" },
-        { label: "12951 · Mumbai Rajdhani", train: "12951" },
-        { label: "22436 · New Delhi Vande Bharat", train: "22436" }
+        { label: "12301 · HWH → NDLS (3A)", train: "12301", from: "HWH", to: "NDLS", cls: "3A" },
+        { label: "12951 · MMCT → NDLS (3A)", train: "12951", from: "MMCT", to: "NDLS", cls: "3A" },
+        { label: "22436 · NDLS → BSB (CC)", train: "22436", from: "NDLS", to: "BSB", cls: "CC" }
       ]
     },
     refund: {
@@ -219,8 +219,8 @@
       title: "Estimate your IRCTC refund",
       desc: "Enter your train, ticket class, and drag the cancellation slider to inspect exact clerkage and cutoff slabs.",
       samples: [
-        { label: "12951 · Mumbai Rajdhani", train: "12951" },
-        { label: "12301 · Howrah Rajdhani", train: "12301" }
+        { label: "12951 · MMCT → NDLS (3A)", train: "12951", from: "MMCT", to: "NDLS", cls: "3A" },
+        { label: "12301 · HWH → NDLS (3A)", train: "12301", from: "HWH", to: "NDLS", cls: "3A" }
       ]
     },
     pnr: {
@@ -239,6 +239,17 @@
         { label: "NDLS · New Delhi", station: "NDLS" },
         { label: "SC · Secunderabad Jn", station: "SC" },
         { label: "AAM · Angadippuram", station: "AAM" }
+      ]
+    },
+    "station-info": {
+      code: "INFO",
+      iconHtml: STATION_BOARD_SVG,
+      title: "Explore any station profile",
+      desc: "Search by station name or code to inspect grade, platforms, nearby hubs by grade, 24-hour halting pulse, and local timetable.",
+      samples: [
+        { label: "NDLS · New Delhi", station: "NDLS" },
+        { label: "MMCT · Mumbai Central", station: "MMCT" },
+        { label: "HWH · Howrah Jn", station: "HWH" }
       ]
     },
     live: {
@@ -260,11 +271,22 @@
         { label: "NDLS → MMCT", from: "NDLS", to: "MMCT" },
         { label: "SC → NDLS", from: "SC", to: "NDLS" }
       ]
+    },
+    train: {
+      code: "INFO",
+      iconHtml: LIVE_GPS_SVG,
+      title: "Inspect any train route & telemetry",
+      desc: "Search a 5-digit train number or name to open its interactive route map, commercial halts, and zone metadata.",
+      samples: [
+        { label: "12951 · Mumbai Rajdhani", train: "12951" },
+        { label: "12301 · Howrah Rajdhani", train: "12301" },
+        { label: "22436 · Vande Bharat Exp", train: "22436" }
+      ]
     }
   };
 
   function renderEmptyState(kind) {
-    const container = $(`${kind}-result`);
+    const container = $(kind === "train" ? "train-info-result" : `${kind}-result`);
     const cfg = EMPTY_STATES[kind];
     if (!container || !cfg) return;
     const samplesHtml = cfg.samples.length
@@ -292,10 +314,18 @@
         if (!sample) return;
         if (kind === "fare" || kind === "refund") {
           $(`${kind}-train`).value = sample.train;
-          await loadTrainRoute(kind, { force: true });
+          const loaded = await loadTrainRoute(kind, { force: true });
+          if (loaded && sample.from) {
+            $(`${kind}-from`).value = sample.from;
+            populateTo(kind, sample.from);
+            if (sample.to) $(`${kind}-to`).value = sample.to;
+            if (sample.cls) $(`${kind}-class`).value = sample.cls;
+          }
         } else if (kind === "station") {
           $("station-code").value = sample.station;
           $("station-form").requestSubmit();
+        } else if (kind === "station-info") {
+          openStationProfile(sample.station);
         } else if (kind === "live") {
           $("live-train").value = sample.train;
           $("live-form").requestSubmit();
@@ -303,6 +333,8 @@
           $("trains-from").value = sample.from;
           $("trains-to").value = sample.to;
           $("trains-form").requestSubmit();
+        } else if (kind === "train") {
+          openTrainInfo(sample.train);
         }
       });
     });
@@ -458,7 +490,7 @@
 
   function routeStations(data) {
     const route = data.route || data.timetable || data.stations || [];
-    return route
+    const parsed = route
       .map((item) => {
         if (typeof item === "string") return { code: item.toUpperCase(), name: "" };
         const code = String(item.station_code || item.code || item.station || "").toUpperCase();
@@ -472,6 +504,16 @@
         };
       })
       .filter((item) => item.code);
+
+    const norm = (v) => String(v || "").replace(/\s+/g, " ").trim();
+    const halts = parsed.filter((st, idx) => {
+      if (idx === 0 || idx === parsed.length - 1) return true;
+      const arr = norm(st.arrival);
+      const dep = norm(st.departure);
+      if (!arr || !dep || arr === "-" || dep === "-") return false;
+      return arr !== dep;
+    });
+    return halts.length >= 2 ? halts : parsed;
   }
 
   function setOptions(select, stations, placeholder = "Select station") {
@@ -4057,7 +4099,7 @@
     if ($("station-info-code")) $("station-info-code").value = "";
     $("station-info-menu")?.classList.remove("open");
     if ($("station-info-result")) {
-      $("station-info-result").innerHTML = `<div class="result-card">Search for a station name or code to open its profile.</div>`;
+      renderEmptyState("station-info");
     }
   });
   $("station-mode").addEventListener("change", () => {
@@ -4106,11 +4148,12 @@
   $("train-info-reset")?.addEventListener("click", () => {
     trainInfoReqToken++;
     if ($("train-info-input")) $("train-info-input").value = "";
-    if ($("train-info-result")) $("train-info-result").innerHTML = "";
+    renderEmptyState("train");
   });
   document.querySelectorAll("[data-ti-sample]").forEach((btn) => {
     btn.addEventListener("click", () => openTrainInfo(btn.dataset.tiSample));
   });
+  $("nav-map-btn")?.addEventListener("click", () => openMapOverlay());
 
   initTrainAutocomplete("fare");
   initTrainAutocomplete("refund");
@@ -4118,7 +4161,7 @@
   initTrainAutocomplete("train", (train) => openTrainInfo(train.number), "train-info-input", "train-info-menu");
   initStationAutocomplete();
   loadCatalog();
-  ["fare", "refund", "pnr", "station", "live", "trains"].forEach(renderEmptyState);
+  ["fare", "refund", "pnr", "station", "station-info", "live", "trains", "train"].forEach(renderEmptyState);
   setTab(location.hash.slice(1) || "fare", false);
   initPnrSlots();
   renderRecentStationChips();
