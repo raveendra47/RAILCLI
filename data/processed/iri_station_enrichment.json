@@ -1,0 +1,6677 @@
+{
+ "AAK": {
+  "division": "Bhusaval",
+  "elevation": "645",
+  "iri_id": "6035",
+  "snapshot_ts": "20150826144921",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "AAV": {
+  "elevation": "66",
+  "iri_id": "7621",
+  "snapshot_ts": "20130527185010",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "ABZ": {
+  "division": "Hazur Sahib Nanded",
+  "iri_id": "5665",
+  "platforms": "1",
+  "snapshot_ts": "20260222031911",
+  "source": "indiarailinfo_wayback",
+  "state": "Maharashtra",
+  "type": "Regular",
+  "zone": "SCR"
+ },
+ "ACAB": {
+  "elevation": "214",
+  "iri_id": "10080",
+  "snapshot_ts": "20130424034724",
+  "source": "indiarailinfo_wayback"
+ },
+ "ACCI": {
+  "elevation": "788",
+  "iri_id": "12133",
+  "platforms": "1",
+  "snapshot_ts": "20251206224546",
+  "source": "indiarailinfo_wayback",
+  "state": "Karnataka",
+  "type": "Regular",
+  "zone": "SWR"
+ },
+ "ADP": {
+  "iri_id": "7630",
+  "snapshot_ts": "20130517060852",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "ADRE": {
+  "elevation": "191",
+  "iri_id": "7632",
+  "snapshot_ts": "20130424091851",
+  "source": "indiarailinfo_wayback",
+  "zone": "SER"
+ },
+ "ADRL": {
+  "division": "Salem",
+  "elevation": "1418",
+  "iri_id": "10594",
+  "snapshot_ts": "20240524113441",
+  "source": "indiarailinfo_wayback",
+  "state": "Tamil Nadu",
+  "type": "Regular",
+  "zone": "SR"
+ },
+ "ADSR": {
+  "division": "Mughal Sarai",
+  "elevation": "113",
+  "iri_id": "9984",
+  "snapshot_ts": "20151221190344",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "AERH": {
+  "division": "Mughal Sarai",
+  "elevation": "103",
+  "iri_id": "10603",
+  "snapshot_ts": "20190401160956",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "AGDL": {
+  "division": "Solapur",
+  "elevation": "602",
+  "iri_id": "7636",
+  "snapshot_ts": "20130424162438",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "AGL": {
+  "elevation": "674",
+  "iri_id": "5717",
+  "snapshot_ts": "20130423203533",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "AHD": {
+  "elevation": "469",
+  "iri_id": "3632",
+  "snapshot_ts": "20130131192813",
+  "source": "indiarailinfo_wayback"
+ },
+ "AJJN": {
+  "division": "MGR Chennai",
+  "elevation": "92",
+  "iri_id": "10066",
+  "snapshot_ts": "20191017085212",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "AJLE": {
+  "elevation": "23",
+  "iri_id": "9963",
+  "snapshot_ts": "20130424100656",
+  "source": "indiarailinfo_wayback"
+ },
+ "AJWA": {
+  "elevation": "63",
+  "iri_id": "10946",
+  "snapshot_ts": "20170504143140",
+  "source": "indiarailinfo_wayback"
+ },
+ "AKSP": {
+  "division": "Secunderabad",
+  "elevation": "341",
+  "iri_id": "12158",
+  "snapshot_ts": "20221015172139",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "AKVU": {
+  "division": "Vadodara",
+  "elevation": "22",
+  "iri_id": "10421",
+  "snapshot_ts": "20170904110027",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "AKY": {
+  "elevation": "69",
+  "iri_id": "4738",
+  "snapshot_ts": "20130130184542",
+  "source": "indiarailinfo_wayback"
+ },
+ "ALE": {
+  "division": "Vadodara",
+  "elevation": "71",
+  "iri_id": "5637",
+  "platforms": "1",
+  "snapshot_ts": "20240422095022",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "ALL": {
+  "elevation": "237",
+  "iri_id": "5558",
+  "snapshot_ts": "20130510085231",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "ALUR": {
+  "elevation": "953",
+  "iri_id": "7652",
+  "snapshot_ts": "20210613030424",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "AMJ": {
+  "elevation": "53",
+  "iri_id": "7655",
+  "snapshot_ts": "20130131004434",
+  "source": "indiarailinfo_wayback"
+ },
+ "AMLR": {
+  "iri_id": "7657",
+  "platforms": "1",
+  "snapshot_ts": "20240622164039",
+  "source": "indiarailinfo_wayback",
+  "state": "Kerala",
+  "type": "Regular",
+  "zone": "SR"
+ },
+ "AMOD": {
+  "division": "Vadodara",
+  "elevation": "12",
+  "iri_id": "6445",
+  "snapshot_ts": "20210724121446",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "AMRI": {
+  "division": "Jaipur",
+  "elevation": "247",
+  "iri_id": "10185",
+  "snapshot_ts": "20210801105503",
+  "source": "indiarailinfo_wayback",
+  "zone": "NWR"
+ },
+ "ANJE": {
+  "elevation": "204",
+  "iri_id": "7662",
+  "snapshot_ts": "20130423225205",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "ANKI": {
+  "division": "Vadodara",
+  "iri_id": "7177",
+  "snapshot_ts": "20210620131153",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "ANL": {
+  "division": "Vadodara",
+  "iri_id": "7664",
+  "snapshot_ts": "20170520081510",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "ANPM": {
+  "division": "Guntur",
+  "elevation": "99",
+  "iri_id": "7667",
+  "snapshot_ts": "20160730174800",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "ANW": {
+  "category": "NSG-5",
+  "division": "Mumbai",
+  "elevation": "18",
+  "iri_id": "1790",
+  "platforms": "3",
+  "snapshot_ts": "20240625160438",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "APCH": {
+  "division": "Alipur Duar",
+  "elevation": "51",
+  "iri_id": "7669",
+  "snapshot_ts": "20200616183604",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "APQ": {
+  "division": "Bhavnagar Para",
+  "elevation": "55",
+  "iri_id": "7670",
+  "snapshot_ts": "20170511094312",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "ARS": {
+  "elevation": "7",
+  "iri_id": "7678",
+  "snapshot_ts": "20130617060109",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "ARVI": {
+  "division": "Nagpur",
+  "elevation": "300",
+  "iri_id": "6837",
+  "snapshot_ts": "20170609172427",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "ASM": {
+  "division": "Vadodara",
+  "iri_id": "1902",
+  "snapshot_ts": "20220922121339",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "ASNE": {
+  "division": "Asansol",
+  "elevation": "110",
+  "iri_id": "10063",
+  "snapshot_ts": "20191017005224",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "ATDA": {
+  "division": "Vadodara",
+  "elevation": "34",
+  "iri_id": "7114",
+  "snapshot_ts": "20210122013143",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "AVH": {
+  "division": "Vadodara",
+  "elevation": "16",
+  "iri_id": "10423",
+  "snapshot_ts": "20240422105254",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "AWM": {
+  "elevation": "88",
+  "iri_id": "7685",
+  "snapshot_ts": "20130530182107",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "AYB": {
+  "elevation": "564",
+  "iri_id": "3627",
+  "snapshot_ts": "20130131193235",
+  "source": "indiarailinfo_wayback"
+ },
+ "AYS": {
+  "division": "Tinsukia",
+  "elevation": "97",
+  "iri_id": "7688",
+  "snapshot_ts": "20210624131053",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "BAJN": {
+  "elevation": "12",
+  "iri_id": "6972",
+  "snapshot_ts": "20130425125245",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "BALI": {
+  "division": "Vadodara",
+  "elevation": "31",
+  "iri_id": "7115",
+  "snapshot_ts": "20210122011953",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "BALT": {
+  "division": "Kharagpur",
+  "iri_id": "10600",
+  "snapshot_ts": "20230722223811",
+  "source": "indiarailinfo_wayback",
+  "state": "West Bengal",
+  "type": "Cabin",
+  "zone": "SER"
+ },
+ "BAMY": {
+  "division": "Mumbai",
+  "elevation": "6",
+  "iri_id": "7695",
+  "snapshot_ts": "20160812123519",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "BANL": {
+  "division": "Secunderabad",
+  "elevation": "645",
+  "iri_id": "2277",
+  "snapshot_ts": "20210416222713",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "BANR": {
+  "division": "Vadodara",
+  "elevation": "48",
+  "iri_id": "7182",
+  "snapshot_ts": "20170609132201",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "BASA": {
+  "division": "Bhusaval",
+  "elevation": "285",
+  "iri_id": "6791",
+  "snapshot_ts": "20190212011547",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "BBRM": {
+  "division": "Lucknow Charbagh NR",
+  "elevation": "77",
+  "iri_id": "10265",
+  "snapshot_ts": "20200126192427",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "BBSL": {
+  "category": "NSG-6",
+  "division": "Firozpur",
+  "elevation": "234",
+  "iri_id": "10257",
+  "platforms": "2",
+  "snapshot_ts": "20240612050306",
+  "source": "indiarailinfo_wayback",
+  "state": "Punjab",
+  "type": "Regular",
+  "zone": "NR"
+ },
+ "BBV": {
+  "elevation": "479",
+  "iri_id": "3860",
+  "snapshot_ts": "20130424123655",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "BCHR": {
+  "division": "Vadodara",
+  "elevation": "30",
+  "iri_id": "7131",
+  "snapshot_ts": "20201201154138",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "BDGN": {
+  "division": "Bhusaval",
+  "elevation": "405",
+  "iri_id": "7716",
+  "snapshot_ts": "20211028205612",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "BDJR": {
+  "division": "Bhopal",
+  "iri_id": "1211",
+  "snapshot_ts": "20210725043353",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "BDK": {
+  "division": "Solapur",
+  "elevation": "608",
+  "iri_id": "7719",
+  "snapshot_ts": "20210805011306",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "BDLC": {
+  "elevation": "30",
+  "iri_id": "9888",
+  "snapshot_ts": "20130623233357",
+  "source": "indiarailinfo_wayback"
+ },
+ "BDV": {
+  "iri_id": "7726",
+  "snapshot_ts": "20130604225704",
+  "source": "indiarailinfo_wayback"
+ },
+ "BDX": {
+  "division": "Bhusaval",
+  "elevation": "334",
+  "iri_id": "10860",
+  "snapshot_ts": "20160224065151",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "BEC": {
+  "elevation": "401",
+  "iri_id": "7730",
+  "snapshot_ts": "20130523053859",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "BECN": {
+  "division": "Bikaner",
+  "iri_id": "10311",
+  "platforms": "2",
+  "snapshot_ts": "20240526141940",
+  "source": "indiarailinfo_wayback",
+  "state": "Rajasthan",
+  "type": "Regular",
+  "zone": "NWR"
+ },
+ "BF": {
+  "elevation": "515",
+  "iri_id": "1034",
+  "snapshot_ts": "20130728065229",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "BFN": {
+  "division": "Bikaner",
+  "elevation": "211",
+  "iri_id": "2929",
+  "snapshot_ts": "20210416222936",
+  "source": "indiarailinfo_wayback",
+  "zone": "NWR"
+ },
+ "BGW": {
+  "division": "Pune",
+  "elevation": "618",
+  "iri_id": "1623",
+  "snapshot_ts": "20210518024353",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "BHAE": {
+  "division": "Howrah",
+  "elevation": "14",
+  "iri_id": "7752",
+  "snapshot_ts": "20190620085529",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "BHAW": {
+  "category": "NSG-6",
+  "division": "Lucknow Charbagh NR",
+  "elevation": "123",
+  "iri_id": "10748",
+  "platforms": "4",
+  "snapshot_ts": "20240531045346",
+  "source": "indiarailinfo_wayback",
+  "state": "Uttar Pradesh",
+  "type": "Regular",
+  "zone": "NR"
+ },
+ "BHLI": {
+  "elevation": "499",
+  "iri_id": "7761",
+  "snapshot_ts": "20130424123428",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "BHOI": {
+  "division": "Firozpur",
+  "elevation": "251",
+  "iri_id": "10047",
+  "snapshot_ts": "20210523151245",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "BHOJ": {
+  "division": "Vadodara",
+  "iri_id": "7119",
+  "snapshot_ts": "20210512091719",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "BHVP": {
+  "division": "Rajkot",
+  "elevation": "11",
+  "iri_id": "7767",
+  "snapshot_ts": "20240531015113",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "BIF": {
+  "category": "NSG-6",
+  "division": "Bhopal",
+  "iri_id": "2207",
+  "platforms": "2",
+  "snapshot_ts": "20241015104631",
+  "source": "indiarailinfo_wayback",
+  "state": "Madhya Pradesh",
+  "type": "Regular",
+  "zone": "WCR"
+ },
+ "BII": {
+  "division": "Vadodara",
+  "elevation": "25",
+  "iri_id": "7772",
+  "snapshot_ts": "20210612235551",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "BKAC": {
+  "division": "Dhanbad",
+  "elevation": "329",
+  "iri_id": "10562",
+  "snapshot_ts": "20221124040942",
+  "source": "indiarailinfo_wayback",
+  "state": "Jharkhand",
+  "type": "Cabin",
+  "zone": "ECR"
+ },
+ "BLJA": {
+  "division": "Firozpur",
+  "elevation": "231",
+  "iri_id": "6793",
+  "snapshot_ts": "20210513074644",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "BLLT": {
+  "elevation": "966",
+  "iri_id": "7788",
+  "snapshot_ts": "20210613123640",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "BLOR": {
+  "division": "Izzatnagar",
+  "elevation": "195",
+  "iri_id": "946",
+  "snapshot_ts": "20240225221335",
+  "source": "indiarailinfo_wayback",
+  "state": "Uttarakhand",
+  "type": "Regular",
+  "zone": "NER"
+ },
+ "BLWD": {
+  "division": "Pune",
+  "elevation": "550",
+  "iri_id": "2243",
+  "platforms": "1",
+  "snapshot_ts": "20230926155102",
+  "source": "indiarailinfo_wayback",
+  "state": "Maharashtra",
+  "type": "Regular",
+  "zone": "CR"
+ },
+ "BM": {
+  "category": "NSG-6",
+  "division": "Asansol",
+  "elevation": "191",
+  "iri_id": "1363",
+  "platforms": "3",
+  "snapshot_ts": "20240525091253",
+  "source": "indiarailinfo_wayback",
+  "state": "West Bengal",
+  "type": "Regular",
+  "zone": "ER"
+ },
+ "BMM": {
+  "division": "Rajkot",
+  "elevation": "17",
+  "iri_id": "7803",
+  "snapshot_ts": "20191021101330",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "BMMP": {
+  "division": "Guntur",
+  "elevation": "429",
+  "iri_id": "7804",
+  "snapshot_ts": "20160730175329",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "BMNI": {
+  "elevation": "485",
+  "iri_id": "7805",
+  "snapshot_ts": "20130424115859",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "BNBA": {
+  "division": "Sealdah",
+  "elevation": "8",
+  "iri_id": "9538",
+  "snapshot_ts": "20170213215015",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "BNDN": {
+  "elevation": "329",
+  "iri_id": "5407",
+  "snapshot_ts": "20130130193913",
+  "source": "indiarailinfo_wayback"
+ },
+ "BNGO": {
+  "division": "Ranchi",
+  "elevation": "663",
+  "iri_id": "7812",
+  "snapshot_ts": "20210926084924",
+  "source": "indiarailinfo_wayback",
+  "zone": "SER"
+ },
+ "BNHL": {
+  "elevation": "626",
+  "iri_id": "3149",
+  "snapshot_ts": "20130730160636",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "BNHT": {
+  "iri_id": "7813",
+  "snapshot_ts": "20190330013126",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "BNJN": {
+  "division": "Ratlam",
+  "elevation": "519",
+  "iri_id": "7815",
+  "snapshot_ts": "20151214172713",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "BNKR": {
+  "division": "Malda Town",
+  "elevation": "83",
+  "iri_id": "2348",
+  "snapshot_ts": "20220123081848",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "BPHI": {
+  "iri_id": "12262",
+  "snapshot_ts": "20240105205649",
+  "source": "indiarailinfo_wayback",
+  "state": "Karnataka",
+  "type": "Cabin",
+  "zone": "SWR"
+ },
+ "BPJ": {
+  "division": "Tinsukia",
+  "elevation": "130",
+  "iri_id": "7828",
+  "snapshot_ts": "20220807165550",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "BPZA": {
+  "elevation": "27",
+  "iri_id": "7831",
+  "snapshot_ts": "20210412024033",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "BQT": {
+  "elevation": "87",
+  "iri_id": "7833",
+  "snapshot_ts": "20130423182414",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "BQZ": {
+  "elevation": "29",
+  "iri_id": "7835",
+  "snapshot_ts": "20130424161723",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "BRBR": {
+  "division": "Ranchi",
+  "elevation": "369",
+  "iri_id": "5947",
+  "snapshot_ts": "20250209132340",
+  "source": "indiarailinfo_wayback",
+  "state": "Jharkhand",
+  "type": "Regular",
+  "zone": "SER"
+ },
+ "BRGY": {
+  "elevation": "36",
+  "iri_id": "10139",
+  "snapshot_ts": "20130819184629",
+  "source": "indiarailinfo_wayback"
+ },
+ "BRTL": {
+  "division": "Vadodara",
+  "iri_id": "7007",
+  "snapshot_ts": "20220116103210",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "BRZR": {
+  "iri_id": "7857",
+  "snapshot_ts": "20130130230124",
+  "source": "indiarailinfo_wayback"
+ },
+ "BSBN": {
+  "elevation": "214",
+  "iri_id": "9976",
+  "snapshot_ts": "20130131191734",
+  "source": "indiarailinfo_wayback"
+ },
+ "BSBY": {
+  "division": "Lucknow Charbagh NR",
+  "elevation": "80",
+  "iri_id": "10298",
+  "snapshot_ts": "20191019155824",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "BSCN": {
+  "division": "Bhusaval",
+  "iri_id": "10503",
+  "snapshot_ts": "20191019103008",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "BSGD": {
+  "division": "Jaipur",
+  "elevation": "352",
+  "iri_id": "11534",
+  "snapshot_ts": "20220522060244",
+  "source": "indiarailinfo_wayback",
+  "zone": "NWR"
+ },
+ "BSGS": {
+  "division": "Bhusaval",
+  "iri_id": "10728",
+  "snapshot_ts": "20191016200720",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "BSKN": {
+  "elevation": "76",
+  "iri_id": "7180",
+  "snapshot_ts": "20130131202025",
+  "source": "indiarailinfo_wayback"
+ },
+ "BSLX": {
+  "division": "Bhusaval",
+  "iri_id": "10727",
+  "snapshot_ts": "20191024041813",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "BSPD": {
+  "division": "Firozpur",
+  "iri_id": "7865",
+  "snapshot_ts": "20220922175836",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "BSPK": {
+  "division": "Chakradharpur",
+  "elevation": "218",
+  "iri_id": "7866",
+  "platforms": "1",
+  "snapshot_ts": "20240614133253",
+  "source": "indiarailinfo_wayback",
+  "state": "Odisha",
+  "type": "Regular",
+  "zone": "SER"
+ },
+ "BTDF": {
+  "division": "Bhavnagar Para",
+  "elevation": "96",
+  "iri_id": "10565",
+  "snapshot_ts": "20170420150616",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "BTM": {
+  "division": "Guntakal",
+  "elevation": "601",
+  "iri_id": "7329",
+  "snapshot_ts": "20220125212442",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "BTNG": {
+  "division": "Kharagpur",
+  "elevation": "7",
+  "iri_id": "10263",
+  "platforms": "4",
+  "snapshot_ts": "20240625105335",
+  "source": "indiarailinfo_wayback",
+  "state": "West Bengal",
+  "type": "Regular",
+  "zone": "SER"
+ },
+ "BTWN": {
+  "elevation": "422",
+  "iri_id": "7879",
+  "snapshot_ts": "20130130154654",
+  "source": "indiarailinfo_wayback"
+ },
+ "BVAC": {
+  "division": "Vijayawada",
+  "iri_id": "10899",
+  "snapshot_ts": "20210731220754",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "BVBC": {
+  "division": "Vijayawada",
+  "elevation": "10",
+  "iri_id": "10898",
+  "snapshot_ts": "20160730172302",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "BVCJ": {
+  "division": "Bhavnagar Para",
+  "elevation": "10",
+  "iri_id": "7882",
+  "snapshot_ts": "20210423122646",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "BVRB": {
+  "division": "Bhavnagar Para",
+  "elevation": "7",
+  "iri_id": "7883",
+  "snapshot_ts": "20210624131433",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "BWY": {
+  "iri_id": "1572",
+  "snapshot_ts": "20160526010050",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "BXD": {
+  "division": "Alipur Duar",
+  "iri_id": "7891",
+  "snapshot_ts": "20250701074027",
+  "source": "indiarailinfo_wayback",
+  "state": "West Bengal",
+  "type": "Abandoned",
+  "zone": "NFR"
+ },
+ "BYC2": {
+  "elevation": "469",
+  "iri_id": "3143",
+  "snapshot_ts": "20190824112608",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "BYO": {
+  "elevation": "533",
+  "iri_id": "7895",
+  "snapshot_ts": "20130131193020",
+  "source": "indiarailinfo_wayback"
+ },
+ "BYPW": {
+  "iri_id": "11606",
+  "snapshot_ts": "20220808231043",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "BYPY": {
+  "iri_id": "10226",
+  "snapshot_ts": "20240906000237",
+  "source": "indiarailinfo_wayback",
+  "state": "Karnataka",
+  "type": "Cabin",
+  "zone": "SWR"
+ },
+ "BZAY": {
+  "division": "Vijayawada",
+  "iri_id": "12438",
+  "snapshot_ts": "20201205095802",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "CCAB": {
+  "division": "Raipur",
+  "elevation": "303",
+  "iri_id": "10546",
+  "snapshot_ts": "20240905222109",
+  "source": "indiarailinfo_wayback",
+  "state": "Chhattisgarh",
+  "type": "Cabin",
+  "zone": "SECR"
+ },
+ "CCLW": {
+  "division": "Howrah",
+  "elevation": "7",
+  "iri_id": "10502",
+  "snapshot_ts": "20170529023432",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "CCRL": {
+  "division": "Howrah",
+  "elevation": "7",
+  "iri_id": "10020",
+  "snapshot_ts": "20190419143945",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "CGKP": {
+  "elevation": "707",
+  "iri_id": "4341",
+  "snapshot_ts": "20130131192707",
+  "source": "indiarailinfo_wayback"
+ },
+ "CGO": {
+  "elevation": "309",
+  "iri_id": "5867",
+  "snapshot_ts": "20130131191827",
+  "source": "indiarailinfo_wayback"
+ },
+ "CHAS": {
+  "division": "Adra",
+  "iri_id": "2184",
+  "platforms": "2",
+  "snapshot_ts": "20240416192821",
+  "source": "indiarailinfo_wayback",
+  "state": "Jharkhand",
+  "type": "Junction",
+  "zone": "SER"
+ },
+ "CHDN": {
+  "elevation": "242",
+  "iri_id": "9831",
+  "snapshot_ts": "20130607103324",
+  "source": "indiarailinfo_wayback"
+ },
+ "CHHU": {
+  "division": "Chakradharpur",
+  "iri_id": "7353",
+  "snapshot_ts": "20211220000704",
+  "source": "indiarailinfo_wayback",
+  "zone": "SER"
+ },
+ "CHJC": {
+  "division": "Nagpur",
+  "elevation": "259",
+  "iri_id": "1586",
+  "snapshot_ts": "20210420064459",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "CHKB": {
+  "division": "Firozpur",
+  "elevation": "328",
+  "iri_id": "93",
+  "snapshot_ts": "20160427124106",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "CHNH": {
+  "division": "Bikaner",
+  "elevation": "219",
+  "iri_id": "10321",
+  "snapshot_ts": "20220924164348",
+  "source": "indiarailinfo_wayback",
+  "zone": "NWR"
+ },
+ "CHOD": {
+  "division": "Rangiya",
+  "elevation": "84",
+  "iri_id": "7937",
+  "snapshot_ts": "20210526172608",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "CHPG": {
+  "division": "Sonpur",
+  "elevation": "58",
+  "iri_id": "11597",
+  "snapshot_ts": "20220120073137",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "CHQ": {
+  "elevation": "431",
+  "iri_id": "7939",
+  "snapshot_ts": "20130130155952",
+  "source": "indiarailinfo_wayback"
+ },
+ "CHRD": {
+  "division": "Bhavnagar Para",
+  "iri_id": "7940",
+  "snapshot_ts": "20210623180659",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "CHRK": {
+  "division": "Jabalpur",
+  "elevation": "400",
+  "iri_id": "10639",
+  "snapshot_ts": "20211209065318",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "CHTI": {
+  "elevation": "168",
+  "iri_id": "3696",
+  "snapshot_ts": "20121021191642",
+  "source": "indiarailinfo_wayback"
+ },
+ "CHTS": {
+  "iri_id": "6896",
+  "snapshot_ts": "20220523171541",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "CHTT": {
+  "division": "Secunderabad",
+  "elevation": "628",
+  "iri_id": "9942",
+  "snapshot_ts": "20190424070408",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "CIKA": {
+  "division": "Hyderabad",
+  "elevation": "371",
+  "iri_id": "10497",
+  "snapshot_ts": "20210116095202",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "CIN": {
+  "division": "Guntakal",
+  "elevation": "218",
+  "iri_id": "7943",
+  "snapshot_ts": "20190417153345",
+  "source": "indiarailinfo_wayback"
+ },
+ "CIP": {
+  "division": "Nagpur",
+  "elevation": "194",
+  "iri_id": "21",
+  "snapshot_ts": "20200724065044",
+  "source": "indiarailinfo_wayback",
+  "zone": "SECR"
+ },
+ "CKHT": {
+  "category": "NSG-4",
+  "elevation": "75",
+  "iri_id": "10201",
+  "platforms": "4",
+  "snapshot_ts": "20240917100018",
+  "source": "indiarailinfo_wayback",
+  "state": "Bihar",
+  "type": "Regular",
+  "zone": "ECR"
+ },
+ "CLAS": {
+  "division": "Mumbai",
+  "iri_id": "12118",
+  "snapshot_ts": "20220528144739",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "CLMD": {
+  "elevation": "178",
+  "iri_id": "10076",
+  "snapshot_ts": "20130926165628",
+  "source": "indiarailinfo_wayback"
+ },
+ "CNHL": {
+  "division": "Solapur",
+  "elevation": "493",
+  "iri_id": "10287",
+  "snapshot_ts": "20211026083133",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "CNJO": {
+  "elevation": "129",
+  "iri_id": "9990",
+  "snapshot_ts": "20130130221240",
+  "source": "indiarailinfo_wayback"
+ },
+ "CNT": {
+  "category": "NSG-5",
+  "division": "Kharagpur",
+  "elevation": "44",
+  "iri_id": "1722",
+  "platforms": "2",
+  "snapshot_ts": "20240624190637",
+  "source": "indiarailinfo_wayback",
+  "state": "West Bengal",
+  "type": "Junction",
+  "zone": "SER"
+ },
+ "CNY": {
+  "division": "Salem",
+  "elevation": "166",
+  "iri_id": "1495",
+  "snapshot_ts": "20190419144415",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "CORD": {
+  "elevation": "273",
+  "iri_id": "9998",
+  "snapshot_ts": "20130518075328",
+  "source": "indiarailinfo_wayback"
+ },
+ "COT": {
+  "division": "Tiruchchirappalli",
+  "elevation": "7",
+  "iri_id": "4836",
+  "snapshot_ts": "20190404010915",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "CPMR": {
+  "division": "Alipur Duar",
+  "elevation": "207",
+  "iri_id": "7967",
+  "snapshot_ts": "20210910060616",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "CPNL": {
+  "elevation": "127",
+  "iri_id": "10023",
+  "snapshot_ts": "20130130220049",
+  "source": "indiarailinfo_wayback"
+ },
+ "CPW": {
+  "elevation": "187",
+  "iri_id": "7966",
+  "snapshot_ts": "20130130154947",
+  "source": "indiarailinfo_wayback"
+ },
+ "CPYZ": {
+  "division": "Delhi",
+  "iri_id": "7989",
+  "snapshot_ts": "20210624101022",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "CRPM": {
+  "division": "Vijayawada",
+  "elevation": "17",
+  "iri_id": "2530",
+  "snapshot_ts": "20220528050402",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "CRZ": {
+  "iri_id": "7976",
+  "snapshot_ts": "20190818215927",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "CSY": {
+  "elevation": "35",
+  "iri_id": "7977",
+  "snapshot_ts": "20130723024645",
+  "source": "indiarailinfo_wayback",
+  "zone": "SER"
+ },
+ "CTRL": {
+  "elevation": "72",
+  "iri_id": "6527",
+  "snapshot_ts": "20130130194332",
+  "source": "indiarailinfo_wayback"
+ },
+ "CUD": {
+  "elevation": "10",
+  "iri_id": "7986",
+  "snapshot_ts": "20130617051824",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "CUL": {
+  "division": "Ahmedabad",
+  "elevation": "51",
+  "iri_id": "6974",
+  "snapshot_ts": "20130425153916",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "DATR": {
+  "division": "Khurda Road",
+  "elevation": "115",
+  "iri_id": "7992",
+  "snapshot_ts": "20210620050029",
+  "source": "indiarailinfo_wayback"
+ },
+ "DAY": {
+  "division": "Vadodara",
+  "elevation": "14",
+  "iri_id": "7993",
+  "snapshot_ts": "20210730100914",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "DBK": {
+  "division": "Bikaner",
+  "elevation": "213",
+  "iri_id": "7996",
+  "snapshot_ts": "20220927005655",
+  "source": "indiarailinfo_wayback",
+  "zone": "NWR"
+ },
+ "DBQ": {
+  "elevation": "68",
+  "iri_id": "7999",
+  "snapshot_ts": "20130130220309",
+  "source": "indiarailinfo_wayback"
+ },
+ "DCOP": {
+  "elevation": "78",
+  "iri_id": "10022",
+  "snapshot_ts": "20130423235906",
+  "source": "indiarailinfo_wayback"
+ },
+ "DCTL": {
+  "division": "Mumbai CSM Terminus",
+  "elevation": "5",
+  "iri_id": "9983",
+  "snapshot_ts": "20211119072607",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "DDAM": {
+  "elevation": "517",
+  "iri_id": "10002",
+  "snapshot_ts": "20130131192506",
+  "source": "indiarailinfo_wayback"
+ },
+ "DDJA": {
+  "elevation": "515",
+  "iri_id": "9792",
+  "snapshot_ts": "20130131193359",
+  "source": "indiarailinfo_wayback"
+ },
+ "DEH": {
+  "division": "Howrah",
+  "elevation": "14",
+  "iri_id": "8009",
+  "snapshot_ts": "20190607071805",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "DEIT": {
+  "division": "Kota",
+  "elevation": "249",
+  "iri_id": "8010",
+  "snapshot_ts": "20190417003114",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "DEU": {
+  "division": "Ahmedabad",
+  "elevation": "60",
+  "iri_id": "6524",
+  "snapshot_ts": "20220129042943",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "DGHT": {
+  "division": "Danapur",
+  "elevation": "57",
+  "iri_id": "9653",
+  "snapshot_ts": "20160626212712",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "DGT": {
+  "division": "Hazur Sahib Nanded",
+  "elevation": "408",
+  "iri_id": "5667",
+  "snapshot_ts": "20170302112247",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "DHF": {
+  "division": "Vadodara",
+  "elevation": "8",
+  "iri_id": "7158",
+  "platforms": "1",
+  "snapshot_ts": "20260429054908",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Terminus",
+  "zone": "WR"
+ },
+ "DHM": {
+  "division": "Vadodara",
+  "elevation": "23",
+  "iri_id": "7772",
+  "snapshot_ts": "20220814182310",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "DHMA": {
+  "elevation": "285",
+  "iri_id": "8021",
+  "snapshot_ts": "20130131014448",
+  "source": "indiarailinfo_wayback"
+ },
+ "DHNL": {
+  "division": "Ahmedabad",
+  "iri_id": "10129",
+  "snapshot_ts": "20250218102329",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "DHVR": {
+  "division": "Ahmedabad",
+  "iri_id": "8025",
+  "snapshot_ts": "20190418014425",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "DHWS": {
+  "elevation": "505",
+  "iri_id": "8026",
+  "snapshot_ts": "20130523061055",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "DIP": {
+  "division": "Nagpur",
+  "elevation": "323",
+  "iri_id": "3825",
+  "snapshot_ts": "20201029110321",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "DKCH": {
+  "division": "Ratlam",
+  "elevation": "530",
+  "iri_id": "8036",
+  "snapshot_ts": "20210729162911",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "DKJB": {
+  "division": "Secunderabad",
+  "elevation": "155",
+  "iri_id": "10572",
+  "snapshot_ts": "20240920230154",
+  "source": "indiarailinfo_wayback",
+  "state": "Telangana",
+  "type": "Cabin",
+  "zone": "SCR"
+ },
+ "DKJC": {
+  "division": "Secunderabad",
+  "iri_id": "10902",
+  "snapshot_ts": "20240624013120",
+  "source": "indiarailinfo_wayback",
+  "state": "Telangana",
+  "type": "Cabin",
+  "zone": "SCR"
+ },
+ "DKPM": {
+  "division": "Rangiya",
+  "iri_id": "8040",
+  "snapshot_ts": "20220323112613",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "DKQ": {
+  "elevation": "345",
+  "iri_id": "8041",
+  "snapshot_ts": "20130131014345",
+  "source": "indiarailinfo_wayback"
+ },
+ "DKSA": {
+  "division": "Vijayawada",
+  "elevation": "6",
+  "iri_id": "12758",
+  "snapshot_ts": "20210917185823",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "DKUR": {
+  "division": "Hyderabad",
+  "elevation": "383",
+  "iri_id": "9593",
+  "snapshot_ts": "20211024032240",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "DLA": {
+  "elevation": "327",
+  "iri_id": "8043",
+  "snapshot_ts": "20130130155821",
+  "source": "indiarailinfo_wayback"
+ },
+ "DLGS": {
+  "division": "Tinsukia",
+  "elevation": "101",
+  "iri_id": "11414",
+  "snapshot_ts": "20220125195702",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "DMWP": {
+  "elevation": "258",
+  "iri_id": "10104",
+  "snapshot_ts": "20130426080217",
+  "source": "indiarailinfo_wayback"
+ },
+ "DNC": {
+  "category": "NSG-6",
+  "division": "Guntakal",
+  "elevation": "476",
+  "iri_id": "3298",
+  "platforms": "2",
+  "snapshot_ts": "20240522205239",
+  "source": "indiarailinfo_wayback",
+  "state": "Andhra Pradesh",
+  "type": "Regular",
+  "zone": "SCR"
+ },
+ "DNGD": {
+  "category": "HG-3",
+  "division": "Mumbai",
+  "iri_id": "6814",
+  "platforms": "1",
+  "snapshot_ts": "20240418173752",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "DNZ": {
+  "division": "Nagpur",
+  "elevation": "284",
+  "iri_id": "197",
+  "snapshot_ts": "20220627020042",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "DOLK": {
+  "division": "Mumbai",
+  "elevation": "10",
+  "iri_id": "3531",
+  "platforms": "1",
+  "snapshot_ts": "20240530111420",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "DPF": {
+  "division": "Waltair",
+  "iri_id": "2015",
+  "snapshot_ts": "20260112082117",
+  "source": "indiarailinfo_wayback",
+  "type": "Regular"
+ },
+ "DPO": {
+  "iri_id": "8069",
+  "snapshot_ts": "20130530180727",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "DQS": {
+  "division": "Dhanbad",
+  "elevation": "223",
+  "iri_id": "8071",
+  "snapshot_ts": "20190407034026",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "DRE": {
+  "elevation": "238",
+  "iri_id": "8072",
+  "snapshot_ts": "20130423125339",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "DRRN": {
+  "division": "Ratlam",
+  "elevation": "473",
+  "iri_id": "8076",
+  "snapshot_ts": "20211020063035",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "DSAP": {
+  "category": "NSG-4",
+  "division": "Delhi",
+  "iri_id": "10056",
+  "platforms": "4",
+  "snapshot_ts": "20241212143507",
+  "source": "indiarailinfo_wayback",
+  "state": "Delhi NCT",
+  "type": "Junction",
+  "zone": "NR"
+ },
+ "DSBP": {
+  "division": "Delhi",
+  "iri_id": "10056",
+  "snapshot_ts": "20210928023520",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "DSHI": {
+  "iri_id": "8078",
+  "snapshot_ts": "20231207155343",
+  "source": "indiarailinfo_wayback",
+  "state": "Karnataka",
+  "type": "Regular",
+  "zone": "SWR"
+ },
+ "DSLP": {
+  "division": "Ahmedabad",
+  "iri_id": "8079",
+  "snapshot_ts": "20190330000020",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "DSRD": {
+  "category": "NSG-6",
+  "division": "Vadodara",
+  "elevation": "64",
+  "iri_id": "10947",
+  "platforms": "1",
+  "snapshot_ts": "20250125090842",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "DUGD": {
+  "division": "Dhanbad",
+  "elevation": "197",
+  "iri_id": "10792",
+  "snapshot_ts": "20231210020218",
+  "source": "indiarailinfo_wayback",
+  "state": "Jharkhand",
+  "type": "Regular",
+  "zone": "ECR"
+ },
+ "DUH": {
+  "elevation": "972",
+  "iri_id": "8092",
+  "snapshot_ts": "20180509220623",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "DV": {
+  "division": "Rajkot",
+  "elevation": "65",
+  "iri_id": "8097",
+  "snapshot_ts": "20210619181829",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "DVBH": {
+  "elevation": "273",
+  "iri_id": "9989",
+  "snapshot_ts": "20130130181341",
+  "source": "indiarailinfo_wayback"
+ },
+ "DVY": {
+  "elevation": "34",
+  "iri_id": "8099",
+  "snapshot_ts": "20130425125029",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "DWF": {
+  "elevation": "666",
+  "iri_id": "8101",
+  "snapshot_ts": "20220529022049",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "DWJN": {
+  "division": "Mumbai Chhatrapati Shivaji Terminus",
+  "elevation": "2",
+  "iri_id": "8102",
+  "snapshot_ts": "20160229001634",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "DYS": {
+  "elevation": "82",
+  "iri_id": "8106",
+  "snapshot_ts": "20130425004905",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "EC28": {
+  "division": "Danapur",
+  "elevation": "112",
+  "iri_id": "10266",
+  "snapshot_ts": "20190417160132",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "EC31": {
+  "division": "Danapur",
+  "elevation": "51",
+  "iri_id": "10282",
+  "snapshot_ts": "20210610172301",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "EM": {
+  "division": "Varanasi",
+  "elevation": "62",
+  "iri_id": "936",
+  "snapshot_ts": "20190419113510",
+  "source": "indiarailinfo_wayback",
+  "zone": "NER"
+ },
+ "ENBG": {
+  "division": "Ahmedabad",
+  "elevation": "77",
+  "iri_id": "10251",
+  "snapshot_ts": "20250826140344",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "EOC": {
+  "elevation": "80",
+  "iri_id": "10064",
+  "snapshot_ts": "20130423183032",
+  "source": "indiarailinfo_wayback"
+ },
+ "EOCM": {
+  "division": "Danapur",
+  "elevation": "80",
+  "iri_id": "9992",
+  "snapshot_ts": "20220527194618",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "EPR": {
+  "division": "Mumbai",
+  "elevation": "4",
+  "iri_id": "8114",
+  "snapshot_ts": "20150820075546",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "ERG": {
+  "elevation": "8",
+  "iri_id": "11672",
+  "snapshot_ts": "20210412025811",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "ERSC": {
+  "elevation": "4",
+  "iri_id": "10079",
+  "snapshot_ts": "20130424100120",
+  "source": "indiarailinfo_wayback"
+ },
+ "ERSD": {
+  "elevation": "4",
+  "iri_id": "10078",
+  "snapshot_ts": "20130424134713",
+  "source": "indiarailinfo_wayback"
+ },
+ "ESC": {
+  "division": "Allahabad",
+  "elevation": "166",
+  "iri_id": "10024",
+  "snapshot_ts": "20170213084415",
+  "source": "indiarailinfo_wayback",
+  "zone": "NCR"
+ },
+ "ETB": {
+  "elevation": "320",
+  "iri_id": "10049",
+  "snapshot_ts": "20130424171308",
+  "source": "indiarailinfo_wayback"
+ },
+ "ETF": {
+  "elevation": "324",
+  "iri_id": "9985",
+  "snapshot_ts": "20130130155529",
+  "source": "indiarailinfo_wayback"
+ },
+ "ETYD": {
+  "division": "Asansol",
+  "elevation": "82",
+  "iri_id": "10959",
+  "snapshot_ts": "20251005070127",
+  "source": "indiarailinfo_wayback",
+  "state": "West Bengal",
+  "type": "Yard",
+  "zone": "ER"
+ },
+ "FOCM": {
+  "elevation": "84",
+  "iri_id": "333",
+  "snapshot_ts": "20210924111453",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "FOCS": {
+  "iri_id": "12839",
+  "snapshot_ts": "20220517201027",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "FRG": {
+  "iri_id": "8120",
+  "snapshot_ts": "20220811231325",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "GAHT": {
+  "elevation": "92",
+  "iri_id": "10199",
+  "snapshot_ts": "20211129094743",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "GANI": {
+  "elevation": "623",
+  "iri_id": "9636",
+  "snapshot_ts": "20130424122553",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "GCAB": {
+  "division": "Raipur",
+  "elevation": "307",
+  "iri_id": "10547",
+  "snapshot_ts": "20231122105049",
+  "source": "indiarailinfo_wayback",
+  "state": "Chhattisgarh",
+  "type": "Cabin",
+  "zone": "SECR"
+ },
+ "GDCR": {
+  "division": "Secunderabad",
+  "iri_id": "8135",
+  "snapshot_ts": "20210226022332",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "GGM": {
+  "division": "Ahmedabad",
+  "elevation": "45",
+  "iri_id": "2426",
+  "platforms": "2",
+  "snapshot_ts": "20240905165340",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "GGNP": {
+  "division": "Guntakal",
+  "elevation": "157",
+  "iri_id": "12237",
+  "snapshot_ts": "20190407101021",
+  "source": "indiarailinfo_wayback"
+ },
+ "GHER": {
+  "elevation": "152",
+  "iri_id": "8147",
+  "snapshot_ts": "20191115223210",
+  "source": "indiarailinfo_wayback"
+ },
+ "GHI": {
+  "division": "Vadodara",
+  "elevation": "108",
+  "iri_id": "8148",
+  "snapshot_ts": "20210510085758",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "GIMC": {
+  "elevation": "13",
+  "iri_id": "8153",
+  "snapshot_ts": "20130425125953",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "GIT": {
+  "division": "Pune",
+  "elevation": "555",
+  "iri_id": "8154",
+  "platforms": "1",
+  "snapshot_ts": "20240522182625",
+  "source": "indiarailinfo_wayback",
+  "state": "Maharashtra",
+  "type": "Yard",
+  "zone": "CR"
+ },
+ "GKPE": {
+  "division": "Lucknow NER",
+  "elevation": "84",
+  "iri_id": "10275",
+  "snapshot_ts": "20190407034913",
+  "source": "indiarailinfo_wayback",
+  "zone": "NER"
+ },
+ "GKPI": {
+  "division": "Secunderabad",
+  "elevation": "136",
+  "iri_id": "2786",
+  "snapshot_ts": "20220820002142",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "GLD": {
+  "elevation": "57",
+  "iri_id": "7179",
+  "snapshot_ts": "20130131201706",
+  "source": "indiarailinfo_wayback"
+ },
+ "GLE": {
+  "division": "Secunderabad",
+  "elevation": "116",
+  "iri_id": "8158",
+  "snapshot_ts": "20210805222552",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "GLV": {
+  "elevation": "623",
+  "iri_id": "0",
+  "snapshot_ts": "20250206171626",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "GMA": {
+  "category": "NSG-5",
+  "division": "Guntur",
+  "iri_id": "10597",
+  "platforms": "3",
+  "snapshot_ts": "20240531041952",
+  "source": "indiarailinfo_wayback",
+  "state": "Andhra Pradesh",
+  "type": "Regular",
+  "zone": "SCR"
+ },
+ "GMC": {
+  "iri_id": "10023",
+  "snapshot_ts": "20220529034246",
+  "source": "indiarailinfo_wayback",
+  "zone": "NCR"
+ },
+ "GME": {
+  "category": "NSG-6",
+  "division": "Vadodara",
+  "elevation": "44",
+  "iri_id": "5638",
+  "platforms": "1",
+  "snapshot_ts": "20240721214804",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "GMK": {
+  "division": "Alipur Duar",
+  "elevation": "164",
+  "iri_id": "8164",
+  "snapshot_ts": "20210906012732",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "GMMG": {
+  "division": "Adra",
+  "iri_id": "10122",
+  "platforms": "1",
+  "snapshot_ts": "20230605223904",
+  "source": "indiarailinfo_wayback",
+  "state": "West Bengal",
+  "type": "Junction",
+  "zone": "SER"
+ },
+ "GMZ": {
+  "elevation": "60",
+  "iri_id": "7566",
+  "snapshot_ts": "20130130230851",
+  "source": "indiarailinfo_wayback"
+ },
+ "GNAN": {
+  "division": "Lucknow NER",
+  "elevation": "111",
+  "iri_id": "9935",
+  "snapshot_ts": "20190419013504",
+  "source": "indiarailinfo_wayback",
+  "zone": "NER"
+ },
+ "GNCN": {
+  "division": "Kota",
+  "iri_id": "10141",
+  "snapshot_ts": "20240907003908",
+  "source": "indiarailinfo_wayback",
+  "state": "Rajasthan",
+  "type": "Cabin",
+  "zone": "WCR"
+ },
+ "GNDI": {
+  "division": "Jabalpur",
+  "elevation": "400",
+  "iri_id": "8168",
+  "snapshot_ts": "20130601044025",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "GNGR": {
+  "division": "Firozpur",
+  "elevation": "251",
+  "iri_id": "5533",
+  "snapshot_ts": "20220820025046",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "GNPT": {
+  "division": "Vadodara",
+  "iri_id": "3174",
+  "snapshot_ts": "20220528160611",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "GNV": {
+  "division": "Mumbai",
+  "elevation": "41",
+  "iri_id": "6807",
+  "snapshot_ts": "20220127091735",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "GOPL": {
+  "elevation": "601",
+  "iri_id": "4162",
+  "snapshot_ts": "20130430234817",
+  "source": "indiarailinfo_wayback"
+ },
+ "GPDE": {
+  "division": "Guntur",
+  "iri_id": "5196",
+  "snapshot_ts": "20210921051712",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "GPRW": {
+  "elevation": "552",
+  "iri_id": "9679",
+  "snapshot_ts": "20130522060415",
+  "source": "indiarailinfo_wayback"
+ },
+ "GPT": {
+  "elevation": "56",
+  "iri_id": "12311",
+  "snapshot_ts": "20210414173300",
+  "source": "indiarailinfo_wayback"
+ },
+ "GPW": {
+  "division": "Firozpur",
+  "iri_id": "8185",
+  "snapshot_ts": "20220924094340",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "GQLN": {
+  "division": "Kota",
+  "elevation": "247",
+  "iri_id": "10179",
+  "snapshot_ts": "20190417003115",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "GQLW": {
+  "elevation": "249",
+  "iri_id": "9979",
+  "snapshot_ts": "20130131014131",
+  "source": "indiarailinfo_wayback"
+ },
+ "GRPA": {
+  "elevation": "44",
+  "iri_id": "4102",
+  "snapshot_ts": "20130718181129",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "GRTA": {
+  "division": "Vadodara",
+  "elevation": "97",
+  "iri_id": "8199",
+  "snapshot_ts": "20211027141240",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "GRV": {
+  "division": "Firozpur",
+  "elevation": "226",
+  "iri_id": "8200",
+  "snapshot_ts": "20210919102532",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "GTG": {
+  "division": "Alipur Duar",
+  "elevation": "35",
+  "iri_id": "8205",
+  "snapshot_ts": "20211020074529",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "GTLW": {
+  "elevation": "450",
+  "iri_id": "8208",
+  "snapshot_ts": "20130131193012",
+  "source": "indiarailinfo_wayback"
+ },
+ "GUL": {
+  "division": "Waltair",
+  "iri_id": "8211",
+  "snapshot_ts": "20210419052843",
+  "source": "indiarailinfo_wayback"
+ },
+ "GUSB": {
+  "division": "Ahmedabad",
+  "elevation": "83",
+  "iri_id": "10249",
+  "snapshot_ts": "20190417152546",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "GVMH": {
+  "division": "Vijayawada",
+  "elevation": "7",
+  "iri_id": "9411",
+  "snapshot_ts": "20160422024912",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "GVP": {
+  "division": "Secunderabad",
+  "elevation": "629",
+  "iri_id": "10313",
+  "snapshot_ts": "20190424070406",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "GWO": {
+  "division": "Jhansi",
+  "elevation": "194",
+  "iri_id": "9620",
+  "snapshot_ts": "20170110102626",
+  "source": "indiarailinfo_wayback",
+  "zone": "NCR"
+ },
+ "GYJ": {
+  "elevation": "374",
+  "iri_id": "10065",
+  "snapshot_ts": "20130424180954",
+  "source": "indiarailinfo_wayback"
+ },
+ "H": {
+  "division": "Danapur",
+  "elevation": "69",
+  "iri_id": "12568",
+  "snapshot_ts": "20210124133730",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "HCAB": {
+  "division": "Raipur",
+  "elevation": "302",
+  "iri_id": "10541",
+  "snapshot_ts": "20160402062350",
+  "source": "indiarailinfo_wayback",
+  "zone": "SECR"
+ },
+ "HFG": {
+  "elevation": "580",
+  "iri_id": "1035",
+  "snapshot_ts": "20130728054607",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "HIVR": {
+  "elevation": "353",
+  "iri_id": "9898",
+  "snapshot_ts": "20130501230331",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "HLL": {
+  "division": "Vadodara",
+  "elevation": "108",
+  "iri_id": "8237",
+  "snapshot_ts": "20170115062526",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "HLTS": {
+  "division": "Secunderabad",
+  "elevation": "427",
+  "iri_id": "9804",
+  "snapshot_ts": "20210307133201",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "HMB": {
+  "elevation": "462",
+  "iri_id": "10240",
+  "snapshot_ts": "20220125031009",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "HNC": {
+  "division": "Ambala",
+  "iri_id": "8240",
+  "snapshot_ts": "20251223162257",
+  "source": "indiarailinfo_wayback",
+  "state": "Uttar Pradesh",
+  "type": "Cabin",
+  "zone": "NR"
+ },
+ "HNU": {
+  "elevation": "471",
+  "iri_id": "8244",
+  "snapshot_ts": "20130131014538",
+  "source": "indiarailinfo_wayback"
+ },
+ "HPIL": {
+  "division": "Izzatnagar",
+  "iri_id": "12322",
+  "platforms": "1",
+  "snapshot_ts": "20240622163150",
+  "source": "indiarailinfo_wayback",
+  "state": "Uttarakhand",
+  "type": "Regular",
+  "zone": "NER"
+ },
+ "HPLB": {
+  "division": "Malda Town",
+  "elevation": "42",
+  "iri_id": "10553",
+  "snapshot_ts": "20201026024032",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "HRD": {
+  "elevation": "262",
+  "iri_id": "1583",
+  "snapshot_ts": "20130519080423",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "HSJ": {
+  "category": "SG-3",
+  "division": "Secunderabad",
+  "elevation": "543",
+  "iri_id": "1018",
+  "platforms": "2",
+  "snapshot_ts": "20240719232653",
+  "source": "indiarailinfo_wayback",
+  "state": "Telangana",
+  "type": "Regular",
+  "zone": "SCR"
+ },
+ "HTA": {
+  "division": "Katihar",
+  "iri_id": "8259",
+  "snapshot_ts": "20200223115154",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "HTR": {
+  "division": "Malda Town",
+  "elevation": "52",
+  "iri_id": "10356",
+  "snapshot_ts": "20210608132732",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "HWHG": {
+  "division": "Howrah",
+  "iri_id": "8262",
+  "snapshot_ts": "20240618064733",
+  "source": "indiarailinfo_wayback",
+  "state": "West Bengal",
+  "type": "Cabin",
+  "zone": "ER"
+ },
+ "HXR": {
+  "division": "Mumbai",
+  "elevation": "15",
+  "iri_id": "8265",
+  "platforms": "2",
+  "snapshot_ts": "20240906173153",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Abandoned",
+  "zone": "WR"
+ },
+ "HZH": {
+  "division": "Asansol",
+  "elevation": "93",
+  "iri_id": "8266",
+  "snapshot_ts": "20220521042808",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "HZME": {
+  "division": "Dhanbad Departures Arrivals",
+  "elevation": "610",
+  "iri_id": "10614",
+  "snapshot_ts": "20150222003348",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "HZN": {
+  "division": "Moradabad",
+  "elevation": "202",
+  "iri_id": "5572",
+  "snapshot_ts": "20190404004905",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "ICBN": {
+  "iri_id": "12435",
+  "snapshot_ts": "20210624101828",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "IDGH": {
+  "division": "Bhopal",
+  "iri_id": "7162",
+  "snapshot_ts": "20210723182703",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "INDM": {
+  "division": "Ratlam",
+  "elevation": "558",
+  "iri_id": "3690",
+  "snapshot_ts": "20220922091503",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "IPPN": {
+  "elevation": "8",
+  "iri_id": "8275",
+  "snapshot_ts": "20130130155514",
+  "source": "indiarailinfo_wayback"
+ },
+ "IPT": {
+  "division": "MGR Chennai",
+  "elevation": "88",
+  "iri_id": "10487",
+  "snapshot_ts": "20210307095221",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "ITKL": {
+  "elevation": "447",
+  "iri_id": "8277",
+  "snapshot_ts": "20210924161658",
+  "source": "indiarailinfo_wayback"
+ },
+ "ITMA": {
+  "elevation": "324",
+  "iri_id": "10004",
+  "snapshot_ts": "20130131191552",
+  "source": "indiarailinfo_wayback"
+ },
+ "ITRN": {
+  "division": "Nagpur",
+  "elevation": "304",
+  "iri_id": "10559",
+  "snapshot_ts": "20190415065016",
+  "source": "indiarailinfo_wayback",
+  "zone": "SECR"
+ },
+ "IVL": {
+  "elevation": "78",
+  "iri_id": "8280",
+  "snapshot_ts": "20130424130518",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "JAS": {
+  "division": "Bhavnagar Para",
+  "elevation": "207",
+  "iri_id": "8282",
+  "snapshot_ts": "20210620231036",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "JBH": {
+  "division": "Rangiya",
+  "elevation": "81",
+  "iri_id": "8285",
+  "snapshot_ts": "20210609110227",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "JBSR": {
+  "division": "Vadodara",
+  "elevation": "14",
+  "iri_id": "8286",
+  "snapshot_ts": "20211025102421",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "JD": {
+  "division": "Vadodara",
+  "elevation": "54",
+  "iri_id": "8289",
+  "snapshot_ts": "20210730103929",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "JDK": {
+  "division": "Firozpur",
+  "elevation": "223",
+  "iri_id": "5506",
+  "snapshot_ts": "20220518173230",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "JGI": {
+  "division": "Vadodara",
+  "elevation": "18",
+  "iri_id": "6867",
+  "snapshot_ts": "20210301012109",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "JGX": {
+  "division": "Ranchi",
+  "elevation": "552",
+  "iri_id": "5946",
+  "snapshot_ts": "20220528131050",
+  "source": "indiarailinfo_wayback",
+  "zone": "SER"
+ },
+ "JHP": {
+  "division": "Nagpur",
+  "elevation": "410",
+  "iri_id": "13",
+  "snapshot_ts": "20210215195316",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "JHSA": {
+  "iri_id": "10032",
+  "snapshot_ts": "20210124134107",
+  "source": "indiarailinfo_wayback",
+  "zone": "NCR"
+ },
+ "JKMH": {
+  "elevation": "83",
+  "iri_id": "10610",
+  "snapshot_ts": "20211016125815",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "JMB": {
+  "division": "Vadodara",
+  "iri_id": "10955",
+  "snapshot_ts": "20220125121141",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "JMBC": {
+  "division": "Vadodara",
+  "elevation": "15",
+  "iri_id": "6443",
+  "snapshot_ts": "20210724120550",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "JMKL": {
+  "elevation": "471",
+  "iri_id": "3224",
+  "snapshot_ts": "20130523043146",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "JMX": {
+  "elevation": "204",
+  "iri_id": "9573",
+  "snapshot_ts": "20130423214545",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "JN": {
+  "division": "Ahmedabad",
+  "elevation": "23",
+  "iri_id": "6971",
+  "snapshot_ts": "20210924193043",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "JONA": {
+  "elevation": "470",
+  "iri_id": "7375",
+  "snapshot_ts": "20130424001955",
+  "source": "indiarailinfo_wayback"
+ },
+ "JRI": {
+  "division": "Dhanbad",
+  "elevation": "187",
+  "iri_id": "2632",
+  "snapshot_ts": "20170315192908",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "JRV": {
+  "division": "Vadodara",
+  "elevation": "60",
+  "iri_id": "5636",
+  "platforms": "1",
+  "snapshot_ts": "20240422104214",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "JRWN": {
+  "category": "HG-3",
+  "division": "Bhusaval",
+  "elevation": "343",
+  "iri_id": "5669",
+  "platforms": "2",
+  "snapshot_ts": "20240720185941",
+  "source": "indiarailinfo_wayback",
+  "state": "Madhya Pradesh",
+  "type": "Regular",
+  "zone": "CR"
+ },
+ "JSL": {
+  "division": "Firozpur",
+  "elevation": "254",
+  "iri_id": "10047",
+  "snapshot_ts": "20210422180821",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "JSLE": {
+  "division": "Mumbai CSM Terminus",
+  "iri_id": "12175",
+  "snapshot_ts": "20230527015638",
+  "source": "indiarailinfo_wayback",
+  "state": "Maharashtra",
+  "type": "Regular",
+  "zone": "CR"
+ },
+ "JSOR": {
+  "division": "Sealdah",
+  "elevation": "6",
+  "iri_id": "9539",
+  "snapshot_ts": "20170326043041",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "JSPN": {
+  "division": "Ambala",
+  "elevation": "261",
+  "iri_id": "10258",
+  "snapshot_ts": "20210523151118",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "JSRY": {
+  "division": "Chakradharpur",
+  "elevation": "224",
+  "iri_id": "10252",
+  "snapshot_ts": "20160221083821",
+  "source": "indiarailinfo_wayback",
+  "zone": "SER"
+ },
+ "JTSR": {
+  "division": "Delhi",
+  "elevation": "246",
+  "iri_id": "10323",
+  "snapshot_ts": "20210918204938",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "JTT": {
+  "division": "Mumbai CSM Terminus",
+  "iri_id": "10096",
+  "snapshot_ts": "20220820025816",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "JTX": {
+  "elevation": "25",
+  "iri_id": "6973",
+  "snapshot_ts": "20130425144910",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "JUYA": {
+  "division": "Kota",
+  "iri_id": "10291",
+  "snapshot_ts": "20210624122442",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "KADH": {
+  "elevation": "93",
+  "iri_id": "10603",
+  "platforms": "1",
+  "snapshot_ts": "20240623221107",
+  "source": "indiarailinfo_wayback",
+  "state": "Bihar",
+  "type": "Regular",
+  "zone": "ECR"
+ },
+ "KADM": {
+  "division": "Guntur",
+  "iri_id": "8304",
+  "snapshot_ts": "20170214101132",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "KADR": {
+  "division": "Ahmedabad",
+  "elevation": "218",
+  "iri_id": "6505",
+  "snapshot_ts": "20220924100748",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KAMU": {
+  "division": "Madurai",
+  "iri_id": "8306",
+  "snapshot_ts": "20210918073339",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "KAND": {
+  "division": "Ahmedabad",
+  "elevation": "6",
+  "iri_id": "8307",
+  "snapshot_ts": "20210922044829",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KANL": {
+  "division": "Asansol",
+  "elevation": "41",
+  "iri_id": "10660",
+  "snapshot_ts": "20151105053400",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "KATR": {
+  "division": "Ahmedabad",
+  "elevation": "43",
+  "iri_id": "6884",
+  "snapshot_ts": "20191114183047",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KAVI": {
+  "division": "Vadodara",
+  "elevation": "14",
+  "iri_id": "6440",
+  "platforms": "1",
+  "snapshot_ts": "20241205134213",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Abandoned",
+  "zone": "WR"
+ },
+ "KBC": {
+  "division": "Danapur",
+  "elevation": "51",
+  "iri_id": "8314",
+  "snapshot_ts": "20170222084126",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "KBGN": {
+  "division": "Nagpur",
+  "elevation": "293",
+  "iri_id": "6838",
+  "snapshot_ts": "20220701065719",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "KCAB": {
+  "division": "Chakradharpur",
+  "iri_id": "9938",
+  "snapshot_ts": "20210917035121",
+  "source": "indiarailinfo_wayback",
+  "zone": "SER"
+ },
+ "KCB": {
+  "division": "Solapur",
+  "elevation": "554",
+  "iri_id": "2859",
+  "snapshot_ts": "20190407035011",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "KCCN": {
+  "elevation": "246",
+  "iri_id": "10138",
+  "snapshot_ts": "20130819162344",
+  "source": "indiarailinfo_wayback"
+ },
+ "KCHA": {
+  "division": "Ahmedabad",
+  "elevation": "51",
+  "iri_id": "8319",
+  "snapshot_ts": "20211022023002",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KCNR": {
+  "elevation": "492",
+  "iri_id": "3227",
+  "snapshot_ts": "20130523032411",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KDGL": {
+  "division": "Guntur",
+  "iri_id": "12226",
+  "snapshot_ts": "20220125012603",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "KDLP": {
+  "division": "Ahmedabad",
+  "iri_id": "8327",
+  "snapshot_ts": "20250826061214",
+  "source": "indiarailinfo_wayback",
+  "type": "Port",
+  "zone": "WR"
+ },
+ "KDRL": {
+  "elevation": "112",
+  "iri_id": "8332",
+  "snapshot_ts": "20130425043507",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "KDUH": {
+  "division": "Vijayawada",
+  "iri_id": "12437",
+  "snapshot_ts": "20211024165837",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "KGFE": {
+  "division": "Moradabad",
+  "elevation": "194",
+  "iri_id": "10060",
+  "snapshot_ts": "20240910165754",
+  "source": "indiarailinfo_wayback",
+  "state": "Uttar Pradesh",
+  "type": "Cabin",
+  "zone": "NR"
+ },
+ "KGFR": {
+  "elevation": "199",
+  "iri_id": "4203",
+  "snapshot_ts": "20121021192201",
+  "source": "indiarailinfo_wayback"
+ },
+ "KGPW": {
+  "division": "Kharagpur",
+  "elevation": "52",
+  "iri_id": "10842",
+  "snapshot_ts": "20160508060047",
+  "source": "indiarailinfo_wayback",
+  "zone": "SER"
+ },
+ "KGW": {
+  "elevation": "515",
+  "iri_id": "3139",
+  "snapshot_ts": "20191014161733",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "KHPA": {
+  "division": "Nagpur",
+  "elevation": "314",
+  "iri_id": "8355",
+  "snapshot_ts": "20190416104729",
+  "source": "indiarailinfo_wayback",
+  "zone": "SECR"
+ },
+ "KHRS": {
+  "division": "Rajkot",
+  "elevation": "21",
+  "iri_id": "4209",
+  "snapshot_ts": "20191021003554",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KHST": {
+  "elevation": "648",
+  "iri_id": "1424",
+  "snapshot_ts": "20210621074538",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "KHXB": {
+  "elevation": "16",
+  "iri_id": "6976",
+  "snapshot_ts": "20130425162635",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KIRB": {
+  "division": "Katihar",
+  "iri_id": "9964",
+  "snapshot_ts": "20200223115154",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "KJMG": {
+  "elevation": "5",
+  "iri_id": "8363",
+  "snapshot_ts": "20130131191604",
+  "source": "indiarailinfo_wayback"
+ },
+ "KKEC": {
+  "elevation": "50",
+  "iri_id": "8369",
+  "snapshot_ts": "20130130170111",
+  "source": "indiarailinfo_wayback"
+ },
+ "KLKD": {
+  "division": "Vadodara",
+  "elevation": "133",
+  "iri_id": "10329",
+  "snapshot_ts": "20210809080116",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KLKH": {
+  "elevation": "40",
+  "iri_id": "10241",
+  "snapshot_ts": "20210613103011",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "KLMJ": {
+  "division": "Ambala",
+  "elevation": "249",
+  "iri_id": "8383",
+  "snapshot_ts": "20220628065003",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "KLN": {
+  "elevation": "9",
+  "iri_id": "11024",
+  "snapshot_ts": "20170222072328",
+  "source": "indiarailinfo_wayback",
+  "zone": "BR"
+ },
+ "KLNC": {
+  "division": "Tiruchchirappalli",
+  "elevation": "28",
+  "iri_id": "8384",
+  "snapshot_ts": "20190404010914",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "KLNJ": {
+  "elevation": "9",
+  "iri_id": "11024",
+  "snapshot_ts": "20200216154051",
+  "source": "indiarailinfo_wayback",
+  "zone": "BR"
+ },
+ "KLRD": {
+  "elevation": "59",
+  "iri_id": "6483",
+  "snapshot_ts": "20130423122848",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KLVR": {
+  "elevation": "385",
+  "iri_id": "9894",
+  "snapshot_ts": "20130502071836",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "KMB": {
+  "category": "HG-3",
+  "division": "Mumbai",
+  "elevation": "107",
+  "iri_id": "7347",
+  "platforms": "1",
+  "snapshot_ts": "20241205141136",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "KMDH": {
+  "division": "Sealdah",
+  "elevation": "5",
+  "iri_id": "10699",
+  "snapshot_ts": "20170209121428",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "KMLP": {
+  "division": "Vijayawada",
+  "iri_id": "10067",
+  "platforms": "1",
+  "snapshot_ts": "20240916121040",
+  "source": "indiarailinfo_wayback",
+  "state": "Andhra Pradesh",
+  "type": "Regular",
+  "zone": "SCR"
+ },
+ "KMPS": {
+  "iri_id": "12646",
+  "snapshot_ts": "20240906205102",
+  "source": "indiarailinfo_wayback",
+  "state": "Karnataka",
+  "type": "Siding",
+  "zone": "SWR"
+ },
+ "KMPT": {
+  "elevation": "283",
+  "iri_id": "10069",
+  "snapshot_ts": "20240907235244",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "KNDR": {
+  "division": "Vadodara",
+  "elevation": "25",
+  "iri_id": "3173",
+  "snapshot_ts": "20211205123005",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KNGM": {
+  "division": "Vadodara",
+  "elevation": "15",
+  "iri_id": "6441",
+  "snapshot_ts": "20220517005904",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KNGT": {
+  "elevation": "257",
+  "iri_id": "5416",
+  "snapshot_ts": "20130130191516",
+  "source": "indiarailinfo_wayback"
+ },
+ "KNKD": {
+  "iri_id": "10771",
+  "snapshot_ts": "20210613033251",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "KNKP": {
+  "elevation": "622",
+  "iri_id": "10290",
+  "snapshot_ts": "20210512085807",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "KNRA": {
+  "division": "Bhopal",
+  "elevation": "424",
+  "iri_id": "8420",
+  "snapshot_ts": "20210724164105",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "KNTR": {
+  "division": "Vadodara",
+  "elevation": "17",
+  "iri_id": "8422",
+  "snapshot_ts": "20200928094520",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KNWS": {
+  "division": "Bhopal",
+  "iri_id": "8424",
+  "snapshot_ts": "20130510011050",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "KOH": {
+  "division": "Vadodara",
+  "elevation": "15",
+  "iri_id": "10955",
+  "snapshot_ts": "20220528044848",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KOKG": {
+  "division": "MGR Chennai",
+  "elevation": "3",
+  "iri_id": "8429",
+  "snapshot_ts": "20230905062500",
+  "source": "indiarailinfo_wayback",
+  "state": "Tamil Nadu",
+  "type": "Regular",
+  "zone": "SR"
+ },
+ "KOM": {
+  "division": "Tiruchchirappalli",
+  "elevation": "11",
+  "iri_id": "8433",
+  "snapshot_ts": "20190418020024",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "KORA": {
+  "division": "Vadodara",
+  "iri_id": "6442",
+  "snapshot_ts": "20220528035919",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KORL": {
+  "division": "Vadodara",
+  "elevation": "19",
+  "iri_id": "7121",
+  "snapshot_ts": "20190404010456",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KOVH": {
+  "division": "Vijayawada",
+  "elevation": "11",
+  "iri_id": "9404",
+  "snapshot_ts": "20160422062702",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "KPH": {
+  "division": "Guntur",
+  "elevation": "108",
+  "iri_id": "8437",
+  "snapshot_ts": "20160730172742",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "KPHI": {
+  "elevation": "293",
+  "iri_id": "7453",
+  "snapshot_ts": "20160810111544",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "KPM": {
+  "division": "Madurai",
+  "elevation": "70",
+  "iri_id": "2545",
+  "snapshot_ts": "20190401122115",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "KQX": {
+  "elevation": "76",
+  "iri_id": "8442",
+  "snapshot_ts": "20130423232600",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "KRAP": {
+  "division": "Vijayawada",
+  "elevation": "7",
+  "iri_id": "10360",
+  "snapshot_ts": "20211201114305",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "KRBR": {
+  "category": "NSG-6",
+  "division": "Rangiya",
+  "elevation": "50",
+  "iri_id": "11940",
+  "platforms": "3",
+  "snapshot_ts": "20240615171206",
+  "source": "indiarailinfo_wayback",
+  "state": "Assam",
+  "type": "Regular",
+  "zone": "NFR"
+ },
+ "KRCA": {
+  "division": "Vadodara",
+  "elevation": "38",
+  "iri_id": "8446",
+  "snapshot_ts": "20240907100037",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Yard",
+  "zone": "WR"
+ },
+ "KRGA": {
+  "division": "Rajkot",
+  "iri_id": "4227",
+  "snapshot_ts": "20220524143906",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KRGN": {
+  "division": "Nagpur",
+  "iri_id": "10575",
+  "snapshot_ts": "20220924002121",
+  "source": "indiarailinfo_wayback",
+  "zone": "SECR"
+ },
+ "KRMY": {
+  "division": "Vadodara",
+  "elevation": "48",
+  "iri_id": "8451",
+  "snapshot_ts": "20230922073214",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "KRO": {
+  "division": "Bhopal",
+  "iri_id": "2207",
+  "snapshot_ts": "20190404010614",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "KRPA": {
+  "elevation": "40",
+  "iri_id": "7503",
+  "snapshot_ts": "20130509164341",
+  "source": "indiarailinfo_wayback"
+ },
+ "KRRH": {
+  "elevation": "51",
+  "iri_id": "7604",
+  "snapshot_ts": "20130512115140",
+  "source": "indiarailinfo_wayback"
+ },
+ "KRTLA": {
+  "division": "Secunderabad",
+  "elevation": "296",
+  "iri_id": "12054",
+  "snapshot_ts": "20170126205432",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "KSAI": {
+  "division": "Vadodara",
+  "elevation": "32",
+  "iri_id": "8458",
+  "snapshot_ts": "20190420010519",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KSGL": {
+  "elevation": "33",
+  "iri_id": "5342",
+  "snapshot_ts": "20130424195125",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "KSJF": {
+  "division": "Izzatnagar",
+  "elevation": "174",
+  "iri_id": "7060",
+  "snapshot_ts": "20191213105219",
+  "source": "indiarailinfo_wayback",
+  "zone": "NER"
+ },
+ "KSLA": {
+  "division": "Nagpur",
+  "elevation": "410",
+  "iri_id": "8464",
+  "snapshot_ts": "20191115223538",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "KSRK": {
+  "elevation": "162",
+  "iri_id": "5610",
+  "snapshot_ts": "20121021191845",
+  "source": "indiarailinfo_wayback"
+ },
+ "KTCR": {
+  "division": "Guntakal",
+  "iri_id": "138",
+  "snapshot_ts": "20211028214804",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "KTDA": {
+  "division": "Rajkot",
+  "elevation": "76",
+  "iri_id": "8471",
+  "snapshot_ts": "20210127211556",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KTGN": {
+  "division": "Firozpur",
+  "elevation": "237",
+  "iri_id": "344",
+  "snapshot_ts": "20201018223150",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "KTKU": {
+  "elevation": "63",
+  "iri_id": "10077",
+  "snapshot_ts": "20220528165001",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "KTSC": {
+  "elevation": "256",
+  "iri_id": "10137",
+  "snapshot_ts": "20130819212754",
+  "source": "indiarailinfo_wayback"
+ },
+ "KTZ": {
+  "elevation": "325",
+  "iri_id": "5863",
+  "snapshot_ts": "20130131191111",
+  "source": "indiarailinfo_wayback"
+ },
+ "KUCH": {
+  "elevation": "595",
+  "iri_id": "9851",
+  "platforms": "1",
+  "snapshot_ts": "20240622151126",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "KUTR": {
+  "elevation": "112",
+  "iri_id": "8487",
+  "snapshot_ts": "20130522123813",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "KUX": {
+  "division": "Nagpur",
+  "elevation": "761",
+  "iri_id": "3432",
+  "snapshot_ts": "20190919164844",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "KUY": {
+  "elevation": "292",
+  "iri_id": "6589",
+  "snapshot_ts": "20130130180904",
+  "source": "indiarailinfo_wayback"
+ },
+ "KVO": {
+  "division": "Mumbai",
+  "elevation": "97",
+  "iri_id": "6813",
+  "platforms": "1",
+  "snapshot_ts": "20240303031737",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "KWF": {
+  "elevation": "20",
+  "iri_id": "5330",
+  "snapshot_ts": "20130424120649",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "KWKC": {
+  "division": "Ranchi",
+  "iri_id": "8498",
+  "snapshot_ts": "20220808221932",
+  "source": "indiarailinfo_wayback",
+  "zone": "SER"
+ },
+ "KWT": {
+  "division": "Ambala",
+  "iri_id": "8499",
+  "snapshot_ts": "20211019123937",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "KXR": {
+  "division": "Samastipur",
+  "elevation": "65",
+  "iri_id": "1924",
+  "snapshot_ts": "20210914110530",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "KXZ": {
+  "division": "Rajkot",
+  "elevation": "42",
+  "iri_id": "8505",
+  "snapshot_ts": "20220815161743",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KYR": {
+  "elevation": "173",
+  "iri_id": "8510",
+  "snapshot_ts": "20130424121255",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "KYSB": {
+  "division": "Ahmedabad",
+  "elevation": "85",
+  "iri_id": "10248",
+  "snapshot_ts": "20211130101342",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KYSD": {
+  "division": "Ahmedabad",
+  "elevation": "85",
+  "iri_id": "10247",
+  "snapshot_ts": "20211130092443",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "KZJE": {
+  "elevation": "273",
+  "iri_id": "10068",
+  "snapshot_ts": "20130928071049",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "KZJF": {
+  "elevation": "267",
+  "iri_id": "10058",
+  "snapshot_ts": "20130424155938",
+  "source": "indiarailinfo_wayback"
+ },
+ "KZPB": {
+  "division": "Sealdah",
+  "elevation": "12",
+  "iri_id": "9670",
+  "platforms": "1",
+  "snapshot_ts": "20230716045410",
+  "source": "indiarailinfo_wayback",
+  "state": "West Bengal",
+  "type": "Regular",
+  "zone": "ER"
+ },
+ "LAC": {
+  "division": "Ajmer",
+  "elevation": "467",
+  "iri_id": "280",
+  "platforms": "1",
+  "snapshot_ts": "20240625110027",
+  "source": "indiarailinfo_wayback",
+  "state": "Rajasthan",
+  "type": "Regular",
+  "zone": "NWR"
+ },
+ "LATI": {
+  "division": "Bilaspur",
+  "elevation": "274",
+  "iri_id": "10186",
+  "snapshot_ts": "20211127161348",
+  "source": "indiarailinfo_wayback",
+  "zone": "SECR"
+ },
+ "LBH": {
+  "elevation": "116",
+  "iri_id": "8518",
+  "snapshot_ts": "20130130231004",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "LCAB": {
+  "division": "Asansol",
+  "elevation": "79",
+  "iri_id": "10960",
+  "snapshot_ts": "20251005070529",
+  "source": "indiarailinfo_wayback",
+  "state": "West Bengal",
+  "type": "Cabin",
+  "zone": "ER"
+ },
+ "LFG": {
+  "elevation": "479",
+  "iri_id": "1033",
+  "snapshot_ts": "20130424103830",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "LGD": {
+  "division": "Secunderabad",
+  "iri_id": "7396",
+  "snapshot_ts": "20240910054708",
+  "source": "indiarailinfo_wayback",
+  "state": "Telangana",
+  "type": "Shed",
+  "zone": "SCR"
+ },
+ "LIN": {
+  "division": "Guntur",
+  "iri_id": "5197",
+  "snapshot_ts": "20210921062831",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "LJO": {
+  "elevation": "447",
+  "iri_id": "1037",
+  "snapshot_ts": "20130728091915",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "LKBR": {
+  "division": "Ratlam",
+  "elevation": "543",
+  "iri_id": "9936",
+  "snapshot_ts": "20210417140848",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "LKCB": {
+  "division": "Bilaspur",
+  "iri_id": "12296",
+  "snapshot_ts": "20211127161321",
+  "source": "indiarailinfo_wayback",
+  "zone": "SECR"
+ },
+ "LKJN": {
+  "division": "Allahabad",
+  "elevation": "98",
+  "iri_id": "9977",
+  "snapshot_ts": "20200215151701",
+  "source": "indiarailinfo_wayback",
+  "zone": "NCR"
+ },
+ "LKOY": {
+  "division": "Lucknow Charbagh NR",
+  "elevation": "125",
+  "iri_id": "10746",
+  "snapshot_ts": "20170408082043",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "LMB": {
+  "division": "Vadodara",
+  "iri_id": "7105",
+  "snapshot_ts": "20220924221540",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "LMGF": {
+  "division": "Lumding",
+  "iri_id": "10544",
+  "snapshot_ts": "20220516054022",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "LMGS": {
+  "elevation": "133",
+  "iri_id": "8548",
+  "snapshot_ts": "20130131005502",
+  "source": "indiarailinfo_wayback"
+ },
+ "LNJ": {
+  "division": "Ahmedabad",
+  "elevation": "95",
+  "iri_id": "8550",
+  "snapshot_ts": "20190417152543",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "LNKC": {
+  "division": "Chakradharpur",
+  "iri_id": "10557",
+  "snapshot_ts": "20211024193444",
+  "source": "indiarailinfo_wayback",
+  "zone": "SER"
+ },
+ "LNLX": {
+  "division": "Mumbai CSM Terminus",
+  "elevation": "621",
+  "iri_id": "11551",
+  "snapshot_ts": "20211227223749",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "LNQ": {
+  "division": "Moradabad",
+  "elevation": "151",
+  "iri_id": "8552",
+  "snapshot_ts": "20260111042405",
+  "source": "indiarailinfo_wayback",
+  "state": "Uttar Pradesh",
+  "type": "Regular",
+  "zone": "NR"
+ },
+ "LNV": {
+  "division": "Vadodara",
+  "elevation": "101",
+  "iri_id": "8553",
+  "snapshot_ts": "20251208090424",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Abandoned",
+  "zone": "WR"
+ },
+ "LPB": {
+  "elevation": "202",
+  "iri_id": "5458",
+  "snapshot_ts": "20130131004154",
+  "source": "indiarailinfo_wayback"
+ },
+ "LRJC": {
+  "elevation": "238",
+  "iri_id": "10083",
+  "snapshot_ts": "20130511071132",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "LTV": {
+  "elevation": "38",
+  "iri_id": "6018",
+  "snapshot_ts": "20130130165300",
+  "source": "indiarailinfo_wayback"
+ },
+ "MABG": {
+  "division": "Ratlam",
+  "elevation": "501",
+  "iri_id": "8568",
+  "snapshot_ts": "20160106004807",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "MALX": {
+  "division": "Ahmedabad",
+  "elevation": "7",
+  "iri_id": "10336",
+  "snapshot_ts": "20240531214458",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "MAND": {
+  "elevation": "66",
+  "iri_id": "4832",
+  "snapshot_ts": "20130424224755",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "MAV": {
+  "elevation": "49",
+  "iri_id": "3970",
+  "snapshot_ts": "20130617061533",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "MBWC": {
+  "division": "Moradabad",
+  "elevation": "196",
+  "iri_id": "8584",
+  "snapshot_ts": "20240622035156",
+  "source": "indiarailinfo_wayback",
+  "state": "Uttar Pradesh",
+  "type": "Cabin",
+  "zone": "NR"
+ },
+ "MCSK": {
+  "division": "Dhanbad",
+  "elevation": "389",
+  "iri_id": "10146",
+  "snapshot_ts": "20160507071156",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "MD": {
+  "division": "Ajmer",
+  "elevation": "467",
+  "iri_id": "279",
+  "platforms": "1",
+  "snapshot_ts": "20240528051923",
+  "source": "indiarailinfo_wayback",
+  "state": "Rajasthan",
+  "type": "Regular",
+  "zone": "NWR"
+ },
+ "MDNP": {
+  "division": "Malda Town",
+  "elevation": "179",
+  "iri_id": "10479",
+  "snapshot_ts": "20201018153858",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "MDPD": {
+  "division": "Guntur",
+  "elevation": "49",
+  "iri_id": "5198",
+  "snapshot_ts": "20210921062423",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "MDPLI": {
+  "division": "Secunderabad",
+  "elevation": "306",
+  "iri_id": "12053",
+  "snapshot_ts": "20170411103426",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "MDVE": {
+  "category": "NSG-2",
+  "division": "MGR Chennai",
+  "elevation": "85",
+  "iri_id": "2216",
+  "platforms": "8",
+  "snapshot_ts": "20240625144949",
+  "source": "indiarailinfo_wayback",
+  "state": "Tamil Nadu",
+  "type": "Junction",
+  "zone": "SR"
+ },
+ "MEG": {
+  "division": "Tinsukia",
+  "elevation": "101",
+  "iri_id": "3101",
+  "snapshot_ts": "20211021211901",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "MGLI": {
+  "division": "Nagpur",
+  "elevation": "262",
+  "iri_id": "7530",
+  "snapshot_ts": "20190419072208",
+  "source": "indiarailinfo_wayback",
+  "zone": "SECR"
+ },
+ "MGMY": {
+  "iri_id": "10005",
+  "snapshot_ts": "20130130230115",
+  "source": "indiarailinfo_wayback"
+ },
+ "MGO": {
+  "division": "Solapur",
+  "iri_id": "6720",
+  "snapshot_ts": "20190407035014",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "MGSJ": {
+  "division": "Salem",
+  "iri_id": "8613",
+  "snapshot_ts": "20240521111051",
+  "source": "indiarailinfo_wayback",
+  "state": "Tamil Nadu",
+  "type": "Junction",
+  "zone": "SR"
+ },
+ "MGTD": {
+  "elevation": "32",
+  "iri_id": "8615",
+  "snapshot_ts": "20130130170253",
+  "source": "indiarailinfo_wayback"
+ },
+ "MGX": {
+  "division": "Lumding",
+  "elevation": "529",
+  "iri_id": "1025",
+  "platforms": "2",
+  "snapshot_ts": "20231207131011",
+  "source": "indiarailinfo_wayback",
+  "state": "Assam",
+  "type": "Regular",
+  "zone": "NFR"
+ },
+ "MHLC": {
+  "division": "Mumbai CST",
+  "elevation": "414",
+  "iri_id": "10043",
+  "snapshot_ts": "20160710150208",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "MHSP": {
+  "division": "Howrah",
+  "iri_id": "8622",
+  "snapshot_ts": "20191010132605",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "MIB": {
+  "elevation": "309",
+  "iri_id": "8625",
+  "snapshot_ts": "20130130155259",
+  "source": "indiarailinfo_wayback"
+ },
+ "MIDP": {
+  "division": "Secunderabad",
+  "elevation": "403",
+  "iri_id": "12052",
+  "snapshot_ts": "20210123081634",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "MIG": {
+  "division": "Bhopal",
+  "elevation": "311",
+  "iri_id": "8626",
+  "snapshot_ts": "20210918054207",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "MKHS": {
+  "division": "Mughal Sarai",
+  "elevation": "104",
+  "iri_id": "10601",
+  "snapshot_ts": "20190401161102",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "MKY": {
+  "elevation": "76",
+  "iri_id": "4251",
+  "snapshot_ts": "20130512090728",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "MLDR": {
+  "division": "Tiruchchirappalli",
+  "elevation": "0",
+  "iri_id": "8641",
+  "snapshot_ts": "20210802175444",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "MLGT": {
+  "elevation": "471",
+  "iri_id": "3304",
+  "snapshot_ts": "20130501230505",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "MLH": {
+  "elevation": "247",
+  "iri_id": "8643",
+  "snapshot_ts": "20130430211228",
+  "source": "indiarailinfo_wayback",
+  "zone": "NWR"
+ },
+ "MLIH": {
+  "division": "Firozpur",
+  "elevation": "242",
+  "iri_id": "10048",
+  "snapshot_ts": "20230715231108",
+  "source": "indiarailinfo_wayback",
+  "state": "Punjab",
+  "zone": "NR"
+ },
+ "MLPM": {
+  "category": "HG-3",
+  "division": "MGR Chennai",
+  "elevation": "83",
+  "iri_id": "1515",
+  "platforms": "1",
+  "snapshot_ts": "20240621235914",
+  "source": "indiarailinfo_wayback",
+  "state": "Tamil Nadu",
+  "type": "Regular",
+  "zone": "SR"
+ },
+ "MLYC": {
+  "division": "Secunderabad",
+  "elevation": "526",
+  "iri_id": "10074",
+  "snapshot_ts": "20161110010416",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "MMPR": {
+  "elevation": "19",
+  "iri_id": "8654",
+  "snapshot_ts": "20200128020357",
+  "source": "indiarailinfo_wayback",
+  "zone": "BR"
+ },
+ "MNGT": {
+  "elevation": "741",
+  "iri_id": "8660",
+  "snapshot_ts": "20170207182609",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "MNGV": {
+  "division": "Vadodara",
+  "elevation": "45",
+  "iri_id": "7108",
+  "snapshot_ts": "20170123045303",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "MNKR": {
+  "division": "Madurai",
+  "elevation": "108",
+  "iri_id": "8664",
+  "snapshot_ts": "20210422005215",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "MNME": {
+  "elevation": "72",
+  "iri_id": "8665",
+  "snapshot_ts": "20130522114741",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "MOD": {
+  "division": "Vijayawada",
+  "elevation": "16",
+  "iri_id": "8669",
+  "snapshot_ts": "20190419012319",
+  "source": "indiarailinfo_wayback"
+ },
+ "MOLK": {
+  "elevation": "377",
+  "iri_id": "8672",
+  "snapshot_ts": "20130130181017",
+  "source": "indiarailinfo_wayback"
+ },
+ "MOM": {
+  "division": "Moradabad",
+  "elevation": "202",
+  "iri_id": "2735",
+  "snapshot_ts": "20210415071629",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "MPLY": {
+  "elevation": "68",
+  "iri_id": "4856",
+  "snapshot_ts": "20130425000407",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "MQJ": {
+  "division": "Waltair",
+  "elevation": "102",
+  "iri_id": "12813",
+  "snapshot_ts": "20210920115849",
+  "source": "indiarailinfo_wayback"
+ },
+ "MRDD": {
+  "division": "Hazur Sahib Nanded",
+  "elevation": "305",
+  "iri_id": "5672",
+  "snapshot_ts": "20210415150635",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "MRH": {
+  "elevation": "7",
+  "iri_id": "8686",
+  "snapshot_ts": "20190414062348",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "MRLI": {
+  "division": "Malda Town",
+  "elevation": "38",
+  "iri_id": "1381",
+  "snapshot_ts": "20210415022222",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "MRLM": {
+  "division": "MGR Chennai",
+  "elevation": "153",
+  "iri_id": "8688",
+  "platforms": "2",
+  "snapshot_ts": "20240527211047",
+  "source": "indiarailinfo_wayback",
+  "state": "Tamil Nadu",
+  "type": "Regular",
+  "zone": "SR"
+ },
+ "MRPM": {
+  "division": "Moradabad",
+  "elevation": "382",
+  "iri_id": "10335",
+  "snapshot_ts": "20210514180145",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "MSBR": {
+  "division": "Firozpur",
+  "elevation": "256",
+  "iri_id": "10308",
+  "snapshot_ts": "20220924225304",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "MSE": {
+  "division": "Kota",
+  "elevation": "177",
+  "iri_id": "10767",
+  "snapshot_ts": "20210624161711",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "MSHM": {
+  "division": "Ahmedabad",
+  "elevation": "76",
+  "iri_id": "10246",
+  "snapshot_ts": "20210728140116",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "MTHH": {
+  "division": "Ahmedabad",
+  "iri_id": "8702",
+  "snapshot_ts": "20190418014430",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "MTKD": {
+  "division": "Rajkot",
+  "elevation": "30",
+  "iri_id": "1661",
+  "platforms": "1",
+  "snapshot_ts": "20250216193301",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "MTPLY": {
+  "division": "Secunderabad",
+  "elevation": "298",
+  "iri_id": "12055",
+  "snapshot_ts": "20170301235318",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "MTSK": {
+  "division": "Bhavnagar Para",
+  "elevation": "39",
+  "iri_id": "4649",
+  "platforms": "1",
+  "snapshot_ts": "20240527152651",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "MUO": {
+  "elevation": "303",
+  "iri_id": "6298",
+  "snapshot_ts": "20130131191347",
+  "source": "indiarailinfo_wayback"
+ },
+ "MUVL": {
+  "division": "Ahmedabad",
+  "elevation": "51",
+  "iri_id": "10947",
+  "snapshot_ts": "20241104041455",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "MUY": {
+  "elevation": "98",
+  "iri_id": "8717",
+  "snapshot_ts": "20130601144130",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "MVLI": {
+  "division": "Vadodara",
+  "elevation": "64",
+  "iri_id": "10947",
+  "snapshot_ts": "20211021234722",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "MVM": {
+  "division": "Tiruchchirappalli",
+  "elevation": "14",
+  "iri_id": "8719",
+  "snapshot_ts": "20210816193747",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "MVS": {
+  "elevation": "107",
+  "iri_id": "8721",
+  "snapshot_ts": "20130512083432",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "MXD": {
+  "division": "Vadodara",
+  "iri_id": "7122",
+  "snapshot_ts": "20220528232155",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "MYE": {
+  "division": "Firozpur",
+  "iri_id": "5027",
+  "snapshot_ts": "20210516172407",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "MYGL": {
+  "division": "Vadodara",
+  "iri_id": "1911",
+  "snapshot_ts": "20210123120429",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "MYKR": {
+  "elevation": "452",
+  "iri_id": "10090",
+  "snapshot_ts": "20130523032645",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "MYN": {
+  "division": "Dhaka",
+  "elevation": "17",
+  "iri_id": "11038",
+  "snapshot_ts": "20200229070015",
+  "source": "indiarailinfo_wayback",
+  "zone": "BR"
+ },
+ "NADA": {
+  "division": "Vadodara",
+  "elevation": "39",
+  "iri_id": "6999",
+  "platforms": "1",
+  "snapshot_ts": "20241205185220",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "NAG": {
+  "iri_id": "1424",
+  "snapshot_ts": "20210621232216",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "NAGC": {
+  "division": "Mumbai CSM Terminus",
+  "elevation": "60",
+  "iri_id": "10171",
+  "snapshot_ts": "20210415030942",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "NBQY": {
+  "elevation": "58",
+  "iri_id": "9994",
+  "snapshot_ts": "20130130220304",
+  "source": "indiarailinfo_wayback"
+ },
+ "NBRL": {
+  "division": "Rajkot",
+  "iri_id": "8741",
+  "snapshot_ts": "20160218031629",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "NDAZ": {
+  "elevation": "213",
+  "iri_id": "2478",
+  "snapshot_ts": "20130201040643",
+  "source": "indiarailinfo_wayback"
+ },
+ "NDKH": {
+  "division": "Vadodara",
+  "elevation": "16",
+  "iri_id": "7993",
+  "snapshot_ts": "20220525105829",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "NEA": {
+  "elevation": "261",
+  "iri_id": "6607",
+  "snapshot_ts": "20130130180819",
+  "source": "indiarailinfo_wayback"
+ },
+ "NEI": {
+  "division": "Solapur",
+  "elevation": "701",
+  "iri_id": "4192",
+  "snapshot_ts": "20220525105009",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "NEM": {
+  "category": "NSG-6",
+  "elevation": "24",
+  "iri_id": "4790",
+  "platforms": "2",
+  "snapshot_ts": "20250123001454",
+  "source": "indiarailinfo_wayback",
+  "state": "Kerala",
+  "type": "Regular",
+  "zone": "SR"
+ },
+ "NET": {
+  "division": "Vadodara",
+  "elevation": "122",
+  "iri_id": "8755",
+  "snapshot_ts": "20170213021105",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "NFKN": {
+  "division": "Malda Town",
+  "elevation": "29",
+  "iri_id": "10703",
+  "snapshot_ts": "20161109083403",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "NGHW": {
+  "division": "Secunderabad",
+  "elevation": "655",
+  "iri_id": "8759",
+  "snapshot_ts": "20210618050102",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "NGJA": {
+  "division": "Waltair",
+  "iri_id": "9418",
+  "snapshot_ts": "20210616030254",
+  "source": "indiarailinfo_wayback"
+ },
+ "NGMN": {
+  "division": "Vadodara",
+  "elevation": "55",
+  "iri_id": "10421",
+  "snapshot_ts": "20210514210453",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "NGMW": {
+  "division": "Madurai",
+  "iri_id": "4802",
+  "snapshot_ts": "20211128061543",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "NGNC": {
+  "division": "Guntur",
+  "iri_id": "10365",
+  "snapshot_ts": "20240420233106",
+  "source": "indiarailinfo_wayback",
+  "state": "Andhra Pradesh",
+  "type": "Cabin",
+  "zone": "SCR"
+ },
+ "NGNX": {
+  "division": "Bhusaval",
+  "elevation": "473",
+  "iri_id": "11589",
+  "snapshot_ts": "20191014140915",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "NGON": {
+  "division": "Virangana Lakshmibai",
+  "elevation": "256",
+  "iri_id": "1213",
+  "snapshot_ts": "20220126200741",
+  "source": "indiarailinfo_wayback",
+  "zone": "NCR"
+ },
+ "NGPA": {
+  "division": "Nagpur",
+  "elevation": "310",
+  "iri_id": "12177",
+  "snapshot_ts": "20190419142829",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "NGPB": {
+  "division": "Nagpur",
+  "elevation": "316",
+  "iri_id": "10558",
+  "snapshot_ts": "20190419142818",
+  "source": "indiarailinfo_wayback",
+  "zone": "SECR"
+ },
+ "NJM": {
+  "division": "Bikaner",
+  "elevation": "204",
+  "iri_id": "6195",
+  "snapshot_ts": "20210513093025",
+  "source": "indiarailinfo_wayback",
+  "zone": "NWR"
+ },
+ "NJPS": {
+  "division": "Katihar",
+  "elevation": "114",
+  "iri_id": "9634",
+  "snapshot_ts": "20191008180015",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "NKG": {
+  "division": "Sealdah",
+  "elevation": "8",
+  "iri_id": "10446",
+  "snapshot_ts": "20161109083358",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "NKPL": {
+  "division": "Guntur",
+  "elevation": "292",
+  "iri_id": "8772",
+  "snapshot_ts": "20160730135419",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "NLC": {
+  "division": "Ahmedabad",
+  "elevation": "37",
+  "iri_id": "8776",
+  "snapshot_ts": "20170825022408",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "NLL": {
+  "elevation": "75",
+  "iri_id": "8778",
+  "snapshot_ts": "20131004221329",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "NLY": {
+  "division": "Ahmedabad",
+  "elevation": "22",
+  "iri_id": "8783",
+  "snapshot_ts": "20160419222038",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "NMC": {
+  "elevation": "106",
+  "iri_id": "8784",
+  "snapshot_ts": "20130927181056",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "NMP": {
+  "elevation": "60",
+  "iri_id": "6992",
+  "snapshot_ts": "20130423230823",
+  "source": "indiarailinfo_wayback",
+  "zone": "SER"
+ },
+ "NMUE": {
+  "division": "Moradabad",
+  "elevation": "204",
+  "iri_id": "10304",
+  "snapshot_ts": "20211017185559",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "NMY": {
+  "elevation": "61",
+  "iri_id": "8790",
+  "snapshot_ts": "20130131005154",
+  "source": "indiarailinfo_wayback"
+ },
+ "NNCN": {
+  "elevation": "289",
+  "iri_id": "10044",
+  "snapshot_ts": "20130424133408",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "NNV": {
+  "division": "Jabalpur",
+  "elevation": "394",
+  "iri_id": "8792",
+  "snapshot_ts": "20220125210914",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "NOL": {
+  "division": "Mumbai",
+  "elevation": "21",
+  "iri_id": "1793",
+  "snapshot_ts": "20201130182243",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "NOM": {
+  "division": "Tinsukia",
+  "elevation": "119",
+  "iri_id": "8795",
+  "snapshot_ts": "20170421064045",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "NOY": {
+  "division": "Salem",
+  "elevation": "134",
+  "iri_id": "8796",
+  "snapshot_ts": "20190419144415",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "NPB": {
+  "elevation": "4",
+  "iri_id": "8797",
+  "snapshot_ts": "20130720213506",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "NPHR": {
+  "division": "Nagpur",
+  "elevation": "191",
+  "iri_id": "12439",
+  "platforms": "1",
+  "snapshot_ts": "20250115091338",
+  "source": "indiarailinfo_wayback",
+  "state": "Maharashtra",
+  "type": "Regular",
+  "zone": "SECR"
+ },
+ "NPZ": {
+  "division": "Asansol",
+  "elevation": "278",
+  "iri_id": "12894",
+  "platforms": "1",
+  "snapshot_ts": "20250116052437",
+  "source": "indiarailinfo_wayback",
+  "state": "Jharkhand",
+  "type": "Regular",
+  "zone": "ER"
+ },
+ "NRH": {
+  "division": "Ratlam",
+  "elevation": "304",
+  "iri_id": "8805",
+  "snapshot_ts": "20151127051805",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "NRKG": {
+  "elevation": "89",
+  "iri_id": "9962",
+  "snapshot_ts": "20130131021133",
+  "source": "indiarailinfo_wayback"
+ },
+ "NRLM": {
+  "division": "Howrah",
+  "iri_id": "8806",
+  "snapshot_ts": "20191010071652",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "NROD": {
+  "division": "Bhavnagar Para",
+  "elevation": "39",
+  "iri_id": "2475",
+  "platforms": "1",
+  "snapshot_ts": "20240618130634",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "NRPD": {
+  "elevation": "377",
+  "iri_id": "10426",
+  "platforms": "3",
+  "snapshot_ts": "20260127162024",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "NSK": {
+  "division": "Rangiya",
+  "elevation": "79",
+  "iri_id": "8813",
+  "snapshot_ts": "20210609110228",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "NSN": {
+  "division": "Delhi",
+  "elevation": "220",
+  "iri_id": "8815",
+  "snapshot_ts": "20170327142417",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "NSO": {
+  "division": "Sealdah",
+  "elevation": "20",
+  "iri_id": "8816",
+  "snapshot_ts": "20190416113828",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "NSPH": {
+  "division": "Vijayawada",
+  "elevation": "7",
+  "iri_id": "9407",
+  "snapshot_ts": "20160421233446",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "NTM": {
+  "elevation": "110",
+  "iri_id": "3884",
+  "snapshot_ts": "20130522120151",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "NTS": {
+  "division": "Madurai",
+  "elevation": "145",
+  "iri_id": "12387",
+  "snapshot_ts": "20220815161729",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "NTVT": {
+  "iri_id": "8824",
+  "snapshot_ts": "20240608035914",
+  "source": "indiarailinfo_wayback",
+  "state": "Karnataka",
+  "type": "Cabin",
+  "zone": "SR"
+ },
+ "NWBV": {
+  "division": "Vijayawada",
+  "elevation": "19",
+  "iri_id": "10053",
+  "snapshot_ts": "20201204145237",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "NXH": {
+  "elevation": "724",
+  "iri_id": "1434",
+  "platforms": "4",
+  "snapshot_ts": "20240623071143",
+  "source": "indiarailinfo_wayback",
+  "state": "Karnataka",
+  "type": "Regular",
+  "zone": "SWR"
+ },
+ "OBAC": {
+  "elevation": "212",
+  "iri_id": "10054",
+  "snapshot_ts": "20130601051343",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "OHAN": {
+  "elevation": "204",
+  "iri_id": "8834",
+  "snapshot_ts": "20130130212119",
+  "source": "indiarailinfo_wayback"
+ },
+ "OPN": {
+  "elevation": "187",
+  "iri_id": "10008",
+  "snapshot_ts": "20130601141821",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "ORDI": {
+  "elevation": "412",
+  "iri_id": "5661",
+  "snapshot_ts": "20130523060140",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "OSH": {
+  "division": "Danapur",
+  "elevation": "55",
+  "iri_id": "12319",
+  "snapshot_ts": "20210415013624",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "PAAL": {
+  "division": "Nagpur",
+  "elevation": "409",
+  "iri_id": "9897",
+  "snapshot_ts": "20220819231255",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "PAC": {
+  "division": "Bhavnagar Para",
+  "elevation": "154",
+  "iri_id": "8840",
+  "snapshot_ts": "20220704082226",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "PADL": {
+  "iri_id": "10635",
+  "snapshot_ts": "20220127182014",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "PAPM": {
+  "elevation": "522",
+  "iri_id": "9615",
+  "snapshot_ts": "20130501010205",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "PBAP": {
+  "division": "Guntakal",
+  "elevation": "132",
+  "iri_id": "12236",
+  "snapshot_ts": "20220122020943",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "PBS": {
+  "division": "Malda Town",
+  "elevation": "49",
+  "iri_id": "7515",
+  "snapshot_ts": "20160119114358",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "PCF": {
+  "elevation": "430",
+  "iri_id": "8847",
+  "snapshot_ts": "20130509180752",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "PCGN": {
+  "division": "Nagpur",
+  "elevation": "273",
+  "iri_id": "198",
+  "snapshot_ts": "20220522182007",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "PCHT": {
+  "division": "Danapur",
+  "elevation": "57",
+  "iri_id": "12319",
+  "snapshot_ts": "20210417001842",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "PCLM": {
+  "division": "MGR Chennai",
+  "elevation": "48",
+  "iri_id": "5341",
+  "platforms": "2",
+  "snapshot_ts": "20240913194807",
+  "source": "indiarailinfo_wayback",
+  "state": "Tamil Nadu",
+  "zone": "SR"
+ },
+ "PCLS": {
+  "division": "Malda Town",
+  "elevation": "49",
+  "iri_id": "10995",
+  "snapshot_ts": "20220516160456",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "PCP": {
+  "division": "Solapur",
+  "elevation": "668",
+  "iri_id": "4194",
+  "platforms": "1",
+  "snapshot_ts": "20260109222408",
+  "source": "indiarailinfo_wayback",
+  "state": "Maharashtra",
+  "type": "Regular",
+  "zone": "CR"
+ },
+ "PDRA": {
+  "division": "Vadodara",
+  "elevation": "37",
+  "iri_id": "2422",
+  "snapshot_ts": "20210515042802",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "PGDP": {
+  "division": "Secunderabad",
+  "elevation": "429",
+  "iri_id": "6657",
+  "snapshot_ts": "20200604142106",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "PGP": {
+  "division": "Secunderabad",
+  "elevation": "105",
+  "iri_id": "8856",
+  "snapshot_ts": "20170425030621",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "PID": {
+  "division": "Bhavnagar Para",
+  "elevation": "157",
+  "iri_id": "8858",
+  "snapshot_ts": "20210513091758",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "PIJ": {
+  "division": "Vadodara",
+  "elevation": "34",
+  "iri_id": "6472",
+  "snapshot_ts": "20210301011048",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "PJPI": {
+  "division": "Samastipur",
+  "elevation": "77",
+  "iri_id": "7487",
+  "snapshot_ts": "20210905071417",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "PJPR": {
+  "division": "Hyderabad",
+  "iri_id": "10221",
+  "snapshot_ts": "20220209160830",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "PKL": {
+  "elevation": "565",
+  "iri_id": "3140",
+  "snapshot_ts": "20191019022054",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "PLC": {
+  "elevation": "225",
+  "iri_id": "1264",
+  "snapshot_ts": "20130430180729",
+  "source": "indiarailinfo_wayback",
+  "zone": "NWR"
+ },
+ "PLHL": {
+  "category": "HG-2",
+  "elevation": "660",
+  "iri_id": "10244",
+  "platforms": "1",
+  "snapshot_ts": "20250123014817",
+  "source": "indiarailinfo_wayback",
+  "state": "Karnataka",
+  "type": "Regular",
+  "zone": "SWR"
+ },
+ "PLKR": {
+  "division": "Madurai",
+  "iri_id": "8871",
+  "snapshot_ts": "20211125055043",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "PLVR": {
+  "division": "Delhi",
+  "elevation": "218",
+  "iri_id": "10245",
+  "snapshot_ts": "20210410223637",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "PMDB": {
+  "elevation": "313",
+  "iri_id": "8874",
+  "snapshot_ts": "20130130204406",
+  "source": "indiarailinfo_wayback"
+ },
+ "PNMB": {
+  "elevation": "7",
+  "iri_id": "8881",
+  "snapshot_ts": "20170425044358",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "PNN": {
+  "division": "Vadodara",
+  "elevation": "171",
+  "iri_id": "8882",
+  "snapshot_ts": "20170514150239",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "PNO": {
+  "division": "Lumding",
+  "elevation": "54",
+  "iri_id": "8883",
+  "snapshot_ts": "20220625104509",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "PNSR": {
+  "division": "Ahmedabad",
+  "elevation": "75",
+  "iri_id": "10250",
+  "snapshot_ts": "20190417152548",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "POL": {
+  "category": "NSG-6",
+  "division": "Asansol",
+  "iri_id": "10022",
+  "platforms": "1",
+  "snapshot_ts": "20241209013622",
+  "source": "indiarailinfo_wayback",
+  "state": "West Bengal",
+  "type": "Regular",
+  "zone": "ER"
+ },
+ "POX": {
+  "elevation": "392",
+  "iri_id": "8893",
+  "snapshot_ts": "20130130153847",
+  "source": "indiarailinfo_wayback"
+ },
+ "PPLC": {
+  "elevation": "393",
+  "iri_id": "8895",
+  "snapshot_ts": "20130424102850",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "PPNI": {
+  "division": "Dhanbad",
+  "iri_id": "8896",
+  "snapshot_ts": "20220819175804",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "PPRN": {
+  "elevation": "180",
+  "iri_id": "6194",
+  "snapshot_ts": "20130426153422",
+  "source": "indiarailinfo_wayback",
+  "zone": "NWR"
+ },
+ "PPS": {
+  "division": "Rajkot",
+  "elevation": "21",
+  "iri_id": "6845",
+  "snapshot_ts": "20211127182937",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "PPVL": {
+  "elevation": "8",
+  "iri_id": "8899",
+  "snapshot_ts": "20130522124154",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "PQE": {
+  "elevation": "61",
+  "iri_id": "1386",
+  "snapshot_ts": "20130512085933",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "PQK": {
+  "division": "Alipur Duar",
+  "elevation": "45",
+  "iri_id": "8901",
+  "snapshot_ts": "20210419060109",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "PQM": {
+  "division": "MGR Chennai",
+  "elevation": "41",
+  "iri_id": "5344",
+  "platforms": "2",
+  "snapshot_ts": "20240906195346",
+  "source": "indiarailinfo_wayback",
+  "state": "Tamil Nadu",
+  "zone": "SR"
+ },
+ "PRDH": {
+  "division": "Jodhpur",
+  "elevation": "197",
+  "iri_id": "3723",
+  "snapshot_ts": "20190417152827",
+  "source": "indiarailinfo_wayback",
+  "zone": "NWR"
+ },
+ "PRGT": {
+  "division": "Nagpur",
+  "elevation": "286",
+  "iri_id": "6840",
+  "snapshot_ts": "20211025042737",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "PRKA": {
+  "division": "Vadodara",
+  "elevation": "33",
+  "iri_id": "7003",
+  "snapshot_ts": "20170503001108",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "PRPM": {
+  "division": "Moradabad",
+  "elevation": "153",
+  "iri_id": "10021",
+  "snapshot_ts": "20220815152618",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "PRWS": {
+  "division": "Chennai",
+  "elevation": "37",
+  "iri_id": "8915",
+  "snapshot_ts": "20160410164517",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "PSRY": {
+  "division": "Alipur Duar",
+  "elevation": "137",
+  "iri_id": "8917",
+  "snapshot_ts": "20210906012348",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "PSS": {
+  "division": "Solapur",
+  "elevation": "552",
+  "iri_id": "10287",
+  "snapshot_ts": "20210926103139",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "PTCR": {
+  "division": "Secunderabad",
+  "iri_id": "2076",
+  "snapshot_ts": "20220525013203",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "PTPL": {
+  "division": "Sealdah",
+  "elevation": "13",
+  "iri_id": "8922",
+  "snapshot_ts": "20170331185346",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "PTPU": {
+  "division": "Vijayawada",
+  "elevation": "17",
+  "iri_id": "3340",
+  "snapshot_ts": "20211209023436",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "PTSC": {
+  "division": "Virangana Lakshmibai Jhansi",
+  "elevation": "226",
+  "iri_id": "1920",
+  "snapshot_ts": "20220813045806",
+  "source": "indiarailinfo_wayback",
+  "zone": "NCR"
+ },
+ "PUDR": {
+  "division": "Secunderabad",
+  "elevation": "377",
+  "iri_id": "7451",
+  "platforms": "1",
+  "snapshot_ts": "20230929134645",
+  "source": "indiarailinfo_wayback",
+  "state": "Telangana",
+  "type": "Regular",
+  "zone": "SCR"
+ },
+ "PUPR": {
+  "elevation": "8",
+  "iri_id": "6538",
+  "snapshot_ts": "20130131211036",
+  "source": "indiarailinfo_wayback"
+ },
+ "PURA": {
+  "elevation": "111",
+  "iri_id": "7606",
+  "snapshot_ts": "20130720034633",
+  "source": "indiarailinfo_wayback"
+ },
+ "PVG": {
+  "division": "Vadodara",
+  "elevation": "143",
+  "iri_id": "8928",
+  "snapshot_ts": "20170428174926",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "PWI": {
+  "division": "Vadodara",
+  "elevation": "74",
+  "iri_id": "8931",
+  "snapshot_ts": "20210623172610",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "PYLA": {
+  "division": "Delhi",
+  "elevation": "201",
+  "iri_id": "10255",
+  "snapshot_ts": "20210118133913",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "PYM": {
+  "division": "Madurai",
+  "iri_id": "3932",
+  "snapshot_ts": "20130510023247",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "PYQ": {
+  "division": "Vadodara",
+  "elevation": "44",
+  "iri_id": "8939",
+  "snapshot_ts": "20240811175004",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "QRS": {
+  "division": "Chakradharpur",
+  "elevation": "212",
+  "iri_id": "170",
+  "snapshot_ts": "20190424105435",
+  "source": "indiarailinfo_wayback",
+  "zone": "SER"
+ },
+ "QTR": {
+  "division": "Ahmedabad",
+  "iri_id": "8025",
+  "snapshot_ts": "20190418014424",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "RAJ": {
+  "division": "Vadodara",
+  "elevation": "45",
+  "iri_id": "5638",
+  "snapshot_ts": "20260517165518",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "RAJR": {
+  "division": "Nagpur",
+  "elevation": "218",
+  "iri_id": "8945",
+  "snapshot_ts": "20211016114623",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "RAWS": {
+  "elevation": "450",
+  "iri_id": "9417",
+  "snapshot_ts": "20130601050309",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "RBHT": {
+  "division": "Danapur",
+  "iri_id": "332",
+  "snapshot_ts": "20220813030735",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "RCT": {
+  "division": "Raipur",
+  "elevation": "294",
+  "iri_id": "8953",
+  "snapshot_ts": "20170217063145",
+  "source": "indiarailinfo_wayback",
+  "zone": "SECR"
+ },
+ "RDJ": {
+  "division": "Ahmedabad",
+  "elevation": "85",
+  "iri_id": "8954",
+  "snapshot_ts": "20170326222528",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "RGBD": {
+  "division": "Izzatnagar",
+  "iri_id": "10149",
+  "snapshot_ts": "20190424105120",
+  "source": "indiarailinfo_wayback",
+  "zone": "NER"
+ },
+ "RGZ": {
+  "division": "Chakradharpur",
+  "iri_id": "8962",
+  "snapshot_ts": "20260104132948",
+  "source": "indiarailinfo_wayback",
+  "state": "Jharkhand",
+  "type": "Regular",
+  "zone": "SER"
+ },
+ "RHNE": {
+  "division": "Bhusaval",
+  "elevation": "422",
+  "iri_id": "6029",
+  "snapshot_ts": "20201029110638",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "RHO": {
+  "division": "Nagpur",
+  "elevation": "280",
+  "iri_id": "8963",
+  "snapshot_ts": "20210921180011",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "RHOT": {
+  "division": "Nagpur",
+  "elevation": "300",
+  "iri_id": "6837",
+  "snapshot_ts": "20211127184541",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "RJC": {
+  "division": "Rajkot",
+  "elevation": "75",
+  "iri_id": "8969",
+  "snapshot_ts": "20210412044226",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "RJD": {
+  "division": "Vadodara",
+  "elevation": "25",
+  "iri_id": "5634",
+  "snapshot_ts": "20220125034356",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "RJMA": {
+  "division": "Ambala",
+  "elevation": "240",
+  "iri_id": "6239",
+  "snapshot_ts": "20190424071917",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "RKDI": {
+  "elevation": "419",
+  "iri_id": "10052",
+  "snapshot_ts": "20130424165353",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "RKRI": {
+  "elevation": "417",
+  "iri_id": "8972",
+  "snapshot_ts": "20130130153710",
+  "source": "indiarailinfo_wayback"
+ },
+ "RKSI": {
+  "division": "Chakradharpur",
+  "iri_id": "8973",
+  "snapshot_ts": "20220119105237",
+  "source": "indiarailinfo_wayback",
+  "zone": "SER"
+ },
+ "RLJC": {
+  "division": "Khurda Road",
+  "elevation": "17",
+  "iri_id": "10655",
+  "snapshot_ts": "20220529133352",
+  "source": "indiarailinfo_wayback"
+ },
+ "RLX": {
+  "division": "Guntakal",
+  "iri_id": "6096",
+  "snapshot_ts": "20220521032102",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "RMQ": {
+  "division": "Bhopal",
+  "iri_id": "8977",
+  "snapshot_ts": "20210726180613",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "RNMD": {
+  "division": "Salem",
+  "elevation": "1418",
+  "iri_id": "10594",
+  "snapshot_ts": "20211125061243",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "RPBC": {
+  "division": "Vijayawada",
+  "iri_id": "11564",
+  "snapshot_ts": "20240910204605",
+  "source": "indiarailinfo_wayback",
+  "state": "Andhra Pradesh",
+  "type": "Cabin",
+  "zone": "SCR"
+ },
+ "RPP": {
+  "division": "Vadodara",
+  "elevation": "28",
+  "iri_id": "7118",
+  "snapshot_ts": "20170503001113",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "RRJ": {
+  "division": "Guntakal",
+  "iri_id": "12361",
+  "snapshot_ts": "20210416111311",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "RSME": {
+  "division": "Asansol",
+  "elevation": "100",
+  "iri_id": "8995",
+  "snapshot_ts": "20220521042823",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "RSNA": {
+  "elevation": "157",
+  "iri_id": "8996",
+  "snapshot_ts": "20130601195157",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "RSRI": {
+  "division": "Bhopal",
+  "elevation": "452",
+  "iri_id": "1212",
+  "snapshot_ts": "20210723203558",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "RTD": {
+  "elevation": "490",
+  "iri_id": "8999",
+  "snapshot_ts": "20130131013720",
+  "source": "indiarailinfo_wayback"
+ },
+ "RTJ": {
+  "division": "Ahmedabad",
+  "elevation": "54",
+  "iri_id": "6521",
+  "snapshot_ts": "20220125224838",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "RTLM": {
+  "elevation": "495",
+  "iri_id": "9939",
+  "snapshot_ts": "20130131014518",
+  "source": "indiarailinfo_wayback"
+ },
+ "RTME": {
+  "elevation": "496",
+  "iri_id": "9000",
+  "snapshot_ts": "20130131013908",
+  "source": "indiarailinfo_wayback"
+ },
+ "RVJ": {
+  "division": "Mumbai CST",
+  "elevation": "7",
+  "iri_id": "9003",
+  "snapshot_ts": "20170112060739",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "RVN": {
+  "division": "Danapur",
+  "elevation": "55",
+  "iri_id": "4385",
+  "snapshot_ts": "20170303122535",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "RVSN": {
+  "elevation": "307",
+  "iri_id": "10081",
+  "snapshot_ts": "20130508235611",
+  "source": "indiarailinfo_wayback"
+ },
+ "RVT": {
+  "iri_id": "4957",
+  "snapshot_ts": "20130130230847",
+  "source": "indiarailinfo_wayback"
+ },
+ "RW": {
+  "division": "Mumbai",
+  "elevation": "145",
+  "iri_id": "1790",
+  "platforms": "1",
+  "snapshot_ts": "20250208160535",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Terminus",
+  "zone": "WR"
+ },
+ "RXW": {
+  "division": "Bikaner",
+  "elevation": "312",
+  "iri_id": "1268",
+  "snapshot_ts": "20220629194430",
+  "source": "indiarailinfo_wayback",
+  "zone": "NWR"
+ },
+ "RYGA": {
+  "division": "Guntur",
+  "iri_id": "9006",
+  "platforms": "2",
+  "snapshot_ts": "20240619165603",
+  "source": "indiarailinfo_wayback",
+  "state": "Telangana",
+  "type": "Regular",
+  "zone": "SCR"
+ },
+ "RYL": {
+  "division": "Vadodara",
+  "elevation": "133",
+  "iri_id": "10328",
+  "snapshot_ts": "20210809080041",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "RYM": {
+  "division": "Firozpur",
+  "iri_id": "10256",
+  "snapshot_ts": "20240613051802",
+  "source": "indiarailinfo_wayback",
+  "state": "Punjab",
+  "type": "Abandoned",
+  "zone": "NR"
+ },
+ "SADL": {
+  "elevation": "15",
+  "iri_id": "9010",
+  "snapshot_ts": "20130425145200",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SAE": {
+  "division": "Sonpur Post a",
+  "elevation": "228",
+  "iri_id": "923",
+  "snapshot_ts": "20141010061141",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "SAHT": {
+  "elevation": "95",
+  "iri_id": "10604",
+  "platforms": "1",
+  "snapshot_ts": "20240625023934",
+  "source": "indiarailinfo_wayback",
+  "state": "Bihar",
+  "type": "Regular",
+  "zone": "ECR"
+ },
+ "SAMN": {
+  "division": "Vadodara",
+  "iri_id": "10952",
+  "snapshot_ts": "20220528044624",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SBIC": {
+  "division": "Ahmedabad",
+  "iri_id": "9020",
+  "snapshot_ts": "20210303152100",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SBIS": {
+  "elevation": "56",
+  "iri_id": "9021",
+  "snapshot_ts": "20130130194920",
+  "source": "indiarailinfo_wayback"
+ },
+ "SBS": {
+  "division": "Firozpur",
+  "elevation": "229",
+  "iri_id": "9022",
+  "snapshot_ts": "20220518165715",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "SBTA": {
+  "elevation": "56",
+  "iri_id": "9023",
+  "snapshot_ts": "20130130170125",
+  "source": "indiarailinfo_wayback"
+ },
+ "SBTF": {
+  "elevation": "58",
+  "iri_id": "9971",
+  "snapshot_ts": "20130130164600",
+  "source": "indiarailinfo_wayback"
+ },
+ "SBTL": {
+  "division": "Howrah",
+  "elevation": "18",
+  "iri_id": "9025",
+  "snapshot_ts": "20190501145100",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "SBY": {
+  "division": "Ambala",
+  "elevation": "1492",
+  "iri_id": "2871",
+  "snapshot_ts": "20210717023316",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "SDSL": {
+  "division": "Vadodara",
+  "elevation": "67",
+  "iri_id": "10947",
+  "platforms": "3",
+  "snapshot_ts": "20250215070736",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Junction",
+  "zone": "WR"
+ },
+ "SETB": {
+  "division": "Rangiya",
+  "elevation": "76",
+  "iri_id": "9038",
+  "snapshot_ts": "20210526114728",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "SFF": {
+  "elevation": "452",
+  "iri_id": "9040",
+  "snapshot_ts": "20130509160702",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "SFS": {
+  "division": "Malda Town",
+  "elevation": "43",
+  "iri_id": "9042",
+  "snapshot_ts": "20210608060008",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "SGUD": {
+  "category": "NSG-2",
+  "division": "Katihar",
+  "elevation": "114",
+  "iri_id": "10428",
+  "platforms": "8",
+  "snapshot_ts": "20250126052610",
+  "source": "indiarailinfo_wayback",
+  "state": "West Bengal",
+  "type": "Junction",
+  "zone": "NFR"
+ },
+ "SGWF": {
+  "elevation": "885",
+  "iri_id": "10062",
+  "snapshot_ts": "20130423124055",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "SHB": {
+  "elevation": "27",
+  "iri_id": "11204",
+  "snapshot_ts": "20210214040658",
+  "source": "indiarailinfo_wayback",
+  "zone": "BR"
+ },
+ "SIDP": {
+  "elevation": "751",
+  "iri_id": "12134",
+  "snapshot_ts": "20210613021728",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "SIK": {
+  "division": "Madurai",
+  "iri_id": "9059",
+  "snapshot_ts": "20220518004625",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "SIKA": {
+  "division": "Rajkot",
+  "iri_id": "9060",
+  "snapshot_ts": "20240227060523",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "SISM": {
+  "division": "Kota",
+  "elevation": "370",
+  "iri_id": "9064",
+  "platforms": "1",
+  "snapshot_ts": "20240906163053",
+  "source": "indiarailinfo_wayback",
+  "state": "Rajasthan",
+  "type": "Regular",
+  "zone": "WCR"
+ },
+ "SKBN": {
+  "elevation": "533",
+  "iri_id": "9847",
+  "snapshot_ts": "20130430102259",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SKHR": {
+  "division": "Moradabad",
+  "elevation": "217",
+  "iri_id": "10337",
+  "snapshot_ts": "20191021031907",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "SKJS": {
+  "division": "Agra",
+  "elevation": "182",
+  "iri_id": "7187",
+  "snapshot_ts": "20210422005140",
+  "source": "indiarailinfo_wayback",
+  "zone": "NCR"
+ },
+ "SLBS": {
+  "division": "Alipur Duar",
+  "elevation": "50",
+  "iri_id": "9087",
+  "snapshot_ts": "20200701111858",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "SLJR": {
+  "division": "Chakradharpur",
+  "elevation": "169",
+  "iri_id": "5954",
+  "snapshot_ts": "20210128130400",
+  "source": "indiarailinfo_wayback",
+  "zone": "SER"
+ },
+ "SLME": {
+  "division": "Salem",
+  "iri_id": "10120",
+  "snapshot_ts": "20220529014346",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "SLNK": {
+  "division": "Solapur",
+  "iri_id": "12303",
+  "snapshot_ts": "20211130112432",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "SLPM": {
+  "elevation": "332",
+  "iri_id": "3547",
+  "snapshot_ts": "20130130200814",
+  "source": "indiarailinfo_wayback"
+ },
+ "SLPR": {
+  "elevation": "4",
+  "iri_id": "4951",
+  "snapshot_ts": "20130502232925",
+  "source": "indiarailinfo_wayback",
+  "zone": "SER"
+ },
+ "SLQ": {
+  "division": "Lumding",
+  "elevation": "72",
+  "iri_id": "6559",
+  "snapshot_ts": "20210303155858",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "SLRW": {
+  "division": "Pune",
+  "elevation": "594",
+  "iri_id": "9092",
+  "snapshot_ts": "20220820204251",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "SMDC": {
+  "division": "Kota",
+  "elevation": "261",
+  "iri_id": "10236",
+  "snapshot_ts": "20240912162344",
+  "source": "indiarailinfo_wayback",
+  "state": "Rajasthan",
+  "type": "Cabin",
+  "zone": "WCR"
+ },
+ "SMDR": {
+  "division": "Vadodara",
+  "iri_id": "7107",
+  "snapshot_ts": "20210515115324",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SMG": {
+  "division": "Izzatnagar",
+  "elevation": "176",
+  "iri_id": "9098",
+  "snapshot_ts": "20190424105111",
+  "source": "indiarailinfo_wayback",
+  "zone": "NER"
+ },
+ "SMYD": {
+  "division": "Ahmedabad",
+  "elevation": "56",
+  "iri_id": "10277",
+  "snapshot_ts": "20240912192853",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Yard",
+  "zone": "WR"
+ },
+ "SNAD": {
+  "division": "Vadodara",
+  "elevation": "31",
+  "iri_id": "7132",
+  "snapshot_ts": "20201201150823",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SNAG": {
+  "division": "Secunderabad",
+  "iri_id": "9101",
+  "snapshot_ts": "20150818092922",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "SNDP": {
+  "division": "Malda Town",
+  "elevation": "49",
+  "iri_id": "10357",
+  "snapshot_ts": "20210608132740",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "SNJL": {
+  "division": "Vadodara",
+  "elevation": "23",
+  "iri_id": "9107",
+  "snapshot_ts": "20160924232236",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SNKP": {
+  "division": "Ahmedabad",
+  "elevation": "53",
+  "iri_id": "6515",
+  "snapshot_ts": "20220701085531",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SNPH": {
+  "category": "NSG-6",
+  "division": "Hyderabad",
+  "iri_id": "12548",
+  "platforms": "1",
+  "snapshot_ts": "20240620221235",
+  "source": "indiarailinfo_wayback",
+  "state": "Telangana",
+  "type": "Regular",
+  "zone": "SCR"
+ },
+ "SNRL": {
+  "elevation": "392",
+  "iri_id": "6939",
+  "snapshot_ts": "20130426224443",
+  "source": "indiarailinfo_wayback"
+ },
+ "SNSR": {
+  "division": "Ahmedabad",
+  "iri_id": "9116",
+  "snapshot_ts": "20260228022454",
+  "source": "indiarailinfo_wayback",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "SNTL": {
+  "division": "Bhavnagar Para",
+  "iri_id": "9118",
+  "snapshot_ts": "20220625084341",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SNTN": {
+  "division": "Sealdah",
+  "elevation": "13",
+  "iri_id": "10491",
+  "snapshot_ts": "20190424020719",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "SPB": {
+  "division": "Moradabad",
+  "elevation": "198",
+  "iri_id": "9131",
+  "snapshot_ts": "20190404004914",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "SPDA": {
+  "division": "Ahmedabad",
+  "iri_id": "9133",
+  "snapshot_ts": "20190330000022",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SPHT": {
+  "division": "Danapur",
+  "elevation": "56",
+  "iri_id": "9651",
+  "snapshot_ts": "20201127180341",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "SQC": {
+  "division": "Tinsukia",
+  "elevation": "102",
+  "iri_id": "9140",
+  "snapshot_ts": "20210730105837",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "SQZ": {
+  "division": "Secunderabad",
+  "elevation": "282",
+  "iri_id": "10253",
+  "snapshot_ts": "20170914175929",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "SRBR": {
+  "elevation": "6",
+  "iri_id": "6977",
+  "snapshot_ts": "20130425154208",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SRK": {
+  "elevation": "320",
+  "iri_id": "4402",
+  "snapshot_ts": "20130430183902",
+  "source": "indiarailinfo_wayback",
+  "zone": "NWR"
+ },
+ "SRN": {
+  "division": "Izzatnagar",
+  "elevation": "178",
+  "iri_id": "1871",
+  "snapshot_ts": "20201020004116",
+  "source": "indiarailinfo_wayback",
+  "zone": "NER"
+ },
+ "SRRB": {
+  "elevation": "28",
+  "iri_id": "9789",
+  "snapshot_ts": "20130130180809",
+  "source": "indiarailinfo_wayback"
+ },
+ "SRVA": {
+  "division": "Ahmedabad",
+  "elevation": "5",
+  "iri_id": "9149",
+  "snapshot_ts": "20240616113939",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "SSF": {
+  "elevation": "574",
+  "iri_id": "9150",
+  "snapshot_ts": "20130518124319",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "STBR": {
+  "division": "Sealdah",
+  "elevation": "10",
+  "iri_id": "9158",
+  "snapshot_ts": "20211120075836",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "STDB": {
+  "elevation": "532",
+  "iri_id": "10072",
+  "snapshot_ts": "20130502074249",
+  "source": "indiarailinfo_wayback"
+ },
+ "STPM": {
+  "division": "Vijayawada",
+  "elevation": "15",
+  "iri_id": "1875",
+  "snapshot_ts": "20220525110153",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "STRM": {
+  "division": "Guntur",
+  "elevation": "89",
+  "iri_id": "10314",
+  "snapshot_ts": "20160730123527",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "SU": {
+  "division": "Lucknow Charbagh NR",
+  "elevation": "93",
+  "iri_id": "9163",
+  "snapshot_ts": "20220125011526",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "SUBL": {
+  "iri_id": "10217",
+  "snapshot_ts": "20190329152839",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "SUCH": {
+  "elevation": "11",
+  "iri_id": "4578",
+  "snapshot_ts": "20130424113811",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "SUK": {
+  "iri_id": "10129",
+  "snapshot_ts": "20130531130000",
+  "source": "indiarailinfo_wayback"
+ },
+ "SUKP": {
+  "division": "Ahmedabad",
+  "iri_id": "9166",
+  "snapshot_ts": "20190330000011",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SUMA": {
+  "division": "Delhi",
+  "elevation": "244",
+  "iri_id": "10323",
+  "snapshot_ts": "20230727201658",
+  "source": "indiarailinfo_wayback",
+  "state": "Haryana",
+  "type": "Regular",
+  "zone": "NR"
+ },
+ "SUND": {
+  "division": "Vadodara",
+  "elevation": "34",
+  "iri_id": "9168",
+  "snapshot_ts": "20220127143357",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SVDC": {
+  "category": "NSG-6",
+  "division": "Vijayawada",
+  "elevation": "7",
+  "iri_id": "2078",
+  "platforms": "2",
+  "snapshot_ts": "20240717164031",
+  "source": "indiarailinfo_wayback",
+  "state": "Andhra Pradesh",
+  "type": "Regular",
+  "zone": "SCR"
+ },
+ "SVF": {
+  "division": "Chennai",
+  "elevation": "159",
+  "iri_id": "9173",
+  "snapshot_ts": "20240604180104",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "SVJ": {
+  "division": "Bhavnagar Para",
+  "iri_id": "9175",
+  "snapshot_ts": "20260219102339",
+  "source": "indiarailinfo_wayback",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "SVK": {
+  "elevation": "117",
+  "iri_id": "9176",
+  "snapshot_ts": "20130424121437",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "SVTN": {
+  "elevation": "656",
+  "iri_id": "9181",
+  "snapshot_ts": "20130521150641",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "SVU": {
+  "division": "Vadodara",
+  "elevation": "103",
+  "iri_id": "9182",
+  "snapshot_ts": "20170511060916",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SWU": {
+  "division": "Firozpur",
+  "elevation": "239",
+  "iri_id": "9185",
+  "snapshot_ts": "20220808221708",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "SXS": {
+  "division": "Ahmedabad",
+  "elevation": "79",
+  "iri_id": "10247",
+  "snapshot_ts": "20210927112611",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SYAE": {
+  "division": "Howrah",
+  "iri_id": "9194",
+  "snapshot_ts": "20201009142409",
+  "source": "indiarailinfo_wayback",
+  "zone": "ER"
+ },
+ "SYI": {
+  "division": "Secunderabad",
+  "iri_id": "9195",
+  "snapshot_ts": "20170613141647",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "SYO": {
+  "division": "Ratlam",
+  "iri_id": "1207",
+  "snapshot_ts": "20210728181116",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "SYQ": {
+  "elevation": "50",
+  "iri_id": "4226",
+  "snapshot_ts": "20130130170218",
+  "source": "indiarailinfo_wayback"
+ },
+ "TAPG": {
+  "division": "Mumbai CST",
+  "elevation": "7",
+  "iri_id": "9203",
+  "snapshot_ts": "20170622120456",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "TBD": {
+  "division": "Raipur",
+  "elevation": "287",
+  "iri_id": "9628",
+  "snapshot_ts": "20170303201511",
+  "source": "indiarailinfo_wayback",
+  "zone": "SECR"
+ },
+ "TD": {
+  "division": "Lucknow Charbagh NR",
+  "elevation": "93",
+  "iri_id": "12688",
+  "snapshot_ts": "20221007010051",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "TDT": {
+  "division": "Hazur Sahib Nanded",
+  "elevation": "299",
+  "iri_id": "9211",
+  "snapshot_ts": "20220922200829",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "TELI": {
+  "elevation": "63",
+  "iri_id": "9212",
+  "snapshot_ts": "20130601135610",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "TER": {
+  "elevation": "661",
+  "iri_id": "4193",
+  "snapshot_ts": "20130424094743",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "TGR3": {
+  "elevation": "365",
+  "iri_id": "9974",
+  "snapshot_ts": "20130131191435",
+  "source": "indiarailinfo_wayback"
+ },
+ "THAM": {
+  "division": "Vadodara",
+  "elevation": "16",
+  "iri_id": "9218",
+  "snapshot_ts": "20210619035908",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "THED": {
+  "division": "Katihar",
+  "elevation": "47",
+  "iri_id": "10237",
+  "snapshot_ts": "20220519060254",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "THSA": {
+  "elevation": "900",
+  "iri_id": "9222",
+  "snapshot_ts": "20211015202535",
+  "source": "indiarailinfo_wayback",
+  "zone": "SWR"
+ },
+ "THZI": {
+  "elevation": "2",
+  "iri_id": "6539",
+  "snapshot_ts": "20130131210702",
+  "source": "indiarailinfo_wayback"
+ },
+ "TKEC": {
+  "division": "Delhi",
+  "elevation": "214",
+  "iri_id": "10254",
+  "snapshot_ts": "20240227071444",
+  "source": "indiarailinfo_wayback",
+  "state": "Delhi NCT",
+  "type": "Cabin",
+  "zone": "NR"
+ },
+ "TKOT": {
+  "elevation": "8",
+  "iri_id": "4265",
+  "snapshot_ts": "20130130180633",
+  "source": "indiarailinfo_wayback"
+ },
+ "TKVR": {
+  "division": "Sonpur",
+  "elevation": "57",
+  "iri_id": "10010",
+  "snapshot_ts": "20210119091209",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "TKW": {
+  "elevation": "281",
+  "iri_id": "9240",
+  "snapshot_ts": "20130424110148",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "TLTM": {
+  "elevation": "73",
+  "iri_id": "5822",
+  "snapshot_ts": "20130530160657",
+  "source": "indiarailinfo_wayback"
+ },
+ "TNJE": {
+  "elevation": "196",
+  "iri_id": "9254",
+  "snapshot_ts": "20130423123013",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "TNLR": {
+  "elevation": "120",
+  "iri_id": "9255",
+  "snapshot_ts": "20130522094800",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "TNPM": {
+  "division": "MGR Chennai",
+  "elevation": "6",
+  "iri_id": "9257",
+  "snapshot_ts": "20201204142323",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "TNU": {
+  "elevation": "3",
+  "iri_id": "6542",
+  "snapshot_ts": "20130131210838",
+  "source": "indiarailinfo_wayback"
+ },
+ "TOS": {
+  "division": "Salem",
+  "elevation": "294",
+  "iri_id": "6595",
+  "platforms": "1",
+  "snapshot_ts": "20240622092122",
+  "source": "indiarailinfo_wayback",
+  "state": "Tamil Nadu",
+  "type": "Regular",
+  "zone": "SR"
+ },
+ "TPNI": {
+  "elevation": "448",
+  "iri_id": "9269",
+  "snapshot_ts": "20130720085255",
+  "source": "indiarailinfo_wayback",
+  "zone": "SECR"
+ },
+ "TPNR": {
+  "division": "Lucknow Charbagh NR",
+  "elevation": "127",
+  "iri_id": "9270",
+  "snapshot_ts": "20220923223531",
+  "source": "indiarailinfo_wayback",
+  "zone": "NR"
+ },
+ "TRF": {
+  "division": "Vadodara",
+  "elevation": "61",
+  "iri_id": "9272",
+  "snapshot_ts": "20210802200530",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "TRW": {
+  "division": "Bhusaval",
+  "iri_id": "9278",
+  "snapshot_ts": "20191120213811",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "TRX": {
+  "division": "Chennai",
+  "elevation": "52",
+  "iri_id": "5345",
+  "snapshot_ts": "20160229041936",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "TTN": {
+  "division": "Asansol",
+  "elevation": "274",
+  "iri_id": "9284",
+  "platforms": "2",
+  "snapshot_ts": "20240421112006",
+  "source": "indiarailinfo_wayback",
+  "state": "Jharkhand",
+  "type": "Cabin",
+  "zone": "ER"
+ },
+ "TUM": {
+  "division": "Vadodara",
+  "elevation": "70",
+  "iri_id": "4674",
+  "snapshot_ts": "20220813034239",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "TV": {
+  "division": "Vadodara",
+  "iri_id": "6998",
+  "snapshot_ts": "20210926092719",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "TVTN": {
+  "division": "Kota",
+  "elevation": "399",
+  "iri_id": "9289",
+  "platforms": "1",
+  "snapshot_ts": "20240625020733",
+  "source": "indiarailinfo_wayback",
+  "zone": "WCR"
+ },
+ "TXD": {
+  "elevation": "422",
+  "iri_id": "3548",
+  "snapshot_ts": "20220124030032",
+  "source": "indiarailinfo_wayback"
+ },
+ "TZTB": {
+  "division": "Rangiya",
+  "elevation": "70",
+  "iri_id": "9293",
+  "snapshot_ts": "20170301135437",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "UAR": {
+  "division": "Ahmedabad",
+  "elevation": "108",
+  "iri_id": "6166",
+  "platforms": "1",
+  "snapshot_ts": "20240625174734",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "UBCN": {
+  "division": "Mumbai CST",
+  "elevation": "3",
+  "iri_id": "10768",
+  "snapshot_ts": "20170302054354",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "UDLE": {
+  "elevation": "80",
+  "iri_id": "10175",
+  "snapshot_ts": "20130927181111",
+  "source": "indiarailinfo_wayback"
+ },
+ "UDV": {
+  "division": "Hyderabad Deccan Nampally",
+  "iri_id": "9297",
+  "snapshot_ts": "20170425040103",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "UDX": {
+  "division": "Moradabad",
+  "elevation": "148",
+  "iri_id": "9298",
+  "platforms": "2",
+  "snapshot_ts": "20231031192715",
+  "source": "indiarailinfo_wayback",
+  "state": "Uttar Pradesh",
+  "type": "Regular",
+  "zone": "NR"
+ },
+ "UJNC": {
+  "elevation": "491",
+  "iri_id": "10135",
+  "snapshot_ts": "20130921181739",
+  "source": "indiarailinfo_wayback"
+ },
+ "UKEC": {
+  "division": "Raipur",
+  "iri_id": "12215",
+  "snapshot_ts": "20190404153326",
+  "source": "indiarailinfo_wayback",
+  "zone": "SECR"
+ },
+ "UML": {
+  "division": "Vadodara",
+  "elevation": "55",
+  "iri_id": "5635",
+  "snapshot_ts": "20211015220045",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "UPI": {
+  "elevation": "501",
+  "iri_id": "6718",
+  "snapshot_ts": "20130424100818",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "UWNR": {
+  "iri_id": "9423",
+  "snapshot_ts": "20220116104329",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "VAH": {
+  "division": "Hyderabad",
+  "elevation": "317",
+  "iri_id": "10498",
+  "snapshot_ts": "20210917184055",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "VASO": {
+  "division": "Vadodara",
+  "elevation": "32",
+  "iri_id": "6471",
+  "snapshot_ts": "20170608052925",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VBU": {
+  "division": "Salem",
+  "elevation": "251",
+  "iri_id": "10354",
+  "snapshot_ts": "20220626034131",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "VCA": {
+  "division": "Bhavnagar Para",
+  "elevation": "132",
+  "iri_id": "10565",
+  "snapshot_ts": "20210620193253",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VCH": {
+  "division": "Vadodara",
+  "elevation": "16",
+  "iri_id": "9320",
+  "snapshot_ts": "20210623183913",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VCSV": {
+  "division": "Mumbai",
+  "iri_id": "12654",
+  "snapshot_ts": "20210804133508",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VCT": {
+  "division": "Bhavnagar Para",
+  "elevation": "10",
+  "iri_id": "9321",
+  "snapshot_ts": "20210624130508",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VDGN": {
+  "division": "Hazur Sahib Nanded",
+  "elevation": "398",
+  "iri_id": "3476",
+  "snapshot_ts": "20220507230211",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "VEM": {
+  "elevation": "220",
+  "iri_id": "9331",
+  "snapshot_ts": "20130130155124",
+  "source": "indiarailinfo_wayback"
+ },
+ "VEP": {
+  "elevation": "87",
+  "iri_id": "9602",
+  "snapshot_ts": "20130130204725",
+  "source": "indiarailinfo_wayback"
+ },
+ "VGH": {
+  "division": "Vijayawada",
+  "elevation": "5",
+  "iri_id": "9807",
+  "snapshot_ts": "20160421054949",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "VGR": {
+  "division": "Vadodara",
+  "elevation": "13",
+  "iri_id": "9333",
+  "snapshot_ts": "20211024094907",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VH": {
+  "division": "Vijayawada",
+  "elevation": "6",
+  "iri_id": "9405",
+  "snapshot_ts": "20220126203125",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "VHL": {
+  "division": "Vadodara",
+  "elevation": "14",
+  "iri_id": "10953",
+  "snapshot_ts": "20220528044309",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VINA": {
+  "division": "Vadodara",
+  "elevation": "40",
+  "iri_id": "9335",
+  "snapshot_ts": "20220126204551",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VJRD": {
+  "division": "Guntur",
+  "elevation": "77",
+  "iri_id": "9337",
+  "snapshot_ts": "20160730173010",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "VKL": {
+  "division": "Vadodara",
+  "iri_id": "7109",
+  "snapshot_ts": "20220923160734",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VLC": {
+  "division": "Vadodara",
+  "iri_id": "7104",
+  "snapshot_ts": "20210124122922",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VLCA": {
+  "division": "Guntur",
+  "elevation": "88",
+  "iri_id": "9843",
+  "snapshot_ts": "20220119140043",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "VLKN": {
+  "elevation": "2",
+  "iri_id": "9601",
+  "snapshot_ts": "20170420231021",
+  "source": "indiarailinfo_wayback"
+ },
+ "VLV": {
+  "division": "Guntakal",
+  "elevation": "433",
+  "iri_id": "7328",
+  "snapshot_ts": "20150821101416",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "VMLD": {
+  "division": "Guntur",
+  "iri_id": "9343",
+  "snapshot_ts": "20210802193235",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "VNP": {
+  "division": "Ahmedabad",
+  "elevation": "57",
+  "iri_id": "6515",
+  "snapshot_ts": "20220626034143",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VNT": {
+  "division": "Vadodara",
+  "elevation": "65",
+  "iri_id": "9350",
+  "snapshot_ts": "20220517004500",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VO": {
+  "elevation": "285",
+  "iri_id": "9351",
+  "snapshot_ts": "20130928081755",
+  "source": "indiarailinfo_wayback",
+  "zone": "SR"
+ },
+ "VQD": {
+  "elevation": "49",
+  "iri_id": "4240",
+  "snapshot_ts": "20130130165628",
+  "source": "indiarailinfo_wayback"
+ },
+ "VRLF": {
+  "elevation": "8",
+  "iri_id": "10569",
+  "snapshot_ts": "20150818123149",
+  "source": "indiarailinfo_wayback"
+ },
+ "VRS": {
+  "division": "Vadodara",
+  "iri_id": "6448",
+  "snapshot_ts": "20240410094114",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "VRU": {
+  "division": "Vijayawada",
+  "elevation": "10",
+  "iri_id": "9361",
+  "snapshot_ts": "20160105213235",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "VSI": {
+  "division": "Vadodara",
+  "elevation": "34",
+  "iri_id": "9600",
+  "snapshot_ts": "20180220125549",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VSP": {
+  "elevation": "186",
+  "iri_id": "6255",
+  "snapshot_ts": "20130130155320",
+  "source": "indiarailinfo_wayback"
+ },
+ "VSV": {
+  "elevation": "21",
+  "iri_id": "6981",
+  "snapshot_ts": "20130425095912",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VTL": {
+  "division": "Vadodara",
+  "elevation": "41",
+  "iri_id": "6465",
+  "snapshot_ts": "20201203142454",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VUL": {
+  "division": "Nagpur",
+  "elevation": "277",
+  "iri_id": "198",
+  "snapshot_ts": "20220518043638",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "VVA": {
+  "division": "Rajkot",
+  "iri_id": "1757",
+  "snapshot_ts": "20220128235157",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "VVKN": {
+  "elevation": "184",
+  "iri_id": "9365",
+  "snapshot_ts": "20130130154056",
+  "source": "indiarailinfo_wayback"
+ },
+ "VWP": {
+  "division": "Allahabad",
+  "iri_id": "9368",
+  "snapshot_ts": "20170131013747",
+  "source": "indiarailinfo_wayback",
+  "zone": "NCR"
+ },
+ "VY": {
+  "division": "Ahmedabad",
+  "elevation": "45",
+  "iri_id": "12592",
+  "snapshot_ts": "20210124134323",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "WCB": {
+  "iri_id": "9988",
+  "snapshot_ts": "20210507030330",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "WDC": {
+  "division": "Secunderabad",
+  "iri_id": "10737",
+  "snapshot_ts": "20251207025931",
+  "source": "indiarailinfo_wayback",
+  "state": "Karnataka",
+  "type": "Cabin",
+  "zone": "SCR"
+ },
+ "WDHR": {
+  "division": "Rajkot",
+  "elevation": "38",
+  "iri_id": "10653",
+  "platforms": "1",
+  "snapshot_ts": "20250219061401",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "WGR": {
+  "division": "Vadodara",
+  "elevation": "55",
+  "iri_id": "9378",
+  "snapshot_ts": "20241212135033",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "WIR": {
+  "iri_id": "12810",
+  "snapshot_ts": "20210518174217",
+  "source": "indiarailinfo_wayback",
+  "zone": "NCR"
+ },
+ "WKRC": {
+  "elevation": "80",
+  "iri_id": "9381",
+  "snapshot_ts": "20130130165314",
+  "source": "indiarailinfo_wayback"
+ },
+ "WMP": {
+  "division": "Vadodara",
+  "elevation": "31",
+  "iri_id": "9383",
+  "platforms": "1",
+  "snapshot_ts": "20240410093959",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Regular",
+  "zone": "WR"
+ },
+ "WSC": {
+  "iri_id": "2584",
+  "snapshot_ts": "20250122214340",
+  "source": "indiarailinfo_wayback",
+  "state": "Uttar Pradesh",
+  "type": "Cabin",
+  "zone": "NCR"
+ },
+ "WSE": {
+  "division": "Rajkot",
+  "elevation": "20",
+  "iri_id": "10276",
+  "snapshot_ts": "20210127112038",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "WTP": {
+  "iri_id": "9388",
+  "snapshot_ts": "20130727023017",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "WW": {
+  "elevation": "85",
+  "iri_id": "9705",
+  "snapshot_ts": "20130729074036",
+  "source": "indiarailinfo_wayback",
+  "zone": "ECR"
+ },
+ "X108": {
+  "division": "Mumbai CSM Terminus",
+  "elevation": "714",
+  "iri_id": "10764",
+  "snapshot_ts": "20200205054527",
+  "source": "indiarailinfo_wayback",
+  "zone": "CR"
+ },
+ "XKA": {
+  "elevation": "56",
+  "iri_id": "9712",
+  "snapshot_ts": "20130424161116",
+  "source": "indiarailinfo_wayback"
+ },
+ "XSK": {
+  "division": "Ahmedabad",
+  "elevation": "27",
+  "iri_id": "10276",
+  "snapshot_ts": "20210116111349",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "YAL": {
+  "elevation": "78",
+  "iri_id": "3398",
+  "snapshot_ts": "20130130184608",
+  "source": "indiarailinfo_wayback"
+ },
+ "YDP": {
+  "division": "Hyderabad Deccan Nampally",
+  "elevation": "371",
+  "iri_id": "4154",
+  "snapshot_ts": "20170527044937",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "YLSC": {
+  "division": "Alipur Duar",
+  "elevation": "89",
+  "iri_id": "10493",
+  "snapshot_ts": "20170526142012",
+  "source": "indiarailinfo_wayback",
+  "zone": "NFR"
+ },
+ "YNA": {
+  "elevation": "224",
+  "iri_id": "9396",
+  "snapshot_ts": "20130130155918",
+  "source": "indiarailinfo_wayback"
+ },
+ "YPRA": {
+  "iri_id": "10857",
+  "snapshot_ts": "20250118134010",
+  "source": "indiarailinfo_wayback",
+  "state": "Karnataka",
+  "type": "Cabin",
+  "zone": "SWR"
+ },
+ "YSPM": {
+  "division": "Secunderabad",
+  "elevation": "361",
+  "iri_id": "9397",
+  "snapshot_ts": "20170527114610",
+  "source": "indiarailinfo_wayback",
+  "zone": "SCR"
+ },
+ "ZKV": {
+  "division": "Vadodara",
+  "elevation": "121",
+  "iri_id": "7110",
+  "platforms": "1",
+  "snapshot_ts": "20241205140008",
+  "source": "indiarailinfo_wayback",
+  "state": "Gujarat",
+  "type": "Abandoned",
+  "zone": "WR"
+ },
+ "ZR": {
+  "division": "Vadodara",
+  "elevation": "95",
+  "iri_id": "9400",
+  "snapshot_ts": "20210623172043",
+  "source": "indiarailinfo_wayback",
+  "zone": "WR"
+ },
+ "ZRD": {
+  "division": "Varanasi",
+  "iri_id": "939",
+  "snapshot_ts": "20170608182421",
+  "source": "indiarailinfo_wayback",
+  "zone": "NER"
+ }
+}

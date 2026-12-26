@@ -1,0 +1,29 @@
+category,code,coords,district,division,elevation,group,iri_id,name,our_district,our_division,our_state,our_zone,pin,platforms,snapshot_ts,state,status,type,zone
+,NDLS,,,Delhi,223,control,1057,New Delhi,Central,DELHI,Delhi,NR,,5,20241217192831,,ok,,NR
+NSG-4,BPL,,,Bhopal,,control,10997,Bhopal Jn,Bhopal,BHOPAL,Madhya Pradesh,WCR,,2,20260215073805,Madhya Pradesh,ok,Regular,WCR
+,ABM,,,,,likely_zone+division+coordinates,,Ambapuram,Krishna,,Andhra Pradesh,,,,,,no_snapshot,,
+,DRGD,,,,,likely_zone+division+coordinates,,Dharangadhra Jn,Surendranagar,,Gujarat,,,,,,no_snapshot,,
+,KPT,,,,,likely_zone+division+coordinates,,Kambarasampetai,Tiruchirappalli,,Tamil Nadu,,,,,,no_snapshot,,
+,PLKN,,,,,likely_zone+division+coordinates,,Palakkanuthu,Dindigul,,Tamil Nadu,,,,,,no_snapshot,,
+,SUKP,,,Ahmedabad,,likely_zone+division+coordinates,9166,Sukhpur,Kutch,,Gujarat,,,,20190330000011,,ok,,WR
+,ZRD,,,Varanasi,,likely_zone+division+coordinates,939,Ziradei,Siwan,,Bihar,,,1,20170608182421,,ok,,NER
+,AAK,,,Bhusaval,645,likely_division,6035,Ankai Kila,Nashik,,Maharashtra,CR,,,20150826144921,,ok,,CR
+,CUL,,,Ahmedabad,51,likely_division,6974,Chuli,Surendranagar,,Gujarat,WR,,,20130425153916,,ok,,WR
+,KGFR,,,,199,likely_division,4203,Kathghar Right Bank,Moradabad,,Uttar Pradesh,NR,,,20121021192201,,ok,,
+,MUY,,,,98,likely_division,8717,Mugaiyur,Viluppuram,,Tamil Nadu,SR,,,20130601144130,,ok,,SR
+,SBY,,,Ambala,1492,likely_division,2871,Solan Brewery,Solan,,Himachal Pradesh,NR,,,20210717023316,,ok,,NR
+,ZKV,,,Vadodara,121,likely_division,7110,Zankhvav,Surat,,Gujarat,WR,,1,20241205140008,Gujarat,ok,Abandoned,WR
+,ACAB,,,,214,technical,10080,A Cabin Bondamunda,Sundargarh,,Odisha,,,,20130424034724,,ok,,
+,HNC,,,Ambala,,technical,8240,Hindan Cabin,Saharanpur,,Uttar Pradesh,,,,20251223162257,Uttar Pradesh,ok,Cabin,NR
+,SUNW,,,,,technical,,Surendra Nagar (W) Cabin,Surendranagar,,Gujarat,,,,,,no_snapshot,,
+,ZZZZ,,,,,technical,,Bhagalpur,Bhagalpur,,Bihar,,,,,,no_snapshot,,
+,ABV,,,,,orphan,,Ambuga,#N/A,,,,,,,,no_snapshot,,
+,GFB,,,,,orphan,,Gofurabad,#N/A,,,,,,,,no_snapshot,,
+,MZNC,,,,,orphan,,Mznc,#N/A,,,,,,,,no_snapshot,,
+,ZAR,,,,,orphan,,Jharola,#N/A,,,,,,,,no_snapshot,,
+NSG-5,ANW,,,Mumbai,18,coordinates_only,1790,Anawal,Navsari,MUMBAI CENTRAL,Gujarat,WR,,3,20240625160438,Gujarat,ok,Regular,WR
+,KDUH,,,Vijayawada,,coordinates_only,12437,Kunduru,East Godavari,VIJAYAWADA,Andhra Pradesh,SCR,,,20211024165837,,ok,,SCR
+,VRS,,,Vadodara,,coordinates_only,6448,Virsad,Anand,VADODARA,Gujarat,WR,,,20240410094114,Gujarat,ok,Regular,WR
+,AAU,,,,,no_snapshot,,Alapadu,Krishna,,Andhra Pradesh,,,,,,no_snapshot,,
+,IBHG,,,,,no_snapshot,,Ibhg,Raipur,,Chhatisgarh,,,,,,no_snapshot,,
+,PWKP,,,,,no_snapshot,,Pawani Kamarpur,Buxar,,Bihar,,,,,,no_snapshot,,
