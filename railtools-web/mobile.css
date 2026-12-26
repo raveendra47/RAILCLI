@@ -11,6 +11,9 @@
     scrollbar-width: none;
     scroll-snap-type: x proximity;
     max-width: 100%;
+    padding-right: 20px;
+    -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 24px), transparent 100%);
+    mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 24px), transparent 100%);
   }
   .tabs::-webkit-scrollbar { display: none; }
   .tab {
@@ -91,7 +94,9 @@
     scrollbar-width: none;
     scroll-snap-type: x proximity;
     max-width: 100%;
-    padding-bottom: 2px;
+    justify-content: flex-start;
+    padding: 0 12px 2px 2px;
+    scroll-padding-inline: 12px;
   }
   #recentPnrChips::-webkit-scrollbar,
   #recentStationChips::-webkit-scrollbar,
