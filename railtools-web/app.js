@@ -3165,7 +3165,7 @@
               <div class="train-flight-grid">
                 <div>
                   <div class="boarding-title" style="font-size:16px">
-                    <button type="button" class="train-no-pill" data-open-fare="${esc(train.train_number)}" title="Open in Fare calculator">${esc(train.train_number)}</button>
+                    <button type="button" class="train-no-pill" data-open-train-info="${esc(train.train_number)}" title="View train schedule">${esc(train.train_number)}</button>
                     <strong>${esc(train.train_name)}</strong>
                     ${train.category ? `<span class="status-badge badge-info">${esc(train.category)}</span>` : ""}
                     ${runsHtml(train, selectedWeekday)}
@@ -3237,10 +3237,9 @@
       }
     };
 
-    result.querySelectorAll("[data-open-fare]").forEach((button) => {
+    result.querySelectorAll("[data-open-train-info]").forEach((button) => {
       button.addEventListener("click", () => {
-        const train = rawList.find((item) => item.train_number === button.dataset.openFare);
-        if (train) jumpToFare(train);
+        openTrainInfo(button.dataset.openTrainInfo);
       });
     });
     result.querySelectorAll("[data-row-fare]").forEach((button) => {
@@ -3371,6 +3370,11 @@
               } catch { /* keep the slot empty */ }
             }));
           })();
+          mount.querySelectorAll("[data-open-train-info]").forEach((button) => {
+            button.addEventListener("click", () => {
+              openTrainInfo(button.dataset.openTrainInfo);
+            });
+          });
           mount.querySelectorAll("[data-conn-cls]").forEach((button) => {
             button.addEventListener("click", () => {
               const card = button.closest(".train-item");
@@ -3406,7 +3410,7 @@
     const legHtml = (leg, legDate) => `
       <div class="connection-leg">
         <div class="boarding-title" style="font-size:15px">
-          <span class="train-no-pill">${esc(leg.train_number)}</span>
+          <button type="button" class="train-no-pill" data-open-train-info="${esc(leg.train_number)}" title="View train schedule">${esc(leg.train_number)}</button>
           <strong>${esc(leg.train_name)}</strong>
           ${leg.category ? `<span class="status-badge badge-info">${esc(leg.category)}</span>` : ""}
           <span class="runs-slot" data-runs-slot data-train="${esc(leg.train_number)}" data-from="${esc(leg.from_station)}" data-to="${esc(leg.to_station)}" data-date="${legDate}"></span>
@@ -4153,7 +4157,6 @@
   document.querySelectorAll("[data-ti-sample]").forEach((btn) => {
     btn.addEventListener("click", () => openTrainInfo(btn.dataset.tiSample));
   });
-  $("nav-map-btn")?.addEventListener("click", () => openMapOverlay());
 
   initTrainAutocomplete("fare");
   initTrainAutocomplete("refund");
