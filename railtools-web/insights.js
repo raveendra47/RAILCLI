@@ -424,11 +424,8 @@
     const num = String(rawNumber || "").trim();
     if (!/^\d{5}$/.test(num)) return null;
 
-    // 1. Try per-train file: data/train-info/12951.json
-    const direct = await fetchJsonSafe(new URL(`${num}.json`, TRAIN_INFO_BASE));
-    if (direct) return direct;
-
-    // 2. Fallback to 2-digit prefix shard: data/train-info/12.json -> shard[num]
+    // 1. Load 2-digit prefix shard first (data/train-info/12.json -> shard[num])
+    //    so standard builds don't emit a 404 for absent per-train files.
     const prefix = num.slice(0, 2);
     if (!trainShardCache.has(prefix)) {
       trainShardCache.set(
@@ -437,7 +434,11 @@
       );
     }
     const shard = await trainShardCache.get(prefix);
-    return shard?.[num] || shard?.trains?.[num] || null;
+    const hit = shard?.[num] || shard?.trains?.[num];
+    if (hit) return hit;
+
+    // 2. Fallback to per-train file if a deployment publishes individual files.
+    return fetchJsonSafe(new URL(`${num}.json`, TRAIN_INFO_BASE));
   }
 
   function renderNearbyByGrade(nearbyByGrade, onSelectStation) {
