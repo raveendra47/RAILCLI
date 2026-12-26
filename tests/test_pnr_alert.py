@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from src.services.pnr_lookup import PNRLookup, norm_kind, norm_status, CNF, RAC, WL, CAN, UNKNOWN
+from src.services.pnr_lookup import PNRLookup, chart_sub_text, format_inr, norm_kind, norm_status, overall_status, CNF, RAC, WL, CAN, UNKNOWN
 from src.services.pnr_alert import (
     build_notifier,
     check_pnr_once,
@@ -222,6 +222,63 @@ class TestParseResults(unittest.TestCase):
         self.assertEqual(d["passengers"][1]["coach"], "B2")
         self.assertEqual(d["passengers"][1]["berth"], "44")
         self.assertNotIn(CAN, d["statuses"])
+
+
+class TestTicketFields(unittest.TestCase):
+    NODE = {
+        "trainNumber": "15910",
+        "trainName": "AVADH ASSAM EXP",
+        "doj": "15-01-2027",
+        "sourceDoj": "15-01-2027",
+        "destinationDoj": "17-01-2027",
+        "fromStnCode": "LKS",
+        "fromStnName": "Lunkaransar",
+        "toStnCode": "NJP",
+        "toStnName": "New Jalpaiguri",
+        "class": "3A",
+        "quota": "GN",
+        "chartPrepared": False,
+        "departureTime": "20:48",
+        "arrivalTime": "16:40",
+        "expectedPlatformNo": "1",
+        "ticketFare": "2125",
+        "passengerStatus": [
+            {"number": 1, "bookingStatus": "CNF", "currentStatus": "CNF",
+             "currentCoachId": "B4", "currentBerthNo": "36", "currentBerthCode": "LB"},
+        ],
+    }
+
+    def test_parse_ticket_fields(self):
+        d = PNRLookup()._parse_confirmtkt_node(self.NODE)
+        self.assertEqual(d["departure_time"], "20:48")
+        self.assertEqual(d["arrival_time"], "16:40")
+        self.assertEqual(d["source_date"], "15-01-2027")
+        self.assertEqual(d["arrival_date"], "17-01-2027")
+        self.assertEqual(d["platform"], "1")
+        self.assertEqual(d["fare"], "2125")
+        p = d["passengers"][0]
+        self.assertEqual(p["coach"], "B4")
+        self.assertEqual(p["berth"], "36")
+        self.assertEqual(p["berth_type"], "LB")
+
+    def test_overall_status_counts(self):
+        mixed = overall_status([
+            {"kind": CNF, "current_status": "CNF"},
+            {"kind": CNF, "current_status": "CNF"},
+            {"kind": RAC, "current_status": "RAC 12"},
+        ])
+        self.assertEqual(mixed["kind"], "MIXED")
+        self.assertEqual(mixed["label"], "PARTIAL CNF • 2 CNF / 1 RAC")
+        wl = overall_status([{"kind": WL, "current_status": "WL 3"}])
+        self.assertEqual(wl["label"], "WL 3 • WAITLISTED")
+        cnf = overall_status([{"kind": CNF, "current_status": "CNF"}])
+        self.assertEqual(cnf["label"], "CNF • CONFIRMED")
+
+    def test_chart_sub_text_and_inr(self):
+        data = PNRLookup()._parse_confirmtkt_node(self.NODE)
+        self.assertEqual(chart_sub_text(data), "Expected by 15 Jan 2027 16:48 IST.")
+        self.assertEqual(format_inr(2125), "₹2,125")
+        self.assertEqual(format_inr(100000), "₹1,00,000")
 
 
 class TestDisplayPnr(unittest.TestCase):

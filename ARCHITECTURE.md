@@ -56,7 +56,7 @@ Each CLI function receives `sys.argv[2:]`, validates via `src/services/validator
 | `cli_refund(args)` | `python main.py refund <train> <from> <to> <class> [quota] [payment] [gateway] [peak] [date] [hours] [status] [pax] [pmode]` | `FareCalculator` + `CancellationCalculator` |
 | `cli_status(args)` | `python main.py status <train> [date]` | `LiveStatus.get_status()` |
 | `cli_station(args)` | `python main.py station <code>` | `StationLive.get_station_status()` |
-| `cli_trains(args)` | `python main.py trains <from> <to> [category]` | `TrainsBetweenStations.find_trains()` |
+| `cli_trains(args)` | `python main.py trains <from> <to> [category] [--connections]` | `TrainsBetweenStations.find_trains()` (+ `find_connections()` with the flag) |
 | `cli_peak(args)` | `python main.py peak <train>` | `FareCalculator.peak_lean_summary()` |
 | `cli_pnr(args)` | `python main.py pnr <number> [--watch]` | `PNRLookup` + optional `watch_pnr()` |
 | `cli_coach(args)` | `python main.py coach <train> [--station CODE] [--coach CODE] [--rake]` | `CoachPosition.get_coach_position()` |
@@ -202,10 +202,11 @@ class StationLive:
 
 ```python
 class TrainsBetweenStations:
-    def find_trains(from_station, to_station, category=None) → list[dict]
+    def find_trains(from_station, to_station, category=None) → list[dict]   # incl. run_days
+    def find_connections(from_station, to_station, category=None) → list[dict]
 ```
 
-**Flow:** Scans all 13 timetable JSONs (or a specific category) for trains where `from_stn` appears before `to_stn` in the route. Computes distance, duration (`Xh Ym`), parses times. Sorts: Rajdhani first, Passenger/Local last, then by train number. Zero network calls.
+**Flow:** Scans all 13 timetable JSONs (or a specific category) for trains where `from_stn` appears before `to_stn` in the route. Computes distance, duration (`Xh Ym`), parses times. Sorts: Rajdhani first, Passenger/Local last, then by train number. Zero network calls. `find_connections` ports the web one-change finder (≥25m buffer, ≤12h layover, real-halt hubs on both legs, one card per train pair). `run_days` comes from `scripts/backfill_run_days.py` (RailRadar train API).
 
 Also provides `StationCompleter` (`prompt_toolkit.Completer`) for autocomplete in station pair prompts.
 
@@ -234,7 +235,7 @@ class PNRLookup:
     def get_pnr_data(pnr) → dict   # ConfirmTKT ctpro/mweb, GET /api/v1/pnr fallback
 ```
 
-Parses the ConfirmTKT node (`_parse_confirmtkt_node`): train, stations (`"CODE | Name"`), journey date, class/quota, chart-prepared flag, and per-passenger booking/current status (`norm_status`/`norm_kind`: CNF/RAC/WL/CAN), coach/berth (stripped for WL, berth stripped for RAC), and WL/RAC confirmation predictions. `pnr_alert.py` adds watching: transition detection (`find_transitions`, triggers `rac_to_cnf`/`to_cnf`/`any_change`) with console/Telegram/email notifiers and persisted state.
+Parses the ConfirmTKT node (`_parse_confirmtkt_node`): train, stations (`"CODE | Name"`), journey date, class/quota, chart-prepared flag, departure/arrival times and dates, fare, expected platform, and per-passenger booking/current status (`norm_status`/`norm_kind`: CNF/RAC/WL/CAN), coach/berth + berth code (stripped for WL, berth stripped for RAC), and WL/RAC confirmation predictions. Missing times/dates are enriched from the static timetable (`_enrich_route_times`). Shared helpers (`overall_status`, `chart_sub_text`, `format_inr`) feed both the CLI panel and the interactive PNR screen. `pnr_alert.py` adds watching: transition detection (`find_transitions`, triggers `rac_to_cnf`/`to_cnf`/`any_change`) with console/Telegram/email notifiers and persisted state.
 
 ### CoachPosition (`coach_position.py`)
 

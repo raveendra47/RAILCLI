@@ -6,8 +6,8 @@ from rich.panel import Panel
 from rich.table import Table
 from rich.text import Text
 
-from src.constants import CLASS_LABELS
-from src.services.pnr_lookup import CAN, CNF, RAC, WL, norm_kind, norm_status
+from src.constants import BERTH_LABELS, CLASS_LABELS
+from src.services.pnr_lookup import CAN, CNF, RAC, WL, chart_sub_text, format_date_label, format_inr, norm_kind, norm_status, overall_status
 from src.services.ui import _rich_console
 
 DEST = "\u25c6"
@@ -44,6 +44,7 @@ _STATUS_STYLES = {
     RAC: "bold yellow",
     WL: "bold yellow",
     CAN: "bold red",
+    "MIXED": "bold yellow",
 }
 
 
@@ -163,7 +164,7 @@ def print_pnr_result(data: dict) -> None:
         chart_val = Text("Prepared", style="bold green")
     elif chart is False:
         chart_badge_lbl, chart_style = "NOT PREPARED", "bold yellow"
-        chart_val = Text("Not Prepared", style="bold yellow")
+        chart_val = Text(chart_sub_text(data), style="bold yellow")
     else:
         chart_badge_lbl, chart_style = "UNKNOWN", "dim"
         chart_val = Text(EM, style="dim")
@@ -180,16 +181,31 @@ def print_pnr_result(data: dict) -> None:
     top_strip.append(chart_badge_lbl, style=chart_style)
     top_strip.append(" ]", style="dim white")
 
+    overall = overall_status(data.get("passengers") or [])
+    top_strip.append("  [ ", style="dim white")
+    top_strip.append(overall["label"], style=_STATUS_STYLES.get(overall["kind"], "white"))
+    top_strip.append(" ]", style="dim white")
+
     route_line = Text("  ")
     if frm_code:
         route_line.append(f"[{frm_code}] ", style="bold bright_cyan")
     if frm_name:
         route_line.append(frm_name, style="bold yellow")
+    dep_when = " • ".join(
+        x for x in [str(data.get("departure_time") or ""), format_date_label(data.get("source_date") or jdate)] if x and x != EM
+    )
+    if dep_when:
+        route_line.append(f"  {dep_when}", style="dim white")
     route_line.append(f"   {H * 6}{R_ARR}   ", style="bold yellow")
     if to_code:
         route_line.append(f"[{to_code}] ", style="bold bright_cyan")
     if to_name:
         route_line.append(to_name, style="bold yellow")
+    arr_when = " • ".join(
+        x for x in [str(data.get("arrival_time") or ""), format_date_label(data.get("arrival_date") or jdate)] if x and x != EM
+    )
+    if arr_when:
+        route_line.append(f"  {arr_when}", style="dim white")
 
     meta = Table.grid(padding=(0, 3))
     meta.add_column()
@@ -202,6 +218,11 @@ def print_pnr_result(data: dict) -> None:
     meta.add_row(
         Text.assemble(("  Class: ", "dim"), (cls_line, "white")),
         Text.assemble(("Chart: ", "dim"), chart_val),
+    )
+    fare_val = format_inr(data["fare"]) if data.get("fare") else EM
+    meta.add_row(
+        Text.assemble(("  Status:", "dim"), (overall["label"], _STATUS_STYLES.get(overall["kind"], "white"))),
+        Text.assemble(("Fare:    ", "dim"), (fare_val, "bold white" if fare_val != EM else "dim")),
     )
 
     passengers = data.get("passengers") or []
@@ -237,6 +258,10 @@ def print_pnr_result(data: dict) -> None:
             kind = str(p.get("kind") or norm_kind(c_st))
             coach = EM if kind == WL else str(p.get("coach") or EM)
             berth = EM if kind in (WL, RAC) else str(p.get("berth") or EM)
+            if berth != EM and p.get("berth_type"):
+                berth_label = BERTH_LABELS.get(str(p["berth_type"]).upper())
+                if berth_label:
+                    berth = f"{berth} ({berth_label})"
             row_vals: list = [
                 num,
                 b_st,

@@ -24,6 +24,8 @@
   let pendingCoachHighlight = null;
   let liveReqToken = 0;
   let trainsReqToken = 0;
+  let altReqToken = 0;
+  let lastAltScan = null;
   let trainInfoReqToken = 0;
 
   const $ = (id) => document.getElementById(id);
@@ -2052,12 +2054,15 @@
     if (!stationIndexPromise) {
       stationIndexPromise = loadStaticJson("station-index.json")
         .then((data) => {
-          stationIndex = (data.stations || []).map(([code, name, district, state, count]) => ({
+          stationIndex = (data.stations || []).map(([code, name, district, state, count, lat, lng, stationType]) => ({
             code,
             name,
             district,
             state,
             count,
+            lat: lat === null || lat === undefined || lat === "" ? null : Number(lat),
+            lng: lng === null || lng === undefined || lng === "" ? null : Number(lng),
+            station_type: String(stationType || ""),
             nameLower: String(name).toLowerCase(),
             search: `${code} ${name}`.toLowerCase()
           }));
@@ -2947,7 +2952,9 @@
     if (!trainLike) return null;
     let active = null;
     const dict = trainLike.run_days;
-    if (dict && typeof dict === "object" && !Array.isArray(dict)) {
+    if (Array.isArray(dict)) {
+      active = RUN_DAYS_ORDER.map((d) => dict.some((x) => String(x).trim().toLowerCase().slice(0, 3) === d.toLowerCase()));
+    } else if (dict && typeof dict === "object") {
       active = RUN_DAYS_ORDER.map((d) => Boolean(dict[d] || dict[d[0] + d.slice(1).toLowerCase()]));
     }
     if (!active || !active.some(Boolean)) {
@@ -2976,6 +2983,98 @@
     if (!match) return -1;
     const day = new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3])).getDay();
     return (day + 6) % 7;
+  }
+
+  /* ---------- ALTERNATE SEATS (Trains + Seats) ---------- */
+  function getAltFinder() {
+    return window.RailToolsAlternates.createAlternateSeatFinder({
+      availabilityClient: AVAIL,
+      staticApi: STATIC,
+      fareCalc: STATIC,
+      stationIndex: new window.RailToolsAlternates.StationIndex(stationIndex || []),
+    });
+  }
+
+  function renderAlternatesHtml(scan) {
+    if (!scan) return `<div class="avail-box">No alternate scan results available.</div>`;
+    if (scan.error) return `<div class="avail-box"><div class="result-card error">${esc(scan.error)}</div></div>`;
+    const opts = scan.alternates || [];
+    const filters = [["all", "All"], ["upstream", "Upstream"], ["mid_split", "Mid-split"], ["extended_dest", "Ext-dest"], ["nearby_dest", "Nearby"]];
+    const head = `<div class="alt-head"><strong>Alternate seats</strong><span class="chip-label">${opts.length} option(s) · ${scan.probesRun} probes${scan.probesFailed ? ` · ${scan.probesFailed} failed` : ""}</span></div>`
+      + `<div class="alt-filters">${filters.map(([k, l]) => `<button type="button" class="chip-btn${k === "all" ? " is-active" : ""}" data-alt-filter="${k}">${l}</button>`).join("")}</div>`;
+    if (!opts.length) {
+      return `${head}<div class="avail-box">No meaningful better-quota alternates found. Press a filter to switch or scan all WL trains.</div>`;
+    }
+    const badgeLabels = { upstream: "UPSTREAM", mid_split: "MID-SPLIT", extended_dest: "EXT-DEST", nearby_dest: "NEAR-HUB" };
+    const items = opts.map((o, idx) => {
+      const delta = o.fareDelta > 0 ? `+${inr(o.fareDelta)}` : o.fareDelta < 0 ? `\u2212${inr(-o.fareDelta)}` : "";
+      return `<div class="alt-option" data-strategy="${esc(o.strategy)}">
+        <span class="alt-badge is-${esc(o.strategy)}">${badgeLabels[o.strategy] || esc(String(o.strategy).toUpperCase())}</span>
+        <span class="train-no-pill">${esc(o.trainNumber)}</span>
+        <strong>${esc(o.trainName || "")}</strong>
+        <span class="alt-route">${esc(o.bookFrom)} \u2192 ${esc(o.bookTo)}</span>
+        <span class="chip-btn" aria-hidden="true">${esc(o.clsCode)}</span>
+        <span class="status-badge ${availabilityBadge(o.status)}">${esc(o.status)}</span>
+        <span class="alt-fare">${o.altFare ? inr(o.altFare) : "\u2014"}${delta ? ` (${delta})` : ""}</span>
+        <button type="button" class="chip-btn" data-alt-check="${idx}">Check</button>
+        <div class="alt-note">${esc(o.note || "")}${o.boardingEligible === false ? " \u00b7 <strong>Boarding change not eligible at this pool</strong>" : ""}</div>
+        <div class="alt-leg-mount"></div>
+      </div>`;
+    }).join("");
+    return `${head}<div class="alt-list">${items}</div>`;
+  }
+
+  function bindAlternatesMount(mount, quotaVal) {
+    mount.querySelectorAll("[data-alt-filter]").forEach((btn) => btn.addEventListener("click", () => {
+      mount.querySelectorAll("[data-alt-filter]").forEach((b) => b.classList.toggle("is-active", b === btn));
+      const f = btn.dataset.altFilter;
+      mount.querySelectorAll(".alt-option").forEach((el) => { el.hidden = f !== "all" && el.dataset.strategy !== f; });
+    }));
+    mount.querySelectorAll("[data-alt-check]").forEach((btn) => btn.addEventListener("click", () => {
+      const opt = (lastAltScan?.alternates || [])[Number(btn.dataset.altCheck)];
+      const item = btn.closest(".alt-option");
+      const legMount = item?.querySelector(".alt-leg-mount");
+      if (!opt || !legMount) return;
+      if (opt.strategy === "mid_split") {
+        legMount.innerHTML = `<div class="alt-leg" data-leg="1"></div><div class="alt-leg" data-leg="2"></div>`;
+        fetchInlineAvailability(opt.trainNumber, opt.bookFrom, opt.splitHub, opt.probeDate, opt.clsCode, quotaVal, legMount.querySelector('[data-leg="1"]'));
+        fetchInlineAvailability(opt.trainNumber, opt.splitHub, opt.bookTo, opt.leg2Date, opt.clsCode, quotaVal, legMount.querySelector('[data-leg="2"]'));
+      } else {
+        fetchInlineAvailability(opt.trainNumber, opt.bookFrom, opt.bookTo, opt.probeDate, opt.clsCode, quotaVal, legMount);
+      }
+    }));
+  }
+
+  async function runAlternatesScan({ trainFilter = null, mountEl = null } = {}) {
+    const mount = mountEl || document.getElementById("alternates-mount");
+    if (!mount || !window.RailToolsAlternates) return;
+    const token = ++altReqToken;
+    const search = lastTrainsSearch || {};
+    const dateVal = $("trains-date")?.value || search.date || tomorrowDateValue();
+    const quotaVal = $("trains-quota")?.value || search.quota || "GN";
+    mount.innerHTML = `<div class="avail-box alt-progress">Probing alternate boarding points\u2026</div>`;
+    try {
+      await loadStationIndex();
+      if (token !== altReqToken) return;
+      const direct = await AVAIL.searchRoute(search.from, search.to, dateVal, quotaVal);
+      if (token !== altReqToken) return;
+      const scan = await getAltFinder().scan(search.from, search.to, dateVal, {
+        quota: quotaVal, trainFilter, directResult: direct,
+        progressCb: (done, total, label) => {
+          if (token !== altReqToken) return;
+          const el = mount.querySelector(".alt-progress");
+          if (el) el.textContent = `Probing ${label} \u2014 ${done}/${total}`;
+        },
+      });
+      if (token !== altReqToken) return;
+      lastAltScan = scan;
+      mount.innerHTML = renderAlternatesHtml(scan);
+      bindAlternatesMount(mount, quotaVal);
+    } catch (error) {
+      if (token === altReqToken) {
+        mount.innerHTML = `<div class="avail-box"><div class="result-card error">${esc(error.message || error)}</div></div>`;
+      }
+    }
   }
 
   function renderTrainsResults(search) {
@@ -3049,6 +3148,7 @@
                 <div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap">
                   <button type="button" class="chip-btn" data-row-fare="${esc(train.train_number)}">Exact Fare</button>
                   <button type="button" class="chip-btn" data-row-all="${esc(train.train_number)}">All Classes</button>
+                  <button type="button" class="chip-btn" data-alt-train="${esc(train.train_number)}">Alternates</button>
                 </div>
               </div>
 
@@ -3059,10 +3159,15 @@
                   : `<span class="chip-label">Classes not listed — use All Classes</span>`}
               </div>
               <div class="avail-mount" id="avail-${esc(train.train_number)}"></div>
+              <div class="alt-mount"></div>
             </div>`;
           })
           .join("")}
       </div>
+      <div class="alt-global-bar">
+        <button type="button" class="chip-btn" id="trains-alt-scan">Find alternates for all WL/RAC trains</button>
+      </div>
+      <div id="alternates-mount" class="alt-mount"></div>
     </div>`;
 
     result.querySelectorAll("[data-train-sort]").forEach((btn) => {
@@ -3119,6 +3224,16 @@
         fetchInlineAvailability(button.dataset.rowAll, search.from, search.to, activeDate(), "ALL", activeQuota());
       });
     });
+    result.querySelectorAll("[data-alt-train]").forEach((button) => {
+      button.addEventListener("click", () => {
+        markActiveChip(button);
+        const mountEl = button.closest(".train-item")?.querySelector(".alt-mount");
+        runAlternatesScan({ trainFilter: button.dataset.altTrain, mountEl });
+      });
+    });
+    result.querySelector("#trains-alt-scan")?.addEventListener("click", () => {
+      runAlternatesScan({ trainFilter: null, mountEl: result.querySelector("#alternates-mount") });
+    });
   }
 
   async function searchTrainsBetween(event) {
@@ -3165,7 +3280,8 @@
             .filter((t) => byTrain[t.train_number])
             .map((t) => {
               const live = byTrain[t.train_number];
-              return { ...t, run_days: live.run_days, running_days: live.running_days };
+              const liveDays = live.run_days && Object.values(live.run_days).some(Boolean) ? live.run_days : t.run_days;
+              return { ...t, run_days: liveDays, running_days: live.running_days };
             });
         } else {
           dateFilterNote = " — showing all trains (date filter unavailable)";

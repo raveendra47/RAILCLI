@@ -59,8 +59,8 @@ def engine_direction(train_number: str, station_code: str) -> str:
 
     try:
         if _FC is None:
-            from src.services.fare import FareCalculator
-            _FC = FareCalculator()
+            from src.services.fare import get_fare_calculator
+            _FC = get_fare_calculator()
         train_data, _category = _FC.find_train(str(train_number))
     except Exception:
         return ""

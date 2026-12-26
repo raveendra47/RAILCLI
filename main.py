@@ -1,37 +1,10 @@
+import importlib
 import inspect
 import json
 import os
 import sys
 
-from prompt_toolkit import Application
-from prompt_toolkit.buffer import Buffer
-from prompt_toolkit.filters import Condition
-from prompt_toolkit.formatted_text import FormattedText
-from prompt_toolkit.key_binding import KeyBindings
-from prompt_toolkit.layout.containers import ConditionalContainer, Float, FloatContainer, HSplit, VSplit, Window
-from prompt_toolkit.layout.controls import BufferControl, FormattedTextControl
-from prompt_toolkit.layout.layout import Layout
-from prompt_toolkit.styles import Style
-
-from src.cli import cli_cancel, cli_coach, cli_fare, cli_peak, cli_pnr, cli_refund, cli_station, cli_status, cli_trains
-from src.interactive import (
-    interactive_coach,
-    interactive_fare,
-    interactive_pnr,
-    interactive_refund,
-    interactive_station,
-    interactive_status,
-    interactive_trains,
-)
 from src.paths import PROJECT_ROOT
-from src.services.banner import clear_screen
-from src.services.tui_kit import (
-    BL, BR, BULLET, CHECK, DEST, H, NAV_MODULES, PTR, TL, TR, V,
-    box_lines, configure_app, fit, get_theme, hstack, line_len, lines_to_ft,
-    load_store, parse_palette_input, render_top_nav_bar, save_store,
-    set_pending, trunc,
-)
-from src.services.ui import _make_output, pause_prompt
 
 _LOGO = [
     " ██████╗   █████╗  ██╗ ██╗       ██████╗ ██╗      ██╗",
@@ -128,6 +101,7 @@ _MENU_ITEMS = [
 
 def _load_watched_pnrs() -> list[dict]:
     """Merge valid 10-digit PNRs from railcli_recents.json and pnr_state.json."""
+    from src.services.tui_kit import load_store
     store = load_store()
     items = [
         x for x in (store.get("pnrs") or [])
@@ -157,6 +131,7 @@ def _load_watched_pnrs() -> list[dict]:
 
 def _build_recent_entries() -> tuple[list[dict], list[dict], list[dict], list[dict]]:
     """Return (pnrs, routes, trains, flat_selectable_items)."""
+    from src.services.tui_kit import load_store
     store = load_store()
     pnrs = _load_watched_pnrs()[:1]
     routes = list(store.get("routes") or [])[:2]
@@ -185,6 +160,25 @@ def _build_recent_entries() -> tuple[list[dict], list[dict], list[dict], list[di
 
 
 def _run_launcher(output) -> dict | None:
+    # Launcher-only imports stay local so plain CLI commands never pay for
+    # the prompt_toolkit/TUI stack at startup.
+    from prompt_toolkit import Application
+    from prompt_toolkit.buffer import Buffer
+    from prompt_toolkit.filters import Condition
+    from prompt_toolkit.formatted_text import FormattedText
+    from prompt_toolkit.key_binding import KeyBindings
+    from prompt_toolkit.layout.containers import ConditionalContainer, Float, FloatContainer, HSplit, VSplit, Window
+    from prompt_toolkit.layout.controls import BufferControl, FormattedTextControl
+    from prompt_toolkit.layout.layout import Layout
+    from prompt_toolkit.styles import Style
+
+    from src.services.tui_kit import (
+        BL, BR, BULLET, CHECK, DEST, H, NAV_MODULES, PTR, TL, TR, V,
+        box_lines, configure_app, fit, get_theme, hstack, line_len, lines_to_ft,
+        load_store, parse_palette_input, render_top_nav_bar, save_store,
+        set_pending, trunc,
+    )
+
     size = output.get_size()
     term_w = max(92, size.columns or 124)
     frame_w = min(term_w, 146)
@@ -657,19 +651,29 @@ def _run_launcher(output) -> dict | None:
         return None
 
 
+_CLI_DISPATCH = {
+    "fare": ("src.cli.fare", "cli_fare"),
+    "cancel": ("src.cli.refund", "cli_cancel"),
+    "refund": ("src.cli.refund", "cli_refund"),
+    "status": ("src.cli.status", "cli_status"),
+    "station": ("src.cli.station", "cli_station"),
+    "trains": ("src.cli.trains", "cli_trains"),
+    "peak": ("src.cli.peak", "cli_peak"),
+    "pnr": ("src.cli.pnr", "cli_pnr"),
+    "coach": ("src.cli.coach", "cli_coach"),
+}
+
+_INTERACTIVE_MODULES = ("fare", "refund", "status", "station", "trains", "pnr", "coach")
+
+
 def main():
     if len(sys.argv) >= 2:
         cmd = sys.argv[1].lower()
         rest = sys.argv[2:]
-        if cmd == "fare": cli_fare(rest)
-        elif cmd == "cancel": cli_cancel(rest)
-        elif cmd == "refund": cli_refund(rest)
-        elif cmd == "status": cli_status(rest)
-        elif cmd == "station": cli_station(rest)
-        elif cmd == "trains": cli_trains(rest)
-        elif cmd == "peak": cli_peak(rest)
-        elif cmd == "pnr": cli_pnr(rest)
-        elif cmd == "coach": cli_coach(rest)
+        if cmd in _CLI_DISPATCH:
+            mod_name, attr = _CLI_DISPATCH[cmd]
+            handler = getattr(importlib.import_module(mod_name), attr)
+            handler(rest)
         else:
             print("Usage:")
             print("  python main.py fare <train> <from> <to> <class> [quota] [payment] [gateway] [peak] [date] [pmode] [adults] [children]")
@@ -684,16 +688,18 @@ def main():
             print("  python main.py                                (interactive menu)")
         return
 
+    from src.services.banner import clear_screen
+    from src.services.tui_kit import set_pending
+    from src.services.ui import _make_output, pause_prompt
+
     output = _make_output()
-    handlers = {
-        "fare": interactive_fare,
-        "refund": interactive_refund,
-        "status": interactive_status,
-        "station": interactive_station,
-        "trains": interactive_trains,
-        "pnr": interactive_pnr,
-        "coach": interactive_coach,
-    }
+    _handler_cache: dict[str, object] = {}
+
+    def _get_handler(mod_name: str):
+        if mod_name not in _handler_cache:
+            module = importlib.import_module(f"src.interactive.{mod_name}")
+            _handler_cache[mod_name] = getattr(module, f"interactive_{mod_name}")
+        return _handler_cache[mod_name]
 
     pending_action: dict | None = None
 
@@ -706,7 +712,7 @@ def main():
             break
 
         mod = str(action["module"])
-        handler = handlers.get(mod)
+        handler = _get_handler(mod) if mod in _INTERACTIVE_MODULES else None
         if handler is None:
             continue
 

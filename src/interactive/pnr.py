@@ -14,7 +14,7 @@ from prompt_toolkit.styles import Style
 from src.constants import CLASS_LABELS
 from src.display.pnr import calc_trend, print_pnr_result, split_station
 from src.services.pnr_alert import build_notifier, detail_map, find_transitions, is_done, status_map
-from src.services.pnr_lookup import CAN, CNF, PNRLookup, RAC, WL, norm_kind
+from src.services.pnr_lookup import CAN, CNF, PNRLookup, RAC, WL, chart_sub_text, format_date_label, format_inr, norm_kind, overall_status
 from src.services.tui_kit import (
     BL, BR, BULLET, CHECK, CROSS, DEST, DOT, EM, H, NAV_MODULES, PTR, TL, TR, V,
     box_lines, configure_app, consume_pending, fit, get_theme, line_len,
@@ -335,7 +335,7 @@ def interactive_pnr(initial_pnr: str | None = None) -> dict | None:
 
     def _outer_bottom():
         th = get_theme()
-        lbl = " [Tab] Panel | [Arrows] Nav | [W] Watch | [L] Live Train | [C] Refund | [Ctrl+R] Refresh | [Ctrl+K] Cmd | [Esc] Back "
+        lbl = " [Tab] Panel | [Arrows] Nav | [W] Watch | [L] Live Train | [B] Coach | [C] Refund | [Ctrl+R] Refresh | [Ctrl+K] Cmd | [Esc] Back "
         clean = trunc(lbl, frame_w - 6)
         d = max(0, frame_w - 2 - len(clean))
         return FormattedText([(th["border"], BL + H * (d // 2)), (th["text"], clean), (th["border"], H * (d - d // 2) + BR)])
@@ -430,7 +430,7 @@ def interactive_pnr(initial_pnr: str | None = None) -> dict | None:
             mode = state["lookup_mode"]
         if not data or not data.get("found"):
             msg = "  Fetching live PNR journey details..." if mode == "loading" else "  Enter a 10-digit PNR number on the left and press [Enter]."
-            rows = [[], [(th["warn"] if mode == "loading" else th["dim"], msg)], [], [(th["dim"], "  Shortcuts: [L] Track Train Live  |  [C] Refund Calculator  |  [W] Start Watch")]]
+            rows = [[], [(th["warn"] if mode == "loading" else th["dim"], msg)], [], [(th["dim"], "  Shortcuts: [L] Live  |  [B] Coach  |  [C] Refund  |  [W] Watch")]]
             return lines_to_ft(box_lines("JOURNEY OVERVIEW", rows, w_overview, top_h, focused=False))
 
         fc, fn = split_station(data.get("source_station"))
@@ -439,12 +439,18 @@ def interactive_pnr(initial_pnr: str | None = None) -> dict | None:
         if fc:
             rf.append((th["accent_alt"], f"[{fc}] "))
         if fn:
-            rf.append((th["accent"], trunc(fn, 16)))
+            rf.append((th["accent"], trunc(fn, 13)))
+        dep_clock = str(data.get("departure_time") or "")
+        if dep_clock:
+            rf.append((th["dim"], f" {dep_clock}"))
         rf.append((th["accent"], f"   {H * 6}{R_ARR}   "))
         if tc:
             rf.append((th["accent_alt"], f"[{tc}] "))
         if tn:
-            rf.append((th["accent"], trunc(tn, 16)))
+            rf.append((th["accent"], trunc(tn, 13)))
+        arr_clock = str(data.get("arrival_time") or "")
+        if arr_clock:
+            rf.append((th["dim"], f" {arr_clock}"))
         route_row = [("", " " * max(0, (iw - line_len(rf)) // 2))] + rf
 
         train_str = f"{data.get('train_number') or EM} {data.get('train_name') or ''}".strip()
@@ -463,12 +469,22 @@ def interactive_pnr(initial_pnr: str | None = None) -> dict | None:
             rfr = [(th["dim"], f" {rl} "), (r_sty, trunc(rv, right_w - len(rl) - 3))]
             return fit(lf, left_w) + [(th["border"], V)] + fit(rfr, right_w)
 
+        if ch is False:
+            ch_txt = chart_sub_text(data)
+        dep_label = format_date_label(data.get("source_date") or jdate)
+        arr_label = format_date_label(data.get("arrival_date") or "")
+        date_txt = dep_label + (f" → {arr_label}" if arr_label and arr_label != dep_label else "")
+        cls_full_q = cls_full + (f" • {quota}" if quota and quota != EM else "")
+        if data.get("fare"):
+            cls_full_q += f" • {format_inr(data['fare'])}"
+        overall = overall_status(data.get("passengers") or [])
+        status_sty = th["ok"] if overall["kind"] == CNF else th["err"] if overall["kind"] == CAN else th["warn"] if overall["kind"] in ("MIXED", RAC, WL) else th["dim"]
         rows = [
             route_row,
             [(th["border"], H * iw)],
-            _mr("Train:", train_str, "Date: ", jdate, th["text"]),
-            _mr("Class:", cls_full, "Chart:", ch_txt, ch_sty),
-            _mr("Quota:", quota, "Links:", "[L] Live  [C] Refund", th["accent_alt"]),
+            _mr("Train:", train_str, "Date: ", date_txt or jdate, th["text"]),
+            _mr("Class:", cls_full_q, "Chart:", ch_txt, ch_sty),
+            _mr("Links:", "[L] Live  [B] Coach  [C] Refund", "Status:", overall["label"], status_sty),
         ]
         return lines_to_ft(box_lines("JOURNEY OVERVIEW", rows, w_overview, top_h, focused=False))
 
@@ -528,6 +544,8 @@ def interactive_pnr(initial_pnr: str | None = None) -> dict | None:
                 kind = str(p.get("kind") or norm_kind(c_st))
                 coach = EM if kind == WL else str(p.get("coach") or EM)
                 berth = EM if kind in (WL, RAC) else str(p.get("berth") or EM)
+                if berth != EM and p.get("berth_type"):
+                    berth = f"{berth} {p['berth_type']}"
                 tr_lbl, tr_sty = _trend_pt(b_st, c_st, kind, th)
                 row_c = [num, b_st, c_st, coach, berth, tr_lbl]
                 row_s = [
@@ -817,6 +835,24 @@ def interactive_pnr(initial_pnr: str | None = None) -> dict | None:
             state["watching"] = False
             state["nav_action"] = payload
         set_pending("refund", payload)
+        e.app.exit()
+
+    @kb.add("b", filter=not_in_input)
+    @kb.add("B", filter=not_in_input)
+    def _(e):
+        with lock:
+            data = state["data"]
+            if not data or not data.get("found") or not data.get("train_number"):
+                return
+            tnum = str(data.get("train_number") or "")
+            fc, _fn = split_station(data.get("source_station"))
+            coach_code = next((str(p.get("coach")) for p in (data.get("passengers") or []) if p.get("coach")), "")
+            payload = {"module": "coach", "train": tnum, "coach": coach_code, "station": fc}
+            state["lookup_id"] += 1
+            state["watch_id"] += 1
+            state["watching"] = False
+            state["nav_action"] = payload
+        set_pending("coach", payload)
         e.app.exit()
 
     @kb.add("c-w")

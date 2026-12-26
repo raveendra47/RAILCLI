@@ -6,6 +6,7 @@ const { createFareEngine, pyRound, findTrainsBetween, findConnectionsBetween } =
 const { createAvailabilityClient, shortformStatus, normalizeTrainItem } = require("../railtools-web/availability-api.js");
 const { createLiveTrainClient, normalizeLivePayload, istDateString, distanceFraction } = require("../railtools-web/live-train-api.js");
 const RailCoachPosition = require("../railtools-web/coach-position.js");
+const RailAlternates = require("../railtools-web/alternate-seats.js");
 const RailMapView = require("../railtools-web/map-view.js");
 
 const root = path.resolve(__dirname, "..");
@@ -107,6 +108,7 @@ test("Python-compatible rounding uses ties-to-even", () => {
 const fakeTrains = {
   "99999": {
     train_number: "99999", train_name: "FAKE RAJDHANI", category: "Rajdhani", classes: ["3A"],
+    run_days: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
     route: [
       { station_code: "MMCT", arrival: "-", departure: "17:00 (Day 1)", distance_km: 0 },
       { station_code: "NDLS", arrival: "08:32 (Day 2)", departure: "-", distance_km: 1384 }
@@ -143,6 +145,8 @@ test("findTrainsBetween honors direction, distance, duration and rank sort", asy
   assert.equal(forward[0].distance_km, 1384);
   assert.equal(forward[0].duration, "15h 32m");
   assert.equal(forward[0].from_departure, "17:00 (Day 1)");
+  assert.deepEqual(forward[0].run_days, ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]);
+  assert.deepEqual(forward[1].run_days, []);
 
   const reverse = await findTrainsBetween("NDLS", "MMCT", deps);
   assert.deepEqual(reverse.map((t) => t.train_number), ["22222"]);
@@ -870,8 +874,14 @@ test("trains + seats shows running days (frequency pill + day strip)", () => {
   assert.match(availApi, /running_days: String\(trainRaw\.runningDays/);
   assert.match(availApi, /run_days: runningDaysDict\(trainRaw\.runningDays\)/);
 
+  // Static fallback carries run_days from the timetable shards.
+  const builder = read("scripts/build_railtools_pages.py");
+  assert.match(builder, /"run_days": record\.get\("run_days"\) or \[\]/);
+  const staticApi = read("railtools-web/static-api.js");
+  assert.match(staticApi, /run_days: train\.run_days \|\| \[\]/);
+
   // Direct-train search merges run days from the live route result.
-  assert.match(app, /run_days: live\.run_days, running_days: live\.running_days/);
+  assert.match(app, /const liveDays = live\.run_days && Object\.values\(live\.run_days\)\.some\(Boolean\) \? live\.run_days : t\.run_days/);
 
   // Shared helpers: frequency from rrRunDays, pill + M T W T F S S strip,
   // and the searched-date weekday marker.
@@ -956,4 +966,91 @@ test("topbar flip clock is well-formed and themed", () => {
   assert.match(css, /--clock-digit: var\(--ink\)/);
   assert.match(css, /--clock-digit-sec: var\(--accent\)/);
   assert.doesNotMatch(css, /--clock-bg: #f8fafc|--clock-digit: #0f172a|--clock-border: #cbd5e1|--flap-notch: #94a3b8/);
+});
+
+test("alternate seat finder ranks statuses and probes upstream with D-1 rollover", async () => {
+  const { classifyStatus, createAlternateSeatFinder, StationIndex } = RailAlternates;
+  const cmp = (a, b) => (a[0] - b[0]) || (a[1] - b[1]);
+  assert.ok(cmp(classifyStatus("AVBL 25", "AVAILABLE-0025"), classifyStatus("RAC 6", "RAC6/RAC6")) < 0);
+  assert.ok(cmp(classifyStatus("RAC 6", "RAC6/RAC6"), classifyStatus("WL 10", "GNWL12/WL10")) < 0);
+  assert.ok(cmp(classifyStatus("WL 10", "GNWL12/WL10"), classifyStatus("WL 4", "RLWL5/WL4")) < 0);
+  assert.ok(cmp(classifyStatus("WL 4", "RLWL5/WL4"), classifyStatus("WL 2", "PQWL3/WL2")) < 0);
+
+  const calls = [];
+  const mkTrain = (status, raw, fare) => ({
+    train_number: "12863", train_name: "HWH SMVB EXP", classes: ["3A"],
+    availability: { "3A": { status, raw_status: raw, total_fare: fare } },
+  });
+  const availabilityClient = {
+    async searchRoute(frm, to, dateStr, quota) {
+      calls.push([frm, to, dateStr, quota]);
+      if (frm === "BZA" && to === "SBC" && dateStr === "2026-12-26") {
+        const t = mkTrain("AVBL 19", "AVAILABLE-0019", 1180);
+        return { error: null, trains: [t], by_train: { "12863": t } };
+      }
+      if (frm === "OGL" && to === "KJM" && dateStr === "2026-12-27") {
+        const t = mkTrain("RAC 4", "RAC4/RAC4", 960);
+        return { error: null, trains: [t], by_train: { "12863": t } };
+      }
+      return { error: null, trains: [], by_train: {} };
+    },
+  };
+  const stop = (code, arr, dep, km) => ({ station_code: code, station_name: code, arrival: arr, departure: dep, distance_km: km });
+  const staticApi = {
+    async loadTrain() {
+      return {
+        train_number: "12863", train_name: "HWH SMVB EXP", category: "Superfast", classes: ["3A"],
+        route: [
+          stop("HWH", "SRC", "20:35 (Day 1)", 0),
+          stop("BZA", "22:50 (Day 2)", "23:05 (Day 2)", 1220),
+          stop("OGL", "01:10 (Day 3)", "01:12 (Day 3)", 1358),
+          stop("RU", "05:15 (Day 3)", "05:25 (Day 3)", 1610),
+          stop("KJM", "09:40 (Day 3)", "09:42 (Day 3)", 1915),
+          stop("SBC", "10:30 (Day 3)", "DSTN", 1930),
+        ],
+      };
+    },
+  };
+  const fareCalc = {
+    async calculateFare({ from, to }) {
+      const fares = { "OGL|SBC": 980, "BZA|SBC": 1180, "HWH|SBC": 1950, "OGL|KJM": 960, "OGL|RU": 560, "RU|SBC": 610 };
+      return { total: fares[`${from}|${to}`] ?? 1000 };
+    },
+  };
+  const meta = (code, name, state, district, zone, count, lat, lng) =>
+    ({ code, name, state, district, zone, count, lat, lng, station_type: "passenger" });
+  const stationIndex = new StationIndex([
+    meta("HWH", "Howrah", "West Bengal", "Howrah", "ER", 300, 22.58, 88.34),
+    meta("BZA", "Vijayawada", "Andhra Pradesh", "Krishna", "SCR", 260, 16.51, 80.62),
+    meta("OGL", "Ongole", "Andhra Pradesh", "Prakasam", "SCR", 95, 15.5, 80.05),
+    meta("RU", "Renigunta", "Andhra Pradesh", "Tirupati", "SCR", 140, 13.63, 79.51),
+    meta("KJM", "Krishnarajapuram", "Karnataka", "Bangalore", "SWR", 130, 13.0, 77.68),
+    meta("SBC", "KSR Bengaluru", "Karnataka", "Bangalore", "SWR", 240, 12.97, 77.57),
+  ]);
+  const finder = createAlternateSeatFinder({ availabilityClient, staticApi, fareCalc, stationIndex, probeDelay: 0 });
+  const direct = {
+    error: null,
+    trains: [mkTrain("WL 18", "PQWL24/WL18", 980)],
+    by_train: { "12863": mkTrain("WL 18", "PQWL24/WL18", 980) },
+  };
+  const scan = await finder.scan("OGL", "SBC", "2026-12-27", { quota: "GN", clsCode: "3A", directResult: direct });
+  assert.equal(scan.error, null);
+  assert.ok(calls.some((c) => c[0] === "BZA" && c[1] === "SBC" && c[2] === "2026-12-26" && c[3] === "GN"),
+    "expected D-1 rollover probe BZA->SBC on 2026-12-26");
+  assert.equal(scan.alternates[0].strategy, "upstream");
+  assert.equal(scan.alternates[0].bookFrom, "BZA");
+  assert.equal(scan.alternates[0].fareDelta, 200);
+  assert.equal(scan.alternates[0].boardingEligible, true);
+  assert.ok(scan.alternates.some((o) => o.strategy === "nearby_dest" && o.bookTo === "KJM"));
+
+  // UI hooks + builder coords in the station index.
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const app = read("railtools-web/app.js");
+  const html = read("railtools-web/index.html");
+  const builder = read("scripts/build_railtools_pages.py");
+  assert.match(html, /<script src="alternate-seats\.js"><\/script>/);
+  assert.match(app, /data-alt-train=/);
+  assert.match(app, /id="trains-alt-scan"/);
+  assert.match(app, /runAlternatesScan\(/);
+  assert.match(builder, /round\(lat, 4\) if lat is not None else None/);
 });

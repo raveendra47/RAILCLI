@@ -536,6 +536,7 @@
     const district = normText(info.district || station.district);
     const state = normText(info.state || station.state);
     const zone = formatZone(info.zone || station.zone);
+    const division = normText(info.division || station.division);
     const grade = normText(info.grade || "O").toUpperCase();
     const platforms = info.platforms ?? station.platforms ?? null;
     const weeklyTrains = info.weekly_unique_trains ?? info.weekly_ld_trains ?? null;
@@ -589,6 +590,7 @@
             <dl class="rsb-kv">
               <dt>Station code</dt><dd>${esc(code)}</dd>
               <dt>Zone</dt><dd>${esc(zone)}</dd>
+              ${division ? `<dt>Division</dt><dd>${esc(division)}</dd>` : ""}
               ${state ? `<dt>State</dt><dd>${esc(state)}</dd>` : ""}
               ${district ? `<dt>District</dt><dd>${esc(district)}</dd>` : ""}
               <dt>Board languages</dt><dd>${esc(expectedLangs.join(" · "))}</dd>

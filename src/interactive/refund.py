@@ -10,7 +10,7 @@ from prompt_toolkit.layout.layout import Layout
 
 from src.constants import AC_CLASSES, CLASS_ALIASES, CLASS_LABELS, QUOTA_OPTIONS
 from src.display.refund import print_refund_result
-from src.services.fare import FareCalculator, _is_peak_season
+from src.services.fare import FareCalculator, _is_peak_season, get_fare_calculator
 from src.services.refund import CancellationCalculator
 from src.services.ui import (
     GW_LABELS,
@@ -1004,7 +1004,7 @@ def _run_refund_dashboard(fc, cc, tnum, train_data, category):
 
 
 def interactive_refund():
-    fc = FareCalculator()
+    fc = get_fare_calculator()
     cc = CancellationCalculator()
     tool_header("REFUND CALCULATOR")
 

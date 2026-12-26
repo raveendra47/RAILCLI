@@ -29,3 +29,8 @@ CLASS_LABELS = {
 }
 
 QUOTA_OPTIONS = [("GN", "General"), ("TATKAL", "Tatkal"), ("PREMIUM_TATKAL", "Premium Tatkal")]
+
+BERTH_LABELS = {
+    "LB": "Lower Berth", "MB": "Middle Berth", "UB": "Upper Berth",
+    "SL": "Side Lower", "SU": "Side Upper", "WS": "Window Seat",
+}

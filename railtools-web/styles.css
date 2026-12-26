@@ -1126,6 +1126,31 @@ input:focus {
 }
 .pnr-note { color: var(--muted); font-size: 13px; line-height: 1.5; margin: 6px 0; }
 
+/* Alternate seats (Trains + Seats) */
+.alt-global-bar { padding: 0 20px 4px; }
+.alt-mount { margin-top: 10px; }
+.alt-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+.alt-filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.alt-list { display: flex; flex-direction: column; }
+.alt-option {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+  padding: 10px 0; border-top: 1px solid var(--line);
+}
+.alt-badge {
+  font: 700 10px var(--mono); letter-spacing: .06em;
+  padding: 3px 8px; border-radius: 6px; border: 1px solid var(--line);
+  background: var(--surface-subtle); color: var(--ink-2); white-space: nowrap;
+}
+.alt-badge.is-upstream { color: var(--accent-bright); border-color: var(--accent-border); background: var(--accent-soft); }
+.alt-badge.is-mid_split { color: #c026d3; border-color: rgba(192, 38, 211, .4); background: rgba(192, 38, 211, .1); }
+.alt-badge.is-extended_dest { color: #2563eb; border-color: rgba(37, 99, 235, .4); background: rgba(37, 99, 235, .1); }
+.alt-badge.is-nearby_dest { color: var(--green); border-color: var(--green-border); background: var(--green-soft); }
+.alt-route { font: 700 12px var(--mono); color: var(--muted); }
+.alt-fare { font: 700 12px var(--mono); color: var(--ink); white-space: nowrap; }
+.alt-note { flex-basis: 100%; font-size: 12px; color: var(--muted); line-height: 1.45; }
+.alt-leg-mount { flex-basis: 100%; }
+.alt-leg-mount:empty { display: none; }
+
 
 .chip-row {
   display: flex;

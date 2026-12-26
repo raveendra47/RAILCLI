@@ -1,4 +1,5 @@
 import calendar
+import threading
 from datetime import datetime as _dt
 
 from prompt_toolkit import Application
@@ -13,7 +14,7 @@ from prompt_toolkit.styles import Style
 
 from src.constants import AC_CLASSES, CLASS_ALIASES, CLASS_LABELS, QUOTA_OPTIONS
 from src.display.fare import print_fare_result
-from src.services.fare import FareCalculator, _is_peak_season
+from src.services.fare import FareCalculator, _is_peak_season, get_fare_calculator
 from src.services.tui_kit import (
     BL, BR, BULLET, CROSS, DEST, EM, H, NAV_MODULES, PTR, TL, TR, V,
     box_lines, consume_pending, cycle_theme, fit, get_theme, hstack,
@@ -363,7 +364,7 @@ def _build_fare_statement_box(result, ctx, width, height):
 def interactive_fare(initial_train: str | None = None) -> dict | None:
     """Interactive split-screen Fare Calculator TUI with inline train switching and deep links."""
     pending = consume_pending("fare")
-    fc = FareCalculator()
+    fc = get_fare_calculator()
     output = _make_output()
     quotas = list(QUOTA_OPTIONS)
 
@@ -390,6 +391,8 @@ def interactive_fare(initial_train: str | None = None) -> dict | None:
         "gw_idx": 0,
         "nav_action": None,
         "confirmed": None,
+        "load_seq": 0,
+        "loading_train": "",
     }
 
     size = output.get_size()
@@ -421,12 +424,7 @@ def interactive_fare(initial_train: str | None = None) -> dict | None:
         avail = [g for g in MODE_GATEWAYS[state["pmode"]] if charge_key in gws_data.get(g, {})]
         return avail or ["irctc_ipay"]
 
-    def _load_train(raw_tnum: str, prefill: dict | None = None) -> bool:
-        ok, val = validate_train(raw_tnum)
-        if not ok:
-            state["err_msg"] = val
-            return False
-        td, cat = fc.find_train(val)
+    def _apply_loaded_train(val: str, td, cat, prefill: dict | None = None) -> bool:
         if not td:
             state["err_msg"] = f"Train {val} not found in local timetable."
             return False
@@ -470,6 +468,46 @@ def interactive_fare(initial_train: str | None = None) -> dict | None:
 
         record_recent_train(val, str(td.get("train_name") or ""))
         return True
+
+    def _load_train(raw_tnum: str, prefill: dict | None = None) -> bool:
+        ok, val = validate_train(raw_tnum)
+        if not ok:
+            state["err_msg"] = val
+            return False
+        td, cat = fc.find_train(val)
+        return _apply_loaded_train(val, td, cat, prefill=prefill)
+
+    def _finish_loaded(seq: int, val: str, td, cat) -> None:
+        if seq != state["load_seq"]:
+            return
+        state["loading_train"] = ""
+        if _apply_loaded_train(val, td, cat) and app_ref[0] is not None:
+            app_ref[0].layout.focus(grid_win)
+        if app_ref[0] is not None:
+            app_ref[0].invalidate()
+
+    def _load_train_async(raw_tnum: str) -> None:
+        ok, val = validate_train(raw_tnum)
+        if not ok:
+            state["err_msg"] = val
+            return
+        state["load_seq"] += 1
+        seq = state["load_seq"]
+        state["loading_train"] = val
+        state["err_msg"] = f"Loading train {val}…"
+
+        def _worker() -> None:
+            try:
+                td, cat = fc.find_train(val)
+            except Exception:
+                td, cat = None, None
+            app = app_ref[0]
+            if app is not None:
+                app.loop.call_soon_threadsafe(_finish_loaded, seq, val, td, cat)
+            else:
+                _finish_loaded(seq, val, td, cat)
+
+        threading.Thread(target=_worker, daemon=True).start()
 
     def _sync_state():
         rs = _route_stops()
@@ -522,9 +560,7 @@ def interactive_fare(initial_train: str | None = None) -> dict | None:
         return res, ctx
 
     def _on_train_accept(buf):
-        if _load_train(buf.text):
-            if app_ref[0] is not None:
-                app_ref[0].layout.focus(grid_win)
+        _load_train_async(buf.text)
         if app_ref[0] is not None:
             app_ref[0].invalidate()
         return True

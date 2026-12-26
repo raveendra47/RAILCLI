@@ -568,3 +568,14 @@ class FareCalculator:
             "gst_on_fare_total": gst_total,
             "total": total,
         }
+
+
+_FARE_CALC_SINGLETON: "FareCalculator | None" = None
+
+
+def get_fare_calculator() -> "FareCalculator":
+    """Process-wide shared calculator (timetable/fare-rate loads are cached)."""
+    global _FARE_CALC_SINGLETON
+    if _FARE_CALC_SINGLETON is None:
+        _FARE_CALC_SINGLETON = FareCalculator()
+    return _FARE_CALC_SINGLETON

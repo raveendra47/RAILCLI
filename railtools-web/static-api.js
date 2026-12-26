@@ -501,6 +501,7 @@
         train_name: train.train_name || "",
         category: train.category || "",
         classes: train.classes || [],
+        run_days: train.run_days || [],
         origin: route[0]?.station_code || "",
         destination: route[route.length - 1]?.station_code || "",
         from_station: fromCode,

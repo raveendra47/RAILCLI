@@ -780,6 +780,24 @@ def build_stations(
                 if row.get("division"):
                     record["division"] = row["division"]
 
+    # Supplement from the enriched station master (zone/division/state),
+    # fill-only: letter-wise shards predate several enrichment passes.
+    master_path = PROCESSED_DATA / "stations_master.json"
+    if master_path.exists():
+        master_lookup = read_json(master_path).get("code_lookup") or {}
+        for code, rec in master_lookup.items():
+            record = meta.setdefault(code, {})
+            if not record.get("zone") and rec.get("zone"):
+                record["zone"] = ZONE_NAMES.get(str(rec["zone"]).strip(), rec["zone"])
+            if not record.get("division") and rec.get("division"):
+                record["division"] = rec["division"]
+            if not record.get("state") and rec.get("state"):
+                record["state"] = rec["state"]
+            if not record.get("district") and rec.get("district"):
+                record["district"] = rec["district"]
+            if not record.get("station_type") and rec.get("station_type"):
+                record["station_type"] = rec["station_type"]
+
     for code, hindi_name in HINDI_NAME_OVERRIDES.items():
         meta.setdefault(code, {})["name_hi"] = hindi_name
 
@@ -880,7 +898,12 @@ def build_stations(
         lat, lng = extract_lat_lng({**info, **ovr}, ext)
 
         entries = list(stops.get(code, {}).values())
-        index.append([code, name, district, state, len(entries)])
+        index.append([
+            code, name, district, state, len(entries),
+            round(lat, 4) if lat is not None else None,
+            round(lng, 4) if lng is not None else None,
+            str(info.get("station_type") or "").strip(),
+        ])
         shard = code[:2] if len(code) >= 2 else code
         shards.setdefault(shard, {})[code] = entries
 
@@ -1050,6 +1073,9 @@ def build_stations(
         }
         if platforms is not None:
             station_info["platforms"] = platforms
+        division = str(info.get("division") or "").strip()
+        if division:
+            station_info["division"] = division
         if name_hi:
             station_info["name_hi"] = name_hi
         if name_local:
@@ -1420,6 +1446,7 @@ def build(
                 "train_name": record.get("train_name", ""),
                 "category": category,
                 "classes": record.get("classes") or [],
+                "run_days": record.get("run_days") or [],
                 "route": route,
             }
             train_meta[number] = (train["train_name"], category)

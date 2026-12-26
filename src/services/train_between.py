@@ -39,6 +39,26 @@ def _normalize_station(code):
     return code.strip().upper()
 
 
+_RUN_DAY_ORDER = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+
+
+def format_run_days(run_days) -> str:
+    """['Mon','Wed','Fri'] / {'MON': True} / '1010100' -> 'Mon·Wed·Fri'; all 7 -> 'Daily'."""
+    if not run_days:
+        return ""
+    if isinstance(run_days, dict):
+        days = [d for d in _RUN_DAY_ORDER if run_days.get(d.upper())]
+    elif isinstance(run_days, str) and len(run_days) == 7 and set(run_days) <= {"0", "1"}:
+        days = [_RUN_DAY_ORDER[i] for i, c in enumerate(run_days) if c == "1"]
+    else:
+        days = [d for d in _RUN_DAY_ORDER if d in run_days]
+    if len(days) == 7:
+        return "Daily"
+    if len(days) <= 3:
+        return "·".join(days)
+    return f"{len(days)} days/wk"
+
+
 class StationCompleter(Completer):
     def __init__(self, items):
         self.items = items
@@ -78,16 +98,43 @@ class TrainsBetweenStations:
     @property
     def station_list(self) -> list[str]:
         if self._station_list is None:
-            stations = {}
-            for cat in _CATEGORY_TO_FILE:
-                for t in self._load_tt(cat).values():
-                    for s in t.get("route", []):
-                        c = s.get("station_code", "")
-                        n = s.get("station_name", "")
-                        if c and c != "-" and c not in stations:
-                            stations[c] = n
+            stations: dict[str, str] = {}
+            master_path = os.path.join(PROCESSED_DIR, "stations_master.json")
+            if os.path.exists(master_path):
+                lookup = (load_json(master_path) or {}).get("code_lookup") or {}
+                for code, rec in lookup.items():
+                    c = str(code or "").strip().upper()
+                    if c and c != "-":
+                        stations[c] = str((rec or {}).get("name") or "")
+            if not stations:
+                for cat in _CATEGORY_TO_FILE:
+                    for t in self._load_tt(cat).values():
+                        for s in t.get("route", []):
+                            c = s.get("station_code", "")
+                            n = s.get("station_name", "")
+                            if c and c != "-" and c not in stations:
+                                stations[c] = n
             self._station_list = sorted(f"{c} - {n}" for c, n in stations.items())
         return self._station_list
+
+    _shared_index: dict | None = None
+
+    @classmethod
+    def _station_index(cls) -> dict[str, list[tuple[str, str, dict]]]:
+        """code -> [(train_number, file_category, train_data)], built once per process."""
+        if cls._shared_index is None:
+            idx: dict[str, list[tuple[str, str, dict]]] = {}
+            for cat, fname in _CATEGORY_TO_FILE.items():
+                path = os.path.join(_TT_DIR, fname)
+                if not os.path.exists(path):
+                    continue
+                for tnum, td in (load_json(path) or {}).items():
+                    for stop in td.get("route") or []:
+                        code = str(stop.get("station_code") or "").strip().upper()
+                        if code and code != "-":
+                            idx.setdefault(code, []).append((str(tnum), cat, td))
+            cls._shared_index = idx
+        return cls._shared_index
 
     @property
     def station_completer(self) -> StationCompleter:
@@ -145,12 +192,19 @@ class TrainsBetweenStations:
         results = []
         categories_to_search = [category] if category else list(_CATEGORY_TO_FILE.keys())
 
+        cand_by_cat: dict[str, set[str]] = {}
+        for tnum, fcat, _td in self._station_index().get(from_stn, []):
+            cand_by_cat.setdefault(fcat, set()).add(tnum)
+
         for cat in categories_to_search:
             if cat not in self.cat_lookup.values():
                 if category is not None:
                     logging.warning("Category '%s' not found in local train data.", cat)
                 continue
-            tt = self._load_tt(cat)
+            wanted = cand_by_cat.get(cat, set())
+            if not wanted:
+                continue
+            tt = {n: d for n, d in self._load_tt(cat).items() if n in wanted}
             for tnum, train_data in tt.items():
                 route = train_data.get("route", [])
                 from_idx = None
@@ -196,6 +250,7 @@ class TrainsBetweenStations:
                     "train_name": train_data.get("train_name", ""),
                     "category": actual_category,
                     "classes": train_data.get("classes", []),
+                    "run_days": train_data.get("run_days") or [],
                     "origin": origin,
                     "destination": dest,
                     "from_station": from_stn,
@@ -218,3 +273,194 @@ class TrainsBetweenStations:
             int(x["train_number"]),
         ))
         return results
+
+    def find_connections(
+        self,
+        from_station: str,
+        to_station: str,
+        category: str | None = None,
+        min_buffer_mins: int = 25,
+        max_layover_mins: int = 720,
+        max_results: int = 10,
+    ) -> list[dict]:
+        """One-change itineraries, mirroring the web static-api finder.
+
+        Hubs must be real halts (>=2 min) on BOTH legs, except origin/
+        terminus stops. Absolute times are repaired monotonic per train so
+        inconsistent "(Day N)" suffixes cannot yield negative durations.
+        Results are deduped to one card per train pair (longest buffer wins)
+        and sorted by total duration.
+        """
+        from_stn = _normalize_station(from_station)
+        to_stn = _normalize_station(to_station)
+        if from_stn == to_stn:
+            return []
+
+        if category is not None and category not in self.cat_lookup.values():
+            logging.warning("Category '%s' not found in local train data.", category)
+            return []
+        idx = self._station_index()
+        trains: list[tuple[str, str, dict]] = []  # (tnum, actual_category, train_data)
+        _seen_t: set[str] = set()
+        for code in (from_stn, to_stn):
+            for tnum, fcat, train_data in idx.get(code, []):
+                if tnum in _seen_t:
+                    continue
+                _seen_t.add(tnum)
+                actual = self.cat_lookup.get(tnum, fcat)
+                if category and actual != category:
+                    continue
+                trains.append((tnum, actual, train_data))
+
+        def stop_code(stop: dict) -> str:
+            return str(stop.get("station_code") or "").strip().upper()
+
+        series_cache: dict[str, dict] = {}
+
+        def series_for(tnum: str, route: list[dict]) -> dict:
+            if tnum in series_cache:
+                return series_cache[tnum]
+
+            def mk(fields: tuple[str, ...]) -> list[int | None]:
+                out: list[int | None] = []
+                prev: int | None = None
+                for stop in route:
+                    t = None
+                    for f in fields:
+                        t = _parse_time_minutes(stop.get(f))
+                        if t is not None:
+                            break
+                    if t is not None and prev is not None and t < prev:
+                        t += 1440 * (-(-(prev - t) // 1440))
+                    out.append(t)
+                    if t is not None:
+                        prev = t
+                return out
+
+            series = {
+                "arr": mk(("arrival", "departure")),
+                "dep": mk(("departure", "arrival")),
+            }
+            series_cache[tnum] = series
+            return series
+
+        def halt_ok(tnum: str, route: list[dict], idx: int) -> bool:
+            if idx == 0 or idx == len(route) - 1:
+                return True
+            ser = series_for(tnum, route)
+            arr, dep = ser["arr"][idx], ser["dep"][idx]
+            if arr is None or dep is None:
+                return True
+            return dep - arr >= 2
+
+        def leg_view(tnum: str, actual_cat: str, train_data: dict, f_idx: int, t_idx: int) -> dict:
+            route = train_data.get("route") or []
+            ser = series_for(tnum, route)
+            dep_abs = ser["dep"][f_idx]
+            arr_abs = ser["arr"][t_idx]
+            dist = abs(int(route[t_idx].get("distance_km") or 0) - int(route[f_idx].get("distance_km") or 0))
+            duration = _duration_str(dep_abs, arr_abs)
+            return {
+                "train_number": tnum,
+                "train_name": train_data.get("train_name", ""),
+                "category": actual_cat,
+                "classes": train_data.get("classes", []),
+                "run_days": train_data.get("run_days") or [],
+                "from_station": stop_code(route[f_idx]),
+                "to_station": stop_code(route[t_idx]),
+                "from_arrival": route[f_idx].get("arrival", ""),
+                "from_departure": route[f_idx].get("departure", ""),
+                "to_arrival": route[t_idx].get("arrival", ""),
+                "to_departure": route[t_idx].get("departure", ""),
+                "distance_km": dist,
+                "duration": duration,
+            }
+
+        def first_index(route: list[dict], code: str) -> int:
+            for i, stop in enumerate(route):
+                if stop_code(stop) == code:
+                    return i
+            return -1
+
+        from_trains = [(n, c, t) for n, c, t in trains if first_index(t.get("route") or [], from_stn) >= 0]
+        to_trains = [(n, c, t) for n, c, t in trains if first_index(t.get("route") or [], to_stn) >= 0]
+        if not from_trains or not to_trains:
+            return []
+
+        by_hub: dict[str, list[dict]] = {}
+        for tnum, actual_cat, train_data in to_trains:
+            route = train_data.get("route") or []
+            to_idx = first_index(route, to_stn)
+            if to_idx < 0:
+                continue
+            for h in range(to_idx):
+                hub = stop_code(route[h])
+                if not hub or hub in (from_stn, to_stn):
+                    continue
+                dep_abs = series_for(tnum, route)["dep"][h]
+                if dep_abs is None or not halt_ok(tnum, route, h):
+                    continue
+                by_hub.setdefault(hub, []).append(
+                    {"tnum": tnum, "cat": actual_cat, "data": train_data, "hub_idx": h, "to_idx": to_idx, "dep_abs": dep_abs}
+                )
+        if not by_hub:
+            return []
+
+        results: list[dict] = []
+        seen: set[str] = set()
+        for tnum, actual_cat, train_data in from_trains:
+            route = train_data.get("route") or []
+            from_idx = first_index(route, from_stn)
+            if from_idx < 0:
+                continue
+            dep_origin_abs = series_for(tnum, route)["dep"][from_idx]
+            if dep_origin_abs is None:
+                continue
+            for h in range(from_idx + 1, len(route)):
+                hub = stop_code(route[h])
+                if not hub or hub == to_stn:
+                    continue
+                leg2s = by_hub.get(hub)
+                if not leg2s:
+                    continue
+                arr_abs = series_for(tnum, route)["arr"][h]
+                if arr_abs is None or not halt_ok(tnum, route, h):
+                    continue
+                for leg2 in leg2s:
+                    if leg2["tnum"] == tnum:
+                        continue
+                    layover = leg2["dep_abs"] - arr_abs
+                    if layover < min_buffer_mins or layover > max_layover_mins:
+                        continue
+                    arr_dest_abs = series_for(leg2["tnum"], leg2["data"].get("route") or [])["arr"][leg2["to_idx"]]
+                    if arr_dest_abs is None:
+                        continue
+                    key = f"{tnum}|{hub}|{leg2['tnum']}"
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    leg1 = leg_view(tnum, actual_cat, train_data, from_idx, h)
+                    leg2_view = leg_view(leg2["tnum"], leg2["cat"], leg2["data"], leg2["hub_idx"], leg2["to_idx"])
+                    results.append({
+                        "hub": hub,
+                        "hub_name": route[h].get("station_name") or hub,
+                        "leg1": leg1,
+                        "leg2": leg2_view,
+                        "layover_mins": layover,
+                        "duration_mins": arr_dest_abs - dep_origin_abs,
+                        "distance_km": leg1["distance_km"] + leg2_view["distance_km"],
+                        "dep_abs": dep_origin_abs,
+                        "leg2_dep_abs": leg2["dep_abs"],
+                        "arr_abs": arr_dest_abs,
+                    })
+
+        by_pair: dict[str, dict] = {}
+        for r in results:
+            key = f"{r['leg1']['train_number']}|{r['leg2']['train_number']}"
+            prev = by_pair.get(key)
+            if prev is None or r["layover_mins"] > prev["layover_mins"] or (
+                r["layover_mins"] == prev["layover_mins"] and r["duration_mins"] < prev["duration_mins"]
+            ):
+                by_pair[key] = r
+        deduped = sorted(by_pair.values(), key=lambda r: (r["duration_mins"], r["dep_abs"]))
+        return deduped[:max_results]

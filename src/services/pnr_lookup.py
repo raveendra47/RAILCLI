@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import re
+from datetime import date, datetime, timedelta, timezone
 from typing import Any
 
 import requests
@@ -114,6 +115,92 @@ def _fmt_station_pair(code: Any, name: Any) -> str | None:
     if c and n:
         return f"{c.upper()} | {n}"
     return c.upper() if c else n
+
+
+def _to_iso_date(raw: Any) -> str:
+    """Normalize common PNR date formats to ISO YYYY-MM-DD ('' when unparseable)."""
+    txt = re.sub(r"\s+", " ", str(raw or "")).strip()
+    if not txt:
+        return ""
+    for fmt in ("%Y-%m-%d", "%d-%m-%Y", "%d/%m/%Y", "%d-%b-%Y", "%d-%B-%Y", "%d %b %Y", "%d %B %Y"):
+        try:
+            return datetime.strptime(txt, fmt).date().isoformat()
+        except ValueError:
+            continue
+    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})", txt)
+    return f"{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else ""
+
+
+def format_date_label(raw: Any) -> str:
+    """'15-01-2027' / '2027-01-15' -> '15 Jan 2027' ('' stays '')."""
+    iso = _to_iso_date(raw)
+    if not iso:
+        return str(raw or "").strip()
+    dt = date.fromisoformat(iso)
+    return f"{dt.day} {dt.strftime('%b')} {dt.year}"
+
+
+def format_inr(amount: Any) -> str:
+    """Indian digit grouping: 2125 -> '₹2,125', 100000 -> '₹1,00,000'."""
+    try:
+        num = int(float(str(amount).replace(",", "").strip()))
+    except (TypeError, ValueError):
+        return f"₹{amount}"
+    sign = "-" if num < 0 else ""
+    digits = str(abs(num))
+    if len(digits) <= 3:
+        return f"{sign}₹{digits}"
+    head, tail = digits[:-3], digits[-3:]
+    groups = []
+    while head:
+        groups.insert(0, head[-2:])
+        head = head[:-2]
+    return f"{sign}₹{','.join(groups + [tail])}"
+
+
+def overall_status(passengers: list[dict]) -> dict:
+    """Aggregate badge mirroring the web ticket: CNF / PARTIAL CNF / WL / RAC / CAN."""
+    items = passengers or []
+    kinds = [norm_kind(p.get("current_status") or p.get("booking_status")) if not p.get("kind") else str(p["kind"]).upper() for p in items]
+    counts = {CNF: 0, RAC: 0, WL: 0, CAN: 0, UNKNOWN: 0}
+    for k in kinds:
+        counts[k] = counts.get(k, 0) + 1
+    if counts.get(CAN):
+        return {"kind": CAN, "label": "CANCELLED"}
+    if items and counts.get(CNF) == len(items):
+        return {"kind": CNF, "label": "CNF • CONFIRMED"}
+    if counts.get(CNF):
+        parts = " / ".join(
+            f"{counts[k]} {k}" for k in (CNF, RAC, WL) if counts.get(k)
+        )
+        return {"kind": "MIXED", "label": f"PARTIAL CNF • {parts}"}
+    if counts.get(WL):
+        first = next((p for p, k in zip(items, kinds) if k == WL), {})
+        return {"kind": WL, "label": f"{first.get('current_status') or 'WL'} • WAITLISTED"}
+    if counts.get(RAC):
+        first = next((p for p, k in zip(items, kinds) if k == RAC), {})
+        return {"kind": RAC, "label": f"{first.get('current_status') or 'RAC'} • PARTIALLY CONFIRMED"}
+    return {"kind": UNKNOWN, "label": "STATUS UNKNOWN"}
+
+
+def chart_sub_text(data: dict) -> str:
+    """Chart-preparation subtext: expected-by time (departure −4h IST) when known."""
+    if data.get("chart_prepared"):
+        return "Coach and berth are allotted as shown above."
+    if data.get("chart_prepared") is not False:
+        return ""
+    dep_iso = _to_iso_date(data.get("source_date") or data.get("journey_date"))
+    dep_clock = str(data.get("departure_time") or "")
+    m = re.match(r"^(\d{1,2}):(\d{2})$", dep_clock)
+    if not dep_iso or not m:
+        return "Typically prepared 4 hours before departure."
+    dep = date.fromisoformat(dep_iso)
+    chart_dt = datetime(dep.year, dep.month, dep.day, int(m.group(1)), int(m.group(2))) - timedelta(hours=4)
+    today_ist = datetime.now(timezone(timedelta(hours=5, minutes=30))).date()
+    hhmm = chart_dt.strftime("%H:%M")
+    if chart_dt.date() == today_ist:
+        return f"Expected by {hhmm} IST today."
+    return f"Expected by {format_date_label(chart_dt.date().isoformat())} {hhmm} IST."
 
 
 def _split_coach_berth(text: str) -> tuple[str | None, str | None]:
@@ -240,6 +327,7 @@ class PNRLookup:
             }
 
         parsed = self._parse_confirmtkt_node(node)
+        self._enrich_route_times(parsed)
         if not parsed["passengers"] and not parsed["train_number"] and err_msg:
             return {
                 "pnr": pnr,
@@ -254,6 +342,58 @@ class PNRLookup:
         parsed["raw_json"] = payload
         return parsed
 
+    def _enrich_route_times(self, parsed: dict[str, Any]) -> None:
+        """Fill missing dep/arr times and arrival date from the static timetable.
+
+        Payload values always win; this mirrors the web ticket's fallback so
+        CLI displays can show both-end times even when ConfirmTKT omits them.
+        """
+        if parsed.get("departure_time") and parsed.get("arrival_time") and parsed.get("arrival_date"):
+            return
+        try:
+            from src.services.fare import get_fare_calculator
+
+            train_data, _cat = get_fare_calculator().find_train(str(parsed.get("train_number") or ""))
+            if not train_data:
+                return
+            route = train_data.get("route") or []
+
+            def code_of(station_str: Any) -> str:
+                txt = str(station_str or "")
+                return txt.split("|")[0].strip().upper() if "|" in txt else txt.strip().upper()
+
+            stops = {str(s.get("station_code") or "").upper(): s for s in route}
+            src_stop = stops.get(code_of(parsed.get("source_station")))
+            dst_stop = stops.get(code_of(parsed.get("destination_station")))
+            if not src_stop or not dst_stop:
+                return
+
+            def clock_of(value: Any) -> str:
+                m = re.search(r"\b(\d{1,2}):(\d{2})\b", str(value or ""))
+                return f"{int(m.group(1)):02d}:{m.group(2)}" if m else ""
+
+            if not parsed.get("departure_time"):
+                parsed["departure_time"] = clock_of(src_stop.get("departure")) or None
+            if not parsed.get("arrival_time"):
+                parsed["arrival_time"] = clock_of(dst_stop.get("arrival") or dst_stop.get("departure")) or None
+            dep_iso = _to_iso_date(parsed.get("source_date") or parsed.get("journey_date"))
+            if not parsed.get("source_date") and dep_iso:
+                parsed["source_date"] = dep_iso
+            if not parsed.get("arrival_date") and dep_iso:
+                def day_of(stop: dict, raw: Any) -> int | None:
+                    m = re.search(r"Day\s*(\d+)", str(raw or ""), re.I)
+                    if m:
+                        return int(m.group(1))
+                    day = stop.get("day")
+                    return int(day) if str(day).isdigit() else None
+
+                src_day = day_of(src_stop, src_stop.get("departure"))
+                dst_day = day_of(dst_stop, dst_stop.get("arrival") or dst_stop.get("departure"))
+                if src_day is not None and dst_day is not None:
+                    parsed["arrival_date"] = (date.fromisoformat(dep_iso) + timedelta(days=dst_day - src_day)).isoformat()
+        except Exception:
+            return
+
     def _parse_confirmtkt_node(self, node: dict[str, Any]) -> dict[str, Any]:
         train_number = _clean_str(_ci_get(node, "trainNumber", "TrainNo", "trainNo", "train_number"))
         train_name = _clean_str(_ci_get(node, "trainName", "TrainName", "train_name"))
@@ -262,9 +402,9 @@ class PNRLookup:
         )
 
         src_code = _ci_get(node, "fromStnCode", "SourceDoj", "sourceStationCode", "from")
-        src_name = _ci_get(node, "fromStnName", "sourceStationName", "boardingPoint")
+        src_name = _ci_get(node, "fromStnName", "sourceStationName", "boardingStationName", "sourceName", "boardingPoint")
         dst_code = _ci_get(node, "toStnCode", "DestinationDoj", "destinationStationCode", "to")
-        dst_name = _ci_get(node, "toStnName", "destinationStationName")
+        dst_name = _ci_get(node, "toStnName", "destinationStationName", "reservationUptoName")
 
         source_station = _fmt_station_pair(src_code, src_name) or _clean_str(_ci_get(node, "source_station"))
         destination_station = _fmt_station_pair(dst_code, dst_name) or _clean_str(_ci_get(node, "destination_station"))
@@ -312,8 +452,9 @@ class PNRLookup:
                 current = norm_status(current_raw) if current_raw else None
                 kind = norm_kind(current_raw or booking_raw)
 
-                coach = _clean_str(_ci_get(item, "coach", "Coach", "coachId"))
-                berth = _clean_str(_ci_get(item, "berth", "Berth", "berthNo", "seatNo"))
+                coach = _clean_str(_ci_get(item, "coach", "Coach", "coachId", "currentCoachId", "bookingCoachId"))
+                berth = _clean_str(_ci_get(item, "berth", "Berth", "berthNo", "seatNo", "currentBerthNo", "bookingBerthNo"))
+                berth_type = _clean_str(_ci_get(item, "currentBerthCode", "bookingBerthCode", "berthCode", "berthType"))
                 if not coach and not berth:
                     cb_raw = _clean_str(_ci_get(item, "coachBerth", "coachPosition"))
                     if cb_raw:
@@ -357,6 +498,7 @@ class PNRLookup:
                     "kind": kind,
                     "coach": coach,
                     "berth": berth,
+                    "berth_type": berth_type,
                     "prediction": pred_text,
                     "prediction_percentage": pred_pct,
                     "confirm_status": confirm_status,
@@ -367,6 +509,13 @@ class PNRLookup:
             "train_number": train_number,
             "train_name": train_name,
             "journey_date": journey_date,
+            "source_date": _clean_str(_ci_get(node, "sourceDoj", "boardingDate", "doj", "journeyDate")),
+            "arrival_date": _clean_str(_ci_get(node, "destinationDoj", "destDoj", "arrivalDate")),
+            "departure_time": _clean_str(_ci_get(node, "departureTime", "depTime", "scheduledDeparture", "departure")),
+            "arrival_time": _clean_str(_ci_get(node, "arrivalTime", "arrTime", "scheduledArrival", "arrival")),
+            "platform": _clean_str(_ci_get(node, "expectedPlatformNo", "platform", "platformNo", "platformNumber")),
+            "fare": _clean_str(_ci_get(node, "ticketFare", "bookingFare", "fare", "totalFare", "fareAmount")),
+            "convenience_fee": _clean_str(_ci_get(node, "convenienceFee", "convenience_fee")),
             "source_station": source_station,
             "destination_station": destination_station,
             "travel_class": travel_class,
