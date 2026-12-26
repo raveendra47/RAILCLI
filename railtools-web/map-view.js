@@ -231,7 +231,18 @@
         if (!edgesRes.ok) throw new Error(`Map edges HTTP ${edgesRes.status}`);
         const [nodesJson, edgesJson] = await Promise.all([nodesRes.json(), edgesRes.json()]);
         const nodes = (nodesJson.stations || []).map((s, i) => ({
-          idx: i, code: s[0], name: s[1], lat: s[2], lng: s[3], zone: s[4] || "Unknown", grade: s[5] || "O"
+          idx: i,
+          code: s[0],
+          name: s[1],
+          lat: s[2],
+          lng: s[3],
+          zone: s[4] || "Unknown",
+          grade: s[5] || "O",
+          opCat: s[6] || "passenger",
+          division: s[7] || "",
+          state: s[8] || "",
+          district: s[9] || "",
+          isNew: Boolean(s[10])
         }));
         let boundaries = [];
         try {

@@ -1299,6 +1299,24 @@ def build_map_data(
         if _n >= 3 and _n / sum(_counts.values()) >= 0.8:
             district_zone_code[_d] = _zc
 
+    master_lookup: dict[str, dict] = {}
+    master_path = PROCESSED_DATA / "stations_master.json"
+    if master_path.exists():
+        raw_master = read_json(master_path)
+        if isinstance(raw_master, dict) and isinstance(raw_master.get("code_lookup"), dict):
+            master_lookup = {
+                str(k).strip().upper(): v
+                for k, v in raw_master["code_lookup"].items()
+                if isinstance(v, dict)
+            }
+
+    railgrid_new_codes: set[str] = set()
+    railgrid_path = REFERENCE_DATA / "railgrid_geo_coords.json"
+    if railgrid_path.exists():
+        raw_rg = read_json(railgrid_path)
+        if isinstance(raw_rg, dict):
+            railgrid_new_codes = {str(k).strip().upper() for k in raw_rg}
+
     nodes: list[list] = []
     index_of: dict[str, int] = {}
     for code in sorted(stops):
@@ -1314,6 +1332,12 @@ def build_map_data(
         lng = parse_opt_float(rec.get("lng"))
         if lat is None or lng is None:
             continue
+        mrec = master_lookup.get(code) or {}
+        if not mrec and code in STATION_ALIASES:
+            for _alias in STATION_ALIASES[code]:
+                if master_lookup.get(_alias):
+                    mrec = master_lookup[_alias]
+                    break
         zone = (
             zone_by_station.get(code)
             or ZONE_BY_NAME.get(str(rec.get("zone") or "").strip())
@@ -1321,7 +1345,9 @@ def build_map_data(
                 master_district.get(code) or next((master_district.get(a, "") for a in STATION_ALIASES.get(code, [])), ""),
                 "",
             )
-            or state_zone_code.get(norm_key(rec.get("state") or ""), "Unknown")
+            or state_zone_code.get(norm_key(rec.get("state") or ""), "")
+            or str(mrec.get("zone") or "").strip().upper()
+            or "Unknown"
         )
         grade = "O"
         if train_meta:
@@ -1331,8 +1357,28 @@ def build_map_data(
                 if is_long_distance_train(*train_meta.get(number, ("", "Other")))
             }
             grade = station_grade(len(ld_numbers))
+        op_cat = str(mrec.get("operational_category") or "passenger").strip() or "passenger"
+        division = str(mrec.get("division") or rec.get("division") or "").strip()
+        state = str(mrec.get("state") or rec.get("state") or "").strip()
+        district = str(mrec.get("district") or rec.get("district") or "").strip()
+        is_new = 1 if (
+            code in railgrid_new_codes
+            or any(a in railgrid_new_codes for a in STATION_ALIASES.get(code, []))
+        ) else 0
         index_of[code] = len(nodes)
-        nodes.append([code, route_names.get(code, code), round(lat, 4), round(lng, 4), zone, grade])
+        nodes.append([
+            code,
+            route_names.get(code, code),
+            round(lat, 4),
+            round(lng, 4),
+            zone,
+            grade,
+            op_cat,
+            division,
+            state,
+            district,
+            is_new,
+        ])
 
     edges: set[tuple[int, int]] = set()
     for a, b in map_edges:

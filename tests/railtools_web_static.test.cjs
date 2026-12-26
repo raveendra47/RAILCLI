@@ -1054,3 +1054,51 @@ test("alternate seat finder ranks statuses and probes upstream with D-1 rollover
   assert.match(app, /runAlternatesScan\(/);
   assert.match(builder, /round\(lat, 4\) if lat is not None else None/);
 });
+
+test("MapExplorer palettes, filters, boundary rings, and tab wiring", () => {
+  const RailMapExplorer = require("../railtools-web/map-explorer.js");
+  const { project, getPalette, matchesFilters, normalizeBoundaryRings } = RailMapExplorer._test;
+
+  const dark = getPalette(false);
+  const light = getPalette(true);
+  assert.equal(dark.bg, "#0B0D11");
+  assert.equal(light.bg, "#EDEAE0");
+  assert.equal(dark.accent, "#F59E0B");
+  assert.equal(light.accent, "#B45309");
+  assert.notEqual(dark.zones.NR, light.zones.NR);
+
+  const [px, py] = project(28.64, 77.22);
+  assert.ok(px > 0 && px < 1);
+  assert.ok(py > 0 && py < 1);
+
+  const hub = { code: "NDLS", name: "New Delhi", zone: "NR", grade: "A+", opCat: "passenger", state: "Delhi", district: "Central", isNew: false };
+  const shed = { code: "KYNE", name: "Kalyan Shed", zone: "CR", grade: "O", opCat: "loco_shed", state: "Maharashtra", district: "Thane", isNew: false };
+  const rgNew = { code: "AAGH", name: "Antagarh", zone: "SECR", grade: "O", opCat: "passenger", state: "Chhatisgarh", district: "Kanker", isNew: true };
+
+  assert.equal(matchesFilters(hub, { preset: "hubs" }), true);
+  assert.equal(matchesFilters(shed, { preset: "hubs" }), false);
+  assert.equal(matchesFilters(shed, { preset: "ops" }), true);
+  assert.equal(matchesFilters(hub, { preset: "ops" }), false);
+  assert.equal(matchesFilters(rgNew, { preset: "new166" }), true);
+  assert.equal(matchesFilters(hub, { preset: "new166" }), false);
+  assert.equal(matchesFilters(hub, { preset: "all", activeZone: "NR", activeGrade: "A+", query: "delhi" }), true);
+  assert.equal(matchesFilters(hub, { preset: "all", activeZone: "WR" }), false);
+
+  const rings = normalizeBoundaryRings([{ polygons: [[[[70, 20], [72, 22]]]] }]);
+  assert.equal(rings.length, 1);
+  assert.equal(rings[0].length, 2);
+
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const html = read("railtools-web/index.html");
+  const app = read("railtools-web/app.js");
+  const builder = read("scripts/build_railtools_pages.py");
+  assert.match(html, /data-tab="map"/);
+  assert.match(html, /id="map-tool"/);
+  assert.match(html, /<script src="map-explorer\.js\?v=map-explorer-20261226-1"><\/script>/);
+  assert.match(app, /railtools:themechange/);
+  assert.match(app, /validTabs\.push\("map"\)/);
+  assert.match(app, /ensureMapExplorer\(\)\?\.init\(\)/);
+  assert.match(builder, /railgrid_geo_coords\.json/);
+  assert.match(builder, /operational_category/);
+});
+
