@@ -283,6 +283,70 @@ VERIFIED_MANUAL_STATIONS: dict[str, dict[str, str]] = {
     "NPKRP": _st("Nandanpur Kerarpara Halt", zone="NFR", division="KATIHAR", state="West Bengal"),
 }
 
+# 11 township/works/border halts matched by Section 2 name rules that may serve
+# real ticketed passengers — kept as operational_category="passenger" pending review.
+FLAGGED_PASSENGER_OVERRIDES: set[str] = {
+    "BEY", "BHEL", "BKRO", "BPHB", "BRBH", "BTPH", "JUDW", "PCW", "PEW", "RCF", "RHE",
+}
+
+# 9 operational / non-passenger categories (391 Section 2 codes + JKDN Nepal).
+# Does NOT alter existing station_type values; stored as operational_category.
+OPERATIONAL_CATEGORIES: dict[str, list[str]] = {
+    "loco_shed": ["AJLS", "AQ", "BDLS", "CLAS", "DLS-ERS", "DLWS", "DSRP", "ED-DLS", "PA-DLS", "RPM-ELS", "VCSV"],
+    "yard_technical": [
+        "AMIC", "AMLX", "ANKX", "AQX", "BAMY", "BDX", "BDYX", "BJUP", "BLYC", "BSBY", "BSLX", "BYP1",
+        "BZAY", "CCRL", "DDCC", "DDYX", "DKJB", "ETYD", "HLIN", "IGPX", "ITMA", "JSRY", "KNWX", "KRCA",
+        "KTTY", "LKOY", "LNLX", "MGMY", "NBQY", "NGNX", "NKG", "NKKH", "NPTY", "SGBB", "SMYD", "SNMY",
+        "SYAE", "VY",
+    ],
+    "signaling": [
+        "ACAB", "ADRE", "AJLE", "AKB", "AVBH", "BBBH", "BCCB", "BDA", "BDLC", "BDYD", "BEC", "BHAW",
+        "BHBT", "BHBV", "BHCC", "BHCH", "BHHB", "BHOI", "BIEC", "BKAC", "BKCA", "BKLC", "BKSN", "BLCA",
+        "BPHI", "BRGY", "BRGZ", "BSBN", "BSCN", "BTIA", "BTIB", "BTWN", "BTWR", "BVAC", "BVBC", "BWDA",
+        "BWDB", "BYPW", "BYPY", "CABN", "CCAB", "CDO", "CNJO", "CORD", "CPNL", "CRAE", "DBLC", "DCAB",
+        "DDAC", "DDBC", "DDCL", "DKJC", "DLCB", "DOKA", "DSAP", "DSBC", "DSBP", "DSNJ", "DTCC", "DVBH",
+        "DWJN", "EOC", "ERSD", "ETB", "ETBC", "ETF", "FOCM", "FOCS", "GCAB", "GCCN", "GIMC", "GNCN",
+        "GQLC", "GQLD", "GYJ", "HBQ", "HCAB", "HEOC", "HJN", "HNC", "IBH1", "IBH2", "IBH3", "IBH4",
+        "IBH5", "IBH6", "IBHA", "IBHC", "IBHD", "IBHE", "IBHF", "IBHG", "IBHH", "INTY", "JBCN", "JCO",
+        "JHSA", "JNCB", "JNCV", "JTJB", "K", "KANL", "KBS", "KCAB", "KGBC", "KIBH", "KIRO", "KIRW",
+        "KLNJ", "KNCN", "KRMB", "KRPB", "KSCN", "KZJE", "KZJF", "LATI", "LBH", "LBZ", "LCAB", "LJKR",
+        "LKCB", "LKJN", "LNKB", "LNKC", "LRJC", "LRNC", "MBCA", "MBCB", "MGSO", "MHSA", "MIX", "MMRB",
+        "NEWC", "NFKA", "NFKB", "NFKN", "NFKS", "NGNC", "NGPD", "NNCN", "NWBV", "NWOC", "OBAC", "OHAN",
+        "OKAC", "PFMA", "PFMB", "PKEO", "PYLA", "RGCR", "RLJC", "RPBC", "RTD", "RTMC", "RTME", "SBID",
+        "SBTA", "SBTF", "SDBH", "SGAC", "SMDC", "SMPC", "SNEC", "SRRA", "SRRB", "STNC", "SUNW", "SZB",
+        "TKDC", "TKEC", "TRNL", "UBCN", "UDLE", "UDLW", "UGNC", "UJNC", "UKEC", "UKWC", "ULTL", "URKC",
+        "URKM", "VBC", "VGDC", "VHCH", "VKBH", "VMC", "VVBH", "WCB", "WDC", "WHPC", "X101", "X102",
+        "X103", "XX-AMIB", "XX-AMIO", "XX-ANNB", "XX-ANNC", "XX-ASKC", "XX-AWRB", "XX-AWRC", "XX-AWRO",
+        "XX-BAYL", "XX-BDBY", "XX-BDCB", "XX-BDCC", "XX-BDWO", "XX-BDXO", "XX-BECD", "XX-BECE", "XX-BGKB",
+        "XX-BGKC", "XX-BGPB", "XX-BHBC", "XX-BHCC", "XX-BHRO", "XX-BKNC", "XX-BSBC", "XX-BTEC", "XX-BTEO",
+        "XX-BTIC", "XX-BTICO", "XX-BTIO", "XX-CHRB", "XX-CHTB", "XX-CLDO", "XX-CNAO", "XX-CPHC", "XX-DDBC",
+        "XX-DDCC", "XX-DKZO", "XX-DMGC", "XX-DSAO", "XX-ERNO", "XX-FBB", "XX-GIMB", "XX-GOCB", "XX-HGB",
+        "XX-HGO", "XX-HPTB", "XX-HSRC", "XX-IAAO", "XX-JKEB", "XX-JMOA", "XX-JMOB", "XX-JNNB", "XX-JSGB",
+        "XX-JSGO", "XX-JSPO", "YGM", "YLSC", "YPRA", "YYNGPI",
+    ],
+    "freight_terminal": [
+        "ACDA", "BSGS", "CBKB", "CCTA", "COP", "DDJA", "ERG", "GHZ", "GMC", "HWHG", "KDAG", "KIG",
+        "KLMG", "KONC", "KPGS", "SALK", "SGTY", "SHIG", "SZMG", "TSKG", "WDY",
+    ],
+    "industrial_siding": [
+        "BHEG", "BSPC", "BTSS", "BVRB", "C", "CCSJ", "CLWS", "CSRR", "CSTN", "DCCS", "DCOP", "DEBS",
+        "DFSD", "GDS", "GOEP", "HDCG", "IFCO", "IFFC", "IGCS", "KMPS", "KYNX", "MAW", "NEYT", "PCLS",
+        "PLWS", "PNN", "RWH", "TDMS", "TGR1", "TGR2", "TGR3", "TLTM", "TTPT", "TWS", "VRLB", "XX-ICF",
+    ],
+    "border_interchange": ["DAKA", "DSN", "DSNB", "ISD", "JKDN", "JS", "KLNB"],
+    "departmental_depot": [
+        "BDRW", "BESY", "CQS", "ESDS", "JMSY", "JNQS", "KGPW", "KPAW", "LLHW", "PRLW", "PWO", "QRS", "WATW",
+    ],
+    "defense_railhead": ["NKMS", "PTMS"],
+    "legacy_closed_gc": [
+        "DE", "INDM", "ITRN", "JBPN", "JPF", "KSJF", "MYGL", "NABN", "PTKN", "RXUL", "SGUR", "VRLF",
+    ],
+}
+
+OPERATIONAL_CATEGORY_BY_CODE: dict[str, str] = {
+    code: cat for cat, codes in OPERATIONAL_CATEGORIES.items() for code in codes
+}
+
 TECH_NAME_RE = re.compile(
     r"\b("
     r"CABIN|YARD|SHED|DEPOT|BLOCK HUT|BLOCK|SIDING|BY\s*PASS|BYPASS|"
@@ -603,28 +667,147 @@ def main() -> None:
         add_record(code, rec)
         stats["local_route_stations_added"] += 1
 
-    # 5. Re-sort, rebuild code_lookup, and update metadata
+    # 5a. Assign operational_category (Categories 1-9 vs passenger/invalid/technical)
+    # Does NOT overwrite station_type; FLAGGED_PASSENGER_OVERRIDES stay "passenger".
+    for rec in stations:
+        code = str(rec.get("code") or "").strip().upper()
+        if code in FLAGGED_PASSENGER_OVERRIDES:
+            cat = "passenger"
+        elif code in OPERATIONAL_CATEGORY_BY_CODE:
+            cat = OPERATIONAL_CATEGORY_BY_CODE[code]
+        elif rec.get("station_type") == "invalid":
+            cat = "invalid_unmatched"
+        elif rec.get("station_type") == "technical":
+            cat = "technical_unmatched"
+        elif rec.get("station_type") == "foreign":
+            cat = "foreign"
+        else:
+            cat = "passenger"
+        if rec.get("operational_category") != cat:
+            rec["operational_category"] = cat
+            stats["operational_category_set"] += 1
+
+    # 5b. Re-sort, rebuild code_lookup, and update metadata
     stations.sort(key=lambda r: str(r.get("code") or ""))
     master["code_lookup"] = {r["code"]: r for r in stations if r.get("code")}
 
     meta = master.setdefault("metadata", {})
     meta["total_stations"] = len(stations)
     meta["station_types"] = dict(sorted(Counter(r.get("station_type", "passenger") for r in stations).items()))
+    meta["operational_categories"] = dict(sorted(Counter(r.get("operational_category", "passenger") for r in stations).items()))
+    meta["operational_category_note"] = (
+        "Fine-grained operational classification layered alongside station_type: "
+        "passenger | loco_shed | yard_technical | signaling | freight_terminal | "
+        "industrial_siding | border_interchange | departmental_depot | defense_railhead | "
+        "legacy_closed_gc | invalid_unmatched | technical_unmatched | foreign. "
+        "11 flagged township/works/border halts (BEY, BHEL, BKRO, BPHB, BRBH, BTPH, JUDW, PCW, PEW, RCF, RHE) "
+        "remain 'passenger' pending individual review."
+    )
     sources = meta.setdefault("enriched_sources", [])
     for src in (
         "data/processed/stations_enriched.json",
         "data/processed/station_data_master.csv",
         "verified_renames (renamed IR stations)",
         "verified_section1 (web-verified route stations)",
+        "operational_categories_v1 (9-category filter)",
     ):
         if src not in sources:
             sources.append(src)
-    meta["enriched_at_fields"] = sorted(set(meta.get("enriched_at_fields", [])) | {"coordinates", "division", "state", "zone"})
+    meta["enriched_at_fields"] = sorted(
+        set(meta.get("enriched_at_fields", [])) | {"coordinates", "division", "operational_category", "state", "zone"}
+    )
+
+    # 6. Prepare station_data_master.csv sync (preserve existing enrichment columns;
+    #    fill-only on blank/sentinel cells, apply VERIFIED_FIXES, append missing codes,
+    #    add trailing operational_category column).
+    with MASTER_CSV.open(encoding="utf-8-sig", newline="") as fh:
+        reader = csv.DictReader(fh)
+        csv_fields = list(reader.fieldnames or [])
+        csv_rows = list(reader)
+
+    csv_had_op_col = "operational_category" in csv_fields
+    if not csv_had_op_col:
+        csv_fields.append("operational_category")
+        stats["csv_operational_category_col_added"] += 1
+
+    csv_map: dict[str, dict] = {}
+    for row in csv_rows:
+        code = str(row.get("code") or "").strip().upper()
+        if not code:
+            continue
+        csv_map[code] = row
+        mrec = master["code_lookup"].get(code)
+        if not mrec:
+            continue
+
+        # Clear literal sentinels on synced text columns
+        for col in ("district", "state", "zone", "division"):
+            val = row.get(col)
+            if isinstance(val, str) and val.strip().lower() in SENTINELS and val != "":
+                row[col] = ""
+                stats["csv_sentinel_cleared"] += 1
+
+        # Explicit verified fixes (e.g. BARA)
+        if code in VERIFIED_FIXES:
+            fix = VERIFIED_FIXES[code]
+            for col in ("zone", "division", "state", "district"):
+                if col in fix and row.get(col) != fix[col]:
+                    row[col] = fix[col]
+                    stats["csv_verified_fixes_applied"] += 1
+
+        # Fill-only from stations_master.json
+        coords = mrec.get("coordinates") or {}
+        fill_pairs = (
+            ("district", mrec.get("district") or ""),
+            ("state", mrec.get("state") or ""),
+            ("zone", mrec.get("zone") or ""),
+            ("division", mrec.get("division") or ""),
+            ("latitude", str(coords["lat"]) if valid_india_coords(coords.get("lat"), coords.get("lon")) else ""),
+            ("longitude", str(coords["lon"]) if valid_india_coords(coords.get("lat"), coords.get("lon")) else ""),
+        )
+        for col, mval in fill_pairs:
+            if col in csv_fields and is_missing(row.get(col)) and not is_missing(mval):
+                row[col] = mval
+                stats["csv_fields_backfilled"] += 1
+
+        op_cat = mrec.get("operational_category", "passenger")
+        if row.get("operational_category") != op_cat:
+            row["operational_category"] = op_cat
+            stats["csv_operational_category_set"] += 1
+
+    # Append master codes missing from CSV
+    for code, mrec in master["code_lookup"].items():
+        if code in csv_map:
+            continue
+        coords = mrec.get("coordinates") or {}
+        valid_c = valid_india_coords(coords.get("lat"), coords.get("lon"))
+        new_row = {col: "" for col in csv_fields}
+        new_row.update({
+            "code": code,
+            "station_name": mrec.get("name") or code,
+            "district": mrec.get("district") or "",
+            "state": mrec.get("state") or "",
+            "latitude": str(valid_c["lat"]) if valid_c else "",
+            "longitude": str(valid_c["lon"]) if valid_c else "",
+            "zone": mrec.get("zone") or "",
+            "division": mrec.get("division") or "",
+            "operational_category": mrec.get("operational_category", "passenger"),
+            "notes": mrec.get("zone_source") or mrec.get("state_source") or "",
+        })
+        missing_cols = [c for c in ("district", "state", "latitude", "longitude", "zone", "division") if not new_row.get(c)]
+        new_row["missing_fields"] = ", ".join(missing_cols)
+        csv_rows.append(new_row)
+        csv_map[code] = new_row
+        stats["csv_rows_added"] += 1
+
+    csv_rows.sort(key=lambda r: str(r.get("code") or "").strip().upper())
 
     # Summary stats
     print("Stats:", json.dumps(dict(stats), indent=2, sort_keys=True))
-    print("Total stations:", len(stations))
+    print("Total stations (JSON):", len(stations))
+    print("Total stations (CSV):", len(csv_rows))
     print("Station types:", meta["station_types"])
+    print("Operational categories:", json.dumps(meta["operational_categories"], indent=2, sort_keys=True))
     remaining_route_missing = sorted(set(route_counts) - set(master["code_lookup"]))
     print(f"Remaining route codes missing from master: {len(remaining_route_missing)}")
 
@@ -640,11 +823,17 @@ def main() -> None:
     print(f"Leftover '#N/A' districts: {leftover_hash_na}")
 
     if not args.apply:
-        print("\nDry-run: no files written (pass --apply to write stations_master.json)")
+        print("\nDry-run: no files written (pass --apply to write stations_master.json and station_data_master.csv)")
         return
 
     MASTER.write_text(json.dumps(master, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"\nWrote {MASTER}")
+
+    with MASTER_CSV.open("w", encoding="utf-8", newline="") as fh:
+        writer = csv.DictWriter(fh, fieldnames=csv_fields, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(csv_rows)
+    print(f"Wrote {MASTER_CSV}")
 
 
 if __name__ == "__main__":
