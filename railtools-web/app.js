@@ -4157,7 +4157,6 @@
   document.querySelectorAll("[data-ti-sample]").forEach((btn) => {
     btn.addEventListener("click", () => openTrainInfo(btn.dataset.tiSample));
   });
-  $("nav-map-btn")?.addEventListener("click", () => openMapOverlay());
 
   initTrainAutocomplete("fare");
   initTrainAutocomplete("refund");
