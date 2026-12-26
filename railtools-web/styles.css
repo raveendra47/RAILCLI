@@ -1432,6 +1432,11 @@ input:focus {
   text-shadow: 0 0 16px var(--amber-glow);
 }
 
+[data-theme="light"] .bento-tile.hero .bento-tile-value {
+  color: #FBBF24;
+  text-shadow: none;
+}
+
 .bento-tile.hero .bento-tile-sub {
   color: var(--hero-muted);
 }

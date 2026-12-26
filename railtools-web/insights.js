@@ -663,7 +663,20 @@
     const dest = route.at(-1)?.station_code || "";
     const zone = info.zone ? formatZone(info.zone) : "";
 
-    const stopsHtml = route.map((stop) => `<tr>
+    const normTime = (v) => String(v || "").replace(/\s+/g, " ").trim();
+    const isHalt = (stop, idx) => {
+      if (idx === 0 || idx === route.length - 1) return true;
+      const arr = normTime(stop.arrival);
+      const dep = normTime(stop.departure);
+      if (!arr || !dep || arr === "-" || dep === "-") return false;
+      return arr !== dep;
+    };
+    const halts = route.filter(isHalt);
+    const hasPassThrough = halts.length >= 2 && halts.length < route.length;
+    const passCount = route.length - halts.length;
+    let showAllStops = !hasPassThrough;
+
+    const rowsFor = (list) => list.map((stop) => `<tr>
       <td><button type="button" class="rsb-link-btn" data-ti-station="${esc(stop.station_code)}">${esc(stop.station_code)}</button></td>
       <td>${esc(stop.station_name || "")}</td>
       <td>${esc(stop.arrival || "—")}</td>
@@ -678,23 +691,37 @@
           <div class="meta-badges">
             ${origin && dest ? `<span class="meta-pill">${esc(origin)} → ${esc(dest)}</span>` : ""}
             ${zone ? `<span class="meta-pill">${esc(zone)}</span>` : ""}
-            <span class="meta-pill">${route.length} stops</span>
+            <span class="meta-pill">${hasPassThrough ? `${halts.length} halts · ${passCount} pass-through` : `${route.length} stops`}</span>
           </div>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap">
+          ${hasPassThrough ? `<button type="button" class="chip-btn" id="ti-toggle-pass">Show pass-throughs (${passCount})</button>` : ""}
           ${onOpenLive ? `<button type="button" class="chip-btn" id="ti-open-live">Track Live</button>` : ""}
           ${onOpenFare ? `<button type="button" class="chip-btn" id="ti-open-fare">Exact Fare</button>` : ""}
         </div>
       </div>
       ${route.length
-        ? `<div class="table-scroll"><table class="data-table"><thead><tr><th>Code</th><th>Station</th><th>Arr</th><th>Dep</th><th style="text-align:right">Dist</th></tr></thead><tbody>${stopsHtml}</tbody></table></div>`
+        ? `<div class="table-scroll"><table class="data-table"><thead><tr><th>Code</th><th>Station</th><th>Arr</th><th>Dep</th><th style="text-align:right">Dist</th></tr></thead><tbody id="ti-stops-body">${rowsFor(showAllStops ? route : halts)}</tbody></table></div>`
         : `<p class="rsb-grade-line">No route stops available.</p>`
       }
     </section>`;
 
-    mount.querySelectorAll("[data-ti-station]").forEach((btn) => {
-      btn.addEventListener("click", () => onSelectStation?.(btn.dataset.tiStation));
-    });
+    const bindStationButtons = () => {
+      mount.querySelectorAll("[data-ti-station]").forEach((btn) => {
+        btn.addEventListener("click", () => onSelectStation?.(btn.dataset.tiStation));
+      });
+    };
+    bindStationButtons();
+    const toggleBtn = mount.querySelector("#ti-toggle-pass");
+    if (toggleBtn) {
+      toggleBtn.addEventListener("click", () => {
+        showAllStops = !showAllStops;
+        const tbody = mount.querySelector("#ti-stops-body");
+        if (tbody) tbody.innerHTML = rowsFor(showAllStops ? route : halts);
+        toggleBtn.textContent = showAllStops ? "Halts only" : `Show pass-throughs (${passCount})`;
+        bindStationButtons();
+      });
+    }
     mount.querySelector("#ti-open-live")?.addEventListener("click", () => onOpenLive?.(num));
     mount.querySelector("#ti-open-fare")?.addEventListener("click", () => onOpenFare?.(num, origin, dest));
   }
