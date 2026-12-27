@@ -22,8 +22,8 @@
       document.documentElement.setAttribute("data-theme", "light");
     }
   </script>
-  <link rel="stylesheet" href="styles.css?v=rules-20261227-1">
-  <link rel="stylesheet" href="mobile.css?v=map-explorer-20261226-1" media="screen and (max-width: 820px)">
+  <link rel="stylesheet" href="styles.css?v=glassy-calc-20261227-1">
+  <link rel="stylesheet" href="mobile.css?v=glassy-calc-20261227-1" media="screen and (max-width: 820px)">
 </head>
 <body>
   <header class="topbar">
@@ -62,206 +62,327 @@
   <main class="app-shell">
     <!-- FARE -->
     <section class="tool active" id="fare-tool">
-      <form id="fare-form" class="cmd-bar" novalidate>
-        <div class="cmd-head">
-          <div>
-            <h1>Journey Fare Calculator</h1>
-          </div>
-          <div class="cmd-head-actions">
+      <div class="calc-workspace">
+        <form id="fare-form" class="calc-left" novalidate>
+          <div class="calc-topbar">
+            <div>
+              <h1 class="calc-topbar-title">Journey Fare Calculator</h1>
+              <p class="calc-topbar-sub">Exact IRCTC tariff, surcharges, GST &amp; gateway charges — updates live</p>
+            </div>
             <button id="fare-reset" class="ghost-btn" type="button">Reset</button>
           </div>
-        </div>
 
-        <div class="cmd-grid cmd-grid-fare">
-          <div class="field span-2">
-            <label class="lbl" for="fare-train">Train number or name</label>
-            <div class="combo-wrap">
-              <input id="fare-train" type="text" placeholder="12301 or Howrah Rajdhani" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fare-train-menu" required>
-              <div id="fare-train-menu" class="combo-menu" role="listbox"></div>
+          <!-- Card 1: Train & Route -->
+          <div class="calc-card">
+            <div class="calc-card-head">
+              <div class="calc-step-title"><span class="calc-step-num">1</span> Train &amp; Route</div>
+              <span id="fare-train-badge" class="calc-head-pill">Select train</span>
+            </div>
+
+            <div class="field">
+              <label class="lbl" for="fare-train">Train number or name</label>
+              <div class="combo-wrap">
+                <input id="fare-train" type="text" placeholder="12301 or Howrah Rajdhani" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fare-train-menu" required>
+                <div id="fare-train-menu" class="combo-menu" role="listbox"></div>
+              </div>
+            </div>
+
+            <div class="calc-route-row">
+              <div class="field">
+                <span class="lbl">From</span>
+                <select id="fare-from" required><option value="">Select train first</option></select>
+              </div>
+              <button id="fare-swap" class="calc-swap-btn" type="button" title="Swap stations (if available)" aria-label="Swap origin and destination">
+                <svg id="fare-swap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 16V4m0 0L3 8m4-4l4 4"/><path d="M17 8v12m0 0l4-4m-4 4l-4-4"/>
+                </svg>
+              </button>
+              <div class="field">
+                <span class="lbl">To</span>
+                <select id="fare-to" required><option value="">Select from first</option></select>
+              </div>
+            </div>
+
+            <div class="calc-meta-row">
+              <div class="field">
+                <label class="lbl" for="fare-date">Journey date</label>
+                <input id="fare-date" type="date">
+              </div>
+              <div class="calc-info-box">
+                <span class="lbl-mini">Season Window</span>
+                <span id="fare-season-badge" class="val-mini"><span class="calc-season-dot"></span> Standard tariff</span>
+              </div>
+              <div id="fare-distance-pill" class="calc-dist-pill">— km</div>
             </div>
           </div>
 
-          <div class="field">
-            <span class="lbl">From</span>
-            <select id="fare-from" required><option value="">Select train first</option></select>
-          </div>
+          <!-- Card 2: Travel Class & Quota -->
+          <div class="calc-card">
+            <div class="calc-card-head">
+              <div class="calc-step-title"><span class="calc-step-num">2</span> Travel Class &amp; Quota</div>
+              <span id="fare-class-hint" class="calc-head-pill">Pick route for fares</span>
+            </div>
 
-          <div class="field">
-            <span class="lbl">To</span>
-            <select id="fare-to" required><option value="">Select from first</option></select>
-          </div>
+            <div class="sr-backing" aria-hidden="true">
+              <select id="fare-class" tabindex="-1" required><option value="">Select class</option></select>
+              <select id="fare-quota" tabindex="-1">
+                <option value="GN">General</option>
+                <option value="TATKAL">Tatkal</option>
+                <option value="PREMIUM_TATKAL">Premium Tatkal</option>
+              </select>
+            </div>
 
-          <div class="field">
-            <span class="lbl">Class</span>
-            <select id="fare-class" required><option value="">Select class</option></select>
-          </div>
+            <div id="fare-class-grid" class="calc-class-grid" role="group" aria-label="Travel class">
+              <div class="calc-class-empty">Choose a train above to load its available travel classes and live per-adult fares.</div>
+            </div>
 
-          <div class="field">
-            <span class="lbl">Quota</span>
-            <select id="fare-quota">
-              <option value="GN">General</option>
-              <option value="TATKAL">Tatkal</option>
-              <option value="PREMIUM_TATKAL">Premium Tatkal</option>
-            </select>
-          </div>
-
-          <div class="field">
-            <label class="lbl" for="fare-date">Journey date</label>
-            <input id="fare-date" type="date">
-          </div>
-
-          <div class="field">
-            <label class="lbl" for="fare-adults">Adults (12+)</label>
-            <div class="stepper">
-              <button type="button" class="step-btn" data-step="-1" data-target="fare-adults" aria-label="Decrease adults">−</button>
-              <input id="fare-adults" type="number" min="1" max="6" value="1">
-              <button type="button" class="step-btn" data-step="1" data-target="fare-adults" aria-label="Increase adults">+</button>
+            <div class="calc-pill-section">
+              <span class="lbl">Quota</span>
+              <div id="fare-quota-pills" class="calc-pill-row" role="group" aria-label="Booking quota">
+                <button type="button" class="calc-seg-btn is-active" data-fare-quota="GN">General</button>
+                <button type="button" class="calc-seg-btn" data-fare-quota="TATKAL">Tatkal</button>
+                <button type="button" class="calc-seg-btn" data-fare-quota="PREMIUM_TATKAL">Premium Tatkal</button>
+              </div>
             </div>
           </div>
 
-          <div class="field">
-            <label class="lbl" for="fare-children">Children (5–11)</label>
-            <div class="stepper">
-              <button type="button" class="step-btn" data-step="-1" data-target="fare-children" aria-label="Decrease children">−</button>
-              <input id="fare-children" type="number" min="0" max="6" value="0">
-              <button type="button" class="step-btn" data-step="1" data-target="fare-children" aria-label="Increase children">+</button>
+          <!-- Card 3: Passengers & Payment -->
+          <div class="calc-card">
+            <div class="calc-card-head">
+              <div class="calc-step-title"><span class="calc-step-num">3</span> Passengers &amp; Payment</div>
+              <span id="fare-pax-hint" class="calc-head-pill is-accent">1 Adult</span>
+            </div>
+
+            <div class="calc-pax-grid">
+              <div class="calc-pax-card">
+                <div class="calc-pax-meta">
+                  <strong>Adults</strong>
+                  <span>12+ years</span>
+                </div>
+                <div class="stepper">
+                  <button type="button" class="step-btn" data-step="-1" data-target="fare-adults" aria-label="Decrease adults">−</button>
+                  <input id="fare-adults" type="number" min="1" max="6" value="1">
+                  <button type="button" class="step-btn" data-step="1" data-target="fare-adults" aria-label="Increase adults">+</button>
+                </div>
+              </div>
+
+              <div class="calc-pax-card">
+                <div class="calc-pax-meta">
+                  <strong>Children</strong>
+                  <span>5–11 yrs · 50% base</span>
+                </div>
+                <div class="stepper">
+                  <button type="button" class="step-btn" data-step="-1" data-target="fare-children" aria-label="Decrease children">−</button>
+                  <input id="fare-children" type="number" min="0" max="6" value="0">
+                  <button type="button" class="step-btn" data-step="1" data-target="fare-children" aria-label="Increase children">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-pay-grid">
+              <div class="field">
+                <span class="lbl">Fee tier</span>
+                <select id="fare-pmode">
+                  <option value="2" data-sub="Lower convenience fee">BHIM / UPI</option>
+                  <option value="1" data-sub="Higher convenience fee">Cards &amp; Net Banking</option>
+                </select>
+              </div>
+              <div class="field">
+                <span class="lbl">Payment method</span>
+                <select id="fare-payment"><option value="upi">UPI</option></select>
+              </div>
+              <div class="field">
+                <span class="lbl">Gateway</span>
+                <select id="fare-gateway"><option value="irctc_ipay">IRCTC iPay</option></select>
+              </div>
+            </div>
+
+            <div class="calc-submit-row">
+              <span class="calc-auto-hint">Updates automatically when all fields are ready</span>
+              <button class="primary" type="submit">Calculate Fare</button>
             </div>
           </div>
+        </form>
 
-          <div class="field">
-            <span class="lbl">Fee tier</span>
-            <select id="fare-pmode">
-              <option value="2" data-sub="Lower convenience fee">BHIM / UPI</option>
-              <option value="1" data-sub="Higher convenience fee">Cards &amp; Net Banking</option>
-            </select>
-          </div>
-
-          <div class="field">
-            <span class="lbl">Payment method</span>
-            <select id="fare-payment"><option value="upi">UPI</option></select>
-          </div>
-
-          <div class="field">
-            <span class="lbl">Gateway</span>
-            <select id="fare-gateway"><option value="irctc_ipay">IRCTC iPay</option></select>
-          </div>
-
-          <div class="field field-cta">
-            <span class="lbl">&nbsp;</span>
-            <button class="primary" type="submit">Calculate Fare</button>
-          </div>
-        </div>
-      </form>
-
-      <div id="fare-result" class="result"></div>
+        <div id="fare-result" class="calc-right result"></div>
+      </div>
     </section>
 
     <!-- REFUND -->
     <section class="tool" id="refund-tool">
-      <form id="refund-form" class="cmd-bar" novalidate>
-        <div class="cmd-head">
-          <div>
-            <h1>Refund Estimator</h1>
-          </div>
-          <div class="cmd-head-actions">
+      <div class="calc-workspace">
+        <form id="refund-form" class="calc-left" novalidate>
+          <div class="calc-topbar">
+            <div>
+              <h1 class="calc-topbar-title">Refund Estimator</h1>
+              <p class="calc-topbar-sub">Cancellation slabs, clerkage, G.S.R. 41(E) rules &amp; non-refundable fees</p>
+            </div>
             <button id="refund-reset" class="ghost-btn" type="button">Reset</button>
           </div>
-        </div>
 
-        <div class="cmd-grid cmd-grid-refund">
-          <div class="field span-2">
-            <label class="lbl" for="refund-train">Train number or name</label>
-            <div class="combo-wrap">
-              <input id="refund-train" type="text" placeholder="12951 or Mumbai Rajdhani" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="refund-train-menu" required>
-              <div id="refund-train-menu" class="combo-menu" role="listbox"></div>
+          <!-- Card 1: Journey & Ticket -->
+          <div class="calc-card">
+            <div class="calc-card-head">
+              <div class="calc-step-title"><span class="calc-step-num">1</span> Journey &amp; Ticket</div>
+              <div class="calc-head-badges">
+                <span id="refund-gsr-badge" class="calc-head-pill is-accent" hidden>G.S.R. 41(E)</span>
+                <span id="refund-train-badge" class="calc-head-pill">Select train</span>
+                <span id="refund-distance-pill" class="calc-head-pill">— km</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="lbl" for="refund-train">Train number or name</label>
+              <div class="combo-wrap">
+                <input id="refund-train" type="text" placeholder="12951 or Mumbai Rajdhani" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="refund-train-menu" required>
+                <div id="refund-train-menu" class="combo-menu" role="listbox"></div>
+              </div>
+            </div>
+
+            <div class="calc-route-row">
+              <div class="field">
+                <span class="lbl">From</span>
+                <select id="refund-from" required><option value="">Select train first</option></select>
+              </div>
+              <button id="refund-swap" class="calc-swap-btn" type="button" title="Swap stations (if available)" aria-label="Swap origin and destination">
+                <svg id="refund-swap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 16V4m0 0L3 8m4-4l4 4"/><path d="M17 8v12m0 0l4-4m-4 4l-4-4"/>
+                </svg>
+              </button>
+              <div class="field">
+                <span class="lbl">To</span>
+                <select id="refund-to" required><option value="">Select from first</option></select>
+              </div>
+            </div>
+
+            <div class="sr-backing" aria-hidden="true">
+              <select id="refund-class" tabindex="-1" required><option value="">Select class</option></select>
+              <select id="refund-quota" tabindex="-1">
+                <option value="GN">General</option>
+                <option value="TATKAL">Tatkal</option>
+                <option value="PREMIUM_TATKAL">Premium Tatkal</option>
+              </select>
+              <select id="refund-status" tabindex="-1">
+                <option value="confirmed">Confirmed</option>
+                <option value="rac">RAC</option>
+                <option value="waiting">Waitlist</option>
+              </select>
+            </div>
+
+            <div id="refund-class-grid" class="calc-class-grid" role="group" aria-label="Travel class">
+              <div class="calc-class-empty">Choose a train above to load its classes and applicable flat cancellation charges.</div>
+            </div>
+
+            <div class="calc-split-pills">
+              <div class="calc-pill-section">
+                <span class="lbl">Status</span>
+                <div id="refund-status-pills" class="calc-pill-row" role="group" aria-label="Ticket status">
+                  <button type="button" class="calc-seg-btn is-active" data-refund-status="confirmed">Confirmed</button>
+                  <button type="button" class="calc-seg-btn" data-refund-status="rac">RAC</button>
+                  <button type="button" class="calc-seg-btn" data-refund-status="waiting">WL</button>
+                </div>
+              </div>
+
+              <div class="calc-pill-section">
+                <span class="lbl">Quota</span>
+                <div id="refund-quota-pills" class="calc-pill-row" role="group" aria-label="Booking quota">
+                  <button type="button" class="calc-seg-btn is-active" data-refund-quota="GN">General</button>
+                  <button type="button" class="calc-seg-btn" data-refund-quota="TATKAL">Tatkal</button>
+                  <button type="button" class="calc-seg-btn" data-refund-quota="PREMIUM_TATKAL">PT</button>
+                </div>
+              </div>
+
+              <div class="calc-pill-section">
+                <label class="lbl" for="refund-pax">Passengers</label>
+                <div class="stepper">
+                  <button type="button" class="step-btn" data-step="-1" data-target="refund-pax" aria-label="Decrease passengers">−</button>
+                  <input id="refund-pax" type="number" min="1" max="6" value="1">
+                  <button type="button" class="step-btn" data-step="1" data-target="refund-pax" aria-label="Increase passengers">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div id="refund-tatkal-warn" class="calc-warn-banner" hidden>
+              <span aria-hidden="true">!</span>
+              <div>
+                <strong>No refund on confirmed Tatkal tickets</strong>
+                Confirmed Tatkal and Premium Tatkal bookings carry ₹0 refund. Waitlisted/RAC tickets still get refunded after ₹60 clerkage per passenger.
+              </div>
             </div>
           </div>
 
-          <div class="field">
-            <span class="lbl">From</span>
-            <select id="refund-from" required><option value="">Select train first</option></select>
+          <!-- Card 2: Cancellation Timing & Decay -->
+          <div class="calc-card">
+            <div class="calc-card-head">
+              <div class="calc-step-title"><span class="calc-step-num">2</span> Cancellation Timing &amp; Decay</div>
+              <div class="calc-hours-top">
+                <span id="refund-hours-badge" class="calc-head-pill is-accent">24h</span>
+                <label class="calc-hours-input-wrap" aria-label="Hours before departure">
+                  <input id="refund-hours" type="number" min="0" step="0.5" value="24">
+                  <span>hrs</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="calc-jump-row" id="refund-jump-row">
+              <button type="button" class="jump-chip cliff-preset" data-hours="96">96h · Safe</button>
+              <button type="button" class="jump-chip cliff-preset" data-hours="48">48h · 25% Slab</button>
+              <button type="button" class="jump-chip cliff-preset" data-hours="16">16h · 50% Slab</button>
+              <button type="button" class="jump-chip cliff-preset" data-hours="4">4h · Cutoff</button>
+            </div>
+
+            <div class="calc-slider-wrap">
+              <input id="refund-hours-range" class="calc-zone-slider" type="range" min="0" max="120" step="0.5" value="24" aria-label="Hours before departure slider">
+              <div id="refund-slider-scale" class="calc-slider-scale" aria-hidden="true">
+                <span>0h · No Refund</span>
+                <span>8h · 50%</span>
+                <span>24h · 25%</span>
+                <span>72h+ · Flat</span>
+                <span>120h</span>
+              </div>
+            </div>
+
+            <div id="refund-cliff-alert" class="calc-cliff-alert">
+              Select a train and class to preview exact cancellation cliff alerts and rupee loss across slabs.
+            </div>
+
+            <div id="refund-decay-grid" class="calc-decay-grid" aria-label="Refund decay windows"></div>
           </div>
 
-          <div class="field">
-            <span class="lbl">To</span>
-            <select id="refund-to" required><option value="">Select from first</option></select>
-          </div>
+          <!-- Card 3: Payment & Non-Refundable Fees -->
+          <div class="calc-card">
+            <div class="calc-card-head">
+              <div class="calc-step-title"><span class="calc-step-num">3</span> Payment &amp; Non-Refundable Fees</div>
+              <span id="refund-fee-pill" class="calc-head-pill is-warn">— non-refundable</span>
+            </div>
 
-          <div class="field">
-            <span class="lbl">Class</span>
-            <select id="refund-class" required><option value="">Select class</option></select>
-          </div>
+            <div class="calc-pay-grid">
+              <div class="field">
+                <span class="lbl">Fee tier</span>
+                <select id="refund-pmode">
+                  <option value="2" data-sub="Lower convenience fee">BHIM / UPI</option>
+                  <option value="1" data-sub="Higher convenience fee">Cards &amp; Net Banking</option>
+                </select>
+              </div>
+              <div class="field">
+                <span class="lbl">Payment method</span>
+                <select id="refund-payment"><option value="upi">UPI</option></select>
+              </div>
+              <div class="field">
+                <span class="lbl">Gateway</span>
+                <select id="refund-gateway"><option value="irctc_ipay">IRCTC iPay</option></select>
+              </div>
+            </div>
 
-          <div class="field">
-            <span class="lbl">Quota</span>
-            <select id="refund-quota">
-              <option value="GN">General</option>
-              <option value="TATKAL">Tatkal</option>
-              <option value="PREMIUM_TATKAL">Premium Tatkal</option>
-            </select>
-          </div>
-
-          <div class="field">
-            <span class="lbl">Ticket status</span>
-            <select id="refund-status">
-              <option value="confirmed">Confirmed</option>
-              <option value="rac">RAC</option>
-              <option value="waiting">Waitlist</option>
-            </select>
-          </div>
-
-          <div class="field">
-            <label class="lbl" for="refund-pax">Passengers</label>
-            <div class="stepper">
-              <button type="button" class="step-btn" data-step="-1" data-target="refund-pax" aria-label="Decrease passengers">−</button>
-              <input id="refund-pax" type="number" min="1" max="6" value="1">
-              <button type="button" class="step-btn" data-step="1" data-target="refund-pax" aria-label="Increase passengers">+</button>
+            <div class="calc-submit-row">
+              <span class="calc-auto-hint">Updates automatically when all fields are ready</span>
+              <button class="primary" type="submit">Calculate Refund</button>
             </div>
           </div>
+        </form>
 
-          <div class="field span-2">
-            <div class="lbl-row">
-              <label class="lbl" for="refund-hours">Hours before departure</label>
-              <span class="mono-tag" id="refund-hours-badge">24h</span>
-            </div>
-            <div class="cliff-control">
-              <input id="refund-hours-range" type="range" min="0" max="96" step="0.5" value="24" aria-label="Hours before departure slider">
-              <input id="refund-hours" type="number" min="0" step="0.5" value="24">
-            </div>
-            <div class="cliff-ticks" aria-hidden="true">
-              <span>0h · No Refund</span>
-              <span>8h · 50%</span>
-              <span>24h · 25%</span>
-              <span>72h+ · Flat</span>
-            </div>
-          </div>
-
-          <div class="field">
-            <span class="lbl">Fee tier</span>
-            <select id="refund-pmode">
-              <option value="2" data-sub="Lower convenience fee">BHIM / UPI</option>
-              <option value="1" data-sub="Higher convenience fee">Cards &amp; Net Banking</option>
-            </select>
-          </div>
-
-          <div class="field">
-            <span class="lbl">Payment method</span>
-            <select id="refund-payment"><option value="upi">UPI</option></select>
-          </div>
-
-          <div class="field">
-            <span class="lbl">Gateway</span>
-            <select id="refund-gateway"><option value="irctc_ipay">IRCTC iPay</option></select>
-          </div>
-
-          <div class="field field-cta">
-            <span class="lbl">&nbsp;</span>
-            <button class="primary" type="submit">Calculate Refund</button>
-          </div>
-        </div>
-      </form>
-
-      <div id="refund-result" class="result"></div>
+        <div id="refund-result" class="calc-right result"></div>
+      </div>
     </section>
 
     <!-- PNR -->
@@ -645,6 +766,28 @@
     </section>
   </main>
 
+  <div id="calc-compare-modal" class="calc-modal" hidden role="dialog" aria-modal="true" aria-labelledby="calc-compare-title">
+    <div class="calc-modal-panel">
+      <div class="calc-modal-head">
+        <div>
+          <h2 id="calc-compare-title">Compare</h2>
+          <p id="calc-compare-sub" class="calc-modal-sub"></p>
+        </div>
+        <button id="calc-compare-close" type="button" class="calc-modal-close" aria-label="Close comparison dialog">✕</button>
+      </div>
+      <div class="calc-modal-body">
+        <table class="calc-compare-table">
+          <thead id="calc-compare-thead"></thead>
+          <tbody id="calc-compare-tbody"></tbody>
+        </table>
+      </div>
+      <div class="calc-modal-foot">
+        <span id="calc-compare-hint">Click any row to apply it</span>
+        <button id="calc-compare-done" type="button" class="ghost-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
   <div id="toast" role="status" aria-live="polite"></div>
   <div id="map-overlay" class="map-overlay" hidden role="dialog" aria-label="Network map">
   <div class="map-overlay-head">
@@ -673,6 +816,6 @@
   <script src="coach-position.js?v=coach-aero-20261221-1"></script>
   <script src="map-view.js?v=map-explorer-20261226-1"></script>
   <script src="map-explorer.js?v=map-explorer-20261226-1"></script>
-  <script src="app.js?v=rules-20261227-1"></script>
+  <script src="app.js?v=glassy-calc-20261227-1"></script>
 </body>
 </html>

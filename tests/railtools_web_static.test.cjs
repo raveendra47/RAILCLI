@@ -461,7 +461,7 @@ test("bento restyle hooks are present in the web assets", () => {
   assert.match(css, /\.bento-tiles/);
   assert.match(css, /\.st-row/);
   assert.match(app, /pnr-ticket/);
-  assert.match(app, /bento-tiles/);
+  assert.match(app, /bp-card/);
   assert.match(app, /data-st-filter/);
   assert.match(app, /bindStationFilters/);
 });
@@ -1388,6 +1388,49 @@ test("G.S.R. 41(E) cancellation rules apply to Amrit Bharat II / Vande Bharat Sl
   assert.match(app, /"SS": "Lower Berth \/ Sr\. Citizen"/);
   assert.match(app, /syncTrainsQuotaHint\(\)/);
 });
+
+test("Selective Glass UI and split-pane Fare/Refund boarding-pass hooks are wired", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const html = read("railtools-web/index.html");
+  const css = read("railtools-web/styles.css");
+  const mobile = read("railtools-web/mobile.css");
+  const app = read("railtools-web/app.js");
+
+  // Selective glass tokens, ambient glows, and reduced-transparency fallback.
+  assert.match(css, /--glass-bg:/);
+  assert.match(css, /--glass-blur:/);
+  assert.match(css, /body::before \{/);
+  assert.match(css, /prefers-reduced-transparency: reduce/);
+  assert.match(css, /\.mex-detail-card \{[^}]*backdrop-filter:/s);
+
+  // Split-pane Fare & Refund IDs preserved and backing selects kept outside .field.
+  for (const id of [
+    "fare-form", "fare-train", "fare-from", "fare-to", "fare-class", "fare-quota",
+    "fare-date", "fare-adults", "fare-children", "fare-pmode", "fare-payment", "fare-gateway",
+    "fare-reset", "fare-result", "fare-class-grid", "fare-swap",
+    "refund-form", "refund-train", "refund-from", "refund-to", "refund-class", "refund-quota",
+    "refund-status", "refund-pax", "refund-hours", "refund-hours-range", "refund-pmode",
+    "refund-payment", "refund-gateway", "refund-reset", "refund-result", "refund-class-grid",
+    "refund-decay-grid", "refund-cliff-alert", "calc-compare-modal"
+  ]) {
+    assert.ok(html.includes(`id="${id}"`), `expected #${id} in index.html`);
+  }
+  assert.match(html, /class="sr-backing"[\s\S]*?id="fare-class"/);
+  assert.match(html, /class="sr-backing"[\s\S]*?id="refund-class"/);
+  assert.match(html, /class="sr-backing"[\s\S]*?id="refund-status"/);
+
+  // Boarding-pass receipts, ring gauge, G.S.R. 41(E) adaptive decay, CLI copy, compare modal.
+  assert.match(app, /function isGsr41eTrain/);
+  assert.match(app, /function updateRefundDecayUI/);
+  assert.match(app, /function openCompareModal/);
+  assert.match(app, /function buildFareCliSummary/);
+  assert.match(app, /function buildRefundCliSummary/);
+  assert.match(app, /bp-ring-svg/);
+  assert.match(app, /bp-divider-line/);
+  assert.match(mobile, /\.calc-route-row/);
+  assert.match(mobile, /\.calc-decay-grid/);
+});
+
 
 
 
