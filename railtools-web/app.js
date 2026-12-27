@@ -738,6 +738,8 @@
     autoTimer: { fare: null, refund: null },
     classTileToken: { fare: 0, refund: 0 },
     decayToken: 0,
+    decayCacheKey: "",
+    decayCacheSims: null,
     modalTrigger: null
   };
 
@@ -1263,109 +1265,130 @@
     slider.classList.toggle("is-gsr41e", gsr);
     grid.classList.toggle("is-gsr41e", gsr);
 
-    if (scale) {
-      scale.innerHTML = gsr
-        ? `<span>0h · No Refund</span><span>8h · 50% base</span><span>72h+ · 25% base</span><span>120h</span>`
-        : `<span>0h · No Refund</span><span>8h · 50%</span><span>24h · 25%</span><span>72h+ · Flat</span><span>120h</span>`;
-    }
-
-    if (jumpRow) {
-      const chips = gsr
-        ? [
-            [96, "96h · 25%"],
-            [36, "36h · 50%"],
-            [4, "4h · Cutoff"]
-          ]
-        : [
-            [96, "96h · Safe"],
-            [48, "48h · 25% Slab"],
-            [16, "16h · 50% Slab"],
-            [4, "4h · Cutoff"]
-          ];
-      jumpRow.innerHTML = chips
-        .map(([hVal, text]) => {
-          const active = gsr
-            ? (hVal === 4 && hrs < 8) || (hVal === 36 && hrs >= 8 && hrs < 72) || (hVal === 96 && hrs >= 72)
-            : (hVal === 4 && hrs < 8) || (hVal === 16 && hrs >= 8 && hrs < 24) || (hVal === 48 && hrs >= 24 && hrs < 72) || (hVal === 96 && hrs >= 72);
-          return `<button type="button" class="jump-chip cliff-preset${active ? " is-active" : ""}" data-hours="${hVal}">${text}</button>`;
-        })
-        .join("");
-      jumpRow.querySelectorAll(".cliff-preset").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          syncRefundHours(btn.dataset.hours);
-          scheduleAutoCalc("refund", 20);
-        });
-      });
-    }
-
     const fromCode = $("refund-from")?.value || "";
     const toCode = $("refund-to")?.value || "";
     const trainNum = extractTrainNumber($("refund-train")?.value || "");
     if (!trainNum || !fromCode || !toCode || !cls) {
+      calcUi.decayCacheKey = "";
+      calcUi.decayCacheSims = null;
       grid.innerHTML = "";
       alertEl.className = "calc-cliff-alert";
       alertEl.textContent = "Select a train, route, and class to preview exact rupee refunds across cancellation cliffs.";
       return;
     }
 
-    const windows = gsr
-      ? [
-          { label: "72h+", sub: "25% base fee", snap: 96, color: "#F59E0B", active: hrs >= 72 },
-          { label: "8–72h", sub: "50% base fee", snap: 36, color: "#F97316", active: hrs >= 8 && hrs < 72 },
-          { label: "<8h", sub: "No refund", snap: 4, color: "#EF4444", active: hrs < 8 }
-        ]
-      : [
-          { label: "72h+", sub: "Flat fee", snap: 96, color: "#10B981", active: hrs >= 72 },
-          { label: "24–72h", sub: "25% fare", snap: 48, color: "#F59E0B", active: hrs >= 24 && hrs < 72 },
-          { label: "8–24h", sub: "50% fare", snap: 16, color: "#F97316", active: hrs >= 8 && hrs < 24 },
-          { label: "<8h", sub: "No refund", snap: 4, color: "#EF4444", active: hrs < 8 }
-        ];
-
-    const token = ++calcUi.decayToken;
+    const pay = $("refund-payment")?.value || "upi";
+    const pmode = $("refund-pmode")?.value || 2;
+    const gw = $("refund-gateway")?.value || "irctc_ipay";
     const pax = Math.max(1, parseInt($("refund-pax")?.value, 10) || 1);
-    const sims = await Promise.all(
-      windows.map(async (w) => {
-        const res = await STATIC.calculateRefund({
-          train: trainNum,
-          from: fromCode,
-          to: toCode,
-          class: cls,
-          quota,
-          status,
-          hours: w.snap,
-          pax,
-          payment_method: $("refund-payment")?.value || "upi",
-          pmode: $("refund-pmode")?.value || 2,
-          gateway: $("refund-gateway")?.value || "irctc_ipay"
+    const cacheKey = [trainNum, fromCode, toCode, cls, quota, status, pax, pay, pmode, gw, gsr ? 1 : 0].join("|");
+    const isSameKey = calcUi.decayCacheKey === cacheKey && Array.isArray(calcUi.decayCacheSims);
+
+    if (!isSameKey) {
+      if (scale) {
+        scale.innerHTML = gsr
+          ? `<span>0h · No Refund</span><span>8h · 50% base</span><span>72h+ · 25% base</span><span>120h</span>`
+          : `<span>0h · No Refund</span><span>8h · 50%</span><span>24h · 25%</span><span>72h+ · Flat</span><span>120h</span>`;
+      }
+
+      if (jumpRow) {
+        const chips = gsr
+          ? [
+              [96, "96h · 25%"],
+              [36, "36h · 50%"],
+              [4, "4h · Cutoff"]
+            ]
+          : [
+              [96, "96h · Safe"],
+              [48, "48h · 25% Slab"],
+              [16, "16h · 50% Slab"],
+              [4, "4h · Cutoff"]
+            ];
+        jumpRow.innerHTML = chips
+          .map(([hVal, text]) => `<button type="button" class="jump-chip cliff-preset" data-hours="${hVal}">${text}</button>`)
+          .join("");
+        jumpRow.querySelectorAll(".cliff-preset").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            syncRefundHours(btn.dataset.hours);
+            scheduleAutoCalc("refund", 20);
+          });
         });
-        return { w, res };
-      })
-    );
-    if (token !== calcUi.decayToken) return;
+      }
 
-    grid.innerHTML = sims
-      .map(({ w, res }) => {
-        const net = Number(res?.net_refund_total || 0);
-        const paid = Number(res?.total_paid || 0);
-        const pct = paid > 0 ? Math.round((net / paid) * 100) : 0;
-        const isCurrent = status === "confirmed" && quota === "GN" ? w.active : false;
-        return `<button type="button" class="decay-card${isCurrent ? " is-active" : ""}" data-snap-hrs="${w.snap}" style="--decay-color:${w.color}">
-          <div class="decay-card-top">
-            <span class="decay-card-window">${w.label}</span>
-            <span class="decay-dot"></span>
-          </div>
-          <span class="decay-card-sub">${w.sub}</span>
-          <span class="decay-card-amt${net <= 0 ? " is-zero" : ""}">${inrFmt(net)}</span>
-          <span class="decay-card-pct">${pct}% back</span>
-        </button>`;
-      })
-      .join("");
+      const windows = gsr
+        ? [
+            { label: "72h+", sub: "25% base fee", snap: 96, color: "#F59E0B" },
+            { label: "8–72h", sub: "50% base fee", snap: 36, color: "#F97316" },
+            { label: "<8h", sub: "No refund", snap: 4, color: "#EF4444" }
+          ]
+        : [
+            { label: "72h+", sub: "Flat fee", snap: 96, color: "#10B981" },
+            { label: "24–72h", sub: "25% fare", snap: 48, color: "#F59E0B" },
+            { label: "8–24h", sub: "50% fare", snap: 16, color: "#F97316" },
+            { label: "<8h", sub: "No refund", snap: 4, color: "#EF4444" }
+          ];
 
-    grid.querySelectorAll("[data-snap-hrs]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        syncRefundHours(btn.dataset.snapHrs);
-        scheduleAutoCalc("refund", 20);
+      const token = ++calcUi.decayToken;
+      const sims = await Promise.all(
+        windows.map(async (w) => {
+          const res = await STATIC.calculateRefund({
+            train: trainNum,
+            from: fromCode,
+            to: toCode,
+            class: cls,
+            quota,
+            status,
+            hours: w.snap,
+            pax,
+            payment_method: pay,
+            pmode,
+            gateway: gw
+          });
+          return { w, res };
+        })
+      );
+      if (token !== calcUi.decayToken) return;
+      calcUi.decayCacheKey = cacheKey;
+      calcUi.decayCacheSims = sims;
+
+      grid.innerHTML = sims
+        .map(({ w, res }) => {
+          const net = Number(res?.net_refund_total || 0);
+          const paid = Number(res?.total_paid || 0);
+          const pct = paid > 0 ? Math.round((net / paid) * 100) : 0;
+          return `<button type="button" class="decay-card" data-snap-hrs="${w.snap}" style="--decay-color:${w.color}">
+            <div class="decay-card-top">
+              <span class="decay-card-window">${w.label}</span>
+              <span class="decay-dot"></span>
+            </div>
+            <span class="decay-card-sub">${w.sub}</span>
+            <span class="decay-card-amt${net <= 0 ? " is-zero" : ""}">${inrFmt(net)}</span>
+            <span class="decay-card-pct">${pct}% back</span>
+          </button>`;
+        })
+        .join("");
+
+      grid.querySelectorAll("[data-snap-hrs]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          syncRefundHours(btn.dataset.snapHrs);
+          scheduleAutoCalc("refund", 20);
+        });
       });
+    }
+
+    const sims = calcUi.decayCacheSims || [];
+    const activeSnap = gsr
+      ? hrs >= 72 ? 96 : hrs >= 8 ? 36 : 4
+      : hrs >= 72 ? 96 : hrs >= 24 ? 48 : hrs >= 8 ? 16 : 4;
+
+    if (jumpRow) {
+      jumpRow.querySelectorAll(".cliff-preset").forEach((btn) => {
+        btn.classList.toggle("is-active", Number(btn.dataset.hours) === activeSnap);
+      });
+    }
+    grid.querySelectorAll(".decay-card").forEach((card) => {
+      const on = status === "confirmed" && quota === "GN" && Number(card.dataset.snapHrs) === activeSnap;
+      card.classList.toggle("is-active", on);
     });
 
     const curNet = Number(currentData?.net_refund_total ?? 0);
@@ -1922,15 +1945,16 @@
     if (inputEl && source !== "input") inputEl.value = String(num);
     if (badgeEl) badgeEl.textContent = `${num}h`;
     const gsr = isGsr41eTrain(calcUi.loadedTrainData.refund, $("refund-class")?.value || "");
+    const activeSnap = gsr
+      ? num >= 72 ? 96 : num >= 8 ? 36 : 4
+      : num >= 72 ? 96 : num >= 24 ? 48 : num >= 8 ? 16 : 4;
     document.querySelectorAll(".cliff-preset").forEach((btn) => {
-      const target = Number(btn.dataset.hours);
-      const isActive = gsr
-        ? (target === 4 && num < 8) || (target === 36 && num >= 8 && num < 72) || (target === 96 && num >= 72)
-        : (target === 4 && num < 8) ||
-          ((target === 8 || target === 16) && num >= 8 && num < 24) ||
-          ((target === 24 || target === 48) && num >= 24 && num < 72) ||
-          ((target === 72 || target === 96) && num >= 72);
-      btn.classList.toggle("is-active", isActive);
+      btn.classList.toggle("is-active", Number(btn.dataset.hours) === activeSnap);
+    });
+    const status = $("refund-status")?.value || "confirmed";
+    const quota = $("refund-quota")?.value || "GN";
+    document.querySelectorAll(".decay-card").forEach((card) => {
+      card.classList.toggle("is-active", status === "confirmed" && quota === "GN" && Number(card.dataset.snapHrs) === activeSnap);
     });
   }
 
@@ -1959,6 +1983,8 @@
       calcUi.lastRefundCtx = null;
       calcUi.refundOriginalExpanded = false;
       calcUi.refundOnlineExpanded = false;
+      calcUi.decayCacheKey = "";
+      calcUi.decayCacheSims = null;
       syncRefundHours($("refund-hours")?.value ?? 24);
       const feePill = $("refund-fee-pill");
       if (feePill) feePill.textContent = "— non-refundable";
