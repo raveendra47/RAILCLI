@@ -1048,7 +1048,7 @@ test("alternate seat finder ranks statuses and probes upstream with D-1 rollover
   const app = read("railtools-web/app.js");
   const html = read("railtools-web/index.html");
   const builder = read("scripts/build_railtools_pages.py");
-  assert.match(html, /<script src="alternate-seats\.js"><\/script>/);
+  assert.match(html, /<script src="alternate-seats\.js(?:\?v=[^"]+)?"><\/script>/);
   assert.match(app, /data-alt-train=/);
   assert.match(app, /id="trains-alt-scan"/);
   assert.match(app, /runAlternatesScan\(/);
@@ -1189,5 +1189,153 @@ test("Tatkal auto-fetches live fetchAvailability, accepts aliases, prioritizes A
   assert.match(app, /data-avail-refresh/);
   assert.match(app, /forceRefresh:\s*true/);
 });
+
+test("findTrainsBetween skips pass-through stops and findConnectionsBetween validates run_days, metro transfers, and comfort scoring", async () => {
+  const stop = (code, arr, dep, km, name = code) => ({ station_code: code, station_name: name, arrival: arr, departure: dep, distance_km: km });
+  const trains = {
+    "20001": {
+      train_number: "20001", train_name: "PASS-THROUGH", category: "Superfast", classes: ["3A", "SL"], run_days: ["Mon"],
+      route: [
+        stop("AAA", "-", "06:00 (Day 1)", 0),
+        stop("MX", "07:00 (Day 1)", "07:00 (Day 1)", 50), // pass-through
+        stop("NZM", "10:00 (Day 1)", "10:05 (Day 1)", 200, "Hazrat Nizamuddin"),
+        stop("H2", "11:00 (Day 1)", "11:05 (Day 1)", 240, "Hub Two"),
+        stop("XXX", "12:00 (Day 1)", "-", 300),
+      ],
+    },
+    "20002": {
+      train_number: "20002", train_name: "METRO-LINK-MON", category: "Express/Mail", classes: ["3A", "2A"], run_days: ["Mon"],
+      route: [
+        stop("NDLS", "-", "11:15 (Day 1)", 0, "New Delhi"), // 70 min after NZM arr -> OK for metro
+        stop("BBB", "14:00 (Day 1)", "-", 200),
+      ],
+    },
+    "20003": {
+      train_number: "20003", train_name: "METRO-TIGHT", category: "Express/Mail", classes: ["3A"], run_days: ["Mon"],
+      route: [
+        stop("NDLS", "-", "10:40 (Day 1)", 0, "New Delhi"), // 35 min after NZM arr -> too tight for metro
+        stop("BBB", "13:00 (Day 1)", "-", 200),
+      ],
+    },
+    "20004": {
+      train_number: "20004", train_name: "WRONG-DAY-FRI", category: "Express/Mail", classes: ["3A"], run_days: ["Fri"],
+      route: [
+        stop("NZM", "-", "11:00 (Day 1)", 0, "Hazrat Nizamuddin"),
+        stop("BBB", "14:00 (Day 1)", "-", 200),
+      ],
+    },
+    "20005": {
+      train_number: "20005", train_name: "COMFORT-TEST", category: "Express/Mail", classes: ["SL"], run_days: ["Mon"],
+      route: [
+        stop("NZM", "-", "11:10 (Day 1)", 0, "Hazrat Nizamuddin"), // 70m wait at NZM (sweet spot)
+        stop("H2", "18:00 (Day 1)", "18:05 (Day 1)", 100, "Hub Two"), // 415m wait at H2 (bad)
+        stop("BBB", "21:00 (Day 1)", "-", 250),
+      ],
+    },
+  };
+  const stnMap = {
+    AAA: [["20001"]], MX: [["20001"]], NZM: [["20001"], ["20004"], ["20005"]],
+    NDLS: [["20002"], ["20003"]], H2: [["20001"], ["20005"]], BBB: [["20002"], ["20003"], ["20004"], ["20005"]],
+  };
+  const deps = {
+    getTrain: async (n) => trains[String(n)] || null,
+    getStationTrains: async (c) => stnMap[String(c).toUpperCase()] || [],
+  };
+
+  // Pass-through MX excluded from direct trains.
+  assert.deepEqual(await findTrainsBetween("MX", "NZM", deps), []);
+  assert.equal((await findTrainsBetween("AAA", "NZM", deps)).length, 1);
+
+  // 2026-12-28 is a Monday.
+  const conns = await findConnectionsBetween("AAA", "BBB", { ...deps, date: "2026-12-28" });
+  const pairs = conns.map((c) => `${c.leg1.train_number}->${c.leg2.train_number}`);
+  assert.ok(pairs.includes("20001->20002"), "expected metro transfer NZM->NDLS with 70m buffer");
+  assert.ok(!pairs.includes("20001->20003"), "expected tight 35m metro transfer rejected");
+  assert.ok(!pairs.includes("20001->20004"), "expected Friday-only leg2 rejected on Monday");
+
+  const metro = conns.find((c) => c.leg2.train_number === "20002");
+  assert.equal(metro.transfer_type, "metro");
+  assert.equal(metro.hub, "NZM");
+  assert.equal(metro.hub_to, "NDLS");
+  assert.deepEqual(metro.common_classes, ["3A"]);
+
+  const comfort = conns.find((c) => c.leg2.train_number === "20005");
+  assert.equal(comfort.hub, "NZM"); // 70m sweet spot wins over 415m wait at H2
+  assert.equal(comfort.transfer_type, "same_station");
+  assert.deepEqual(comfort.common_classes, ["SL"]);
+
+  // Tuesday (2026-12-29): Monday-only leg1 returns no connections.
+  assert.deepEqual(await findConnectionsBetween("AAA", "BBB", { ...deps, date: "2026-12-29" }), []);
+});
+
+test("AlternateSeatFinder supports halt-only candidates, cross_quota live TQ fallback, nearby_origin, and hub metadata", async () => {
+  const { createAlternateSeatFinder, StationIndex, _test: altTest } = RailAlternates;
+  const stop = (code, arr, dep, km) => ({ station_code: code, station_name: code, arrival: arr, departure: dep, distance_km: km });
+  const route = [
+    stop("SRC", "-", "06:00 (Day 1)", 0),
+    stop("PX", "07:00 (Day 1)", "07:00 (Day 1)", 50),
+    stop("DST", "10:00 (Day 1)", "-", 200),
+  ];
+  assert.equal(altTest.isHaltingStop(route, 0), true);
+  assert.equal(altTest.isHaltingStop(route, 1), false);
+  assert.equal(altTest.isHaltingStop(route, 2), true);
+
+  const mkTrain = (num, name, status, raw, fare, cls = "3A") => ({
+    train_number: num, train_name: name, classes: [cls],
+    availability: { [cls]: { status, raw_status: raw, total_fare: fare } },
+  });
+  const availabilityClient = {
+    async searchRoute(src, dst, _date, quota) {
+      if (src === "NDLS" && dst === "MMCT" && quota === "TQ") {
+        // Simulate empty searchRoute TQ cache (real-world bug!).
+        return { error: null, trains: [], by_train: {} };
+      }
+      if (src === "NZM" && dst === "MMCT" && quota === "GN") {
+        const alt = mkTrain("12954", "AK RAJDHANI", "AVBL 12", "AVAILABLE-12", 2900);
+        return { error: null, trains: [alt], by_train: { "12954": alt } };
+      }
+      return { error: null, trains: [], by_train: {} };
+    },
+    async getAvailability(tnum, src, dst, _date, cls, quota) {
+      if (tnum === "12952" && quota === "TQ") {
+        return {
+          error: null,
+          dates: [{ status: "AVBL 34", raw_status: "AVAILABLE-34", total_fare: 3600 }],
+        };
+      }
+      return { error: null, dates: [] };
+    },
+  };
+  const staticApi = {
+    async loadTrain() {
+      return { train_number: "12952", train_name: "MUMBAI RAJDHANI", classes: ["3A"], route: [stop("NDLS", "-", "16:55 (Day 1)", 0), stop("MMCT", "08:35 (Day 2)", "-", 1384)] };
+    },
+  };
+  const stationIndex = new StationIndex([
+    { code: "NDLS", name: "New Delhi", state: "Delhi", lat: 28.64, lng: 77.22, count: 300, station_type: "passenger" },
+    { code: "NZM", name: "Hazrat Nizamuddin", state: "Delhi", lat: 28.58, lng: 77.25, count: 220, station_type: "passenger" },
+    { code: "MMCT", name: "Mumbai Central", state: "Maharashtra", lat: 18.97, lng: 72.82, count: 250, station_type: "passenger" },
+  ]);
+  const direct = {
+    error: null,
+    trains: [mkTrain("12952", "MUMBAI RAJDHANI", "WL 30", "GNWL45/WL30", 3000)],
+    by_train: { "12952": mkTrain("12952", "MUMBAI RAJDHANI", "WL 30", "GNWL45/WL30", 3000) },
+  };
+  const finder = createAlternateSeatFinder({ availabilityClient, staticApi, fareCalc: { async calculateFare() { return { total: 3000 }; } }, stationIndex });
+  const scan = await finder.scan("NDLS", "MMCT", "2026-12-28", { quota: "GN", clsCode: "3A", directResult: direct });
+  assert.equal(scan.error, null);
+
+  const cross = scan.alternates.find((o) => o.strategy === "cross_quota");
+  assert.ok(cross, "expected cross_quota TQ option from live getAvailability fallback");
+  assert.equal(cross.quota, "TQ");
+  assert.equal(cross.status, "AVBL 34");
+  assert.equal(cross.fareDelta, 600);
+
+  const originAlt = scan.alternates.find((o) => o.strategy === "nearby_origin");
+  assert.ok(originAlt, "expected nearby_origin option from NZM");
+  assert.equal(originAlt.bookFrom, "NZM");
+  assert.match(originAlt.note, /Hazrat Nizamuddin/); // verifies stations.get(hubCode) bugfix
+});
+
 
 

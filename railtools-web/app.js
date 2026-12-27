@@ -3074,13 +3074,13 @@
     if (!scan) return `<div class="avail-box">No alternate scan results available.</div>`;
     if (scan.error) return `<div class="avail-box"><div class="result-card error">${esc(scan.error)}</div></div>`;
     const opts = scan.alternates || [];
-    const filters = [["all", "All"], ["upstream", "Upstream"], ["mid_split", "Mid-split"], ["extended_dest", "Ext-dest"], ["nearby_dest", "Nearby"]];
+    const filters = [["all", "All"], ["cross_quota", "Tatkal"], ["upstream", "Upstream"], ["mid_split", "Mid-split"], ["extended_dest", "Ext-dest"], ["nearby_origin", "Near origin"], ["nearby_dest", "Nearby dest"]];
     const head = `<div class="alt-head"><strong>Alternate seats</strong><span class="chip-label">${opts.length} option(s) · ${scan.probesRun} probes${scan.probesFailed ? ` · ${scan.probesFailed} failed` : ""}</span></div>`
       + `<div class="alt-filters">${filters.map(([k, l]) => `<button type="button" class="chip-btn${k === "all" ? " is-active" : ""}" data-alt-filter="${k}">${l}</button>`).join("")}</div>`;
     if (!opts.length) {
       return `${head}<div class="avail-box">No meaningful better-quota alternates found. Press a filter to switch or scan all WL trains.</div>`;
     }
-    const badgeLabels = { upstream: "UPSTREAM", mid_split: "MID-SPLIT", extended_dest: "EXT-DEST", nearby_dest: "NEAR-HUB" };
+    const badgeLabels = { cross_quota: "TATKAL", upstream: "UPSTREAM", mid_split: "MID-SPLIT", extended_dest: "EXT-DEST", nearby_origin: "NEAR-ORIGIN", nearby_dest: "NEAR-HUB" };
     const items = opts.map((o, idx) => {
       const delta = o.fareDelta > 0 ? `+${inr(o.fareDelta)}` : o.fareDelta < 0 ? `\u2212${inr(-o.fareDelta)}` : "";
       return `<div class="alt-option" data-strategy="${esc(o.strategy)}">
@@ -3088,7 +3088,7 @@
         <span class="train-no-pill">${esc(o.trainNumber)}</span>
         <strong>${esc(o.trainName || "")}</strong>
         <span class="alt-route">${esc(o.bookFrom)} \u2192 ${esc(o.bookTo)}</span>
-        <span class="chip-btn" aria-hidden="true">${esc(o.clsCode)}</span>
+        <span class="chip-btn" aria-hidden="true">${esc(o.clsCode)}${o.quota && o.quota !== scan.quota ? ` · ${esc(o.quota)}` : ""}</span>
         <span class="status-badge ${availabilityBadge(o.status)}">${esc(o.status)}</span>
         <span class="alt-fare">${o.altFare ? inr(o.altFare) : "\u2014"}${delta ? ` (${delta})` : ""}</span>
         <button type="button" class="chip-btn" data-alt-check="${idx}">Check</button>
@@ -3110,12 +3110,13 @@
       const item = btn.closest(".alt-option");
       const legMount = item?.querySelector(".alt-leg-mount");
       if (!opt || !legMount) return;
+      const checkQuota = opt.quota || quotaVal;
       if (opt.strategy === "mid_split") {
         legMount.innerHTML = `<div class="alt-leg" data-leg="1"></div><div class="alt-leg" data-leg="2"></div>`;
-        fetchInlineAvailability(opt.trainNumber, opt.bookFrom, opt.splitHub, opt.probeDate, opt.clsCode, quotaVal, legMount.querySelector('[data-leg="1"]'));
-        fetchInlineAvailability(opt.trainNumber, opt.splitHub, opt.bookTo, opt.leg2Date, opt.clsCode, quotaVal, legMount.querySelector('[data-leg="2"]'));
+        fetchInlineAvailability(opt.trainNumber, opt.bookFrom, opt.splitHub, opt.probeDate, opt.clsCode, checkQuota, legMount.querySelector('[data-leg="1"]'));
+        fetchInlineAvailability(opt.trainNumber, opt.splitHub, opt.bookTo, opt.leg2Date, opt.clsCode, checkQuota, legMount.querySelector('[data-leg="2"]'));
       } else {
-        fetchInlineAvailability(opt.trainNumber, opt.bookFrom, opt.bookTo, opt.probeDate, opt.clsCode, quotaVal, legMount);
+        fetchInlineAvailability(opt.trainNumber, opt.bookFrom, opt.bookTo, opt.probeDate, opt.clsCode, checkQuota, legMount);
       }
     }));
   }
@@ -3377,7 +3378,7 @@
         mount.innerHTML = `<div class="avail-box">Finding 1-connection options…</div>`;
         result.appendChild(mount);
         try {
-          const conns = await STATIC.findConnectionsBetween(fromCode, toCode, category);
+          const conns = await STATIC.findConnectionsBetween(fromCode, toCode, category, { date: searchDate });
           if (token !== trainsReqToken) return;
           if (!conns.length) { mount.remove(); return; }
           mount.innerHTML = renderConnections(conns, searchDate);
@@ -3459,11 +3460,18 @@
       <div class="boarding-head"><div class="boarding-title"><span>1 connection</span></div></div>
       ${conns.map((c) => {
         const off2 = Math.max(0, Math.floor((c.leg2_dep_abs - c.dep_abs) / 1440));
+        const isMetro = c.transfer_type === "metro" && c.hub_to && c.hub_to !== c.hub;
+        const changeLabel = isMetro
+          ? `⇄ Transfer across city: <strong>${esc(c.hub_name)} (${esc(c.hub)})</strong> → <strong>${esc(c.hub_to_name || c.hub_to)} (${esc(c.hub_to)})</strong> · wait ${fmtMins(c.layover_mins)}`
+          : `⇄ Change at <strong>${esc(c.hub_name)} (${esc(c.hub)})</strong> · wait ${fmtMins(c.layover_mins)}`;
+        const commonCls = Array.isArray(c.common_classes) && c.common_classes.length
+          ? ` · Common: ${esc(c.common_classes.join(", "))}`
+          : "";
         return `<div class="train-item connection-item">
           ${legHtml(c.leg1, baseDateStr)}
-          <div class="connection-change">⇄ Change at <strong>${esc(c.hub_name)} (${esc(c.hub)})</strong> · wait ${fmtMins(c.layover_mins)}</div>
+          <div class="connection-change">${changeLabel}</div>
           ${legHtml(c.leg2, dateAfter(off2))}
-          <div class="meta-pill" style="margin-top:8px;display:inline-block">Total ${fmtMins(c.duration_mins)} · ${c.distance_km} km</div>
+          <div class="meta-pill" style="margin-top:8px;display:inline-block">Total ${fmtMins(c.duration_mins)} · ${c.distance_km} km${commonCls}</div>
         </div>`;
       }).join("")}
       <p style="color:var(--muted);font-size:12.5px;margin:8px 2px 0">Connections from static timetables — check each leg's availability for its travel date.</p>

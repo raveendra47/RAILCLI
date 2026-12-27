@@ -149,6 +149,17 @@
     return days;
   }
 
+  function isHaltingStop(route, idx) {
+    if (!Array.isArray(route) || idx < 0 || idx >= route.length) return false;
+    if (idx === 0 || idx === route.length - 1) return true;
+    const stop = route[idx] || {};
+    const arr = parseTimeMinutes(stop.arrival);
+    const dep = parseTimeMinutes(stop.departure);
+    if (arr === null && dep === null) return false;
+    if (arr !== null && dep !== null) return dep !== arr;
+    return true;
+  }
+
   function addDays(dateStr, days) {
     const [y, m, d] = String(dateStr).split("-").map(Number);
     const dt = new Date(Date.UTC(y, m - 1, d));
@@ -245,9 +256,11 @@
     async function estimateFare(trainNo, frm, to, clsCode, quota, journeyDateStr, liveFare = 0) {
       if (liveFare && liveFare > 0) return Math.trunc(liveFare);
       try {
+        const qNorm = String(quota || "GN").toUpperCase();
+        const fareQuota = qNorm === "TQ" ? "TATKAL" : qNorm === "PT" ? "PREMIUM_TATKAL" : "GN";
         const res = await fareEngine.calculateFare({
           train: trainNo, from: frm, to: to, class: clsCode,
-          quota: quota === "TQ" ? "TATKAL" : "GN", date: journeyDateStr,
+          quota: fareQuota, date: journeyDateStr,
         });
         if (res && !res.error) return Math.round(Number(res.total) || 0);
       } catch { /* fall through */ }
@@ -280,7 +293,7 @@
         const pool = [];
         for (let idx = 1; idx < fIdx; idx++) {
           const c = codes[idx];
-          if (!c || c === frm || !stations.isPassenger(c)) continue;
+          if (!c || c === frm || !stations.isPassenger(c) || !isHaltingStop(route, idx)) continue;
           pool.push([stations.traffic(c), idx, c]);
         }
         pool.sort((a, b) => b[0] - a[0] || b[1] - a[1]);
@@ -307,7 +320,7 @@
         const midPool = [];
         for (let idx = fIdx + 1; idx < tIdx; idx++) {
           const c = codes[idx];
-          if (!c || !stations.isPassenger(c)) continue;
+          if (!c || !stations.isPassenger(c) || !isHaltingStop(route, idx)) continue;
           midPool.push([stations.traffic(c), idx, c]);
         }
         midPool.sort((a, b) => b[0] - a[0]);
@@ -325,7 +338,7 @@
         const extPool = [];
         for (let idx = tIdx + 1; idx < codes.length; idx++) {
           const c = codes[idx];
-          if (!c || c === to || !stations.isPassenger(c)) continue;
+          if (!c || c === to || !stations.isPassenger(c) || !isHaltingStop(route, idx)) continue;
           const score = stations.traffic(c) + (idx === codes.length - 1 ? 500 : 0);
           extPool.push([score, idx, c]);
         }
@@ -346,7 +359,7 @@
         const near = [];
         for (let idx = fIdx + 1; idx < codes.length; idx++) {
           const c = codes[idx];
-          if (c === to || !stations.isPassenger(c)) continue;
+          if (c === to || !stations.isPassenger(c) || !isHaltingStop(route, idx)) continue;
           const meta = stations.get(c);
           if (!meta) continue;
           const inCluster = destCluster.has(c);
@@ -373,7 +386,7 @@
       return out;
     }
 
-    async function scan(fromStn, toStn, dateStr, { quota = "GN", clsCode = null, trainFilter = null, maxProbes = 10, nearbyRadiusKm = 100.0, includeDestStateHubs = true, directResult = null, progressCb = null } = {}) {
+    async function scan(fromStn, toStn, dateStr, { quota = "GN", clsCode = null, trainFilter = null, maxProbes = 10, nearbyRadiusKm = 100.0, includeDestStateHubs = true, includeOriginStateHubs = true, includeCrossQuota = true, directResult = null, progressCb = null } = {}) {
       const frm = String(fromStn || "").trim().toUpperCase();
       const to = String(toStn || "").trim().toUpperCase();
       const q = String(quota || "GN").trim().toUpperCase();
@@ -407,11 +420,16 @@
       }
 
       const probePriority = new Map();
-      const registerProbe = (src, dst, pDate, weight = 1) => {
-        if (src === frm && dst === to && pDate === dateStrNorm) return;
-        const key = `${src}|${dst}|${pDate}|${q}`;
+      const registerProbe = (src, dst, pDate, weight = 1, pQuota = q) => {
+        if (src === frm && dst === to && pDate === dateStrNorm && pQuota === q) return;
+        const key = `${src}|${dst}|${pDate}|${pQuota}`;
         probePriority.set(key, (probePriority.get(key) || 0) + weight);
       };
+
+      const crossQuotaWanted = includeCrossQuota && q === "GN" && needAlt.length > 0;
+      if (crossQuotaWanted) {
+        registerProbe(frm, to, dateStrNorm, 4, "TQ");
+      }
 
       const trainCandidates = {};
       const seenTnums = new Set();
@@ -434,6 +452,12 @@
       if (includeDestStateHubs && !tFilter) {
         nearbyStateHubs = stations.nearbySameStateHubs(to, { radiusKm: nearbyRadiusKm, limit: 2 });
         for (const [hubCode] of nearbyStateHubs) registerProbe(frm, hubCode, dateStrNorm, 2);
+      }
+
+      let nearbyOriginHubs = [];
+      if (includeOriginStateHubs && !tFilter) {
+        nearbyOriginHubs = stations.nearbySameStateHubs(frm, { radiusKm: nearbyRadiusKm, limit: 2 });
+        for (const [hubCode] of nearbyOriginHubs) registerProbe(hubCode, to, dateStrNorm, 2);
       }
 
       const orderedProbes = [...probePriority.entries()]
@@ -467,7 +491,7 @@
             });
             doneCount += 1;
             if (progressCb) {
-              try { progressCb(doneCount, totalProbes, `${src}->${dst} (${pDate})`); } catch { /* progress is cosmetic */ }
+              try { progressCb(doneCount, totalProbes, `${src}->${dst} (${pq === "TQ" ? "TQ" : pDate})`); } catch { /* progress is cosmetic */ }
             }
           }
         };
@@ -594,10 +618,51 @@
         }
       }
 
+      // Cross-quota fallback: when GN is waitlisted, surface Tatkal (TQ) if it has better status.
+      if (crossQuotaWanted) {
+        const tqRes = probeResults[`${frm}|${to}|${dateStrNorm}|TQ`] || {};
+        let liveTqBudget = 2;
+        for (const [t, c, baseEntry] of needAlt) {
+          const tnum = String(t.train_number);
+          const tname = String(t.train_name || "");
+          const baseRaw = String(baseEntry.raw_status || "");
+          const baseStatus = formatPoolStatus(String(baseEntry.status || "\u2014"), baseRaw);
+          const baseRank = classifyStatus(String(baseEntry.status || ""), baseRaw);
+          const baseFare = await estimateFare(tnum, frm, to, c, q, dateStrNorm, Number(baseEntry.total_fare) || 0);
+          let e = (((tqRes.by_train || {})[tnum] || {}).availability || {})[c] || null;
+          let eRank = e ? classifyStatus(String(e.status || ""), String(e.raw_status || "")) : [5, 99999, "NONE"];
+          if ((!e || (eRank[0] === 5 && !String(e.raw_status || "").trim())) && liveTqBudget > 0 && typeof availabilityClient.getAvailability === "function") {
+            liveTqBudget -= 1;
+            try {
+              const liveTq = await availabilityClient.getAvailability(tnum, frm, to, dateStrNorm, c, "TQ", { days: 1 });
+              const firstTile = liveTq && !liveTq.error && Array.isArray(liveTq.dates) ? liveTq.dates[0] : null;
+              if (firstTile) {
+                e = firstTile;
+                eRank = classifyStatus(String(e.status || ""), String(e.raw_status || ""));
+              }
+            } catch { /* ignore fallback failure */ }
+          }
+          if (!e || eRank[0] >= 5 || eRank[0] >= baseRank[0]) continue;
+          const eRaw = String(e.raw_status || "");
+          const altFare = await estimateFare(tnum, frm, to, c, "TQ", dateStrNorm, Number(e.total_fare) || 0);
+          addOption({
+            trainNumber: tnum, trainName: tname, clsCode: c, quota: "TQ",
+            strategy: "cross_quota", bookFrom: frm, bookTo: to, probeDate: dateStrNorm,
+            status: formatPoolStatus(String(e.status || ""), eRaw), rawStatus: eRaw,
+            poolTag: eRank[2], scoreTier: eRank[0], scoreNum: eRank[1],
+            baseStatus, baseFare, altFare,
+            fareDelta: altFare && baseFare ? altFare - baseFare : 0,
+            extraKm: 0,
+            note: "Same train & route under Tatkal (TQ) quota (opens 10 AM AC / 11 AM Non-AC IST, D-1 origin)",
+            boardingEligible: true,
+          });
+        }
+      }
+
       const directTnums = new Set(directTrains.map((t) => String(t.train_number)));
       for (const [hubCode, distKm] of nearbyStateHubs) {
         const pr = probeResults[`${frm}|${hubCode}|${dateStrNorm}|${q}`] || {};
-        const hubMeta = stations.get/hubCode;
+        const hubMeta = stations.get(hubCode);
         const hubLbl = hubMeta ? `${hubCode} (${hubMeta.name})` : hubCode;
         for (const tAlt of pr.trains || []) {
           const tnum = String(tAlt.train_number || "");
@@ -620,6 +685,36 @@
               note: `Alt train to ${hubLbl} (~${Math.round(distKm)} km from ${to})`,
               boardingEligible: true,
               distFromDestKm: distKm,
+            });
+          }
+        }
+      }
+
+      for (const [hubCode, distKm] of nearbyOriginHubs) {
+        const pr = probeResults[`${hubCode}|${to}|${dateStrNorm}|${q}`] || {};
+        const hubMeta = stations.get(hubCode);
+        const hubLbl = hubMeta ? `${hubCode} (${hubMeta.name})` : hubCode;
+        for (const tAlt of pr.trains || []) {
+          const tnum = String(tAlt.train_number || "");
+          if (!tnum || directTnums.has(tnum)) continue;
+          const classes = clsU ? [clsU] : (tAlt.classes || []).filter((cc) => cc !== "GS");
+          for (const c of classes) {
+            const e = (tAlt.availability || {})[c];
+            if (!e) continue;
+            const eRaw = String(e.raw_status || "");
+            const rank = classifyStatus(String(e.status || ""), eRaw);
+            if (rank[0] > 1) continue;
+            const altFare = await estimateFare(tnum, hubCode, to, c, q, dateStrNorm, Number(e.total_fare) || 0);
+            addOption({
+              trainNumber: tnum, trainName: String(tAlt.train_name || ""), clsCode: c, quota: q,
+              strategy: "nearby_origin", bookFrom: hubCode, bookTo: to, probeDate: dateStrNorm,
+              status: formatPoolStatus(String(e.status || ""), eRaw), rawStatus: eRaw,
+              poolTag: rank[2], scoreTier: rank[0], scoreNum: rank[1],
+              baseStatus: "ALT ORIGIN", baseFare: 0, altFare,
+              fareDelta: 0, extraKm: 0,
+              note: `Depart from ${hubLbl} (~${Math.round(distKm)} km from ${frm})`,
+              boardingEligible: true,
+              distFromOriginKm: distKm,
             });
           }
         }
@@ -654,7 +749,7 @@
       isMeaningfulImprovement,
       StationIndex,
       METRO_CLUSTERS,
-      _test: { monotonicStopDays, parseTimeMinutes, haversineKm, addDays },
+      _test: { monotonicStopDays, parseTimeMinutes, haversineKm, addDays, isHaltingStop },
     };
   }
 );
