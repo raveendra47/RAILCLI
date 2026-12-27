@@ -4,9 +4,9 @@ from src.display.map import print_map
 from src.services.network_map import NetworkMap
 from src.services.validators import validate_station, validate_train
 
-USAGE_MAP = "Usage: python main.py map [--zone ZONE] [--state STATE] [--station CODE] [--radius KM] [--train NUMBER] [--width N] [--height N] [--detail|--overview] [--json]"
+USAGE_MAP = "Usage: python main.py map [--zone ZONE] [--state STATE] [--station CODE] [--radius KM] [--train NUMBER] [--width N] [--height N] [--detail|--overview] [--style schematic|ascii] [--json]"
 
-_VALUE_FLAGS = {"--zone", "--state", "--station", "--train", "--radius", "--width", "--height"}
+_VALUE_FLAGS = {"--zone", "--state", "--station", "--train", "--radius", "--width", "--height", "--style"}
 
 
 def _parse_args(args):
@@ -110,6 +110,11 @@ def cli_map(args):
         print(json.dumps(result, indent=2))
         return
 
+    style = (opts.get("--style") or "schematic").strip().lower()
+    if style not in ("schematic", "ascii"):
+        print(f"Error: --style must be schematic or ascii.\n{USAGE_MAP}")
+        return
+
     mode = "detail" if opts.get("--detail") else "overview" if opts.get("--overview") else "auto"
     parts = ["Indian Railways Network"]
     if zone:
@@ -120,4 +125,4 @@ def cli_map(args):
         parts.append(f"near {centre_code}")
     if train_no:
         parts.append(f"Train {train_no}")
-    print_map(result, title=" · ".join(parts), width=width, height=height, mode=mode, centre_code=centre_code)
+    print_map(result, title=" · ".join(parts), width=width, height=height, mode=mode, centre_code=centre_code, style=style)
