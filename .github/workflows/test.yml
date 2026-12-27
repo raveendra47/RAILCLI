@@ -31,3 +31,5 @@ jobs:
           node-version: "20"
       - name: Run RailTools web tests
         run: node --test tests/railtools_web_static.test.cjs
+      - name: Run fare data coverage audit
+        run: python scripts/audit_fare_data_completeness.py --json > fare-data-audit.json
