@@ -539,7 +539,7 @@
             fareDelta: altFare && baseFare ? altFare - baseFare : 0,
             extraKm: u.extraKm,
             note: eligible
-              ? `Book ${u.code}->${to}${shiftNote}, set Boarding=${frm} (>=30m pre-dep, 1x)`
+              ? `Book ${u.code}->${to}${shiftNote}, set Boarding=${frm} (>=30m pre-origin dep, 1x)`
               : `Better ${rank[2]} pool; boarding change allowed ONLY if confirmed/RAC`,
             boardingEligible: eligible,
           });

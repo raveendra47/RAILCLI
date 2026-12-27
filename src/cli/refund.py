@@ -143,7 +143,10 @@ def cli_refund(args):
         print(json.dumps({"error": err}))
         return
 
-    cancel = cc.calc_cancellation(fare["base_fare"], cls, hrs, quota=quota, status=status) if hrs is not None else None
+    cancel = cc.calc_cancellation(
+        fare["base_fare"], cls, hrs, quota=quota, status=status,
+        train_category=fare.get("category", ""), train_name=fare.get("train_name", ""),
+    ) if hrs is not None else None
 
     forfeited = {}
     if quota == "TATKAL" and status == "confirmed":

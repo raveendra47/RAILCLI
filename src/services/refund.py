@@ -25,7 +25,31 @@ class CancellationCalculator:
     def flat_charges(self) -> dict:
         return self.rules.get("confirmed_ticket", {}).get("flat_charge", {})
 
-    def calc_cancellation(self, base_fare: int | float, class_code: str, hours_before: float | None, quota: str = "GN", status: str = "confirmed") -> dict:
+    @staticmethod
+    def is_strict_cancellation_train(train_category: str = "", train_name: str = "", class_code: str = "") -> bool:
+        cat = str(train_category or "").strip().lower()
+        name = str(train_name or "").strip().lower()
+        cls = str(class_code or "").strip().upper()
+        if cat in ("amrit bharat", "amrit bharat ii") or "amrit bharat" in name or "amritbharat" in name:
+            return True
+        if cat == "vande bharat sleeper":
+            return True
+        if ("vande bharat" in name or "vandebharat" in name or "vb sleeper" in name) and "sleeper" in name:
+            return True
+        if cat == "vande bharat" and (cls in ("SL", "3A", "3E", "2A", "1A") or "sleeper" in name):
+            return True
+        return False
+
+    def calc_cancellation(
+        self,
+        base_fare: int | float,
+        class_code: str,
+        hours_before: float | None,
+        quota: str = "GN",
+        status: str = "confirmed",
+        train_category: str = "",
+        train_name: str = "",
+    ) -> dict:
         base_fare = max(0, int(base_fare))
         cls = class_code.upper()
         status = status.lower().strip()
@@ -61,6 +85,32 @@ class CancellationCalculator:
             }
 
         if status == "confirmed":
+            if self.is_strict_cancellation_train(train_category, train_name, cls):
+                if hours_before is None or hours_before >= 72:
+                    charge = min(int(math.ceil(0.25 * base_fare)), base_fare)
+                    gst = self._calc_gst(charge, cls)
+                    return {
+                        "charge": charge,
+                        "gst": gst,
+                        "no_refund": False,
+                        "note": "Vande Bharat Sleeper / Amrit Bharat II (G.S.R. 41(E)) - 25% cancellation charge (>72h, no flat fee)",
+                    }
+                if hours_before >= 8:
+                    charge = min(int(math.ceil(0.50 * base_fare)), base_fare)
+                    gst = self._calc_gst(charge, cls)
+                    return {
+                        "charge": charge,
+                        "gst": gst,
+                        "no_refund": False,
+                        "note": "Vande Bharat Sleeper / Amrit Bharat II (G.S.R. 41(E)) - 50% cancellation charge (72h to 8h)",
+                    }
+                return {
+                    "charge": base_fare,
+                    "gst": 0,
+                    "no_refund": True,
+                    "note": "Vande Bharat Sleeper / Amrit Bharat II (G.S.R. 41(E)) - no refund under 8 hours",
+                }
+
             flat = self.flat_charges.get(cls, 60)
 
             if hours_before is None or hours_before >= 72:

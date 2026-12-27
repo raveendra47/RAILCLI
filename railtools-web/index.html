@@ -22,7 +22,7 @@
       document.documentElement.setAttribute("data-theme", "light");
     }
   </script>
-  <link rel="stylesheet" href="styles.css?v=per-train-refresh-20261227-1">
+  <link rel="stylesheet" href="styles.css?v=rules-20261227-1">
   <link rel="stylesheet" href="mobile.css?v=map-explorer-20261226-1" media="screen and (max-width: 820px)">
 </head>
 <body>
@@ -470,7 +470,7 @@
               <option value="GN">General</option>
               <option value="TQ">Tatkal</option>
               <option value="LD">Ladies</option>
-              <option value="SS">Senior Citizen</option>
+              <option value="SS">Lower Berth / Sr. Citizen</option>
               <option value="PH">Divyangjan</option>
               <option value="DP">Duty Pass</option>
             </select>
@@ -487,6 +487,7 @@
           </div>
         </div>
 
+        <p id="trains-quota-hint" class="quota-hint" hidden></p>
         <div id="recentTrainsChips" class="chip-row"></div>
       </form>
 
@@ -663,15 +664,15 @@
   <div id="map-overlay-status" class="map-overlay-status"></div>
 </div>
 <script src="select.js"></script>
-  <script src="static-api.js?v=core-fixes-20261227-1"></script>
+  <script src="static-api.js?v=rules-20261227-1"></script>
   <script src="availability-api.js?v=per-train-refresh-20261227-1"></script>
-  <script src="alternate-seats.js?v=core-fixes-20261227-1"></script>
+  <script src="alternate-seats.js?v=rules-20261227-1"></script>
   <script src="flip-clock.js"></script>
   <script src="live-train-api.js"></script>
   <script src="insights.js?v=ux-fixes-20261226-2"></script>
   <script src="coach-position.js?v=coach-aero-20261221-1"></script>
   <script src="map-view.js?v=map-explorer-20261226-1"></script>
   <script src="map-explorer.js?v=map-explorer-20261226-1"></script>
-  <script src="app.js?v=core-fixes-20261227-1"></script>
+  <script src="app.js?v=rules-20261227-1"></script>
 </body>
 </html>

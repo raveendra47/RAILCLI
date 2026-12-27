@@ -319,7 +319,18 @@
       };
     }
 
-    function cancellation(base, classCode, hours, quota, status) {
+    function isStrictCancellationTrain(category, trainName, classCode) {
+      const cat = String(category || "").trim().toLowerCase();
+      const name = String(trainName || "").trim();
+      const cls = classAlias(classCode);
+      if (cat === "amrit bharat" || cat === "amrit bharat ii" || /amrit\s*bharat/i.test(name)) return true;
+      if (cat === "vande bharat sleeper") return true;
+      if (/vande\s*bharat.*sleeper|vb\s*sleeper/i.test(name)) return true;
+      if (cat === "vande bharat" && (["SL", "3A", "3E", "2A", "1A"].includes(cls) || /sleeper/i.test(name))) return true;
+      return false;
+    }
+
+    function cancellation(base, classCode, hours, quota, status, trainMeta = {}) {
       const cls = classAlias(classCode);
       if (["PREMIUM_TATKAL", "PT"].includes(quota)) {
         return { charge: base, gst: 0, no_refund: true, note: "Premium Tatkal - no refund on any cancellation" };
@@ -333,6 +344,20 @@
           note: `${status === "rac" ? "RAC" : "Waitlisted"} ticket - Rs.60 clerkage per passenger` };
       }
       if (status === "confirmed") {
+        if (isStrictCancellationTrain(trainMeta.category, trainMeta.train_name, cls)) {
+          if (hours == null || hours >= 72) {
+            const charge = Math.min(Math.ceil(0.25 * base), base);
+            return { charge, gst: AC_CLASSES.has(cls) && charge > 0 ? Math.ceil(charge * 0.05) : 0, no_refund: false,
+              note: "Vande Bharat Sleeper / Amrit Bharat II (G.S.R. 41(E)) - 25% cancellation charge (>72h, no flat fee)" };
+          }
+          if (hours >= 8) {
+            const charge = Math.min(Math.ceil(0.5 * base), base);
+            return { charge, gst: AC_CLASSES.has(cls) && charge > 0 ? Math.ceil(charge * 0.05) : 0, no_refund: false,
+              note: "Vande Bharat Sleeper / Amrit Bharat II (G.S.R. 41(E)) - 50% cancellation charge (72h to 8h)" };
+          }
+          return { charge: base, gst: 0, no_refund: true,
+            note: "Vande Bharat Sleeper / Amrit Bharat II (G.S.R. 41(E)) - no refund under 8 hours" };
+        }
         const flat = surcharges.cancellation.confirmed_ticket.flat_charge[cls] ?? 60;
         if (hours == null || hours >= 72) {
           const charge = Math.min(flat, base);
@@ -368,7 +393,10 @@
       });
       if (fare.error) return fare;
 
-      const cancel = hours == null ? null : cancellation(fare.base_fare, fare.class, hours, fare.quota, status);
+      const cancel = hours == null ? null : cancellation(fare.base_fare, fare.class, hours, fare.quota, status, {
+        category: fare.category,
+        train_name: fare.train_name
+      });
       const forfeited = {};
       if (fare.quota === "TATKAL" && status === "confirmed") forfeited["Tatkal Charge"] = fare.tatkal_charge;
       else if (["PREMIUM_TATKAL", "PT"].includes(fare.quota)) forfeited["Premium Tatkal Charge"] = fare.tatkal_charge;

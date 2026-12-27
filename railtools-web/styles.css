@@ -4491,6 +4491,19 @@ button.train-no-pill:hover {
   cursor: not-allowed;
   opacity: .75;
 }
+.quota-hint {
+  margin: 10px 0 0;
+  padding: 7px 11px;
+  border-radius: 9px;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--ink-2);
+  font-size: 12px;
+  line-height: 1.4;
+}
+.quota-hint[hidden] {
+  display: none;
+}
 
 /* ---------- Flip Clock (Compact Stacked) ---------- */
 :root:not([data-theme="light"]) .flip-clock {

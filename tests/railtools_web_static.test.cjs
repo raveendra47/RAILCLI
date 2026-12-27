@@ -1337,5 +1337,58 @@ test("AlternateSeatFinder supports halt-only candidates, cross_quota live TQ fal
   assert.match(originAlt.note, /Hazrat Nizamuddin/); // verifies stations.get(hubCode) bugfix
 });
 
+test("G.S.R. 41(E) cancellation rules apply to Amrit Bharat II / Vande Bharat Sleeper only, and SS label/hint updated", async () => {
+  const sampleTrains = {
+    "11031": { train_number: "11031", train_name: "APDJ AMRITBHARAT", category: "Amrit Bharat", classes: ["SL"], route: [
+      { station_code: "AAA", arrival: "-", departure: "08:00 (Day 1)", distance_km: 0 },
+      { station_code: "BBB", arrival: "20:00 (Day 1)", departure: "-", distance_km: 600 }
+    ] },
+    "20607": { train_number: "20607", train_name: "MYS VANDEBHARAT", category: "Vande Bharat", classes: ["CC"], route: [
+      { station_code: "AAA", arrival: "-", departure: "06:00 (Day 1)", distance_km: 0 },
+      { station_code: "BBB", arrival: "12:00 (Day 1)", departure: "-", distance_km: 400 }
+    ] },
+    "22999": { train_number: "22999", train_name: "VANDE BHARAT SLEEPER", category: "Rajdhani", classes: ["3A"], route: [
+      { station_code: "AAA", arrival: "-", departure: "18:00 (Day 1)", distance_km: 0 },
+      { station_code: "BBB", arrival: "08:00 (Day 2)", departure: "-", distance_km: 900 }
+    ] },
+  };
+  const refundEngine = createFareEngine({ ...config, getTrain: (n) => sampleTrains[String(n)] || null });
+
+  // Amrit Bharat II: >72h deducts 25% of base fare (no flat fee); 72-8h deducts 50%; <8h no refund.
+  const abEarly = await refundEngine.calculateRefund({ train: "11031", from: "AAA", to: "BBB", class: "SL", quota: "GN", status: "confirmed", hours: 96, pax: 1, payment_method: "upi", pmode: 2, gateway: "irctc_ipay" });
+  assert.equal(abEarly.cancellation_charge_per_pax, Math.ceil(abEarly.breakdown.base_fare * 0.25));
+  assert.match(abEarly.cancellation_note, /G\.S\.R\. 41\(E\)/);
+
+  const abMid = await refundEngine.calculateRefund({ train: "11031", from: "AAA", to: "BBB", class: "SL", quota: "GN", status: "confirmed", hours: 48, pax: 1, payment_method: "upi", pmode: 2, gateway: "irctc_ipay" });
+  assert.equal(abMid.cancellation_charge_per_pax, Math.ceil(abMid.breakdown.base_fare * 0.5));
+
+  const abLate = await refundEngine.calculateRefund({ train: "11031", from: "AAA", to: "BBB", class: "SL", quota: "GN", status: "confirmed", hours: 5, pax: 1, payment_method: "upi", pmode: 2, gateway: "irctc_ipay" });
+  assert.equal(abLate.no_refund, true);
+
+  // Waitlisted Amrit Bharat still uses Rs.60 clerkage.
+  const abWl = await refundEngine.calculateRefund({ train: "11031", from: "AAA", to: "BBB", class: "SL", quota: "GN", status: "waiting", hours: 48, pax: 1, payment_method: "upi", pmode: 2, gateway: "irctc_ipay" });
+  assert.equal(abWl.cancellation_charge_per_pax, 60);
+
+  // Vande Bharat Chair Car keeps ordinary flat charge >72h.
+  const vbCc = await refundEngine.calculateRefund({ train: "20607", from: "AAA", to: "BBB", class: "CC", quota: "GN", status: "confirmed", hours: 96, pax: 1, payment_method: "upi", pmode: 2, gateway: "irctc_ipay" });
+  assert.equal(vbCc.cancellation_charge_per_pax, config.surcharges.cancellation.confirmed_ticket.flat_charge.CC);
+  assert.doesNotMatch(vbCc.cancellation_note, /G\.S\.R\. 41\(E\)/);
+
+  // Vande Bharat Sleeper gets 25% >72h under G.S.R. 41(E).
+  const vbSl = await refundEngine.calculateRefund({ train: "22999", from: "AAA", to: "BBB", class: "3A", quota: "GN", status: "confirmed", hours: 96, pax: 1, payment_method: "upi", pmode: 2, gateway: "irctc_ipay" });
+  assert.equal(vbSl.cancellation_charge_per_pax, Math.ceil(vbSl.breakdown.base_fare * 0.25));
+  assert.match(vbSl.cancellation_note, /G\.S\.R\. 41\(E\)/);
+
+  // UI label & hint checks.
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const html = read("railtools-web/index.html");
+  const app = read("railtools-web/app.js");
+  assert.match(html, /<option value="SS">Lower Berth \/ Sr\. Citizen<\/option>/);
+  assert.match(html, /id="trains-quota-hint"/);
+  assert.match(app, /"SS": "Lower Berth \/ Sr\. Citizen"/);
+  assert.match(app, /syncTrainsQuotaHint\(\)/);
+});
+
+
 
 
