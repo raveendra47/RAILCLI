@@ -194,7 +194,34 @@ def build_audit() -> dict[str, Any]:
         for number in numbers:
             category_lookup[str(number)] = category
 
-    total_trains = 0
+    source_row_count = 0
+    train_records: dict[str, dict[str, Any]] = {}
+    train_file_category: dict[str, str] = {}
+
+    # Deduplicate cross-file copies before computing coverage. The processed
+    # category index takes precedence over the folder's fallback category.
+    for path in sorted(TRAIN_DIR.glob("*.json")):
+        raw = load_json(path)
+        fallback_category = FILE_CATEGORY.get(path.stem, path.stem)
+        for number, train in raw.items():
+            if not isinstance(train, dict):
+                continue
+            source_row_count += 1
+            number = str(number)
+            category = category_lookup.get(number, fallback_category)
+            if number not in train_records:
+                train_records[number] = dict(train)
+                train_file_category[number] = category
+            else:
+                existing = train_records[number]
+                merged_classes = list(existing.get("classes", []) or [])
+                for class_code in train.get("classes", []) or []:
+                    if class_code not in merged_classes:
+                        merged_classes.append(class_code)
+                existing["classes"] = merged_classes
+                if not existing.get("train_name") and train.get("train_name"):
+                    existing["train_name"] = train["train_name"]
+
     category_counts: Counter[str] = Counter()
     class_counts: Counter[str] = Counter()
     unsupported: dict[str, dict[str, Any]] = {}
@@ -202,65 +229,59 @@ def build_audit() -> dict[str, Any]:
     amrit_bharat_needs_profile: list[dict[str, Any]] = []
     fare_class_markers: Counter[str] = Counter()
 
-    for path in sorted(TRAIN_DIR.glob("*.json")):
-        raw = load_json(path)
-        fallback_category = FILE_CATEGORY.get(path.stem, path.stem)
-        for number, train in raw.items():
-            if not isinstance(train, dict):
+    for number, train in train_records.items():
+        name = str(train.get("train_name") or train.get("name") or "")
+        category = train_file_category[number]
+        category_counts[category] += 1
+
+        if category == "Amrit Bharat" or "AMRIT BHARAT" in name.upper():
+            amrit_bharat_needs_profile.append({
+                "train_number": number, "train_name": name, "category": category,
+            })
+
+        if category == "Vande Bharat" and re.search(
+            r"\\bSLEEPER\\b|\\bBHARAT\\s+SL\\b", name.upper()
+        ):
+            sleeper_candidates.append({
+                "train_number": number,
+                "train_name": name,
+                "classes": train.get("classes", []),
+            })
+
+        for raw_code in train.get("classes", []) or []:
+            code = str(raw_code).strip().upper()
+            class_counts[code] += 1
+            if code == "GN":
+                fare_class_markers["GN (not a fare class)"] += 1
                 continue
-            total_trains += 1
-            number = str(number)
-            name = str(train.get("train_name") or train.get("name") or "")
-            category = category_lookup.get(number, fallback_category)
-            category_counts[category] += 1
 
-            if category == "Amrit Bharat" or "AMRIT BHARAT" in name.upper():
-                amrit_bharat_needs_profile.append({
-                    "train_number": number, "train_name": name, "category": category,
-                })
+            table_name = fare_table(category, name, code)
+            lookup_class = effective_class(table_name, category, name, code)
+            fare_rows = fare_rates.get(table_name, {})
+            if table_has_class(fare_rows, lookup_class):
+                continue
 
-            if category == "Vande Bharat" and re.search(
-                r"\bSLEEPER\b|\bBHARAT\s+SL\b", name.upper()
-            ):
-                sleeper_candidates.append({
-                    "train_number": number,
-                    "train_name": name,
-                    "classes": train.get("classes", []),
-                })
-
-            for raw_code in train.get("classes", []) or []:
-                code = str(raw_code).strip().upper()
-                class_counts[code] += 1
-                if code == "GN":
-                    fare_class_markers["GN (not a fare class)"] += 1
-                    continue
-
-                table_name = fare_table(category, name, code)
-                lookup_class = effective_class(table_name, category, name, code)
-                fare_rows = fare_rates.get(table_name, {})
-                if table_has_class(fare_rows, lookup_class):
-                    continue
-
-                key = (category, table_name, code, lookup_class)
-                group_key = "|".join(key)
-                group = unsupported.setdefault(group_key, {
-                    "category": category,
-                    "fare_table_selected": table_name,
-                    "timetable_class": code,
-                    "fare_lookup_class": lookup_class,
-                    "count": 0,
-                    "example_train_numbers": [],
-                })
-                group["count"] += 1
-                if len(group["example_train_numbers"]) < 12:
-                    group["example_train_numbers"].append(number)
+            key = (category, table_name, code, lookup_class)
+            group_key = "|".join(key)
+            group = unsupported.setdefault(group_key, {
+                "category": category,
+                "fare_table_selected": table_name,
+                "timetable_class": code,
+                "fare_lookup_class": lookup_class,
+                "count": 0,
+                "example_train_numbers": [],
+            })
+            group["count"] += 1
+            if len(group["example_train_numbers"]) < 12:
+                group["example_train_numbers"].append(number)
 
     unsupported_groups = sorted(
         unsupported.values(),
         key=lambda row: (-row["count"], row["category"], row["timetable_class"]),
     )
     return {
-        "train_record_count": total_trains,
+        "source_file_row_count": source_row_count,
+        "unique_train_count": len(train_records),
         "category_counts": dict(sorted(category_counts.items())),
         "class_occurrences": dict(sorted(class_counts.items())),
         "fare_table_integrity": audit_table_integrity(fare_rates),
@@ -282,7 +303,7 @@ def build_audit() -> dict[str, Any]:
 
 def print_markdown(result: dict[str, Any]) -> None:
     print("# RAILCLI fare-data coverage audit (generated locally)\n")
-    print(f"- Train records: **{result['train_record_count']:,}**")
+    print(f"- Unique train records: **{result['unique_train_count']:,}** (from {result['source_file_row_count']:,} category-file rows)")
     print(f"- Fare tables: **{result['fare_table_integrity']['table_count']}**")
     print(
         "- Fare-table integrity issues: "
