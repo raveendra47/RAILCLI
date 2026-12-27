@@ -57,7 +57,7 @@ _QUOTAS = [
     ("GN", "General"),
     ("TQ", "Tatkal"),
     ("LD", "Ladies"),
-    ("SS", "Senior Citizen"),
+    ("SS", "Lower Berth / Sr. Citizen"),
     ("PH", "Physically Handicapped"),
     ("DP", "Duty Pass"),
 ]

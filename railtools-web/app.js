@@ -1504,7 +1504,7 @@
     const key = String(code || "").trim().toUpperCase();
     if (!key) return "";
     const extra = {
-      "LD": "Ladies", "SS": "Senior Citizen", "PH": "Divyangjan",
+      "LD": "Ladies", "SS": "Lower Berth / Sr. Citizen", "PH": "Divyangjan",
       "DP": "Duty Pass", "FT": "Foreign Tourist", "YU": "Yuva", "RS": "Railway Staff"
     };
     const base = extra[key] || formatQuota(key);
@@ -3592,6 +3592,7 @@
     $("trains-to").value = "";
     $("trains-date").value = tomorrowDateValue();
     $("trains-quota").value = "GN";
+    syncTrainsQuotaHint();
     $("trains-category").selectedIndex = 0;
     lastTrainsSearch = null;
     currentTrainsSort = "default";
@@ -4191,8 +4192,22 @@
     const toInput = $("trains-to");
     [fromInput.value, toInput.value] = [toInput.value, fromInput.value];
   });
+  function syncTrainsQuotaHint() {
+    const hint = $("trains-quota-hint");
+    if (!hint) return;
+    const quota = String($("trains-quota")?.value || "GN").toUpperCase();
+    const messages = {
+      SS: "Lower Berth / Sr. Citizen (SS): Men 60+ · Women 45+ · Pregnant women (PRS counter) · max 2 eligible passengers per PNR · full fare (no concession).",
+      TQ: "Tatkal (TQ): Opens D-1 from origin station — 10:00 AM IST (AC) / 11:00 AM IST (non-AC). Online booking requires Aadhaar-verified IRCTC account + OTP."
+    };
+    const msg = messages[quota] || "";
+    hint.textContent = msg;
+    hint.hidden = !msg;
+  }
+
   ["trains-date", "trains-quota"].forEach((id) => {
     $(id)?.addEventListener("change", () => {
+      if (id === "trains-quota") syncTrainsQuotaHint();
       if (!lastTrainsSearch) return;
       lastTrainsSearch.date = $("trains-date").value || tomorrowDateValue();
       lastTrainsSearch.quota = $("trains-quota").value || "GN";
@@ -4209,6 +4224,7 @@
       });
     });
   });
+  syncTrainsQuotaHint();
   $("trains-date").value = tomorrowDateValue();
 
   $("train-info-form")?.addEventListener("submit", (event) => {
