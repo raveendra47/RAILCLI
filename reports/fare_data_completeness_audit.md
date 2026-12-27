@@ -119,7 +119,7 @@ Two integration problems exist:
 1. `CancellationCalculator.is_strict_cancellation_train()` currently treats any train whose category/name contains “Amrit Bharat” as strict. This can incorrectly apply the Amrit Bharat II reserved-ticket cancellation rule to older Amrit Bharat trains and unreserved Second Class tickets.
 2. The timetable does not carry an explicit Amrit Bharat I/II generation or reserved-vs-unreserved ticket profile. Service name/category alone is insufficient to decide the refund rule.
 
-The Python refund CLI also calls `calc_cancellation()` without passing train category/name (the standalone cancel command is fare/class/hours only), so it cannot select a train-specific rule. Add a structured train/service profile to the refund path, and keep reserved and unreserved ticket treatment separate.
+The train-aware `refund` CLI does pass the train category and name into `calc_cancellation()`. However, the standalone `cancel` CLI accepts only a base fare, class, and hours, so it cannot select a service-specific rule. More importantly, the `refund` flow passes only broad category/name strings; because the train data has no Amrit Bharat I/II generation or reserved/unreserved ticket profile, the calculator still cannot reliably distinguish the special case. Add a structured train/service profile to the refund path, and keep reserved and unreserved ticket treatment separate.
 
 RAC must not be offered as an ordinary availability/status for the services where the circular prohibits RAC. Waitlisted and partial-confirmation refund treatment should be implemented from the complete applicable rules, not inferred from the confirmed-ticket 25%/50% rule.
 
