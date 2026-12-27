@@ -64,7 +64,7 @@ def class_alias(code: str) -> str:
     return CLASS_ALIASES.get(code, code)
 
 
-def fare_table(category: str, train_name: str, class_code: str) -> str:
+def fare_table(category: str, train_name: str, class_code: str, service_profile: str | None = None) -> str:
     """Mirror FareCalculator.get_fare_table; keep aligned when that method changes."""
     name = str(train_name or "").upper()
     cls = class_alias(class_code)
@@ -88,7 +88,9 @@ def fare_table(category: str, train_name: str, class_code: str) -> str:
         return "Mahamana"
     if "ANTYODAYA" in name and cls in ("2S", "GS"):
         return "Antyodaya"
-    if "VANDE BHARAT" in name and ("SLEEPER" in name or name.rstrip().endswith(" SL")):
+    # Primary: explicit service_profile on the train record; name heuristic is a
+    # fallback for unprofiled imports (flagged in the sleeper-candidates review).
+    if service_profile == "vande_bharat_sleeper" or ("VANDE BHARAT" in name and ("SLEEPER" in name or name.rstrip().endswith(" SL"))):
         return "Vande_Bharat_Sleeper"
     if category == "Vande Bharat":
         return "Shatabdi_Vande"
@@ -248,6 +250,7 @@ def build_audit() -> dict[str, Any]:
                 "train_number": number,
                 "train_name": name,
                 "classes": train.get("classes", []),
+                "service_profile": train.get("service_profile"),
             })
 
         for raw_code in train.get("classes", []) or []:
@@ -257,7 +260,7 @@ def build_audit() -> dict[str, Any]:
                 fare_class_markers["GN (not a fare class)"] += 1
                 continue
 
-            table_name = fare_table(category, name, code)
+            table_name = fare_table(category, name, code, service_profile=train.get("service_profile"))
             lookup_class = effective_class(table_name, category, name, code)
             fare_rows = fare_rates.get(table_name, {})
             if table_has_class(fare_rows, lookup_class):
@@ -293,6 +296,9 @@ def build_audit() -> dict[str, Any]:
         ),
         "unsupported_train_class_groups": unsupported_groups,
         "vande_bharat_sleeper_candidates": sleeper_candidates,
+        "vande_bharat_sleeper_missing_service_profile": [
+            c for c in sleeper_candidates if c.get("service_profile") != "vande_bharat_sleeper"
+        ],
         "amrit_bharat_records_requiring_generation_profile": amrit_bharat_needs_profile,
         "non_fare_class_markers": dict(fare_class_markers),
         "notes": [
@@ -339,6 +345,13 @@ def print_markdown(result: dict[str, Any]) -> None:
             f"  - {row['train_number']} {row['train_name']} "
             f"(classes: {', '.join(row['classes'])})"
         )
+    missing_profile = result.get("vande_bharat_sleeper_missing_service_profile") or []
+    print(
+        f"- Vande Bharat Sleeper candidates missing service_profile: "
+        f"{len(missing_profile)}"
+    )
+    for row in missing_profile:
+        print(f"  - {row['train_number']} {row['train_name']}")
     print(
         "- Amrit Bharat records requiring an explicit Amrit Bharat I/II profile: "
         f"{len(result['amrit_bharat_records_requiring_generation_profile'])}"

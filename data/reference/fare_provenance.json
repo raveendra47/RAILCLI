@@ -36,5 +36,17 @@
       "ordinary_confirmed": { "source": "Reform Express announcement 2026-03-24 (PIB PRID=2244597), windows 72/24/8h effective Apr 2026", "last_verified": "2026-12-28" },
       "strict_vb_sleeper_ab2": { "source_circular": "CC 08 of 2026 / G.S.R. 41(E)", "effective_from": "2026-01-16", "last_verified": "2026-12-28", "verification": "confirmed slabs 25% (>72h) / 50% (72-8h) / nil (<8h); WL/partial clauses pending primary PDF text" }
     }
+  },
+  "service_profiles": {
+    "description": "Explicit service_profile enum on train records (single source of truth for fare routing, minimum distances, quotas, G.S.R. 41(E) cancellation). Engine falls back to name heuristics only for unprofiled imports; audit_fare_data_completeness.py flags sleeper candidates missing the field.",
+    "values": ["vande_bharat_sleeper", "amrit_bharat_1", "amrit_bharat_2", "amrit_bharat_special"],
+    "populated": { "vande_bharat_sleeper": ["27575", "27576"] },
+    "known_unimported_sleeper_trains": ["27421", "27422", "27651", "27652"],
+    "note": "27421/27422 (Varanasi-New Delhi) and 27651/27652 (CSMT-SMVT Bengaluru) are confirmed VB Sleeper services in operation since 2026-11-02 but are not yet in data/Trains (listed in missing_active_trains.json); import via scraper pipeline, then set service_profile."
+  },
+  "policies": {
+    "premium_tatkal": { "pricing_type": "dynamic_starting_estimate", "note": "Engine computes the tatkal_rules.json floor (2x standard Tatkal charge, capped at 3x base multiplier logic); live PRS demand pricing can run higher. Result carries tatkal_pricing_type=dynamic_starting_estimate; UI labels it starts-at." },
+    "suvidha": { "pricing_type": "dynamic_unsupported", "note": "calculate_fare returns error_code unsupported_dynamic_tariff for Suvidha trains by default; static-table estimate only with allow_static_estimate (CLI --allow-static-estimate, API allow_static_estimate=1)." },
+    "catering_cc20_2026": { "source_circular": "CC 20 of 2026", "effective_from": "2026-12-03", "last_verified": "2026-12-28", "status": "tracker_only", "note": "Trial onboard-catering framework on 39 Vande Bharat trains (CC Breakfast 104 / Lunch-Dinner 240 / Hi-tea 48 / Morning tea 15; EC 139/260/89/15, GST-inclusive). Meal opt-out restored by IRCTC 2026-12-09; staggered rollout from 2027-03-31. Not wired into the fare engine; revisit after the post-trial permanent circular." }
   }
 }

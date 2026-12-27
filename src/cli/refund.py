@@ -7,7 +7,7 @@ from src.services.validators import (
     validate_positive_int, validate_status,
 )
 
-USAGE_REFUND = "Usage: python main.py refund <train> <from> <to> <class> [quota] [payment] [gateway] [peak] [date] [hours] [status] [pax] [pmode]"
+USAGE_REFUND = "Usage: python main.py refund <train> <from> <to> <class> [quota] [payment] [gateway] [peak] [date] [hours] [status] [pax] [pmode] [--allow-static-estimate]"
 
 
 def cli_cancel(args):
@@ -55,6 +55,8 @@ def cli_cancel(args):
 
 
 def cli_refund(args):
+    allow_static = "--allow-static-estimate" in args
+    args = [a for a in args if a != "--allow-static-estimate"]
     fc = FareCalculator()
     cc = CancellationCalculator()
     if len(args) < 4:
@@ -137,15 +139,19 @@ def cli_refund(args):
 
     fare = fc.calculate_fare(tnum, frm, to, cls, quota=quota, payment_method=pm, gateway=gw,
                              peak_season=peak_season, journey_date=jd, payment_mode=payment_mode,
-                             num_adults=pax)
+                             num_adults=pax, allow_static_estimate=allow_static)
     err = fare.get("error")
     if err:
-        print(json.dumps({"error": err}))
+        payload = {"error": err}
+        if fare.get("error_code"):
+            payload["error_code"] = fare["error_code"]
+        print(json.dumps(payload))
         return
 
     cancel = cc.calc_cancellation(
         fare["base_fare"], cls, hrs, quota=quota, status=status,
         train_category=fare.get("category", ""), train_name=fare.get("train_name", ""),
+        service_profile=fare.get("service_profile") or "",
     ) if hrs is not None else None
 
     forfeited = {}

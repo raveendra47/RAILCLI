@@ -575,6 +575,8 @@ def _compute_refund_response(params: dict[str, str]) -> tuple[dict, int]:
             return {"error": pmode_val}, 400
         payment_mode = int(pmode_val)
 
+    allow_static_estimate = str(params.get("allow_static_estimate", "")).strip().lower() in ("1", "true", "yes")
+
     fare = fc.calculate_fare(
         tnum,
         frm,
@@ -587,11 +589,15 @@ def _compute_refund_response(params: dict[str, str]) -> tuple[dict, int]:
         journey_date=jd,
         payment_mode=payment_mode,
         num_adults=pax,
+        allow_static_estimate=allow_static_estimate,
     )
     if fare.get("error"):
-        return {"error": fare["error"]}, 400
+        payload = {"error": fare["error"]}
+        if fare.get("error_code"):
+            payload["error_code"] = fare["error_code"]
+        return payload, 400
 
-    cancel = cc.calc_cancellation(fare["base_fare"], cls, hrs, quota=quota, status=status) if hrs is not None else None
+    cancel = cc.calc_cancellation(fare["base_fare"], cls, hrs, quota=quota, status=status, service_profile=fare.get("service_profile") or "") if hrs is not None else None
 
     forfeited = {}
     if quota == "TATKAL" and status == "confirmed":
@@ -928,6 +934,8 @@ class Handler(BaseHTTPRequestHandler):
                         self._send_json({"error": f"Invalid children count '{params['children']}'."}, status=400)
                         return
 
+                allow_static_estimate = str(params.get("allow_static_estimate", "")).strip().lower() in ("1", "true", "yes")
+
                 fc = DATA_STORE.fare_calc
                 result = fc.calculate_fare(
                     tnum,
@@ -942,11 +950,12 @@ class Handler(BaseHTTPRequestHandler):
                     payment_mode=payment_mode,
                     num_adults=adults,
                     num_children=children,
+                    allow_static_estimate=allow_static_estimate,
                 )
                 if result.get("error"):
                     self._send_json(result, status=400)
                     return
-                result["fare_table"] = fc.get_fare_table(result.get("category", ""), result.get("train_name", ""), cls)
+                result["fare_table"] = fc.get_fare_table(result.get("category", ""), result.get("train_name", ""), cls, service_profile=result.get("service_profile"))
                 train_rec = DATA_STORE.get_train(tnum)
                 if train_rec:
                     result["available_classes"] = train_rec.get("classes", [])

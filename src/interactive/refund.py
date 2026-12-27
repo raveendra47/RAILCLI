@@ -613,6 +613,7 @@ def _run_refund_dashboard(fc, cc, tnum, train_data, category):
         cancel = cc.calc_cancellation(
             base_fare, cls, hrs, quota=quota, status=status,
             train_category=fare.get("category", ""), train_name=fare.get("train_name", ""),
+            service_profile=fare.get("service_profile") or "",
         ) if hrs is not None else None
 
         forfeited = {}

@@ -156,7 +156,12 @@ def print_fare_result(r, payment_method, gateway, payment_mode, num_adults=1, nu
 
     tbl.add_row("Base fare", _fmt_rs(base_per), _fmt_rs(base_total))
     if tatkal_per:
-        tbl.add_row("Tatkal charge", _fmt_rs(tatkal_per), _fmt_rs(tatkal_total))
+        _tatkal_label = (
+            "Premium Tatkal charge (starts at)"
+            if r.get("tatkal_pricing_type") == "dynamic_starting_estimate"
+            else "Tatkal charge"
+        )
+        tbl.add_row(_tatkal_label, _fmt_rs(tatkal_per), _fmt_rs(tatkal_total))
     tbl.add_row(
         "Superfast surcharge",
         EM if not superfast_per else _fmt_rs(superfast_per),

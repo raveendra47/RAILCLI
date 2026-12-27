@@ -26,7 +26,9 @@ class CancellationCalculator:
         return self.rules.get("confirmed_ticket", {}).get("flat_charge", {})
 
     @staticmethod
-    def is_strict_cancellation_train(train_category: str = "", train_name: str = "", class_code: str = "") -> bool:
+    def is_strict_cancellation_train(train_category: str = "", train_name: str = "", class_code: str = "", service_profile: str = "") -> bool:
+        if str(service_profile or "").strip().lower() in ("vande_bharat_sleeper", "amrit_bharat_2"):
+            return True
         cat = str(train_category or "").strip().lower()
         name = str(train_name or "").strip().lower()
         cls = str(class_code or "").strip().upper()
@@ -49,6 +51,7 @@ class CancellationCalculator:
         status: str = "confirmed",
         train_category: str = "",
         train_name: str = "",
+        service_profile: str = "",
     ) -> dict:
         base_fare = max(0, int(base_fare))
         cls = class_code.upper()
@@ -85,7 +88,7 @@ class CancellationCalculator:
             }
 
         if status == "confirmed":
-            if self.is_strict_cancellation_train(train_category, train_name, cls):
+            if self.is_strict_cancellation_train(train_category, train_name, cls, service_profile=service_profile):
                 if hours_before is None or hours_before >= 72:
                     charge = min(int(math.ceil(0.25 * base_fare)), base_fare)
                     gst = self._calc_gst(charge, cls)

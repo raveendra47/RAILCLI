@@ -162,7 +162,7 @@ class FareCalculator:
             return None
         return abs(d2 - d1)
 
-    def get_fare_table(self, category: str, train_name: str, class_code: str) -> str | None:
+    def get_fare_table(self, category: str, train_name: str, class_code: str, service_profile: str | None = None) -> str | None:
         train_name_upper = (train_name or "").upper()
         cls = _class_alias(class_code)
         is_ac = cls in AC_CLASSES
@@ -185,7 +185,11 @@ class FareCalculator:
             return "Mahamana"
         if "ANTYODAYA" in train_name_upper and cls in ("2S", "GS"):
             return "Antyodaya"
-        if "VANDE BHARAT" in train_name_upper and ("SLEEPER" in train_name_upper or train_name_upper.rstrip().endswith(" SL")):
+        # Primary: explicit service_profile on the train record. Name heuristic is a
+        # fallback for unprofiled imports only (audit flags those trains).
+        if service_profile == "vande_bharat_sleeper" or (
+            "VANDE BHARAT" in train_name_upper and ("SLEEPER" in train_name_upper or train_name_upper.rstrip().endswith(" SL"))
+        ):
             return "Vande_Bharat_Sleeper"
         if category == "Vande Bharat":
             return "Shatabdi_Vande"
@@ -242,7 +246,7 @@ class FareCalculator:
         mid_km = route[len(route) // 2].get("distance_km", 0) if route else 0
         rows = []
         for cls in sorted(classes):
-            table_name = self.get_fare_table(category, train_name, cls)
+            table_name = self.get_fare_table(category, train_name, cls, service_profile=train_data.get("service_profile"))
             has_pl = self.has_peak_lean(train_number, cls)
             info = {
                 "class": cls,
@@ -270,7 +274,7 @@ class FareCalculator:
             return False
         if category == "Suvidha":
             return False
-        table_name = self.get_fare_table(category, train_data.get("train_name", ""), class_code)
+        table_name = self.get_fare_table(category, train_data.get("train_name", ""), class_code, service_profile=train_data.get("service_profile"))
         if table_name not in ("Mail_Express_AC", "Rajdhani", "Tejas_Rajdhani", "Duronto"):
             return False
         return True
@@ -449,10 +453,20 @@ class FareCalculator:
             return math.ceil(gst_base * 0.05)
         return 0
 
-    def calculate_fare(self, train_number: str, from_station: str, to_station: str, class_code: str, quota: str = "GN", payment_method: str = "upi", gateway: str | None = None, peak_season: bool | None = None, journey_date: str | None = None, payment_mode: int | None = None, num_adults: int = 1, num_children: int = 0) -> dict:
+    def calculate_fare(self, train_number: str, from_station: str, to_station: str, class_code: str, quota: str = "GN", payment_method: str = "upi", gateway: str | None = None, peak_season: bool | None = None, journey_date: str | None = None, payment_mode: int | None = None, num_adults: int = 1, num_children: int = 0, allow_static_estimate: bool = False) -> dict:
         train_data, category = self.find_train(train_number)
         if not train_data:
             return {"error": f"Train {train_number} not found"}
+
+        if category == "Suvidha" and not allow_static_estimate:
+            return {
+                "error": "Suvidha trains use dynamic pricing; no static fare is available. Pass allow_static_estimate (CLI --allow-static-estimate) for a static-table estimate.",
+                "error_code": "unsupported_dynamic_tariff",
+                "train_number": str(train_number),
+                "train_name": train_data.get("train_name", ""),
+                "category": category,
+                "pricing_type": "dynamic_unsupported",
+            }
 
         if category == "Suvidha" and peak_season is None and _class_alias(class_code) in ("1A", "2A"):
             peak_season = False
@@ -476,7 +490,7 @@ class FareCalculator:
             return {"error": f"Invalid direction: {from_station} ({d1}km) comes after {to_station} ({d2}km) on this route. Train {train_number} runs from {orig} to {dest}."}
         distance = d2 - d1
 
-        table_name = self.get_fare_table(category, train_name, class_code)
+        table_name = self.get_fare_table(category, train_name, class_code, service_profile=train_data.get("service_profile"))
         eff_class = self._effective_fare_class(table_name, category, train_name, class_code)
         eff_distance = self._effective_distance(table_name, class_code, distance)
         if quota in ("TATKAL", "PREMIUM_TATKAL", "PT"):
@@ -552,6 +566,7 @@ class FareCalculator:
             "train_number": train_number,
             "train_name": train_name,
             "category": category,
+            "service_profile": train_data.get("service_profile"),
             "from_station": from_station,
             "to_station": to_station,
             "class": class_code,
@@ -568,6 +583,7 @@ class FareCalculator:
             "child_factor": child_factor,
             "base_fare": base_fare,
             "tatkal_charge": tatkal_charge,
+            "tatkal_pricing_type": "dynamic_starting_estimate" if quota in ("PREMIUM_TATKAL", "PT") else None,
             "superfast_surcharge": sf_per,
             "reservation_fee": res_per,
             "convenience_fee": surcharges["convenience_fee"],

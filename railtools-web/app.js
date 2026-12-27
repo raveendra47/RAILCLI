@@ -1054,7 +1054,7 @@
       `├────────────────────────────────────────┤`,
       `  ${pad("Base fare", inrFmt(baseTotal))}`
     ];
-    if (tatkalTotal > 0) lines.push(`  ${pad("Tatkal charge", inrFmt(tatkalTotal))}`);
+    if (tatkalTotal > 0) lines.push(`  ${pad(["PREMIUM_TATKAL", "PT"].includes(data.quota) ? "Premium Tatkal (starts at)" : "Tatkal charge", inrFmt(tatkalTotal))}`);
     if (sfTotal > 0) lines.push(`  ${pad("Superfast surcharge", inrFmt(sfTotal))}`);
     if (resvTotal > 0) lines.push(`  ${pad("Reservation fee", inrFmt(resvTotal))}`);
     if (gstTotal > 0) lines.push(`  ${pad("GST on fare (5%)", inrFmt(gstTotal))}`);
@@ -1563,7 +1563,7 @@
 
     const ledgerItems = [
       { label: "Base fare", per: inrFmt(basePer), total: inrFmt(baseTotal), val: baseTotal, group: "base" },
-      { label: "Tatkal charge", per: tatkalPer ? inrFmt(tatkalPer) : null, total: tatkalTotal ? inrFmt(tatkalTotal) : null, val: tatkalTotal, group: "charges" },
+      { label: ["PREMIUM_TATKAL", "PT"].includes(data.quota) ? "Premium Tatkal charge (starts at)" : "Tatkal charge", per: tatkalPer ? inrFmt(tatkalPer) : null, total: tatkalTotal ? inrFmt(tatkalTotal) : null, val: tatkalTotal, group: "charges" },
       { label: "Superfast surcharge", per: sfPer ? inrFmt(sfPer) : null, total: sfTotal ? inrFmt(sfTotal) : null, val: sfTotal, group: "charges" },
       { label: "Reservation fee", per: reservationPer ? inrFmt(reservationPer) : null, total: reservationTotal ? inrFmt(reservationTotal) : null, val: reservationTotal, group: "charges" },
       { label: "GST on fare (5%)", per: gstPer ? inrFmt(gstPer) : null, total: gstTotal ? inrFmt(gstTotal) : null, val: gstTotal, group: "gst" },

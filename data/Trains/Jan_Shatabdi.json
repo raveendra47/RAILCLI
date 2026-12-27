@@ -108,8 +108,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "zone_code": "NR",
@@ -224,8 +222,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "zone_code": "NR",
@@ -322,8 +318,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "zone_code": "NR",
@@ -429,8 +423,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "zone_code": "NR",
@@ -536,8 +528,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "zone_code": "WCR",
@@ -643,8 +633,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "zone_code": "WCR",
@@ -750,8 +738,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "zone_code": "NR",
@@ -857,8 +843,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "zone_code": "NFR",
@@ -964,8 +948,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "zone_code": "NFR",
@@ -1116,8 +1098,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "zone_code": "SECR",
@@ -1835,8 +1815,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -2555,8 +2533,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -2726,8 +2702,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -2896,8 +2870,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -3147,8 +3119,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -3399,8 +3369,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -3534,8 +3502,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -3669,8 +3635,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -3777,8 +3741,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -3880,8 +3842,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -4001,7 +3961,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
       "EV",
       "2S"
     ],
@@ -4127,7 +4086,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
       "EV",
       "2S"
     ],
@@ -4784,8 +4742,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -5440,8 +5396,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -5547,8 +5501,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -5664,8 +5616,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -6276,8 +6226,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -6879,8 +6827,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -7005,8 +6951,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -7131,8 +7075,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -7500,8 +7442,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -7869,8 +7809,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -8022,8 +7960,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -8171,8 +8107,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -8707,8 +8641,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -9290,8 +9222,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -9819,7 +9749,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
       "EV",
       "2S"
     ],
@@ -10349,7 +10278,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
       "EV",
       "2S"
     ],
@@ -11104,8 +11032,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -11850,8 +11776,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -12011,8 +11935,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -12173,8 +12095,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -12299,8 +12219,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -12425,8 +12343,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -13181,8 +13097,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -13937,8 +13851,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -14693,8 +14605,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -15448,8 +15358,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -15582,8 +15490,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -15717,8 +15623,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -16644,8 +16548,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -17560,8 +17462,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -18206,8 +18106,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -18853,8 +18751,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -18969,8 +18865,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -19086,8 +18980,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -19203,8 +19095,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -19318,8 +19208,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -19442,7 +19330,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
       "EV",
       "2S"
     ],
@@ -19563,7 +19450,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
       "EV",
       "2S"
     ],
@@ -19702,8 +19588,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -19846,8 +19730,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -19972,8 +19854,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -20098,8 +19978,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
-      "EV",
       "2S"
     ],
     "run_days": [
@@ -20170,7 +20048,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
       "EV",
       "2S"
     ],
@@ -20241,7 +20118,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
       "EV",
       "2S"
     ],
@@ -20312,7 +20188,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
       "EV",
       "2S"
     ],
@@ -20383,7 +20258,6 @@
     ],
     "classes": [
       "CC",
-      "EC",
       "EV",
       "2S"
     ],

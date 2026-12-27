@@ -1497,6 +1497,8 @@ def build(
             }
             if record.get("zone_code"):
                 train["zone_code"] = record["zone_code"]
+            if record.get("service_profile"):
+                train["service_profile"] = record["service_profile"]
             if record.get("return_train"):
                 train["return_train"] = str(record["return_train"])
             if record.get("train_status"):

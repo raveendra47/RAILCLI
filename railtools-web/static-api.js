@@ -61,7 +61,7 @@
   }
 
   function createFareEngine({ fareRates, surcharges, tatkalRules, getTrain }) {
-    function fareTable(category, trainName, classCode) {
+    function fareTable(category, trainName, classCode, serviceProfile) {
       const name = String(trainName || "").toUpperCase();
       const cls = classAlias(classCode);
       const isAc = AC_CLASSES.has(cls);
@@ -76,7 +76,7 @@
       if (name.includes("YUVA") && cls === "CC") return "Yuva";
       if (name.includes("MAHAMANA")) return "Mahamana";
       if (name.includes("ANTYODAYA") && ["2S", "GS"].includes(cls)) return "Antyodaya";
-      if (name.includes("VANDE BHARAT") && (name.includes("SLEEPER") || name.endsWith(" SL"))) return "Vande_Bharat_Sleeper";
+      if (serviceProfile === "vande_bharat_sleeper" || (name.includes("VANDE BHARAT") && (name.includes("SLEEPER") || name.endsWith(" SL")))) return "Vande_Bharat_Sleeper";
       if (category === "Vande Bharat") return "Shatabdi_Vande";
       if (category === "Duronto") return "Duronto";
       if (category === "Shatabdi") return "Shatabdi_Vande";
@@ -228,6 +228,18 @@
       if (peak == null && params.date) peak = peakSeason(params.date);
       if (peak === undefined) peak = null;
 
+      const allowStatic = params.allow_static_estimate === true || params.allow_static_estimate === "true" || params.allow_static_estimate === "1";
+      if (category === "Suvidha" && !allowStatic) {
+        return {
+          error: "Suvidha trains use dynamic pricing; no static fare is available. Pass allow_static_estimate for a static-table estimate.",
+          error_code: "unsupported_dynamic_tariff",
+          train_number: trainNumber,
+          train_name: train.train_name || "",
+          category,
+          pricing_type: "dynamic_unsupported"
+        };
+      }
+
       const route = train.route || [];
       const from = String(params.from || "").trim().toUpperCase();
       const to = String(params.to || "").trim().toUpperCase();
@@ -238,7 +250,7 @@
         return { error: `Invalid direction: ${from} (${fromStop.distance_km}km) comes after ${to} (${toStop.distance_km}km) on this route. Train ${trainNumber} runs from ${route[0]?.station_code || "?"} to ${route.at(-1)?.station_code || "?"}.` };
       }
       const distance = Number(toStop.distance_km) - Number(fromStop.distance_km);
-      const tableName = fareTable(category, train.train_name, classCode);
+      const tableName = fareTable(category, train.train_name, classCode, train.service_profile);
       const effectiveClass = effectiveFareClass(tableName, category, train.train_name, classCode);
       let chargeableDistance = effectiveDistance(tableName, classCode, distance);
       if (["TATKAL", "PREMIUM_TATKAL", "PT"].includes(quota)) {
@@ -309,6 +321,7 @@
         train_number: trainNumber,
         train_name: train.train_name || "",
         category,
+        service_profile: train.service_profile || null,
         from_station: from,
         to_station: to,
         class: classCode,
@@ -325,6 +338,7 @@
         child_factor: childFactor,
         base_fare: base,
         tatkal_charge: tatkal,
+        tatkal_pricing_type: ["PREMIUM_TATKAL", "PT"].includes(quota) ? "dynamic_starting_estimate" : null,
         superfast_surcharge: sf,
         reservation_fee: reservation,
         convenience_fee: fees.convenience_fee,
@@ -342,7 +356,8 @@
       };
     }
 
-    function isStrictCancellationTrain(category, trainName, classCode) {
+    function isStrictCancellationTrain(category, trainName, classCode, serviceProfile) {
+      if (serviceProfile === "vande_bharat_sleeper" || serviceProfile === "amrit_bharat_2") return true;
       const cat = String(category || "").trim().toLowerCase();
       const name = String(trainName || "").trim();
       const cls = classAlias(classCode);
@@ -367,7 +382,7 @@
           note: `${status === "rac" ? "RAC" : "Waitlisted"} ticket - Rs.60 clerkage per passenger` };
       }
       if (status === "confirmed") {
-        if (isStrictCancellationTrain(trainMeta.category, trainMeta.train_name, cls)) {
+        if (isStrictCancellationTrain(trainMeta.category, trainMeta.train_name, cls, trainMeta.service_profile)) {
           if (hours == null || hours >= 72) {
             const charge = Math.min(Math.ceil(0.25 * base), base);
             return { charge, gst: AC_CLASSES.has(cls) && charge > 0 ? Math.ceil(charge * 0.05) : 0, no_refund: false,
@@ -418,7 +433,8 @@
 
       const cancel = hours == null ? null : cancellation(fare.base_fare, fare.class, hours, fare.quota, status, {
         category: fare.category,
-        train_name: fare.train_name
+        train_name: fare.train_name,
+        service_profile: fare.service_profile
       });
       const forfeited = {};
       if (fare.quota === "TATKAL" && status === "confirmed") forfeited["Tatkal Charge"] = fare.tatkal_charge;
