@@ -1102,3 +1102,92 @@ test("MapExplorer palettes, filters, boundary rings, and tab wiring", () => {
   assert.match(builder, /operational_category/);
 });
 
+test("Tatkal auto-fetches live fetchAvailability, accepts aliases, prioritizes ARP, and uses per-train refresh", async () => {
+  // 1) Alias tolerance inside availabilityCacheTatkal + ARP ahead of QUOTA NOT OFFERED.
+  const tqTrain = fakeConfirmTrain();
+  tqTrain.availabilityCacheTatkal = {
+    "3A": { quota: "TATKAL", availability: "AVAILABLE-76", availabilityDisplayName: "AVL 76", fare: "1125" }
+  };
+  tqTrain.allowedQuotas = ["GN"];
+  const istDay = new Date(2026, 11, 27);
+  const tomorrow = new Date(2026, 11, 28);
+  const farDay = new Date(2027, 0, 2);
+  const normTomorrow = normalizeTrainItem(tqTrain, tomorrow, "TQ", istDay);
+  assert.equal(normTomorrow.availability["3A"].status, "AVBL 76");
+  const normFar = normalizeTrainItem(tqTrain, farDay, "TQ", istDay);
+  assert.equal(normFar.availability["2A"].status, "ARP");
+  assert.equal(normFar.availability["2A"].raw_status, "OUTSIDE TATKAL ARP");
+
+  // 2) Auto-live POST fetchAvailability on first click for TQ (without forceRefresh).
+  const hits = [];
+  const client = createAvailabilityClient({
+    fetchImpl: async (url, opts = {}) => {
+      hits.push({ method: opts.method || "GET", url: String(url) });
+      return {
+        status: 200,
+        json: async () => ({
+          data: {
+            trainName: "COCANADA EXP",
+            fromStationName: "Tanuku",
+            toStationName: "Secunderabad Junction",
+            timeStamp: "09:10",
+            fromCache: 0,
+            avlDayList: [
+              { availablityDate: "28-12-2026", availablityStatus: "AVAILABLE-42", fare: "1125" }
+            ]
+          }
+        })
+      };
+    },
+    now: () => new Date("2026-12-26T20:00:00Z"), // 2026-12-27 01:30 IST
+    retryDelayMs: 0
+  });
+  const res = await client.getAvailability("12775", "TNKU", "SC", "2026-12-28", "3A", "TQ");
+  assert.equal(hits.length, 1);
+  assert.equal(hits[0].method, "POST");
+  assert.match(hits[0].url, /\/api\/v1\/availability\/fetchAvailability\?/);
+  assert.equal(res.dates[0].status, "AVBL 42");
+  assert.equal(res.cache_time, "09:10");
+
+  // 3) Fallback to searchRoute when fetchAvailability fails, using IST today (2026-12-27) so 2026-12-28 is NOT ARP.
+  const fbHits = [];
+  const fbClient = createAvailabilityClient({
+    fetchImpl: async (url, opts = {}) => {
+      fbHits.push({ method: opts.method || "GET", url: String(url) });
+      if ((opts.method || "GET") === "POST") return { status: 500, json: async () => ({}) };
+      return {
+        status: 200,
+        json: async () => ({
+          data: {
+            trainList: [{
+              trainNumber: "12775",
+              avlClasses: ["3A"],
+              allowedQuotas: ["GN", "TQ"],
+              availabilityCache: {},
+              availabilityCacheTatkal: {},
+              availabilityCacheForQuota: {}
+            }]
+          }
+        })
+      };
+    },
+    now: () => new Date("2026-12-26T20:00:00Z"), // 2026-12-27 01:30 IST
+    retryDelayMs: 0
+  });
+  const fb = await fbClient.getAvailability("12775", "TNKU", "SC", "2026-12-28", "3A", "TQ", { days: 2 });
+  assert.ok(fbHits.some((h) => h.method === "POST"));
+  assert.ok(fbHits.some((h) => h.method === "GET"));
+  assert.equal(fb.dates[0].status, "—"); // Dec 28 = daysAhead 1 in IST (NOT ARP)
+  assert.equal(fb.dates[1].status, "ARP"); // Dec 29 = daysAhead 2 in IST
+
+  // 4) Global seat-refresh.js removed; per-train refresh wired in app.js.
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const html = read("railtools-web/index.html");
+  const app = read("railtools-web/app.js");
+  assert.doesNotMatch(html, /seat-refresh\.js/);
+  assert.equal(fs.existsSync(path.join(root, "railtools-web/seat-refresh.js")), false);
+  assert.match(app, /data-avail-refresh/);
+  assert.match(app, /forceRefresh:\s*true/);
+});
+
+

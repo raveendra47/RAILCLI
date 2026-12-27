@@ -97,6 +97,8 @@
     return out;
   }
 
+  const TATKAL_QUOTA_ALIASES = new Set(["TQ", "TATKAL", "CK"]);
+
   function extractClassCache(trainRaw, quota) {
     const q = String(quota || "GN").toUpperCase();
     const gnPool = normalizeCachePool(trainRaw.availabilityCache);
@@ -106,10 +108,13 @@
 
     const merged = {};
     for (const pool of pools) {
+      const isTqPool = q === "TQ" && pool === tqPool;
       for (const [cls, entry] of Object.entries(pool)) {
         if (cls in merged) continue;
         const entryQuota = String(entry.quota || "").trim().toUpperCase();
-        if (entryQuota && entryQuota !== q) continue;
+        if (entryQuota) {
+          if (isTqPool ? !TATKAL_QUOTA_ALIASES.has(entryQuota) : entryQuota !== q) continue;
+        }
         merged[cls] = entry;
       }
     }
@@ -224,10 +229,10 @@
       const entry = clsEntries[cls];
       if (entry) {
         availability[cls] = parseAvailEntry(entry, targetDate);
-      } else if (allowedQuotas.length && !allowedQuotas.includes(q)) {
-        availability[cls] = emptyTile(targetDate, "QUOTA NOT OFFERED");
       } else if (q === "TQ" && daysAhead > 1) {
         availability[cls] = emptyTile(targetDate, "OUTSIDE TATKAL ARP", "ARP");
+      } else if (allowedQuotas.length && !allowedQuotas.includes(q)) {
+        availability[cls] = emptyTile(targetDate, "QUOTA NOT OFFERED");
       } else {
         availability[cls] = emptyTile(targetDate, "");
       }
@@ -272,6 +277,18 @@
 
     function today() {
       const value = now();
+      try {
+        const parts = new Intl.DateTimeFormat("en-CA", {
+          timeZone: "Asia/Kolkata",
+          year: "numeric",
+          month: "2-digit",
+          day: "2-digit"
+        }).formatToParts(value);
+        const y = Number(parts.find((p) => p.type === "year")?.value);
+        const m = Number(parts.find((p) => p.type === "month")?.value);
+        const d = Number(parts.find((p) => p.type === "day")?.value);
+        if (y && m && d) return new Date(y, m - 1, d);
+      } catch { /* fall back to local date */ }
       return new Date(value.getFullYear(), value.getMonth(), value.getDate());
     }
 
@@ -541,8 +558,8 @@
 
       const dayList = Array.from({ length: Math.max(1, days) }, (_, i) => addDays(sd, i));
 
-      if (forceRefresh) {
-        // Primary: single POST to fetchAvailability -> avlDayList
+      if (forceRefresh || q === "TQ") {
+        // Primary: single POST to fetchAvailability -> avlDayList (live Tatkal & explicit refresh)
         const direct = await fetchAvailabilitySixDays(tnum, frm, to, sd, c, q, days);
         if (direct && !direct.fallback && Array.isArray(direct.dates)) {
           return {
@@ -559,9 +576,9 @@
           };
         }
 
-        // Fallback: searchRoute force-refresh (per day)
+        // Fallback: searchRoute (force-refresh only when user explicitly refreshed)
         const dr = await Promise.all(
-          dayList.map((d) => searchRoute(fromStn, toStn, d, q, { forceRefresh: true }))
+          dayList.map((d) => searchRoute(fromStn, toStn, d, q, { forceRefresh }))
         );
         let fe = null, aok = false, tm = null;
         const dates = dr.map((r, i) => {

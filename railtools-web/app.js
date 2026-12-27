@@ -3516,18 +3516,37 @@
     </div>`;
   }
 
-  async function fetchInlineAvailability(trainNo, fromCode, toCode, dateStr, clsCode, quota, mountEl = null) {
+  function formatAvailMeta(info, isLiveRefresh) {
+    const rawTime = String(info?.cache_time || "").trim();
+    const label = isLiveRefresh ? "Live" : info?.from_cache === false ? "Live" : "Cached";
+    return rawTime ? `${label} · ${rawTime}` : label;
+  }
+
+  async function fetchInlineAvailability(trainNo, fromCode, toCode, dateStr, clsCode, quota, mountEl = null, opts = {}) {
     const mount = mountEl || document.getElementById(`avail-${trainNo}`);
     if (!mount) return;
+    const forceRefresh = Boolean(opts.forceRefresh);
     const reqId = String((Number(mount.dataset.reqId) || 0) + 1);
     mount.dataset.reqId = reqId;
-    mount.innerHTML = `<div class="avail-box">Checking ${clsCode === "ALL" ? "all classes" : esc(clsCode)} for ${esc(trainNo)}…</div>`;
+    mount.innerHTML = `<div class="avail-box">${forceRefresh ? "Refreshing" : "Checking"} ${clsCode === "ALL" ? "all classes" : esc(clsCode)} for ${esc(trainNo)}…</div>`;
+    const renderHead = (metaText) => `<div class="avail-box-head">
+      <span class="avail-box-meta">${esc(metaText)}</span>
+      <button type="button" class="avail-refresh-btn" data-avail-refresh aria-label="Refresh seat availability for ${esc(trainNo)}">⟳ Refresh</button>
+    </div>`;
+    const wireRefresh = () => {
+      const btn = mount.querySelector("[data-avail-refresh]");
+      btn?.addEventListener("click", () => {
+        btn.disabled = true;
+        btn.textContent = "⟳ Refreshing…";
+        fetchInlineAvailability(trainNo, fromCode, toCode, dateStr, clsCode, quota, mount, { forceRefresh: true });
+      });
+    };
     try {
       if (clsCode === "ALL") {
         const train = (lastTrainsSearch?.trains || []).find((item) => item.train_number === trainNo);
         let classes = train && train.classes && train.classes.length ? train.classes : [];
         if (!classes.length) {
-          const route = await AVAIL.searchRoute(fromCode, toCode, dateStr, quota);
+          const route = await AVAIL.searchRoute(fromCode, toCode, dateStr, quota, { forceRefresh });
           if (mount.dataset.reqId !== reqId) return;
           classes = (route.by_train || {})[trainNo]?.classes || [];
         }
@@ -3535,21 +3554,27 @@
           mount.innerHTML = `<div class="avail-box">Classes not listed for this train</div>`;
           return;
         }
-        const byClass = await AVAIL.getAllClasses(trainNo, fromCode, toCode, dateStr, classes, quota);
+        const byClass = await AVAIL.getAllClasses(trainNo, fromCode, toCode, dateStr, classes, quota, { forceRefresh });
         if (mount.dataset.reqId !== reqId) return;
-        mount.innerHTML = `<div class="avail-box">${Object.entries(byClass)
+        const sampleInfo = Object.values(byClass).find((item) => item && !item.error);
+        const meta = formatAvailMeta(sampleInfo, forceRefresh || String(quota).toUpperCase() === "TQ");
+        mount.innerHTML = `<div class="avail-box">${renderHead(meta)}${Object.entries(byClass)
           .map(([cls, info]) => renderAvailabilityClass(cls, info))
           .join("")}</div>`;
+        wireRefresh();
       } else {
-        const data = await AVAIL.getAvailability(trainNo, fromCode, toCode, dateStr, clsCode, quota);
+        const data = await AVAIL.getAvailability(trainNo, fromCode, toCode, dateStr, clsCode, quota, { forceRefresh });
         if (mount.dataset.reqId !== reqId) return;
+        const meta = formatAvailMeta(data, forceRefresh || String(quota).toUpperCase() === "TQ");
         mount.innerHTML = data.error
-          ? `<div class="avail-box"><div class="result-card error">${esc(data.error)}</div></div>`
-          : `<div class="avail-box">${renderAvailabilityClass(clsCode, data)}</div>`;
+          ? `<div class="avail-box">${renderHead("Error")}<div class="result-card error">${esc(data.error)}</div></div>`
+          : `<div class="avail-box">${renderHead(meta)}${renderAvailabilityClass(clsCode, data)}</div>`;
+        wireRefresh();
       }
     } catch (error) {
       if (mount.dataset.reqId !== reqId) return;
-      mount.innerHTML = `<div class="avail-box"><div class="result-card error">${esc(error.message)}</div></div>`;
+      mount.innerHTML = `<div class="avail-box">${renderHead("Error")}<div class="result-card error">${esc(error.message)}</div></div>`;
+      wireRefresh();
     }
   }
 
