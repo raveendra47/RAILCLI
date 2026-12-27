@@ -22,7 +22,7 @@
 
 ## 1. Dataset inventory
 
-The current category files total **9,329 train records**:
+The 13 current train JSON files contain **9,329 train records across 13 category files**, with no duplicate train numbers across those files:
 
 | Category | Records |
 |---|---:|
@@ -33,7 +33,6 @@ The current category files total **9,329 train records**:
 | Suvidha | 103 |
 | Humsafar | 91 |
 | Jan Shatabdi | 68 |
-| Shatabdi | 60 |
 | Amrit Bharat | 48 |
 | Rajdhani | 52 |
 | Garib Rath | 52 |
@@ -41,10 +40,11 @@ The current category files total **9,329 train records**:
 | Namo Bharat RRTS | 4 |
 | **Total** | **9,329** |
 
-The repository's `fare_reference.html` still shows **9,090 trains / 11,070 stations**. The category lists now sum to 9,329 trains; the earlier station enrichment report has 10,759 unique station records. Rebuild the reference-page KPIs from the current source datasets rather than keeping hard-coded counters.
+The category arrays in `data/processed/categorized_trains.json` also total 9,329 unique numbers, but its cached `metadata.total_categorized` still says **9,370** and its cached category_counts are stale (for example Vande Bharat 164 vs the actual 160; Express/Mail 2,699 vs 2,668; Passenger/Local 4,577 vs 4,567). Its cached `deduplicated_cross_file: 45` no longer describes the current train JSON files, which have zero cross-file duplicate numbers. Regenerate all metadata counters from the actual arrays and files in one step.
 
-The processed category manifest reports 9,370 category memberships, 45 cross-file duplicates, and 9,329 unique trains. Those three metadata values do not reconcile arithmetically (9,370 − 45 = 9,325, not 9,329); regenerate or correct the metadata counters and expose a single canonical unique-train total. The category train files themselves total 9,329 entries in the audit snapshot.\n\nThe separate `data/reference/missing_active_trains.json` inventory describes 1,528 active trains missing from the timetable files, but it is a **25 November 2026 snapshot**. Do not present 1,528 as the current missing count until that list has been diffed against the 27 December dataset. Likewise, the December 22 station-enrichment summary is stale after the December 27 district/state/coordinate backfills.
+The repository's `fare_reference.html` still shows **9,090 trains / 11,070 stations**. The earlier station enrichment report has 10,759 unique station records. Rebuild reference-page KPIs from current data rather than keeping hard-coded counters.
 
+The separate `data/reference/missing_active_trains.json` inventory describes 1,528 active trains missing from the timetable files, but it is a **25 November 2026 snapshot**. Do not present 1,528 as the current missing count until that list has been diffed against the 27 December dataset. Likewise, the December 22 station-enrichment summary is stale after the December 27 district/state/coordinate backfills.
 ## 2. Train-class coverage gaps
 
 A scan of all current timetable classes against the fare-table routing in `src/services/fare.py` produced **85 timetable train/class records** for which the selected table has no matching fare column:
@@ -113,6 +113,8 @@ G.S.R. 41(E), effective 16 January 2026 and circulated by CC08/2026, specifies f
 
 IRCTC's current refund-rules PDF also states that **reserved Amrit Bharat II tickets** are governed by the Vande Bharat Sleeper rules.
 
+For ordinary reserved tickets, the March 24, 2026 Ministry of Railways Reform Express announcement changed the cancellation windows from 48/12/4 hours to **72/24/8 hours**. The existing `surcharges.json` 72/24/8 profile is consistent with that announcement. However, the IRCTC refund PDF linked below still displays the old 48/12/4-hour baseline in its general section while also including the later Vande Bharat Sleeper / Amrit Bharat II clauses. Treat that IRCTC PDF as a mixed-version reference: use the March 24 Ministry announcement for ordinary reserved-ticket windows and the PDF special clauses for the sleeper/Amrit Bharat II case. Record this source-version conflict in the data provenance rather than relying on a single document.
+
 Two integration problems exist:
 1. `CancellationCalculator.is_strict_cancellation_train()` currently treats any train whose category/name contains “Amrit Bharat” as strict. This can incorrectly apply the Amrit Bharat II reserved-ticket cancellation rule to older Amrit Bharat trains and unreserved Second Class tickets.
 2. The timetable does not carry an explicit Amrit Bharat I/II generation or reserved-vs-unreserved ticket profile. Service name/category alone is insufficient to decide the refund rule.
@@ -121,7 +123,7 @@ The Python refund CLI also calls `calc_cancellation()` without passing train cat
 
 RAC must not be offered as an ordinary availability/status for the services where the circular prohibits RAC. Waitlisted and partial-confirmation refund treatment should be implemented from the complete applicable rules, not inferred from the confirmed-ticket 25%/50% rule.
 
-Sources: [CC08/2026 copy](https://www.staffnews.in/wp-content/uploads/2026/01/CC-8-of-2026.pdf) · [G.S.R. 41(E) Gazette notification](https://egazette.gov.in/WriteReadData/2026/269409.pdf) · [IRCTC Refund/Cancellation Rules](https://contents.irctc.co.in/en/RefundCancellationRules.pdf).
+Sources: [Railway Ministry / PIB announcement, 24 March 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244597&lang=1&reg=20) · [G.S.R. 41(E) notification text](https://thc.nic.in/Central%20Governmental%20Rules/Railways%20Passengers%20%28%20Cancellation%20of%20Ticket%20and%20Refund%20of%20Fare%29%20Rules%2C%202015..pdf#page=15) · [IRCTC Refund/Cancellation Rules PDF](https://contents.irctc.co.in/en/RefundCancellationRules.pdf) · [CC08/2026 copy](https://www.staffnews.in/wp-content/uploads/2026/01/CC-8-of-2026.pdf).
 
 ## 6. Amrit Bharat rake special trains: time-bounded exception
 
