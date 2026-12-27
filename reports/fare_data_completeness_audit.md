@@ -42,7 +42,7 @@ The 13 current train JSON files contain **9,329 train records across 13 category
 
 The category arrays in `data/processed/categorized_trains.json` also total 9,329 unique numbers, but its cached `metadata.total_categorized` still says **9,370** and its cached category_counts are stale (for example Vande Bharat 164 vs the actual 160; Express/Mail 2,699 vs 2,668; Passenger/Local 4,577 vs 4,567). Its cached `deduplicated_cross_file: 45` no longer describes the current train JSON files, which have zero cross-file duplicate numbers. Regenerate all metadata counters from the actual arrays and files in one step.
 
-The repository's `fare_reference.html` still shows **9,090 trains / 11,070 stations**. The earlier station enrichment report has 10,759 unique station records. Rebuild reference-page KPIs from current data rather than keeping hard-coded counters.
+The repository's `fare_reference.html` still shows **9,090 trains / 11,070 stations**. The train figure is confirmed stale against the 9,329 train JSON records. The station figure is not yet a confirmed gap: the earlier station-enrichment summary has 10,759 unique station records, but that is a different/older dataset snapshot than the compressed station directory embedded in this HTML. Reconcile the embedded station directory against the latest station master before changing the 11,070 figure. In both cases, generate KPIs from the source data rather than hard-coding them.
 
 The separate `data/reference/missing_active_trains.json` inventory describes 1,528 active trains missing from the timetable files, but it is a **25 November 2026 snapshot**. Do not present 1,528 as the current missing count until that list has been diffed against the 27 December dataset. Likewise, the December 22 station-enrichment summary is stale after the December 27 district/state/coordinate backfills.
 ## 2. Train-class coverage gaps
@@ -123,7 +123,7 @@ The train-aware `refund` CLI does pass the train category and name into `calc_ca
 
 RAC must not be offered as an ordinary availability/status for the services where the circular prohibits RAC. Waitlisted and partial-confirmation refund treatment should be implemented from the complete applicable rules, not inferred from the confirmed-ticket 25%/50% rule.
 
-Sources: [Railway Ministry / PIB announcement, 24 March 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244597&lang=1&reg=20) · [G.S.R. 41(E) notification text](https://thc.nic.in/Central%20Governmental%20Rules/Railways%20Passengers%20%28%20Cancellation%20of%20Ticket%20and%20Refund%20of%20Fare%29%20Rules%2C%202015..pdf#page=15) · [IRCTC Refund/Cancellation Rules PDF](https://contents.irctc.co.in/en/RefundCancellationRules.pdf) · [CC08/2026 copy](https://www.staffnews.in/wp-content/uploads/2026/01/CC-8-of-2026.pdf).
+Sources: [Railway Ministry / PIB announcement, 24 March 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244597&lang=1&reg=20) · [Railway Board CC08/2026 listing](https://rb.indianrailways.gov.in/show-directorate/preview/419) · [CC08/2026 circular and G.S.R. 41(E) reproduction](https://www.staffnews.in/wp-content/uploads/2026/01/CC-8-of-2026.pdf) · [IRCTC Refund/Cancellation Rules PDF](https://contents.irctc.co.in/en/RefundCancellationRules.pdf).
 
 ## 6. Amrit Bharat rake special trains: time-bounded exception
 
@@ -131,7 +131,7 @@ CC16/2026, issued 21 August 2026, says special/TOD trains running with Amrit Bha
 
 That creates a temporary classification exception through approximately **21 February 2027**. A train must not automatically receive the Amrit Bharat fare table just because an Amrit Bharat rake is used. Record the special-service/rake profile and the effective dates in data; do not infer it from a name string.
 
-Source: [CC16/2026 PDF](https://rb.indianrailways.gov.in/uploads/directorate/traffic_comm/Master_Circulars/2026/CC%2016%20OF%202026.pdf).
+Sources: [Railway Board 2026 Commercial Circular index](https://rb.indianrailways.gov.in/show-directorate/preview/419) · [CC16/2026 PDF copy](https://www.indianrailwayrules.com/wp-content/uploads/2026/11/Fare-structure-of-special-trains-when-Amrit-Bharat-rake-is-utilized-%E2%80%93-CC-16-of-2026-%E2%80%93-21.08.2026-indianrailwayrules.com_.pdf).
 
 ## 7. Tatkal and Premium Tatkal
 
