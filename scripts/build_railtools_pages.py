@@ -1495,6 +1495,12 @@ def build(
                 "run_days": record.get("run_days") or [],
                 "route": route,
             }
+            if record.get("zone_code"):
+                train["zone_code"] = record["zone_code"]
+            if record.get("return_train"):
+                train["return_train"] = str(record["return_train"])
+            if record.get("train_status"):
+                train["train_status"] = record["train_status"]
             train_meta[number] = (train["train_name"], category)
             index.append({
                 "n": number,
