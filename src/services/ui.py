@@ -1,3 +1,4 @@
+import io
 import sys
 import re
 import ctypes
@@ -34,7 +35,31 @@ init(autoreset=True, convert=True)
 
 from rich.console import Console
 from rich.text import Text
-_rich_console = Console(file=sys.__stdout__, force_terminal=True, legacy_windows=False)
+
+
+class _ConsoleProxy:
+    """Builds a rich Console against the current sys.stdout at print time.
+
+    An import-time singleton bound to sys.__stdout__ breaks under pytest
+    capture (invalid handle on Windows / cp1252 encoding), because stdout
+    redirection happens after import. Creating the console per access stays
+    correct under capture, piping, and real terminals.
+    """
+
+    def __getattr__(self, name):
+        out = sys.stdout
+        if self.__dict__.get("_key") != id(out):
+            buf = getattr(out, "buffer", None)
+            enc = (getattr(out, "encoding", "") or "").lower()
+            if buf is not None and "utf" not in enc:
+                out = io.TextIOWrapper(buf, encoding="utf-8", write_through=True)
+            self.__dict__["_wrapped"] = out
+            self.__dict__["_console"] = Console(file=out, force_terminal=True, legacy_windows=False)
+            self.__dict__["_key"] = id(out)
+        return getattr(self.__dict__["_console"], name)
+
+
+_rich_console = _ConsoleProxy()
 
 H = "="
 h = "-"
