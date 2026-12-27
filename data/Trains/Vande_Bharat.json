@@ -4,7 +4,7 @@
     "train_name": "MYS VANDEBHARAT",
     "origin": "CHENNAI CENTRAL",
     "destination": "MYSORE JN",
-    "total_stations": 4,
+    "total_stations": 106,
     "route": [
       {
         "station_code": "MAS",
@@ -982,7 +982,7 @@
     "train_name": "MAS VANDEBHARAT",
     "origin": "MYSORE JN",
     "destination": "CHENNAI CENTRAL",
-    "total_stations": 4,
+    "total_stations": 107,
     "route": [
       {
         "station_code": "MYS",
@@ -1969,7 +1969,7 @@
     "train_name": "TVC VANDEBHARAT",
     "origin": "KASARAGOD",
     "destination": "TRIVANDRUM CNTL",
-    "total_stations": 10,
+    "total_stations": 115,
     "route": [
       {
         "station_code": "KGQ",
@@ -3028,7 +3028,7 @@
     "train_name": "KGQ VANDEBHARAT",
     "origin": "TRIVANDRUM CNTL",
     "destination": "KASARAGOD",
-    "total_stations": 10,
+    "total_stations": 115,
     "route": [
       {
         "station_code": "TVC",
@@ -4087,7 +4087,7 @@
     "train_name": "BNC VANDEBHARAT",
     "origin": "COIMBATORE JN",
     "destination": "BANGALORE CANT",
-    "total_stations": 7,
+    "total_stations": 50,
     "route": [
       {
         "station_code": "CBE",
@@ -4819,7 +4819,7 @@
     "train_name": "MYS VANDEBHARAT",
     "origin": "CHENNAI CENTRAL",
     "destination": "MYSORE JN",
-    "total_stations": 6,
+    "total_stations": 107,
     "route": [
       {
         "station_code": "MAS",
@@ -5920,7 +5920,7 @@
     "train_name": "UBL VANDEBHARAT",
     "origin": "PUNE JN",
     "destination": "HUBBALLI JN",
-    "total_stations": 9,
+    "total_stations": 74,
     "route": [
       {
         "station_code": "PUNE",
@@ -6607,7 +6607,7 @@
     "train_name": "PUNE VANDEBHARAT",
     "origin": "C SHAHUMHARAJ T",
     "destination": "PUNE JN",
-    "total_stations": 7,
+    "total_stations": 45,
     "route": [
       {
         "station_code": "KOP",
@@ -7033,7 +7033,7 @@
     "train_name": "KOP VANDEBHARAT",
     "origin": "PUNE JN",
     "destination": "C SHAHUMHARAJ T",
-    "total_stations": 7,
+    "total_stations": 45,
     "route": [
       {
         "station_code": "PUNE",
@@ -8071,7 +8071,7 @@
     "train_name": "VSKP VANDEBHARAT",
     "origin": "SECUNDERABAD JN",
     "destination": "VISAKHAPATNAM",
-    "total_stations": 8,
+    "total_stations": 124,
     "route": [
       {
         "station_code": "SC",
@@ -9211,7 +9211,7 @@
     "train_name": "NGP VANDEBHARAT",
     "origin": "INDORE JN BG",
     "destination": "NAGPUR",
-    "total_stations": 7,
+    "total_stations": 88,
     "route": [
       {
         "station_code": "INDB",
@@ -10027,7 +10027,7 @@
     "train_name": "CDG VANDEBHARAT",
     "origin": "AJMER JN",
     "destination": "CHANDIGARH",
-    "total_stations": 10,
+    "total_stations": 114,
     "route": [
       {
         "station_code": "AII",
@@ -11077,7 +11077,7 @@
     "train_name": "AII VANDEBHARAT",
     "origin": "CHANDIGARH",
     "destination": "AJMER JN",
-    "total_stations": 10,
+    "total_stations": 114,
     "route": [
       {
         "station_code": "CDG",
@@ -12283,7 +12283,7 @@
     "train_name": "CSMT VANDEBHARAT",
     "origin": "SOLAPUR JN",
     "destination": "C SHIVAJI TERM MUMBAI",
-    "total_stations": 8,
+    "total_stations": 104,
     "route": [
       {
         "station_code": "SUR",
@@ -13348,7 +13348,7 @@
     "train_name": "SMVB VANDEBHARAT",
     "origin": "KALABURAGI JN",
     "destination": "SMVT BENGALURU",
-    "total_stations": 9,
+    "total_stations": 72,
     "route": [
       {
         "station_code": "KLBG",
@@ -14020,7 +14020,7 @@
     "train_name": "KLBG VANDEBHARAT",
     "origin": "SMVT BENGALURU",
     "destination": "KALABURAGI JN",
-    "total_stations": 9,
+    "total_stations": 75,
     "route": [
       {
         "station_code": "SMVB",
@@ -14719,7 +14719,7 @@
     "train_name": "AADR VANDEBHARAT",
     "origin": "NEW DELHI",
     "destination": "AMBANDAURA",
-    "total_stations": 6,
+    "total_stations": 62,
     "route": [
       {
         "station_code": "NDLS",
@@ -15301,7 +15301,7 @@
     "train_name": "AADR VANDEBHARAT",
     "origin": "AMBANDAURA",
     "destination": "NEW DELHI",
-    "total_stations": 6,
+    "total_stations": 62,
     "route": [
       {
         "station_code": "AADR",
@@ -16270,7 +16270,7 @@
     "train_name": "ERS VANDEBHARAT",
     "origin": "KSR BANGALORE CY JN",
     "destination": "ERNAKULAM JN",
-    "total_stations": 9,
+    "total_stations": 108,
     "route": [
       {
         "station_code": "SBC",
@@ -17266,7 +17266,7 @@
     "train_name": "VRL VANDEBHARAT",
     "origin": "SABARMATI BG",
     "destination": "VERAVAL",
-    "total_stations": 10,
+    "total_stations": 59,
     "route": [
       {
         "station_code": "SBIB",
@@ -17821,7 +17821,7 @@
     "train_name": "SBIB VANDEBHARAT",
     "origin": "VERAVAL",
     "destination": "SABARMATI BG",
-    "total_stations": 10,
+    "total_stations": 59,
     "route": [
       {
         "station_code": "VRL",
@@ -18376,7 +18376,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "JODHPUR JN",
     "destination": "SABARMATI BG",
-    "total_stations": 7,
+    "total_stations": 75,
     "route": [
       {
         "station_code": "JU",
@@ -19075,7 +19075,7 @@
     "train_name": "JU VANDE BHARAT",
     "origin": "SABARMATI BG",
     "destination": "JODHPUR JN",
-    "total_stations": 7,
+    "total_stations": 75,
     "route": [
       {
         "station_code": "SBIB",
@@ -19774,7 +19774,7 @@
     "train_name": "SC VANDE BHARAT",
     "origin": "NAGPUR",
     "destination": "SECUNDERABAD JN",
-    "total_stations": 9,
+    "total_stations": 84,
     "route": [
       {
         "station_code": "NGP",
@@ -20554,7 +20554,7 @@
     "train_name": "NGP VANDE BHARAT",
     "origin": "SECUNDERABAD JN",
     "destination": "NAGPUR",
-    "total_stations": 9,
+    "total_stations": 84,
     "route": [
       {
         "station_code": "SC",
@@ -21334,7 +21334,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "RANI KAMLAPATI",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 5,
+    "total_stations": 98,
     "route": [
       {
         "station_code": "RKMP",
@@ -22240,7 +22240,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "H NIZAMUDDIN",
     "destination": "RANI KAMLAPATI",
-    "total_stations": 5,
+    "total_stations": 98,
     "route": [
       {
         "station_code": "NZM",
@@ -23146,7 +23146,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "RANI KAMLAPATI",
     "destination": "REWA",
-    "total_stations": 10,
+    "total_stations": 66,
     "route": [
       {
         "station_code": "RKMP",
@@ -23764,7 +23764,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "REWA",
     "destination": "RANI KAMLAPATI",
-    "total_stations": 10,
+    "total_stations": 66,
     "route": [
       {
         "station_code": "REWA",
@@ -24670,7 +24670,7 @@
     "train_name": "MAQ TVC VB EXP",
     "origin": "MANGALORE CNTL",
     "destination": "TRIVANDRUM CNTL",
-    "total_stations": 11,
+    "total_stations": 123,
     "route": [
       {
         "station_code": "MAQ",
@@ -25801,7 +25801,7 @@
     "train_name": "TVC MAQ VB EXP",
     "origin": "TRIVANDRUM CNTL",
     "destination": "MANGALORE CNTL",
-    "total_stations": 11,
+    "total_stations": 123,
     "route": [
       {
         "station_code": "TVC",
@@ -26932,7 +26932,7 @@
     "train_name": "CBE VANDE BHARAT",
     "origin": "BANGALORE CANT",
     "destination": "COIMBATORE JN",
-    "total_stations": 7,
+    "total_stations": 51,
     "route": [
       {
         "station_code": "BNC",
@@ -27589,7 +27589,7 @@
     "train_name": "MAS VANDE BHARAT",
     "origin": "MYSORE JN",
     "destination": "CHENNAI CENTRAL",
-    "total_stations": 6,
+    "total_stations": 108,
     "route": [
       {
         "station_code": "MYS",
@@ -28699,7 +28699,7 @@
     "train_name": "UBL PUNE VB EXP",
     "origin": "HUBBALLI JN",
     "destination": "PUNE JN",
-    "total_stations": 9,
+    "total_stations": 74,
     "route": [
       {
         "station_code": "UBL",
@@ -29386,7 +29386,7 @@
     "train_name": "MDU BNC VB EXP",
     "origin": "MADURAI JN",
     "destination": "BANGALORE CANT",
-    "total_stations": 8,
+    "total_stations": 91,
     "route": [
       {
         "station_code": "MDU",
@@ -30229,7 +30229,7 @@
     "train_name": "MDU VANDE BHARAT",
     "origin": "BANGALORE CANT",
     "destination": "MADURAI JN",
-    "total_stations": 8,
+    "total_stations": 91,
     "route": [
       {
         "station_code": "BNC",
@@ -31246,7 +31246,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "VISAKHAPATNAM",
     "destination": "SECUNDERABAD JN",
-    "total_stations": 8,
+    "total_stations": 120,
     "route": [
       {
         "station_code": "VSKP",
@@ -32350,7 +32350,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "BILASPUR JN",
     "destination": "NAGPUR",
-    "total_stations": 7,
+    "total_stations": 77,
     "route": [
       {
         "station_code": "BSP",
@@ -33067,7 +33067,7 @@
     "train_name": "BSP VANDE BHARAT",
     "origin": "NAGPUR",
     "destination": "BILASPUR JN",
-    "total_stations": 7,
+    "total_stations": 77,
     "route": [
       {
         "station_code": "NGP",
@@ -33784,7 +33784,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "VISAKHAPATNAM",
     "destination": "DURG",
-    "total_stations": 11,
+    "total_stations": 102,
     "route": [
       {
         "station_code": "VSKP",
@@ -34813,7 +34813,7 @@
     "train_name": "VANDE BHARAT EX",
     "origin": "SECUNDERABAD JN",
     "destination": "VISAKHAPATNAM",
-    "total_stations": 7,
+    "total_stations": 121,
     "route": [
       {
         "station_code": "SC",
@@ -36172,7 +36172,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "BHUBANESWAR",
     "destination": "VISAKHAPATNAM",
-    "total_stations": 9,
+    "total_stations": 67,
     "route": [
       {
         "station_code": "BBS",
@@ -36799,7 +36799,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "VISAKHAPATNAM",
     "destination": "BHUBANESWAR",
-    "total_stations": 9,
+    "total_stations": 67,
     "route": [
       {
         "station_code": "VSKP",
@@ -37426,7 +37426,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "HOWRAH JN",
     "destination": "ROURKELA",
-    "total_stations": 5,
+    "total_stations": 12,
     "route": [
       {
         "station_code": "HWH",
@@ -37558,7 +37558,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "ROURKELA",
     "destination": "HOWRAH JN",
-    "total_stations": 5,
+    "total_stations": 85,
     "route": [
       {
         "station_code": "ROU",
@@ -38557,7 +38557,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "TATANAGAR JN",
     "destination": "BRAHMAPUR",
-    "total_stations": 11,
+    "total_stations": 87,
     "route": [
       {
         "station_code": "TATA",
@@ -39364,7 +39364,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "BRAHMAPUR",
     "destination": "TATANAGAR JN",
-    "total_stations": 11,
+    "total_stations": 86,
     "route": [
       {
         "station_code": "BAM",
@@ -40368,7 +40368,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "HOWRAH JN",
     "destination": "RANCHI",
-    "total_stations": 8,
+    "total_stations": 92,
     "route": [
       {
         "station_code": "HWH",
@@ -41220,7 +41220,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "RANCHI",
     "destination": "HOWRAH JN",
-    "total_stations": 8,
+    "total_stations": 92,
     "route": [
       {
         "station_code": "RNC",
@@ -42072,7 +42072,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "MUMBAI CENTRAL",
     "destination": "GANDHINAGAR CAP",
-    "total_stations": 10,
+    "total_stations": 121,
     "route": [
       {
         "station_code": "MMCT",
@@ -43185,7 +43185,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "GANDHINAGAR CAP",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 10,
+    "total_stations": 121,
     "route": [
       {
         "station_code": "GNC",
@@ -44298,7 +44298,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "NAGPUR",
     "destination": "INDORE JN BG",
-    "total_stations": 7,
+    "total_stations": 88,
     "route": [
       {
         "station_code": "NGP",
@@ -45514,7 +45514,7 @@
     "train_name": "SUR VANDE BHARAT",
     "origin": "C SHIVAJI TERM MUMBAI",
     "destination": "SOLAPUR JN",
-    "total_stations": 8,
+    "total_stations": 104,
     "route": [
       {
         "station_code": "CSMT",
@@ -46474,7 +46474,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "NEW JALPAIGURI",
     "destination": "GUWAHATI",
-    "total_stations": 10,
+    "total_stations": 57,
     "route": [
       {
         "station_code": "NJP",
@@ -47011,7 +47011,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "GUWAHATI",
     "destination": "NEW JALPAIGURI",
-    "total_stations": 10,
+    "total_stations": 57,
     "route": [
       {
         "station_code": "GHY",
@@ -47653,7 +47653,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "NEW JALPAIGURI",
     "destination": "PATNA JN",
-    "total_stations": 9,
+    "total_stations": 63,
     "route": [
       {
         "station_code": "NJP",
@@ -48244,7 +48244,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "PATNA JN",
     "destination": "NEW JALPAIGURI",
-    "total_stations": 9,
+    "total_stations": 107,
     "route": [
       {
         "station_code": "PNBE",
@@ -49231,7 +49231,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "HOWRAH JN",
     "destination": "NEW JALPAIGURI",
-    "total_stations": 6,
+    "total_stations": 123,
     "route": [
       {
         "station_code": "HWH",
@@ -50362,7 +50362,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "NEW JALPAIGURI",
     "destination": "HOWRAH JN",
-    "total_stations": 6,
+    "total_stations": 123,
     "route": [
       {
         "station_code": "NJP",
@@ -52489,7 +52489,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "VARANASI JN",
     "destination": "NEW DELHI",
-    "total_stations": 4,
+    "total_stations": 122,
     "route": [
       {
         "station_code": "BSB",
@@ -53611,7 +53611,7 @@
     "train_name": "VANDE BHARAT EX",
     "origin": "NEW DELHI",
     "destination": "VARANASI JN",
-    "total_stations": 4,
+    "total_stations": 122,
     "route": [
       {
         "station_code": "NDLS",
@@ -54733,7 +54733,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "AYODHYA CANT",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 6,
+    "total_stations": 95,
     "route": [
       {
         "station_code": "AYC",
@@ -55612,7 +55612,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "ANAND VIHAR TRM",
     "destination": "AYODHYA CANT",
-    "total_stations": 6,
+    "total_stations": 95,
     "route": [
       {
         "station_code": "ANVT",
@@ -56491,7 +56491,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "VARANASI JN",
     "destination": "NEW DELHI",
-    "total_stations": 4,
+    "total_stations": 122,
     "route": [
       {
         "station_code": "BSB",
@@ -57613,7 +57613,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "NEW DELHI",
     "destination": "VARANASI JN",
-    "total_stations": 4,
+    "total_stations": 122,
     "route": [
       {
         "station_code": "NDLS",
@@ -58735,7 +58735,7 @@
     "train_name": "SVDK VANDE BHARAT",
     "origin": "NEW DELHI",
     "destination": "MATA VAISHNO DEVI KATRA",
-    "total_stations": 7,
+    "total_stations": 106,
     "route": [
       {
         "station_code": "NDLS",
@@ -59713,7 +59713,7 @@
     "train_name": "SVDK VANDE BHARAT",
     "origin": "MATA VAISHNO DEVI KATRA",
     "destination": "NEW DELHI",
-    "total_stations": 7,
+    "total_stations": 106,
     "route": [
       {
         "station_code": "SVDK",
@@ -60883,7 +60883,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "KHAJURAHO",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 9,
+    "total_stations": 83,
     "route": [
       {
         "station_code": "KURJ",
@@ -61653,7 +61653,7 @@
     "train_name": "VANDE BHARAT EX",
     "origin": "H NIZAMUDDIN",
     "destination": "KHAJURAHO",
-    "total_stations": 9,
+    "total_stations": 83,
     "route": [
       {
         "station_code": "NZM",
@@ -62423,7 +62423,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "NEW DELHI",
     "destination": "MATA VAISHNO DEVI KATRA",
-    "total_stations": 7,
+    "total_stations": 106,
     "route": [
       {
         "station_code": "NDLS",
@@ -63401,7 +63401,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "MATA VAISHNO DEVI KATRA",
     "destination": "NEW DELHI",
-    "total_stations": 7,
+    "total_stations": 106,
     "route": [
       {
         "station_code": "SVDK",
@@ -65075,7 +65075,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "GORAKHPUR JN",
     "destination": "PRAYAGRAJ JN",
-    "total_stations": 6,
+    "total_stations": 83,
     "route": [
       {
         "station_code": "GKP",
@@ -66362,7 +66362,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "MUMBAI CENTRAL",
     "destination": "AHMEDABAD JN",
-    "total_stations": 6,
+    "total_stations": 113,
     "route": [
       {
         "station_code": "MMCT",
@@ -67403,7 +67403,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "AHMEDABAD JN",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 6,
+    "total_stations": 113,
     "route": [
       {
         "station_code": "ADI",
@@ -68744,7 +68744,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "JAMMU TAWI",
     "destination": "SRINAGAR (JK)",
-    "total_stations": 6,
+    "total_stations": 28,
     "route": [
       {
         "station_code": "JAT",
@@ -69020,7 +69020,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "SRINAGAR (JK)",
     "destination": "JAMMU TAWI",
-    "total_stations": 6,
+    "total_stations": 28,
     "route": [
       {
         "station_code": "SINA",
@@ -69296,7 +69296,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "JAMMU TAWI",
     "destination": "SRINAGAR (JK)",
-    "total_stations": 5,
+    "total_stations": 28,
     "route": [
       {
         "station_code": "JAT",
@@ -69572,7 +69572,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "SRINAGAR (JK)",
     "destination": "JAMMU TAWI",
-    "total_stations": 5,
+    "total_stations": 28,
     "route": [
       {
         "station_code": "SINA",
@@ -69848,7 +69848,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "AMRITSAR JN",
     "destination": "MATA VAISHNO DEVI KATRA",
-    "total_stations": 6,
+    "total_stations": 36,
     "route": [
       {
         "station_code": "ASR",
@@ -70196,7 +70196,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "MATA VAISHNO DEVI KATRA",
     "destination": "AMRITSAR JN",
-    "total_stations": 6,
+    "total_stations": 40,
     "route": [
       {
         "station_code": "SVDK",
@@ -71351,7 +71351,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "KHAJURAHO",
     "destination": "BANARAS",
-    "total_stations": 7,
+    "total_stations": 59,
     "route": [
       {
         "station_code": "KURJ",
@@ -71906,7 +71906,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "BANARAS",
     "destination": "KHAJURAHO",
-    "total_stations": 7,
+    "total_stations": 59,
     "route": [
       {
         "station_code": "BNRS",
@@ -72461,7 +72461,7 @@
     "train_name": "SBC VANDE BHARAT",
     "origin": "ERNAKULAM JN",
     "destination": "KSR BANGALORE CY JN",
-    "total_stations": 9,
+    "total_stations": 108,
     "route": [
       {
         "station_code": "ERS",
@@ -73781,7 +73781,7 @@
     "train_name": "VANDE BHARAT SL",
     "origin": "HOWRAH JN",
     "destination": "KAMAKHYA",
-    "total_stations": 15,
+    "total_stations": 193,
     "route": [
       {
         "station_code": "HWH",
@@ -75542,7 +75542,7 @@
     "train_name": "VANDE BHARAT SL",
     "origin": "KAMAKHYA",
     "destination": "HOWRAH JN",
-    "total_stations": 15,
+    "total_stations": 193,
     "route": [
       {
         "station_code": "KYQ",

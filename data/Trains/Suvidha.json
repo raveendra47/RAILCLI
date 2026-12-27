@@ -10903,7 +10903,7 @@
     "train_name": "RTGH MTD DEMU SPL",
     "origin": "RATANGARH JN",
     "destination": "MERTA ROAD JN",
-    "total_stations": 21,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "RTGH",
@@ -17114,7 +17114,7 @@
     "train_name": "REWA NITR EXP",
     "origin": "REWA",
     "destination": "NSC BOSE ITWARI",
-    "total_stations": 15,
+    "total_stations": 82,
     "route": [
       {
         "station_code": "REWA",
@@ -17874,7 +17874,7 @@
     "train_name": "ANVT HUMSAFAR",
     "origin": "GORAKHPUR JN",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 10,
+    "total_stations": 130,
     "route": [
       {
         "station_code": "GKP",
@@ -19067,7 +19067,7 @@
     "train_name": "GKP HUMSFAR",
     "origin": "ANAND VIHAR TRM",
     "destination": "GORAKHPUR JN",
-    "total_stations": 10,
+    "total_stations": 131,
     "route": [
       {
         "station_code": "ANVT",
@@ -20376,7 +20376,7 @@
     "train_name": "VSG JSME EXP",
     "origin": "VASCO DA GAMA",
     "destination": "JASIDIH JN",
-    "total_stations": 38,
+    "total_stations": 371,
     "route": [
       {
         "station_code": "UBL",
@@ -23735,7 +23735,7 @@
     "train_name": "JSME VSG EXP",
     "origin": "JASIDIH JN",
     "destination": "VASCO DA GAMA",
-    "total_stations": 38,
+    "total_stations": 386,
     "route": [
       {
         "station_code": "JSME",
@@ -27229,7 +27229,7 @@
     "train_name": "RC PBN EXPRESS",
     "origin": "RAICHUR",
     "destination": "PARBHANI JN",
-    "total_stations": 28,
+    "total_stations": 118,
     "route": [
       {
         "station_code": "RC",
@@ -28317,7 +28317,7 @@
     "train_name": "NED RC EXPRESS",
     "origin": "H SAHIB NANDED",
     "destination": "RAICHUR",
-    "total_stations": 28,
+    "total_stations": 118,
     "route": [
       {
         "station_code": "J",
@@ -29898,7 +29898,7 @@
     "train_name": "ADI ASN EXP",
     "origin": "AHMEDABAD JN",
     "destination": "ASANSOL JN",
-    "total_stations": 30,
+    "total_stations": 391,
     "route": [
       {
         "station_code": "ADI",
@@ -33437,7 +33437,7 @@
     "train_name": "ASN ADI EXP",
     "origin": "ASANSOL JN",
     "destination": "AHMEDABAD JN",
-    "total_stations": 30,
+    "total_stations": 390,
     "route": [
       {
         "station_code": "ASN",
@@ -36967,7 +36967,7 @@
     "train_name": "TEJAS EXPRESS",
     "origin": "AGARTALA",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 20,
+    "total_stations": 452,
     "route": [
       {
         "station_code": "AGTL",
@@ -41055,7 +41055,7 @@
     "train_name": "TEJAS EXP",
     "origin": "ANAND VIHAR TRM",
     "destination": "AGARTALA",
-    "total_stations": 20,
+    "total_stations": 458,
     "route": [
       {
         "station_code": "ANVT",

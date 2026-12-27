@@ -628,7 +628,7 @@
     "train_name": "NDLS SHATABDI",
     "origin": "RANI KAMLAPATI",
     "destination": "NEW DELHI",
-    "total_stations": 11,
+    "total_stations": 102,
     "route": [
       {
         "station_code": "RKMP",
@@ -1573,7 +1573,7 @@
     "train_name": "BHOPAL SHTBDI",
     "origin": "NEW DELHI",
     "destination": "RANI KAMLAPATI",
-    "total_stations": 11,
+    "total_stations": 102,
     "route": [
       {
         "station_code": "NDLS",
@@ -2518,7 +2518,7 @@
     "train_name": "NDLS SWARNA SHATABDI",
     "origin": "LUCKNOW NE",
     "destination": "NEW DELHI",
-    "total_stations": 9,
+    "total_stations": 82,
     "route": [
       {
         "station_code": "LJN",
@@ -3283,7 +3283,7 @@
     "train_name": "LJN SWARNA SHATABDI",
     "origin": "NEW DELHI",
     "destination": "LUCKNOW NE",
-    "total_stations": 9,
+    "total_stations": 81,
     "route": [
       {
         "station_code": "NDLS",
@@ -4201,7 +4201,7 @@
     "train_name": "SHATABDI EXP",
     "origin": "CHENNAI CENTRAL",
     "destination": "MYSORE JN",
-    "total_stations": 4,
+    "total_stations": 106,
     "route": [
       {
         "station_code": "MAS",
@@ -5181,7 +5181,7 @@
     "train_name": "SHATABDI EXP",
     "origin": "MYSORE JN",
     "destination": "CHENNAI CENTRAL",
-    "total_stations": 4,
+    "total_stations": 107,
     "route": [
       {
         "station_code": "MYS",
@@ -6170,7 +6170,7 @@
     "train_name": "SHATABDI EXP",
     "origin": "MUMBAI CENTRAL",
     "destination": "AHMEDABAD JN",
-    "total_stations": 9,
+    "total_stations": 61,
     "route": [
       {
         "station_code": "MMCT",
@@ -6745,7 +6745,7 @@
     "train_name": "SHATABDI EXP",
     "origin": "AHMEDABAD JN",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 9,
+    "total_stations": 113,
     "route": [
       {
         "station_code": "ADI",
@@ -8166,7 +8166,7 @@
     "train_name": "AJMER SHTBDI",
     "origin": "NEW DELHI",
     "destination": "DAURAI",
-    "total_stations": 11,
+    "total_stations": 80,
     "route": [
       {
         "station_code": "NDLS",
@@ -8913,7 +8913,7 @@
     "train_name": "AJMER SHTBDI",
     "origin": "DAURAI",
     "destination": "NEW DELHI",
-    "total_stations": 11,
+    "total_stations": 81,
     "route": [
       {
         "station_code": "DOZ",
@@ -10081,7 +10081,7 @@
     "train_name": "SHATABDI EXP",
     "origin": "PUNE JN",
     "destination": "HYDERABAD DECAN",
-    "total_stations": 9,
+    "total_stations": 93,
     "route": [
       {
         "station_code": "PUNE",
@@ -10944,7 +10944,7 @@
     "train_name": "PUNE SHATABDI",
     "origin": "HYDERABAD DECAN",
     "destination": "PUNE JN",
-    "total_stations": 9,
+    "total_stations": 92,
     "route": [
       {
         "station_code": "HYB",
@@ -11798,7 +11798,7 @@
     "train_name": "SHATABDI EXP",
     "origin": "CHENNAI CENTRAL",
     "destination": "KSR BANGALORE CY JN",
-    "total_stations": 5,
+    "total_stations": 81,
     "route": [
       {
         "station_code": "MAS",
@@ -12553,7 +12553,7 @@
     "train_name": "SHATABDI EXP",
     "origin": "KSR BANGALORE CY JN",
     "destination": "CHENNAI CENTRAL",
-    "total_stations": 5,
+    "total_stations": 82,
     "route": [
       {
         "station_code": "SBC",
@@ -13699,7 +13699,7 @@
     "train_name": "CNB NDLS SHT",
     "origin": "KANPUR CENTRAL",
     "destination": "NEW DELHI",
-    "total_stations": 5,
+    "total_stations": 70,
     "route": [
       {
         "station_code": "CNB",
@@ -14355,7 +14355,7 @@
     "train_name": "NDLS CNB SHT",
     "origin": "NEW DELHI",
     "destination": "KANPUR CENTRAL",
-    "total_stations": 5,
+    "total_stations": 69,
     "route": [
       {
         "station_code": "NDLS",
@@ -15218,7 +15218,7 @@
     "train_name": "SHATABDI EXPRES",
     "origin": "HOWRAH JN",
     "destination": "NEW JALPAIGURI",
-    "total_stations": 9,
+    "total_stations": 122,
     "route": [
       {
         "station_code": "HWH",
@@ -16342,7 +16342,7 @@
     "train_name": "NJP HWH SHATABDI",
     "origin": "NEW JALPAIGURI",
     "destination": "HOWRAH JN",
-    "total_stations": 9,
+    "total_stations": 123,
     "route": [
       {
         "station_code": "NJP",
@@ -17599,7 +17599,7 @@
     "train_name": "GATIMAAN EXP",
     "origin": "V LAKSHMIBAI JHANSI",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 4,
+    "total_stations": 57,
     "route": [
       {
         "station_code": "VGLJ",
@@ -18138,7 +18138,7 @@
     "train_name": "GATIMAAN EXP",
     "origin": "H NIZAMUDDIN",
     "destination": "V LAKSHMIBAI JHANSI",
-    "total_stations": 4,
+    "total_stations": 57,
     "route": [
       {
         "station_code": "NZM",
@@ -19677,7 +19677,7 @@
     "train_name": "VANDE BHARAT EXP",
     "origin": "DURG",
     "destination": "VISAKHAPATNAM",
-    "total_stations": 11,
+    "total_stations": 83,
     "route": [
       {
         "station_code": "DURG",

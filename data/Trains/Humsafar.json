@@ -1336,7 +1336,7 @@
     "train_name": "HUMSAFAR EXP",
     "origin": "MADHUPUR JN",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 12,
+    "total_stations": 240,
     "route": [
       {
         "station_code": "MDP",
@@ -3515,7 +3515,7 @@
     "train_name": "ANVT MDP HUMSFR",
     "origin": "ANAND VIHAR TRM",
     "destination": "MADHUPUR JN",
-    "total_stations": 12,
+    "total_stations": 241,
     "route": [
       {
         "station_code": "ANVT",
@@ -5703,7 +5703,7 @@
     "train_name": "PRYJ NDLS HUMSAFAR",
     "origin": "PRAYAGRAJ JN",
     "destination": "NEW DELHI",
-    "total_stations": 2,
+    "total_stations": 99,
     "route": [
       {
         "station_code": "PRYJ",
@@ -6616,7 +6616,7 @@
     "train_name": "NDLS ALD HUMSAFAR",
     "origin": "NEW DELHI",
     "destination": "PRAYAGRAJ JN",
-    "total_stations": 2,
+    "total_stations": 98,
     "route": [
       {
         "station_code": "NDLS",
@@ -7520,7 +7520,7 @@
     "train_name": "NDLS HUMSAFAR",
     "origin": "GODDA",
     "destination": "NEW DELHI",
-    "total_stations": 18,
+    "total_stations": 246,
     "route": [
       {
         "station_code": "GODA",
@@ -9753,7 +9753,7 @@
     "train_name": "GODA HUMSAFAR",
     "origin": "NEW DELHI",
     "destination": "GODDA",
-    "total_stations": 18,
+    "total_stations": 246,
     "route": [
       {
         "station_code": "NDLS",
@@ -11986,7 +11986,7 @@
     "train_name": "AGTL HUMSAFAR",
     "origin": "SMVT BENGALURU",
     "destination": "AGARTALA",
-    "total_stations": 31,
+    "total_stations": 627,
     "route": [
       {
         "station_code": "SMVB",
@@ -17649,7 +17649,7 @@
     "train_name": "AGTL SMVB HUMSAFAR",
     "origin": "AGARTALA",
     "destination": "SMVT BENGALURU",
-    "total_stations": 31,
+    "total_stations": 626,
     "route": [
       {
         "station_code": "AGTL",
@@ -23303,7 +23303,7 @@
     "train_name": "ANVT HUMSAFAR",
     "origin": "GORAKHPUR JN",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 6,
+    "total_stations": 118,
     "route": [
       {
         "station_code": "GKP",
@@ -24386,7 +24386,7 @@
     "train_name": "GKP HUMSAFAR",
     "origin": "ANAND VIHAR TRM",
     "destination": "GORAKHPUR JN",
-    "total_stations": 6,
+    "total_stations": 119,
     "route": [
       {
         "station_code": "ANVT",
@@ -25478,7 +25478,7 @@
     "train_name": "NED JAT HUMSAFAR",
     "origin": "H SAHIB NANDED",
     "destination": "JAMMU TAWI",
-    "total_stations": 25,
+    "total_stations": 309,
     "route": [
       {
         "station_code": "NED",
@@ -28278,7 +28278,7 @@
     "train_name": "JAT NED HUMSAFAR",
     "origin": "JAMMU TAWI",
     "destination": "H SAHIB NANDED",
-    "total_stations": 25,
+    "total_stations": 309,
     "route": [
       {
         "station_code": "JAT",
@@ -31078,7 +31078,7 @@
     "train_name": "BARMER HUMSAFAR",
     "origin": "BANDRA TERMINUS",
     "destination": "BARMER",
-    "total_stations": 22,
+    "total_stations": 179,
     "route": [
       {
         "station_code": "BDTS",
@@ -32708,7 +32708,7 @@
     "train_name": "BME BDTS HUMSAFAR",
     "origin": "BARMER",
     "destination": "BANDRA TERMINUS",
-    "total_stations": 22,
+    "total_stations": 178,
     "route": [
       {
         "station_code": "BME",
@@ -34329,7 +34329,7 @@
     "train_name": "SDAH JPE HUMSAFAR",
     "origin": "SEALDAH",
     "destination": "JALPAIGURI ROAD",
-    "total_stations": 15,
+    "total_stations": 123,
     "route": [
       {
         "station_code": "SDAH",
@@ -35455,7 +35455,7 @@
     "train_name": "SDAH HUMSAFAR EXP",
     "origin": "JALPAIGURI ROAD",
     "destination": "SEALDAH",
-    "total_stations": 15,
+    "total_stations": 125,
     "route": [
       {
         "station_code": "JPE",
@@ -36599,7 +36599,7 @@
     "train_name": "BGP AII EXPRESS",
     "origin": "BHAGALPUR",
     "destination": "AJMER JN",
-    "total_stations": 21,
+    "total_stations": 299,
     "route": [
       {
         "station_code": "BGP",
@@ -39309,7 +39309,7 @@
     "train_name": "AII BGP EXP",
     "origin": "AJMER JN",
     "destination": "BHAGALPUR",
-    "total_stations": 21,
+    "total_stations": 301,
     "route": [
       {
         "station_code": "AII",
@@ -42037,7 +42037,7 @@
     "train_name": "CHAMPARAN HUMSFR",
     "origin": "KATIHAR JN",
     "destination": "DELHI",
-    "total_stations": 21,
+    "total_stations": 230,
     "route": [
       {
         "station_code": "KIR",
@@ -44127,7 +44127,7 @@
     "train_name": "CHAMPARAN HMSFR",
     "origin": "DELHI",
     "destination": "KATIHAR JN",
-    "total_stations": 21,
+    "total_stations": 229,
     "route": [
       {
         "station_code": "DLI",
@@ -46208,7 +46208,7 @@
     "train_name": "BAND HUMSAFAR",
     "origin": "TRIVANDRUM NORTH",
     "destination": "SMVT BENGALURU",
-    "total_stations": 14,
+    "total_stations": 146,
     "route": [
       {
         "station_code": "TVCN",
@@ -47542,7 +47542,7 @@
     "train_name": "KCVL HUMSAFAR",
     "origin": "SMVT BENGALURU",
     "destination": "TRIVANDRUM NORTH",
-    "total_stations": 15,
+    "total_stations": 145,
     "route": [
       {
         "station_code": "SMVB",
@@ -48867,7 +48867,7 @@
     "train_name": "CHE HUMSAFAR EXP",
     "origin": "TIRUPATI",
     "destination": "SRIKAKULAM ROAD",
-    "total_stations": 20,
+    "total_stations": 203,
     "route": [
       {
         "station_code": "TPTY",
@@ -50712,7 +50712,7 @@
     "train_name": "HUMSAFAR EXPRES",
     "origin": "SRIKAKULAM ROAD",
     "destination": "TIRUPATI",
-    "total_stations": 20,
+    "total_stations": 142,
     "route": [
       {
         "station_code": "CHE",
@@ -52008,7 +52008,7 @@
     "train_name": "GKP HUMSAFAR",
     "origin": "BANDRA TERMINUS",
     "destination": "GORAKHPUR JN",
-    "total_stations": 24,
+    "total_stations": 303,
     "route": [
       {
         "station_code": "BDTS",
@@ -54754,7 +54754,7 @@
     "train_name": "BDTS HUMSFAR SPL",
     "origin": "GORAKHPUR JN",
     "destination": "BANDRA TERMINUS",
-    "total_stations": 24,
+    "total_stations": 305,
     "route": [
       {
         "station_code": "GKP",
@@ -57518,7 +57518,7 @@
     "train_name": "MYS HUMSAFAR EXP",
     "origin": "UDAIPUR CITY",
     "destination": "MYSORE JN",
-    "total_stations": 18,
+    "total_stations": 348,
     "route": [
       {
         "station_code": "UDZ",
@@ -60669,7 +60669,7 @@
     "train_name": "UDZ HUMSAFAR EXP",
     "origin": "MYSORE JN",
     "destination": "UDAIPUR CITY",
-    "total_stations": 18,
+    "total_stations": 350,
     "route": [
       {
         "station_code": "MYS",
@@ -64263,7 +64263,7 @@
     "train_name": "TPJ SF HUMSAFAR",
     "origin": "JODHPUR JN",
     "destination": "TIRUCHCHIRAPALI",
-    "total_stations": 20,
+    "total_stations": 426,
     "route": [
       {
         "station_code": "JU",
@@ -68116,7 +68116,7 @@
     "train_name": "BGKT HUMSAFAR",
     "origin": "TIRUCHCHIRAPALI",
     "destination": "JODHPUR JN",
-    "total_stations": 21,
+    "total_stations": 427,
     "route": [
       {
         "station_code": "TPJ",
@@ -71978,7 +71978,7 @@
     "train_name": "FZR HUMSAFAR",
     "origin": "RAMESWARAM",
     "destination": "FIROZPUR CANT",
-    "total_stations": 43,
+    "total_stations": 523,
     "route": [
       {
         "station_code": "RMM",
@@ -76704,7 +76704,7 @@
     "train_name": "FZR RMM HUMSAFAR",
     "origin": "FIROZPUR CANT",
     "destination": "RAMESWARAM",
-    "total_stations": 44,
+    "total_stations": 522,
     "route": [
       {
         "station_code": "FZR",
@@ -81421,7 +81421,7 @@
     "train_name": "PUNE SRC HUMSAFR",
     "origin": "PUNE JN",
     "destination": "SANTRAGACHI JN",
-    "total_stations": 15,
+    "total_stations": 354,
     "route": [
       {
         "station_code": "PUNE",
@@ -84626,7 +84626,7 @@
     "train_name": "PUNE HUMSAFAR",
     "origin": "SANTRAGACHI JN",
     "destination": "PUNE JN",
-    "total_stations": 15,
+    "total_stations": 351,
     "route": [
       {
         "station_code": "SRC",
@@ -87804,7 +87804,7 @@
     "train_name": "JBP SRC HUMSAFR",
     "origin": "JABALPUR",
     "destination": "SANTRAGACHI JN",
-    "total_stations": 12,
+    "total_stations": 174,
     "route": [
       {
         "station_code": "JBP",
@@ -89389,7 +89389,7 @@
     "train_name": "HUMSAFAR EXP",
     "origin": "SANTRAGACHI JN",
     "destination": "JABALPUR",
-    "total_stations": 12,
+    "total_stations": 174,
     "route": [
       {
         "station_code": "SRC",
@@ -90974,7 +90974,7 @@
     "train_name": "HUMSAFAR  EXP",
     "origin": "HOWRAH JN",
     "destination": "TIRUPATI",
-    "total_stations": 12,
+    "total_stations": 289,
     "route": [
       {
         "station_code": "HWH",
@@ -93594,7 +93594,7 @@
     "train_name": "HWH HUMSAFAR SF",
     "origin": "TIRUPATI",
     "destination": "HOWRAH JN",
-    "total_stations": 12,
+    "total_stations": 290,
     "route": [
       {
         "station_code": "TPTY",
@@ -96223,7 +96223,7 @@
     "train_name": "LPI INDB HUMSAFR",
     "origin": "CHARLAPALLI",
     "destination": "INDORE JN BG",
-    "total_stations": 14,
+    "total_stations": 45,
     "route": [
       {
         "station_code": "CHZ",
@@ -96647,7 +96647,7 @@
     "train_name": "INDB LPI HUMSAFR",
     "origin": "INDORE JN BG",
     "destination": "CHARLAPALLI",
-    "total_stations": 14,
+    "total_stations": 269,
     "route": [
       {
         "station_code": "INDB",
@@ -99087,7 +99087,7 @@
     "train_name": "PURI HUMSAFAR EX",
     "origin": "INDORE JN BG",
     "destination": "PURI",
-    "total_stations": 17,
+    "total_stations": 244,
     "route": [
       {
         "station_code": "INDB",
@@ -101302,7 +101302,7 @@
     "train_name": "INDB HUMSAFAR EX",
     "origin": "PURI",
     "destination": "INDORE JN BG",
-    "total_stations": 17,
+    "total_stations": 245,
     "route": [
       {
         "station_code": "MLT",
@@ -103526,7 +103526,7 @@
     "train_name": "GIMB HUMSAFAR",
     "origin": "TIRUNELVELI JN",
     "destination": "GANDHIDHAM BG",
-    "total_stations": 22,
+    "total_stations": 373,
     "route": [
       {
         "station_code": "TEN",
@@ -106902,7 +106902,7 @@
     "train_name": "TEN HUMSAFAR",
     "origin": "GANDHIDHAM BG",
     "destination": "TIRUNELVELI JN",
-    "total_stations": 22,
+    "total_stations": 372,
     "route": [
       {
         "station_code": "GIMB",
@@ -110269,7 +110269,7 @@
     "train_name": "BGKT HUMSAFAR",
     "origin": "BANDRA TERMINUS",
     "destination": "BHAGAT KI KOTHI",
-    "total_stations": 11,
+    "total_stations": 179,
     "route": [
       {
         "station_code": "BDTS",
@@ -111899,7 +111899,7 @@
     "train_name": "BDTS HUMSAFAR",
     "origin": "BHAGAT KI KOTHI",
     "destination": "BANDRA TERMINUS",
-    "total_stations": 11,
+    "total_stations": 179,
     "route": [
       {
         "station_code": "BGKT",
@@ -113529,7 +113529,7 @@
     "train_name": "BARMER HUMSAFAR",
     "origin": "BANDRA TERMINUS",
     "destination": "BARMER",
-    "total_stations": 23,
+    "total_stations": 178,
     "route": [
       {
         "station_code": "BDTS",
@@ -115150,7 +115150,7 @@
     "train_name": "BDTS HUMSAFAR",
     "origin": "BARMER",
     "destination": "BANDRA TERMINUS",
-    "total_stations": 23,
+    "total_stations": 176,
     "route": [
       {
         "station_code": "BME",
@@ -117162,7 +117162,7 @@
     "train_name": "HBJ SRC HUMSAFAR",
     "origin": "RANI KAMLAPATI",
     "destination": "SANTRAGACHI JN",
-    "total_stations": 15,
+    "total_stations": 216,
     "route": [
       {
         "station_code": "RKMP",
@@ -119125,7 +119125,7 @@
     "train_name": "SRC HBJ HUMSAFAR",
     "origin": "SANTRAGACHI JN",
     "destination": "RANI KAMLAPATI",
-    "total_stations": 15,
+    "total_stations": 216,
     "route": [
       {
         "station_code": "SRC",
@@ -121088,7 +121088,7 @@
     "train_name": "PUNE HBJ HUMSAFR",
     "origin": "PUNE JN",
     "destination": "RANI KAMLAPATI",
-    "total_stations": 9,
+    "total_stations": 121,
     "route": [
       {
         "station_code": "PUNE",
@@ -122196,7 +122196,7 @@
     "train_name": "HBJ PUNE HUMSAFR",
     "origin": "RANI KAMLAPATI",
     "destination": "PUNE JN",
-    "total_stations": 9,
+    "total_stations": 119,
     "route": [
       {
         "station_code": "RKMP",
@@ -123286,7 +123286,7 @@
     "train_name": "HUMSAFAR EXP",
     "origin": "SEALDAH",
     "destination": "JAMMU TAWI",
-    "total_stations": 13,
+    "total_stations": 367,
     "route": [
       {
         "station_code": "SDAH",
@@ -126608,7 +126608,7 @@
     "train_name": "SDAH HUMSAFAR",
     "origin": "JAMMU TAWI",
     "destination": "SEALDAH",
-    "total_stations": 13,
+    "total_stations": 367,
     "route": [
       {
         "station_code": "JAT",
@@ -129930,7 +129930,7 @@
     "train_name": "HUMSAFAR EXP",
     "origin": "PATNA JN",
     "destination": "SMVT BENGALURU",
-    "total_stations": 22,
+    "total_stations": 429,
     "route": [
       {
         "station_code": "PNBE",
@@ -133810,7 +133810,7 @@
     "train_name": "HUMSAFAR EXP",
     "origin": "SMVT BENGALURU",
     "destination": "PATNA JN",
-    "total_stations": 23,
+    "total_stations": 430,
     "route": [
       {
         "station_code": "SMVB",
@@ -137699,7 +137699,7 @@
     "train_name": "ANVT HUMSAFAR",
     "origin": "PRAYAGRAJ JN",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 3,
+    "total_stations": 92,
     "route": [
       {
         "station_code": "PRYJ",
@@ -138548,7 +138548,7 @@
     "train_name": "PRYJ HUMSAFAR",
     "origin": "ANAND VIHAR TRM",
     "destination": "PRAYAGRAJ JN",
-    "total_stations": 3,
+    "total_stations": 93,
     "route": [
       {
         "station_code": "ANVT",
@@ -139406,7 +139406,7 @@
     "train_name": "HUMSAFAR EXP",
     "origin": "MADHUPUR JN",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 12,
+    "total_stations": 239,
     "route": [
       {
         "station_code": "MDP",
@@ -141576,7 +141576,7 @@
     "train_name": "B V DHAM HUMSAFR",
     "origin": "ANAND VIHAR TRM",
     "destination": "MADHUPUR JN",
-    "total_stations": 12,
+    "total_stations": 241,
     "route": [
       {
         "station_code": "ANVT",
@@ -143764,7 +143764,7 @@
     "train_name": "TPJ HUMSAFAR SUP",
     "origin": "SHRI GANGANAGAR",
     "destination": "TIRUCHCHIRAPALI",
-    "total_stations": 38,
+    "total_stations": 479,
     "route": [
       {
         "station_code": "SGNR",
@@ -148094,7 +148094,7 @@
     "train_name": "SGNR HUMSAFAR SF",
     "origin": "TIRUCHCHIRAPALI",
     "destination": "SHRI GANGANAGAR",
-    "total_stations": 38,
+    "total_stations": 483,
     "route": [
       {
         "station_code": "TPJ",
@@ -152460,7 +152460,7 @@
     "train_name": "JAT HUMSAFAR SF",
     "origin": "TIRUPATI",
     "destination": "JAMMU TAWI",
-    "total_stations": 14,
+    "total_stations": 442,
     "route": [
       {
         "station_code": "TPTY",
@@ -156457,7 +156457,7 @@
     "train_name": "TPTY HUMSAFAR",
     "origin": "JAMMU TAWI",
     "destination": "TIRUPATI",
-    "total_stations": 14,
+    "total_stations": 441,
     "route": [
       {
         "station_code": "JAT",
@@ -160445,7 +160445,7 @@
     "train_name": "HUMSAFAR EXPRESS",
     "origin": "BHUBANESWAR",
     "destination": "SMVT BENGALURU",
-    "total_stations": 20,
+    "total_stations": 252,
     "route": [
       {
         "station_code": "BBS",
@@ -162732,7 +162732,7 @@
     "train_name": "BBS HUMSAFAR",
     "origin": "SMVT BENGALURU",
     "destination": "BHUBANESWAR",
-    "total_stations": 20,
+    "total_stations": 253,
     "route": [
       {
         "station_code": "SMVB",
@@ -165028,7 +165028,7 @@
     "train_name": "HUMSAFAR EXP",
     "origin": "DURG",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 16,
+    "total_stations": 188,
     "route": [
       {
         "station_code": "DURG",
@@ -166740,7 +166740,7 @@
     "train_name": "DURG HUMSAFAR",
     "origin": "H NIZAMUDDIN",
     "destination": "DURG",
-    "total_stations": 16,
+    "total_stations": 187,
     "route": [
       {
         "station_code": "NZM",
@@ -168443,7 +168443,7 @@
     "train_name": "SMVB HUMSAFAR EXP",
     "origin": "HOWRAH JN",
     "destination": "SMVT BENGALURU",
-    "total_stations": 17,
+    "total_stations": 347,
     "route": [
       {
         "station_code": "HWH",
@@ -171585,7 +171585,7 @@
     "train_name": "HWH HUMSAFAR EXP",
     "origin": "SMVT BENGALURU",
     "destination": "HOWRAH JN",
-    "total_stations": 19,
+    "total_stations": 347,
     "route": [
       {
         "station_code": "SMVB",
@@ -174727,7 +174727,7 @@
     "train_name": "SHC HUMSAFAR",
     "origin": "BANDRA TERMINUS",
     "destination": "SAHARSA JN",
-    "total_stations": 17,
+    "total_stations": 347,
     "route": [
       {
         "station_code": "BDTS",
@@ -177869,7 +177869,7 @@
     "train_name": "BDTS HUMSAFAR",
     "origin": "SAHARSA JN",
     "destination": "BANDRA TERMINUS",
-    "total_stations": 17,
+    "total_stations": 346,
     "route": [
       {
         "station_code": "SHC",
@@ -181002,7 +181002,7 @@
     "train_name": "ADI MAS HUMSAFAR",
     "origin": "AHMEDABAD JN",
     "destination": "CHENNAI CENTRAL",
-    "total_stations": 14,
+    "total_stations": 301,
     "route": [
       {
         "station_code": "ADI",
@@ -184024,7 +184024,7 @@
     "train_name": "RAJ HUMSAFAR EXP",
     "origin": "UDAIPUR CITY",
     "destination": "DELHI S ROHILLA",
-    "total_stations": 10,
+    "total_stations": 100,
     "route": [
       {
         "station_code": "UDZ",
@@ -184943,7 +184943,7 @@
     "train_name": "RAJ HUMSAFAR EXP",
     "origin": "DELHI S ROHILLA",
     "destination": "UDAIPUR CITY",
-    "total_stations": 10,
+    "total_stations": 100,
     "route": [
       {
         "station_code": "DEE",

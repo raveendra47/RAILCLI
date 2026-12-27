@@ -1108,7 +1108,7 @@
     "train_name": "BBN JANSHATABDI",
     "origin": "HOWRAH JN",
     "destination": "BARABIL",
-    "total_stations": 11,
+    "total_stations": 78,
     "route": [
       {
         "station_code": "HWH",
@@ -1837,7 +1837,7 @@
     "train_name": "BBN JANSHATABDI",
     "origin": "BARABIL",
     "destination": "HOWRAH JN",
-    "total_stations": 12,
+    "total_stations": 77,
     "route": [
       {
         "station_code": "BBN",
@@ -4129,7 +4129,7 @@
     "train_name": "HW ASR JNSHTBDI",
     "origin": "HARIDWAR JN",
     "destination": "AMRITSAR JN",
-    "total_stations": 11,
+    "total_stations": 70,
     "route": [
       {
         "station_code": "HW",
@@ -4785,7 +4785,7 @@
     "train_name": "ASR HW JNSHTBDI",
     "origin": "AMRITSAR JN",
     "destination": "HARIDWAR JN",
-    "total_stations": 11,
+    "total_stations": 70,
     "route": [
       {
         "station_code": "ASR",
@@ -5666,7 +5666,7 @@
     "train_name": "DLPC JANSHTABDI",
     "origin": "NEW DELHI",
     "destination": "DAULATPUR CHOWK",
-    "total_stations": 18,
+    "total_stations": 65,
     "route": [
       {
         "station_code": "NDLS",
@@ -6278,7 +6278,7 @@
     "train_name": "NDLS JANSHTBADI",
     "origin": "DAULATPUR CHOWK",
     "destination": "NEW DELHI",
-    "total_stations": 18,
+    "total_stations": 64,
     "route": [
       {
         "station_code": "DLPC",
@@ -7133,7 +7133,7 @@
     "train_name": "JBP JANSHATABDI",
     "origin": "RANI KAMLAPATI",
     "destination": "JABALPUR",
-    "total_stations": 10,
+    "total_stations": 38,
     "route": [
       {
         "station_code": "RKMP",
@@ -7502,7 +7502,7 @@
     "train_name": "RKMP JANSHATABDI",
     "origin": "JABALPUR",
     "destination": "RANI KAMLAPATI",
-    "total_stations": 10,
+    "total_stations": 38,
     "route": [
       {
         "station_code": "MML",
@@ -8169,7 +8169,7 @@
     "train_name": "DEE JAN SHATABDI",
     "origin": "AJMER JN",
     "destination": "DELHI S ROHILLA",
-    "total_stations": 11,
+    "total_stations": 57,
     "route": [
       {
         "station_code": "AII",
@@ -8707,7 +8707,7 @@
     "train_name": "AII JAN SHATABDI",
     "origin": "DELHI S ROHILLA",
     "destination": "AJMER JN",
-    "total_stations": 11,
+    "total_stations": 62,
     "route": [
       {
         "station_code": "DEE",
@@ -9290,7 +9290,7 @@
     "train_name": "JAN SHATABDI EX",
     "origin": "GUWAHATI",
     "destination": "JORHAT TOWN",
-    "total_stations": 11,
+    "total_stations": 56,
     "route": [
       {
         "station_code": "GHY",
@@ -9820,7 +9820,7 @@
     "train_name": "JAN SHATABDI EX",
     "origin": "JORHAT TOWN",
     "destination": "GUWAHATI",
-    "total_stations": 11,
+    "total_stations": 56,
     "route": [
       {
         "station_code": "JTTN",
@@ -10350,7 +10350,7 @@
     "train_name": "JANSHATABDI EXP",
     "origin": "RAIGARH",
     "destination": "GONDIA JN",
-    "total_stations": 15,
+    "total_stations": 81,
     "route": [
       {
         "station_code": "RIG",
@@ -11105,7 +11105,7 @@
     "train_name": "JANSHATABDI EXP",
     "origin": "GONDIA JN",
     "destination": "RAIGARH",
-    "total_stations": 15,
+    "total_stations": 80,
     "route": [
       {
         "station_code": "G",
@@ -12427,7 +12427,7 @@
     "train_name": "JAN SHATABDI",
     "origin": "KOZHIKODE",
     "destination": "TRIVANDRUM CNTL",
-    "total_stations": 12,
+    "total_stations": 81,
     "route": [
       {
         "station_code": "CLT",
@@ -13183,7 +13183,7 @@
     "train_name": "JAN SHATABDI",
     "origin": "TRIVANDRUM CNTL",
     "destination": "KOZHIKODE",
-    "total_stations": 12,
+    "total_stations": 81,
     "route": [
       {
         "station_code": "TVC",
@@ -13939,7 +13939,7 @@
     "train_name": "JAN SHATABDI",
     "origin": "CHENNAI CENTRAL",
     "destination": "VIJAYAWADA JN",
-    "total_stations": 11,
+    "total_stations": 81,
     "route": [
       {
         "station_code": "MAS",
@@ -14694,7 +14694,7 @@
     "train_name": "JAN SHATABDI",
     "origin": "VIJAYAWADA JN",
     "destination": "CHENNAI CENTRAL",
-    "total_stations": 11,
+    "total_stations": 81,
     "route": [
       {
         "station_code": "BZA",
@@ -15719,7 +15719,7 @@
     "train_name": "JAN SHATABDI",
     "origin": "KANNUR",
     "destination": "TRIVANDRUM CNTL",
-    "total_stations": 16,
+    "total_stations": 100,
     "route": [
       {
         "station_code": "CAN",
@@ -16644,7 +16644,7 @@
     "train_name": "JAN SHATABDI",
     "origin": "TRIVANDRUM CNTL",
     "destination": "KANNUR",
-    "total_stations": 16,
+    "total_stations": 99,
     "route": [
       {
         "station_code": "TVC",
@@ -17560,7 +17560,7 @@
     "train_name": "JAN SHATABDI EX",
     "origin": "MAYILADUTURAI J",
     "destination": "COIMBATORE JN",
-    "total_stations": 10,
+    "total_stations": 69,
     "route": [
       {
         "station_code": "MV",
@@ -18207,7 +18207,7 @@
     "train_name": "JAN SHATABDI EXP",
     "origin": "COIMBATORE JN",
     "destination": "MAYILADUTURAI J",
-    "total_stations": 10,
+    "total_stations": 69,
     "route": [
       {
         "station_code": "CBE",

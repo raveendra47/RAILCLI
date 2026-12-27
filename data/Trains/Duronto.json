@@ -73,7 +73,7 @@
     "train_name": "DURONTO EXPRESS",
     "origin": "YESVANTPUR JN",
     "destination": "DELHI S ROHILLA",
-    "total_stations": 9,
+    "total_stations": 336,
     "route": [
       {
         "station_code": "YPR",
@@ -3117,7 +3117,7 @@
     "train_name": "YPR DURONTO EXP",
     "origin": "DELHI S ROHILLA",
     "destination": "YESVANTPUR JN",
-    "total_stations": 8,
+    "total_stations": 335,
     "route": [
       {
         "station_code": "DEE",
@@ -6152,7 +6152,7 @@
     "train_name": "SC DURONTO EXP",
     "origin": "LOKMANYATILAK T",
     "destination": "SECUNDERABAD JN",
-    "total_stations": 5,
+    "total_stations": 142,
     "route": [
       {
         "station_code": "LTT",
@@ -7453,7 +7453,7 @@
     "train_name": "LTT DURONTO",
     "origin": "SECUNDERABAD JN",
     "destination": "LOKMANYATILAK T",
-    "total_stations": 5,
+    "total_stations": 142,
     "route": [
       {
         "station_code": "SC",
@@ -8754,7 +8754,7 @@
     "train_name": "HOWRAH DURONTO",
     "origin": "PUNE JN",
     "destination": "HOWRAH JN",
-    "total_stations": 9,
+    "total_stations": 325,
     "route": [
       {
         "station_code": "PUNE",
@@ -11700,7 +11700,7 @@
     "train_name": "HWH PUNE DURONTO",
     "origin": "HOWRAH JN",
     "destination": "PUNE JN",
-    "total_stations": 9,
+    "total_stations": 321,
     "route": [
       {
         "station_code": "HWH",
@@ -14780,7 +14780,7 @@
     "train_name": "INDORE DURONTO",
     "origin": "MUMBAI CENTRAL",
     "destination": "INDORE JN BG",
-    "total_stations": 5,
+    "total_stations": 152,
     "route": [
       {
         "station_code": "MMCT",
@@ -16170,7 +16170,7 @@
     "train_name": "MUMBAI DURONTO",
     "origin": "INDORE JN BG",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 5,
+    "total_stations": 155,
     "route": [
       {
         "station_code": "INDB",
@@ -17587,7 +17587,7 @@
     "train_name": "HISAR DURONTO",
     "origin": "MUMBAI CENTRAL",
     "destination": "HISAR",
-    "total_stations": 12,
+    "total_stations": 154,
     "route": [
       {
         "station_code": "MMCT",
@@ -18996,7 +18996,7 @@
     "train_name": "HSR MMCT DURONTO",
     "origin": "HISAR",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 12,
+    "total_stations": 234,
     "route": [
       {
         "station_code": "HSR",
@@ -21125,7 +21125,7 @@
     "train_name": "HWH SMVB DURONTO",
     "origin": "HOWRAH JN",
     "destination": "SMVT BENGALURU",
-    "total_stations": 6,
+    "total_stations": 348,
     "route": [
       {
         "station_code": "HWH",
@@ -24283,7 +24283,7 @@
     "train_name": "DURONTO EXPRESS",
     "origin": "SMVT BENGALURU",
     "destination": "HOWRAH JN",
-    "total_stations": 6,
+    "total_stations": 339,
     "route": [
       {
         "station_code": "SMVB",
@@ -27360,7 +27360,7 @@
     "train_name": "BKN DURONTO EXP",
     "origin": "SEALDAH",
     "destination": "BIKANER JN",
-    "total_stations": 12,
+    "total_stations": 341,
     "route": [
       {
         "station_code": "SDAH",
@@ -30452,7 +30452,7 @@
     "train_name": "SDAH DURONTO",
     "origin": "BIKANER JN",
     "destination": "SEALDAH",
-    "total_stations": 12,
+    "total_stations": 346,
     "route": [
       {
         "station_code": "BKN",
@@ -33589,7 +33589,7 @@
     "train_name": "HOWRAH DURONTO",
     "origin": "C SHIVAJI TERM MUMBAI",
     "destination": "HOWRAH JN",
-    "total_stations": 9,
+    "total_stations": 348,
     "route": [
       {
         "station_code": "CSMT",
@@ -36744,7 +36744,7 @@
     "train_name": "HWH CSTM DURONTO",
     "origin": "HOWRAH JN",
     "destination": "C SHIVAJI TERM MUMBAI",
-    "total_stations": 9,
+    "total_stations": 313,
     "route": [
       {
         "station_code": "HWH",
@@ -39584,7 +39584,7 @@
     "train_name": "NZM DURONTO EXP",
     "origin": "PUNE JN",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 7,
+    "total_stations": 250,
     "route": [
       {
         "station_code": "PUNE",
@@ -41855,7 +41855,7 @@
     "train_name": "PUNE DURONTO EXP",
     "origin": "H NIZAMUDDIN",
     "destination": "PUNE JN",
-    "total_stations": 7,
+    "total_stations": 251,
     "route": [
       {
         "station_code": "NZM",
@@ -44135,7 +44135,7 @@
     "train_name": "DEE JAT DURONTO",
     "origin": "DELHI S ROHILLA",
     "destination": "JAMMU TAWI",
-    "total_stations": 3,
+    "total_stations": 98,
     "route": [
       {
         "station_code": "DEE",
@@ -45040,7 +45040,7 @@
     "train_name": "DURONTO EXPRESS",
     "origin": "JAMMU TAWI",
     "destination": "DELHI S ROHILLA",
-    "total_stations": 3,
+    "total_stations": 97,
     "route": [
       {
         "station_code": "JAT",
@@ -45936,7 +45936,7 @@
     "train_name": "RJT DURONTO EXP",
     "origin": "MUMBAI CENTRAL",
     "destination": "HAPA",
-    "total_stations": 5,
+    "total_stations": 164,
     "route": [
       {
         "station_code": "MMCT",
@@ -47440,7 +47440,7 @@
     "train_name": "MMCT DURONTO EXP",
     "origin": "HAPA",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 5,
+    "total_stations": 166,
     "route": [
       {
         "station_code": "HAPA",
@@ -48962,7 +48962,7 @@
     "train_name": "DURONTO EXPRESS",
     "origin": "CHENNAI CENTRAL",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 8,
+    "total_stations": 320,
     "route": [
       {
         "station_code": "MAS",
@@ -51864,7 +51864,7 @@
     "train_name": "MAS DURONTO EXP",
     "origin": "H NIZAMUDDIN",
     "destination": "CHENNAI CENTRAL",
-    "total_stations": 8,
+    "total_stations": 319,
     "route": [
       {
         "station_code": "NZM",
@@ -54757,7 +54757,7 @@
     "train_name": "NDLS DURONTO",
     "origin": "HOWRAH JN",
     "destination": "NEW DELHI",
-    "total_stations": 7,
+    "total_stations": 320,
     "route": [
       {
         "station_code": "HWH",
@@ -57661,7 +57661,7 @@
     "train_name": "HWH DURONTO EXP",
     "origin": "NEW DELHI",
     "destination": "HOWRAH JN",
-    "total_stations": 7,
+    "total_stations": 322,
     "route": [
       {
         "station_code": "NDLS",
@@ -60583,7 +60583,7 @@
     "train_name": "BBS DURONTO EXP",
     "origin": "BHUBANESWAR",
     "destination": "NEW DELHI",
-    "total_stations": 7,
+    "total_stations": 286,
     "route": [
       {
         "station_code": "BBS",
@@ -63179,7 +63179,7 @@
     "train_name": "BBS DURONTO EXP",
     "origin": "NEW DELHI",
     "destination": "BHUBANESWAR",
-    "total_stations": 6,
+    "total_stations": 285,
     "route": [
       {
         "station_code": "NDLS",
@@ -65766,7 +65766,7 @@
     "train_name": "ERS NZM DURONTO",
     "origin": "ERNAKULAM JN",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 12,
+    "total_stations": 386,
     "route": [
       {
         "station_code": "ERS",
@@ -69261,7 +69261,7 @@
     "train_name": "NZM ERS DURONTO",
     "origin": "H NIZAMUDDIN",
     "destination": "ERNAKULAM JN",
-    "total_stations": 12,
+    "total_stations": 386,
     "route": [
       {
         "station_code": "NZM",
@@ -72756,7 +72756,7 @@
     "train_name": "NZM DURONTO  EX",
     "origin": "SECUNDERABAD JN",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 6,
+    "total_stations": 231,
     "route": [
       {
         "station_code": "SC",
@@ -74857,7 +74857,7 @@
     "train_name": "NZM SC DURONTO",
     "origin": "H NIZAMUDDIN",
     "destination": "SECUNDERABAD JN",
-    "total_stations": 6,
+    "total_stations": 231,
     "route": [
       {
         "station_code": "NZM",
@@ -77084,7 +77084,7 @@
     "train_name": "ALD DURONTO EXP",
     "origin": "LOKMANYATILAK T",
     "destination": "PRAYAGRAJ JN",
-    "total_stations": 6,
+    "total_stations": 189,
     "route": [
       {
         "station_code": "LTT",
@@ -78806,7 +78806,7 @@
     "train_name": "ALD LTT DURONTO",
     "origin": "PRAYAGRAJ JN",
     "destination": "LOKMANYATILAK T",
-    "total_stations": 6,
+    "total_stations": 189,
     "route": [
       {
         "station_code": "PRYJ",
@@ -80782,7 +80782,7 @@
     "train_name": "SC DURONTO EXP",
     "origin": "VISAKHAPATNAM",
     "destination": "SECUNDERABAD JN",
-    "total_stations": 4,
+    "total_stations": 117,
     "route": [
       {
         "station_code": "VSKP",
@@ -81859,7 +81859,7 @@
     "train_name": "VSKP DURONTO",
     "origin": "SECUNDERABAD JN",
     "destination": "VISAKHAPATNAM",
-    "total_stations": 4,
+    "total_stations": 117,
     "route": [
       {
         "station_code": "SC",
@@ -82936,7 +82936,7 @@
     "train_name": "NZM DURONTO",
     "origin": "MUMBAI CENTRAL",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 5,
+    "total_stations": 230,
     "route": [
       {
         "station_code": "MMCT",
@@ -85029,7 +85029,7 @@
     "train_name": "MMCT DURONTO",
     "origin": "H NIZAMUDDIN",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 5,
+    "total_stations": 230,
     "route": [
       {
         "station_code": "NZM",

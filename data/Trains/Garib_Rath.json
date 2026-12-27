@@ -300,7 +300,7 @@
     "train_name": "MUMBAI GARIBRATH",
     "origin": "JABALPUR",
     "destination": "C SHIVAJI TERM MUMBAI",
-    "total_stations": 16,
+    "total_stations": 157,
     "route": [
       {
         "station_code": "JBP",
@@ -1735,7 +1735,7 @@
     "train_name": "JBP GARIB RATH",
     "origin": "C SHIVAJI TERM MUMBAI",
     "destination": "JABALPUR",
-    "total_stations": 16,
+    "total_stations": 157,
     "route": [
       {
         "station_code": "CSMT",
@@ -4138,7 +4138,7 @@
     "train_name": "JAMMU GARIB RATH",
     "origin": "KATHGODAM",
     "destination": "JAMMU TAWI",
-    "total_stations": 15,
+    "total_stations": 128,
     "route": [
       {
         "station_code": "KGM",
@@ -5310,7 +5310,7 @@
     "train_name": "KGM GARIB RATH",
     "origin": "JAMMU TAWI",
     "destination": "KATHGODAM",
-    "total_stations": 15,
+    "total_stations": 128,
     "route": [
       {
         "station_code": "JAT",
@@ -7012,7 +7012,7 @@
     "train_name": "DEE BDTS G RATH",
     "origin": "DELHI S ROHILLA",
     "destination": "BANDRA TERMINUS",
-    "total_stations": 24,
+    "total_stations": 266,
     "route": [
       {
         "station_code": "DEE",
@@ -9429,7 +9429,7 @@
     "train_name": "DEE GARIBRATH",
     "origin": "BANDRA TERMINUS",
     "destination": "DELHI S ROHILLA",
-    "total_stations": 24,
+    "total_stations": 266,
     "route": [
       {
         "station_code": "BDTS",
@@ -11846,7 +11846,7 @@
     "train_name": "KOCHUVELI GR",
     "origin": "YESVANTPUR JN",
     "destination": "TRIVANDRUM NORTH",
-    "total_stations": 19,
+    "total_stations": 129,
     "route": [
       {
         "station_code": "YPR",
@@ -13029,7 +13029,7 @@
     "train_name": "YESVANTPUR EXP",
     "origin": "TRIVANDRUM NORTH",
     "destination": "YESVANTPUR JN",
-    "total_stations": 19,
+    "total_stations": 130,
     "route": [
       {
         "station_code": "TVCN",
@@ -14221,7 +14221,7 @@
     "train_name": "JYG ANVT G RATH",
     "origin": "JAYNAGAR",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 22,
+    "total_stations": 242,
     "route": [
       {
         "station_code": "JYG",
@@ -16420,7 +16420,7 @@
     "train_name": "JYG GARIB RATH",
     "origin": "ANAND VIHAR TRM",
     "destination": "JAYNAGAR",
-    "total_stations": 22,
+    "total_stations": 242,
     "route": [
       {
         "station_code": "ANVT",
@@ -18619,7 +18619,7 @@
     "train_name": "AGTL GARIB RATH",
     "origin": "KOLKATA",
     "destination": "AGARTALA",
-    "total_stations": 21,
+    "total_stations": 278,
     "route": [
       {
         "station_code": "KOAA",
@@ -21141,7 +21141,7 @@
     "train_name": "KOAA GARIB RATH",
     "origin": "AGARTALA",
     "destination": "KOLKATA",
-    "total_stations": 21,
+    "total_stations": 276,
     "route": [
       {
         "station_code": "AGTL",
@@ -23645,7 +23645,7 @@
     "train_name": "GHY GARIB RATH",
     "origin": "KOLKATA",
     "destination": "GUWAHATI",
-    "total_stations": 15,
+    "total_stations": 194,
     "route": [
       {
         "station_code": "KOAA",
@@ -25411,7 +25411,7 @@
     "train_name": "KOAA GARIB RATH",
     "origin": "GUWAHATI",
     "destination": "KOLKATA",
-    "total_stations": 15,
+    "total_stations": 194,
     "route": [
       {
         "station_code": "GHY",
@@ -27177,7 +27177,7 @@
     "train_name": "LJN R GARIBRATH",
     "origin": "LUCKNOW NE",
     "destination": "RAIPUR JN",
-    "total_stations": 14,
+    "total_stations": 127,
     "route": [
       {
         "station_code": "LJN",
@@ -28341,7 +28341,7 @@
     "train_name": "LJN GARIBRATH",
     "origin": "RAIPUR JN",
     "destination": "LUCKNOW NE",
-    "total_stations": 14,
+    "total_stations": 127,
     "route": [
       {
         "station_code": "R",
@@ -29505,7 +29505,7 @@
     "train_name": "LJN BPL G RATH",
     "origin": "LUCKNOW NE",
     "destination": "BHOPAL JN",
-    "total_stations": 7,
+    "total_stations": 83,
     "route": [
       {
         "station_code": "LJN",
@@ -30272,7 +30272,7 @@
     "train_name": "LJN GARIB RATH",
     "origin": "BHOPAL JN",
     "destination": "LUCKNOW NE",
-    "total_stations": 7,
+    "total_stations": 83,
     "route": [
       {
         "station_code": "BPL",
@@ -31039,7 +31039,7 @@
     "train_name": "NZM GARIB RATH",
     "origin": "CHENNAI CENTRAL",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 12,
+    "total_stations": 319,
     "route": [
       {
         "station_code": "MAS",
@@ -33930,7 +33930,7 @@
     "train_name": "MAS GARIB RATH",
     "origin": "H NIZAMUDDIN",
     "destination": "CHENNAI CENTRAL",
-    "total_stations": 11,
+    "total_stations": 319,
     "route": [
       {
         "station_code": "NZM",
@@ -36821,7 +36821,7 @@
     "train_name": "YPR GARIB RATH",
     "origin": "CHARLAPALLI",
     "destination": "YESVANTPUR JN",
-    "total_stations": 13,
+    "total_stations": 102,
     "route": [
       {
         "station_code": "CHZ",
@@ -37761,7 +37761,7 @@
     "train_name": "SC GARIB RATH",
     "origin": "YESVANTPUR JN",
     "destination": "CHARLAPALLI",
-    "total_stations": 13,
+    "total_stations": 103,
     "route": [
       {
         "station_code": "YPR",
@@ -38710,7 +38710,7 @@
     "train_name": "VSKP GARIB RATH",
     "origin": "VISAKHAPATNAM",
     "destination": "SECUNDERABAD JN",
-    "total_stations": 11,
+    "total_stations": 120,
     "route": [
       {
         "station_code": "VSKP",
@@ -39816,7 +39816,7 @@
     "train_name": "VSKP GARIB RATH",
     "origin": "SECUNDERABAD JN",
     "destination": "VISAKHAPATNAM",
-    "total_stations": 11,
+    "total_stations": 121,
     "route": [
       {
         "station_code": "SC",
@@ -40931,7 +40931,7 @@
     "train_name": "RNC GARIB RATH",
     "origin": "RANCHI",
     "destination": "NEW DELHI",
-    "total_stations": 16,
+    "total_stations": 209,
     "route": [
       {
         "station_code": "RNC",
@@ -42834,7 +42834,7 @@
     "train_name": "NDLS RNC G RATH",
     "origin": "NEW DELHI",
     "destination": "RANCHI",
-    "total_stations": 16,
+    "total_stations": 209,
     "route": [
       {
         "station_code": "NDLS",
@@ -44959,7 +44959,7 @@
     "train_name": "NZM GARIB RATH",
     "origin": "BANDRA TERMINUS",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 8,
+    "total_stations": 221,
     "route": [
       {
         "station_code": "BDTS",
@@ -46970,7 +46970,7 @@
     "train_name": "BDTS GARIB RATH",
     "origin": "H NIZAMUDDIN",
     "destination": "BANDRA TERMINUS",
-    "total_stations": 8,
+    "total_stations": 222,
     "route": [
       {
         "station_code": "NZM",
@@ -48990,7 +48990,7 @@
     "train_name": "AII CDG G RATH",
     "origin": "AJMER JN",
     "destination": "CHANDIGARH",
-    "total_stations": 17,
+    "total_stations": 111,
     "route": [
       {
         "station_code": "AII",
@@ -50011,7 +50011,7 @@
     "train_name": "CDG AII G RATH",
     "origin": "CHANDIGARH",
     "destination": "AJMER JN",
-    "total_stations": 17,
+    "total_stations": 112,
     "route": [
       {
         "station_code": "CDG",
@@ -51355,7 +51355,7 @@
     "train_name": "BGP GARIB RATH",
     "origin": "BHAGALPUR",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 20,
+    "total_stations": 242,
     "route": [
       {
         "station_code": "BGP",
@@ -53555,7 +53555,7 @@
     "train_name": "BGP GARIB RATH",
     "origin": "ANAND VIHAR TRM",
     "destination": "BHAGALPUR",
-    "total_stations": 20,
+    "total_stations": 245,
     "route": [
       {
         "station_code": "ANVT",
@@ -55782,7 +55782,7 @@
     "train_name": "ANVT GARIB RATH",
     "origin": "GAYA JN",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 10,
+    "total_stations": 154,
     "route": [
       {
         "station_code": "GAYA",
@@ -57188,7 +57188,7 @@
     "train_name": "GAYA GARIB RATH",
     "origin": "ANAND VIHAR TRM",
     "destination": "GAYA JN",
-    "total_stations": 10,
+    "total_stations": 153,
     "route": [
       {
         "station_code": "ANVT",
@@ -58585,7 +58585,7 @@
     "train_name": "ANVT GARIB RATH",
     "origin": "BANARAS",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 9,
+    "total_stations": 122,
     "route": [
       {
         "station_code": "BNRS",
@@ -59704,7 +59704,7 @@
     "train_name": "BSBS GARIB RATH",
     "origin": "ANAND VIHAR TRM",
     "destination": "BANARAS",
-    "total_stations": 9,
+    "total_stations": 122,
     "route": [
       {
         "station_code": "ANVT",
@@ -60823,7 +60823,7 @@
     "train_name": "PURI YPR G RATH",
     "origin": "PURI",
     "destination": "YESVANTPUR JN",
-    "total_stations": 26,
+    "total_stations": 227,
     "route": [
       {
         "station_code": "PURI",
@@ -62886,7 +62886,7 @@
     "train_name": "PURI GARIB RATH",
     "origin": "YESVANTPUR JN",
     "destination": "PURI",
-    "total_stations": 26,
+    "total_stations": 228,
     "route": [
       {
         "station_code": "YPR",

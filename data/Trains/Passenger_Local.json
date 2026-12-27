@@ -15238,7 +15238,7 @@
     "train_name": "BDCR SC EXP",
     "origin": "BHADRACHALAM RD",
     "destination": "SECUNDERABAD JN",
-    "total_stations": 28,
+    "total_stations": 42,
     "route": [
       {
         "station_code": "BDCR",
@@ -15641,7 +15641,7 @@
     "train_name": "HWH GTS MEMU EXP",
     "origin": "HOWRAH JN",
     "destination": "GHATSILA",
-    "total_stations": 22,
+    "total_stations": 49,
     "route": [
       {
         "station_code": "HWH",
@@ -16106,7 +16106,7 @@
     "train_name": "GTS HWH MEMU EXP",
     "origin": "GHATSILA",
     "destination": "HOWRAH JN",
-    "total_stations": 22,
+    "total_stations": 42,
     "route": [
       {
         "station_code": "GTS",
@@ -29526,7 +29526,7 @@
     "train_name": "BAY DWR PASS",
     "origin": "BELLARY JN",
     "destination": "HUBBALLI JN",
-    "total_stations": 24,
+    "total_stations": 36,
     "route": [
       {
         "station_code": "BAY",
@@ -29874,7 +29874,7 @@
     "train_name": "UBL BAY PASS",
     "origin": "HUBBALLI JN",
     "destination": "BELLARY JN",
-    "total_stations": 24,
+    "total_stations": 36,
     "route": [
       {
         "station_code": "UBL",
@@ -33274,7 +33274,7 @@
     "train_name": "KTE CHRM PASS",
     "origin": "KATNI MURWARA",
     "destination": "CHIRMIRI",
-    "total_stations": 28,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "KMZ",
@@ -33596,7 +33596,7 @@
     "train_name": "CHRM KMZ PASS",
     "origin": "CHIRMIRI",
     "destination": "KATNI",
-    "total_stations": 28,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "CHRM",
@@ -36134,7 +36134,7 @@
     "train_name": "KTE CPU PASS",
     "origin": "KATNI",
     "destination": "CHOPAN",
-    "total_stations": 36,
+    "total_stations": 43,
     "route": [
       {
         "station_code": "KTE",
@@ -36546,7 +36546,7 @@
     "train_name": "CPU KMZ PASS",
     "origin": "CHOPAN",
     "destination": "KATNI",
-    "total_stations": 35,
+    "total_stations": 43,
     "route": [
       {
         "station_code": "CPU",
@@ -37206,7 +37206,7 @@
     "train_name": "KTE CPU PASS",
     "origin": "KATNI",
     "destination": "CHOPAN",
-    "total_stations": 37,
+    "total_stations": 43,
     "route": [
       {
         "station_code": "KTE",
@@ -37606,7 +37606,7 @@
     "train_name": "CPU KTE PASS",
     "origin": "CHOPAN",
     "destination": "KATNI",
-    "total_stations": 37,
+    "total_stations": 43,
     "route": [
       {
         "station_code": "CPU",
@@ -38420,7 +38420,7 @@
     "train_name": "JBP MFR PASSENGER",
     "origin": "JABALPUR",
     "destination": "MANDLA FORT",
-    "total_stations": 26,
+    "total_stations": 20,
     "route": [
       {
         "station_code": "JBP",
@@ -38625,7 +38625,7 @@
     "train_name": "MFR JBP PASSENGER",
     "origin": "MANDLA FORT",
     "destination": "JABALPUR",
-    "total_stations": 26,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "NIR",
@@ -38821,7 +38821,7 @@
     "train_name": "JBP MFR PASSENGER",
     "origin": "JABALPUR",
     "destination": "MANDLA FORT",
-    "total_stations": 26,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "MML",
@@ -39017,7 +39017,7 @@
     "train_name": "MFR JBP PASSENGER",
     "origin": "MANDLA FORT",
     "destination": "JABALPUR",
-    "total_stations": 26,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "NIR",
@@ -39213,7 +39213,7 @@
     "train_name": "JBP G PASSENGER",
     "origin": "JABALPUR",
     "destination": "GONDIA JN",
-    "total_stations": 37,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "MML",
@@ -39409,7 +39409,7 @@
     "train_name": "G JBP PASSENGER",
     "origin": "GONDIA JN",
     "destination": "JABALPUR",
-    "total_stations": 37,
+    "total_stations": 20,
     "route": [
       {
         "station_code": "NIR",
@@ -40178,7 +40178,7 @@
     "train_name": "MKP CNB PASS",
     "origin": "MANIKPUR JN",
     "destination": "KANPUR CENTRAL",
-    "total_stations": 30,
+    "total_stations": 32,
     "route": [
       {
         "station_code": "MKP",
@@ -40491,7 +40491,7 @@
     "train_name": "CNB MKP PASS",
     "origin": "KANPUR CENTRAL",
     "destination": "MANIKPUR JN",
-    "total_stations": 29,
+    "total_stations": 32,
     "route": [
       {
         "station_code": "CNB",
@@ -40804,7 +40804,7 @@
     "train_name": "JHS CNB PASS",
     "origin": "V LAKSHMIBAI JHANSI",
     "destination": "KANPUR CENTRAL",
-    "total_stations": 25,
+    "total_stations": 30,
     "route": [
       {
         "station_code": "JHS",
@@ -41090,7 +41090,7 @@
     "train_name": "CNB JHS PASS",
     "origin": "KANPUR CENTRAL",
     "destination": "V LAKSHMIBAI JHANSI",
-    "total_stations": 25,
+    "total_stations": 29,
     "route": [
       {
         "station_code": "CNB",
@@ -42385,7 +42385,7 @@
     "train_name": "BINA JHS PASS",
     "origin": "BINA JN",
     "destination": "V LAKSHMIBAI JHANSI",
-    "total_stations": 20,
+    "total_stations": 21,
     "route": [
       {
         "station_code": "BINA",
@@ -42599,7 +42599,7 @@
     "train_name": "JHS BINA PASS",
     "origin": "V LAKSHMIBAI JHANSI",
     "destination": "BINA JN",
-    "total_stations": 20,
+    "total_stations": 21,
     "route": [
       {
         "station_code": "JHS",
@@ -42813,7 +42813,7 @@
     "train_name": "VGLJ LKO PASSENGER",
     "origin": "V LAKSHMIBAI JHANSI",
     "destination": "LUCKNOW NR",
-    "total_stations": 38,
+    "total_stations": 43,
     "route": [
       {
         "station_code": "JHS",
@@ -43225,7 +43225,7 @@
     "train_name": "LKO JHS PASS",
     "origin": "LUCKNOW NR",
     "destination": "V LAKSHMIBAI JHANSI",
-    "total_stations": 37,
+    "total_stations": 43,
     "route": [
       {
         "station_code": "LKO",
@@ -43921,7 +43921,7 @@
     "train_name": "MBA KURJ PASSENGER",
     "origin": "MAHOBA JN",
     "destination": "KHAJURAHO",
-    "total_stations": 6,
+    "total_stations": 20,
     "route": [
       {
         "station_code": "JHS",
@@ -44126,7 +44126,7 @@
     "train_name": "KURJ MBA PASSENGER",
     "origin": "KHAJURAHO",
     "destination": "MAHOBA JN",
-    "total_stations": 6,
+    "total_stations": 20,
     "route": [
       {
         "station_code": "KURJ",
@@ -44331,7 +44331,7 @@
     "train_name": "ET JHS PASS",
     "origin": "ITARSI JN",
     "destination": "V LAKSHMIBAI JHANSI",
-    "total_stations": 45,
+    "total_stations": 54,
     "route": [
       {
         "station_code": "ET",
@@ -44842,7 +44842,7 @@
     "train_name": "JHS ET PASS",
     "origin": "V LAKSHMIBAI JHANSI",
     "destination": "ITARSI JN",
-    "total_stations": 44,
+    "total_stations": 54,
     "route": [
       {
         "station_code": "JHS",
@@ -45353,7 +45353,7 @@
     "train_name": "NGP ET PASS",
     "origin": "NAGPUR",
     "destination": "ITARSI JN",
-    "total_stations": 36,
+    "total_stations": 39,
     "route": [
       {
         "station_code": "NGP",
@@ -45729,7 +45729,7 @@
     "train_name": "ET NGP PASS",
     "origin": "ITARSI JN",
     "destination": "NAGPUR",
-    "total_stations": 30,
+    "total_stations": 39,
     "route": [
       {
         "station_code": "ET",
@@ -46105,7 +46105,7 @@
     "train_name": "JHS AGC PASS",
     "origin": "V LAKSHMIBAI JHANSI",
     "destination": "AGRA CANTT",
-    "total_stations": 25,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "JHS",
@@ -48212,7 +48212,7 @@
     "train_name": "AF ETAH PASSENGER",
     "origin": "AGRA FORT",
     "destination": "ETAH",
-    "total_stations": 9,
+    "total_stations": 38,
     "route": [
       {
         "station_code": "AGC",
@@ -48579,7 +48579,7 @@
     "train_name": "ETAH AF PASSENGER",
     "origin": "ETAH",
     "destination": "AGRA FORT",
-    "total_stations": 9,
+    "total_stations": 38,
     "route": [
       {
         "station_code": "DLI",
@@ -51757,7 +51757,7 @@
     "train_name": "MTJ AWR PASSENGER",
     "origin": "MATHURA JN",
     "destination": "ALWAR",
-    "total_stations": 16,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "MTJ",
@@ -51953,7 +51953,7 @@
     "train_name": "AWR MTJ PASSENGER",
     "origin": "ALWAR",
     "destination": "MATHURA JN",
-    "total_stations": 16,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "AWR",
@@ -52149,7 +52149,7 @@
     "train_name": "MTJ JP PASSENGER",
     "origin": "MATHURA JN",
     "destination": "JAIPUR",
-    "total_stations": 37,
+    "total_stations": 41,
     "route": [
       {
         "station_code": "MTJ",
@@ -52543,7 +52543,7 @@
     "train_name": "JP MTJ PASSENGER",
     "origin": "JAIPUR",
     "destination": "MATHURA JN",
-    "total_stations": 37,
+    "total_stations": 41,
     "route": [
       {
         "station_code": "JP",
@@ -54504,7 +54504,7 @@
     "train_name": "MJ KBK PASSENGER",
     "origin": "MARWAR JN",
     "destination": "KHAMIL GHAT",
-    "total_stations": 5,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "MJ",
@@ -54691,7 +54691,7 @@
     "train_name": "KBK MJ PASSENGER",
     "origin": "KHAMIL GHAT",
     "destination": "MARWAR JN",
-    "total_stations": 5,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "MVJ",
@@ -124011,7 +124011,7 @@
     "train_name": "PYGS CPA PASSENGER",
     "origin": "PRAYAGRAJ SANGAM",
     "destination": "KANPUR ANWRGANJ",
-    "total_stations": 36,
+    "total_stations": 38,
     "route": [
       {
         "station_code": "PYG",
@@ -124378,7 +124378,7 @@
     "train_name": "CPA PYGS PASSENGER",
     "origin": "KANPUR ANWRGANJ",
     "destination": "PRAYAGRAJ SANGAM",
-    "total_stations": 36,
+    "total_stations": 38,
     "route": [
       {
         "station_code": "CPA",
@@ -125083,7 +125083,7 @@
     "train_name": "DDU FD PASS",
     "origin": "PT DEEN DAYAL UPADHYAY JN",
     "destination": "AYODHYA CANT",
-    "total_stations": 32,
+    "total_stations": 36,
     "route": [
       {
         "station_code": "DDU",
@@ -125432,7 +125432,7 @@
     "train_name": "FD DDU PASS",
     "origin": "AYODHYA CANT",
     "destination": "PT DEEN DAYAL UPADHYAY JN",
-    "total_stations": 32,
+    "total_stations": 36,
     "route": [
       {
         "station_code": "FD",
@@ -128126,7 +128126,7 @@
     "train_name": "PYGS JNU PASSENGER",
     "origin": "PRAYAGRAJ SANGAM",
     "destination": "JAUNPUR JN",
-    "total_stations": 19,
+    "total_stations": 21,
     "route": [
       {
         "station_code": "PYG",
@@ -128340,7 +128340,7 @@
     "train_name": "JNU PYGS PASSENGER",
     "origin": "JAUNPUR JN",
     "destination": "PRAYAGRAJ SANGAM",
-    "total_stations": 19,
+    "total_stations": 21,
     "route": [
       {
         "station_code": "JNU",
@@ -129294,7 +129294,7 @@
     "train_name": "FD LKO PASS",
     "origin": "AYODHYA CANT",
     "destination": "LUCKNOW NR",
-    "total_stations": 18,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "FD",
@@ -129490,7 +129490,7 @@
     "train_name": "LKO FD PASS",
     "origin": "LUCKNOW NR",
     "destination": "AYODHYA CANT",
-    "total_stations": 18,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "LKO",
@@ -129686,7 +129686,7 @@
     "train_name": "FD LKO PASS",
     "origin": "AYODHYA CANT",
     "destination": "LUCKNOW NR",
-    "total_stations": 18,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "FD",
@@ -129882,7 +129882,7 @@
     "train_name": "LKO FD PASS",
     "origin": "LUCKNOW NR",
     "destination": "AYODHYA CANT",
-    "total_stations": 18,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "LKO",
@@ -131970,7 +131970,7 @@
     "train_name": "PYGS LKO PASSENGER",
     "origin": "PRAYAGRAJ SANGAM",
     "destination": "LUCKNOW NR",
-    "total_stations": 33,
+    "total_stations": 36,
     "route": [
       {
         "station_code": "PYG",
@@ -132319,7 +132319,7 @@
     "train_name": "LKO PYGS PASSENGER",
     "origin": "LUCKNOW NR",
     "destination": "PRAYAGRAJ SANGAM",
-    "total_stations": 33,
+    "total_stations": 36,
     "route": [
       {
         "station_code": "LKO",
@@ -132668,7 +132668,7 @@
     "train_name": "BSB LKO PASS",
     "origin": "VARANASI JN",
     "destination": "LUCKNOW NR",
-    "total_stations": 42,
+    "total_stations": 45,
     "route": [
       {
         "station_code": "BSB",
@@ -133098,7 +133098,7 @@
     "train_name": "LKO BSB PASS",
     "origin": "LUCKNOW NR",
     "destination": "VARANASI JN",
-    "total_stations": 42,
+    "total_stations": 45,
     "route": [
       {
         "station_code": "LKO",
@@ -136929,7 +136929,7 @@
     "train_name": "BSB PBH PASS",
     "origin": "VARANASI JN",
     "destination": "MA BELHADEVI PRATAPGARH JN",
-    "total_stations": 18,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "BSB",
@@ -137125,7 +137125,7 @@
     "train_name": "PBH BSB PASS",
     "origin": "MA BELHADEVI PRATAPGARH JN",
     "destination": "VARANASI JN",
-    "total_stations": 18,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "PBH",
@@ -137321,7 +137321,7 @@
     "train_name": "PBH LKO PASS",
     "origin": "MA BELHADEVI PRATAPGARH JN",
     "destination": "LUCKNOW NR",
-    "total_stations": 25,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "PBH",
@@ -137589,7 +137589,7 @@
     "train_name": "LKO PBH PASS",
     "origin": "LUCKNOW NR",
     "destination": "MA BELHADEVI PRATAPGARH JN",
-    "total_stations": 25,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "LKO",
@@ -140817,7 +140817,7 @@
     "train_name": "BLM STP PASSENGER",
     "origin": "BALAMU JN",
     "destination": "SITAPUR",
-    "total_stations": 13,
+    "total_stations": 14,
     "route": [
       {
         "station_code": "BLM",
@@ -140968,7 +140968,7 @@
     "train_name": "STP BLM PASSENGER",
     "origin": "SITAPUR",
     "destination": "BALAMU JN",
-    "total_stations": 13,
+    "total_stations": 14,
     "route": [
       {
         "station_code": "STP",
@@ -141119,7 +141119,7 @@
     "train_name": "BUW SCC PASS",
     "origin": "BURHWAL",
     "destination": "SITAPUR",
-    "total_stations": 14,
+    "total_stations": 15,
     "route": [
       {
         "station_code": "BUW",
@@ -141279,7 +141279,7 @@
     "train_name": "SCC BUW PASS",
     "origin": "SITAPUR",
     "destination": "BURHWAL",
-    "total_stations": 14,
+    "total_stations": 15,
     "route": [
       {
         "station_code": "STP",
@@ -142835,7 +142835,7 @@
     "train_name": "BSB LKO PASS",
     "origin": "VARANASI JN",
     "destination": "LUCKNOW NR",
-    "total_stations": 46,
+    "total_stations": 48,
     "route": [
       {
         "station_code": "BSB",
@@ -143292,7 +143292,7 @@
     "train_name": "LKO BSB PASS",
     "origin": "LUCKNOW NR",
     "destination": "VARANASI JN",
-    "total_stations": 46,
+    "total_stations": 48,
     "route": [
       {
         "station_code": "LKO",
@@ -146986,7 +146986,7 @@
     "train_name": "PYG FD PASS",
     "origin": "PRAYAGRAJ SANGAM",
     "destination": "AYODHYA CANT",
-    "total_stations": 22,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "PYG",
@@ -147218,7 +147218,7 @@
     "train_name": "FD PYG PASS",
     "origin": "AYODHYA CANT",
     "destination": "PRAYAGRAJ SANGAM",
-    "total_stations": 22,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "FD",
@@ -147450,7 +147450,7 @@
     "train_name": "PYG FD PASS",
     "origin": "PRAYAGRAJ SANGAM",
     "destination": "AYODHYA CANT",
-    "total_stations": 22,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "PYG",
@@ -147682,7 +147682,7 @@
     "train_name": "FD PYG PASS",
     "origin": "AYODHYA CANT",
     "destination": "PRAYAGRAJ SANGAM",
-    "total_stations": 22,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "FD",
@@ -147914,7 +147914,7 @@
     "train_name": "PYGS JNU PASSENGER",
     "origin": "PRAYAGRAJ SANGAM",
     "destination": "JAUNPUR JN",
-    "total_stations": 19,
+    "total_stations": 21,
     "route": [
       {
         "station_code": "PYG",
@@ -148128,7 +148128,7 @@
     "train_name": "JNU PYGS PASSENGER",
     "origin": "JAUNPUR JN",
     "destination": "PRAYAGRAJ SANGAM",
-    "total_stations": 19,
+    "total_stations": 21,
     "route": [
       {
         "station_code": "JNU",
@@ -158065,7 +158065,7 @@
     "train_name": "NZM UMB PASS",
     "origin": "H NIZAMUDDIN",
     "destination": "AMBALA CANT JN",
-    "total_stations": 42,
+    "total_stations": 49,
     "route": [
       {
         "station_code": "NZM",
@@ -158531,7 +158531,7 @@
     "train_name": "UMB NZM PASS",
     "origin": "AMBALA CANT JN",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 40,
+    "total_stations": 49,
     "route": [
       {
         "station_code": "UMB",
@@ -158997,7 +158997,7 @@
     "train_name": "MTC UMB PASS",
     "origin": "MEERUT CITY",
     "destination": "AMBALA CANT JN",
-    "total_stations": 28,
+    "total_stations": 29,
     "route": [
       {
         "station_code": "MTC",
@@ -159283,7 +159283,7 @@
     "train_name": "UMB MTC PASS",
     "origin": "AMBALA CANT JN",
     "destination": "MEERUT CITY",
-    "total_stations": 28,
+    "total_stations": 29,
     "route": [
       {
         "station_code": "UMB",
@@ -161921,7 +161921,7 @@
     "train_name": "NLDM DLPC PASS",
     "origin": "NANGAL DAM",
     "destination": "DAULATPUR CHOWK",
-    "total_stations": 8,
+    "total_stations": 9,
     "route": [
       {
         "station_code": "NLDM",
@@ -162027,7 +162027,7 @@
     "train_name": "DLPC NLDM PASS",
     "origin": "DAULATPUR CHOWK",
     "destination": "NANGAL DAM",
-    "total_stations": 8,
+    "total_stations": 9,
     "route": [
       {
         "station_code": "DLPC",
@@ -175980,7 +175980,7 @@
     "train_name": "SIKR RE PASSENGER",
     "origin": "SIKAR JN",
     "destination": "REWARI",
-    "total_stations": 25,
+    "total_stations": 78,
     "route": [
       {
         "station_code": "JU",
@@ -176707,7 +176707,7 @@
     "train_name": "RE SIKR PASSENGER",
     "origin": "REWARI",
     "destination": "SIKAR JN",
-    "total_stations": 25,
+    "total_stations": 76,
     "route": [
       {
         "station_code": "ADI",
@@ -185374,7 +185374,7 @@
     "train_name": "GKP GD PASSENGER",
     "origin": "GORAKHPUR JN",
     "destination": "GONDA JN",
-    "total_stations": 25,
+    "total_stations": 58,
     "route": [
       {
         "station_code": "JEA",
@@ -185921,7 +185921,7 @@
     "train_name": "GD GKP PASSENGER",
     "origin": "GONDA JN",
     "destination": "GORAKHPUR JN",
-    "total_stations": 25,
+    "total_stations": 55,
     "route": [
       {
         "station_code": "DAL",
@@ -186441,7 +186441,7 @@
     "train_name": "GD STP PASSENGER",
     "origin": "GONDA JN",
     "destination": "SITAPUR",
-    "total_stations": 22,
+    "total_stations": 25,
     "route": [
       {
         "station_code": "GD",
@@ -186691,7 +186691,7 @@
     "train_name": "STP GD PASSENGER",
     "origin": "SITAPUR",
     "destination": "GONDA JN",
-    "total_stations": 22,
+    "total_stations": 28,
     "route": [
       {
         "station_code": "SPC",
@@ -186968,7 +186968,7 @@
     "train_name": "SV GKC PASSENGER",
     "origin": "SIWAN JN",
     "destination": "GORAKHPUR CANT",
-    "total_stations": 27,
+    "total_stations": 25,
     "route": [
       {
         "station_code": "GD",
@@ -187218,7 +187218,7 @@
     "train_name": "GKC SV PASSENGER",
     "origin": "GORAKHPUR CANT",
     "destination": "SIWAN JN",
-    "total_stations": 27,
+    "total_stations": 25,
     "route": [
       {
         "station_code": "STP",
@@ -187468,7 +187468,7 @@
     "train_name": "SV THE PASSENGER",
     "origin": "SIWAN JN",
     "destination": "THAWE JN",
-    "total_stations": 5,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "BUW",
@@ -187655,7 +187655,7 @@
     "train_name": "THE SV PASSENGER",
     "origin": "THAWE JN",
     "destination": "SIWAN JN",
-    "total_stations": 5,
+    "total_stations": 15,
     "route": [
       {
         "station_code": "STP",
@@ -189207,7 +189207,7 @@
     "train_name": "SCC SPN PASS",
     "origin": "SITAPUR",
     "destination": "SHAHJEHANPUR",
-    "total_stations": 14,
+    "total_stations": 20,
     "route": [
       {
         "station_code": "STP",
@@ -189412,7 +189412,7 @@
     "train_name": "SPN SCC PASS",
     "origin": "SHAHJEHANPUR",
     "destination": "SITAPUR",
-    "total_stations": 14,
+    "total_stations": 20,
     "route": [
       {
         "station_code": "SPN",
@@ -204256,7 +204256,7 @@
     "train_name": "SRU BHJ PASSENGER",
     "origin": "SALEMPUR JN",
     "destination": "BARHAJ BAZAR",
-    "total_stations": 5,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "MUV",
@@ -204488,7 +204488,7 @@
     "train_name": "BHJ SRU PASSENGER",
     "origin": "BARHAJ BAZAR",
     "destination": "SALEMPUR JN",
-    "total_stations": 5,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "ALY",
@@ -204720,7 +204720,7 @@
     "train_name": "SRU BHJ PASSENGER",
     "origin": "SALEMPUR JN",
     "destination": "BARHAJ BAZAR",
-    "total_stations": 5,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "MUV",
@@ -204952,7 +204952,7 @@
     "train_name": "BHJ SRU PASSENGER",
     "origin": "BARHAJ BAZAR",
     "destination": "SALEMPUR JN",
-    "total_stations": 5,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "ALY",
@@ -205184,7 +205184,7 @@
     "train_name": "BTT BHJ PASSENGER",
     "origin": "BHATNI JN",
     "destination": "BARHAJ BAZAR",
-    "total_stations": 7,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "MUV",
@@ -205416,7 +205416,7 @@
     "train_name": "BHJ BTT PASSENGER",
     "origin": "BARHAJ BAZAR",
     "destination": "BHATNI JN",
-    "total_stations": 7,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "ALY",
@@ -224883,7 +224883,7 @@
     "train_name": "BLGT MLDT PASSENGER",
     "origin": "BALURGHAT",
     "destination": "MALDA TOWN",
-    "total_stations": 13,
+    "total_stations": 14,
     "route": [
       {
         "station_code": "BLGT",
@@ -233489,7 +233489,7 @@
     "train_name": "GHY LMG PASSENGER",
     "origin": "GUWAHATI",
     "destination": "LUMDING JN",
-    "total_stations": 16,
+    "total_stations": 29,
     "route": [
       {
         "station_code": "GHY",
@@ -233771,7 +233771,7 @@
     "train_name": "LMG GHY PASSENGER",
     "origin": "LUMDING JN",
     "destination": "GUWAHATI",
-    "total_stations": 16,
+    "total_stations": 29,
     "route": [
       {
         "station_code": "LMG",
@@ -234053,7 +234053,7 @@
     "train_name": "GHY MBO PASSENGER",
     "origin": "GUWAHATI",
     "destination": "MAIRABARI",
-    "total_stations": 28,
+    "total_stations": 32,
     "route": [
       {
         "station_code": "GHY",
@@ -234366,7 +234366,7 @@
     "train_name": "MBO GHY PASSENGER",
     "origin": "MAIRABARI",
     "destination": "GUWAHATI",
-    "total_stations": 29,
+    "total_stations": 32,
     "route": [
       {
         "station_code": "MBO",
@@ -234679,7 +234679,7 @@
     "train_name": "GHY SKHV PASSENGER",
     "origin": "GUWAHATI",
     "destination": "SUKHOVI",
-    "total_stations": 19,
+    "total_stations": 14,
     "route": [
       {
         "station_code": "DBRG",
@@ -234825,7 +234825,7 @@
     "train_name": "SKHV GHY PASSENGER",
     "origin": "SUKHOVI",
     "destination": "GUWAHATI",
-    "total_stations": 19,
+    "total_stations": 14,
     "route": [
       {
         "station_code": "MZS",
@@ -242807,7 +242807,7 @@
     "train_name": "MLFC BNDP PASS",
     "origin": "MALDA COURT",
     "destination": "BALURGHAT",
-    "total_stations": 13,
+    "total_stations": 14,
     "route": [
       {
         "station_code": "MLFC",
@@ -242946,7 +242946,7 @@
     "train_name": "BNDP MLFC PASS",
     "origin": "BALURGHAT",
     "destination": "MALDA COURT",
-    "total_stations": 13,
+    "total_stations": 14,
     "route": [
       {
         "station_code": "BLGT",
@@ -253518,7 +253518,7 @@
     "train_name": "CBE POY PASSENGER",
     "origin": "COIMBATORE JN",
     "destination": "POLLACHI JN",
-    "total_stations": 4,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "MV",
@@ -253777,7 +253777,7 @@
     "train_name": "POY CBE PASSENGER",
     "origin": "POLLACHI JN",
     "destination": "COIMBATORE JN",
-    "total_stations": 4,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "TPJ",
@@ -254036,7 +254036,7 @@
     "train_name": "TCR GUV PASS",
     "origin": "THRISUR",
     "destination": "GURUVAYUR",
-    "total_stations": 3,
+    "total_stations": 17,
     "route": [
       {
         "station_code": "MV",
@@ -254214,7 +254214,7 @@
     "train_name": "GUV TCR PASS",
     "origin": "GURUVAYUR",
     "destination": "THRISUR",
-    "total_stations": 3,
+    "total_stations": 17,
     "route": [
       {
         "station_code": "TJ",
@@ -254392,7 +254392,7 @@
     "train_name": "MTP UAM PASS",
     "origin": "METUPALAIYAM",
     "destination": "UDAGAMANDALAM",
-    "total_stations": 7,
+    "total_stations": 13,
     "route": [
       {
         "station_code": "MTP",
@@ -254534,7 +254534,7 @@
     "train_name": "UAM MTP PASS",
     "origin": "UDAGAMANDALAM",
     "destination": "METUPALAIYAM",
-    "total_stations": 7,
+    "total_stations": 13,
     "route": [
       {
         "station_code": "UAM",
@@ -261158,7 +261158,7 @@
     "train_name": "TVC QLN PASSENGER",
     "origin": "TRIVANDRUM CNTL",
     "destination": "KOLLAM JN",
-    "total_stations": 18,
+    "total_stations": 45,
     "route": [
       {
         "station_code": "NCJ",
@@ -262103,7 +262103,7 @@
     "train_name": "TVC NCJ PASSENGER",
     "origin": "TRIVANDRUM CNTL",
     "destination": "NAGERCOIL JN",
-    "total_stations": 14,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "TVC",
@@ -262290,7 +262290,7 @@
     "train_name": "NCJ KCVL PASSENGER",
     "origin": "NAGERCOIL JN",
     "destination": "TRIVANDRUM NORTH",
-    "total_stations": 15,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "QLN",
@@ -268993,7 +268993,7 @@
     "train_name": "VIJAYAWADA PASS",
     "origin": "BANGALORE CANT",
     "destination": "VIJAYAWADA JN",
-    "total_stations": 77,
+    "total_stations": 99,
     "route": [
       {
         "station_code": "BNC",
@@ -269909,7 +269909,7 @@
     "train_name": "BZA BNC PASS",
     "origin": "VIJAYAWADA JN",
     "destination": "BANGALORE CANT",
-    "total_stations": 78,
+    "total_stations": 99,
     "route": [
       {
         "station_code": "BZA",
@@ -270825,7 +270825,7 @@
     "train_name": "MKM SBC MEMU",
     "origin": "MARIKUPPAM",
     "destination": "KSR BANGALORE CY JN",
-    "total_stations": 17,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "MKM",
@@ -271057,7 +271057,7 @@
     "train_name": "SBC MKM PASS",
     "origin": "KSR BANGALORE CY JN",
     "destination": "MARIKUPPAM",
-    "total_stations": 17,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "SBC",
@@ -271447,7 +271447,7 @@
     "train_name": "SBC UBL PASS",
     "origin": "KSR BANGALORE CY JN",
     "destination": "HUBBALLI JN",
-    "total_stations": 62,
+    "total_stations": 72,
     "route": [
       {
         "station_code": "SBC",
@@ -272120,7 +272120,7 @@
     "train_name": "UBL SBC PASS",
     "origin": "HUBBALLI JN",
     "destination": "KSR BANGALORE CY JN",
-    "total_stations": 63,
+    "total_stations": 72,
     "route": [
       {
         "station_code": "UBL",
@@ -292472,7 +292472,7 @@
     "train_name": "TJ TPJ PASSENGER",
     "origin": "THANJAVUR",
     "destination": "TIRUCHCHIRAPALI",
-    "total_stations": 10,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "MV",
@@ -292731,7 +292731,7 @@
     "train_name": "TPJ TJ PASSENGER",
     "origin": "TIRUCHCHIRAPALI",
     "destination": "THANJAVUR",
-    "total_stations": 10,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "TPJ",
@@ -299189,7 +299189,7 @@
     "train_name": "SUR DHARWAR PASS",
     "origin": "SOLAPUR JN",
     "destination": "DHARWAR",
-    "total_stations": 28,
+    "total_stations": 61,
     "route": [
       {
         "station_code": "SUR",
@@ -299763,7 +299763,7 @@
     "train_name": "DWR SUR PASSENGER",
     "origin": "DHARWAR",
     "destination": "SOLAPUR JN",
-    "total_stations": 27,
+    "total_stations": 61,
     "route": [
       {
         "station_code": "DWR",
@@ -300337,7 +300337,7 @@
     "train_name": "SUR UBL PASSENGER",
     "origin": "SOLAPUR JN",
     "destination": "HUBBALLI JN",
-    "total_stations": 43,
+    "total_stations": 56,
     "route": [
       {
         "station_code": "SUR",
@@ -300866,7 +300866,7 @@
     "train_name": "UBL SUR PASSENGER",
     "origin": "HUBBALLI JN",
     "destination": "SOLAPUR JN",
-    "total_stations": 43,
+    "total_stations": 56,
     "route": [
       {
         "station_code": "UBL",
@@ -302705,7 +302705,7 @@
     "train_name": "SBC UBL PASS",
     "origin": "KSR BANGALORE CY JN",
     "destination": "HUBBALLI JN",
-    "total_stations": 44,
+    "total_stations": 72,
     "route": [
       {
         "station_code": "SBC",
@@ -303378,7 +303378,7 @@
     "train_name": "UBL SBC PASS",
     "origin": "HUBBALLI JN",
     "destination": "KSR BANGALORE CY JN",
-    "total_stations": 44,
+    "total_stations": 72,
     "route": [
       {
         "station_code": "UBL",
@@ -304051,7 +304051,7 @@
     "train_name": "JRU UBL PASS",
     "origin": "CHIKJAJUR JN",
     "destination": "HUBBALLI JN",
-    "total_stations": 22,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "JRU",
@@ -304310,7 +304310,7 @@
     "train_name": "UBL JRU PASS",
     "origin": "HUBBALLI JN",
     "destination": "CHIKJAJUR JN",
-    "total_stations": 22,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "UBL",
@@ -305309,7 +305309,7 @@
     "train_name": "UBL SNNR PASSENGER",
     "origin": "HUBBALLI JN",
     "destination": "SINDHANUR",
-    "total_stations": 20,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "UBL",
@@ -305550,7 +305550,7 @@
     "train_name": "SNNR UBL PASSENGER",
     "origin": "SINDHANUR",
     "destination": "HUBBALLI JN",
-    "total_stations": 20,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "GGVT",
@@ -309032,7 +309032,7 @@
     "train_name": "BZA VSKP PASS",
     "origin": "VIJAYAWADA JN",
     "destination": "VISAKHAPATNAM",
-    "total_stations": 51,
+    "total_stations": 69,
     "route": [
       {
         "station_code": "BZA",
@@ -309678,7 +309678,7 @@
     "train_name": "VSKP BZA PASS",
     "origin": "VISAKHAPATNAM",
     "destination": "VIJAYAWADA JN",
-    "total_stations": 51,
+    "total_stations": 69,
     "route": [
       {
         "station_code": "VSKP",
@@ -310878,7 +310878,7 @@
     "train_name": "NS VSKP PASSR",
     "origin": "NARASAPUR",
     "destination": "VISAKHAPATNAM",
-    "total_stations": 24,
+    "total_stations": 63,
     "route": [
       {
         "station_code": "NS",
@@ -311470,7 +311470,7 @@
     "train_name": "VSKP NS PASS",
     "origin": "VISAKHAPATNAM",
     "destination": "NARASAPUR",
-    "total_stations": 26,
+    "total_stations": 63,
     "route": [
       {
         "station_code": "VSKP",
@@ -316644,7 +316644,7 @@
     "train_name": "GNT NS PASS",
     "origin": "GUNTUR JN",
     "destination": "NARASAPUR",
-    "total_stations": 28,
+    "total_stations": 44,
     "route": [
       {
         "station_code": "GNT",
@@ -317065,7 +317065,7 @@
     "train_name": "NS GNT PASS",
     "origin": "NARASAPUR",
     "destination": "GUNTUR JN",
-    "total_stations": 26,
+    "total_stations": 44,
     "route": [
       {
         "station_code": "NS",
@@ -317486,7 +317486,7 @@
     "train_name": "TPTY UBL PASSENGER",
     "origin": "TIRUPATI",
     "destination": "HUBBALLI JN",
-    "total_stations": 62,
+    "total_stations": 83,
     "route": [
       {
         "station_code": "TPTY",
@@ -318258,7 +318258,7 @@
     "train_name": "UBL TPTY PASSENGER",
     "origin": "HUBBALLI JN",
     "destination": "TIRUPATI",
-    "total_stations": 63,
+    "total_stations": 85,
     "route": [
       {
         "station_code": "UBL",
@@ -328217,7 +328217,7 @@
     "train_name": "DAUND NANDED PAS",
     "origin": "DAUND JN",
     "destination": "H SAHIB NANDED",
-    "total_stations": 57,
+    "total_stations": 68,
     "route": [
       {
         "station_code": "DD",
@@ -330962,7 +330962,7 @@
     "train_name": "NED MMR PASS",
     "origin": "H SAHIB NANDED",
     "destination": "MANMAD JN",
-    "total_stations": 36,
+    "total_stations": 38,
     "route": [
       {
         "station_code": "NED",
@@ -345907,7 +345907,7 @@
     "train_name": "JSG G PASS",
     "origin": "JHARSUGUDA JN",
     "destination": "GONDIA JN",
-    "total_stations": 62,
+    "total_stations": 83,
     "route": [
       {
         "station_code": "JSG",
@@ -346679,7 +346679,7 @@
     "train_name": "G JSG PASS",
     "origin": "GONDIA JN",
     "destination": "JHARSUGUDA JN",
-    "total_stations": 64,
+    "total_stations": 83,
     "route": [
       {
         "station_code": "G",
@@ -348777,7 +348777,7 @@
     "train_name": "R NITR PASSENGER",
     "origin": "RAIPUR JN",
     "destination": "NSC BOSE ITWARI",
-    "total_stations": 41,
+    "total_stations": 50,
     "route": [
       {
         "station_code": "R",
@@ -349252,7 +349252,7 @@
     "train_name": "NITR R PASSENGER",
     "origin": "NSC BOSE ITWARI",
     "destination": "RAIPUR JN",
-    "total_stations": 41,
+    "total_stations": 50,
     "route": [
       {
         "station_code": "ITR",
@@ -358685,7 +358685,7 @@
     "train_name": "VSKP KRDL PASSENGER",
     "origin": "VISAKHAPATNAM",
     "destination": "KIRANDUL",
-    "total_stations": 49,
+    "total_stations": 57,
     "route": [
       {
         "station_code": "VSKP",
@@ -359223,7 +359223,7 @@
     "train_name": "KRDL VSKP PASSENGER",
     "origin": "KIRANDUL",
     "destination": "VISAKHAPATNAM",
-    "total_stations": 49,
+    "total_stations": 56,
     "route": [
       {
         "station_code": "KRDL",
@@ -363266,7 +363266,7 @@
     "train_name": "CTC PSA PASS",
     "origin": "CUTTACK",
     "destination": "PALASA",
-    "total_stations": 40,
+    "total_stations": 46,
     "route": [
       {
         "station_code": "CTC",
@@ -363693,7 +363693,7 @@
     "train_name": "PSA CTC PASS",
     "origin": "PALASA",
     "destination": "CUTTACK",
-    "total_stations": 40,
+    "total_stations": 46,
     "route": [
       {
         "station_code": "PSA",
@@ -372250,7 +372250,7 @@
     "train_name": "MMCT BL PASSENGER",
     "origin": "MUMBAI CENTRAL",
     "destination": "VALSAD",
-    "total_stations": 21,
+    "total_stations": 48,
     "route": [
       {
         "station_code": "MMCT",
@@ -372707,7 +372707,7 @@
     "train_name": "BL MMCT PASSENGER",
     "origin": "VALSAD",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 21,
+    "total_stations": 48,
     "route": [
       {
         "station_code": "BL",
@@ -383066,7 +383066,7 @@
     "train_name": "INDB UJN PASSENGER",
     "origin": "INDORE JN BG",
     "destination": "UJJAIN JN",
-    "total_stations": 10,
+    "total_stations": 101,
     "route": [
       {
         "station_code": "INDB",
@@ -384194,7 +384194,7 @@
     "train_name": "UJN BPL PASSENGER",
     "origin": "UJJAIN JN",
     "destination": "BHOPAL JN",
-    "total_stations": 24,
+    "total_stations": 28,
     "route": [
       {
         "station_code": "UJN",
@@ -384471,7 +384471,7 @@
     "train_name": "BPL UJN PASSENGER",
     "origin": "BHOPAL JN",
     "destination": "UJJAIN JN",
-    "total_stations": 24,
+    "total_stations": 28,
     "route": [
       {
         "station_code": "BPL",
@@ -403825,7 +403825,7 @@
     "train_name": "BRC KOTA PASS",
     "origin": "VADODARA JN",
     "destination": "KOTA JN",
-    "total_stations": 64,
+    "total_stations": 76,
     "route": [
       {
         "station_code": "BRC",
@@ -404534,7 +404534,7 @@
     "train_name": "KOTA BRC PASS",
     "origin": "KOTA JN",
     "destination": "VADODARA JN",
-    "total_stations": 63,
+    "total_stations": 76,
     "route": [
       {
         "station_code": "KOTA",
@@ -406153,7 +406153,7 @@
     "train_name": "AKLA KOTA PASSENGER",
     "origin": "AKLERA",
     "destination": "KOTA JN",
-    "total_stations": 14,
+    "total_stations": 16,
     "route": [
       {
         "station_code": "JLWC",
@@ -406322,7 +406322,7 @@
     "train_name": "KOTA AKLA PASSENGER",
     "origin": "KOTA JN",
     "destination": "AKLERA",
-    "total_stations": 14,
+    "total_stations": 16,
     "route": [
       {
         "station_code": "KOTA",
@@ -406491,7 +406491,7 @@
     "train_name": "AKLA KOTA PASSENGER",
     "origin": "AKLERA",
     "destination": "KOTA JN",
-    "total_stations": 14,
+    "total_stations": 16,
     "route": [
       {
         "station_code": "JLWC",
@@ -406660,7 +406660,7 @@
     "train_name": "KOTA AKLA PASSENGER",
     "origin": "KOTA JN",
     "destination": "AKLERA",
-    "total_stations": 14,
+    "total_stations": 16,
     "route": [
       {
         "station_code": "KOTA",
@@ -435243,7 +435243,7 @@
     "train_name": "DNR BJU MEMU",
     "origin": "DANAPUR",
     "destination": "BARAUNI JN",
-    "total_stations": 38,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "DNR",
@@ -437482,7 +437482,7 @@
     "train_name": "ARA BSBS MEMU",
     "origin": "ARA JN",
     "destination": "BANARAS",
-    "total_stations": 23,
+    "total_stations": 28,
     "route": [
       {
         "station_code": "BXR",
@@ -437759,7 +437759,7 @@
     "train_name": "BSBS ARA MEMU",
     "origin": "BANARAS",
     "destination": "ARA JN",
-    "total_stations": 23,
+    "total_stations": 28,
     "route": [
       {
         "station_code": "MUV",
@@ -439562,7 +439562,7 @@
     "train_name": "DDU SFG MEMU",
     "origin": "PT DEEN DAYAL UPADHYAY JN",
     "destination": "SUBEDARGANJ",
-    "total_stations": 21,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "DDU",
@@ -439830,7 +439830,7 @@
     "train_name": "SFG DDU MEMU",
     "origin": "SUBEDARGANJ",
     "destination": "PT DEEN DAYAL UPADHYAY JN",
-    "total_stations": 21,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "SFG",
@@ -445929,7 +445929,7 @@
     "train_name": "DBG PPTA MEMU",
     "origin": "DARBHANGA JN",
     "destination": "PATLIPUTRA",
-    "total_stations": 38,
+    "total_stations": 14,
     "route": [
       {
         "station_code": "RD",
@@ -446080,7 +446080,7 @@
     "train_name": "PPTA DBG MEMU",
     "origin": "PATLIPUTRA",
     "destination": "DARBHANGA JN",
-    "total_stations": 38,
+    "total_stations": 14,
     "route": [
       {
         "station_code": "PPTA",
@@ -447975,7 +447975,7 @@
     "train_name": "PNBE BJU MEMU",
     "origin": "PATNA JN",
     "destination": "BARAUNI JN",
-    "total_stations": 27,
+    "total_stations": 25,
     "route": [
       {
         "station_code": "PNBE",
@@ -448346,7 +448346,7 @@
     "train_name": "BJU PNBE MEMU",
     "origin": "BARAUNI JN",
     "destination": "PATNA JN",
-    "total_stations": 26,
+    "total_stations": 30,
     "route": [
       {
         "station_code": "BJU",
@@ -448641,7 +448641,7 @@
     "train_name": "PNBE BJU MEMU",
     "origin": "PATNA JN",
     "destination": "BARAUNI JN",
-    "total_stations": 26,
+    "total_stations": 30,
     "route": [
       {
         "station_code": "PNBE",
@@ -448936,7 +448936,7 @@
     "train_name": "BJU PNBE MEMU",
     "origin": "BARAUNI JN",
     "destination": "PATNA JN",
-    "total_stations": 27,
+    "total_stations": 30,
     "route": [
       {
         "station_code": "BJU",
@@ -449499,7 +449499,7 @@
     "train_name": "PPTA BJU MEMU",
     "origin": "PATLIPUTRA",
     "destination": "BARAUNI JN",
-    "total_stations": 24,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "PPTA",
@@ -451563,7 +451563,7 @@
     "train_name": "KIR BJU MEMU",
     "origin": "KATIHAR JN",
     "destination": "BARAUNI JN",
-    "total_stations": 25,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "KIR",
@@ -451885,7 +451885,7 @@
     "train_name": "BJU KIR MEMU",
     "origin": "BARAUNI JN",
     "destination": "KATIHAR JN",
-    "total_stations": 28,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "BJU",
@@ -452207,7 +452207,7 @@
     "train_name": "KIR SPJ MEMU",
     "origin": "KATIHAR JN",
     "destination": "SAMASTIPUR JN",
-    "total_stations": 37,
+    "total_stations": 44,
     "route": [
       {
         "station_code": "KIR",
@@ -452628,7 +452628,7 @@
     "train_name": "SPJ KIR MEMU",
     "origin": "SAMASTIPUR JN",
     "destination": "KATIHAR JN",
-    "total_stations": 37,
+    "total_stations": 44,
     "route": [
       {
         "station_code": "SPJ",
@@ -453049,7 +453049,7 @@
     "train_name": "KIR SEE MEMU",
     "origin": "KATIHAR JN",
     "destination": "SONPUR JN",
-    "total_stations": 47,
+    "total_stations": 56,
     "route": [
       {
         "station_code": "KIR",
@@ -453578,7 +453578,7 @@
     "train_name": "SEE KIR MEMU",
     "origin": "SONPUR JN",
     "destination": "KATIHAR JN",
-    "total_stations": 47,
+    "total_stations": 56,
     "route": [
       {
         "station_code": "SEE",
@@ -454107,7 +454107,7 @@
     "train_name": "KIR SPJ MEMU",
     "origin": "KATIHAR JN",
     "destination": "SAMASTIPUR JN",
-    "total_stations": 34,
+    "total_stations": 44,
     "route": [
       {
         "station_code": "KIR",
@@ -454528,7 +454528,7 @@
     "train_name": "SPJ KIR MEMU",
     "origin": "SAMASTIPUR JN",
     "destination": "KATIHAR JN",
-    "total_stations": 35,
+    "total_stations": 44,
     "route": [
       {
         "station_code": "SPJ",
@@ -497639,7 +497639,7 @@
     "train_name": "ALJN DLI EMU",
     "origin": "ALIGARH JN",
     "destination": "DELHI",
-    "total_stations": 21,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "ALJN",
@@ -497871,7 +497871,7 @@
     "train_name": "DLI ALJN EMU",
     "origin": "DELHI",
     "destination": "ALIGARH JN",
-    "total_stations": 21,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "DLI",
@@ -498112,7 +498112,7 @@
     "train_name": "ALJN NDLS EMU",
     "origin": "ALIGARH JN",
     "destination": "NEW DELHI",
-    "total_stations": 24,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "ALJN",
@@ -498370,7 +498370,7 @@
     "train_name": "DKDE DLI EMU",
     "origin": "DANKAUR",
     "destination": "DELHI",
-    "total_stations": 10,
+    "total_stations": 13,
     "route": [
       {
         "station_code": "DKDE",
@@ -498511,7 +498511,7 @@
     "train_name": "DLI KRJ EMU",
     "origin": "DELHI",
     "destination": "KHURJA JN",
-    "total_stations": 15,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "DLI",
@@ -498697,7 +498697,7 @@
     "train_name": "DKDE SSB EMU",
     "origin": "DANKAUR",
     "destination": "SHAKURBASTI",
-    "total_stations": 18,
+    "total_stations": 22,
     "route": [
       {
         "station_code": "DKDE",
@@ -498919,7 +498919,7 @@
     "train_name": "NDLS ALJN EMU",
     "origin": "NEW DELHI",
     "destination": "ALIGARH JN",
-    "total_stations": 24,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "NDLS",
@@ -499177,7 +499177,7 @@
     "train_name": "SSB DKDE EMU",
     "origin": "SHAKURBASTI",
     "destination": "DANKAUR",
-    "total_stations": 14,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "SSB",
@@ -499372,7 +499372,7 @@
     "train_name": "NDLS ALJN EMU",
     "origin": "NEW DELHI",
     "destination": "ALIGARH JN",
-    "total_stations": 24,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "NDLS",
@@ -513907,7 +513907,7 @@
     "train_name": "SRE UMB MEMU",
     "origin": "SAHARANPUR",
     "destination": "AMBALA CANT JN",
-    "total_stations": 13,
+    "total_stations": 14,
     "route": [
       {
         "station_code": "SRE",
@@ -514058,7 +514058,7 @@
     "train_name": "UMB SRE MEMU",
     "origin": "AMBALA CANT JN",
     "destination": "SAHARANPUR",
-    "total_stations": 13,
+    "total_stations": 14,
     "route": [
       {
         "station_code": "UMB",
@@ -514209,7 +514209,7 @@
     "train_name": "UMB SRE MEMU",
     "origin": "AMBALA CANT JN",
     "destination": "SAHARANPUR",
-    "total_stations": 13,
+    "total_stations": 14,
     "route": [
       {
         "station_code": "UMB",
@@ -514359,7 +514359,7 @@
     "train_name": "HW AADR MEMU",
     "origin": "HARIDWAR JN",
     "destination": "AMBANDAURA",
-    "total_stations": 33,
+    "total_stations": 39,
     "route": [
       {
         "station_code": "SRE",
@@ -514735,7 +514735,7 @@
     "train_name": "AADR HW MEMU",
     "origin": "AMBANDAURA",
     "destination": "HARIDWAR JN",
-    "total_stations": 28,
+    "total_stations": 39,
     "route": [
       {
         "station_code": "UHL",
@@ -515111,7 +515111,7 @@
     "train_name": "SRE NLDM MEMU",
     "origin": "SAHARANPUR",
     "destination": "NANGAL DAM",
-    "total_stations": 32,
+    "total_stations": 36,
     "route": [
       {
         "station_code": "SRE",
@@ -522168,7 +522168,7 @@
     "train_name": "AADR RPHR MEMU",
     "origin": "AMBANDAURA",
     "destination": "RAIPUR HARYANA",
-    "total_stations": 30,
+    "total_stations": 28,
     "route": [
       {
         "station_code": "AADR",
@@ -526674,7 +526674,7 @@
     "train_name": "DDU SFG MEMU",
     "origin": "PT DEEN DAYAL UPADHYAY JN",
     "destination": "SUBEDARGANJ",
-    "total_stations": 21,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "DDU",
@@ -526942,7 +526942,7 @@
     "train_name": "SFG DDU MEMU",
     "origin": "SUBEDARGANJ",
     "destination": "PT DEEN DAYAL UPADHYAY JN",
-    "total_stations": 21,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "SFG",
@@ -539797,7 +539797,7 @@
     "train_name": "AGC NZM MEMU",
     "origin": "AGRA CANTT",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 26,
+    "total_stations": 32,
     "route": [
       {
         "station_code": "AGC",
@@ -540292,7 +540292,7 @@
     "train_name": "AGC PWL MEMU",
     "origin": "AGRA CANTT",
     "destination": "PALWAL",
-    "total_stations": 19,
+    "total_stations": 20,
     "route": [
       {
         "station_code": "AGC",
@@ -540497,7 +540497,7 @@
     "train_name": "PWL AGC MEMU",
     "origin": "PALWAL",
     "destination": "AGRA CANTT",
-    "total_stations": 19,
+    "total_stations": 20,
     "route": [
       {
         "station_code": "PWL",
@@ -540702,7 +540702,7 @@
     "train_name": "KSV AGC MEMU",
     "origin": "KOSI KALAN",
     "destination": "AGRA CANTT",
-    "total_stations": 14,
+    "total_stations": 15,
     "route": [
       {
         "station_code": "KSV",
@@ -547550,7 +547550,7 @@
     "train_name": "AVD MASS EMU",
     "origin": "AVADI",
     "destination": "CHENNAI CTRL SUBURBAN",
-    "total_stations": 13,
+    "total_stations": 16,
     "route": [
       {
         "station_code": "AVD",
@@ -547718,7 +547718,7 @@
     "train_name": "AJJ HX MEMU",
     "origin": "ARAKKONAM",
     "destination": "CUDDAPAH",
-    "total_stations": 26,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "MMCC",
@@ -547958,7 +547958,7 @@
     "train_name": "AVD MASS MEMU",
     "origin": "AVADI",
     "destination": "CHENNAI CTRL SUBURBAN",
-    "total_stations": 13,
+    "total_stations": 16,
     "route": [
       {
         "station_code": "AVD",
@@ -548127,7 +548127,7 @@
     "train_name": "MASS AVD MEMU",
     "origin": "CHENNAI CTRL SUBURBAN",
     "destination": "AVADI",
-    "total_stations": 13,
+    "total_stations": 16,
     "route": [
       {
         "station_code": "MMCC",
@@ -548296,7 +548296,7 @@
     "train_name": "MASS AVD MEMU",
     "origin": "CHENNAI CTRL SUBURBAN",
     "destination": "AVADI",
-    "total_stations": 13,
+    "total_stations": 16,
     "route": [
       {
         "station_code": "MMCC",
@@ -548465,7 +548465,7 @@
     "train_name": "HX AJJ MEMU",
     "origin": "CUDDAPAH",
     "destination": "ARAKKONAM",
-    "total_stations": 26,
+    "total_stations": 16,
     "route": [
       {
         "station_code": "AVD",
@@ -548633,7 +548633,7 @@
     "train_name": "MASS AVD MEMU",
     "origin": "CHENNAI CTRL SUBURBAN",
     "destination": "AVADI",
-    "total_stations": 13,
+    "total_stations": 16,
     "route": [
       {
         "station_code": "MMCC",
@@ -548801,7 +548801,7 @@
     "train_name": "AJJ MASS MEMU",
     "origin": "ARAKKONAM",
     "destination": "CHENNAI CTRL SUBURBAN",
-    "total_stations": 29,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "AJJ",
@@ -549123,7 +549123,7 @@
     "train_name": "MASS AJJ MEMU",
     "origin": "CHENNAI CTRL SUBURBAN",
     "destination": "ARAKKONAM",
-    "total_stations": 29,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "MMCC",
@@ -549445,7 +549445,7 @@
     "train_name": "AJJ MASS MEMU",
     "origin": "ARAKKONAM",
     "destination": "CHENNAI CTRL SUBURBAN",
-    "total_stations": 29,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "AJJ",
@@ -549767,7 +549767,7 @@
     "train_name": "MASS AJJ MEMU",
     "origin": "CHENNAI CTRL SUBURBAN",
     "destination": "ARAKKONAM",
-    "total_stations": 29,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "MMCC",
@@ -550089,7 +550089,7 @@
     "train_name": "MASS AJJ MEMU FAST",
     "origin": "CHENNAI CTRL SUBURBAN",
     "destination": "ARAKKONAM",
-    "total_stations": 10,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "MMCC",
@@ -550411,7 +550411,7 @@
     "train_name": "AJJ MASS MEMU",
     "origin": "ARAKKONAM",
     "destination": "CHENNAI CTRL SUBURBAN",
-    "total_stations": 29,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "AJJ",
@@ -550733,7 +550733,7 @@
     "train_name": "MASS AJJ MEMU",
     "origin": "CHENNAI CTRL SUBURBAN",
     "destination": "ARAKKONAM",
-    "total_stations": 29,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "MMCC",
@@ -552089,7 +552089,7 @@
     "train_name": "MASS AJJ FAST MEMU",
     "origin": "CHENNAI CTRL SUBURBAN",
     "destination": "ARAKKONAM",
-    "total_stations": 11,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "MMCC",
@@ -552410,7 +552410,7 @@
     "train_name": "TRT MASS MEMU",
     "origin": "TIRUTTANI",
     "destination": "CHENNAI CTRL SUBURBAN",
-    "total_stations": 30,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "AJJ",
@@ -552869,7 +552869,7 @@
     "train_name": "KPD VM MEMU",
     "origin": "KATPADI JN",
     "destination": "VILLUPURAM JN",
-    "total_stations": 22,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "MMCC",
@@ -553109,7 +553109,7 @@
     "train_name": "VM KPD MEMU",
     "origin": "VILLUPURAM JN",
     "destination": "KATPADI JN",
-    "total_stations": 22,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "SPE",
@@ -553350,7 +553350,7 @@
     "train_name": "KPD VM MEMU",
     "origin": "KATPADI JN",
     "destination": "VILLUPURAM JN",
-    "total_stations": 22,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "MMCC",
@@ -553591,7 +553591,7 @@
     "train_name": "TPTY KPD MEMU",
     "origin": "TIRUPATI",
     "destination": "KATPADI JN",
-    "total_stations": 5,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "SPE",
@@ -555536,7 +555536,7 @@
     "train_name": "SPE NLR MEMU",
     "origin": "SULLURUPETA",
     "destination": "NELLORE",
-    "total_stations": 12,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "MMCC",
@@ -556043,7 +556043,7 @@
     "train_name": "NLR SPE MEMU",
     "origin": "NELLORE",
     "destination": "SULLURUPETA",
-    "total_stations": 12,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "SPE",
@@ -557848,7 +557848,7 @@
     "train_name": "MAS TPTY FAST PASS",
     "origin": "CHENNAI CENTRAL",
     "destination": "TIRUPATI",
-    "total_stations": 14,
+    "total_stations": 48,
     "route": [
       {
         "station_code": "MMCC",
@@ -558305,7 +558305,7 @@
     "train_name": "TPTY MAS FAST PASS",
     "origin": "TIRUPATI",
     "destination": "CHENNAI CENTRAL",
-    "total_stations": 15,
+    "total_stations": 48,
     "route": [
       {
         "station_code": "TPTY",
@@ -558945,7 +558945,7 @@
     "train_name": "MS PDY MEMU",
     "origin": "CHENNAI EGMORE",
     "destination": "PUDUCHERRY",
-    "total_stations": 18,
+    "total_stations": 15,
     "route": [
       {
         "station_code": "MMCC",
@@ -559105,7 +559105,7 @@
     "train_name": "PDY MS MEMU",
     "origin": "PUDUCHERRY",
     "destination": "CHENNAI EGMORE",
-    "total_stations": 18,
+    "total_stations": 15,
     "route": [
       {
         "station_code": "AVD",
@@ -561982,7 +561982,7 @@
     "train_name": "ERS QLN EMU",
     "origin": "ERNAKULAM JN",
     "destination": "KOLLAM JN",
-    "total_stations": 25,
+    "total_stations": 34,
     "route": [
       {
         "station_code": "QLN",
@@ -562312,7 +562312,7 @@
     "train_name": "CAPE QLN EMU",
     "origin": "KANYAKUMARI",
     "destination": "KOLLAM JN",
-    "total_stations": 32,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "CAPE",
@@ -562633,7 +562633,7 @@
     "train_name": "QLN CAPE EMU",
     "origin": "KOLLAM JN",
     "destination": "KANYAKUMARI",
-    "total_stations": 32,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "QLN",
@@ -567085,7 +567085,7 @@
     "train_name": "SBC MKM MEMU",
     "origin": "KSR BANGALORE CY JN",
     "destination": "MARIKUPPAM",
-    "total_stations": 17,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "SBC",
@@ -567317,7 +567317,7 @@
     "train_name": "MKM SBC MEMU",
     "origin": "MARIKUPPAM",
     "destination": "KSR BANGALORE CY JN",
-    "total_stations": 16,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "MKM",
@@ -567636,7 +567636,7 @@
     "train_name": "MKM KJM MEMU",
     "origin": "MARIKUPPAM",
     "destination": "KRISHNARAJAPURM",
-    "total_stations": 14,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "MKM",
@@ -567832,7 +567832,7 @@
     "train_name": "KJM MKM MEMU",
     "origin": "KRISHNARAJAPURM",
     "destination": "MARIKUPPAM",
-    "total_stations": 14,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "BYPL",
@@ -568291,7 +568291,7 @@
     "train_name": "MKM SBC MEMU",
     "origin": "MARIKUPPAM",
     "destination": "KSR BANGALORE CY JN",
-    "total_stations": 15,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "MKM",
@@ -568523,7 +568523,7 @@
     "train_name": "SBC MKM MEMU",
     "origin": "KSR BANGALORE CY JN",
     "destination": "MARIKUPPAM",
-    "total_stations": 15,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "SBC",
@@ -569233,7 +569233,7 @@
     "train_name": "KPN SBC MEMU",
     "origin": "KUPPAM",
     "destination": "KSR BANGALORE CY JN",
-    "total_stations": 16,
+    "total_stations": 22,
     "route": [
       {
         "station_code": "KPN",
@@ -569455,7 +569455,7 @@
     "train_name": "SBC BWT MEMU",
     "origin": "KSR BANGALORE CY JN",
     "destination": "BANGARAPET",
-    "total_stations": 11,
+    "total_stations": 17,
     "route": [
       {
         "station_code": "SBC",
@@ -569632,7 +569632,7 @@
     "train_name": "BWT WFD MEMU",
     "origin": "BANGARAPET",
     "destination": "WHITEFIELD",
-    "total_stations": 6,
+    "total_stations": 17,
     "route": [
       {
         "station_code": "BWT",
@@ -569809,7 +569809,7 @@
     "train_name": "WFD MKM MEMU",
     "origin": "WHITEFIELD",
     "destination": "MARIKUPPAM",
-    "total_stations": 12,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "SBC",
@@ -570040,7 +570040,7 @@
     "train_name": "MKM KJM MEMU",
     "origin": "MARIKUPPAM",
     "destination": "KRISHNARAJAPURM",
-    "total_stations": 14,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "MKM",
@@ -570235,7 +570235,7 @@
     "train_name": "KJM KPN MEMU",
     "origin": "KRISHNARAJAPURM",
     "destination": "KUPPAM",
-    "total_stations": 12,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "BYPL",
@@ -571067,7 +571067,7 @@
     "train_name": "WFD SBC MEMU",
     "origin": "WHITEFIELD",
     "destination": "KSR BANGALORE CY JN",
-    "total_stations": 6,
+    "total_stations": 11,
     "route": [
       {
         "station_code": "WFD",
@@ -571191,7 +571191,7 @@
     "train_name": "SBC WFD MEMU",
     "origin": "KSR BANGALORE CY JN",
     "destination": "WHITEFIELD",
-    "total_stations": 6,
+    "total_stations": 11,
     "route": [
       {
         "station_code": "SBC",
@@ -571315,7 +571315,7 @@
     "train_name": "KPN SBC EMU",
     "origin": "KUPPAM",
     "destination": "KSR BANGALORE CY JN",
-    "total_stations": 15,
+    "total_stations": 22,
     "route": [
       {
         "station_code": "KPN",
@@ -571537,7 +571537,7 @@
     "train_name": "BAND KPN EMU",
     "origin": "BANASWADI",
     "destination": "KUPPAM",
-    "total_stations": 14,
+    "total_stations": 22,
     "route": [
       {
         "station_code": "SBC",
@@ -571759,7 +571759,7 @@
     "train_name": "MKM SBC MEMU",
     "origin": "MARIKUPPAM",
     "destination": "KSR BANGALORE CY JN",
-    "total_stations": 17,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "MKM",
@@ -571991,7 +571991,7 @@
     "train_name": "SBC MKM MEMU",
     "origin": "KSR BANGALORE CY JN",
     "destination": "MARIKUPPAM",
-    "total_stations": 17,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "SBC",
@@ -572453,7 +572453,7 @@
     "train_name": "JTJ SBC MEMU",
     "origin": "JOLARPETTAI",
     "destination": "KSR BANGALORE CY JN",
-    "total_stations": 19,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "JTJ",
@@ -572721,7 +572721,7 @@
     "train_name": "SBC JTJ MEMU",
     "origin": "KSR BANGALORE CY JN",
     "destination": "JOLARPETTAI",
-    "total_stations": 18,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "SBC",
@@ -582682,7 +582682,7 @@
     "train_name": "GDR RU MEMU",
     "origin": "GUDUR JN",
     "destination": "RENIGUNTA JN",
-    "total_stations": 7,
+    "total_stations": 51,
     "route": [
       {
         "station_code": "BDCR",
@@ -583164,7 +583164,7 @@
     "train_name": "RU NLR MEMU",
     "origin": "RENIGUNTA JN",
     "destination": "NELLORE",
-    "total_stations": 12,
+    "total_stations": 29,
     "route": [
       {
         "station_code": "SRUR",
@@ -583732,7 +583732,7 @@
     "train_name": "TPTY KPD MEMU",
     "origin": "TIRUPATI",
     "destination": "KATPADI JN",
-    "total_stations": 13,
+    "total_stations": 41,
     "route": [
       {
         "station_code": "BTTR",
@@ -584126,7 +584126,7 @@
     "train_name": "KPD TPTY MEMU",
     "origin": "KATPADI JN",
     "destination": "TIRUPATI",
-    "total_stations": 13,
+    "total_stations": 30,
     "route": [
       {
         "station_code": "MMCC",
@@ -585830,7 +585830,7 @@
     "train_name": "GNT RAL DEMU",
     "origin": "GUNTUR JN",
     "destination": "REPALLE",
-    "total_stations": 11,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "GNT",
@@ -587175,7 +587175,7 @@
     "train_name": "BZA GNT MEMU",
     "origin": "VIJAYAWADA JN",
     "destination": "GUNTUR JN",
-    "total_stations": 6,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "GNT",
@@ -588660,7 +588660,7 @@
     "train_name": "BVRM NDD MEMU",
     "origin": "BHIMAVARAM JN",
     "destination": "NIDADAVOLU JN",
-    "total_stations": 12,
+    "total_stations": 48,
     "route": [
       {
         "station_code": "COA",
@@ -589116,7 +589116,7 @@
     "train_name": "NDD NS DEMU",
     "origin": "NIDADAVOLU JN",
     "destination": "NARASAPUR",
-    "total_stations": 17,
+    "total_stations": 32,
     "route": [
       {
         "station_code": "COA",
@@ -589429,7 +589429,7 @@
     "train_name": "NS NDD DEMU",
     "origin": "NARASAPUR",
     "destination": "NIDADAVOLU JN",
-    "total_stations": 11,
+    "total_stations": 32,
     "route": [
       {
         "station_code": "VSKP",
@@ -591114,7 +591114,7 @@
     "train_name": "MTM GDV MEMU",
     "origin": "MACHILIPATNAM",
     "destination": "GUDIVADA JN",
-    "total_stations": 7,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "BZA",
@@ -591938,7 +591938,7 @@
     "train_name": "BZA BTTR MEMU",
     "origin": "VIJAYAWADA JN",
     "destination": "BITRAGUNTA",
-    "total_stations": 33,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "GNT",
@@ -592357,7 +592357,7 @@
     "train_name": "RJY BZA MEMU",
     "origin": "RAJAMUNDRY",
     "destination": "VIJAYAWADA JN",
-    "total_stations": 14,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "BZA",
@@ -592679,7 +592679,7 @@
     "train_name": "BZA RJY MEMU",
     "origin": "VIJAYAWADA JN",
     "destination": "RAJAMUNDRY",
-    "total_stations": 14,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "RJY",
@@ -593188,7 +593188,7 @@
     "train_name": "MTM BZA DEMU",
     "origin": "MACHILIPATNAM",
     "destination": "VIJAYAWADA JN",
-    "total_stations": 17,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "SC",
@@ -593420,7 +593420,7 @@
     "train_name": "BZA MTM MEMU",
     "origin": "VIJAYAWADA JN",
     "destination": "MACHILIPATNAM",
-    "total_stations": 18,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "WL",
@@ -593652,7 +593652,7 @@
     "train_name": "MTM BZA MEMU",
     "origin": "MACHILIPATNAM",
     "destination": "VIJAYAWADA JN",
-    "total_stations": 16,
+    "total_stations": 29,
     "route": [
       {
         "station_code": "HYB",
@@ -593938,7 +593938,7 @@
     "train_name": "BZA MTM MEMU",
     "origin": "VIJAYAWADA JN",
     "destination": "MACHILIPATNAM",
-    "total_stations": 16,
+    "total_stations": 31,
     "route": [
       {
         "station_code": "WL",
@@ -594825,7 +594825,7 @@
     "train_name": "BZA OGL MEMU",
     "origin": "VIJAYAWADA JN",
     "destination": "ONGOLE",
-    "total_stations": 26,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "BZA",
@@ -594922,7 +594922,7 @@
     "train_name": "OGL BZA MEMU",
     "origin": "ONGOLE",
     "destination": "VIJAYAWADA JN",
-    "total_stations": 26,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "GNT",
@@ -595490,7 +595490,7 @@
     "train_name": "BVRM NDD MEMU",
     "origin": "BHIMAVARAM JN",
     "destination": "NIDADAVOLU JN",
-    "total_stations": 11,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "FM",
@@ -595758,7 +595758,7 @@
     "train_name": "NDD BVRM MEMU",
     "origin": "NIDADAVOLU JN",
     "destination": "BHIMAVARAM JN",
-    "total_stations": 6,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "ZN",
@@ -598512,7 +598512,7 @@
     "train_name": "RJY VSKP MEMU",
     "origin": "RAJAMUNDRY",
     "destination": "VISAKHAPATNAM",
-    "total_stations": 28,
+    "total_stations": 37,
     "route": [
       {
         "station_code": "RJY",
@@ -598869,7 +598869,7 @@
     "train_name": "VSKP RJP MEMU",
     "origin": "VISAKHAPATNAM",
     "destination": "RAJAMUNDRY",
-    "total_stations": 26,
+    "total_stations": 37,
     "route": [
       {
         "station_code": "VSKP",
@@ -600026,7 +600026,7 @@
     "train_name": "RJY BZA MEMU",
     "origin": "RAJAMUNDRY",
     "destination": "VIJAYAWADA JN",
-    "total_stations": 25,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "RJY",
@@ -600336,7 +600336,7 @@
     "train_name": "BZA RJY MEMU",
     "origin": "VIJAYAWADA JN",
     "destination": "RAJAMUNDRY",
-    "total_stations": 25,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "BZA",
@@ -605518,7 +605518,7 @@
     "train_name": "TATA KGP MEMU",
     "origin": "TATANAGAR JN",
     "destination": "KHARAGPUR JN",
-    "total_stations": 19,
+    "total_stations": 21,
     "route": [
       {
         "station_code": "TATA",
@@ -631047,7 +631047,7 @@
     "train_name": "BBS BAM MEMU",
     "origin": "BHUBANESWAR",
     "destination": "BRAHMAPUR",
-    "total_stations": 27,
+    "total_stations": 29,
     "route": [
       {
         "station_code": "BBS",
@@ -631333,7 +631333,7 @@
     "train_name": "BAM BBS MEMU",
     "origin": "BRAHMAPUR",
     "destination": "BHUBANESWAR",
-    "total_stations": 27,
+    "total_stations": 29,
     "route": [
       {
         "station_code": "BAM",
@@ -632889,7 +632889,7 @@
     "train_name": "BBS PSA MEMU",
     "origin": "BHUBANESWAR",
     "destination": "PALASA",
-    "total_stations": 34,
+    "total_stations": 38,
     "route": [
       {
         "station_code": "BBS",
@@ -633256,7 +633256,7 @@
     "train_name": "PSA BBS MEMU",
     "origin": "PALASA",
     "destination": "BHUBANESWAR",
-    "total_stations": 34,
+    "total_stations": 38,
     "route": [
       {
         "station_code": "PSA",
@@ -635621,7 +635621,7 @@
     "train_name": "CTC GNPR MEMU",
     "origin": "CUTTACK",
     "destination": "GUNUPUR",
-    "total_stations": 43,
+    "total_stations": 40,
     "route": [
       {
         "station_code": "CTC",
@@ -636006,7 +636006,7 @@
     "train_name": "GNPR CTC MEMU",
     "origin": "GUNUPUR",
     "destination": "CUTTACK",
-    "total_stations": 43,
+    "total_stations": 40,
     "route": [
       {
         "station_code": "IPM",
@@ -642623,7 +642623,7 @@
     "train_name": "R DURG MEMU",
     "origin": "RAIPUR JN",
     "destination": "DURG",
-    "total_stations": 9,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "R",
@@ -642810,7 +642810,7 @@
     "train_name": "DURG R MEMU",
     "origin": "DURG",
     "destination": "RAIPUR JN",
-    "total_stations": 10,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "DURG",
@@ -642997,7 +642997,7 @@
     "train_name": "R DURG MEMU",
     "origin": "RAIPUR JN",
     "destination": "DURG",
-    "total_stations": 10,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "R",
@@ -643184,7 +643184,7 @@
     "train_name": "DURG R MEMU",
     "origin": "DURG",
     "destination": "RAIPUR JN",
-    "total_stations": 10,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "DURG",
@@ -643371,7 +643371,7 @@
     "train_name": "R DGG MEMU",
     "origin": "RAIPUR JN",
     "destination": "DONGARGARH",
-    "total_stations": 18,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "R",
@@ -643629,7 +643629,7 @@
     "train_name": "DGG BSP MEMU",
     "origin": "DONGARGARH",
     "destination": "BILASPUR JN",
-    "total_stations": 32,
+    "total_stations": 46,
     "route": [
       {
         "station_code": "DGG",
@@ -644173,7 +644173,7 @@
     "train_name": "DURG R MEMU",
     "origin": "DURG",
     "destination": "RAIPUR JN",
-    "total_stations": 10,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "DURG",
@@ -644360,7 +644360,7 @@
     "train_name": "R DGG MEMU",
     "origin": "RAIPUR JN",
     "destination": "DONGARGARH",
-    "total_stations": 18,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "R",
@@ -644619,7 +644619,7 @@
     "train_name": "DGG R MEMU",
     "origin": "DONGARGARH",
     "destination": "RAIPUR JN",
-    "total_stations": 17,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "DGG",
@@ -645267,7 +645267,7 @@
     "train_name": "NITR BTC MEMU",
     "origin": "NSC BOSE ITWARI",
     "destination": "BALAGHAT JN",
-    "total_stations": 29,
+    "total_stations": 25,
     "route": [
       {
         "station_code": "ITR",
@@ -645517,7 +645517,7 @@
     "train_name": "BTC NITR MEMU",
     "origin": "BALAGHAT JN",
     "destination": "NSC BOSE ITWARI",
-    "total_stations": 29,
+    "total_stations": 25,
     "route": [
       {
         "station_code": "BTC",
@@ -645944,7 +645944,7 @@
     "train_name": "R DURG MEMU",
     "origin": "RAIPUR JN",
     "destination": "DURG",
-    "total_stations": 10,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "R",
@@ -646131,7 +646131,7 @@
     "train_name": "DURG R MEMU",
     "origin": "DURG",
     "destination": "RAIPUR JN",
-    "total_stations": 7,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "DURG",
@@ -646477,7 +646477,7 @@
     "train_name": "R DGG MEMU",
     "origin": "RAIPUR JN",
     "destination": "DONGARGARH",
-    "total_stations": 17,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "R",
@@ -646839,7 +646839,7 @@
     "train_name": "G R MEMU",
     "origin": "GONDIA JN",
     "destination": "RAIPUR JN",
-    "total_stations": 25,
+    "total_stations": 34,
     "route": [
       {
         "station_code": "G",
@@ -647170,7 +647170,7 @@
     "train_name": "R DURG MEMU",
     "origin": "RAIPUR JN",
     "destination": "DURG",
-    "total_stations": 9,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "R",
@@ -647357,7 +647357,7 @@
     "train_name": "DURG R MEMU",
     "origin": "DURG",
     "destination": "RAIPUR JN",
-    "total_stations": 9,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "DURG",
@@ -647864,7 +647864,7 @@
     "train_name": "R DGG MEMU",
     "origin": "RAIPUR JN",
     "destination": "DONGARGARH",
-    "total_stations": 17,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "R",
@@ -648123,7 +648123,7 @@
     "train_name": "DGG R MEMU",
     "origin": "DONGARGARH",
     "destination": "RAIPUR JN",
-    "total_stations": 17,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "DGG",
@@ -651482,7 +651482,7 @@
     "train_name": "BSP KTE MEMU",
     "origin": "BILASPUR JN",
     "destination": "KATNI",
-    "total_stations": 37,
+    "total_stations": 41,
     "route": [
       {
         "station_code": "BSP",
@@ -651876,7 +651876,7 @@
     "train_name": "KTE BSP MEMU",
     "origin": "KATNI",
     "destination": "BILASPUR JN",
-    "total_stations": 37,
+    "total_stations": 41,
     "route": [
       {
         "station_code": "KTE",
@@ -653097,7 +653097,7 @@
     "train_name": "RTK NITR MEMU",
     "origin": "RAMTEK",
     "destination": "NSC BOSE ITWARI",
-    "total_stations": 7,
+    "total_stations": 9,
     "route": [
       {
         "station_code": "RTK",
@@ -653203,7 +653203,7 @@
     "train_name": "NITR RTK MEMU",
     "origin": "NSC BOSE ITWARI",
     "destination": "RAMTEK",
-    "total_stations": 7,
+    "total_stations": 9,
     "route": [
       {
         "station_code": "NGP",
@@ -679634,7 +679634,7 @@
     "train_name": "SUR GDG PASS",
     "origin": "SOLAPUR JN",
     "destination": "GADAG JN",
-    "total_stations": 39,
+    "total_stations": 45,
     "route": [
       {
         "station_code": "SUR",
@@ -680052,7 +680052,7 @@
     "train_name": "GDG SUR PASS",
     "origin": "GADAG JN",
     "destination": "SOLAPUR JN",
-    "total_stations": 32,
+    "total_stations": 45,
     "route": [
       {
         "station_code": "GDG",
@@ -682086,7 +682086,7 @@
     "train_name": "PUNE DD DEMU",
     "origin": "PUNE JN",
     "destination": "DAUND JN",
-    "total_stations": 11,
+    "total_stations": 38,
     "route": [
       {
         "station_code": "PUNE",
@@ -682452,7 +682452,7 @@
     "train_name": "PUNE PLLD DEMU",
     "origin": "PUNE JN",
     "destination": "PHALTAN",
-    "total_stations": 8,
+    "total_stations": 38,
     "route": [
       {
         "station_code": "PUNE",
@@ -682818,7 +682818,7 @@
     "train_name": "PLLD PUNE DEMU",
     "origin": "PHALTAN",
     "destination": "PUNE JN",
-    "total_stations": 8,
+    "total_stations": 38,
     "route": [
       {
         "station_code": "SUR",
@@ -683184,7 +683184,7 @@
     "train_name": "LNN PLLD DEMU",
     "origin": "LONAND JN",
     "destination": "PHALTAN",
-    "total_stations": 4,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "MRJ",
@@ -683280,7 +683280,7 @@
     "train_name": "PLLD LNN DEMU",
     "origin": "PHALTAN",
     "destination": "LONAND JN",
-    "total_stations": 4,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "KOP",
@@ -683732,7 +683732,7 @@
     "train_name": "KWV MRJ DEMU",
     "origin": "KURDUVADI",
     "destination": "MIRAJ JN",
-    "total_stations": 15,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "MRJ",
@@ -683829,7 +683829,7 @@
     "train_name": "MRJ KWV DEMU",
     "origin": "MIRAJ JN",
     "destination": "KURDUVADI",
-    "total_stations": 15,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "KOP",
@@ -683926,7 +683926,7 @@
     "train_name": "STR KOP DEMU",
     "origin": "SATARA",
     "destination": "C SHAHUMHARAJ T",
-    "total_stations": 24,
+    "total_stations": 10,
     "route": [
       {
         "station_code": "SLI",
@@ -684041,7 +684041,7 @@
     "train_name": "KOP STR DEMU",
     "origin": "C SHAHUMHARAJ T",
     "destination": "SATARA",
-    "total_stations": 24,
+    "total_stations": 10,
     "route": [
       {
         "station_code": "KOP",
@@ -684156,7 +684156,7 @@
     "train_name": "MRJ KOP DEMU",
     "origin": "MIRAJ JN",
     "destination": "C SHAHUMHARAJ T",
-    "total_stations": 6,
+    "total_stations": 21,
     "route": [
       {
         "station_code": "PUNE",
@@ -684370,7 +684370,7 @@
     "train_name": "KOP MRJ DEMU",
     "origin": "C SHAHUMHARAJ T",
     "destination": "MIRAJ JN",
-    "total_stations": 6,
+    "total_stations": 21,
     "route": [
       {
         "station_code": "STR",
@@ -684751,7 +684751,7 @@
     "train_name": "MRJ KOP DEMU",
     "origin": "MIRAJ JN",
     "destination": "C SHAHUMHARAJ T",
-    "total_stations": 6,
+    "total_stations": 25,
     "route": [
       {
         "station_code": "STR",
@@ -685001,7 +685001,7 @@
     "train_name": "KOP SLI DEMU",
     "origin": "C SHAHUMHARAJ T",
     "destination": "SANGLI",
-    "total_stations": 9,
+    "total_stations": 25,
     "route": [
       {
         "station_code": "KOP",
@@ -702535,7 +702535,7 @@
     "train_name": "PBH LKO DEMU",
     "origin": "MA BELHADEVI PRATAPGARH JN",
     "destination": "LUCKNOW NR",
-    "total_stations": 25,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "PBH",
@@ -702791,7 +702791,7 @@
     "train_name": "LKO PBH DEMU",
     "origin": "LUCKNOW NR",
     "destination": "MA BELHADEVI PRATAPGARH JN",
-    "total_stations": 25,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "LKO",
@@ -714322,7 +714322,7 @@
     "train_name": "HSR JU DMU",
     "origin": "HISAR",
     "destination": "JODHPUR JN",
-    "total_stations": 49,
+    "total_stations": 54,
     "route": [
       {
         "station_code": "HSR",
@@ -719449,7 +719449,7 @@
     "train_name": "PTK MCTM DEMU",
     "origin": "PATHANKOT",
     "destination": "MTYR C TUSHAR MAHAJAN",
-    "total_stations": 19,
+    "total_stations": 21,
     "route": [
       {
         "station_code": "PTK",
@@ -719663,7 +719663,7 @@
     "train_name": "MCTM PTK DEMU",
     "origin": "MTYR C TUSHAR MAHAJAN",
     "destination": "PATHANKOT",
-    "total_stations": 19,
+    "total_stations": 21,
     "route": [
       {
         "station_code": "UHP",
@@ -728473,7 +728473,7 @@
     "train_name": "UMB DLPC DEMU",
     "origin": "AMBALA CANT JN",
     "destination": "DAULATPUR CHOWK",
-    "total_stations": 25,
+    "total_stations": 30,
     "route": [
       {
         "station_code": "UMB",
@@ -728768,7 +728768,7 @@
     "train_name": "DLPC UMB DEMU",
     "origin": "DAULATPUR CHOWK",
     "destination": "AMBALA CANT JN",
-    "total_stations": 24,
+    "total_stations": 30,
     "route": [
       {
         "station_code": "DLPC",
@@ -730841,7 +730841,7 @@
     "train_name": "THE JEA DEMU",
     "origin": "THAWE JN",
     "destination": "NAKAHA JUNGLE",
-    "total_stations": 25,
+    "total_stations": 39,
     "route": [
       {
         "station_code": "MAU",
@@ -731216,7 +731216,7 @@
     "train_name": "GKP THE DEMU",
     "origin": "GORAKHPUR JN",
     "destination": "THAWE JN",
-    "total_stations": 24,
+    "total_stations": 39,
     "route": [
       {
         "station_code": "ALY",
@@ -731591,7 +731591,7 @@
     "train_name": "JEA GD DEMU",
     "origin": "NAKAHA JUNGLE",
     "destination": "GONDA JN",
-    "total_stations": 35,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "MUV",
@@ -732743,7 +732743,7 @@
     "train_name": "JEA NTV DEMU",
     "origin": "NAKAHA JUNGLE",
     "destination": "NAUTANWA",
-    "total_stations": 18,
+    "total_stations": 34,
     "route": [
       {
         "station_code": "GCT",
@@ -733073,7 +733073,7 @@
     "train_name": "NTV GKP DEMU",
     "origin": "NAUTANWA",
     "destination": "GORAKHPUR JN",
-    "total_stations": 19,
+    "total_stations": 34,
     "route": [
       {
         "station_code": "PYG",
@@ -740081,7 +740081,7 @@
     "train_name": "JYG RXL DEMU",
     "origin": "JAYNAGAR",
     "destination": "RAXAUL JN",
-    "total_stations": 13,
+    "total_stations": 39,
     "route": [
       {
         "station_code": "RXL",
@@ -740457,7 +740457,7 @@
     "train_name": "RXL JYG DEMU",
     "origin": "RAXAUL JN",
     "destination": "JAYNAGAR",
-    "total_stations": 12,
+    "total_stations": 39,
     "route": [
       {
         "station_code": "PPTA",
@@ -758396,7 +758396,7 @@
     "train_name": "GHY HBN DEMU",
     "origin": "GUWAHATI",
     "destination": "HAIBARGAON",
-    "total_stations": 9,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "GHY",
@@ -758627,7 +758627,7 @@
     "train_name": "HBN GHY DEMU",
     "origin": "HAIBARGAON",
     "destination": "GUWAHATI",
-    "total_stations": 9,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "HBN",
@@ -758856,7 +758856,7 @@
     "train_name": "GHY SHTT DEMU",
     "origin": "GUWAHATI",
     "destination": "SILGHAT TOWN",
-    "total_stations": 18,
+    "total_stations": 29,
     "route": [
       {
         "station_code": "GHY",
@@ -759142,7 +759142,7 @@
     "train_name": "SHTT GHY DEMU",
     "origin": "SILGHAT TOWN",
     "destination": "GUWAHATI",
-    "total_stations": 18,
+    "total_stations": 29,
     "route": [
       {
         "station_code": "SHTT",
@@ -760180,7 +760180,7 @@
     "train_name": "SGUJ DBB DEMU",
     "origin": "SILIGURI JN",
     "destination": "DHUBRI",
-    "total_stations": 21,
+    "total_stations": 40,
     "route": [
       {
         "station_code": "SGUJ",
@@ -765943,7 +765943,7 @@
     "train_name": "LWR DED DEMU",
     "origin": "ALNAVAR JN",
     "destination": "DANDELI",
-    "total_stations": 2,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "BNC",
@@ -766126,7 +766126,7 @@
     "train_name": "DED LWR DEMU",
     "origin": "DANDELI",
     "destination": "ALNAVAR JN",
-    "total_stations": 2,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "KQZ",
@@ -766309,7 +766309,7 @@
     "train_name": "BNC BWT DEMU",
     "origin": "BANGALORE CANT",
     "destination": "BANGARAPET",
-    "total_stations": 10,
+    "total_stations": 16,
     "route": [
       {
         "station_code": "BNC",
@@ -766982,7 +766982,7 @@
     "train_name": "SBC KQZ DEMU",
     "origin": "KSR BANGALORE CY JN",
     "destination": "KOLAR",
-    "total_stations": 24,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "SBC",
@@ -767229,7 +767229,7 @@
     "train_name": "KQZ BNC DEMU",
     "origin": "KOLAR",
     "destination": "BANGALORE CANT",
-    "total_stations": 23,
+    "total_stations": 26,
     "route": [
       {
         "station_code": "KQZ",
@@ -767476,7 +767476,7 @@
     "train_name": "SBC DPJ DEMU",
     "origin": "KSR BANGALORE CY JN",
     "destination": "DHARMAPURI",
-    "total_stations": 15,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "SBC",
@@ -767651,7 +767651,7 @@
     "train_name": "DPJ SBC DEMU",
     "origin": "DHARMAPURI",
     "destination": "KSR BANGALORE CY JN",
-    "total_stations": 15,
+    "total_stations": 18,
     "route": [
       {
         "station_code": "DPJ",
@@ -771552,7 +771552,7 @@
     "train_name": "VLNK TPJ DEMU",
     "origin": "VELANKANNI",
     "destination": "TIRUCHCHIRAPALI",
-    "total_stations": 26,
+    "total_stations": 17,
     "route": [
       {
         "station_code": "MV",
@@ -771730,7 +771730,7 @@
     "train_name": "TPJ VLNK DEMU",
     "origin": "TIRUCHCHIRAPALI",
     "destination": "VELANKANNI",
-    "total_stations": 26,
+    "total_stations": 17,
     "route": [
       {
         "station_code": "TJ",
@@ -776274,7 +776274,7 @@
     "train_name": "GTL RC DEMU",
     "origin": "GUNTAKAL JN",
     "destination": "RAICHUR",
-    "total_stations": 11,
+    "total_stations": 37,
     "route": [
       {
         "station_code": "BZA",
@@ -776632,7 +776632,7 @@
     "train_name": "RC GTL DEMU",
     "origin": "RAICHUR",
     "destination": "GUNTAKAL JN",
-    "total_stations": 11,
+    "total_stations": 37,
     "route": [
       {
         "station_code": "NS",
@@ -776990,7 +776990,7 @@
     "train_name": "GTL DHNE DEMU",
     "origin": "GUNTAKAL JN",
     "destination": "DHONE",
-    "total_stations": 8,
+    "total_stations": 36,
     "route": [
       {
         "station_code": "BZA",
@@ -777338,7 +777338,7 @@
     "train_name": "KRNT GTL DEMU",
     "origin": "KURNOOL CITY",
     "destination": "GUNTAKAL JN",
-    "total_stations": 14,
+    "total_stations": 36,
     "route": [
       {
         "station_code": "NS",
@@ -777765,7 +777765,7 @@
     "train_name": "GY DHNE DEMU",
     "origin": "GOOTY JN",
     "destination": "DHONE",
-    "total_stations": 6,
+    "total_stations": 29,
     "route": [
       {
         "station_code": "BVRM",
@@ -778051,7 +778051,7 @@
     "train_name": "DHNE KRNT DEMU",
     "origin": "DHONE",
     "destination": "KURNOOL CITY",
-    "total_stations": 7,
+    "total_stations": 22,
     "route": [
       {
         "station_code": "BZA",
@@ -778273,7 +778273,7 @@
     "train_name": "MTM BZA DMU",
     "origin": "MACHILIPATNAM",
     "destination": "VIJAYAWADA JN",
-    "total_stations": 10,
+    "total_stations": 22,
     "route": [
       {
         "station_code": "MTM",
@@ -778981,7 +778981,7 @@
     "train_name": "RU NDL DEMU",
     "origin": "RENIGUNTA JN",
     "destination": "NANDYAL",
-    "total_stations": 19,
+    "total_stations": 22,
     "route": [
       {
         "station_code": "MTM",
@@ -779632,7 +779632,7 @@
     "train_name": "BZA MTM DMU",
     "origin": "VIJAYAWADA JN",
     "destination": "MACHILIPATNAM",
-    "total_stations": 18,
+    "total_stations": 22,
     "route": [
       {
         "station_code": "BZA",
@@ -780094,7 +780094,7 @@
     "train_name": "MTM BZA DMU",
     "origin": "MACHILIPATNAM",
     "destination": "VIJAYAWADA JN",
-    "total_stations": 18,
+    "total_stations": 22,
     "route": [
       {
         "station_code": "MTM",
@@ -780448,7 +780448,7 @@
     "train_name": "BZA GNT DMU",
     "origin": "VIJAYAWADA JN",
     "destination": "GUNTUR JN",
-    "total_stations": 6,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "BZA",
@@ -781357,7 +781357,7 @@
     "train_name": "GNT BZA DMU",
     "origin": "GUNTUR JN",
     "destination": "VIJAYAWADA JN",
-    "total_stations": 6,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "GNT",
@@ -781442,7 +781442,7 @@
     "train_name": "BZA BVRM DMU",
     "origin": "VIJAYAWADA JN",
     "destination": "BHIMAVARAM JN",
-    "total_stations": 24,
+    "total_stations": 29,
     "route": [
       {
         "station_code": "BZA",
@@ -784896,7 +784896,7 @@
     "train_name": "KRMR SRUR DMU",
     "origin": "KARIMNAGAR",
     "destination": "SIRPUR TOWN",
-    "total_stations": 14,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "KRMR",
@@ -785080,7 +785080,7 @@
     "train_name": "SRUR KRMR DMU",
     "origin": "SIRPUR TOWN",
     "destination": "KARIMNAGAR",
-    "total_stations": 14,
+    "total_stations": 19,
     "route": [
       {
         "station_code": "SRUR",
@@ -785712,7 +785712,7 @@
     "train_name": "BZA MTM DEMU",
     "origin": "VIJAYAWADA JN",
     "destination": "MACHILIPATNAM",
-    "total_stations": 18,
+    "total_stations": 22,
     "route": [
       {
         "station_code": "BZA",
@@ -785923,7 +785923,7 @@
     "train_name": "MTM BZA DEMU",
     "origin": "MACHILIPATNAM",
     "destination": "VIJAYAWADA JN",
-    "total_stations": 17,
+    "total_stations": 22,
     "route": [
       {
         "station_code": "MTM",
@@ -786134,7 +786134,7 @@
     "train_name": "BZA NS DMU",
     "origin": "VIJAYAWADA JN",
     "destination": "NARASAPUR",
-    "total_stations": 26,
+    "total_stations": 37,
     "route": [
       {
         "station_code": "BZA",
@@ -787166,7 +787166,7 @@
     "train_name": "BZA MTM DEMU",
     "origin": "VIJAYAWADA JN",
     "destination": "MACHILIPATNAM",
-    "total_stations": 16,
+    "total_stations": 22,
     "route": [
       {
         "station_code": "BZA",
@@ -787377,7 +787377,7 @@
     "train_name": "MTM BZA DEMU",
     "origin": "MACHILIPATNAM",
     "destination": "VIJAYAWADA JN",
-    "total_stations": 16,
+    "total_stations": 22,
     "route": [
       {
         "station_code": "MTM",
@@ -789798,7 +789798,7 @@
     "train_name": "NS GNT DMU",
     "origin": "NARASAPUR",
     "destination": "GUNTUR JN",
-    "total_stations": 36,
+    "total_stations": 44,
     "route": [
       {
         "station_code": "NS",
@@ -800439,7 +800439,7 @@
     "train_name": "J SNSI DEMU",
     "origin": "JALNA",
     "destination": "SAINAGAR SHIRDI",
-    "total_stations": 19,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "J",
@@ -800695,7 +800695,7 @@
     "train_name": "SNSI J DEMU",
     "origin": "SAINAGAR SHIRDI",
     "destination": "JALNA",
-    "total_stations": 19,
+    "total_stations": 27,
     "route": [
       {
         "station_code": "SNSI",
@@ -812399,7 +812399,7 @@
     "train_name": "R AAGH DEMU",
     "origin": "RAIPUR JN",
     "destination": "ANTAGARH",
-    "total_stations": 24,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "R",
@@ -812721,7 +812721,7 @@
     "train_name": "AAGH R DEMU",
     "origin": "ANTAGARH",
     "destination": "RAIPUR JN",
-    "total_stations": 24,
+    "total_stations": 33,
     "route": [
       {
         "station_code": "KETI",
@@ -815852,7 +815852,7 @@
     "train_name": "DADN RTM DEMU",
     "origin": "DR AMBEDKAR NGR",
     "destination": "RATLAM JN",
-    "total_stations": 21,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "DADN",
@@ -816093,7 +816093,7 @@
     "train_name": "RTM DADN DEMU",
     "origin": "RATLAM JN",
     "destination": "DR AMBEDKAR NGR",
-    "total_stations": 21,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "RTM",
@@ -816334,7 +816334,7 @@
     "train_name": "DADN INDB DEMU",
     "origin": "DR AMBEDKAR NGR",
     "destination": "INDORE JN BG",
-    "total_stations": 7,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "DADN",
@@ -816431,7 +816431,7 @@
     "train_name": "INDB DADN DEMU",
     "origin": "INDORE JN BG",
     "destination": "DR AMBEDKAR NGR",
-    "total_stations": 7,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "INDB",
@@ -816528,7 +816528,7 @@
     "train_name": "DADN RTM DEMU",
     "origin": "DR AMBEDKAR NGR",
     "destination": "RATLAM JN",
-    "total_stations": 21,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "DADN",
@@ -816769,7 +816769,7 @@
     "train_name": "RTM DADN DEMU",
     "origin": "RATLAM JN",
     "destination": "DR AMBEDKAR NGR",
-    "total_stations": 21,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "RTM",
@@ -817010,7 +817010,7 @@
     "train_name": "DADN INDB DEMU",
     "origin": "DR AMBEDKAR NGR",
     "destination": "INDORE JN BG",
-    "total_stations": 7,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "DADN",
@@ -817107,7 +817107,7 @@
     "train_name": "INDB DADN DEMU",
     "origin": "INDORE JN BG",
     "destination": "DR AMBEDKAR NGR",
-    "total_stations": 7,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "INDB",
@@ -817204,7 +817204,7 @@
     "train_name": "DADN RTM DEMU",
     "origin": "DR AMBEDKAR NGR",
     "destination": "RATLAM JN",
-    "total_stations": 21,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "DADN",
@@ -817445,7 +817445,7 @@
     "train_name": "RTM DADN DEMU",
     "origin": "RATLAM JN",
     "destination": "DR AMBEDKAR NGR",
-    "total_stations": 21,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "RTM",
@@ -817686,7 +817686,7 @@
     "train_name": "DADN INDB DMU",
     "origin": "DR AMBEDKAR NGR",
     "destination": "INDORE JN BG",
-    "total_stations": 6,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "DADN",
@@ -817771,7 +817771,7 @@
     "train_name": "INDB DADN DMU",
     "origin": "INDORE JN BG",
     "destination": "DR AMBEDKAR NGR",
-    "total_stations": 6,
+    "total_stations": 8,
     "route": [
       {
         "station_code": "INDB",
@@ -817856,7 +817856,7 @@
     "train_name": "DADN RTM DEMU",
     "origin": "DR AMBEDKAR NGR",
     "destination": "RATLAM JN",
-    "total_stations": 21,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "DADN",
@@ -820775,7 +820775,7 @@
     "train_name": "SBIB MSH DEMU",
     "origin": "SABARMATI BG",
     "destination": "MAHESANA JN",
-    "total_stations": 9,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "SBIB",
@@ -821007,7 +821007,7 @@
     "train_name": "MSH ADI DEMU",
     "origin": "MAHESANA JN",
     "destination": "SABARMATI BG",
-    "total_stations": 9,
+    "total_stations": 23,
     "route": [
       {
         "station_code": "MSH",
@@ -821239,7 +821239,7 @@
     "train_name": "SBIB PTN DEMU",
     "origin": "SABARMATI BG",
     "destination": "PATAN",
-    "total_stations": 13,
+    "total_stations": 30,
     "route": [
       {
         "station_code": "SBIB",
@@ -821534,7 +821534,7 @@
     "train_name": "PTN SBIB DEMU",
     "origin": "PATAN",
     "destination": "SABARMATI BG",
-    "total_stations": 13,
+    "total_stations": 30,
     "route": [
       {
         "station_code": "PTN",
@@ -821829,7 +821829,7 @@
     "train_name": "SBIB PTN DEMU",
     "origin": "SABARMATI BG",
     "destination": "PATAN",
-    "total_stations": 13,
+    "total_stations": 30,
     "route": [
       {
         "station_code": "SBIB",
@@ -822123,7 +822123,7 @@
     "train_name": "PTN SBIB DEMU",
     "origin": "PATAN",
     "destination": "SABARMATI BG",
-    "total_stations": 13,
+    "total_stations": 30,
     "route": [
       {
         "station_code": "PTN",
@@ -825683,7 +825683,7 @@
     "train_name": "AII GGC DEMU",
     "origin": "AJMER JN",
     "destination": "GANGAPUR CITY",
-    "total_stations": 32,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "AII",
@@ -825923,7 +825923,7 @@
     "train_name": "GGC AII DEMU",
     "origin": "GANGAPUR CITY",
     "destination": "AJMER JN",
-    "total_stations": 34,
+    "total_stations": 24,
     "route": [
       {
         "station_code": "JP",

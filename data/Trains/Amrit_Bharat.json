@@ -4,7 +4,7 @@
     "train_name": "APDJ AMRITBHARAT",
     "origin": "PANVEL",
     "destination": "ALIPUR DUAR JN",
-    "total_stations": 37,
+    "total_stations": 378,
     "route": [
       {
         "station_code": "PNVL",
@@ -3425,7 +3425,7 @@
     "train_name": "PNVL AMRITBHARAT",
     "origin": "ALIPUR DUAR JN",
     "destination": "PANVEL",
-    "total_stations": 37,
+    "total_stations": 378,
     "route": [
       {
         "station_code": "APDJ",
@@ -6846,7 +6846,7 @@
     "train_name": "MFP AMRITBHARAT",
     "origin": "CHARLAPALLI",
     "destination": "MUZAFFARPUR JN",
-    "total_stations": 23,
+    "total_stations": 276,
     "route": [
       {
         "station_code": "CHZ",
@@ -9349,7 +9349,7 @@
     "train_name": "KYQ AMRITBHARAT",
     "origin": "CHARLAPALLI",
     "destination": "KAMAKHYA",
-    "total_stations": 43,
+    "total_stations": 450,
     "route": [
       {
         "station_code": "CHZ",
@@ -13417,7 +13417,7 @@
     "train_name": "MAJN AMRITBHARAT",
     "origin": "NAGERCOIL JN",
     "destination": "MANGALORE JN",
-    "total_stations": 21,
+    "total_stations": 135,
     "route": [
       {
         "station_code": "NCJ",
@@ -14651,7 +14651,7 @@
     "train_name": "NCJ AMRITBHARAT",
     "origin": "CHARLAPALLI",
     "destination": "NAGERCOIL JN",
-    "total_stations": 32,
+    "total_stations": 257,
     "route": [
       {
         "station_code": "CHZ",
@@ -16982,7 +16982,7 @@
     "train_name": "APDJ AMRITBHARAT",
     "origin": "SMVT BENGALURU",
     "destination": "ALIPUR DUAR JN",
-    "total_stations": 45,
+    "total_stations": 477,
     "route": [
       {
         "station_code": "SMVB",
@@ -21294,7 +21294,7 @@
     "train_name": "SHM AMRITBHARAT",
     "origin": "CHARLAPALLI",
     "destination": "SHALIMAR",
-    "total_stations": 24,
+    "total_stations": 280,
     "route": [
       {
         "station_code": "CHZ",
@@ -23832,7 +23832,7 @@
     "train_name": "CHZ AMRITBHARAT",
     "origin": "SHALIMAR",
     "destination": "CHARLAPALLI",
-    "total_stations": 23,
+    "total_stations": 259,
     "route": [
       {
         "station_code": "SHM",
@@ -26181,7 +26181,7 @@
     "train_name": "BNRS AMRITBHARAT",
     "origin": "HADAPSAR",
     "destination": "BANARAS",
-    "total_stations": 20,
+    "total_stations": 244,
     "route": [
       {
         "station_code": "HDP",
@@ -28907,7 +28907,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "SAHARSA JN",
     "destination": "CHHEHARTA",
-    "total_stations": 34,
+    "total_stations": 252,
     "route": [
       {
         "station_code": "SHC",
@@ -31194,7 +31194,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "CHHEHARTA",
     "destination": "SAHARSA JN",
-    "total_stations": 34,
+    "total_stations": 255,
     "route": [
       {
         "station_code": "CIA",
@@ -33508,7 +33508,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "NEW JALPAIGURI",
     "destination": "AMRITSAR JN",
-    "total_stations": 37,
+    "total_stations": 349,
     "route": [
       {
         "station_code": "NJP",
@@ -36667,7 +36667,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "AMRITSAR JN",
     "destination": "NEW JALPAIGURI",
-    "total_stations": 37,
+    "total_stations": 350,
     "route": [
       {
         "station_code": "ASR",
@@ -39835,7 +39835,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "CHHAPRA JN",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 18,
+    "total_stations": 158,
     "route": [
       {
         "station_code": "CPR",
@@ -41277,7 +41277,7 @@
     "train_name": "AMRIT BHARA EXP",
     "origin": "ANAND VIHAR TRM",
     "destination": "CHHAPRA JN",
-    "total_stations": 18,
+    "total_stations": 158,
     "route": [
       {
         "station_code": "ANVT",
@@ -42719,7 +42719,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "MUZAFFARPUR JN",
     "destination": "CHARLAPALLI",
-    "total_stations": 23,
+    "total_stations": 276,
     "route": [
       {
         "station_code": "MFP",
@@ -45222,7 +45222,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "KAMAKHYA",
     "destination": "ROHTAK JN",
-    "total_stations": 31,
+    "total_stations": 339,
     "route": [
       {
         "station_code": "KYQ",
@@ -48292,7 +48292,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "ROHTAK JN",
     "destination": "KAMAKHYA",
-    "total_stations": 31,
+    "total_stations": 341,
     "route": [
       {
         "station_code": "ROK",
@@ -51380,7 +51380,7 @@
     "train_name": "CHZ AMRIT BHARAT",
     "origin": "KAMAKHYA",
     "destination": "CHARLAPALLI",
-    "total_stations": 43,
+    "total_stations": 439,
     "route": [
       {
         "station_code": "KYQ",
@@ -55349,7 +55349,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "DIBRUGARH",
     "destination": "GOMATI NAGAR",
-    "total_stations": 42,
+    "total_stations": 313,
     "route": [
       {
         "station_code": "DBRG",
@@ -58185,7 +58185,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "GOMATI NAGAR",
     "destination": "DIBRUGARH",
-    "total_stations": 42,
+    "total_stations": 312,
     "route": [
       {
         "station_code": "GTNR",
@@ -61012,7 +61012,7 @@
     "train_name": "SRC AMRIT BHARAT",
     "origin": "TAMBARAM",
     "destination": "SANTRAGACHI JN",
-    "total_stations": 28,
+    "total_stations": 314,
     "route": [
       {
         "station_code": "TBM",
@@ -63857,7 +63857,7 @@
     "train_name": "TBM AMRIT BHARAT",
     "origin": "SANTRAGACHI JN",
     "destination": "TAMBARAM",
-    "total_stations": 28,
+    "total_stations": 305,
     "route": [
       {
         "station_code": "SRC",
@@ -66965,7 +66965,7 @@
     "train_name": "NCJ AMRIT BHARAT",
     "origin": "MANGALORE JN",
     "destination": "NAGERCOIL JN",
-    "total_stations": 21,
+    "total_stations": 135,
     "route": [
       {
         "station_code": "MAJN",
@@ -68199,7 +68199,7 @@
     "train_name": "CHZ AMRIT BHARAT",
     "origin": "NAGERCOIL JN",
     "destination": "CHARLAPALLI",
-    "total_stations": 32,
+    "total_stations": 261,
     "route": [
       {
         "station_code": "NCJ",
@@ -70566,7 +70566,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "ALIPUR DUAR JN",
     "destination": "SMVT BENGALURU",
-    "total_stations": 45,
+    "total_stations": 467,
     "route": [
       {
         "station_code": "APDJ",
@@ -74788,7 +74788,7 @@
     "train_name": "JBN AMRIT BHARAT",
     "origin": "ERODE JN",
     "destination": "JOGBANI",
-    "total_stations": 51,
+    "total_stations": 495,
     "route": [
       {
         "station_code": "ED",
@@ -79262,7 +79262,7 @@
     "train_name": "AMRIT BHARAT",
     "origin": "JOGBANI",
     "destination": "ERODE JN",
-    "total_stations": 51,
+    "total_stations": 476,
     "route": [
       {
         "station_code": "JBN",
@@ -83565,7 +83565,7 @@
     "train_name": "DHN AMRIT BHARAT",
     "origin": "PODANUR JN",
     "destination": "DHANBAD JN",
-    "total_stations": 36,
+    "total_stations": 336,
     "route": [
       {
         "station_code": "PTJ",
@@ -86607,7 +86607,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "DHANBAD JN",
     "destination": "PODANUR JN",
-    "total_stations": 36,
+    "total_stations": 337,
     "route": [
       {
         "station_code": "DHN",
@@ -89956,7 +89956,7 @@
     "train_name": "BAM AMRIT BHARAT",
     "origin": "UDHNA JN",
     "destination": "BRAHMAPUR",
-    "total_stations": 32,
+    "total_stations": 232,
     "route": [
       {
         "station_code": "UDN",
@@ -92069,7 +92069,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "BRAHMAPUR",
     "destination": "UDHNA JN",
-    "total_stations": 32,
+    "total_stations": 233,
     "route": [
       {
         "station_code": "BAM",
@@ -94191,7 +94191,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "MADAR JN",
     "destination": "DARBHANGA JN",
-    "total_stations": 32,
+    "total_stations": 211,
     "route": [
       {
         "station_code": "MDJN",
@@ -96109,7 +96109,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "DARBHANGA JN",
     "destination": "MADAR JN",
-    "total_stations": 32,
+    "total_stations": 209,
     "route": [
       {
         "station_code": "DBG",
@@ -98009,7 +98009,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "NEW JALPAIGURI",
     "destination": "NAGERCOIL JN",
-    "total_stations": 45,
+    "total_stations": 532,
     "route": [
       {
         "station_code": "NJP",
@@ -102816,7 +102816,7 @@
     "train_name": "NJP AMRIT BHARAT",
     "origin": "NAGERCOIL JN",
     "destination": "NEW JALPAIGURI",
-    "total_stations": 45,
+    "total_stations": 555,
     "route": [
       {
         "station_code": "NCJ",
@@ -107830,7 +107830,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "NEW JALPAIGURI",
     "destination": "TIRUCHCHIRAPALI",
-    "total_stations": 40,
+    "total_stations": 513,
     "route": [
       {
         "station_code": "NJP",
@@ -112466,7 +112466,7 @@
     "train_name": "NJP AMRIT BHARAT",
     "origin": "TIRUCHCHIRAPALI",
     "destination": "NEW JALPAIGURI",
-    "total_stations": 40,
+    "total_stations": 516,
     "route": [
       {
         "station_code": "TPJ",
@@ -117315,7 +117315,7 @@
     "train_name": "AMRIT BHARAT EXP",
     "origin": "BANARAS",
     "destination": "HADAPSAR",
-    "total_stations": 20,
+    "total_stations": 241,
     "route": [
       {
         "station_code": "BNRS",

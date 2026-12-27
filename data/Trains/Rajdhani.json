@@ -374,7 +374,7 @@
     "train_name": "KOLKATA RAJDHNI",
     "origin": "HOWRAH JN",
     "destination": "NEW DELHI",
-    "total_stations": 9,
+    "total_stations": 272,
     "route": [
       {
         "station_code": "HWH",
@@ -2847,7 +2847,7 @@
     "train_name": "KOLKATA RJDHNI",
     "origin": "NEW DELHI",
     "destination": "HOWRAH JN",
-    "total_stations": 9,
+    "total_stations": 273,
     "route": [
       {
         "station_code": "NDLS",
@@ -5329,7 +5329,7 @@
     "train_name": "KOLKATA RJDHNI",
     "origin": "HOWRAH JN",
     "destination": "NEW DELHI",
-    "total_stations": 9,
+    "total_stations": 320,
     "route": [
       {
         "station_code": "HWH",
@@ -8229,7 +8229,7 @@
     "train_name": "KOLKATA  RJDHNI",
     "origin": "NEW DELHI",
     "destination": "HOWRAH JN",
-    "total_stations": 9,
+    "total_stations": 322,
     "route": [
       {
         "station_code": "NDLS",
@@ -11147,7 +11147,7 @@
     "train_name": "RJPB RAJDHANI",
     "origin": "RJNDR NGR BIHAR",
     "destination": "NEW DELHI",
-    "total_stations": 7,
+    "total_stations": 175,
     "route": [
       {
         "station_code": "RJPB",
@@ -12748,7 +12748,7 @@
     "train_name": "RJPB RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "RJNDR NGR BIHAR",
-    "total_stations": 7,
+    "total_stations": 174,
     "route": [
       {
         "station_code": "NDLS",
@@ -14340,7 +14340,7 @@
     "train_name": "RAJDHANI EXP",
     "origin": "SEALDAH",
     "destination": "NEW DELHI",
-    "total_stations": 8,
+    "total_stations": 273,
     "route": [
       {
         "station_code": "SDAH",
@@ -16823,7 +16823,7 @@
     "train_name": "SEALDAH RAJDHNI",
     "origin": "NEW DELHI",
     "destination": "SEALDAH",
-    "total_stations": 8,
+    "total_stations": 273,
     "route": [
       {
         "station_code": "NDLS",
@@ -19306,7 +19306,7 @@
     "train_name": "DBRT NDLS RAJDHANI",
     "origin": "DIBRUGARH",
     "destination": "NEW DELHI",
-    "total_stations": 25,
+    "total_stations": 143,
     "route": [
       {
         "station_code": "DBRG",
@@ -20619,7 +20619,7 @@
     "train_name": "DBRT RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "DIBRUGARH",
-    "total_stations": 25,
+    "total_stations": 407,
     "route": [
       {
         "station_code": "NDLS",
@@ -24308,7 +24308,7 @@
     "train_name": "JAMMU RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "JAMMU TAWI",
-    "total_stations": 5,
+    "total_stations": 99,
     "route": [
       {
         "station_code": "NDLS",
@@ -25225,7 +25225,7 @@
     "train_name": "JAMMU RAJDHANI",
     "origin": "JAMMU TAWI",
     "destination": "NEW DELHI",
-    "total_stations": 5,
+    "total_stations": 98,
     "route": [
       {
         "station_code": "JAT",
@@ -26133,7 +26133,7 @@
     "train_name": "TVC NZM RAJDHANI",
     "origin": "TRIVANDRUM CNTL",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 21,
+    "total_stations": 429,
     "route": [
       {
         "station_code": "TVC",
@@ -30016,7 +30016,7 @@
     "train_name": "TRIVNDRM RJDHNI",
     "origin": "H NIZAMUDDIN",
     "destination": "TRIVANDRUM CNTL",
-    "total_stations": 21,
+    "total_stations": 430,
     "route": [
       {
         "station_code": "NZM",
@@ -33908,7 +33908,7 @@
     "train_name": "RAJDHANI EXP",
     "origin": "CHENNAI CENTRAL",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 10,
+    "total_stations": 320,
     "route": [
       {
         "station_code": "MAS",
@@ -36809,7 +36809,7 @@
     "train_name": "CHENNAI RAJDHNI",
     "origin": "H NIZAMUDDIN",
     "destination": "CHENNAI CENTRAL",
-    "total_stations": 10,
+    "total_stations": 322,
     "route": [
       {
         "station_code": "NZM",
@@ -39728,7 +39728,7 @@
     "train_name": "RAJDHANI EXP",
     "origin": "SECUNDERABAD JN",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 7,
+    "total_stations": 231,
     "route": [
       {
         "station_code": "SC",
@@ -41827,7 +41827,7 @@
     "train_name": "NZM SC RJDHNI",
     "origin": "H NIZAMUDDIN",
     "destination": "SECUNDERABAD JN",
-    "total_stations": 7,
+    "total_stations": 231,
     "route": [
       {
         "station_code": "NZM",
@@ -43926,7 +43926,7 @@
     "train_name": "BSP NDLS RAJ EX",
     "origin": "BILASPUR JN",
     "destination": "NEW DELHI",
-    "total_stations": 10,
+    "total_stations": 229,
     "route": [
       {
         "station_code": "BSP",
@@ -46008,7 +46008,7 @@
     "train_name": "BILASPUR RJDHNI",
     "origin": "NEW DELHI",
     "destination": "BILASPUR JN",
-    "total_stations": 10,
+    "total_stations": 228,
     "route": [
       {
         "station_code": "NDLS",
@@ -48081,7 +48081,7 @@
     "train_name": "RNC NDLS RAJ EXP",
     "origin": "RANCHI",
     "destination": "NEW DELHI",
-    "total_stations": 11,
+    "total_stations": 170,
     "route": [
       {
         "station_code": "RNC",
@@ -49631,7 +49631,7 @@
     "train_name": "NDLS RNC RJDHNI",
     "origin": "NEW DELHI",
     "destination": "RANCHI",
-    "total_stations": 11,
+    "total_stations": 171,
     "route": [
       {
         "station_code": "NDLS",
@@ -51190,7 +51190,7 @@
     "train_name": "MUMBAI RAJDHANI",
     "origin": "MUMBAI CENTRAL",
     "destination": "NEW DELHI",
-    "total_stations": 8,
+    "total_stations": 237,
     "route": [
       {
         "station_code": "MMCT",
@@ -53349,7 +53349,7 @@
     "train_name": "MUMBAI RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 8,
+    "total_stations": 235,
     "route": [
       {
         "station_code": "NDLS",
@@ -55490,7 +55490,7 @@
     "train_name": "AUG KR RAJ EXP",
     "origin": "MUMBAI CENTRAL",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 13,
+    "total_stations": 232,
     "route": [
       {
         "station_code": "MMCT",
@@ -57604,7 +57604,7 @@
     "train_name": "AG KRANTI RJDHN",
     "origin": "H NIZAMUDDIN",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 13,
+    "total_stations": 96,
     "route": [
       {
         "station_code": "NZM",
@@ -58494,7 +58494,7 @@
     "train_name": "SWARNA J RAJ EX",
     "origin": "SABARMATI BG",
     "destination": "NEW DELHI",
-    "total_stations": 10,
+    "total_stations": 163,
     "route": [
       {
         "station_code": "SBIB",
@@ -59987,7 +59987,7 @@
     "train_name": "ADI SJ RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "SABARMATI BG",
-    "total_stations": 10,
+    "total_stations": 162,
     "route": [
       {
         "station_code": "NDLS",
@@ -61471,7 +61471,7 @@
     "train_name": "RNC NDLS RAJ EX",
     "origin": "RANCHI",
     "destination": "NEW DELHI",
-    "total_stations": 8,
+    "total_stations": 192,
     "route": [
       {
         "station_code": "RNC",
@@ -63219,7 +63219,7 @@
     "train_name": "RNC RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "RANCHI",
-    "total_stations": 8,
+    "total_stations": 191,
     "route": [
       {
         "station_code": "NDLS",
@@ -64958,7 +64958,7 @@
     "train_name": "DBRG NDLS RAJEXP",
     "origin": "DIBRUGARH",
     "destination": "NEW DELHI",
-    "total_stations": 24,
+    "total_stations": 398,
     "route": [
       {
         "station_code": "DBRG",
@@ -68564,7 +68564,7 @@
     "train_name": "NDLS DBRG RJDHN",
     "origin": "NEW DELHI",
     "destination": "DIBRUGARH",
-    "total_stations": 24,
+    "total_stations": 396,
     "route": [
       {
         "station_code": "NDLS",
@@ -72152,7 +72152,7 @@
     "train_name": "RAJDHANI EXP",
     "origin": "DIBRUGARH",
     "destination": "NEW DELHI",
-    "total_stations": 25,
+    "total_stations": 367,
     "route": [
       {
         "station_code": "DBRG",
@@ -75476,7 +75476,7 @@
     "train_name": "DBRG RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "DIBRUGARH",
-    "total_stations": 25,
+    "total_stations": 371,
     "route": [
       {
         "station_code": "NDLS",
@@ -78836,7 +78836,7 @@
     "train_name": "RAJDHANI EXP",
     "origin": "SAIRANG",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 20,
+    "total_stations": 449,
     "route": [
       {
         "station_code": "SANG",
@@ -82897,7 +82897,7 @@
     "train_name": "SANG RAJDHANI EXP",
     "origin": "ANAND VIHAR TRM",
     "destination": "SAIRANG",
-    "total_stations": 20,
+    "total_stations": 449,
     "route": [
       {
         "station_code": "ANVT",
@@ -86958,7 +86958,7 @@
     "train_name": "TEJAS RAJ EXP",
     "origin": "BHUBANESWAR",
     "destination": "NEW DELHI",
-    "total_stations": 16,
+    "total_stations": 303,
     "route": [
       {
         "station_code": "BBS",
@@ -89705,7 +89705,7 @@
     "train_name": "BBS TEJAS RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "BHUBANESWAR",
-    "total_stations": 16,
+    "total_stations": 302,
     "route": [
       {
         "station_code": "NDLS",
@@ -92443,7 +92443,7 @@
     "train_name": "RNC NDLS RAJ EXP",
     "origin": "RANCHI",
     "destination": "NEW DELHI",
-    "total_stations": 8,
+    "total_stations": 217,
     "route": [
       {
         "station_code": "RNC",
@@ -94417,7 +94417,7 @@
     "train_name": "NDLS RNC RAJ EXP",
     "origin": "NEW DELHI",
     "destination": "RANCHI",
-    "total_stations": 8,
+    "total_stations": 217,
     "route": [
       {
         "station_code": "NDLS",
@@ -96391,7 +96391,7 @@
     "train_name": "NZM RAJDHANI EXP",
     "origin": "C SHIVAJI TERM MUMBAI",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 10,
+    "total_stations": 241,
     "route": [
       {
         "station_code": "CSMT",
@@ -98586,7 +98586,7 @@
     "train_name": "CSMT RAJDHANI",
     "origin": "H NIZAMUDDIN",
     "destination": "C SHIVAJI TERM MUMBAI",
-    "total_stations": 10,
+    "total_stations": 240,
     "route": [
       {
         "station_code": "NZM",
@@ -100772,7 +100772,7 @@
     "train_name": "MAO NZM RAJDHANI",
     "origin": "MADGAON",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 11,
+    "total_stations": 275,
     "route": [
       {
         "station_code": "MAO",
@@ -103268,7 +103268,7 @@
     "train_name": "NZM MAO RAJDANI",
     "origin": "H NIZAMUDDIN",
     "destination": "MADGAON",
-    "total_stations": 11,
+    "total_stations": 274,
     "route": [
       {
         "station_code": "NZM",
@@ -105755,7 +105755,7 @@
     "train_name": "RAJDHANI EXP",
     "origin": "KSR BANGALORE CY JN",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 16,
+    "total_stations": 339,
     "route": [
       {
         "station_code": "SBC",
@@ -108832,7 +108832,7 @@
     "train_name": "BANGLORE RJDHNI",
     "origin": "H NIZAMUDDIN",
     "destination": "KSR BANGALORE CY JN",
-    "total_stations": 16,
+    "total_stations": 337,
     "route": [
       {
         "station_code": "NZM",
@@ -111891,7 +111891,7 @@
     "train_name": "BBS RAJDHANI EXP",
     "origin": "BHUBANESWAR",
     "destination": "NEW DELHI",
-    "total_stations": 15,
+    "total_stations": 288,
     "route": [
       {
         "station_code": "BBS",
@@ -114504,7 +114504,7 @@
     "train_name": "BUBNESWR RJDHNI",
     "origin": "NEW DELHI",
     "destination": "BHUBANESWAR",
-    "total_stations": 15,
+    "total_stations": 285,
     "route": [
       {
         "station_code": "NDLS",
@@ -117090,7 +117090,7 @@
     "train_name": "BBS RAJDHANI EXP",
     "origin": "BHUBANESWAR",
     "destination": "NEW DELHI",
-    "total_stations": 15,
+    "total_stations": 120,
     "route": [
       {
         "station_code": "BBS",
@@ -118193,7 +118193,7 @@
     "train_name": "BUBNESWR RJDHNI",
     "origin": "NEW DELHI",
     "destination": "BHUBANESWAR",
-    "total_stations": 15,
+    "total_stations": 301,
     "route": [
       {
         "station_code": "NDLS",
