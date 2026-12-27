@@ -24,12 +24,13 @@
       "verified_passenger_gaps_dec2026 (68 active passenger stations, >2 empty fields)",
       "verified_passenger_coords_dec2026 (22 OSM/Wikimapia/centroid pins; MORY district fix)",
       "verified_active_passenger_div_state_dec2026 (44 active passenger stations)",
-      "verified_passenger_districts_dec2026 (149 districts, 19 state fixes, JKTP/PUPU coords, KULA/BSBH/SHIT/SIDP/DND/MNKB fixes, 41 operational codes + KMLK)"
+      "verified_passenger_districts_dec2026 (149 districts, 19 state fixes, JKTP/PUPU coords, KULA/BSBH/SHIT/SIDP/DND/MNKB fixes, 41 operational codes + KMLK)",
+      "verified_zone_state_district_dec2026 (CHO zone=WR; 8 states; 59 districts; RYSI/SSDP phantom Xxx stubs -> invalid)"
     ],
     "station_types": {
       "foreign": 6,
-      "invalid": 402,
-      "passenger": 10379,
+      "invalid": 404,
+      "passenger": 10377,
       "technical": 328
     },
     "station_type_note": "Every station has station_type: passenger|technical|foreign|invalid. Technical stations (cabins/yards/sheds) appear in train route data and must remain in code_lookup \u2014 consumers should filter by station_type when showing a passenger-facing station list.",
@@ -39,10 +40,10 @@
       "departmental_depot": 18,
       "freight_terminal": 22,
       "industrial_siding": 37,
-      "invalid_unmatched": 373,
+      "invalid_unmatched": 375,
       "legacy_closed_gc": 12,
       "loco_shed": 11,
-      "passenger": 10303,
+      "passenger": 10301,
       "signaling": 277,
       "technical_unmatched": 6,
       "yard_technical": 47
@@ -5730,7 +5731,7 @@
     {
       "code": "ANT",
       "name": "Anantnag",
-      "district": "",
+      "district": "Anantnag",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -7821,7 +7822,7 @@
     {
       "code": "ATPA",
       "name": "Awantipura",
-      "district": "",
+      "district": "Pulwama",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -9434,7 +9435,7 @@
     {
       "code": "BAHL",
       "name": "Banihal",
-      "district": "",
+      "district": "Ramban",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -11521,8 +11522,8 @@
     {
       "code": "BCL",
       "name": "Bcl",
-      "district": "",
-      "state": "",
+      "district": "Mumbai Suburban",
+      "state": "Maharashtra",
       "trains_passing": 0,
       "zone": "WR",
       "zone_source": "railgrid_stations.json",
@@ -11534,7 +11535,8 @@
       },
       "coordinates_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     {
       "code": "BCM",
@@ -12022,7 +12024,7 @@
     {
       "code": "BDGM",
       "name": "Badgam",
-      "district": "",
+      "district": "Budgam",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -15862,7 +15864,7 @@
     {
       "code": "BHEL",
       "name": "Bhel Halt",
-      "district": "",
+      "district": "Sangareddy",
       "state": "Telangana",
       "trains_passing": 0,
       "zone": "SCR",
@@ -16588,7 +16590,7 @@
     {
       "code": "BHRB",
       "name": "Bhairabi",
-      "district": "",
+      "district": "Kolasib",
       "state": "Mizoram",
       "trains_passing": 0,
       "zone": "NFR",
@@ -17930,7 +17932,7 @@
     {
       "code": "BJBA",
       "name": "Brijbiara",
-      "district": "",
+      "district": "Anantnag",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -24623,7 +24625,7 @@
     {
       "code": "BQSP",
       "name": "Basuachak Halt",
-      "district": "",
+      "district": "Lakhisarai",
       "state": "Bihar",
       "trains_passing": 0,
       "zone": "ECR",
@@ -25795,7 +25797,7 @@
     {
       "code": "BRML",
       "name": "Baramula",
-      "district": "",
+      "district": "Baramulla",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -34766,7 +34768,7 @@
     {
       "code": "CHNU",
       "name": "Chhanva",
-      "district": "",
+      "district": "Mayurbhanj",
       "state": "Odisha",
       "trains_passing": 0,
       "zone": "SER",
@@ -34789,7 +34791,9 @@
       "state": "Madhya Pradesh",
       "trains_passing": 0,
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (Dec 2026)"
     },
     {
       "code": "CHOD",
@@ -34843,7 +34847,7 @@
     {
       "code": "CHPA",
       "name": "Chhapar Halt",
-      "district": "",
+      "district": "Ranchi",
       "state": "Jharkhand",
       "trains_passing": 17,
       "station_type": "passenger",
@@ -35551,8 +35555,8 @@
     {
       "code": "CIRL",
       "name": "Chirula",
-      "district": "",
-      "state": "",
+      "district": "Datia",
+      "state": "Madhya Pradesh",
       "trains_passing": 0,
       "coordinates": {
         "lat": 25.5838611,
@@ -35564,7 +35568,8 @@
       "division": "JHS",
       "division_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     {
       "code": "CIT",
@@ -41304,7 +41309,7 @@
     {
       "code": "DBHL",
       "name": "Dobh Bahali",
-      "district": "",
+      "district": "Rohtak",
       "state": "Haryana",
       "trains_passing": 0,
       "zone": "NR",
@@ -49942,7 +49947,7 @@
     {
       "code": "DTAP",
       "name": "Dhatura Alipur",
-      "district": "",
+      "district": "Mandla",
       "state": "Madhya Pradesh",
       "trains_passing": 0,
       "zone": "SECR",
@@ -57235,7 +57240,7 @@
     {
       "code": "GIG",
       "name": "Gohari Gram Halt",
-      "district": "",
+      "district": "Lakhisarai",
       "state": "Bihar",
       "trains_passing": 0,
       "zone": "ECR",
@@ -62015,8 +62020,8 @@
     {
       "code": "GSX",
       "name": "Gandhi Smrak Rd",
-      "district": "",
-      "state": "",
+      "district": "Akola",
+      "state": "Maharashtra",
       "trains_passing": 0,
       "zone": "SCR",
       "zone_source": "shrinivas-sn/stations.json",
@@ -62028,7 +62033,8 @@
       "division": "NED",
       "division_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     {
       "code": "GSY",
@@ -63927,8 +63933,8 @@
     {
       "code": "HAG",
       "name": "Halligudi",
-      "district": "",
-      "state": "",
+      "district": "Gadag",
+      "state": "Karnataka",
       "trains_passing": 0,
       "zone": "SWR",
       "zone_source": "railgrid_stations.json",
@@ -63940,7 +63946,8 @@
       },
       "coordinates_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     {
       "code": "HAH",
@@ -66302,7 +66309,7 @@
     {
       "code": "HME",
       "name": "Hamre",
-      "district": "",
+      "district": "Baramulla",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -67619,7 +67626,7 @@
     {
       "code": "HRLI",
       "name": "Harlaya",
-      "district": "",
+      "district": "Jodhpur",
       "state": "Rajasthan",
       "trains_passing": 0,
       "zone": "NWR",
@@ -67819,7 +67826,7 @@
     {
       "code": "HRSB",
       "name": "Hiller Shahabad",
-      "district": "",
+      "district": "Anantnag",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -68608,7 +68615,7 @@
     {
       "code": "HUD",
       "name": "Hudukula",
-      "district": "",
+      "district": "Kolar",
       "state": "Karnataka",
       "trains_passing": 0,
       "zone": "SWR",
@@ -73476,7 +73483,7 @@
     {
       "code": "JJBR",
       "name": "Jhanjharpur Bazar Halt",
-      "district": "",
+      "district": "Madhubani",
       "state": "Bihar",
       "trains_passing": 0,
       "zone": "ECR",
@@ -75609,7 +75616,7 @@
     {
       "code": "JOKT",
       "name": "Jokatte",
-      "district": "",
+      "district": "Dakshina Kannada",
       "state": "Karnataka",
       "trains_passing": 0,
       "zone": "SR",
@@ -79105,7 +79112,7 @@
     {
       "code": "KAPE",
       "name": "Kakapore",
-      "district": "",
+      "district": "Pulwama",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -83263,8 +83270,8 @@
     {
       "code": "KGV",
       "name": "Konagayalli",
-      "district": "",
-      "state": "",
+      "district": "Shivamogga",
+      "state": "Karnataka",
       "trains_passing": 0,
       "zone": "SWR",
       "zone_source": "railgrid_stations.json",
@@ -83276,7 +83283,8 @@
       },
       "coordinates_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     {
       "code": "KGVE",
@@ -88860,7 +88868,7 @@
     {
       "code": "KMPU",
       "name": "Kamalapur",
-      "district": "",
+      "district": "Kalaburagi",
       "state": "Karnataka",
       "trains_passing": 0,
       "zone": "SCR",
@@ -95266,7 +95274,7 @@
     {
       "code": "KSVR",
       "name": "Keshav Nagar Halt",
-      "district": "",
+      "district": "Ganganagar",
       "state": "Rajasthan",
       "trains_passing": 0,
       "zone": "NWR",
@@ -97927,8 +97935,8 @@
     {
       "code": "KVLK",
       "name": "Kaval Kinaru",
-      "district": "",
-      "state": "",
+      "district": "Tirunelveli",
+      "state": "Tamil Nadu",
       "trains_passing": 0,
       "zone": "SR",
       "zone_source": "railgrid_stations.json",
@@ -97940,7 +97948,8 @@
       },
       "coordinates_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     {
       "code": "KVLR",
@@ -101641,7 +101650,7 @@
     {
       "code": "LIL",
       "name": "Lilma",
-      "district": "",
+      "district": "Barmer",
       "state": "Rajasthan",
       "trains_passing": 0,
       "zone": "NWR",
@@ -105842,7 +105851,7 @@
     {
       "code": "MASS",
       "name": "Mass",
-      "district": "",
+      "district": "Chennai",
       "state": "Tamil Nadu",
       "trains_passing": 0,
       "zone": "SR",
@@ -111428,7 +111437,7 @@
     {
       "code": "MKAK",
       "name": "Mundaka K A Koil",
-      "district": "",
+      "district": "Chennai",
       "state": "Tamil Nadu",
       "trains_passing": 0,
       "zone": "SR",
@@ -113980,7 +113989,7 @@
     {
       "code": "MNDP",
       "name": "Mendi Pathar",
-      "district": "",
+      "district": "North Garo Hills",
       "state": "Meghalaya",
       "trains_passing": 0,
       "zone": "NFR",
@@ -118153,7 +118162,7 @@
     {
       "code": "MTBH",
       "name": "Mahatbania Halt",
-      "district": "",
+      "district": "Bhojpur",
       "state": "Bihar",
       "trains_passing": 0,
       "zone": "ECR",
@@ -121288,7 +121297,7 @@
     {
       "code": "MZMA",
       "name": "Mazhom",
-      "district": "",
+      "district": "Budgam",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -127655,7 +127664,7 @@
     {
       "code": "NOLB",
       "name": "Nolbari",
-      "district": "",
+      "district": "Goalpara",
       "state": "Assam",
       "trains_passing": 0,
       "zone": "NFR",
@@ -129173,7 +129182,7 @@
     {
       "code": "NSBG",
       "name": "New Sisiborgaon",
-      "district": "",
+      "district": "Dhemaji",
       "state": "Assam",
       "trains_passing": 0,
       "zone": "NFR",
@@ -136097,7 +136106,7 @@
     {
       "code": "PJGM",
       "name": "Panjgam",
-      "district": "",
+      "district": "Pulwama",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -137225,7 +137234,7 @@
     {
       "code": "PLLD",
       "name": "Phaltan",
-      "district": "",
+      "district": "Satara",
       "state": "Maharashtra",
       "trains_passing": 0,
       "zone": "CR",
@@ -137946,7 +137955,7 @@
     {
       "code": "PMPE",
       "name": "Pampur",
-      "district": "",
+      "district": "Pulwama",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -141194,7 +141203,7 @@
     {
       "code": "PRRB",
       "name": "Prayagraj Rambag",
-      "district": "",
+      "district": "Prayagraj",
       "state": "Uttar Pradesh",
       "trains_passing": 0,
       "zone": "NER",
@@ -141368,7 +141377,7 @@
     {
       "code": "PRTR",
       "name": "Putarra",
-      "district": "",
+      "district": "Seoni",
       "state": "Madhya Pradesh",
       "trains_passing": 0,
       "zone": "SECR",
@@ -142621,7 +142630,7 @@
     {
       "code": "PTRA",
       "name": "Patra",
-      "district": "",
+      "district": "Kanpur Dehat",
       "state": "Uttar Pradesh",
       "trains_passing": 0,
       "zone": "NCR",
@@ -142802,7 +142811,7 @@
     {
       "code": "PTTN",
       "name": "Pattan",
-      "district": "",
+      "district": "Baramulla",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -144293,7 +144302,7 @@
     {
       "code": "QG",
       "name": "Quaziand",
-      "district": "",
+      "district": "Anantnag",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -148506,7 +148515,7 @@
     {
       "code": "RMAR",
       "name": "Ram Mandir Oshiwara",
-      "district": "",
+      "district": "Mumbai Suburban",
       "state": "Maharashtra",
       "trains_passing": 0,
       "zone": "WR",
@@ -152551,8 +152560,8 @@
       "district": "Raigad",
       "state": "Maharashtra",
       "trains_passing": 0,
-      "station_type": "passenger",
-      "operational_category": "passenger"
+      "station_type": "invalid",
+      "operational_category": "invalid_unmatched"
     },
     {
       "code": "RYT",
@@ -155598,7 +155607,7 @@
     {
       "code": "SDUA",
       "name": "Sadura",
-      "district": "",
+      "district": "Anantnag",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -158883,7 +158892,7 @@
     {
       "code": "SINA",
       "name": "Srinagar",
-      "district": "",
+      "district": "Srinagar",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -159469,7 +159478,7 @@
     {
       "code": "SJHG",
       "name": "Shaheed Jitendra Halt",
-      "district": "",
+      "district": "Lakhisarai",
       "state": "Bihar",
       "trains_passing": 0,
       "zone": "ECR",
@@ -159966,7 +159975,7 @@
     {
       "code": "SKDG",
       "name": "Shukradas Gram Halt Devachak",
-      "district": "",
+      "district": "Jamui",
       "state": "Bihar",
       "trains_passing": 0,
       "zone": "ECR",
@@ -167310,8 +167319,8 @@
       "district": "Vikarabad",
       "state": "Telangana",
       "trains_passing": 0,
-      "station_type": "passenger",
-      "operational_category": "passenger"
+      "station_type": "invalid",
+      "operational_category": "invalid_unmatched"
     },
     {
       "code": "SSDT",
@@ -170463,7 +170472,7 @@
     {
       "code": "SWLN",
       "name": "Surwadi",
-      "district": "",
+      "district": "Satara",
       "state": "Maharashtra",
       "trains_passing": 0,
       "zone": "CR",
@@ -171080,7 +171089,7 @@
     {
       "code": "SXZM",
       "name": "Sopore",
-      "district": "",
+      "district": "Baramulla",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -173396,7 +173405,7 @@
     {
       "code": "TGLN",
       "name": "Taradgaon",
-      "district": "",
+      "district": "Satara",
       "state": "Maharashtra",
       "trains_passing": 0,
       "zone": "CR",
@@ -175455,7 +175464,7 @@
     {
       "code": "TKV",
       "name": "Tekanwas",
-      "district": "",
+      "district": "Saran",
       "state": "Bihar",
       "trains_passing": 0,
       "zone": "NER",
@@ -176072,7 +176081,7 @@
     {
       "code": "TLPH",
       "name": "Talpur Halt",
-      "district": "",
+      "district": "Hooghly",
       "state": "West Bengal",
       "trains_passing": 0,
       "zone": "ER",
@@ -176993,7 +177002,7 @@
     {
       "code": "TNGN",
       "name": "Tangani",
-      "district": "",
+      "district": "Dhemaji",
       "state": "Assam",
       "trains_passing": 0,
       "zone": "NFR",
@@ -177649,8 +177658,8 @@
     {
       "code": "TOY",
       "name": "Topputurai",
-      "district": "",
-      "state": "",
+      "district": "Nagapattinam",
+      "state": "Tamil Nadu",
       "trains_passing": 0,
       "coordinates": {
         "lat": 10.3962984,
@@ -177662,7 +177671,8 @@
       "division": "TPJ",
       "division_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     {
       "code": "TP",
@@ -183445,7 +183455,7 @@
     {
       "code": "VC",
       "name": "Vyasa Colony",
-      "district": "",
+      "district": "Ballari",
       "state": "Karnataka",
       "trains_passing": 0,
       "zone": "SWR",
@@ -187125,8 +187135,8 @@
     {
       "code": "VSR",
       "name": "Vasundhara",
-      "district": "",
-      "state": "",
+      "district": "Etah",
+      "state": "Uttar Pradesh",
       "trains_passing": 0,
       "zone": "NR",
       "zone_source": "railgrid_stations.json",
@@ -187138,7 +187148,8 @@
       },
       "coordinates_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     {
       "code": "VST",
@@ -197585,7 +197596,7 @@
     "ANT": {
       "code": "ANT",
       "name": "Anantnag",
-      "district": "",
+      "district": "Anantnag",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -199676,7 +199687,7 @@
     "ATPA": {
       "code": "ATPA",
       "name": "Awantipura",
-      "district": "",
+      "district": "Pulwama",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -201289,7 +201300,7 @@
     "BAHL": {
       "code": "BAHL",
       "name": "Banihal",
-      "district": "",
+      "district": "Ramban",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -203376,8 +203387,8 @@
     "BCL": {
       "code": "BCL",
       "name": "Bcl",
-      "district": "",
-      "state": "",
+      "district": "Mumbai Suburban",
+      "state": "Maharashtra",
       "trains_passing": 0,
       "zone": "WR",
       "zone_source": "railgrid_stations.json",
@@ -203389,7 +203400,8 @@
       },
       "coordinates_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     "BCM": {
       "code": "BCM",
@@ -203877,7 +203889,7 @@
     "BDGM": {
       "code": "BDGM",
       "name": "Badgam",
-      "district": "",
+      "district": "Budgam",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -207717,7 +207729,7 @@
     "BHEL": {
       "code": "BHEL",
       "name": "Bhel Halt",
-      "district": "",
+      "district": "Sangareddy",
       "state": "Telangana",
       "trains_passing": 0,
       "zone": "SCR",
@@ -208443,7 +208455,7 @@
     "BHRB": {
       "code": "BHRB",
       "name": "Bhairabi",
-      "district": "",
+      "district": "Kolasib",
       "state": "Mizoram",
       "trains_passing": 0,
       "zone": "NFR",
@@ -209785,7 +209797,7 @@
     "BJBA": {
       "code": "BJBA",
       "name": "Brijbiara",
-      "district": "",
+      "district": "Anantnag",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -216478,7 +216490,7 @@
     "BQSP": {
       "code": "BQSP",
       "name": "Basuachak Halt",
-      "district": "",
+      "district": "Lakhisarai",
       "state": "Bihar",
       "trains_passing": 0,
       "zone": "ECR",
@@ -217650,7 +217662,7 @@
     "BRML": {
       "code": "BRML",
       "name": "Baramula",
-      "district": "",
+      "district": "Baramulla",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -226621,7 +226633,7 @@
     "CHNU": {
       "code": "CHNU",
       "name": "Chhanva",
-      "district": "",
+      "district": "Mayurbhanj",
       "state": "Odisha",
       "trains_passing": 0,
       "zone": "SER",
@@ -226644,7 +226656,9 @@
       "state": "Madhya Pradesh",
       "trains_passing": 0,
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (Dec 2026)"
     },
     "CHOD": {
       "code": "CHOD",
@@ -226698,7 +226712,7 @@
     "CHPA": {
       "code": "CHPA",
       "name": "Chhapar Halt",
-      "district": "",
+      "district": "Ranchi",
       "state": "Jharkhand",
       "trains_passing": 17,
       "station_type": "passenger",
@@ -227406,8 +227420,8 @@
     "CIRL": {
       "code": "CIRL",
       "name": "Chirula",
-      "district": "",
-      "state": "",
+      "district": "Datia",
+      "state": "Madhya Pradesh",
       "trains_passing": 0,
       "coordinates": {
         "lat": 25.5838611,
@@ -227419,7 +227433,8 @@
       "division": "JHS",
       "division_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     "CIT": {
       "code": "CIT",
@@ -233159,7 +233174,7 @@
     "DBHL": {
       "code": "DBHL",
       "name": "Dobh Bahali",
-      "district": "",
+      "district": "Rohtak",
       "state": "Haryana",
       "trains_passing": 0,
       "zone": "NR",
@@ -241797,7 +241812,7 @@
     "DTAP": {
       "code": "DTAP",
       "name": "Dhatura Alipur",
-      "district": "",
+      "district": "Mandla",
       "state": "Madhya Pradesh",
       "trains_passing": 0,
       "zone": "SECR",
@@ -249090,7 +249105,7 @@
     "GIG": {
       "code": "GIG",
       "name": "Gohari Gram Halt",
-      "district": "",
+      "district": "Lakhisarai",
       "state": "Bihar",
       "trains_passing": 0,
       "zone": "ECR",
@@ -253870,8 +253885,8 @@
     "GSX": {
       "code": "GSX",
       "name": "Gandhi Smrak Rd",
-      "district": "",
-      "state": "",
+      "district": "Akola",
+      "state": "Maharashtra",
       "trains_passing": 0,
       "zone": "SCR",
       "zone_source": "shrinivas-sn/stations.json",
@@ -253883,7 +253898,8 @@
       "division": "NED",
       "division_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     "GSY": {
       "code": "GSY",
@@ -255782,8 +255798,8 @@
     "HAG": {
       "code": "HAG",
       "name": "Halligudi",
-      "district": "",
-      "state": "",
+      "district": "Gadag",
+      "state": "Karnataka",
       "trains_passing": 0,
       "zone": "SWR",
       "zone_source": "railgrid_stations.json",
@@ -255795,7 +255811,8 @@
       },
       "coordinates_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     "HAH": {
       "code": "HAH",
@@ -258157,7 +258174,7 @@
     "HME": {
       "code": "HME",
       "name": "Hamre",
-      "district": "",
+      "district": "Baramulla",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -259474,7 +259491,7 @@
     "HRLI": {
       "code": "HRLI",
       "name": "Harlaya",
-      "district": "",
+      "district": "Jodhpur",
       "state": "Rajasthan",
       "trains_passing": 0,
       "zone": "NWR",
@@ -259674,7 +259691,7 @@
     "HRSB": {
       "code": "HRSB",
       "name": "Hiller Shahabad",
-      "district": "",
+      "district": "Anantnag",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -260463,7 +260480,7 @@
     "HUD": {
       "code": "HUD",
       "name": "Hudukula",
-      "district": "",
+      "district": "Kolar",
       "state": "Karnataka",
       "trains_passing": 0,
       "zone": "SWR",
@@ -265331,7 +265348,7 @@
     "JJBR": {
       "code": "JJBR",
       "name": "Jhanjharpur Bazar Halt",
-      "district": "",
+      "district": "Madhubani",
       "state": "Bihar",
       "trains_passing": 0,
       "zone": "ECR",
@@ -267464,7 +267481,7 @@
     "JOKT": {
       "code": "JOKT",
       "name": "Jokatte",
-      "district": "",
+      "district": "Dakshina Kannada",
       "state": "Karnataka",
       "trains_passing": 0,
       "zone": "SR",
@@ -270960,7 +270977,7 @@
     "KAPE": {
       "code": "KAPE",
       "name": "Kakapore",
-      "district": "",
+      "district": "Pulwama",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -275118,8 +275135,8 @@
     "KGV": {
       "code": "KGV",
       "name": "Konagayalli",
-      "district": "",
-      "state": "",
+      "district": "Shivamogga",
+      "state": "Karnataka",
       "trains_passing": 0,
       "zone": "SWR",
       "zone_source": "railgrid_stations.json",
@@ -275131,7 +275148,8 @@
       },
       "coordinates_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     "KGVE": {
       "code": "KGVE",
@@ -280715,7 +280733,7 @@
     "KMPU": {
       "code": "KMPU",
       "name": "Kamalapur",
-      "district": "",
+      "district": "Kalaburagi",
       "state": "Karnataka",
       "trains_passing": 0,
       "zone": "SCR",
@@ -287121,7 +287139,7 @@
     "KSVR": {
       "code": "KSVR",
       "name": "Keshav Nagar Halt",
-      "district": "",
+      "district": "Ganganagar",
       "state": "Rajasthan",
       "trains_passing": 0,
       "zone": "NWR",
@@ -289782,8 +289800,8 @@
     "KVLK": {
       "code": "KVLK",
       "name": "Kaval Kinaru",
-      "district": "",
-      "state": "",
+      "district": "Tirunelveli",
+      "state": "Tamil Nadu",
       "trains_passing": 0,
       "zone": "SR",
       "zone_source": "railgrid_stations.json",
@@ -289795,7 +289813,8 @@
       },
       "coordinates_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     "KVLR": {
       "code": "KVLR",
@@ -293496,7 +293515,7 @@
     "LIL": {
       "code": "LIL",
       "name": "Lilma",
-      "district": "",
+      "district": "Barmer",
       "state": "Rajasthan",
       "trains_passing": 0,
       "zone": "NWR",
@@ -297697,7 +297716,7 @@
     "MASS": {
       "code": "MASS",
       "name": "Mass",
-      "district": "",
+      "district": "Chennai",
       "state": "Tamil Nadu",
       "trains_passing": 0,
       "zone": "SR",
@@ -303283,7 +303302,7 @@
     "MKAK": {
       "code": "MKAK",
       "name": "Mundaka K A Koil",
-      "district": "",
+      "district": "Chennai",
       "state": "Tamil Nadu",
       "trains_passing": 0,
       "zone": "SR",
@@ -305835,7 +305854,7 @@
     "MNDP": {
       "code": "MNDP",
       "name": "Mendi Pathar",
-      "district": "",
+      "district": "North Garo Hills",
       "state": "Meghalaya",
       "trains_passing": 0,
       "zone": "NFR",
@@ -310008,7 +310027,7 @@
     "MTBH": {
       "code": "MTBH",
       "name": "Mahatbania Halt",
-      "district": "",
+      "district": "Bhojpur",
       "state": "Bihar",
       "trains_passing": 0,
       "zone": "ECR",
@@ -313143,7 +313162,7 @@
     "MZMA": {
       "code": "MZMA",
       "name": "Mazhom",
-      "district": "",
+      "district": "Budgam",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -319510,7 +319529,7 @@
     "NOLB": {
       "code": "NOLB",
       "name": "Nolbari",
-      "district": "",
+      "district": "Goalpara",
       "state": "Assam",
       "trains_passing": 0,
       "zone": "NFR",
@@ -321028,7 +321047,7 @@
     "NSBG": {
       "code": "NSBG",
       "name": "New Sisiborgaon",
-      "district": "",
+      "district": "Dhemaji",
       "state": "Assam",
       "trains_passing": 0,
       "zone": "NFR",
@@ -327952,7 +327971,7 @@
     "PJGM": {
       "code": "PJGM",
       "name": "Panjgam",
-      "district": "",
+      "district": "Pulwama",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -329080,7 +329099,7 @@
     "PLLD": {
       "code": "PLLD",
       "name": "Phaltan",
-      "district": "",
+      "district": "Satara",
       "state": "Maharashtra",
       "trains_passing": 0,
       "zone": "CR",
@@ -329801,7 +329820,7 @@
     "PMPE": {
       "code": "PMPE",
       "name": "Pampur",
-      "district": "",
+      "district": "Pulwama",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -333049,7 +333068,7 @@
     "PRRB": {
       "code": "PRRB",
       "name": "Prayagraj Rambag",
-      "district": "",
+      "district": "Prayagraj",
       "state": "Uttar Pradesh",
       "trains_passing": 0,
       "zone": "NER",
@@ -333223,7 +333242,7 @@
     "PRTR": {
       "code": "PRTR",
       "name": "Putarra",
-      "district": "",
+      "district": "Seoni",
       "state": "Madhya Pradesh",
       "trains_passing": 0,
       "zone": "SECR",
@@ -334476,7 +334495,7 @@
     "PTRA": {
       "code": "PTRA",
       "name": "Patra",
-      "district": "",
+      "district": "Kanpur Dehat",
       "state": "Uttar Pradesh",
       "trains_passing": 0,
       "zone": "NCR",
@@ -334657,7 +334676,7 @@
     "PTTN": {
       "code": "PTTN",
       "name": "Pattan",
-      "district": "",
+      "district": "Baramulla",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -336148,7 +336167,7 @@
     "QG": {
       "code": "QG",
       "name": "Quaziand",
-      "district": "",
+      "district": "Anantnag",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -340361,7 +340380,7 @@
     "RMAR": {
       "code": "RMAR",
       "name": "Ram Mandir Oshiwara",
-      "district": "",
+      "district": "Mumbai Suburban",
       "state": "Maharashtra",
       "trains_passing": 0,
       "zone": "WR",
@@ -344406,8 +344425,8 @@
       "district": "Raigad",
       "state": "Maharashtra",
       "trains_passing": 0,
-      "station_type": "passenger",
-      "operational_category": "passenger"
+      "station_type": "invalid",
+      "operational_category": "invalid_unmatched"
     },
     "RYT": {
       "code": "RYT",
@@ -347453,7 +347472,7 @@
     "SDUA": {
       "code": "SDUA",
       "name": "Sadura",
-      "district": "",
+      "district": "Anantnag",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -350738,7 +350757,7 @@
     "SINA": {
       "code": "SINA",
       "name": "Srinagar",
-      "district": "",
+      "district": "Srinagar",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -351324,7 +351343,7 @@
     "SJHG": {
       "code": "SJHG",
       "name": "Shaheed Jitendra Halt",
-      "district": "",
+      "district": "Lakhisarai",
       "state": "Bihar",
       "trains_passing": 0,
       "zone": "ECR",
@@ -351821,7 +351840,7 @@
     "SKDG": {
       "code": "SKDG",
       "name": "Shukradas Gram Halt Devachak",
-      "district": "",
+      "district": "Jamui",
       "state": "Bihar",
       "trains_passing": 0,
       "zone": "ECR",
@@ -359165,8 +359184,8 @@
       "district": "Vikarabad",
       "state": "Telangana",
       "trains_passing": 0,
-      "station_type": "passenger",
-      "operational_category": "passenger"
+      "station_type": "invalid",
+      "operational_category": "invalid_unmatched"
     },
     "SSDT": {
       "code": "SSDT",
@@ -362318,7 +362337,7 @@
     "SWLN": {
       "code": "SWLN",
       "name": "Surwadi",
-      "district": "",
+      "district": "Satara",
       "state": "Maharashtra",
       "trains_passing": 0,
       "zone": "CR",
@@ -362935,7 +362954,7 @@
     "SXZM": {
       "code": "SXZM",
       "name": "Sopore",
-      "district": "",
+      "district": "Baramulla",
       "state": "Jammu And Kashmir",
       "trains_passing": 0,
       "zone": "NR",
@@ -365251,7 +365270,7 @@
     "TGLN": {
       "code": "TGLN",
       "name": "Taradgaon",
-      "district": "",
+      "district": "Satara",
       "state": "Maharashtra",
       "trains_passing": 0,
       "zone": "CR",
@@ -367310,7 +367329,7 @@
     "TKV": {
       "code": "TKV",
       "name": "Tekanwas",
-      "district": "",
+      "district": "Saran",
       "state": "Bihar",
       "trains_passing": 0,
       "zone": "NER",
@@ -367927,7 +367946,7 @@
     "TLPH": {
       "code": "TLPH",
       "name": "Talpur Halt",
-      "district": "",
+      "district": "Hooghly",
       "state": "West Bengal",
       "trains_passing": 0,
       "zone": "ER",
@@ -368848,7 +368867,7 @@
     "TNGN": {
       "code": "TNGN",
       "name": "Tangani",
-      "district": "",
+      "district": "Dhemaji",
       "state": "Assam",
       "trains_passing": 0,
       "zone": "NFR",
@@ -369504,8 +369523,8 @@
     "TOY": {
       "code": "TOY",
       "name": "Topputurai",
-      "district": "",
-      "state": "",
+      "district": "Nagapattinam",
+      "state": "Tamil Nadu",
       "trains_passing": 0,
       "coordinates": {
         "lat": 10.3962984,
@@ -369517,7 +369536,8 @@
       "division": "TPJ",
       "division_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     "TP": {
       "code": "TP",
@@ -375300,7 +375320,7 @@
     "VC": {
       "code": "VC",
       "name": "Vyasa Colony",
-      "district": "",
+      "district": "Ballari",
       "state": "Karnataka",
       "trains_passing": 0,
       "zone": "SWR",
@@ -378980,8 +379000,8 @@
     "VSR": {
       "code": "VSR",
       "name": "Vasundhara",
-      "district": "",
-      "state": "",
+      "district": "Etah",
+      "state": "Uttar Pradesh",
       "trains_passing": 0,
       "zone": "NR",
       "zone_source": "railgrid_stations.json",
@@ -378993,7 +379013,8 @@
       },
       "coordinates_source": "railgrid_stations.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (Dec 2026)"
     },
     "VST": {
       "code": "VST",
