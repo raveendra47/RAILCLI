@@ -4,7 +4,7 @@ from src.display.map import print_map
 from src.services.network_map import NetworkMap
 from src.services.validators import validate_station, validate_train
 
-USAGE_MAP = "Usage: python main.py map [--zone ZONE] [--state STATE] [--station CODE] [--radius KM] [--train NUMBER] [--width N] [--height N] [--detail|--overview] [--style schematic|ascii] [--json]"
+USAGE_MAP = "Usage: python main.py map [--zone ZONE] [--state STATE] [--station CODE] [--radius KM] [--train NUMBER] [--width N] [--height N] [--detail|--overview] [--style schematic|ascii|outline] [--json]"
 
 _VALUE_FLAGS = {"--zone", "--state", "--station", "--train", "--radius", "--width", "--height", "--style"}
 
@@ -111,8 +111,8 @@ def cli_map(args):
         return
 
     style = (opts.get("--style") or "schematic").strip().lower()
-    if style not in ("schematic", "ascii"):
-        print(f"Error: --style must be schematic or ascii.\n{USAGE_MAP}")
+    if style not in ("schematic", "ascii", "outline"):
+        print(f"Error: --style must be schematic, ascii or outline.\n{USAGE_MAP}")
         return
 
     mode = "detail" if opts.get("--detail") else "overview" if opts.get("--overview") else "auto"

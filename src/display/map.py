@@ -32,12 +32,16 @@ def _projector(bounds, cols, rows):
     grid_cols = max(10, int(lon_span * scale))
     grid_rows = max(8, int(lat_span * scale / 2.0))
 
-    def project(lat, lon):
+    def project_raw(lat, lon):
         x = int((lon - min_lon) * cos_lat * scale)
         y = int((max_lat - lat) * scale / 2.0)
+        return (x, y)
+
+    def project(lat, lon):
+        x, y = project_raw(lat, lon)
         return (min(max(x, 0), grid_cols - 1), min(max(y, 0), grid_rows - 1))
 
-    return project, grid_cols, grid_rows, cos_lat, scale, min_lon, max_lat
+    return project, project_raw, grid_cols, grid_rows, cos_lat, scale, min_lon, max_lat
 
 
 def _avail_size(width, height):
@@ -104,6 +108,122 @@ _METROS = [
 
 _ASCII_INK = "#e8e4d8"
 _LEGEND_LINES = ["* National Capital", "o Major City", "# Mountain Ranges", ": Coastal/Plains", ". Coastline"]
+_OUTLINE_LEGEND_LINES = ["* National Capital", "o Major City", ". National border", ": State border", "• Station"]
+
+
+def _smooth_ring(ring, iterations=2):
+    """Chaikin corner-cutting for closed rings -> curved borders from sparse points."""
+    pts = [(float(p[0]), float(p[1])) for p in ring]
+    if len(pts) > 1 and pts[0] == pts[-1]:
+        pts = pts[:-1]
+    if len(pts) < 3:
+        return pts
+    for _ in range(iterations):
+        smoothed = []
+        n = len(pts)
+        for i in range(n):
+            x1, y1 = pts[i]
+            x2, y2 = pts[(i + 1) % n]
+            smoothed.append((0.75 * x1 + 0.25 * x2, 0.75 * y1 + 0.25 * y2))
+            smoothed.append((0.25 * x1 + 0.75 * x2, 0.25 * y1 + 0.75 * y2))
+        pts = smoothed
+    return pts
+
+
+_STATE_CACHE = None
+
+
+def _state_data():
+    """(polys_with_bbox, smoothed_segments) from the states geojson, cached."""
+    global _STATE_CACHE
+    if _STATE_CACHE is None:
+        feat_polys = []
+        segments = []
+        for feat in _get_state_features():
+            polys = _feature_polys(feat.get("geometry") or {})
+            if not polys:
+                continue
+            xs = [pt[0] for poly in polys for ring in poly for pt in ring]
+            ys = [pt[1] for poly in polys for ring in poly for pt in ring]
+            feat_polys.append(((min(xs), max(xs), min(ys), max(ys)), polys))
+            for poly in polys:
+                for ring in poly:
+                    pts = _smooth_ring(ring)
+                    for a, b in zip(pts, pts[1:] + pts[:1]):
+                        segments.append((a, b))
+        _STATE_CACHE = (feat_polys, segments)
+    return _STATE_CACHE
+
+
+def _in_land(lon, lat, feat_polys):
+    for (x0, x1, y0, y1), polys in feat_polys:
+        if x0 <= lon <= x1 and y0 <= lat <= y1 and _point_in_polys(lon, lat, polys):
+            return True
+    return False
+
+
+def _boundary_cells(project_raw, segments, cols, rows):
+    cells = set()
+    for (lon1, lat1), (lon2, lat2) in segments:
+        x1, y1 = project_raw(lat1, lon1)
+        x2, y2 = project_raw(lat2, lon2)
+        steps = max(abs(x2 - x1), abs(y2 - y1)) * 2 + 1
+        for i in range(steps):
+            t = i / (steps - 1) if steps > 1 else 0.0
+            cx = round(x1 + (x2 - x1) * t)
+            cy = round(y1 + (y2 - y1) * t)
+            if 0 <= cx < cols and 0 <= cy < rows:
+                cells.add((cx, cy))
+    return cells
+
+
+def _outer_cells(boundary_cells, land_grid, cols, rows):
+    outer = set()
+    for (x, y) in boundary_cells:
+        if any(not (0 <= nx < cols and 0 <= ny < rows) or not land_grid[ny][nx]
+               for nx, ny in ((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1))):
+            outer.add((x, y))
+    return outer
+
+
+def _draw_metros(grid, pos, cols, rows):
+    for metro in _METROS:
+        code, name, is_cap, side = metro[:4]
+        dy = metro[4] if len(metro) > 4 else 0
+        if code not in pos:
+            continue
+        cx, cy = pos[code]
+        label = f"[{code}] {name} ({'*' if is_cap else 'o'})"
+        grid[cy][cx] = ("○", "bold white")
+        ly = min(max(cy + dy, 0), rows - 1)
+        if side == "left":
+            lx = max(0, cx - len(label) - 2)
+        else:
+            lx = min(cols - len(label), cx + 2)
+        if lx < 0:
+            continue
+        for i, ch in enumerate(label):
+            if lx + i < cols:
+                grid[ly][lx + i] = (ch, "white")
+
+
+def _draw_north(grid, cols, rows):
+    if rows >= 6 and cols >= 12:
+        for dy, line in enumerate(("[N]", " ↑ ", " ┼ ", " │ ")):
+            for i, ch in enumerate(line):
+                if 1 + i < cols:
+                    grid[dy][1 + i] = (ch, "white")
+
+
+def _draw_legend(grid, cols, rows, lines_list):
+    if rows >= 12 and cols >= 32:
+        bw, bh = 24, 8
+        x0, y0 = 0, rows - bh
+        top = "┌─ LEGEND " + "─" * (bw - 11) + "┐"
+        lines = [top] + ["│ " + s.ljust(bw - 3) + "│" for s in lines_list] + ["│" + " " * (bw - 2) + "│", "└" + "─" * (bw - 2) + "┘"]
+        for dy, line in enumerate(lines[:bh]):
+            for i, ch in enumerate(line[:bw]):
+                grid[y0 + dy][x0 + i] = (ch, "white")
 
 
 def _rasterize_edges(nodes, edges, pos, hl_edges):
@@ -153,7 +273,7 @@ def _render_ascii(result, width=None, height=None):
     bounds["max_lon"] = bounds.get("max_lon", 97.0) + lon_span * 0.22
 
     avail_w, avail_h = _avail_size(width, height)
-    project, cols, rows, cos_lat, scale, min_lon, max_lat = _projector(bounds, avail_w, avail_h)
+    project, project_raw, cols, rows, cos_lat, scale, min_lon, max_lat = _projector(bounds, avail_w, avail_h)
 
     def cell_lonlat(x, y):
         return (min_lon + (x + 0.5) / (scale * cos_lat), max_lat - (y + 0.5) * 2.0 / scale)
@@ -161,45 +281,19 @@ def _render_ascii(result, width=None, height=None):
     pos = {code: project(n["lat"], n["lon"]) for code, n in nodes.items()}
     cells = _rasterize_edges(nodes, edges, pos, hl_edges)
 
-    # state boundaries (dotted outline) + land polygons
-    features = _get_state_features()
-    feat_polys = []
-    for feat in features:
-        polys = _feature_polys(feat.get("geometry") or {})
-        if not polys:
-            continue
-        xs = [pt[0] for poly in polys for ring in poly for pt in ring]
-        ys = [pt[1] for poly in polys for ring in poly for pt in ring]
-        feat_polys.append(((min(xs), max(xs), min(ys), max(ys)), polys))
-    boundary_cells = set()
-    for feat in features:
-        for poly in _feature_polys(feat.get("geometry") or {}):
-            for ring in poly:
-                for (lon1, lat1), (lon2, lat2) in zip(ring, ring[1:]):
-                    x1, y1 = project(lat1, lon1)
-                    x2, y2 = project(lat2, lon2)
-                    steps = max(abs(x2 - x1), abs(y2 - y1)) * 2 + 1
-                    for i in range(steps):
-                        t = i / (steps - 1) if steps > 1 else 0.0
-                        boundary_cells.add((round(x1 + (x2 - x1) * t), round(y1 + (y2 - y1) * t)))
+    # state boundaries (smoothed, dotted outline) + land polygons
+    feat_polys, segments = _state_data()
+    boundary_cells = _boundary_cells(project_raw, segments, cols, rows)
 
     def in_land(lon, lat):
-        for (x0, x1, y0, y1), polys in feat_polys:
-            if x0 <= lon <= x1 and y0 <= lat <= y1 and _point_in_polys(lon, lat, polys):
-                return True
-        return False
+        return _in_land(lon, lat, feat_polys)
 
     land_grid = [[False] * cols for _ in range(rows)]
     for y in range(rows):
         for x in range(cols):
             lon, lat = cell_lonlat(x, y)
             land_grid[y][x] = in_land(lon, lat)
-    # outer boundary only: boundary cells adjacent to non-land
-    outer_cells = set()
-    for (x, y) in boundary_cells:
-        if any(not (0 <= nx < cols and 0 <= ny < rows) or not land_grid[ny][nx]
-               for nx, ny in ((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1))):
-            outer_cells.add((x, y))
+    outer_cells = _outer_cells(boundary_cells, land_grid, cols, rows)
 
     # density thresholds from the actual count distribution (quantiles)
     _counts = sorted(c[1] for c in cells.values()) or [1]
@@ -237,42 +331,92 @@ def _render_ascii(result, width=None, height=None):
                 style = "bold yellow"
             grid[y][x] = (glyph, style)
 
-    # metro markers + outside labels
-    for metro in _METROS:
-        code, name, is_cap, side = metro[:4]
-        dy = metro[4] if len(metro) > 4 else 0
-        if code not in pos:
-            continue
-        cx, cy = pos[code]
-        label = f"[{code}] {name} ({'*' if is_cap else 'o'})"
-        grid[cy][cx] = ("○", "bold white")
-        ly = min(max(cy + dy, 0), rows - 1)
-        if side == "left":
-            lx = max(0, cx - len(label) - 2)
+    _draw_metros(grid, pos, cols, rows)
+    _draw_north(grid, cols, rows)
+    _draw_legend(grid, cols, rows, _LEGEND_LINES)
+
+    text = Text()
+    for y in range(rows):
+        for ch, style in grid[y]:
+            text.append(ch, style=style)
+        if y < rows - 1:
+            text.append("\n")
+    return text, cols, rows
+
+
+def _render_outline(result, width=None, height=None):
+    """Clean India outline: curved national border (.) + state borders (:), station dots, empty interior."""
+    nodes = {n["code"]: n for n in result.get("nodes", [])}
+    edges = [tuple(e) for e in result.get("edges", [])]
+    highlight = list(result.get("highlight") or [])
+    hl_set = set(highlight)
+    hl_edges = {tuple(sorted(p)) for p in zip(highlight, highlight[1:])}
+    bounds = dict(result.get("bounds") or {})
+    lon_span = bounds.get("max_lon", 97.0) - bounds.get("min_lon", 68.0)
+    lat_span = bounds.get("max_lat", 37.0) - bounds.get("min_lat", 8.0)
+    bounds["min_lon"] = bounds.get("min_lon", 68.0) - lon_span * 0.22
+    bounds["max_lon"] = bounds.get("max_lon", 97.0) + lon_span * 0.22
+    bounds["min_lat"] = bounds.get("min_lat", 8.0) - lat_span * 0.04
+    bounds["max_lat"] = bounds.get("max_lat", 37.0) + lat_span * 0.04
+
+    avail_w, avail_h = _avail_size(width, height)
+    project, project_raw, cols, rows, cos_lat, scale, min_lon, max_lat = _projector(bounds, avail_w, avail_h)
+
+    def cell_lonlat(x, y):
+        return (min_lon + (x + 0.5) / (scale * cos_lat), max_lat - (y + 0.5) * 2.0 / scale)
+
+    pos = {code: project(n["lat"], n["lon"]) for code, n in nodes.items()}
+    feat_polys, segments = _state_data()
+    boundary_cells = _boundary_cells(project_raw, segments, cols, rows)
+
+    land_grid = [[False] * cols for _ in range(rows)]
+    for y in range(rows):
+        for x in range(cols):
+            lon, lat = cell_lonlat(x, y)
+            land_grid[y][x] = _in_land(lon, lat, feat_polys)
+    outer = _outer_cells(boundary_cells, land_grid, cols, rows)
+    internal = boundary_cells - outer
+
+    grid = [[(" ", None) for _ in range(cols)] for _ in range(rows)]
+    for (x, y) in internal:
+        if 0 <= x < cols and 0 <= y < rows:
+            grid[y][x] = (":", f"dim {_ASCII_INK}")
+    for (x, y) in outer:
+        if 0 <= x < cols and 0 <= y < rows:
+            grid[y][x] = (".", _ASCII_INK)
+
+    # highlighted train path over the clean outline
+    if highlight:
+        hl_cells = _rasterize_edges(nodes, [e for e in edges if tuple(sorted(e)) in hl_edges], pos, hl_edges)
+        for (x, y) in hl_cells:
+            if 0 <= x < cols and 0 <= y < rows:
+                grid[y][x] = ("•", "bold yellow")
+
+    # station dots
+    for code, (x, y) in pos.items():
+        if code in hl_set:
+            grid[y][x] = ("●", "bold yellow")
+        elif (nodes[code].get("trains_passing") or 0) >= 50:
+            grid[y][x] = ("●", "white")
         else:
-            lx = min(cols - len(label), cx + 2)
-        if lx < 0:
-            continue
-        for i, ch in enumerate(label):
-            if lx + i < cols:
-                grid[ly][lx + i] = (ch, "white")
+            grid[y][x] = ("•", f"dim {_ASCII_INK}")
 
-    # north arrow (top-left)
-    if rows >= 6 and cols >= 12:
-        for dy, line in enumerate(("[N]", " ↑ ", " ┼ ", " │ ")):
-            for i, ch in enumerate(line):
-                if 1 + i < cols:
-                    grid[dy][1 + i] = (ch, "white")
+    _draw_metros(grid, pos, cols, rows)
 
-    # legend box (bottom-left)
-    if rows >= 12 and cols >= 32:
-        bw, bh = 24, 8
-        x0, y0 = 0, rows - bh
-        top = "┌─ LEGEND " + "─" * (bw - 11) + "┐"
-        lines = [top] + ["│ " + s.ljust(bw - 3) + "│" for s in _LEGEND_LINES] + ["│" + " " * (bw - 2) + "│", "└" + "─" * (bw - 2) + "┘"]
-        for dy, line in enumerate(lines[:bh]):
-            for i, ch in enumerate(line[:bw]):
-                grid[y0 + dy][x0 + i] = (ch, "white")
+    # endpoint labels for a highlighted route (non-metro endpoints only)
+    metro_codes = {m[0] for m in _METROS}
+    for ep in ([highlight[0], highlight[-1]] if highlight else []):
+        if ep in pos and ep not in metro_codes:
+            cx, cy = pos[ep]
+            lx = cx + 2
+            if lx + len(ep) > cols:
+                lx = max(0, cx - 1 - len(ep))
+            for i, ch in enumerate(ep):
+                if lx + i < cols:
+                    grid[cy][lx + i] = (ch, "bold yellow")
+
+    _draw_north(grid, cols, rows)
+    _draw_legend(grid, cols, rows, _OUTLINE_LEGEND_LINES)
 
     text = Text()
     for y in range(rows):
@@ -286,6 +430,8 @@ def _render_ascii(result, width=None, height=None):
 def render_map_text(result, width=None, height=None, mode="auto", centre_code=None, style="schematic"):
     if style == "ascii":
         return _render_ascii(result, width=width, height=height)
+    if style == "outline":
+        return _render_outline(result, width=width, height=height)
     nodes = {n["code"]: n for n in result.get("nodes", [])}
     edges = [tuple(e) for e in result.get("edges", [])]
     highlight = list(result.get("highlight") or [])
@@ -294,7 +440,7 @@ def render_map_text(result, width=None, height=None, mode="auto", centre_code=No
     bounds = result.get("bounds") or {}
 
     avail_w, avail_h = _avail_size(width, height)
-    project, cols, rows, cos_lat, *_ = _projector(bounds, avail_w, avail_h)
+    project, _project_raw, cols, rows, cos_lat, *_ = _projector(bounds, avail_w, avail_h)
 
     detail = mode == "detail" or (mode == "auto" and (len(nodes) <= 500 or centre_code is not None))
 
@@ -430,6 +576,10 @@ def print_map(result, title="Indian Railways Network", width=None, height=None, 
         footer_lines = [
             f"ASCII density overview · {result.get('node_count', len(nodes))} stations · {result.get('edge_count', 0)} segments · 1 cell ≈ {km_per_cell:.0f} km · render {cols}×{rows}",
         ]
+    elif style == "outline":
+        footer_lines = [
+            f"India outline · {result.get('node_count', len(nodes))} stations · {result.get('edge_count', 0)} segments · 1 cell ≈ {km_per_cell:.0f} km · render {cols}×{rows}",
+        ]
     else:
         footer_lines = [
             f"● junction   • station   ─ rail line   ({result.get('node_count', len(nodes))} stations · {result.get('edge_count', 0)} segments)",
@@ -437,7 +587,7 @@ def print_map(result, title="Indian Railways Network", width=None, height=None, 
         ]
     if result.get("highlight"):
         footer_lines.append(f"Highlighted route: {' → '.join(result['highlight'][:2])} … ({len(result['highlight'])} stations)")
-    if len(zones_present) > 1 and style != "ascii":
+    if len(zones_present) > 1 and style not in ("ascii", "outline"):
         footer_lines.append("Zones: " + "  ".join(zones_present))
     body = Text()
     body.append_text(text)
