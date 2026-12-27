@@ -16,7 +16,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
-from collections import Counter, defaultdict
+from collections import Counter
 from pathlib import Path
 from typing import Any
 
@@ -240,7 +240,7 @@ def build_audit() -> dict[str, Any]:
             })
 
         if category == "Vande Bharat" and re.search(
-            r"\\bSLEEPER\\b|\\bBHARAT\\s+SL\\b", name.upper()
+            r"\bSLEEPER\b|\bBHARAT\s+SL\b", name.upper()
         ):
             sleeper_candidates.append({
                 "train_number": number,
