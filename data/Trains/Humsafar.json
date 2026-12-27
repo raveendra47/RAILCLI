@@ -208,7 +208,9 @@
     "classes": [
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SCR",
+    "zone_source": "origin_station"
   },
   "02752": {
     "train_number": "02752",
@@ -419,7 +421,9 @@
     "classes": [
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "04651": {
     "train_number": "04651",
@@ -599,7 +603,10 @@
       "Tue",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "04652",
+    "train_status": "ACTIVE"
   },
   "04652": {
     "train_number": "04652",
@@ -770,7 +777,10 @@
       "Wed",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "04651",
+    "train_status": "ACTIVE"
   },
   "06509": {
     "train_number": "06509",
@@ -939,7 +949,10 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "06510",
+    "train_status": "ACTIVE"
   },
   "06510": {
     "train_number": "06510",
@@ -1099,7 +1112,10 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "06509",
+    "train_status": "ACTIVE"
   },
   "09065": {
     "train_number": "09065",
@@ -1205,7 +1221,10 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "09066",
+    "train_status": "ACTIVE"
   },
   "09066": {
     "train_number": "09066",
@@ -1311,14 +1330,17 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "09065",
+    "train_status": "ACTIVE"
   },
   "12235": {
     "train_number": "12235",
     "train_name": "HUMSAFAR EXP",
     "origin": "MADHUPUR JN",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 12,
+    "total_stations": 240,
     "route": [
       {
         "station_code": "MDP",
@@ -3487,14 +3509,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "12236",
+    "train_status": "ACTIVE"
   },
   "12236": {
     "train_number": "12236",
     "train_name": "ANVT MDP HUMSFR",
     "origin": "ANAND VIHAR TRM",
     "destination": "MADHUPUR JN",
-    "total_stations": 12,
+    "total_stations": 241,
     "route": [
       {
         "station_code": "ANVT",
@@ -5672,14 +5697,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12235",
+    "train_status": "ACTIVE"
   },
   "12275": {
     "train_number": "12275",
     "train_name": "PRYJ NDLS HUMSAFAR",
     "origin": "PRAYAGRAJ JN",
     "destination": "NEW DELHI",
-    "total_stations": 2,
+    "total_stations": 99,
     "route": [
       {
         "station_code": "PRYJ",
@@ -6582,14 +6610,17 @@
       "Thu",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "NCR",
+    "return_train": "12276",
+    "train_status": "ACTIVE"
   },
   "12276": {
     "train_number": "12276",
     "train_name": "NDLS ALD HUMSAFAR",
     "origin": "NEW DELHI",
     "destination": "PRAYAGRAJ JN",
-    "total_stations": 2,
+    "total_stations": 98,
     "route": [
       {
         "station_code": "NDLS",
@@ -7483,14 +7514,17 @@
       "Wed",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "NCR",
+    "return_train": "12275",
+    "train_status": "ACTIVE"
   },
   "12349": {
     "train_number": "12349",
     "train_name": "NDLS HUMSAFAR",
     "origin": "GODDA",
     "destination": "NEW DELHI",
-    "total_stations": 18,
+    "total_stations": 246,
     "route": [
       {
         "station_code": "GODA",
@@ -9713,14 +9747,17 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12350",
+    "train_status": "ACTIVE"
   },
   "12350": {
     "train_number": "12350",
     "train_name": "GODA HUMSAFAR",
     "origin": "NEW DELHI",
     "destination": "GODDA",
-    "total_stations": 18,
+    "total_stations": 246,
     "route": [
       {
         "station_code": "NDLS",
@@ -11943,14 +11980,17 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12349",
+    "train_status": "ACTIVE"
   },
   "12503": {
     "train_number": "12503",
     "train_name": "AGTL HUMSAFAR",
     "origin": "SMVT BENGALURU",
     "destination": "AGARTALA",
-    "total_stations": 31,
+    "total_stations": 627,
     "route": [
       {
         "station_code": "SMVB",
@@ -17603,14 +17643,17 @@
     "run_days": [
       "Tue",
       "Fri"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "12504",
+    "train_status": "ACTIVE"
   },
   "12504": {
     "train_number": "12504",
     "train_name": "AGTL SMVB HUMSAFAR",
     "origin": "AGARTALA",
     "destination": "SMVT BENGALURU",
-    "total_stations": 31,
+    "total_stations": 626,
     "route": [
       {
         "station_code": "AGTL",
@@ -23254,14 +23297,17 @@
     "run_days": [
       "Tue",
       "Sat"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "12503",
+    "train_status": "ACTIVE"
   },
   "12595": {
     "train_number": "12595",
     "train_name": "ANVT HUMSAFAR",
     "origin": "GORAKHPUR JN",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 6,
+    "total_stations": 118,
     "route": [
       {
         "station_code": "GKP",
@@ -24334,14 +24380,17 @@
       "Mon",
       "Tue",
       "Thu"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "12596",
+    "train_status": "ACTIVE"
   },
   "12596": {
     "train_number": "12596",
     "train_name": "GKP HUMSAFAR",
     "origin": "ANAND VIHAR TRM",
     "destination": "GORAKHPUR JN",
-    "total_stations": 6,
+    "total_stations": 119,
     "route": [
       {
         "station_code": "ANVT",
@@ -25423,14 +25472,17 @@
       "Tue",
       "Wed",
       "Fri"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "12595",
+    "train_status": "ACTIVE"
   },
   "12751": {
     "train_number": "12751",
     "train_name": "NED JAT HUMSAFAR",
     "origin": "H SAHIB NANDED",
     "destination": "JAMMU TAWI",
-    "total_stations": 25,
+    "total_stations": 309,
     "route": [
       {
         "station_code": "NED",
@@ -28220,14 +28272,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "12752",
+    "train_status": "ACTIVE"
   },
   "12752": {
     "train_number": "12752",
     "train_name": "JAT NED HUMSAFAR",
     "origin": "JAMMU TAWI",
     "destination": "H SAHIB NANDED",
-    "total_stations": 25,
+    "total_stations": 309,
     "route": [
       {
         "station_code": "JAT",
@@ -31017,14 +31072,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "12751",
+    "train_status": "ACTIVE"
   },
   "12997": {
     "train_number": "12997",
     "train_name": "BARMER HUMSAFAR",
     "origin": "BANDRA TERMINUS",
     "destination": "BARMER",
-    "total_stations": 22,
+    "total_stations": 179,
     "route": [
       {
         "station_code": "BDTS",
@@ -32644,14 +32702,17 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12998",
+    "train_status": "ACTIVE"
   },
   "12998": {
     "train_number": "12998",
     "train_name": "BME BDTS HUMSAFAR",
     "origin": "BARMER",
     "destination": "BANDRA TERMINUS",
-    "total_stations": 22,
+    "total_stations": 178,
     "route": [
       {
         "station_code": "BME",
@@ -34262,14 +34323,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12997",
+    "train_status": "ACTIVE"
   },
   "13115": {
     "train_number": "13115",
     "train_name": "SDAH JPE HUMSAFAR",
     "origin": "SEALDAH",
     "destination": "JALPAIGURI ROAD",
-    "total_stations": 15,
+    "total_stations": 123,
     "route": [
       {
         "station_code": "SDAH",
@@ -35385,14 +35449,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "13116",
+    "train_status": "ACTIVE"
   },
   "13116": {
     "train_number": "13116",
     "train_name": "SDAH HUMSAFAR EXP",
     "origin": "JALPAIGURI ROAD",
     "destination": "SEALDAH",
-    "total_stations": 15,
+    "total_stations": 125,
     "route": [
       {
         "station_code": "JPE",
@@ -36526,14 +36593,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "13115",
+    "train_status": "ACTIVE"
   },
   "13423": {
     "train_number": "13423",
     "train_name": "BGP AII EXPRESS",
     "origin": "BHAGALPUR",
     "destination": "AJMER JN",
-    "total_stations": 21,
+    "total_stations": 299,
     "route": [
       {
         "station_code": "BGP",
@@ -39233,14 +39303,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "13424",
+    "train_status": "ACTIVE"
   },
   "13424": {
     "train_number": "13424",
     "train_name": "AII BGP EXP",
     "origin": "AJMER JN",
     "destination": "BHAGALPUR",
-    "total_stations": 21,
+    "total_stations": 301,
     "route": [
       {
         "station_code": "AII",
@@ -41958,14 +42031,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "13423",
+    "train_status": "ACTIVE"
   },
   "15705": {
     "train_number": "15705",
     "train_name": "CHAMPARAN HUMSFR",
     "origin": "KATIHAR JN",
     "destination": "DELHI",
-    "total_stations": 21,
+    "total_stations": 230,
     "route": [
       {
         "station_code": "KIR",
@@ -44045,14 +44121,17 @@
     "run_days": [
       "Mon",
       "Thu"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "15706",
+    "train_status": "ACTIVE"
   },
   "15706": {
     "train_number": "15706",
     "train_name": "CHAMPARAN HMSFR",
     "origin": "DELHI",
     "destination": "KATIHAR JN",
-    "total_stations": 21,
+    "total_stations": 229,
     "route": [
       {
         "station_code": "DLI",
@@ -46123,14 +46202,17 @@
     "run_days": [
       "Tue",
       "Fri"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "15705",
+    "train_status": "ACTIVE"
   },
   "16319": {
     "train_number": "16319",
     "train_name": "BAND HUMSAFAR",
     "origin": "TRIVANDRUM NORTH",
     "destination": "SMVT BENGALURU",
-    "total_stations": 14,
+    "total_stations": 146,
     "route": [
       {
         "station_code": "TVCN",
@@ -47454,14 +47536,17 @@
     "run_days": [
       "Thu",
       "Sat"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "16320",
+    "train_status": "ACTIVE"
   },
   "16320": {
     "train_number": "16320",
     "train_name": "KCVL HUMSAFAR",
     "origin": "SMVT BENGALURU",
     "destination": "TRIVANDRUM NORTH",
-    "total_stations": 15,
+    "total_stations": 145,
     "route": [
       {
         "station_code": "SMVB",
@@ -48776,14 +48861,17 @@
     "run_days": [
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "16319",
+    "train_status": "ACTIVE"
   },
   "17439": {
     "train_number": "17439",
     "train_name": "CHE HUMSAFAR EXP",
     "origin": "TIRUPATI",
     "destination": "SRIKAKULAM ROAD",
-    "total_stations": 20,
+    "total_stations": 203,
     "route": [
       {
         "station_code": "TPTY",
@@ -50619,14 +50707,18 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "return_train": "17440",
+    "train_status": "ACTIVE",
+    "zone_code": "SCR",
+    "zone_source": "origin_station"
   },
   "17440": {
     "train_number": "17440",
     "train_name": "HUMSAFAR EXPRES",
     "origin": "SRIKAKULAM ROAD",
     "destination": "TIRUPATI",
-    "total_stations": 20,
+    "total_stations": 142,
     "route": [
       {
         "station_code": "CHE",
@@ -51913,14 +52005,18 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "return_train": "17439",
+    "train_status": "ACTIVE",
+    "zone_code": "ECOR",
+    "zone_source": "origin_station"
   },
   "19091": {
     "train_number": "19091",
     "train_name": "GKP HUMSAFAR",
     "origin": "BANDRA TERMINUS",
     "destination": "GORAKHPUR JN",
-    "total_stations": 24,
+    "total_stations": 303,
     "route": [
       {
         "station_code": "BDTS",
@@ -54656,14 +54752,17 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "19092",
+    "train_status": "ACTIVE"
   },
   "19092": {
     "train_number": "19092",
     "train_name": "BDTS HUMSFAR SPL",
     "origin": "GORAKHPUR JN",
     "destination": "BANDRA TERMINUS",
-    "total_stations": 24,
+    "total_stations": 305,
     "route": [
       {
         "station_code": "GKP",
@@ -57417,14 +57516,17 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "19091",
+    "train_status": "ACTIVE"
   },
   "19667": {
     "train_number": "19667",
     "train_name": "MYS HUMSAFAR EXP",
     "origin": "UDAIPUR CITY",
     "destination": "MYSORE JN",
-    "total_stations": 18,
+    "total_stations": 348,
     "route": [
       {
         "station_code": "UDZ",
@@ -60565,14 +60667,17 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "19668",
+    "train_status": "ACTIVE"
   },
   "19668": {
     "train_number": "19668",
     "train_name": "UDZ HUMSAFAR EXP",
     "origin": "MYSORE JN",
     "destination": "UDAIPUR CITY",
-    "total_stations": 18,
+    "total_stations": 350,
     "route": [
       {
         "station_code": "MYS",
@@ -63731,7 +63836,10 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "19667",
+    "train_status": "ACTIVE"
   },
   "19669": {
     "train_number": "19669",
@@ -63945,7 +64053,10 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "19670",
+    "train_status": "ACTIVE"
   },
   "19670": {
     "train_number": "19670",
@@ -64150,14 +64261,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "19669",
+    "train_status": "ACTIVE"
   },
   "20481": {
     "train_number": "20481",
     "train_name": "TPJ SF HUMSAFAR",
     "origin": "JODHPUR JN",
     "destination": "TIRUCHCHIRAPALI",
-    "total_stations": 20,
+    "total_stations": 426,
     "route": [
       {
         "station_code": "JU",
@@ -68000,14 +68114,17 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "20482",
+    "train_status": "ACTIVE"
   },
   "20482": {
     "train_number": "20482",
     "train_name": "BGKT HUMSAFAR",
     "origin": "TIRUCHCHIRAPALI",
     "destination": "JODHPUR JN",
-    "total_stations": 21,
+    "total_stations": 427,
     "route": [
       {
         "station_code": "TPJ",
@@ -71859,14 +71976,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "20481",
+    "train_status": "ACTIVE"
   },
   "20497": {
     "train_number": "20497",
     "train_name": "FZR HUMSAFAR",
     "origin": "RAMESWARAM",
     "destination": "FIROZPUR CANT",
-    "total_stations": 43,
+    "total_stations": 523,
     "route": [
       {
         "station_code": "RMM",
@@ -76582,14 +76702,17 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "20498",
+    "train_status": "ACTIVE"
   },
   "20498": {
     "train_number": "20498",
     "train_name": "FZR RMM HUMSAFAR",
     "origin": "FIROZPUR CANT",
     "destination": "RAMESWARAM",
-    "total_stations": 44,
+    "total_stations": 522,
     "route": [
       {
         "station_code": "FZR",
@@ -81296,14 +81419,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "20497",
+    "train_status": "ACTIVE"
   },
   "20821": {
     "train_number": "20821",
     "train_name": "PUNE SRC HUMSAFR",
     "origin": "PUNE JN",
     "destination": "SANTRAGACHI JN",
-    "total_stations": 15,
+    "total_stations": 354,
     "route": [
       {
         "station_code": "PUNE",
@@ -84498,14 +84624,17 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "20822",
+    "train_status": "ACTIVE"
   },
   "20822": {
     "train_number": "20822",
     "train_name": "PUNE HUMSAFAR",
     "origin": "SANTRAGACHI JN",
     "destination": "PUNE JN",
-    "total_stations": 15,
+    "total_stations": 351,
     "route": [
       {
         "station_code": "SRC",
@@ -87673,14 +87802,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "20821",
+    "train_status": "ACTIVE"
   },
   "20827": {
     "train_number": "20827",
     "train_name": "JBP SRC HUMSAFR",
     "origin": "JABALPUR",
     "destination": "SANTRAGACHI JN",
-    "total_stations": 12,
+    "total_stations": 174,
     "route": [
       {
         "station_code": "JBP",
@@ -89255,14 +89387,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "20828",
+    "train_status": "ACTIVE"
   },
   "20828": {
     "train_number": "20828",
     "train_name": "HUMSAFAR EXP",
     "origin": "SANTRAGACHI JN",
     "destination": "JABALPUR",
-    "total_stations": 12,
+    "total_stations": 174,
     "route": [
       {
         "station_code": "SRC",
@@ -90837,14 +90972,17 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "20827",
+    "train_status": "ACTIVE"
   },
   "20889": {
     "train_number": "20889",
     "train_name": "HUMSAFAR  EXP",
     "origin": "HOWRAH JN",
     "destination": "TIRUPATI",
-    "total_stations": 12,
+    "total_stations": 289,
     "route": [
       {
         "station_code": "HWH",
@@ -93454,14 +93592,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "20890",
+    "train_status": "ACTIVE"
   },
   "20890": {
     "train_number": "20890",
     "train_name": "HWH HUMSAFAR SF",
     "origin": "TIRUPATI",
     "destination": "HOWRAH JN",
-    "total_stations": 12,
+    "total_stations": 290,
     "route": [
       {
         "station_code": "TPTY",
@@ -96080,14 +96221,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "20889",
+    "train_status": "ACTIVE"
   },
   "20915": {
     "train_number": "20915",
     "train_name": "LPI INDB HUMSAFR",
     "origin": "CHARLAPALLI",
     "destination": "INDORE JN BG",
-    "total_stations": 14,
+    "total_stations": 45,
     "route": [
       {
         "station_code": "CHZ",
@@ -96501,14 +96645,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "20916",
+    "train_status": "ACTIVE"
   },
   "20916": {
     "train_number": "20916",
     "train_name": "INDB LPI HUMSAFR",
     "origin": "INDORE JN BG",
     "destination": "CHARLAPALLI",
-    "total_stations": 14,
+    "total_stations": 269,
     "route": [
       {
         "station_code": "INDB",
@@ -98938,14 +99085,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "20915",
+    "train_status": "ACTIVE"
   },
   "20917": {
     "train_number": "20917",
     "train_name": "PURI HUMSAFAR EX",
     "origin": "INDORE JN BG",
     "destination": "PURI",
-    "total_stations": 17,
+    "total_stations": 244,
     "route": [
       {
         "station_code": "INDB",
@@ -101150,14 +101300,17 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "20918",
+    "train_status": "ACTIVE"
   },
   "20918": {
     "train_number": "20918",
     "train_name": "INDB HUMSAFAR EX",
     "origin": "PURI",
     "destination": "INDORE JN BG",
-    "total_stations": 17,
+    "total_stations": 245,
     "route": [
       {
         "station_code": "MLT",
@@ -103371,14 +103524,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "20917",
+    "train_status": "ACTIVE"
   },
   "20923": {
     "train_number": "20923",
     "train_name": "GIMB HUMSAFAR",
     "origin": "TIRUNELVELI JN",
     "destination": "GANDHIDHAM BG",
-    "total_stations": 22,
+    "total_stations": 373,
     "route": [
       {
         "station_code": "TEN",
@@ -106744,14 +106900,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "20924",
+    "train_status": "ACTIVE"
   },
   "20924": {
     "train_number": "20924",
     "train_name": "TEN HUMSAFAR",
     "origin": "GANDHIDHAM BG",
     "destination": "TIRUNELVELI JN",
-    "total_stations": 22,
+    "total_stations": 372,
     "route": [
       {
         "station_code": "GIMB",
@@ -110108,14 +110267,17 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "20923",
+    "train_status": "ACTIVE"
   },
   "20943": {
     "train_number": "20943",
     "train_name": "BGKT HUMSAFAR",
     "origin": "BANDRA TERMINUS",
     "destination": "BHAGAT KI KOTHI",
-    "total_stations": 11,
+    "total_stations": 179,
     "route": [
       {
         "station_code": "BDTS",
@@ -111735,14 +111897,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "20944",
+    "train_status": "ACTIVE"
   },
   "20944": {
     "train_number": "20944",
     "train_name": "BDTS HUMSAFAR",
     "origin": "BHAGAT KI KOTHI",
     "destination": "BANDRA TERMINUS",
-    "total_stations": 11,
+    "total_stations": 179,
     "route": [
       {
         "station_code": "BGKT",
@@ -113362,14 +113527,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "20943",
+    "train_status": "ACTIVE"
   },
   "21901": {
     "train_number": "21901",
     "train_name": "BARMER HUMSAFAR",
     "origin": "BANDRA TERMINUS",
     "destination": "BARMER",
-    "total_stations": 23,
+    "total_stations": 178,
     "route": [
       {
         "station_code": "BDTS",
@@ -114980,14 +115148,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "21902",
+    "train_status": "ACTIVE"
   },
   "21902": {
     "train_number": "21902",
     "train_name": "BDTS HUMSAFAR",
     "origin": "BARMER",
     "destination": "BANDRA TERMINUS",
-    "total_stations": 23,
+    "total_stations": 176,
     "route": [
       {
         "station_code": "BME",
@@ -116580,7 +116751,10 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "21901",
+    "train_status": "ACTIVE"
   },
   "22139": {
     "train_number": "22139",
@@ -116677,7 +116851,10 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "22140",
+    "train_status": "ACTIVE"
   },
   "22140": {
     "train_number": "22140",
@@ -116774,7 +116951,10 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "22139",
+    "train_status": "ACTIVE"
   },
   "22141": {
     "train_number": "22141",
@@ -116880,7 +117060,10 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "22142",
+    "train_status": "ACTIVE"
   },
   "22142": {
     "train_number": "22142",
@@ -116977,14 +117160,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "22141",
+    "train_status": "ACTIVE"
   },
   "22169": {
     "train_number": "22169",
     "train_name": "HBJ SRC HUMSAFAR",
     "origin": "RANI KAMLAPATI",
     "destination": "SANTRAGACHI JN",
-    "total_stations": 15,
+    "total_stations": 216,
     "route": [
       {
         "station_code": "RKMP",
@@ -118937,14 +119123,17 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "22170",
+    "train_status": "ACTIVE"
   },
   "22170": {
     "train_number": "22170",
     "train_name": "SRC HBJ HUMSAFAR",
     "origin": "SANTRAGACHI JN",
     "destination": "RANI KAMLAPATI",
-    "total_stations": 15,
+    "total_stations": 216,
     "route": [
       {
         "station_code": "SRC",
@@ -120897,14 +121086,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "22169",
+    "train_status": "ACTIVE"
   },
   "22171": {
     "train_number": "22171",
     "train_name": "PUNE HBJ HUMSAFR",
     "origin": "PUNE JN",
     "destination": "RANI KAMLAPATI",
-    "total_stations": 9,
+    "total_stations": 121,
     "route": [
       {
         "station_code": "PUNE",
@@ -122002,14 +122194,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "22172",
+    "train_status": "ACTIVE"
   },
   "22172": {
     "train_number": "22172",
     "train_name": "HBJ PUNE HUMSAFR",
     "origin": "RANI KAMLAPATI",
     "destination": "PUNE JN",
-    "total_stations": 9,
+    "total_stations": 119,
     "route": [
       {
         "station_code": "RKMP",
@@ -123089,14 +123284,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "22171",
+    "train_status": "ACTIVE"
   },
   "22317": {
     "train_number": "22317",
     "train_name": "HUMSAFAR EXP",
     "origin": "SEALDAH",
     "destination": "JAMMU TAWI",
-    "total_stations": 13,
+    "total_stations": 367,
     "route": [
       {
         "station_code": "SDAH",
@@ -126408,14 +126606,17 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "22318",
+    "train_status": "ACTIVE"
   },
   "22318": {
     "train_number": "22318",
     "train_name": "SDAH HUMSAFAR",
     "origin": "JAMMU TAWI",
     "destination": "SEALDAH",
-    "total_stations": 13,
+    "total_stations": 367,
     "route": [
       {
         "station_code": "JAT",
@@ -129727,14 +129928,17 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "22317",
+    "train_status": "ACTIVE"
   },
   "22353": {
     "train_number": "22353",
     "train_name": "HUMSAFAR EXP",
     "origin": "PATNA JN",
     "destination": "SMVT BENGALURU",
-    "total_stations": 22,
+    "total_stations": 429,
     "route": [
       {
         "station_code": "PNBE",
@@ -133604,14 +133808,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "22354",
+    "train_status": "ACTIVE"
   },
   "22354": {
     "train_number": "22354",
     "train_name": "HUMSAFAR EXP",
     "origin": "SMVT BENGALURU",
     "destination": "PATNA JN",
-    "total_stations": 23,
+    "total_stations": 430,
     "route": [
       {
         "station_code": "SMVB",
@@ -137490,14 +137697,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "22353",
+    "train_status": "ACTIVE"
   },
   "22437": {
     "train_number": "22437",
     "train_name": "ANVT HUMSAFAR",
     "origin": "PRAYAGRAJ JN",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 3,
+    "total_stations": 92,
     "route": [
       {
         "station_code": "PRYJ",
@@ -138336,14 +138546,17 @@
       "Mon",
       "Wed",
       "Sat"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22438",
+    "train_status": "ACTIVE"
   },
   "22438": {
     "train_number": "22438",
     "train_name": "PRYJ HUMSAFAR",
     "origin": "ANAND VIHAR TRM",
     "destination": "PRAYAGRAJ JN",
-    "total_stations": 3,
+    "total_stations": 93,
     "route": [
       {
         "station_code": "ANVT",
@@ -139191,14 +139404,17 @@
       "Tue",
       "Thu",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22437",
+    "train_status": "ACTIVE"
   },
   "22459": {
     "train_number": "22459",
     "train_name": "HUMSAFAR EXP",
     "origin": "MADHUPUR JN",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 12,
+    "total_stations": 239,
     "route": [
       {
         "station_code": "MDP",
@@ -141358,14 +141574,17 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "22460",
+    "train_status": "ACTIVE"
   },
   "22460": {
     "train_number": "22460",
     "train_name": "B V DHAM HUMSAFR",
     "origin": "ANAND VIHAR TRM",
     "destination": "MADHUPUR JN",
-    "total_stations": 12,
+    "total_stations": 241,
     "route": [
       {
         "station_code": "ANVT",
@@ -143543,14 +143762,17 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "22459",
+    "train_status": "ACTIVE"
   },
   "22497": {
     "train_number": "22497",
     "train_name": "TPJ HUMSAFAR SUP",
     "origin": "SHRI GANGANAGAR",
     "destination": "TIRUCHCHIRAPALI",
-    "total_stations": 38,
+    "total_stations": 479,
     "route": [
       {
         "station_code": "SGNR",
@@ -147870,14 +148092,17 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "22498",
+    "train_status": "ACTIVE"
   },
   "22498": {
     "train_number": "22498",
     "train_name": "SGNR HUMSAFAR SF",
     "origin": "TIRUCHCHIRAPALI",
     "destination": "SHRI GANGANAGAR",
-    "total_stations": 38,
+    "total_stations": 483,
     "route": [
       {
         "station_code": "TPJ",
@@ -152233,14 +152458,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "22497",
+    "train_status": "ACTIVE"
   },
   "22705": {
     "train_number": "22705",
     "train_name": "JAT HUMSAFAR SF",
     "origin": "TIRUPATI",
     "destination": "JAMMU TAWI",
-    "total_stations": 14,
+    "total_stations": 442,
     "route": [
       {
         "station_code": "TPTY",
@@ -156227,14 +156455,17 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "22706",
+    "train_status": "ACTIVE"
   },
   "22706": {
     "train_number": "22706",
     "train_name": "TPTY HUMSAFAR",
     "origin": "JAMMU TAWI",
     "destination": "TIRUPATI",
-    "total_stations": 14,
+    "total_stations": 441,
     "route": [
       {
         "station_code": "JAT",
@@ -160212,14 +160443,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "22705",
+    "train_status": "ACTIVE"
   },
   "22833": {
     "train_number": "22833",
     "train_name": "HUMSAFAR EXPRESS",
     "origin": "BHUBANESWAR",
     "destination": "SMVT BENGALURU",
-    "total_stations": 20,
+    "total_stations": 252,
     "route": [
       {
         "station_code": "BBS",
@@ -162496,14 +162730,17 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "22834",
+    "train_status": "ACTIVE"
   },
   "22834": {
     "train_number": "22834",
     "train_name": "BBS HUMSAFAR",
     "origin": "SMVT BENGALURU",
     "destination": "BHUBANESWAR",
-    "total_stations": 20,
+    "total_stations": 253,
     "route": [
       {
         "station_code": "SMVB",
@@ -164789,14 +165026,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "22833",
+    "train_status": "ACTIVE"
   },
   "22867": {
     "train_number": "22867",
     "train_name": "HUMSAFAR EXP",
     "origin": "DURG",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 16,
+    "total_stations": 188,
     "route": [
       {
         "station_code": "DURG",
@@ -166498,14 +166738,17 @@
     "run_days": [
       "Tue",
       "Fri"
-    ]
+    ],
+    "zone_code": "SECR",
+    "return_train": "22868",
+    "train_status": "ACTIVE"
   },
   "22868": {
     "train_number": "22868",
     "train_name": "DURG HUMSAFAR",
     "origin": "H NIZAMUDDIN",
     "destination": "DURG",
-    "total_stations": 16,
+    "total_stations": 187,
     "route": [
       {
         "station_code": "NZM",
@@ -168198,14 +168441,17 @@
     "run_days": [
       "Wed",
       "Sat"
-    ]
+    ],
+    "zone_code": "SECR",
+    "return_train": "22867",
+    "train_status": "ACTIVE"
   },
   "22887": {
     "train_number": "22887",
     "train_name": "SMVB HUMSAFAR EXP",
     "origin": "HOWRAH JN",
     "destination": "SMVT BENGALURU",
-    "total_stations": 17,
+    "total_stations": 347,
     "route": [
       {
         "station_code": "HWH",
@@ -171337,14 +171583,17 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "22888",
+    "train_status": "ACTIVE"
   },
   "22888": {
     "train_number": "22888",
     "train_name": "HWH HUMSAFAR EXP",
     "origin": "SMVT BENGALURU",
     "destination": "HOWRAH JN",
-    "total_stations": 19,
+    "total_stations": 347,
     "route": [
       {
         "station_code": "SMVB",
@@ -174476,14 +174725,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "22887",
+    "train_status": "ACTIVE"
   },
   "22913": {
     "train_number": "22913",
     "train_name": "SHC HUMSAFAR",
     "origin": "BANDRA TERMINUS",
     "destination": "SAHARSA JN",
-    "total_stations": 17,
+    "total_stations": 347,
     "route": [
       {
         "station_code": "BDTS",
@@ -177615,14 +177867,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "22914",
+    "train_status": "ACTIVE"
   },
   "22914": {
     "train_number": "22914",
     "train_name": "BDTS HUMSAFAR",
     "origin": "SAHARSA JN",
     "destination": "BANDRA TERMINUS",
-    "total_stations": 17,
+    "total_stations": 346,
     "route": [
       {
         "station_code": "SHC",
@@ -180745,14 +181000,17 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "22913",
+    "train_status": "ACTIVE"
   },
   "22920": {
     "train_number": "22920",
     "train_name": "ADI MAS HUMSAFAR",
     "origin": "AHMEDABAD JN",
     "destination": "CHENNAI CENTRAL",
-    "total_stations": 14,
+    "total_stations": 301,
     "route": [
       {
         "station_code": "ADI",
@@ -183470,7 +183728,10 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "22919",
+    "train_status": "ACTIVE"
   },
   "22923": {
     "train_number": "22923",
@@ -183614,7 +183875,10 @@
       "Mon",
       "Thu",
       "Sat"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "22924",
+    "train_status": "ACTIVE"
   },
   "22924": {
     "train_number": "22924",
@@ -183758,14 +184022,17 @@
       "Tue",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "22923",
+    "train_status": "ACTIVE"
   },
   "22985": {
     "train_number": "22985",
     "train_name": "RAJ HUMSAFAR EXP",
     "origin": "UDAIPUR CITY",
     "destination": "DELHI S ROHILLA",
-    "total_stations": 10,
+    "total_stations": 100,
     "route": [
       {
         "station_code": "UDZ",
@@ -184674,14 +184941,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "22986",
+    "train_status": "ACTIVE"
   },
   "22986": {
     "train_number": "22986",
     "train_name": "RAJ HUMSAFAR EXP",
     "origin": "DELHI S ROHILLA",
     "destination": "UDAIPUR CITY",
-    "total_stations": 10,
+    "total_stations": 100,
     "route": [
       {
         "station_code": "DEE",
@@ -185590,6 +185860,9 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "22985",
+    "train_status": "ACTIVE"
   }
 }

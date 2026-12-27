@@ -806,8 +806,23 @@
 
     const trainBadge = $(`${kind}-train-badge`);
     if (trainBadge) {
-      trainBadge.textContent = trainData ? trainData.category || `Train ${trainData.train_number || ""}` : "Select train";
-      trainBadge.classList.toggle("is-accent", Boolean(trainData));
+      if (trainData) {
+        const parts = [trainData.category || `Train ${trainData.train_number || ""}`];
+        if (trainData.zone_code) parts.push(trainData.zone_code);
+        if (trainData.train_status === "HISTORICAL") parts.push("Historical");
+        trainBadge.textContent = parts.join(" · ");
+      } else {
+        trainBadge.textContent = "Select train";
+      }
+      trainBadge.classList.toggle("is-accent", Boolean(trainData) && trainData.train_status !== "HISTORICAL");
+      trainBadge.classList.toggle("is-warn", trainData?.train_status === "HISTORICAL");
+    }
+
+    const swapBtn = $(`${kind}-swap`);
+    if (swapBtn) {
+      swapBtn.title = trainData?.return_train
+        ? `Switch to return train ${trainData.return_train}`
+        : "Swap stations (if available)";
     }
 
     const distPill = $(`${kind}-distance-pill`);
@@ -950,20 +965,22 @@
     }
   }
 
-  function swapCalcRoute(kind) {
+  async function swapCalcRoute(kind) {
     const fromEl = $(`${kind}-from`);
     const toEl = $(`${kind}-to`);
+    const clsEl = $(`${kind}-class`);
     const route = state[kind === "fare" ? "fareRoute" : "refundRoute"] || [];
     const icon = $(`${kind}-swap-icon`);
     calcUi.swapRot[kind] += 180;
     if (icon) icon.style.transform = `rotate(${calcUi.swapRot[kind]}deg)`;
     if (!fromEl?.value || !toEl?.value || !route.length) return;
 
-    const fromIdx = route.findIndex((s) => s.code === fromEl.value);
-    const toIdx = route.findIndex((s) => s.code === toEl.value);
+    const oldFrom = fromEl.value;
+    const oldTo = toEl.value;
+    const oldCls = clsEl?.value || "";
+    const fromIdx = route.findIndex((s) => s.code === oldFrom);
+    const toIdx = route.findIndex((s) => s.code === oldTo);
     if (toIdx < fromIdx) {
-      const oldFrom = fromEl.value;
-      const oldTo = toEl.value;
       fromEl.value = oldTo;
       populateTo(kind, oldTo);
       toEl.value = oldFrom;
@@ -972,8 +989,41 @@
       scheduleAutoCalc(kind, 20);
       return;
     }
+
+    const trainData = calcUi.loadedTrainData[kind];
+    const retNo = String(trainData?.return_train || "").trim();
+    if (/^\d{5}$/.test(retNo)) {
+      try {
+        const retData = await STATIC.loadTrain(retNo);
+        if (retData) {
+          $(`${kind}-train`).value = retNo;
+          const loaded = await loadTrainRoute(kind, { force: true });
+          if (loaded) {
+            const retRoute = state[kind === "fare" ? "fareRoute" : "refundRoute"] || [];
+            const rFromIdx = retRoute.findIndex((s) => s.code === oldTo);
+            const rToIdx = retRoute.findIndex((s) => s.code === oldFrom);
+            if (rFromIdx >= 0 && rToIdx > rFromIdx) {
+              $(`${kind}-from`).value = oldTo;
+              populateTo(kind, oldTo);
+              $(`${kind}-to`).value = oldFrom;
+            }
+            if (oldCls && [...($(`${kind}-class`)?.options || [])].some((o) => o.value === oldCls)) {
+              $(`${kind}-class`).value = oldCls;
+            }
+            syncCalcBadges(kind);
+            renderCalcClassTiles(kind);
+            scheduleAutoCalc(kind, 20);
+            toast(`Switched to return train ${retNo} (${$(`${kind}-from`).value} → ${$(`${kind}-to`).value})`);
+            return;
+          }
+        }
+      } catch (_) {}
+      toast(`Return train ${retNo} isn't in the offline timetable yet.`);
+      return;
+    }
+
     const trainNo = state.loadedTrain[kind] || "This train";
-    toast(`${trainNo} runs ${fromEl.value} → ${toEl.value} one-way. Search the return train to reverse.`);
+    toast(`${trainNo} runs ${oldFrom} → ${oldTo} one-way. Search the return train to reverse.`);
   }
 
   function buildFareCliSummary(ctx) {

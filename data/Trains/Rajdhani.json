@@ -182,7 +182,9 @@
       "1A",
       "2A",
       "3A"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02432": {
     "train_number": "02432",
@@ -367,14 +369,16 @@
       "1A",
       "2A",
       "3A"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "12301": {
     "train_number": "12301",
     "train_name": "KOLKATA RAJDHNI",
     "origin": "HOWRAH JN",
     "destination": "NEW DELHI",
-    "total_stations": 9,
+    "total_stations": 272,
     "route": [
       {
         "station_code": "HWH",
@@ -2837,14 +2841,17 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12302",
+    "train_status": "ACTIVE"
   },
   "12302": {
     "train_number": "12302",
     "train_name": "KOLKATA RJDHNI",
     "origin": "NEW DELHI",
     "destination": "HOWRAH JN",
-    "total_stations": 9,
+    "total_stations": 273,
     "route": [
       {
         "station_code": "NDLS",
@@ -5316,14 +5323,17 @@
       "Thu",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12301",
+    "train_status": "ACTIVE"
   },
   "12305": {
     "train_number": "12305",
     "train_name": "KOLKATA RJDHNI",
     "origin": "HOWRAH JN",
     "destination": "NEW DELHI",
-    "total_stations": 9,
+    "total_stations": 320,
     "route": [
       {
         "station_code": "HWH",
@@ -8213,14 +8223,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12304",
+    "train_status": "ACTIVE"
   },
   "12306": {
     "train_number": "12306",
     "train_name": "KOLKATA  RJDHNI",
     "origin": "NEW DELHI",
     "destination": "HOWRAH JN",
-    "total_stations": 9,
+    "total_stations": 322,
     "route": [
       {
         "station_code": "NDLS",
@@ -11128,14 +11141,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12305",
+    "train_status": "ACTIVE"
   },
   "12309": {
     "train_number": "12309",
     "train_name": "RJPB RAJDHANI",
     "origin": "RJNDR NGR BIHAR",
     "destination": "NEW DELHI",
-    "total_stations": 7,
+    "total_stations": 175,
     "route": [
       {
         "station_code": "RJPB",
@@ -12726,14 +12742,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "12310",
+    "train_status": "ACTIVE"
   },
   "12310": {
     "train_number": "12310",
     "train_name": "RJPB RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "RJNDR NGR BIHAR",
-    "total_stations": 7,
+    "total_stations": 174,
     "route": [
       {
         "station_code": "NDLS",
@@ -14315,14 +14334,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "12309",
+    "train_status": "ACTIVE"
   },
   "12313": {
     "train_number": "12313",
     "train_name": "RAJDHANI EXP",
     "origin": "SEALDAH",
     "destination": "NEW DELHI",
-    "total_stations": 8,
+    "total_stations": 273,
     "route": [
       {
         "station_code": "SDAH",
@@ -16795,14 +16817,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12314",
+    "train_status": "ACTIVE"
   },
   "12314": {
     "train_number": "12314",
     "train_name": "SEALDAH RAJDHNI",
     "origin": "NEW DELHI",
     "destination": "SEALDAH",
-    "total_stations": 8,
+    "total_stations": 273,
     "route": [
       {
         "station_code": "NDLS",
@@ -19275,14 +19300,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12313",
+    "train_status": "ACTIVE"
   },
   "12423": {
     "train_number": "12423",
     "train_name": "DBRT NDLS RAJDHANI",
     "origin": "DIBRUGARH",
     "destination": "NEW DELHI",
-    "total_stations": 25,
+    "total_stations": 143,
     "route": [
       {
         "station_code": "DBRG",
@@ -20585,14 +20613,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12424",
+    "train_status": "ACTIVE"
   },
   "12424": {
     "train_number": "12424",
     "train_name": "DBRT RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "DIBRUGARH",
-    "total_stations": 25,
+    "total_stations": 407,
     "route": [
       {
         "station_code": "NDLS",
@@ -24271,14 +24302,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12423",
+    "train_status": "ACTIVE"
   },
   "12425": {
     "train_number": "12425",
     "train_name": "JAMMU RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "JAMMU TAWI",
-    "total_stations": 5,
+    "total_stations": 99,
     "route": [
       {
         "station_code": "NDLS",
@@ -25185,14 +25219,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12426",
+    "train_status": "ACTIVE"
   },
   "12426": {
     "train_number": "12426",
     "train_name": "JAMMU RAJDHANI",
     "origin": "JAMMU TAWI",
     "destination": "NEW DELHI",
-    "total_stations": 5,
+    "total_stations": 98,
     "route": [
       {
         "station_code": "JAT",
@@ -26090,14 +26127,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12425",
+    "train_status": "ACTIVE"
   },
   "12431": {
     "train_number": "12431",
     "train_name": "TVC NZM RAJDHANI",
     "origin": "TRIVANDRUM CNTL",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 21,
+    "total_stations": 429,
     "route": [
       {
         "station_code": "TVC",
@@ -29970,14 +30010,17 @@
       "Tue",
       "Thu",
       "Fri"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12432",
+    "train_status": "ACTIVE"
   },
   "12432": {
     "train_number": "12432",
     "train_name": "TRIVNDRM RJDHNI",
     "origin": "H NIZAMUDDIN",
     "destination": "TRIVANDRUM CNTL",
-    "total_stations": 21,
+    "total_stations": 430,
     "route": [
       {
         "station_code": "NZM",
@@ -33859,14 +33902,17 @@
       "Tue",
       "Wed",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12431",
+    "train_status": "ACTIVE"
   },
   "12433": {
     "train_number": "12433",
     "train_name": "RAJDHANI EXP",
     "origin": "CHENNAI CENTRAL",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 10,
+    "total_stations": 320,
     "route": [
       {
         "station_code": "MAS",
@@ -36757,14 +36803,17 @@
     "run_days": [
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12434",
+    "train_status": "ACTIVE"
   },
   "12434": {
     "train_number": "12434",
     "train_name": "CHENNAI RAJDHNI",
     "origin": "H NIZAMUDDIN",
     "destination": "CHENNAI CENTRAL",
-    "total_stations": 10,
+    "total_stations": 322,
     "route": [
       {
         "station_code": "NZM",
@@ -39673,14 +39722,17 @@
     "run_days": [
       "Wed",
       "Fri"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12433",
+    "train_status": "ACTIVE"
   },
   "12437": {
     "train_number": "12437",
     "train_name": "RAJDHANI EXP",
     "origin": "SECUNDERABAD JN",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 7,
+    "total_stations": 231,
     "route": [
       {
         "station_code": "SC",
@@ -41769,14 +41821,17 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12438",
+    "train_status": "ACTIVE"
   },
   "12438": {
     "train_number": "12438",
     "train_name": "NZM SC RJDHNI",
     "origin": "H NIZAMUDDIN",
     "destination": "SECUNDERABAD JN",
-    "total_stations": 7,
+    "total_stations": 231,
     "route": [
       {
         "station_code": "NZM",
@@ -43865,14 +43920,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12437",
+    "train_status": "ACTIVE"
   },
   "12441": {
     "train_number": "12441",
     "train_name": "BSP NDLS RAJ EX",
     "origin": "BILASPUR JN",
     "destination": "NEW DELHI",
-    "total_stations": 10,
+    "total_stations": 229,
     "route": [
       {
         "station_code": "BSP",
@@ -45944,14 +46002,17 @@
     "run_days": [
       "Mon",
       "Thu"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12442",
+    "train_status": "ACTIVE"
   },
   "12442": {
     "train_number": "12442",
     "train_name": "BILASPUR RJDHNI",
     "origin": "NEW DELHI",
     "destination": "BILASPUR JN",
-    "total_stations": 10,
+    "total_stations": 228,
     "route": [
       {
         "station_code": "NDLS",
@@ -48014,14 +48075,17 @@
     "run_days": [
       "Tue",
       "Sat"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12441",
+    "train_status": "ACTIVE"
   },
   "12453": {
     "train_number": "12453",
     "train_name": "RNC NDLS RAJ EXP",
     "origin": "RANCHI",
     "destination": "NEW DELHI",
-    "total_stations": 11,
+    "total_stations": 170,
     "route": [
       {
         "station_code": "RNC",
@@ -49561,14 +49625,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12454",
+    "train_status": "ACTIVE"
   },
   "12454": {
     "train_number": "12454",
     "train_name": "NDLS RNC RJDHNI",
     "origin": "NEW DELHI",
     "destination": "RANCHI",
-    "total_stations": 11,
+    "total_stations": 171,
     "route": [
       {
         "station_code": "NDLS",
@@ -51117,14 +51184,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12453",
+    "train_status": "ACTIVE"
   },
   "12951": {
     "train_number": "12951",
     "train_name": "MUMBAI RAJDHANI",
     "origin": "MUMBAI CENTRAL",
     "destination": "NEW DELHI",
-    "total_stations": 8,
+    "total_stations": 237,
     "route": [
       {
         "station_code": "MMCT",
@@ -53273,14 +53343,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12952",
+    "train_status": "ACTIVE"
   },
   "12952": {
     "train_number": "12952",
     "train_name": "MUMBAI RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 8,
+    "total_stations": 235,
     "route": [
       {
         "station_code": "NDLS",
@@ -55411,14 +55484,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12951",
+    "train_status": "ACTIVE"
   },
   "12953": {
     "train_number": "12953",
     "train_name": "AUG KR RAJ EXP",
     "origin": "MUMBAI CENTRAL",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 13,
+    "total_stations": 232,
     "route": [
       {
         "station_code": "MMCT",
@@ -57522,14 +57598,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12954",
+    "train_status": "ACTIVE"
   },
   "12954": {
     "train_number": "12954",
     "train_name": "AG KRANTI RJDHN",
     "origin": "H NIZAMUDDIN",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 13,
+    "total_stations": 96,
     "route": [
       {
         "station_code": "NZM",
@@ -58409,14 +58488,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12953",
+    "train_status": "ACTIVE"
   },
   "12957": {
     "train_number": "12957",
     "train_name": "SWARNA J RAJ EX",
     "origin": "SABARMATI BG",
     "destination": "NEW DELHI",
-    "total_stations": 10,
+    "total_stations": 163,
     "route": [
       {
         "station_code": "SBIB",
@@ -59899,14 +59981,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12958",
+    "train_status": "ACTIVE"
   },
   "12958": {
     "train_number": "12958",
     "train_name": "ADI SJ RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "SABARMATI BG",
-    "total_stations": 10,
+    "total_stations": 162,
     "route": [
       {
         "station_code": "NDLS",
@@ -61380,14 +61465,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12957",
+    "train_status": "ACTIVE"
   },
   "20407": {
     "train_number": "20407",
     "train_name": "RNC NDLS RAJ EX",
     "origin": "RANCHI",
     "destination": "NEW DELHI",
-    "total_stations": 8,
+    "total_stations": 192,
     "route": [
       {
         "station_code": "RNC",
@@ -63125,14 +63213,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "20408",
+    "train_status": "ACTIVE"
   },
   "20408": {
     "train_number": "20408",
     "train_name": "RNC RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "RANCHI",
-    "total_stations": 8,
+    "total_stations": 191,
     "route": [
       {
         "station_code": "NDLS",
@@ -64861,14 +64952,17 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "20407",
+    "train_status": "ACTIVE"
   },
   "20503": {
     "train_number": "20503",
     "train_name": "DBRG NDLS RAJEXP",
     "origin": "DIBRUGARH",
     "destination": "NEW DELHI",
-    "total_stations": 24,
+    "total_stations": 398,
     "route": [
       {
         "station_code": "DBRG",
@@ -68464,14 +68558,17 @@
       "Thu",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "20504",
+    "train_status": "ACTIVE"
   },
   "20504": {
     "train_number": "20504",
     "train_name": "NDLS DBRG RJDHN",
     "origin": "NEW DELHI",
     "destination": "DIBRUGARH",
-    "total_stations": 24,
+    "total_stations": 396,
     "route": [
       {
         "station_code": "NDLS",
@@ -72049,14 +72146,17 @@
       "Wed",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "20505",
+    "train_status": "ACTIVE"
   },
   "20505": {
     "train_number": "20505",
     "train_name": "RAJDHANI EXP",
     "origin": "DIBRUGARH",
     "destination": "NEW DELHI",
-    "total_stations": 25,
+    "total_stations": 367,
     "route": [
       {
         "station_code": "DBRG",
@@ -75370,14 +75470,17 @@
     "run_days": [
       "Mon",
       "Fri"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "20506",
+    "train_status": "ACTIVE"
   },
   "20506": {
     "train_number": "20506",
     "train_name": "DBRG RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "DIBRUGARH",
-    "total_stations": 25,
+    "total_stations": 371,
     "route": [
       {
         "station_code": "NDLS",
@@ -78727,14 +78830,17 @@
     "run_days": [
       "Thu",
       "Sun"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "20505",
+    "train_status": "ACTIVE"
   },
   "20507": {
     "train_number": "20507",
     "train_name": "RAJDHANI EXP",
     "origin": "SAIRANG",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 20,
+    "total_stations": 449,
     "route": [
       {
         "station_code": "SANG",
@@ -82785,14 +82891,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "20508",
+    "train_status": "ACTIVE"
   },
   "20508": {
     "train_number": "20508",
     "train_name": "SANG RAJDHANI EXP",
     "origin": "ANAND VIHAR TRM",
     "destination": "SAIRANG",
-    "total_stations": 20,
+    "total_stations": 449,
     "route": [
       {
         "station_code": "ANVT",
@@ -86843,14 +86952,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "20507",
+    "train_status": "ACTIVE"
   },
   "20817": {
     "train_number": "20817",
     "train_name": "TEJAS RAJ EXP",
     "origin": "BHUBANESWAR",
     "destination": "NEW DELHI",
-    "total_stations": 16,
+    "total_stations": 303,
     "route": [
       {
         "station_code": "BBS",
@@ -89587,14 +89699,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "20818",
+    "train_status": "ACTIVE"
   },
   "20818": {
     "train_number": "20818",
     "train_name": "BBS TEJAS RAJDHANI",
     "origin": "NEW DELHI",
     "destination": "BHUBANESWAR",
-    "total_stations": 16,
+    "total_stations": 302,
     "route": [
       {
         "station_code": "NDLS",
@@ -92322,14 +92437,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "20817",
+    "train_status": "ACTIVE"
   },
   "20839": {
     "train_number": "20839",
     "train_name": "RNC NDLS RAJ EXP",
     "origin": "RANCHI",
     "destination": "NEW DELHI",
-    "total_stations": 8,
+    "total_stations": 217,
     "route": [
       {
         "station_code": "RNC",
@@ -94293,14 +94411,17 @@
     "run_days": [
       "Wed",
       "Sat"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "20840",
+    "train_status": "ACTIVE"
   },
   "20840": {
     "train_number": "20840",
     "train_name": "NDLS RNC RAJ EXP",
     "origin": "NEW DELHI",
     "destination": "RANCHI",
-    "total_stations": 8,
+    "total_stations": 217,
     "route": [
       {
         "station_code": "NDLS",
@@ -96264,14 +96385,17 @@
     "run_days": [
       "Mon",
       "Fri"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "20839",
+    "train_status": "ACTIVE"
   },
   "22221": {
     "train_number": "22221",
     "train_name": "NZM RAJDHANI EXP",
     "origin": "C SHIVAJI TERM MUMBAI",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 10,
+    "total_stations": 241,
     "route": [
       {
         "station_code": "CSMT",
@@ -98456,14 +98580,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "22222",
+    "train_status": "ACTIVE"
   },
   "22222": {
     "train_number": "22222",
     "train_name": "CSMT RAJDHANI",
     "origin": "H NIZAMUDDIN",
     "destination": "C SHIVAJI TERM MUMBAI",
-    "total_stations": 10,
+    "total_stations": 240,
     "route": [
       {
         "station_code": "NZM",
@@ -100639,14 +100766,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "22221",
+    "train_status": "ACTIVE"
   },
   "22413": {
     "train_number": "22413",
     "train_name": "MAO NZM RAJDHANI",
     "origin": "MADGAON",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 11,
+    "total_stations": 275,
     "route": [
       {
         "station_code": "MAO",
@@ -103132,14 +103262,17 @@
     "run_days": [
       "Mon",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22414",
+    "train_status": "ACTIVE"
   },
   "22414": {
     "train_number": "22414",
     "train_name": "NZM MAO RAJDANI",
     "origin": "H NIZAMUDDIN",
     "destination": "MADGAON",
-    "total_stations": 11,
+    "total_stations": 274,
     "route": [
       {
         "station_code": "NZM",
@@ -105616,14 +105749,17 @@
     "run_days": [
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22413",
+    "train_status": "ACTIVE"
   },
   "22691": {
     "train_number": "22691",
     "train_name": "RAJDHANI EXP",
     "origin": "KSR BANGALORE CY JN",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 16,
+    "total_stations": 339,
     "route": [
       {
         "station_code": "SBC",
@@ -108690,14 +108826,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "22692",
+    "train_status": "ACTIVE"
   },
   "22692": {
     "train_number": "22692",
     "train_name": "BANGLORE RJDHNI",
     "origin": "H NIZAMUDDIN",
     "destination": "KSR BANGALORE CY JN",
-    "total_stations": 16,
+    "total_stations": 337,
     "route": [
       {
         "station_code": "NZM",
@@ -111746,14 +111885,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "22691",
+    "train_status": "ACTIVE"
   },
   "22811": {
     "train_number": "22811",
     "train_name": "BBS RAJDHANI EXP",
     "origin": "BHUBANESWAR",
     "destination": "NEW DELHI",
-    "total_stations": 15,
+    "total_stations": 288,
     "route": [
       {
         "station_code": "BBS",
@@ -114356,14 +114498,17 @@
     "run_days": [
       "Wed",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "22812",
+    "train_status": "ACTIVE"
   },
   "22812": {
     "train_number": "22812",
     "train_name": "BUBNESWR RJDHNI",
     "origin": "NEW DELHI",
     "destination": "BHUBANESWAR",
-    "total_stations": 15,
+    "total_stations": 285,
     "route": [
       {
         "station_code": "NDLS",
@@ -116939,14 +117084,17 @@
     "run_days": [
       "Mon",
       "Fri"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "22811",
+    "train_status": "ACTIVE"
   },
   "22823": {
     "train_number": "22823",
     "train_name": "BBS RAJDHANI EXP",
     "origin": "BHUBANESWAR",
     "destination": "NEW DELHI",
-    "total_stations": 15,
+    "total_stations": 120,
     "route": [
       {
         "station_code": "BBS",
@@ -118039,14 +118187,17 @@
       "Tue",
       "Thu",
       "Fri"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "22824",
+    "train_status": "ACTIVE"
   },
   "22824": {
     "train_number": "22824",
     "train_name": "BUBNESWR RJDHNI",
     "origin": "NEW DELHI",
     "destination": "BHUBANESWAR",
-    "total_stations": 15,
+    "total_stations": 301,
     "route": [
       {
         "station_code": "NDLS",
@@ -120768,6 +120919,9 @@
       "Wed",
       "Thu",
       "Sat"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "22823",
+    "train_status": "ACTIVE"
   }
 }

@@ -66,14 +66,16 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "CR",
+    "zone_source": "origin_station"
   },
   "12213": {
     "train_number": "12213",
     "train_name": "DURONTO EXPRESS",
     "origin": "YESVANTPUR JN",
     "destination": "DELHI S ROHILLA",
-    "total_stations": 9,
+    "total_stations": 336,
     "route": [
       {
         "station_code": "YPR",
@@ -3107,14 +3109,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12214",
+    "train_status": "ACTIVE"
   },
   "12214": {
     "train_number": "12214",
     "train_name": "YPR DURONTO EXP",
     "origin": "DELHI S ROHILLA",
     "destination": "YESVANTPUR JN",
-    "total_stations": 8,
+    "total_stations": 335,
     "route": [
       {
         "station_code": "DEE",
@@ -6139,14 +6144,17 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12213",
+    "train_status": "ACTIVE"
   },
   "12219": {
     "train_number": "12219",
     "train_name": "SC DURONTO EXP",
     "origin": "LOKMANYATILAK T",
     "destination": "SECUNDERABAD JN",
-    "total_stations": 5,
+    "total_stations": 142,
     "route": [
       {
         "station_code": "LTT",
@@ -7437,14 +7445,17 @@
     "run_days": [
       "Wed",
       "Sat"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "12220",
+    "train_status": "ACTIVE"
   },
   "12220": {
     "train_number": "12220",
     "train_name": "LTT DURONTO",
     "origin": "SECUNDERABAD JN",
     "destination": "LOKMANYATILAK T",
-    "total_stations": 5,
+    "total_stations": 142,
     "route": [
       {
         "station_code": "SC",
@@ -8735,14 +8746,17 @@
     "run_days": [
       "Tue",
       "Fri"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "12219",
+    "train_status": "ACTIVE"
   },
   "12221": {
     "train_number": "12221",
     "train_name": "HOWRAH DURONTO",
     "origin": "PUNE JN",
     "destination": "HOWRAH JN",
-    "total_stations": 9,
+    "total_stations": 325,
     "route": [
       {
         "station_code": "PUNE",
@@ -11678,14 +11692,17 @@
     "run_days": [
       "Mon",
       "Sat"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "12222",
+    "train_status": "ACTIVE"
   },
   "12222": {
     "train_number": "12222",
     "train_name": "HWH PUNE DURONTO",
     "origin": "HOWRAH JN",
     "destination": "PUNE JN",
-    "total_stations": 9,
+    "total_stations": 321,
     "route": [
       {
         "station_code": "HWH",
@@ -14585,7 +14602,10 @@
     "run_days": [
       "Thu",
       "Sat"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "12221",
+    "train_status": "ACTIVE"
   },
   "12223": {
     "train_number": "12223",
@@ -14667,7 +14687,10 @@
     "run_days": [
       "Tue",
       "Sat"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12224",
+    "train_status": "ACTIVE"
   },
   "12224": {
     "train_number": "12224",
@@ -14749,14 +14772,17 @@
     "run_days": [
       "Wed",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12223",
+    "train_status": "ACTIVE"
   },
   "12227": {
     "train_number": "12227",
     "train_name": "INDORE DURONTO",
     "origin": "MUMBAI CENTRAL",
     "destination": "INDORE JN BG",
-    "total_stations": 5,
+    "total_stations": 152,
     "route": [
       {
         "station_code": "MMCT",
@@ -16136,14 +16162,17 @@
     "run_days": [
       "Thu",
       "Sat"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12228",
+    "train_status": "ACTIVE"
   },
   "12228": {
     "train_number": "12228",
     "train_name": "MUMBAI DURONTO",
     "origin": "INDORE JN BG",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 5,
+    "total_stations": 155,
     "route": [
       {
         "station_code": "INDB",
@@ -17550,14 +17579,17 @@
     "run_days": [
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12227",
+    "train_status": "ACTIVE"
   },
   "12239": {
     "train_number": "12239",
     "train_name": "HISAR DURONTO",
     "origin": "MUMBAI CENTRAL",
     "destination": "HISAR",
-    "total_stations": 12,
+    "total_stations": 154,
     "route": [
       {
         "station_code": "MMCT",
@@ -18956,14 +18988,17 @@
     "run_days": [
       "Tue",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12240",
+    "train_status": "ACTIVE"
   },
   "12240": {
     "train_number": "12240",
     "train_name": "HSR MMCT DURONTO",
     "origin": "HISAR",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 12,
+    "total_stations": 234,
     "route": [
       {
         "station_code": "HSR",
@@ -21082,14 +21117,17 @@
     "run_days": [
       "Tue",
       "Thu"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12239",
+    "train_status": "ACTIVE"
   },
   "12245": {
     "train_number": "12245",
     "train_name": "HWH SMVB DURONTO",
     "origin": "HOWRAH JN",
     "destination": "SMVT BENGALURU",
-    "total_stations": 6,
+    "total_stations": 348,
     "route": [
       {
         "station_code": "HWH",
@@ -24237,14 +24275,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "12246",
+    "train_status": "ACTIVE"
   },
   "12246": {
     "train_number": "12246",
     "train_name": "DURONTO EXPRESS",
     "origin": "SMVT BENGALURU",
     "destination": "HOWRAH JN",
-    "total_stations": 6,
+    "total_stations": 339,
     "route": [
       {
         "station_code": "SMVB",
@@ -27311,14 +27352,17 @@
       "Thu",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "12245",
+    "train_status": "ACTIVE"
   },
   "12259": {
     "train_number": "12259",
     "train_name": "BKN DURONTO EXP",
     "origin": "SEALDAH",
     "destination": "BIKANER JN",
-    "total_stations": 12,
+    "total_stations": 341,
     "route": [
       {
         "station_code": "SDAH",
@@ -30400,14 +30444,17 @@
       "Wed",
       "Thu",
       "Sun"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12260",
+    "train_status": "ACTIVE"
   },
   "12260": {
     "train_number": "12260",
     "train_name": "SDAH DURONTO",
     "origin": "BIKANER JN",
     "destination": "SEALDAH",
-    "total_stations": 12,
+    "total_stations": 346,
     "route": [
       {
         "station_code": "BKN",
@@ -33534,14 +33581,17 @@
       "Tue",
       "Thu",
       "Fri"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12259",
+    "train_status": "ACTIVE"
   },
   "12261": {
     "train_number": "12261",
     "train_name": "HOWRAH DURONTO",
     "origin": "C SHIVAJI TERM MUMBAI",
     "destination": "HOWRAH JN",
-    "total_stations": 9,
+    "total_stations": 348,
     "route": [
       {
         "station_code": "CSMT",
@@ -36686,14 +36736,17 @@
       "Wed",
       "Thu",
       "Sun"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "12262",
+    "train_status": "ACTIVE"
   },
   "12262": {
     "train_number": "12262",
     "train_name": "HWH CSTM DURONTO",
     "origin": "HOWRAH JN",
     "destination": "C SHIVAJI TERM MUMBAI",
-    "total_stations": 9,
+    "total_stations": 313,
     "route": [
       {
         "station_code": "HWH",
@@ -39523,14 +39576,17 @@
       "Tue",
       "Wed",
       "Fri"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "12261",
+    "train_status": "ACTIVE"
   },
   "12263": {
     "train_number": "12263",
     "train_name": "NZM DURONTO EXP",
     "origin": "PUNE JN",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 7,
+    "total_stations": 250,
     "route": [
       {
         "station_code": "PUNE",
@@ -41791,14 +41847,17 @@
     "run_days": [
       "Tue",
       "Fri"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12264",
+    "train_status": "ACTIVE"
   },
   "12264": {
     "train_number": "12264",
     "train_name": "PUNE DURONTO EXP",
     "origin": "H NIZAMUDDIN",
     "destination": "PUNE JN",
-    "total_stations": 7,
+    "total_stations": 251,
     "route": [
       {
         "station_code": "NZM",
@@ -44068,14 +44127,17 @@
     "run_days": [
       "Mon",
       "Thu"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12263",
+    "train_status": "ACTIVE"
   },
   "12265": {
     "train_number": "12265",
     "train_name": "DEE JAT DURONTO",
     "origin": "DELHI S ROHILLA",
     "destination": "JAMMU TAWI",
-    "total_stations": 3,
+    "total_stations": 98,
     "route": [
       {
         "station_code": "DEE",
@@ -44970,14 +45032,17 @@
       "Tue",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12266",
+    "train_status": "ACTIVE"
   },
   "12266": {
     "train_number": "12266",
     "train_name": "DURONTO EXPRESS",
     "origin": "JAMMU TAWI",
     "destination": "DELHI S ROHILLA",
-    "total_stations": 3,
+    "total_stations": 97,
     "route": [
       {
         "station_code": "JAT",
@@ -45863,14 +45928,17 @@
       "Mon",
       "Wed",
       "Sat"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12265",
+    "train_status": "ACTIVE"
   },
   "12267": {
     "train_number": "12267",
     "train_name": "RJT DURONTO EXP",
     "origin": "MUMBAI CENTRAL",
     "destination": "HAPA",
-    "total_stations": 5,
+    "total_stations": 164,
     "route": [
       {
         "station_code": "MMCT",
@@ -47364,14 +47432,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12268",
+    "train_status": "ACTIVE"
   },
   "12268": {
     "train_number": "12268",
     "train_name": "MMCT DURONTO EXP",
     "origin": "HAPA",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 5,
+    "total_stations": 166,
     "route": [
       {
         "station_code": "HAPA",
@@ -48883,14 +48954,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12267",
+    "train_status": "ACTIVE"
   },
   "12269": {
     "train_number": "12269",
     "train_name": "DURONTO EXPRESS",
     "origin": "CHENNAI CENTRAL",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 8,
+    "total_stations": 320,
     "route": [
       {
         "station_code": "MAS",
@@ -51782,14 +51856,17 @@
     "run_days": [
       "Mon",
       "Fri"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12270",
+    "train_status": "ACTIVE"
   },
   "12270": {
     "train_number": "12270",
     "train_name": "MAS DURONTO EXP",
     "origin": "H NIZAMUDDIN",
     "destination": "CHENNAI CENTRAL",
-    "total_stations": 8,
+    "total_stations": 319,
     "route": [
       {
         "station_code": "NZM",
@@ -54672,14 +54749,17 @@
     "run_days": [
       "Tue",
       "Sat"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12269",
+    "train_status": "ACTIVE"
   },
   "12273": {
     "train_number": "12273",
     "train_name": "NDLS DURONTO",
     "origin": "HOWRAH JN",
     "destination": "NEW DELHI",
-    "total_stations": 7,
+    "total_stations": 320,
     "route": [
       {
         "station_code": "HWH",
@@ -57573,14 +57653,17 @@
     "run_days": [
       "Mon",
       "Fri"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12274",
+    "train_status": "ACTIVE"
   },
   "12274": {
     "train_number": "12274",
     "train_name": "HWH DURONTO EXP",
     "origin": "NEW DELHI",
     "destination": "HOWRAH JN",
-    "total_stations": 7,
+    "total_stations": 322,
     "route": [
       {
         "station_code": "NDLS",
@@ -60492,14 +60575,17 @@
     "run_days": [
       "Tue",
       "Sat"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12273",
+    "train_status": "ACTIVE"
   },
   "12281": {
     "train_number": "12281",
     "train_name": "BBS DURONTO EXP",
     "origin": "BHUBANESWAR",
     "destination": "NEW DELHI",
-    "total_stations": 7,
+    "total_stations": 286,
     "route": [
       {
         "station_code": "BBS",
@@ -63085,14 +63171,17 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "12282",
+    "train_status": "ACTIVE"
   },
   "12282": {
     "train_number": "12282",
     "train_name": "BBS DURONTO EXP",
     "origin": "NEW DELHI",
     "destination": "BHUBANESWAR",
-    "total_stations": 6,
+    "total_stations": 285,
     "route": [
       {
         "station_code": "NDLS",
@@ -65669,14 +65758,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "12281",
+    "train_status": "ACTIVE"
   },
   "12283": {
     "train_number": "12283",
     "train_name": "ERS NZM DURONTO",
     "origin": "ERNAKULAM JN",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 12,
+    "total_stations": 386,
     "route": [
       {
         "station_code": "ERS",
@@ -69161,14 +69253,17 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12284",
+    "train_status": "ACTIVE"
   },
   "12284": {
     "train_number": "12284",
     "train_name": "NZM ERS DURONTO",
     "origin": "H NIZAMUDDIN",
     "destination": "ERNAKULAM JN",
-    "total_stations": 12,
+    "total_stations": 386,
     "route": [
       {
         "station_code": "NZM",
@@ -72653,14 +72748,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12283",
+    "train_status": "ACTIVE"
   },
   "12285": {
     "train_number": "12285",
     "train_name": "NZM DURONTO  EX",
     "origin": "SECUNDERABAD JN",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 6,
+    "total_stations": 231,
     "route": [
       {
         "station_code": "SC",
@@ -74751,14 +74849,17 @@
     "run_days": [
       "Thu",
       "Sun"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "12286",
+    "train_status": "ACTIVE"
   },
   "12286": {
     "train_number": "12286",
     "train_name": "NZM SC DURONTO",
     "origin": "H NIZAMUDDIN",
     "destination": "SECUNDERABAD JN",
-    "total_stations": 6,
+    "total_stations": 231,
     "route": [
       {
         "station_code": "NZM",
@@ -76849,7 +76950,10 @@
     "run_days": [
       "Mon",
       "Fri"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "12285",
+    "train_status": "ACTIVE"
   },
   "12289": {
     "train_number": "12289",
@@ -76909,7 +77013,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12290",
+    "train_status": "ACTIVE"
   },
   "12290": {
     "train_number": "12290",
@@ -76969,14 +77076,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12289",
+    "train_status": "ACTIVE"
   },
   "12293": {
     "train_number": "12293",
     "train_name": "ALD DURONTO EXP",
     "origin": "LOKMANYATILAK T",
     "destination": "PRAYAGRAJ JN",
-    "total_stations": 6,
+    "total_stations": 189,
     "route": [
       {
         "station_code": "LTT",
@@ -78688,14 +78798,17 @@
     "run_days": [
       "Mon",
       "Fri"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12294",
+    "train_status": "ACTIVE"
   },
   "12294": {
     "train_number": "12294",
     "train_name": "ALD LTT DURONTO",
     "origin": "PRAYAGRAJ JN",
     "destination": "LOKMANYATILAK T",
-    "total_stations": 6,
+    "total_stations": 189,
     "route": [
       {
         "station_code": "PRYJ",
@@ -80407,7 +80520,10 @@
     "run_days": [
       "Tue",
       "Sat"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12293",
+    "train_status": "ACTIVE"
   },
   "12297": {
     "train_number": "12297",
@@ -80472,7 +80588,10 @@
       "Tue",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12298",
+    "train_status": "ACTIVE"
   },
   "12298": {
     "train_number": "12298",
@@ -80537,7 +80656,10 @@
       "Mon",
       "Thu",
       "Sat"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12297",
+    "train_status": "ACTIVE"
   },
   "22201": {
     "train_number": "22201",
@@ -80593,7 +80715,10 @@
       "Mon",
       "Wed",
       "Fri"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "22202",
+    "train_status": "ACTIVE"
   },
   "22202": {
     "train_number": "22202",
@@ -80649,14 +80774,17 @@
       "Tue",
       "Thu",
       "Sat"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "22201",
+    "train_status": "ACTIVE"
   },
   "22203": {
     "train_number": "22203",
     "train_name": "SC DURONTO EXP",
     "origin": "VISAKHAPATNAM",
     "destination": "SECUNDERABAD JN",
-    "total_stations": 4,
+    "total_stations": 117,
     "route": [
       {
         "station_code": "VSKP",
@@ -81723,14 +81851,17 @@
       "Tue",
       "Thu",
       "Sun"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "22204",
+    "train_status": "ACTIVE"
   },
   "22204": {
     "train_number": "22204",
     "train_name": "VSKP DURONTO",
     "origin": "SECUNDERABAD JN",
     "destination": "VISAKHAPATNAM",
-    "total_stations": 4,
+    "total_stations": 117,
     "route": [
       {
         "station_code": "SC",
@@ -82797,14 +82928,17 @@
       "Mon",
       "Wed",
       "Sat"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "22203",
+    "train_status": "ACTIVE"
   },
   "22209": {
     "train_number": "22209",
     "train_name": "NZM DURONTO",
     "origin": "MUMBAI CENTRAL",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 5,
+    "total_stations": 230,
     "route": [
       {
         "station_code": "MMCT",
@@ -84887,14 +85021,17 @@
     "run_days": [
       "Mon",
       "Fri"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "22210",
+    "train_status": "ACTIVE"
   },
   "22210": {
     "train_number": "22210",
     "train_name": "MMCT DURONTO",
     "origin": "H NIZAMUDDIN",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 5,
+    "total_stations": 230,
     "route": [
       {
         "station_code": "NZM",
@@ -86977,7 +87114,10 @@
     "run_days": [
       "Tue",
       "Sat"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "22209",
+    "train_status": "ACTIVE"
   },
   "22213": {
     "train_number": "22213",
@@ -87033,7 +87173,10 @@
       "Mon",
       "Wed",
       "Fri"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "22214",
+    "train_status": "ACTIVE"
   },
   "22214": {
     "train_number": "22214",
@@ -87089,6 +87232,9 @@
       "Tue",
       "Thu",
       "Sat"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "22213",
+    "train_status": "ACTIVE"
   }
 }

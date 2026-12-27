@@ -1430,6 +1430,10 @@ test("Selective Glass UI and split-pane Fare/Refund boarding-pass hooks are wire
   assert.match(app, /function buildFareCliSummary/);
   assert.match(app, /function buildRefundCliSummary/);
   assert.doesNotMatch(app, /python main\.py (fare|refund)[^\n]*--from/);
+  assert.match(app, /trainData\?\.return_train/);
+  assert.match(read("scripts/build_railtools_pages.py"), /train\["return_train"\]/);
+  assert.match(read("scripts/build_railtools_pages.py"), /train\["zone_code"\]/);
+  assert.match(read("scripts/build_railtools_pages.py"), /train\["train_status"\]/);
   assert.match(app, /bp-ring-svg/);
   assert.match(app, /bp-divider-line/);
   assert.match(mobile, /\.calc-route-row/);

@@ -111,7 +111,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02054": {
     "train_number": "02054",
@@ -225,7 +227,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02055": {
     "train_number": "02055",
@@ -321,7 +325,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02056": {
     "train_number": "02056",
@@ -426,7 +432,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02061": {
     "train_number": "02061",
@@ -531,7 +539,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "WCR",
+    "zone_source": "origin_station"
   },
   "02062": {
     "train_number": "02062",
@@ -636,7 +646,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "WCR",
+    "zone_source": "origin_station"
   },
   "02066": {
     "train_number": "02066",
@@ -741,7 +753,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02067": {
     "train_number": "02067",
@@ -846,7 +860,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "02068": {
     "train_number": "02068",
@@ -951,7 +967,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "02069": {
     "train_number": "02069",
@@ -1101,14 +1119,16 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "SECR",
+    "zone_source": "origin_station"
   },
   "12021": {
     "train_number": "12021",
     "train_name": "BBN JANSHATABDI",
     "origin": "HOWRAH JN",
     "destination": "BARABIL",
-    "total_stations": 11,
+    "total_stations": 78,
     "route": [
       {
         "station_code": "HWH",
@@ -1827,14 +1847,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12022",
+    "train_status": "ACTIVE"
   },
   "12022": {
     "train_number": "12022",
     "train_name": "BBN JANSHATABDI",
     "origin": "BARABIL",
     "destination": "HOWRAH JN",
-    "total_stations": 12,
+    "total_stations": 77,
     "route": [
       {
         "station_code": "BBN",
@@ -2544,7 +2567,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12021",
+    "train_status": "ACTIVE"
   },
   "12023": {
     "train_number": "12023",
@@ -2711,7 +2737,10 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "12024",
+    "train_status": "ACTIVE"
   },
   "12024": {
     "train_number": "12024",
@@ -2878,7 +2907,10 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "12023",
+    "train_status": "ACTIVE"
   },
   "12035": {
     "train_number": "12035",
@@ -3127,7 +3159,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "12036",
+    "train_status": "ACTIVE"
   },
   "12036": {
     "train_number": "12036",
@@ -3376,7 +3411,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "12035",
+    "train_status": "ACTIVE"
   },
   "12037": {
     "train_number": "12037",
@@ -3508,7 +3546,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12038",
+    "train_status": "ACTIVE"
   },
   "12038": {
     "train_number": "12038",
@@ -3640,7 +3681,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12037",
+    "train_status": "ACTIVE"
   },
   "12047": {
     "train_number": "12047",
@@ -3740,7 +3784,10 @@
     "run_days": [
       "Tue",
       "Wed"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12048",
+    "train_status": "ACTIVE"
   },
   "12048": {
     "train_number": "12048",
@@ -3840,7 +3887,10 @@
     "run_days": [
       "Tue",
       "Wed"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12047",
+    "train_status": "ACTIVE"
   },
   "12051": {
     "train_number": "12051",
@@ -3963,7 +4013,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12052",
+    "train_status": "ACTIVE"
   },
   "12052": {
     "train_number": "12052",
@@ -4086,14 +4139,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12051",
+    "train_status": "ACTIVE"
   },
   "12053": {
     "train_number": "12053",
     "train_name": "HW ASR JNSHTBDI",
     "origin": "HARIDWAR JN",
     "destination": "AMRITSAR JN",
-    "total_stations": 11,
+    "total_stations": 70,
     "route": [
       {
         "station_code": "HW",
@@ -4739,14 +4795,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12054",
+    "train_status": "ACTIVE"
   },
   "12054": {
     "train_number": "12054",
     "train_name": "ASR HW JNSHTBDI",
     "origin": "AMRITSAR JN",
     "destination": "HARIDWAR JN",
-    "total_stations": 11,
+    "total_stations": 70,
     "route": [
       {
         "station_code": "ASR",
@@ -5392,7 +5451,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12053",
+    "train_status": "ACTIVE"
   },
   "12055": {
     "train_number": "12055",
@@ -5497,7 +5559,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12056",
+    "train_status": "ACTIVE"
   },
   "12056": {
     "train_number": "12056",
@@ -5611,14 +5676,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12055",
+    "train_status": "ACTIVE"
   },
   "12057": {
     "train_number": "12057",
     "train_name": "DLPC JANSHTABDI",
     "origin": "NEW DELHI",
     "destination": "DAULATPUR CHOWK",
-    "total_stations": 18,
+    "total_stations": 65,
     "route": [
       {
         "station_code": "NDLS",
@@ -6220,14 +6288,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12058",
+    "train_status": "ACTIVE"
   },
   "12058": {
     "train_number": "12058",
     "train_name": "NDLS JANSHTBADI",
     "origin": "DAULATPUR CHOWK",
     "destination": "NEW DELHI",
-    "total_stations": 18,
+    "total_stations": 64,
     "route": [
       {
         "station_code": "DLPC",
@@ -6820,7 +6891,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12057",
+    "train_status": "ACTIVE"
   },
   "12059": {
     "train_number": "12059",
@@ -6943,7 +7017,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "12060",
+    "train_status": "ACTIVE"
   },
   "12060": {
     "train_number": "12060",
@@ -7066,14 +7143,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "12059",
+    "train_status": "ACTIVE"
   },
   "12061": {
     "train_number": "12061",
     "train_name": "JBP JANSHATABDI",
     "origin": "RANI KAMLAPATI",
     "destination": "JABALPUR",
-    "total_stations": 10,
+    "total_stations": 38,
     "route": [
       {
         "station_code": "RKMP",
@@ -7432,14 +7512,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "12062",
+    "train_status": "ACTIVE"
   },
   "12062": {
     "train_number": "12062",
     "train_name": "RKMP JANSHATABDI",
     "origin": "JABALPUR",
     "destination": "RANI KAMLAPATI",
-    "total_stations": 10,
+    "total_stations": 38,
     "route": [
       {
         "station_code": "MML",
@@ -7798,7 +7881,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "12061",
+    "train_status": "ACTIVE"
   },
   "12063": {
     "train_number": "12063",
@@ -7939,7 +8025,15 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "run_days": [
+      "Tue",
+      "Fri",
+      "Sun"
+    ],
+    "zone_code": "NR",
+    "return_train": "12064",
+    "train_status": "HISTORICAL"
   },
   "12064": {
     "train_number": "12064",
@@ -8080,14 +8174,22 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Sat"
+    ],
+    "zone_code": "NR",
+    "return_train": "12063",
+    "train_status": "HISTORICAL"
   },
   "12065": {
     "train_number": "12065",
     "train_name": "DEE JAN SHATABDI",
     "origin": "AJMER JN",
     "destination": "DELHI S ROHILLA",
-    "total_stations": 11,
+    "total_stations": 57,
     "route": [
       {
         "station_code": "AII",
@@ -8615,14 +8717,17 @@
       "Wed",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "12066",
+    "train_status": "ACTIVE"
   },
   "12066": {
     "train_number": "12066",
     "train_name": "AII JAN SHATABDI",
     "origin": "DELHI S ROHILLA",
     "destination": "AJMER JN",
-    "total_stations": 11,
+    "total_stations": 62,
     "route": [
       {
         "station_code": "DEE",
@@ -9195,14 +9300,17 @@
       "Wed",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "12065",
+    "train_status": "ACTIVE"
   },
   "12067": {
     "train_number": "12067",
     "train_name": "JAN SHATABDI EX",
     "origin": "GUWAHATI",
     "destination": "JORHAT TOWN",
-    "total_stations": 11,
+    "total_stations": 56,
     "route": [
       {
         "station_code": "GHY",
@@ -9722,14 +9830,17 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "12068",
+    "train_status": "ACTIVE"
   },
   "12068": {
     "train_number": "12068",
     "train_name": "JAN SHATABDI EX",
     "origin": "JORHAT TOWN",
     "destination": "GUWAHATI",
-    "total_stations": 11,
+    "total_stations": 56,
     "route": [
       {
         "station_code": "JTTN",
@@ -10249,14 +10360,17 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "12067",
+    "train_status": "ACTIVE"
   },
   "12069": {
     "train_number": "12069",
     "train_name": "JANSHATABDI EXP",
     "origin": "RAIGARH",
     "destination": "GONDIA JN",
-    "total_stations": 15,
+    "total_stations": 81,
     "route": [
       {
         "station_code": "RIG",
@@ -11001,14 +11115,17 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "SECR",
+    "return_train": "12070",
+    "train_status": "ACTIVE"
   },
   "12070": {
     "train_number": "12070",
     "train_name": "JANSHATABDI EXP",
     "origin": "GONDIA JN",
     "destination": "RAIGARH",
-    "total_stations": 15,
+    "total_stations": 80,
     "route": [
       {
         "station_code": "G",
@@ -11744,7 +11861,10 @@
       "Thu",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "SECR",
+    "return_train": "12069",
+    "train_status": "ACTIVE"
   },
   "12071": {
     "train_number": "12071",
@@ -11903,7 +12023,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12072",
+    "train_status": "ACTIVE"
   },
   "12072": {
     "train_number": "12072",
@@ -12062,7 +12185,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12071",
+    "train_status": "ACTIVE"
   },
   "12073": {
     "train_number": "12073",
@@ -12185,7 +12311,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "12074",
+    "train_status": "ACTIVE"
   },
   "12074": {
     "train_number": "12074",
@@ -12308,14 +12437,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "12073",
+    "train_status": "ACTIVE"
   },
   "12075": {
     "train_number": "12075",
     "train_name": "JAN SHATABDI",
     "origin": "KOZHIKODE",
     "destination": "TRIVANDRUM CNTL",
-    "total_stations": 12,
+    "total_stations": 81,
     "route": [
       {
         "station_code": "CLT",
@@ -13061,14 +13193,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12076",
+    "train_status": "ACTIVE"
   },
   "12076": {
     "train_number": "12076",
     "train_name": "JAN SHATABDI",
     "origin": "TRIVANDRUM CNTL",
     "destination": "KOZHIKODE",
-    "total_stations": 12,
+    "total_stations": 81,
     "route": [
       {
         "station_code": "TVC",
@@ -13814,14 +13949,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12075",
+    "train_status": "ACTIVE"
   },
   "12077": {
     "train_number": "12077",
     "train_name": "JAN SHATABDI",
     "origin": "CHENNAI CENTRAL",
     "destination": "VIJAYAWADA JN",
-    "total_stations": 11,
+    "total_stations": 81,
     "route": [
       {
         "station_code": "MAS",
@@ -14566,14 +14704,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12078",
+    "train_status": "ACTIVE"
   },
   "12078": {
     "train_number": "12078",
     "train_name": "JAN SHATABDI",
     "origin": "VIJAYAWADA JN",
     "destination": "CHENNAI CENTRAL",
-    "total_stations": 11,
+    "total_stations": 81,
     "route": [
       {
         "station_code": "BZA",
@@ -15318,7 +15459,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12077",
+    "train_status": "ACTIVE"
   },
   "12079": {
     "train_number": "12079",
@@ -15450,7 +15594,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "12080",
+    "train_status": "ACTIVE"
   },
   "12080": {
     "train_number": "12080",
@@ -15582,14 +15729,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "12079",
+    "train_status": "ACTIVE"
   },
   "12081": {
     "train_number": "12081",
     "train_name": "JAN SHATABDI",
     "origin": "KANNUR",
     "destination": "TRIVANDRUM CNTL",
-    "total_stations": 16,
+    "total_stations": 100,
     "route": [
       {
         "station_code": "CAN",
@@ -16504,14 +16654,17 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12082",
+    "train_status": "ACTIVE"
   },
   "12082": {
     "train_number": "12082",
     "train_name": "JAN SHATABDI",
     "origin": "TRIVANDRUM CNTL",
     "destination": "KANNUR",
-    "total_stations": 16,
+    "total_stations": 99,
     "route": [
       {
         "station_code": "TVC",
@@ -17417,14 +17570,17 @@
       "Thu",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12081",
+    "train_status": "ACTIVE"
   },
   "12083": {
     "train_number": "12083",
     "train_name": "JAN SHATABDI EX",
     "origin": "MAYILADUTURAI J",
     "destination": "COIMBATORE JN",
-    "total_stations": 10,
+    "total_stations": 69,
     "route": [
       {
         "station_code": "MV",
@@ -18061,14 +18217,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12084",
+    "train_status": "ACTIVE"
   },
   "12084": {
     "train_number": "12084",
     "train_name": "JAN SHATABDI EXP",
     "origin": "COIMBATORE JN",
     "destination": "MAYILADUTURAI J",
-    "total_stations": 10,
+    "total_stations": 69,
     "route": [
       {
         "station_code": "CBE",
@@ -18705,7 +18864,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12083",
+    "train_status": "ACTIVE"
   },
   "12089": {
     "train_number": "12089",
@@ -18819,7 +18981,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "12090",
+    "train_status": "ACTIVE"
   },
   "12090": {
     "train_number": "12090",
@@ -18933,7 +19098,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "12089",
+    "train_status": "ACTIVE"
   },
   "12091": {
     "train_number": "12091",
@@ -19045,7 +19213,10 @@
       "Thu",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "12092",
+    "train_status": "ACTIVE"
   },
   "12092": {
     "train_number": "12092",
@@ -19157,7 +19328,10 @@
       "Thu",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "12091",
+    "train_status": "ACTIVE"
   },
   "12097": {
     "train_number": "12097",
@@ -19276,7 +19450,9 @@
       "Mon",
       "Wed",
       "Fri"
-    ]
+    ],
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "12098": {
     "train_number": "12098",
@@ -19395,7 +19571,9 @@
       "Mon",
       "Wed",
       "Fri"
-    ]
+    ],
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "12365": {
     "train_number": "12365",
@@ -19536,7 +19714,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "12366",
+    "train_status": "ACTIVE"
   },
   "12366": {
     "train_number": "12366",
@@ -19677,7 +19858,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "12365",
+    "train_status": "ACTIVE"
   },
   "15125": {
     "train_number": "15125",
@@ -19800,7 +19984,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "15126",
+    "train_status": "ACTIVE"
   },
   "15126": {
     "train_number": "15126",
@@ -19923,7 +20110,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "15125",
+    "train_status": "ACTIVE"
   },
   "20947": {
     "train_number": "20947",
@@ -19992,7 +20182,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "train_status": "ACTIVE"
   },
   "20948": {
     "train_number": "20948",
@@ -20130,7 +20322,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "zone_source": "origin_station"
   },
   "20950": {
     "train_number": "20950",
@@ -20199,6 +20393,8 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "train_status": "ACTIVE"
   }
 }

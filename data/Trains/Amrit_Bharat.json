@@ -4,7 +4,7 @@
     "train_name": "APDJ AMRITBHARAT",
     "origin": "PANVEL",
     "destination": "ALIPUR DUAR JN",
-    "total_stations": 37,
+    "total_stations": 378,
     "route": [
       {
         "station_code": "PNVL",
@@ -3415,14 +3415,17 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "11032",
+    "train_status": "ACTIVE"
   },
   "11032": {
     "train_number": "11032",
     "train_name": "PNVL AMRITBHARAT",
     "origin": "ALIPUR DUAR JN",
     "destination": "PANVEL",
-    "total_stations": 37,
+    "total_stations": 378,
     "route": [
       {
         "station_code": "APDJ",
@@ -6833,14 +6836,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "11031",
+    "train_status": "ACTIVE"
   },
   "15294": {
     "train_number": "15294",
     "train_name": "MFP AMRITBHARAT",
     "origin": "CHARLAPALLI",
     "destination": "MUZAFFARPUR JN",
-    "total_stations": 23,
+    "total_stations": 276,
     "route": [
       {
         "station_code": "CHZ",
@@ -9333,14 +9339,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "15293",
+    "train_status": "ACTIVE"
   },
   "15673": {
     "train_number": "15673",
     "train_name": "KYQ AMRITBHARAT",
     "origin": "CHARLAPALLI",
     "destination": "KAMAKHYA",
-    "total_stations": 43,
+    "total_stations": 450,
     "route": [
       {
         "station_code": "CHZ",
@@ -13399,14 +13408,18 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "return_train": "15674",
+    "train_status": "ACTIVE",
+    "zone_code": "SCR",
+    "zone_source": "origin_station"
   },
   "16329": {
     "train_number": "16329",
     "train_name": "MAJN AMRITBHARAT",
     "origin": "NAGERCOIL JN",
     "destination": "MANGALORE JN",
-    "total_stations": 21,
+    "total_stations": 135,
     "route": [
       {
         "station_code": "NCJ",
@@ -14630,14 +14643,17 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "16330",
+    "train_status": "ACTIVE"
   },
   "16358": {
     "train_number": "16358",
     "train_name": "NCJ AMRITBHARAT",
     "origin": "CHARLAPALLI",
     "destination": "NAGERCOIL JN",
-    "total_stations": 32,
+    "total_stations": 257,
     "route": [
       {
         "station_code": "CHZ",
@@ -16959,14 +16975,18 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "return_train": "16357",
+    "train_status": "ACTIVE",
+    "zone_code": "SCR",
+    "zone_source": "origin_station"
   },
   "16597": {
     "train_number": "16597",
     "train_name": "APDJ AMRITBHARAT",
     "origin": "SMVT BENGALURU",
     "destination": "ALIPUR DUAR JN",
-    "total_stations": 45,
+    "total_stations": 477,
     "route": [
       {
         "station_code": "SMVB",
@@ -21268,14 +21288,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "16598",
+    "train_status": "ACTIVE"
   },
   "17065": {
     "train_number": "17065",
     "train_name": "SHM AMRITBHARAT",
     "origin": "CHARLAPALLI",
     "destination": "SHALIMAR",
-    "total_stations": 24,
+    "total_stations": 280,
     "route": [
       {
         "station_code": "CHZ",
@@ -23804,14 +23827,18 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "return_train": "17066",
+    "train_status": "ACTIVE",
+    "zone_code": "SCR",
+    "zone_source": "origin_station"
   },
   "17066": {
     "train_number": "17066",
     "train_name": "CHZ AMRITBHARAT",
     "origin": "SHALIMAR",
     "destination": "CHARLAPALLI",
-    "total_stations": 23,
+    "total_stations": 259,
     "route": [
       {
         "station_code": "SHM",
@@ -26151,14 +26178,18 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "return_train": "17065",
+    "train_status": "ACTIVE",
+    "zone_code": "SER",
+    "zone_source": "origin_station"
   },
   "22590": {
     "train_number": "22590",
     "train_name": "BNRS AMRITBHARAT",
     "origin": "HADAPSAR",
     "destination": "BANARAS",
-    "total_stations": 20,
+    "total_stations": 244,
     "route": [
       {
         "station_code": "HDP",
@@ -28369,7 +28400,11 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "return_train": "22589",
+    "train_status": "ACTIVE",
+    "zone_code": "CR",
+    "zone_source": "origin_station"
   },
   "13065": {
     "train_number": "13065",
@@ -28619,7 +28654,10 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "13066",
+    "train_status": "ACTIVE"
   },
   "13066": {
     "train_number": "13066",
@@ -28869,14 +28907,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "13065",
+    "train_status": "ACTIVE"
   },
   "14627": {
     "train_number": "14627",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "SAHARSA JN",
     "destination": "CHHEHARTA",
-    "total_stations": 34,
+    "total_stations": 252,
     "route": [
       {
         "station_code": "SHC",
@@ -31153,14 +31194,17 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "14628",
+    "train_status": "ACTIVE"
   },
   "14628": {
     "train_number": "14628",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "CHHEHARTA",
     "destination": "SAHARSA JN",
-    "total_stations": 34,
+    "total_stations": 255,
     "route": [
       {
         "station_code": "CIA",
@@ -33464,14 +33508,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "14627",
+    "train_status": "ACTIVE"
   },
   "14663": {
     "train_number": "14663",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "NEW JALPAIGURI",
     "destination": "AMRITSAR JN",
-    "total_stations": 37,
+    "total_stations": 349,
     "route": [
       {
         "station_code": "NJP",
@@ -36621,14 +36668,18 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "return_train": "14664",
+    "train_status": "ACTIVE",
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "14664": {
     "train_number": "14664",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "AMRITSAR JN",
     "destination": "NEW JALPAIGURI",
-    "total_stations": 37,
+    "total_stations": 350,
     "route": [
       {
         "station_code": "ASR",
@@ -39787,14 +39838,18 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "return_train": "14663",
+    "train_status": "ACTIVE",
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "15133": {
     "train_number": "15133",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "CHHAPRA JN",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 18,
+    "total_stations": 158,
     "route": [
       {
         "station_code": "CPR",
@@ -41226,14 +41281,17 @@
     "run_days": [
       "Mon",
       "Thu"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "15134",
+    "train_status": "ACTIVE"
   },
   "15134": {
     "train_number": "15134",
     "train_name": "AMRIT BHARA EXP",
     "origin": "ANAND VIHAR TRM",
     "destination": "CHHAPRA JN",
-    "total_stations": 18,
+    "total_stations": 158,
     "route": [
       {
         "station_code": "ANVT",
@@ -42665,14 +42723,17 @@
     "run_days": [
       "Wed",
       "Sat"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "15133",
+    "train_status": "ACTIVE"
   },
   "15293": {
     "train_number": "15293",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "MUZAFFARPUR JN",
     "destination": "CHARLAPALLI",
-    "total_stations": 23,
+    "total_stations": 276,
     "route": [
       {
         "station_code": "MFP",
@@ -45165,14 +45226,17 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "15294",
+    "train_status": "ACTIVE"
   },
   "15671": {
     "train_number": "15671",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "KAMAKHYA",
     "destination": "ROHTAK JN",
-    "total_stations": 31,
+    "total_stations": 339,
     "route": [
       {
         "station_code": "KYQ",
@@ -48232,14 +48296,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "15672",
+    "train_status": "ACTIVE"
   },
   "15672": {
     "train_number": "15672",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "ROHTAK JN",
     "destination": "KAMAKHYA",
-    "total_stations": 31,
+    "total_stations": 341,
     "route": [
       {
         "station_code": "ROK",
@@ -51317,14 +51384,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "15671",
+    "train_status": "ACTIVE"
   },
   "15674": {
     "train_number": "15674",
     "train_name": "CHZ AMRIT BHARAT",
     "origin": "KAMAKHYA",
     "destination": "CHARLAPALLI",
-    "total_stations": 43,
+    "total_stations": 439,
     "route": [
       {
         "station_code": "KYQ",
@@ -55284,14 +55354,18 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "return_train": "15673",
+    "train_status": "ACTIVE",
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "15949": {
     "train_number": "15949",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "DIBRUGARH",
     "destination": "GOMATI NAGAR",
-    "total_stations": 42,
+    "total_stations": 313,
     "route": [
       {
         "station_code": "DBRG",
@@ -58117,14 +58191,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "15950",
+    "train_status": "ACTIVE"
   },
   "15950": {
     "train_number": "15950",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "GOMATI NAGAR",
     "destination": "DIBRUGARH",
-    "total_stations": 42,
+    "total_stations": 312,
     "route": [
       {
         "station_code": "GTNR",
@@ -60941,14 +61018,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "15949",
+    "train_status": "ACTIVE"
   },
   "16107": {
     "train_number": "16107",
     "train_name": "SRC AMRIT BHARAT",
     "origin": "TAMBARAM",
     "destination": "SANTRAGACHI JN",
-    "total_stations": 28,
+    "total_stations": 314,
     "route": [
       {
         "station_code": "TBM",
@@ -63783,14 +63863,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "16108",
+    "train_status": "ACTIVE"
   },
   "16108": {
     "train_number": "16108",
     "train_name": "TBM AMRIT BHARAT",
     "origin": "SANTRAGACHI JN",
     "destination": "TAMBARAM",
-    "total_stations": 28,
+    "total_stations": 305,
     "route": [
       {
         "station_code": "SRC",
@@ -66544,7 +66627,10 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "16107",
+    "train_status": "ACTIVE"
   },
   "16121": {
     "train_number": "16121",
@@ -66713,7 +66799,10 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "16122",
+    "train_status": "ACTIVE"
   },
   "16122": {
     "train_number": "16122",
@@ -66882,14 +66971,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "16121",
+    "train_status": "ACTIVE"
   },
   "16330": {
     "train_number": "16330",
     "train_name": "NCJ AMRIT BHARAT",
     "origin": "MANGALORE JN",
     "destination": "NAGERCOIL JN",
-    "total_stations": 21,
+    "total_stations": 135,
     "route": [
       {
         "station_code": "MAJN",
@@ -68113,14 +68205,17 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "16329",
+    "train_status": "ACTIVE"
   },
   "16357": {
     "train_number": "16357",
     "train_name": "CHZ AMRIT BHARAT",
     "origin": "NAGERCOIL JN",
     "destination": "CHARLAPALLI",
-    "total_stations": 32,
+    "total_stations": 261,
     "route": [
       {
         "station_code": "NCJ",
@@ -70478,14 +70573,18 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "return_train": "16358",
+    "train_status": "ACTIVE",
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "16598": {
     "train_number": "16598",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "ALIPUR DUAR JN",
     "destination": "SMVT BENGALURU",
-    "total_stations": 45,
+    "total_stations": 467,
     "route": [
       {
         "station_code": "APDJ",
@@ -74697,14 +74796,17 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "16597",
+    "train_status": "ACTIVE"
   },
   "16601": {
     "train_number": "16601",
     "train_name": "JBN AMRIT BHARAT",
     "origin": "ERODE JN",
     "destination": "JOGBANI",
-    "total_stations": 51,
+    "total_stations": 495,
     "route": [
       {
         "station_code": "ED",
@@ -79168,14 +79270,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "16602",
+    "train_status": "ACTIVE"
   },
   "16602": {
     "train_number": "16602",
     "train_name": "AMRIT BHARAT",
     "origin": "JOGBANI",
     "destination": "ERODE JN",
-    "total_stations": 51,
+    "total_stations": 476,
     "route": [
       {
         "station_code": "JBN",
@@ -83468,14 +83573,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "16601",
+    "train_status": "ACTIVE"
   },
   "16619": {
     "train_number": "16619",
     "train_name": "DHN AMRIT BHARAT",
     "origin": "PODANUR JN",
     "destination": "DHANBAD JN",
-    "total_stations": 36,
+    "total_stations": 336,
     "route": [
       {
         "station_code": "PTJ",
@@ -86508,14 +86616,18 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "return_train": "16620",
+    "train_status": "ACTIVE",
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "16620": {
     "train_number": "16620",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "DHANBAD JN",
     "destination": "PODANUR JN",
-    "total_stations": 36,
+    "total_stations": 337,
     "route": [
       {
         "station_code": "DHN",
@@ -89557,7 +89669,11 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "return_train": "16619",
+    "train_status": "ACTIVE",
+    "zone_code": "ECR",
+    "zone_source": "origin_station"
   },
   "17042": {
     "train_number": "17042",
@@ -89852,14 +89968,17 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "17041",
+    "train_status": "ACTIVE"
   },
   "19021": {
     "train_number": "19021",
     "train_name": "BAM AMRIT BHARAT",
     "origin": "UDHNA JN",
     "destination": "BRAHMAPUR",
-    "total_stations": 32,
+    "total_stations": 232,
     "route": [
       {
         "station_code": "UDN",
@@ -91962,14 +92081,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "19022",
+    "train_status": "ACTIVE"
   },
   "19022": {
     "train_number": "19022",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "BRAHMAPUR",
     "destination": "UDHNA JN",
-    "total_stations": 32,
+    "total_stations": 233,
     "route": [
       {
         "station_code": "BAM",
@@ -94081,14 +94203,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "19021",
+    "train_status": "ACTIVE"
   },
   "19623": {
     "train_number": "19623",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "MADAR JN",
     "destination": "DARBHANGA JN",
-    "total_stations": 32,
+    "total_stations": 211,
     "route": [
       {
         "station_code": "MDJN",
@@ -95996,14 +96121,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "19624",
+    "train_status": "ACTIVE"
   },
   "19624": {
     "train_number": "19624",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "DARBHANGA JN",
     "destination": "MADAR JN",
-    "total_stations": 32,
+    "total_stations": 209,
     "route": [
       {
         "station_code": "DBG",
@@ -97893,14 +98021,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "19623",
+    "train_status": "ACTIVE"
   },
   "20603": {
     "train_number": "20603",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "NEW JALPAIGURI",
     "destination": "NAGERCOIL JN",
-    "total_stations": 45,
+    "total_stations": 532,
     "route": [
       {
         "station_code": "NJP",
@@ -102697,14 +102828,17 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "20604",
+    "train_status": "ACTIVE"
   },
   "20604": {
     "train_number": "20604",
     "train_name": "NJP AMRIT BHARAT",
     "origin": "NAGERCOIL JN",
     "destination": "NEW JALPAIGURI",
-    "total_stations": 45,
+    "total_stations": 555,
     "route": [
       {
         "station_code": "NCJ",
@@ -107708,14 +107842,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "20603",
+    "train_status": "ACTIVE"
   },
   "20609": {
     "train_number": "20609",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "NEW JALPAIGURI",
     "destination": "TIRUCHCHIRAPALI",
-    "total_stations": 40,
+    "total_stations": 513,
     "route": [
       {
         "station_code": "NJP",
@@ -112341,14 +112478,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "20610",
+    "train_status": "ACTIVE"
   },
   "20610": {
     "train_number": "20610",
     "train_name": "NJP AMRIT BHARAT",
     "origin": "TIRUCHCHIRAPALI",
     "destination": "NEW JALPAIGURI",
-    "total_stations": 40,
+    "total_stations": 516,
     "route": [
       {
         "station_code": "TPJ",
@@ -117001,7 +117141,10 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "20609",
+    "train_status": "ACTIVE"
   },
   "22587": {
     "train_number": "22587",
@@ -117091,7 +117234,10 @@
       "Mon",
       "Wed",
       "Sat"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "22588",
+    "train_status": "ACTIVE"
   },
   "22588": {
     "train_number": "22588",
@@ -117181,14 +117327,17 @@
       "Tue",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22587",
+    "train_status": "ACTIVE"
   },
   "22589": {
     "train_number": "22589",
     "train_name": "AMRIT BHARAT EXP",
     "origin": "BANARAS",
     "destination": "HADAPSAR",
-    "total_stations": 20,
+    "total_stations": 241,
     "route": [
       {
         "station_code": "BNRS",
@@ -119372,7 +119521,11 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "return_train": "22590",
+    "train_status": "ACTIVE",
+    "zone_code": "NER",
+    "zone_source": "origin_station"
   },
   "17041": {
     "train_number": "17041",
@@ -119667,6 +119820,9 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "17042",
+    "train_status": "ACTIVE"
   }
 }

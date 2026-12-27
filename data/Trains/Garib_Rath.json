@@ -142,7 +142,10 @@
       "Mon",
       "Wed",
       "Sat"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12114",
+    "train_status": "ACTIVE"
   },
   "12114": {
     "train_number": "12114",
@@ -287,14 +290,17 @@
       "Tue",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12113",
+    "train_status": "ACTIVE"
   },
   "12187": {
     "train_number": "12187",
     "train_name": "MUMBAI GARIBRATH",
     "origin": "JABALPUR",
     "destination": "C SHIVAJI TERM MUMBAI",
-    "total_stations": 16,
+    "total_stations": 157,
     "route": [
       {
         "station_code": "JBP",
@@ -1719,14 +1725,17 @@
       "Mon",
       "Wed",
       "Sat"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "12188",
+    "train_status": "ACTIVE"
   },
   "12188": {
     "train_number": "12188",
     "train_name": "JBP GARIB RATH",
     "origin": "C SHIVAJI TERM MUMBAI",
     "destination": "JABALPUR",
-    "total_stations": 16,
+    "total_stations": 157,
     "route": [
       {
         "station_code": "CSMT",
@@ -3151,7 +3160,10 @@
       "Tue",
       "Thu",
       "Sun"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "12187",
+    "train_status": "ACTIVE"
   },
   "12201": {
     "train_number": "12201",
@@ -3385,7 +3397,10 @@
     "run_days": [
       "Mon",
       "Fri"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12202",
+    "train_status": "ACTIVE"
   },
   "12202": {
     "train_number": "12202",
@@ -3619,7 +3634,10 @@
     "run_days": [
       "Thu",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12201",
+    "train_status": "ACTIVE"
   },
   "12203": {
     "train_number": "12203",
@@ -3863,7 +3881,10 @@
       "Mon",
       "Thu",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12204",
+    "train_status": "ACTIVE"
   },
   "12204": {
     "train_number": "12204",
@@ -4107,14 +4128,17 @@
       "Wed",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12203",
+    "train_status": "ACTIVE"
   },
   "12207": {
     "train_number": "12207",
     "train_name": "JAMMU GARIB RATH",
     "origin": "KATHGODAM",
     "destination": "JAMMU TAWI",
-    "total_stations": 15,
+    "total_stations": 128,
     "route": [
       {
         "station_code": "KGM",
@@ -5276,14 +5300,17 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12208",
+    "train_status": "ACTIVE"
   },
   "12208": {
     "train_number": "12208",
     "train_name": "KGM GARIB RATH",
     "origin": "JAMMU TAWI",
     "destination": "KATHGODAM",
-    "total_stations": 15,
+    "total_stations": 128,
     "route": [
       {
         "station_code": "JAT",
@@ -6445,7 +6472,10 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12207",
+    "train_status": "ACTIVE"
   },
   "12209": {
     "train_number": "12209",
@@ -6552,7 +6582,10 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12210",
+    "train_status": "ACTIVE"
   },
   "12210": {
     "train_number": "12210",
@@ -6659,7 +6692,10 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12209",
+    "train_status": "ACTIVE"
   },
   "12211": {
     "train_number": "12211",
@@ -6811,7 +6847,10 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12212",
+    "train_status": "ACTIVE"
   },
   "12212": {
     "train_number": "12212",
@@ -6963,14 +7002,17 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12211",
+    "train_status": "ACTIVE"
   },
   "12215": {
     "train_number": "12215",
     "train_name": "DEE BDTS G RATH",
     "origin": "DELHI S ROHILLA",
     "destination": "BANDRA TERMINUS",
-    "total_stations": 24,
+    "total_stations": 266,
     "route": [
       {
         "station_code": "DEE",
@@ -9377,14 +9419,17 @@
       "Tue",
       "Thu",
       "Sat"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12216",
+    "train_status": "ACTIVE"
   },
   "12216": {
     "train_number": "12216",
     "train_name": "DEE GARIBRATH",
     "origin": "BANDRA TERMINUS",
     "destination": "DELHI S ROHILLA",
-    "total_stations": 24,
+    "total_stations": 266,
     "route": [
       {
         "station_code": "BDTS",
@@ -11791,14 +11836,17 @@
       "Wed",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12215",
+    "train_status": "ACTIVE"
   },
   "12257": {
     "train_number": "12257",
     "train_name": "KOCHUVELI GR",
     "origin": "YESVANTPUR JN",
     "destination": "TRIVANDRUM NORTH",
-    "total_stations": 19,
+    "total_stations": 129,
     "route": [
       {
         "station_code": "YPR",
@@ -12971,14 +13019,17 @@
       "Tue",
       "Thu",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "12258",
+    "train_status": "ACTIVE"
   },
   "12258": {
     "train_number": "12258",
     "train_name": "YESVANTPUR EXP",
     "origin": "TRIVANDRUM NORTH",
     "destination": "YESVANTPUR JN",
-    "total_stations": 19,
+    "total_stations": 130,
     "route": [
       {
         "station_code": "TVCN",
@@ -14160,14 +14211,17 @@
       "Mon",
       "Wed",
       "Fri"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "12257",
+    "train_status": "ACTIVE"
   },
   "12435": {
     "train_number": "12435",
     "train_name": "JYG ANVT G RATH",
     "origin": "JAYNAGAR",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 22,
+    "total_stations": 242,
     "route": [
       {
         "station_code": "JYG",
@@ -16356,14 +16410,17 @@
     "run_days": [
       "Mon",
       "Fri"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12436",
+    "train_status": "ACTIVE"
   },
   "12436": {
     "train_number": "12436",
     "train_name": "JYG GARIB RATH",
     "origin": "ANAND VIHAR TRM",
     "destination": "JAYNAGAR",
-    "total_stations": 22,
+    "total_stations": 242,
     "route": [
       {
         "station_code": "ANVT",
@@ -18552,14 +18609,17 @@
     "run_days": [
       "Tue",
       "Sat"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12435",
+    "train_status": "ACTIVE"
   },
   "12501": {
     "train_number": "12501",
     "train_name": "AGTL GARIB RATH",
     "origin": "KOLKATA",
     "destination": "AGARTALA",
-    "total_stations": 21,
+    "total_stations": 278,
     "route": [
       {
         "station_code": "KOAA",
@@ -21071,14 +21131,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "12502",
+    "train_status": "ACTIVE"
   },
   "12502": {
     "train_number": "12502",
     "train_name": "KOAA GARIB RATH",
     "origin": "AGARTALA",
     "destination": "KOLKATA",
-    "total_stations": 21,
+    "total_stations": 276,
     "route": [
       {
         "station_code": "AGTL",
@@ -23572,14 +23635,17 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "12501",
+    "train_status": "ACTIVE"
   },
   "12517": {
     "train_number": "12517",
     "train_name": "GHY GARIB RATH",
     "origin": "KOLKATA",
     "destination": "GUWAHATI",
-    "total_stations": 15,
+    "total_stations": 194,
     "route": [
       {
         "station_code": "KOAA",
@@ -25335,14 +25401,17 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "12518",
+    "train_status": "ACTIVE"
   },
   "12518": {
     "train_number": "12518",
     "train_name": "KOAA GARIB RATH",
     "origin": "GUWAHATI",
     "destination": "KOLKATA",
-    "total_stations": 15,
+    "total_stations": 194,
     "route": [
       {
         "station_code": "GHY",
@@ -27098,14 +27167,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "12517",
+    "train_status": "ACTIVE"
   },
   "12535": {
     "train_number": "12535",
     "train_name": "LJN R GARIBRATH",
     "origin": "LUCKNOW NE",
     "destination": "RAIPUR JN",
-    "total_stations": 14,
+    "total_stations": 127,
     "route": [
       {
         "station_code": "LJN",
@@ -28259,14 +28331,17 @@
     "run_days": [
       "Mon",
       "Thu"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "12536",
+    "train_status": "ACTIVE"
   },
   "12536": {
     "train_number": "12536",
     "train_name": "LJN GARIBRATH",
     "origin": "RAIPUR JN",
     "destination": "LUCKNOW NE",
-    "total_stations": 14,
+    "total_stations": 127,
     "route": [
       {
         "station_code": "R",
@@ -29420,14 +29495,17 @@
     "run_days": [
       "Tue",
       "Fri"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "12535",
+    "train_status": "ACTIVE"
   },
   "12593": {
     "train_number": "12593",
     "train_name": "LJN BPL G RATH",
     "origin": "LUCKNOW NE",
     "destination": "BHOPAL JN",
-    "total_stations": 7,
+    "total_stations": 83,
     "route": [
       {
         "station_code": "LJN",
@@ -30184,14 +30262,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "12594",
+    "train_status": "ACTIVE"
   },
   "12594": {
     "train_number": "12594",
     "train_name": "LJN GARIB RATH",
     "origin": "BHOPAL JN",
     "destination": "LUCKNOW NE",
-    "total_stations": 7,
+    "total_stations": 83,
     "route": [
       {
         "station_code": "BPL",
@@ -30948,14 +31029,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "12593",
+    "train_status": "ACTIVE"
   },
   "12611": {
     "train_number": "12611",
     "train_name": "NZM GARIB RATH",
     "origin": "CHENNAI CENTRAL",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 12,
+    "total_stations": 319,
     "route": [
       {
         "station_code": "MAS",
@@ -33836,14 +33920,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12612",
+    "train_status": "ACTIVE"
   },
   "12612": {
     "train_number": "12612",
     "train_name": "MAS GARIB RATH",
     "origin": "H NIZAMUDDIN",
     "destination": "CHENNAI CENTRAL",
-    "total_stations": 11,
+    "total_stations": 319,
     "route": [
       {
         "station_code": "NZM",
@@ -36724,14 +36811,17 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12611",
+    "train_status": "ACTIVE"
   },
   "12735": {
     "train_number": "12735",
     "train_name": "YPR GARIB RATH",
     "origin": "CHARLAPALLI",
     "destination": "YESVANTPUR JN",
-    "total_stations": 13,
+    "total_stations": 102,
     "route": [
       {
         "station_code": "CHZ",
@@ -37661,14 +37751,17 @@
       "Wed",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "12736",
+    "train_status": "ACTIVE"
   },
   "12736": {
     "train_number": "12736",
     "train_name": "SC GARIB RATH",
     "origin": "YESVANTPUR JN",
     "destination": "CHARLAPALLI",
-    "total_stations": 13,
+    "total_stations": 103,
     "route": [
       {
         "station_code": "YPR",
@@ -38607,14 +38700,17 @@
       "Mon",
       "Thu",
       "Sat"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "12735",
+    "train_status": "ACTIVE"
   },
   "12739": {
     "train_number": "12739",
     "train_name": "VSKP GARIB RATH",
     "origin": "VISAKHAPATNAM",
     "destination": "SECUNDERABAD JN",
-    "total_stations": 11,
+    "total_stations": 120,
     "route": [
       {
         "station_code": "VSKP",
@@ -39710,14 +39806,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "12740",
+    "train_status": "ACTIVE"
   },
   "12740": {
     "train_number": "12740",
     "train_name": "VSKP GARIB RATH",
     "origin": "SECUNDERABAD JN",
     "destination": "VISAKHAPATNAM",
-    "total_stations": 11,
+    "total_stations": 121,
     "route": [
       {
         "station_code": "SC",
@@ -40822,14 +40921,17 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "12739",
+    "train_status": "ACTIVE"
   },
   "12877": {
     "train_number": "12877",
     "train_name": "RNC GARIB RATH",
     "origin": "RANCHI",
     "destination": "NEW DELHI",
-    "total_stations": 16,
+    "total_stations": 209,
     "route": [
       {
         "station_code": "RNC",
@@ -42722,14 +42824,17 @@
       "Mon",
       "Tue",
       "Fri"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "12878",
+    "train_status": "ACTIVE"
   },
   "12878": {
     "train_number": "12878",
     "train_name": "NDLS RNC G RATH",
     "origin": "NEW DELHI",
     "destination": "RANCHI",
-    "total_stations": 16,
+    "total_stations": 209,
     "route": [
       {
         "station_code": "NDLS",
@@ -44622,7 +44727,10 @@
       "Tue",
       "Thu",
       "Sun"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "12877",
+    "train_status": "ACTIVE"
   },
   "12881": {
     "train_number": "12881",
@@ -44730,7 +44838,10 @@
     "run_days": [
       "Tue",
       "Thu"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "12882",
+    "train_status": "ACTIVE"
   },
   "12882": {
     "train_number": "12882",
@@ -44838,14 +44949,17 @@
     "run_days": [
       "Mon",
       "Wed"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "12881",
+    "train_status": "ACTIVE"
   },
   "12909": {
     "train_number": "12909",
     "train_name": "NZM GARIB RATH",
     "origin": "BANDRA TERMINUS",
     "destination": "H NIZAMUDDIN",
-    "total_stations": 8,
+    "total_stations": 221,
     "route": [
       {
         "station_code": "BDTS",
@@ -46846,14 +46960,17 @@
       "Tue",
       "Thu",
       "Sat"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12910",
+    "train_status": "ACTIVE"
   },
   "12910": {
     "train_number": "12910",
     "train_name": "BDTS GARIB RATH",
     "origin": "H NIZAMUDDIN",
     "destination": "BANDRA TERMINUS",
-    "total_stations": 8,
+    "total_stations": 222,
     "route": [
       {
         "station_code": "NZM",
@@ -48863,14 +48980,17 @@
       "Wed",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "12909",
+    "train_status": "ACTIVE"
   },
   "12983": {
     "train_number": "12983",
     "train_name": "AII CDG G RATH",
     "origin": "AJMER JN",
     "destination": "CHANDIGARH",
-    "total_stations": 17,
+    "total_stations": 111,
     "route": [
       {
         "station_code": "AII",
@@ -49881,14 +50001,17 @@
       "Tue",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "12984",
+    "train_status": "ACTIVE"
   },
   "12984": {
     "train_number": "12984",
     "train_name": "CDG AII G RATH",
     "origin": "CHANDIGARH",
     "destination": "AJMER JN",
-    "total_stations": 17,
+    "total_stations": 112,
     "route": [
       {
         "station_code": "CDG",
@@ -50908,7 +51031,10 @@
       "Mon",
       "Wed",
       "Sat"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "12983",
+    "train_status": "ACTIVE"
   },
   "13127": {
     "train_number": "13127",
@@ -51062,7 +51188,10 @@
       "Tue",
       "Thu",
       "Sat"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "13128",
+    "train_status": "ACTIVE"
   },
   "13128": {
     "train_number": "13128",
@@ -51216,14 +51345,17 @@
       "Wed",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "13127",
+    "train_status": "ACTIVE"
   },
   "22405": {
     "train_number": "22405",
     "train_name": "BGP GARIB RATH",
     "origin": "BHAGALPUR",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 20,
+    "total_stations": 242,
     "route": [
       {
         "station_code": "BGP",
@@ -53413,14 +53545,17 @@
       "Tue",
       "Thu",
       "Sat"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "22406",
+    "train_status": "ACTIVE"
   },
   "22406": {
     "train_number": "22406",
     "train_name": "BGP GARIB RATH",
     "origin": "ANAND VIHAR TRM",
     "destination": "BHAGALPUR",
-    "total_stations": 20,
+    "total_stations": 245,
     "route": [
       {
         "station_code": "ANVT",
@@ -55637,14 +55772,17 @@
       "Mon",
       "Wed",
       "Fri"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "22405",
+    "train_status": "ACTIVE"
   },
   "22409": {
     "train_number": "22409",
     "train_name": "ANVT GARIB RATH",
     "origin": "GAYA JN",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 10,
+    "total_stations": 154,
     "route": [
       {
         "station_code": "GAYA",
@@ -57040,14 +57178,17 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22410",
+    "train_status": "ACTIVE"
   },
   "22410": {
     "train_number": "22410",
     "train_name": "GAYA GARIB RATH",
     "origin": "ANAND VIHAR TRM",
     "destination": "GAYA JN",
-    "total_stations": 10,
+    "total_stations": 153,
     "route": [
       {
         "station_code": "ANVT",
@@ -58434,14 +58575,17 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22409",
+    "train_status": "ACTIVE"
   },
   "22541": {
     "train_number": "22541",
     "train_name": "ANVT GARIB RATH",
     "origin": "BANARAS",
     "destination": "ANAND VIHAR TRM",
-    "total_stations": 9,
+    "total_stations": 122,
     "route": [
       {
         "station_code": "BNRS",
@@ -59550,14 +59694,17 @@
     "run_days": [
       "Thu",
       "Sun"
-    ]
+    ],
+    "zone_code": "NCR",
+    "return_train": "22542",
+    "train_status": "ACTIVE"
   },
   "22542": {
     "train_number": "22542",
     "train_name": "BSBS GARIB RATH",
     "origin": "ANAND VIHAR TRM",
     "destination": "BANARAS",
-    "total_stations": 9,
+    "total_stations": 122,
     "route": [
       {
         "station_code": "ANVT",
@@ -60666,14 +60813,17 @@
     "run_days": [
       "Mon",
       "Fri"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "22541",
+    "train_status": "ACTIVE"
   },
   "22883": {
     "train_number": "22883",
     "train_name": "PURI YPR G RATH",
     "origin": "PURI",
     "destination": "YESVANTPUR JN",
-    "total_stations": 26,
+    "total_stations": 227,
     "route": [
       {
         "station_code": "PURI",
@@ -62726,14 +62876,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "22884",
+    "train_status": "ACTIVE"
   },
   "22884": {
     "train_number": "22884",
     "train_name": "PURI GARIB RATH",
     "origin": "YESVANTPUR JN",
     "destination": "PURI",
-    "total_stations": 26,
+    "total_stations": 228,
     "route": [
       {
         "station_code": "YPR",
@@ -64795,6 +64948,9 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "22883",
+    "train_status": "ACTIVE"
   }
 }
