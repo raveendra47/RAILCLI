@@ -48,7 +48,7 @@
   "payment_gateway_charges": {
     "_comment": "Per-gateway payment charges on IRCTC. Charges are percentages unless type=flat. GST at 18% is applied on top (exact paise, no ceil).",
     "_default_gateway": "irctc_ipay",
-    "_rate_card_url": "https://www.indianrail.gov.in/enquiry/StaticPages/StaticEnquiry.jsp?StaticPage=tatkal_Scheme.html",
+    "_rate_card_url": "https://contents.irctc.co.in/en/PG_Charges.pdf",
     "_gateways": {
       "irctc_ipay": {
         "description": "IRCTC iPay — default gateway for all modes (Credit/Debit Cards/Net Banking/Autopay/UPI)",

@@ -1,0 +1,40 @@
+{
+  "description": "Source provenance for fare tables (data/reference/fare_rates.json) and surcharge heads (data/reference/surcharges.json). Scaffold added Dec 2026; per-table verification dates record when slab integrity was last checked, not a live PRS certification.",
+  "tables": {
+    "Ordinary_NonSuburban": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 240, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit; PDF cross-check Aug 2026" },
+    "Mail_Express_NonAC": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 240, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit; PDF cross-check Aug 2026" },
+    "Mail_Express_AC": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 211, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit; incl. 2A/1A Peak-Lean columns; IRCTC spot cross-checks Jun 2026" },
+    "Rajdhani": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 151, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit; incl. 2A/1A Peak-Lean columns" },
+    "Tejas_Rajdhani": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 151, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit; incl. 2A/1A Peak-Lean columns" },
+    "Duronto": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 201, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit; shared classes match Rajdhani" },
+    "Shatabdi_Vande": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 121, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit; PDF cross-check Aug 2026 (EC4 slabs)" },
+    "Executive": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 121, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit" },
+    "AC_Vistadome": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 121, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit" },
+    "Jan_Shatabdi": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 141, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit; PDF cross-check Aug 2026" },
+    "Mahamana": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 240, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit; PDF cross-check Aug 2026" },
+    "Humsafar": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 240, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit; SL/3A only per circular" },
+    "Antyodaya": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 240, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit" },
+    "Amrit_Bharat": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 240, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit; Amrit Bharat II (CC 07/2026) profile not yet modelled" },
+    "Garib_Rath": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 59, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit; CC/3A only per circular" },
+    "Namo_Bharat_RRTS": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 500, "last_verified": "2026-12-27", "verification": "per-km single-journey table (pages 52-53); MST pages excluded" },
+    "Yuva": { "source_circular": "CC 24 of 2025", "effective_from": "2025-12-26", "slabs": 49, "last_verified": "2026-12-27", "verification": "slab continuity/monotonicity audit" },
+    "Vande_Bharat_Sleeper": { "source_circular": "CC 06 of 2026", "effective_from": "2026-01-15", "slabs": 3101, "last_verified": "2026-12-28", "verification": "per-km rates Rs 2.40 (3A) / 3.10 (2A) / 3.80 (1A), 400 km minimum; 27575 HWH-KYQ ticket_fare spot-match via RailYatri (3A 2435, 2A 3145, 1A 3855 = base + 5% GST ceil, rounded to Rs 5; no reservation/superfast/catering)" }
+  },
+  "peak_lean": {
+    "source": "Coaching Tariff Sec 6.1/6.2",
+    "peak_window": "Apr 1-Jul 31, Sep 1-Jan 31",
+    "lean_window": "Feb 1-Mar 31, Aug 1-Aug 31",
+    "default_no_date": "Peak for 1A/2A popular trains",
+    "applies_to": ["Rajdhani", "Tejas_Rajdhani", "Duronto", "Mail_Express_AC"]
+  },
+  "surcharges": {
+    "reservation_fee": { "source_circular": "CC 24 of 2025 (other charges)", "last_verified": "2026-06-28", "verification": "IRCTC cross-check Jun 2026" },
+    "superfast_surcharge": { "source_circular": "CC 24 of 2025 (other charges)", "last_verified": "2026-06-28", "verification": "IRCTC cross-check Jun 2026" },
+    "convenience_fee": { "source": "IRCTC e-ticketing convenience fee schedule", "last_verified": "2026-06-28", "verification": "Rs 30/15 regular, Rs 20/10 UPI-BHIM; GST 18% exact paise" },
+    "payment_gateway_charges": { "source": "IRCTC PG Charges rate card", "source_url": "https://contents.irctc.co.in/en/PG_Charges.pdf", "last_verified": "2026-12-28", "verification": "13-gateway per-method rates; domestic debit 0.4% up to Rs 2000, 0.9% above (engine applies slab by pg base)" },
+    "cancellation": {
+      "ordinary_confirmed": { "source": "Reform Express announcement 2026-03-24 (PIB PRID=2244597), windows 72/24/8h effective Apr 2026", "last_verified": "2026-12-28" },
+      "strict_vb_sleeper_ab2": { "source_circular": "CC 08 of 2026 / G.S.R. 41(E)", "effective_from": "2026-01-16", "last_verified": "2026-12-28", "verification": "confirmed slabs 25% (>72h) / 50% (72-8h) / nil (<8h); WL/partial clauses pending primary PDF text" }
+    }
+  }
+}

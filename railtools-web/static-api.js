@@ -76,6 +76,7 @@
       if (name.includes("YUVA") && cls === "CC") return "Yuva";
       if (name.includes("MAHAMANA")) return "Mahamana";
       if (name.includes("ANTYODAYA") && ["2S", "GS"].includes(cls)) return "Antyodaya";
+      if (name.includes("VANDE BHARAT") && (name.includes("SLEEPER") || name.endsWith(" SL"))) return "Vande_Bharat_Sleeper";
       if (category === "Vande Bharat") return "Shatabdi_Vande";
       if (category === "Duronto") return "Duronto";
       if (category === "Shatabdi") return "Shatabdi_Vande";
@@ -104,6 +105,7 @@
     }
 
     function effectiveDistance(tableName, classCode, distance) {
+      if (tableName === "Vande_Bharat_Sleeper") return Math.max(400, distance);
       return SL_MIN_200_TABLES.has(tableName) && classAlias(classCode) === "SL" && distance < 200 ? 200 : distance;
     }
 
@@ -116,6 +118,12 @@
         })
         .sort((a, b) => a.start - b.start || (a.end - a.start) - (b.end - b.start));
       if (!slabs.length) return null;
+
+      if (tableName === "Vande_Bharat_Sleeper" && distance > 3500) {
+        const rates = { "1A": 38, "2A": 31, "3A": 24 };  // tenths of Rs per km (CC 06/2026)
+        const cls0 = classAlias(classCode);
+        if (Object.hasOwn(rates, cls0)) return pyRound(rates[cls0] * distance / 10, 1);
+      }
 
       let slab = null;
       for (const candidate of slabs) {
@@ -234,6 +242,9 @@
       const effectiveClass = effectiveFareClass(tableName, category, train.train_name, classCode);
       let chargeableDistance = effectiveDistance(tableName, classCode, distance);
       if (["TATKAL", "PREMIUM_TATKAL", "PT"].includes(quota)) {
+        if (tableName === "Vande_Bharat_Sleeper") {
+          return { error: "Tatkal / Premium Tatkal quota is not available on Vande Bharat Sleeper (confirmed tickets only)" };
+        }
         const minimumDistances = tatkalRules.regular_tatkal.minimum_distance_km || {};
         const cls = classAlias(classCode);
         if (!Object.hasOwn(minimumDistances, cls)) {
@@ -255,6 +266,11 @@
       const tatkal = tatkalCharge(base, classCode, quota);
       const method = String(params.payment_method || "upi").toLowerCase();
       const fees = surchargeBreakdown(classCode, category, method, params.gateway, params.pmode);
+      if (tableName === "Vande_Bharat_Sleeper") {
+        // CC 06/2026: basic fare + GST only (no reservation/superfast)
+        fees.reservation_fee = 0;
+        fees.superfast_surcharge = 0;
+      }
       const adults = Math.max(1, Number(params.adults ?? params.num_adults ?? 1));
       const children = Math.max(0, Number(params.children ?? params.num_children ?? 0));
       const totalPax = adults + children;
@@ -275,7 +291,14 @@
       let pgCharge = fees.pg_charge;
       if (fees.pg_is_percent) {
         const pgBase = baseTotal + tatkalTotal + superfastTotal + reservationTotal + rounding + fees.convenience_fee;
-        pgCharge = pyRound(pgBase * pgCharge / 100);
+        if (method === "debit") {
+          const gwTable = surcharges.payment_gateway_charges;
+          const gw = gwTable._gateways[params.gateway || gwTable._default_gateway] || {};
+          const debitKey = pgBase > 2000 ? "domestic_debit_above_2000" : "domestic_debit_up_to_2000";
+          pgCharge = pyRound(pgBase * Number(gw[debitKey] ?? pgCharge ?? 0) / 100);
+        } else {
+          pgCharge = pyRound(pgBase * pgCharge / 100);
+        }
       }
       const pgGst = pgCharge > 0 ? pyRound(pgCharge * 0.18, 2) : 0;
       const total = pyRound(

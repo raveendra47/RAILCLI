@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "total_categorized": 9370,
+    "total_categorized": 9329,
     "category_counts": {
-      "Vande Bharat": 164,
+      "Vande Bharat": 160,
       "Rajdhani": 52,
       "Duronto": 49,
       "Shatabdi": 60,
@@ -11,18 +11,19 @@
       "Garib Rath": 52,
       "Suvidha": 103,
       "Superfast": 1407,
-      "Express/Mail": 2699,
-      "Passenger/Local": 4577,
-      "Amrit Bharat": 48
+      "Express/Mail": 2668,
+      "Passenger/Local": 4567,
+      "Amrit Bharat": 48,
+      "Namo Bharat RRTS": 4
     },
     "total_trains": 9329,
-    "deduplicated_cross_file": 45,
+    "deduplicated_cross_file": 0,
     "railgrid_matched": 8240,
     "railgrid_run_days_filled": 1581,
     "railgrid_classes_filled": 224,
-    "zone_code_total": 9320,
+    "zone_code_total": 9329,
     "run_days_total": 8385,
-    "classes_total": 9322,
+    "classes_total": 9329,
     "return_train_total": 7814
   },
   "categories": {

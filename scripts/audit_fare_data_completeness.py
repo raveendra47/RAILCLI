@@ -88,6 +88,8 @@ def fare_table(category: str, train_name: str, class_code: str) -> str:
         return "Mahamana"
     if "ANTYODAYA" in name and cls in ("2S", "GS"):
         return "Antyodaya"
+    if "VANDE BHARAT" in name and ("SLEEPER" in name or name.rstrip().endswith(" SL")):
+        return "Vande_Bharat_Sleeper"
     if category == "Vande Bharat":
         return "Shatabdi_Vande"
     if category == "Duronto":

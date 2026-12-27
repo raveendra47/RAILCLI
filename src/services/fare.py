@@ -185,6 +185,8 @@ class FareCalculator:
             return "Mahamana"
         if "ANTYODAYA" in train_name_upper and cls in ("2S", "GS"):
             return "Antyodaya"
+        if "VANDE BHARAT" in train_name_upper and ("SLEEPER" in train_name_upper or train_name_upper.rstrip().endswith(" SL")):
+            return "Vande_Bharat_Sleeper"
         if category == "Vande Bharat":
             return "Shatabdi_Vande"
         if category == "Duronto":
@@ -223,6 +225,8 @@ class FareCalculator:
         return class_code
 
     def _effective_distance(self, table_name: str | None, class_code: str, distance_km: int) -> int:
+        if table_name == "Vande_Bharat_Sleeper":
+            return max(400, distance_km)
         if table_name in _SL_MIN_200_TABLES and _class_alias(class_code) == "SL" and distance_km < 200:
             return 200
         return distance_km
@@ -276,6 +280,11 @@ class FareCalculator:
         if not slabs:
             return None
         cls = _class_alias(class_code)
+
+        if table_name == "Vande_Bharat_Sleeper" and distance_km > 3500:
+            _rates = {"1A": 38, "2A": 31, "3A": 24}  # tenths of Rs per km (CC 06/2026)
+            if cls in _rates:
+                return round(_rates[cls] * distance_km / 10, 1)
 
         slab_fares = None
         i = bisect.bisect_right(starts, distance_km) - 1
@@ -471,6 +480,8 @@ class FareCalculator:
         eff_class = self._effective_fare_class(table_name, category, train_name, class_code)
         eff_distance = self._effective_distance(table_name, class_code, distance)
         if quota in ("TATKAL", "PREMIUM_TATKAL", "PT"):
+            if table_name == "Vande_Bharat_Sleeper":
+                return {"error": "Tatkal / Premium Tatkal quota is not available on Vande Bharat Sleeper (confirmed tickets only)"}
             min_dists = self.tatkal_rules["regular_tatkal"].get("minimum_distance_km", {})
             cls_alias = _class_alias(class_code)
             if cls_alias not in min_dists:
@@ -491,6 +502,10 @@ class FareCalculator:
 
         tatkal_charge = self.calc_tatkal(base_fare, class_code, eff_distance, quota)
         surcharges = self.calc_surcharges(class_code, category, payment_method, gateway, payment_mode=payment_mode)
+        if table_name == "Vande_Bharat_Sleeper":
+            # CC 06/2026: basic fare + GST only (no reservation/superfast; verified vs 27575 ticket_fare)
+            surcharges["reservation_fee"] = 0
+            surcharges["superfast_surcharge"] = 0
 
         total_pax = max(1, num_adults) + max(0, num_children)
         child_factor = 1.0 if quota in ("TATKAL", "PREMIUM_TATKAL", "PT") else 0.5

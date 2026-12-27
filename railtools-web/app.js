@@ -1664,7 +1664,7 @@
               }</button>`
             : ""
         }
-        <div class="bp-disclaimer">Convenience and payment gateway fees are non-refundable upon cancellation. Exact IRCTC tariff estimate.</div>
+        <div class="bp-disclaimer">Convenience and payment gateway fees are non-refundable upon cancellation. Published tariff estimate from static fare data (verified Dec 2026), not a live IRCTC quote.</div>
       </div>
 
       <div class="bp-actions">
@@ -2075,7 +2075,7 @@
     const token = ++calcReqToken.fare;
 
     if (!calcUi.lastFareCtx) {
-      result.innerHTML = `<article class="bp-card"><div class="bp-accent-bar"></div><div class="bp-section" style="text-align:center;color:var(--muted);padding:40px 20px;">Calculating exact IRCTC tariff…</div></article>`;
+      result.innerHTML = `<article class="bp-card"><div class="bp-accent-bar"></div><div class="bp-section" style="text-align:center;color:var(--muted);padding:40px 20px;">Calculating published tariff estimate…</div></article>`;
     }
     try {
       const data = await STATIC.calculateFare({
