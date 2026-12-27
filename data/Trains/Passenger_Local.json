@@ -237342,7 +237342,9 @@
       "Sun"
     ],
     "return_train": "55669",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "55675": {
     "train_number": "55675",
@@ -411372,7 +411374,7 @@
         "arrival": "13:57 (Day 1)",
         "departure": "13:58 (Day 1)",
         "halt": "-",
-        "distance_km": 69,
+        "distance_km": 51,
         "day": "1"
       },
       {
@@ -411514,7 +411516,7 @@
         "arrival": "18:26 (Day 1)",
         "departure": "18:27 (Day 1)",
         "halt": "-",
-        "distance_km": 69,
+        "distance_km": 88,
         "day": "1"
       },
       {
@@ -411620,7 +411622,7 @@
         "arrival": "07:37 (Day 1)",
         "departure": "07:38 (Day 1)",
         "halt": "-",
-        "distance_km": 69,
+        "distance_km": 51,
         "day": "1"
       },
       {
@@ -411762,7 +411764,7 @@
         "arrival": "11:26 (Day 1)",
         "departure": "11:27 (Day 1)",
         "halt": "-",
-        "distance_km": 69,
+        "distance_km": 88,
         "day": "1"
       },
       {
@@ -674690,7 +674692,9 @@
       "Sun"
     ],
     "return_train": "69203",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "WR",
+    "zone_source": "origin_station"
   },
   "69203": {
     "train_number": "69203",
@@ -674812,7 +674816,9 @@
       "Sun"
     ],
     "return_train": "69205",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "WR",
+    "zone_source": "origin_station"
   },
   "69205": {
     "train_number": "69205",
@@ -674934,7 +674940,9 @@
       "Sun"
     ],
     "return_train": "69205",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "WR",
+    "zone_source": "origin_station"
   },
   "69207": {
     "train_number": "69207",
@@ -687591,7 +687599,9 @@
       "Sat"
     ],
     "return_train": "71441",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "CR",
+    "zone_source": "origin_station"
   },
   "71451": {
     "train_number": "71451",
@@ -829329,7 +829339,12 @@
       "Sun"
     ],
     "zone_code": "NFR",
-    "zone_source": "origin_station"
+    "zone_source": "origin_station",
+    "classes": [
+      "FC",
+      "GN"
+    ],
+    "classes_source": "manual-verified (web review Dec 2026)"
   },
   "03547": {
     "train_number": "03547",

@@ -20253,7 +20253,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "zone_source": "origin_station"
   },
   "20949": {
     "train_number": "20949",

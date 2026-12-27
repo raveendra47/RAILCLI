@@ -21,7 +21,8 @@
       "verified_renames (renamed IR stations)",
       "verified_section1 (web-verified route stations)",
       "operational_categories_v1 (9-category filter)",
-      "verified_passenger_gaps_dec2026 (68 active passenger stations, >2 empty fields)"
+      "verified_passenger_gaps_dec2026 (68 active passenger stations, >2 empty fields)",
+      "verified_passenger_coords_dec2026 (22 OSM/Wikimapia/centroid pins; MORY district fix)"
     ],
     "station_types": {
       "foreign": 6,
@@ -11550,7 +11551,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "RANGIYA",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 26.35743,
+        "lon": 90.5223
+      },
+      "coordinates_source": "OSM node 9831789932"
     },
     {
       "code": "BCN",
@@ -13926,7 +13932,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.58542,
+        "lon": 80.68393
+      },
+      "coordinates_source": "OSM node 6351907281"
     },
     {
       "code": "BETI",
@@ -15366,7 +15377,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.33026,
+        "lon": 81.4136
+      },
+      "coordinates_source": "OSM node 14416459175"
     },
     {
       "code": "BGX",
@@ -34022,7 +34038,12 @@
       "zone": "NER",
       "zone_source": "manual-verified (web review Dec 2026)",
       "division": "IZZATNAGAR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 29.03279,
+        "lon": 79.39909
+      },
+      "coordinates_source": "OSM way 1099788182"
     },
     {
       "code": "CHAR",
@@ -35025,7 +35046,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.42797,
+        "lon": 81.6703
+      },
+      "coordinates_source": "manual-verified (town centroid OSM node 2075267205)"
     },
     {
       "code": "CHRU",
@@ -42658,7 +42684,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "HUBBALLI",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 15.27291,
+        "lon": 74.61743
+      },
+      "coordinates_source": "OSM node 1225732184 (renamed AVA)"
     },
     {
       "code": "DEE",
@@ -51019,7 +51050,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.60276,
+        "lon": 80.36641
+      },
+      "coordinates_source": "OSM node 6351907231"
     },
     {
       "code": "DVR",
@@ -55744,7 +55780,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "VADODARA",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 21.90388,
+        "lon": 73.63653
+      },
+      "coordinates_source": "OSM way 979511770"
     },
     {
       "code": "GDX",
@@ -56490,7 +56531,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.3933,
+        "lon": 81.31724
+      },
+      "coordinates_source": "OSM node 14416459174"
     },
     {
       "code": "GGY",
@@ -64103,7 +64149,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "TINSUKIA",
-      "division_source": "inferred-from-route-neighbors"
+      "division_source": "inferred-from-route-neighbors",
+      "coordinates": {
+        "lat": 26.56833,
+        "lon": 93.88306
+      },
+      "coordinates_source": "Wikimapia 32014789"
     },
     {
       "code": "HB",
@@ -65211,7 +65262,12 @@
       "zone": "ECR",
       "zone_source": "manual-verified (web review Dec 2026)",
       "division": "DHANBAD",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 23.612,
+        "lon": 85.4276
+      },
+      "coordinates_source": "manual-verified (village centroid Dec 2026)"
     },
     {
       "code": "HHB",
@@ -92836,7 +92892,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.59932,
+        "lon": 80.79936
+      },
+      "coordinates_source": "OSM node 6351907286"
     },
     {
       "code": "KRHR",
@@ -94004,7 +94065,12 @@
       "zone": "NR",
       "zone_source": "manual-verified (web review Dec 2026)",
       "division": "AMBALA",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 31.85393,
+        "lon": 75.95029
+      },
+      "coordinates_source": "OSM node 14074421136"
     },
     {
       "code": "KRTR",
@@ -96024,7 +96090,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "RANCHI",
-      "division_source": "inferred-from-route-neighbors"
+      "division_source": "inferred-from-route-neighbors",
+      "coordinates": {
+        "lat": 23.082,
+        "lon": 85.08286
+      },
+      "coordinates_source": "manual-verified (locality centroid Dec 2026)"
     },
     {
       "code": "KTLP",
@@ -115143,7 +115214,7 @@
     {
       "code": "MORY",
       "name": "Moriya",
-      "district": "Banas Kantha",
+      "district": "Narmada",
       "state": "Gujarat",
       "trains_passing": 10,
       "station_type": "passenger",
@@ -121546,7 +121617,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.58508,
+        "lon": 80.57506
+      },
+      "coordinates_source": "OSM node 6351907287"
     },
     {
       "code": "NAH",
@@ -125359,7 +125435,12 @@
       "zone_source": "manual-verified (web review Dec 2026)",
       "division": "SAMASTIPUR",
       "division_source": "manual-verified (web review Dec 2026)",
-      "state_source": "manual-verified (web review Dec 2026)"
+      "state_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 26.28,
+        "lon": 86.7
+      },
+      "coordinates_source": "manual-verified (approx near SRGR Dec 2026)"
     },
     {
       "code": "NJB",
@@ -135567,7 +135648,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.59444,
+        "lon": 80.43173
+      },
+      "coordinates_source": "OSM node 6351907233"
     },
     {
       "code": "PHWR",
@@ -145574,7 +145660,12 @@
       "zone": "CR",
       "zone_source": "manual-verified (web review Dec 2026)",
       "division": "NAGPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 21.2404,
+        "lon": 77.80691
+      },
+      "coordinates_source": "manual-verified (village centroid Dec 2026)"
     },
     {
       "code": "RDI",
@@ -148198,7 +148289,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "GUNTAKAL",
-      "division_source": "inferred-from-route-neighbors"
+      "division_source": "inferred-from-route-neighbors",
+      "coordinates": {
+        "lat": 15.30979,
+        "lon": 77.62081
+      },
+      "coordinates_source": "manual-verified (village centroid Dec 2026)"
     },
     {
       "code": "RLR",
@@ -149975,7 +150071,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "GUNTUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 16.23905,
+        "lon": 79.89562
+      },
+      "coordinates_source": "OSM node 9871311960"
     },
     {
       "code": "RPD",
@@ -150207,7 +150308,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.35439,
+        "lon": 81.4749
+      },
+      "coordinates_source": "OSM way 1276038454"
     },
     {
       "code": "RPO",
@@ -158608,7 +158714,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.492,
+        "lon": 81.3047
+      },
+      "coordinates_source": "manual-verified (village centroid Dec 2026)"
     },
     {
       "code": "SILR",
@@ -202611,7 +202722,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "RANGIYA",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 26.35743,
+        "lon": 90.5223
+      },
+      "coordinates_source": "OSM node 9831789932"
     },
     "BCN": {
       "code": "BCN",
@@ -204987,7 +205103,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.58542,
+        "lon": 80.68393
+      },
+      "coordinates_source": "OSM node 6351907281"
     },
     "BETI": {
       "code": "BETI",
@@ -206427,7 +206548,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.33026,
+        "lon": 81.4136
+      },
+      "coordinates_source": "OSM node 14416459175"
     },
     "BGX": {
       "code": "BGX",
@@ -225083,7 +225209,12 @@
       "zone": "NER",
       "zone_source": "manual-verified (web review Dec 2026)",
       "division": "IZZATNAGAR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 29.03279,
+        "lon": 79.39909
+      },
+      "coordinates_source": "OSM way 1099788182"
     },
     "CHAR": {
       "code": "CHAR",
@@ -226086,7 +226217,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.42797,
+        "lon": 81.6703
+      },
+      "coordinates_source": "manual-verified (town centroid OSM node 2075267205)"
     },
     "CHRU": {
       "code": "CHRU",
@@ -233719,7 +233855,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "HUBBALLI",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 15.27291,
+        "lon": 74.61743
+      },
+      "coordinates_source": "OSM node 1225732184 (renamed AVA)"
     },
     "DEE": {
       "code": "DEE",
@@ -242080,7 +242221,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.60276,
+        "lon": 80.36641
+      },
+      "coordinates_source": "OSM node 6351907231"
     },
     "DVR": {
       "code": "DVR",
@@ -246805,7 +246951,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "VADODARA",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 21.90388,
+        "lon": 73.63653
+      },
+      "coordinates_source": "OSM way 979511770"
     },
     "GDX": {
       "code": "GDX",
@@ -247551,7 +247702,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.3933,
+        "lon": 81.31724
+      },
+      "coordinates_source": "OSM node 14416459174"
     },
     "GGY": {
       "code": "GGY",
@@ -255164,7 +255320,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "TINSUKIA",
-      "division_source": "inferred-from-route-neighbors"
+      "division_source": "inferred-from-route-neighbors",
+      "coordinates": {
+        "lat": 26.56833,
+        "lon": 93.88306
+      },
+      "coordinates_source": "Wikimapia 32014789"
     },
     "HB": {
       "code": "HB",
@@ -256272,7 +256433,12 @@
       "zone": "ECR",
       "zone_source": "manual-verified (web review Dec 2026)",
       "division": "DHANBAD",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 23.612,
+        "lon": 85.4276
+      },
+      "coordinates_source": "manual-verified (village centroid Dec 2026)"
     },
     "HHB": {
       "code": "HHB",
@@ -283897,7 +284063,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.59932,
+        "lon": 80.79936
+      },
+      "coordinates_source": "OSM node 6351907286"
     },
     "KRHR": {
       "code": "KRHR",
@@ -285065,7 +285236,12 @@
       "zone": "NR",
       "zone_source": "manual-verified (web review Dec 2026)",
       "division": "AMBALA",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 31.85393,
+        "lon": 75.95029
+      },
+      "coordinates_source": "OSM node 14074421136"
     },
     "KRTR": {
       "code": "KRTR",
@@ -287085,7 +287261,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "RANCHI",
-      "division_source": "inferred-from-route-neighbors"
+      "division_source": "inferred-from-route-neighbors",
+      "coordinates": {
+        "lat": 23.082,
+        "lon": 85.08286
+      },
+      "coordinates_source": "manual-verified (locality centroid Dec 2026)"
     },
     "KTLP": {
       "code": "KTLP",
@@ -306204,7 +306385,7 @@
     "MORY": {
       "code": "MORY",
       "name": "Moriya",
-      "district": "Banas Kantha",
+      "district": "Narmada",
       "state": "Gujarat",
       "trains_passing": 10,
       "station_type": "passenger",
@@ -312607,7 +312788,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.58508,
+        "lon": 80.57506
+      },
+      "coordinates_source": "OSM node 6351907287"
     },
     "NAH": {
       "code": "NAH",
@@ -316420,7 +316606,12 @@
       "zone_source": "manual-verified (web review Dec 2026)",
       "division": "SAMASTIPUR",
       "division_source": "manual-verified (web review Dec 2026)",
-      "state_source": "manual-verified (web review Dec 2026)"
+      "state_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 26.28,
+        "lon": 86.7
+      },
+      "coordinates_source": "manual-verified (approx near SRGR Dec 2026)"
     },
     "NJB": {
       "code": "NJB",
@@ -326628,7 +326819,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.59444,
+        "lon": 80.43173
+      },
+      "coordinates_source": "OSM node 6351907233"
     },
     "PHWR": {
       "code": "PHWR",
@@ -336635,7 +336831,12 @@
       "zone": "CR",
       "zone_source": "manual-verified (web review Dec 2026)",
       "division": "NAGPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 21.2404,
+        "lon": 77.80691
+      },
+      "coordinates_source": "manual-verified (village centroid Dec 2026)"
     },
     "RDI": {
       "code": "RDI",
@@ -339259,7 +339460,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "GUNTAKAL",
-      "division_source": "inferred-from-route-neighbors"
+      "division_source": "inferred-from-route-neighbors",
+      "coordinates": {
+        "lat": 15.30979,
+        "lon": 77.62081
+      },
+      "coordinates_source": "manual-verified (village centroid Dec 2026)"
     },
     "RLR": {
       "code": "RLR",
@@ -341036,7 +341242,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "GUNTUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 16.23905,
+        "lon": 79.89562
+      },
+      "coordinates_source": "OSM node 9871311960"
     },
     "RPD": {
       "code": "RPD",
@@ -341268,7 +341479,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.35439,
+        "lon": 81.4749
+      },
+      "coordinates_source": "OSM way 1276038454"
     },
     "RPO": {
       "code": "RPO",
@@ -349669,7 +349885,12 @@
       "zone_source": "manual-verified (Section 1 web review)",
       "operational_category": "passenger",
       "division": "JABALPUR",
-      "division_source": "manual-verified (web review Dec 2026)"
+      "division_source": "manual-verified (web review Dec 2026)",
+      "coordinates": {
+        "lat": 24.492,
+        "lon": 81.3047
+      },
+      "coordinates_source": "manual-verified (village centroid Dec 2026)"
     },
     "SILR": {
       "code": "SILR",
