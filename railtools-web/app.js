@@ -1014,7 +1014,7 @@
     lines.push(`├────────────────────────────────────────┤`);
     lines.push(`  ${pad("GRAND TOTAL", inrFmt(grand, true))}`);
     lines.push(`└────────────────────────────────────────┘`);
-    lines.push(`CLI: python main.py fare ${data.train_number || train} --from ${data.from_station} --to ${data.to_station} --class ${data.class} --quota ${data.quota}`);
+    lines.push(`CLI: python main.py fare ${data.train_number || train} ${data.from_station} ${data.to_station} ${data.class} ${data.quota} ${$("fare-payment")?.value || "upi"} ${data.gateway || "irctc_ipay"} "" "${$("fare-date")?.value || ""}" ${$("fare-pmode")?.value || 2} ${adults} ${children}`);
     return lines.join("\n");
   }
 
@@ -1048,7 +1048,7 @@
     lines.push(`  ${pad("NET REFUND", inrFmt(net))}`);
     lines.push(`  ${pad("RECOVERY RATE", `${rate}%`)}`);
     lines.push(`└────────────────────────────────────────┘`);
-    lines.push(`CLI: python main.py refund ${data.train_number || train} --from ${data.from_station} --to ${data.to_station} --class ${data.class} --hours ${hrs}`);
+    lines.push(`CLI: python main.py refund ${data.train_number || train} ${data.from_station} ${data.to_station} ${data.class} ${data.quota} ${$("refund-payment")?.value || "upi"} ${data.gateway || "irctc_ipay"} "" "" ${hrs} ${data.status || "confirmed"} ${count} ${$("refund-pmode")?.value || 2}`);
     return lines.join("\n");
   }
 

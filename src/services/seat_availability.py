@@ -1,10 +1,21 @@
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 import re
 import threading
 import time
 from typing import Any
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import requests
+
+try:
+    _IST = ZoneInfo("Asia/Kolkata")
+except ZoneInfoNotFoundError:
+    _IST = timezone(timedelta(hours=5, minutes=30))
+
+
+def _ist_today() -> date:
+    return datetime.now(_IST).date()
+
 
 _SEARCH_URL = "https://cttrainsapi.confirmtkt.com/api/v1/trains/search"
 _HEADERS = {
@@ -21,7 +32,7 @@ _HEADERS = {
 QUOTA_LABELS = {
     "GN": "General",
     "LD": "Ladies",
-    "SS": "Senior Citizen",
+    "SS": "Lower Berth / Sr. Citizen",
     "PH": "Physically Handicapped",
     "DP": "Duty Pass",
     "TQ": "Tatkal",
@@ -171,7 +182,9 @@ def _extract_class_cache(train_raw: dict, quota: str) -> dict[str, dict]:
             if cls_c in merged:
                 continue
             entry_q = str(entry.get("quota") or "").strip().upper()
-            if entry_q and entry_q != q:
+            if q == "TQ" and pool is tq_pool and entry_q in ("", "TQ", "TATKAL", "CK"):
+                pass
+            elif entry_q and entry_q != q:
                 continue
             merged[cls_c] = entry
     return merged
@@ -232,16 +245,17 @@ def _normalize_train_item(train_raw: dict, target_dt: date, quota: str) -> dict:
         classes = list(cls_entries.keys())
 
     avail_by_class: dict[str, dict] = {}
+    ist_today = _ist_today()
     for cls_c in classes:
         entry = cls_entries.get(cls_c)
         if entry is not None:
             avail_by_class[cls_c] = _parse_avail_entry(entry, target_dt)
-        elif allowed_quotas and quota.upper() not in allowed_quotas:
+        elif quota.upper() == "TQ" and (target_dt - ist_today).days > 1:
             avail_by_class[cls_c] = {
                 "date": f"{target_dt.day}-{target_dt.month}-{target_dt.year}",
                 "date_label": target_dt.strftime("%d %b"),
-                "status": "\u2014",
-                "raw_status": "QUOTA NOT OFFERED",
+                "status": "ARP",
+                "raw_status": "OUTSIDE TATKAL ARP",
                 "seat_count": None,
                 "cp_percentage": None,
                 "cp_perc": "",
@@ -252,12 +266,12 @@ def _normalize_train_item(train_raw: dict, target_dt: date, quota: str) -> dict:
                 "catering_charge": 0,
                 "total_fare": 0,
             }
-        elif quota.upper() == "TQ" and (target_dt - date.today()).days > 1:
+        elif allowed_quotas and quota.upper() not in allowed_quotas:
             avail_by_class[cls_c] = {
                 "date": f"{target_dt.day}-{target_dt.month}-{target_dt.year}",
                 "date_label": target_dt.strftime("%d %b"),
-                "status": "ARP",
-                "raw_status": "OUTSIDE TATKAL ARP",
+                "status": "\u2014",
+                "raw_status": "QUOTA NOT OFFERED",
                 "seat_count": None,
                 "cp_percentage": None,
                 "cp_perc": "",
