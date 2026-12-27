@@ -661,6 +661,7 @@ _CLI_DISPATCH = {
     "peak": ("src.cli.peak", "cli_peak"),
     "pnr": ("src.cli.pnr", "cli_pnr"),
     "coach": ("src.cli.coach", "cli_coach"),
+    "map": ("src.cli.map", "cli_map"),
 }
 
 _INTERACTIVE_MODULES = ("fare", "refund", "status", "station", "trains", "pnr", "coach")
@@ -685,6 +686,7 @@ def main():
             print("  python main.py peak <train>")
             print("  python main.py pnr <number> [--watch|-w] [--interval N] [--trigger rac_to_cnf|to_cnf|any_change] [--max-polls N] [--raw]")
             print("  python main.py coach <train> [--station CODE] [--coach CODE] [--rake]")
+            print("  python main.py map [--zone ZONE] [--state STATE] [--station CODE] [--radius KM] [--train NUMBER] [--width N] [--height N] [--detail|--overview] [--json]")
             print("  python main.py                                (interactive menu)")
         return
 

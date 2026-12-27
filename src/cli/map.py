@@ -1,0 +1,123 @@
+import json
+
+from src.display.map import print_map
+from src.services.network_map import NetworkMap
+from src.services.validators import validate_station, validate_train
+
+USAGE_MAP = "Usage: python main.py map [--zone ZONE] [--state STATE] [--station CODE] [--radius KM] [--train NUMBER] [--width N] [--height N] [--detail|--overview] [--json]"
+
+_VALUE_FLAGS = {"--zone", "--state", "--station", "--train", "--radius", "--width", "--height"}
+
+
+def _parse_args(args):
+    opts = {}
+    i = 0
+    while i < len(args):
+        tok = args[i]
+        if tok in _VALUE_FLAGS:
+            if i + 1 >= len(args):
+                return None, f"Flag {tok} needs a value."
+            opts[tok] = args[i + 1]
+            i += 2
+        elif tok in ("--detail", "--overview", "--json"):
+            opts[tok] = True
+            i += 1
+        else:
+            return None, f"Unknown argument '{tok}'."
+    return opts, None
+
+
+def cli_map(args):
+    opts, err = _parse_args(args)
+    if err:
+        print(f"Error: {err}\n{USAGE_MAP}")
+        return
+
+    svc = NetworkMap()
+
+    zone = (opts.get("--zone") or "").strip() or None
+    if zone is not None:
+        known = {z.upper(): z for z in svc.zones}
+        if zone.upper() not in known:
+            print(f"Error: Unknown zone '{zone}'. Available: {', '.join(svc.zones)}")
+            return
+        zone = known[zone.upper()]
+
+    state = (opts.get("--state") or "").strip() or None
+
+    centre = None
+    centre_code = None
+    if opts.get("--station"):
+        ok, val = validate_station(opts["--station"])
+        if not ok:
+            print(f"Error: {val}")
+            return
+        centre_code = val
+        found = svc.station_coords(centre_code)
+        if not found:
+            print(f"Error: Station {centre_code} not found or has no coordinates in stations_master.json.")
+            return
+        centre = (found[0], found[1])
+
+    radius = None
+    if opts.get("--radius"):
+        try:
+            radius = float(opts["--radius"])
+            if radius <= 0:
+                raise ValueError
+        except ValueError:
+            print("Error: --radius must be a positive number of km.")
+            return
+    if centre is not None and radius is None and zone is None and state is None:
+        radius = 150.0
+
+    highlight = None
+    train_no = None
+    if opts.get("--train"):
+        ok, val = validate_train(opts["--train"])
+        if not ok:
+            print(f"Error: {val}")
+            return
+        train_no = val
+        highlight = svc.highlight_route(train_no)
+        if not highlight:
+            print(f"Error: Train {train_no} not found.")
+            return
+
+    width = height = None
+    for flag, dest in (("--width", "width"), ("--height", "height")):
+        if opts.get(flag):
+            try:
+                v = int(opts[flag])
+                if v < 20:
+                    raise ValueError
+            except ValueError:
+                print(f"Error: {flag} must be an integer >= 20.")
+                return
+            if dest == "width":
+                width = v
+            else:
+                height = v
+
+    result = svc.filtered(zone=zone, state=state, centre=centre, radius_km=radius, highlight_codes=highlight)
+    if not result["nodes"]:
+        print("Error: No stations match the given filters.")
+        return
+
+    if opts.get("--json"):
+        result["centre"] = {"code": centre_code, "lat": centre[0], "lon": centre[1]} if centre else None
+        result["filters"] = {"zone": zone, "state": state, "radius_km": radius, "train": train_no}
+        print(json.dumps(result, indent=2))
+        return
+
+    mode = "detail" if opts.get("--detail") else "overview" if opts.get("--overview") else "auto"
+    parts = ["Indian Railways Network"]
+    if zone:
+        parts.append(f"{zone} Zone")
+    if state:
+        parts.append(state)
+    if centre_code:
+        parts.append(f"near {centre_code}")
+    if train_no:
+        parts.append(f"Train {train_no}")
+    print_map(result, title=" · ".join(parts), width=width, height=height, mode=mode, centre_code=centre_code)
