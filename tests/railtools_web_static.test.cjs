@@ -1398,10 +1398,14 @@ test("Selective Glass UI and split-pane Fare/Refund boarding-pass hooks are wire
 
   // Selective glass tokens, ambient glows, and reduced-transparency fallback.
   assert.match(css, /--glass-bg:/);
-  assert.match(css, /--glass-blur:/);
-  assert.match(css, /body::before \{/);
+  assert.match(css, /--glass-blur:\s*blur\(8px\)/);
+  assert.match(css, /radial-gradient\(640px 480px at 12% 4%, var\(--glow-1\)/);
   assert.match(css, /prefers-reduced-transparency: reduce/);
-  assert.match(css, /\.mex-detail-card \{[^}]*backdrop-filter:/s);
+  assert.doesNotMatch(css, /\.mex-detail-card \{[^}]*backdrop-filter:\s*blur/s);
+  assert.doesNotMatch(css, /\.train-item \{[^}]*backdrop-filter:\s*blur/s);
+  assert.match(css, /\.topbar \{[^}]*backdrop-filter:\s*blur\(8px\)/s);
+  assert.match(app, /decayCacheKey/);
+  assert.match(app, /decayCacheSims/);
 
   // Split-pane Fare & Refund IDs preserved and backing selects kept outside .field.
   for (const id of [
