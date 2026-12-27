@@ -302,12 +302,17 @@
       ? `<div class="ghost-icon is-ticket">${cfg.iconHtml}</div>`
       : `<div class="ghost-icon">${esc(cfg.code)}</div>`;
 
-    container.innerHTML = `<div class="ghost-empty">
+    const emptyInner = `<div class="ghost-empty">
       ${iconMarkup}
       <h3>${esc(cfg.title)}</h3>
       <p>${esc(cfg.desc)}</p>
       ${samplesHtml}
     </div>`;
+
+    container.innerHTML =
+      kind === "fare" || kind === "refund"
+        ? `<article class="bp-card"><div class="bp-accent-bar${kind === "refund" ? " is-refund" : ""}"></div><div class="bp-empty">${emptyInner}</div></article>`
+        : emptyInner;
 
     container.querySelectorAll("[data-sample-kind]").forEach((btn) => {
       btn.addEventListener("click", async () => {
@@ -321,6 +326,9 @@
             populateTo(kind, sample.from);
             if (sample.to) $(`${kind}-to`).value = sample.to;
             if (sample.cls) $(`${kind}-class`).value = sample.cls;
+            syncCalcBadges(kind);
+            renderCalcClassTiles(kind);
+            $(`${kind}-form`)?.requestSubmit();
           }
         } else if (kind === "station") {
           $("station-code").value = sample.station;
@@ -554,9 +562,12 @@
       routeReqToken[kind]++;
       state[routeKey] = null;
       state.loadedTrain[kind] = "";
+      calcUi.loadedTrainData[kind] = null;
       setOptions(from, [], "Select train first");
       setOptions(to, [], "Select from first");
       classSelect.innerHTML = `<option value="">Select class</option>`;
+      syncCalcBadges(kind);
+      renderCalcClassTiles(kind);
       return false;
     }
 
@@ -572,6 +583,7 @@
       const route = routeStations(data);
       state[routeKey] = route;
       state.loadedTrain[kind] = number;
+      calcUi.loadedTrainData[kind] = data;
       setOptions(from, route, "Select station");
       setOptions(to, [], "Select from first");
 
@@ -584,17 +596,32 @@
             return `<option value="${esc(code)}">${esc(cls)}</option>`;
           })
           .join("");
+      if (classes.length) {
+        const firstCode = String(classes[0]).trim().toUpperCase();
+        classSelect.value = firstCode;
+      }
 
       input.value = data.train_name ? `${number} - ${data.train_name}` : number;
+      if (route.length >= 2) {
+        from.value = route[0].code;
+        populateTo(kind, route[0].code);
+        to.value = route[route.length - 1].code;
+      }
+      syncCalcBadges(kind);
+      renderCalcClassTiles(kind);
+      scheduleAutoCalc(kind);
       toast(`Loaded ${route.length} stops for ${number}`);
       return true;
     } catch (error) {
       if (token !== routeReqToken[kind]) return false;
       state[routeKey] = null;
       state.loadedTrain[kind] = "";
+      calcUi.loadedTrainData[kind] = null;
       setOptions(from, [], "Select train first");
       setOptions(to, [], "Select from first");
       classSelect.innerHTML = `<option value="">Select class</option>`;
+      syncCalcBadges(kind);
+      renderCalcClassTiles(kind);
       toast(error.message);
       return false;
     }
@@ -606,15 +633,24 @@
     const code = String(fromCode || "").toUpperCase();
     if (!route.length || !code) {
       setOptions(to, [], "Select from first");
+      syncCalcBadges(kind);
       return;
     }
     const index = route.findIndex((station) => station.code === code);
+    const prevTo = to.value;
     setOptions(to, route, "Select station");
     [...to.options].forEach((option) => {
       if (!option.value) return;
       const optionIndex = route.findIndex((station) => station.code === option.value);
       option.disabled = optionIndex <= index;
     });
+    const prevIdx = route.findIndex((station) => station.code === prevTo);
+    if (prevTo && prevIdx > index) {
+      to.value = prevTo;
+    } else {
+      to.value = "";
+    }
+    syncCalcBadges(kind);
   }
 
   /* ---------- TAB SWITCHING & POLLING LIFECYCLE ---------- */
@@ -675,17 +711,722 @@
     }
   }
 
-  /* ---------- FARE & REFUND STATEMENTS ---------- */
-  function tableRow(component, per, total, className = "", group = "") {
-    const dash = `<span class="stmt-dash">—</span>`;
-    return `<tr${className ? ` class="${className}"` : ""}${group ? ` data-group="${group}"` : ""}>
-      <td class="stmt-comp">${esc(component)}</td>
-      <td class="stmt-num">${per === null ? dash : esc(per)}</td>
-      <td class="stmt-num">${total === null ? dash : esc(total)}</td>
-    </tr>`;
+  /* ---------- FARE & REFUND SPLIT-PANE + BOARDING-PASS STATEMENTS ---------- */
+  const CLASS_LABELS = {
+    "1A": "AC First Class",
+    "2A": "AC 2-Tier",
+    "3A": "AC 3-Tier",
+    "3E": "AC 3 Economy",
+    SL: "Sleeper",
+    CC: "AC Chair Car",
+    EC: "Exec Chair Car",
+    "2S": "Second Sitting",
+    FC: "First Class",
+    EA: "Anubhuti",
+    EV: "Vistadome",
+    VS: "Vistadome AC"
+  };
+
+  const calcUi = {
+    fareShowUnused: false,
+    refundOriginalExpanded: false,
+    refundOnlineExpanded: false,
+    loadedTrainData: { fare: null, refund: null },
+    lastFareCtx: null,
+    lastRefundCtx: null,
+    swapRot: { fare: 0, refund: 0 },
+    autoTimer: { fare: null, refund: null },
+    classTileToken: { fare: 0, refund: 0 },
+    decayToken: 0,
+    modalTrigger: null
+  };
+
+  function inrFmt(value, forceDecimals = false) {
+    const num = Number(value);
+    if (!Number.isFinite(num)) return "—";
+    const abs = Math.abs(num);
+    const hasDec = forceDecimals || Math.abs(abs % 1) > 0.004;
+    return `₹${abs.toLocaleString("en-IN", {
+      minimumFractionDigits: hasDec ? 2 : 0,
+      maximumFractionDigits: 2
+    })}`;
+  }
+
+  function isGsr41eTrain(trainData, clsCode) {
+    if (!trainData) return false;
+    const cat = String(trainData.category || "").trim().toLowerCase();
+    const name = String(trainData.train_name || "").trim().toLowerCase();
+    const cls = String(clsCode || "").trim().toUpperCase();
+    if (cat === "amrit bharat" || cat === "amrit bharat ii" || /amrit\s*bharat/i.test(name)) return true;
+    if (cat === "vande bharat sleeper") return true;
+    if (/vande\s*bharat.*sleeper|vb\s*sleeper/i.test(name)) return true;
+    if (cat === "vande bharat" && (["SL", "3A", "3E", "2A", "1A"].includes(cls) || /sleeper/i.test(name))) return true;
+    return false;
+  }
+
+  function getRouteStop(kind, code) {
+    const route = state[kind === "fare" ? "fareRoute" : "refundRoute"] || [];
+    const target = String(code || "").toUpperCase();
+    return route.find((st) => st.code === target) || null;
+  }
+
+  function getRouteDistance(kind, fromCode, toCode) {
+    const a = getRouteStop(kind, fromCode);
+    const b = getRouteStop(kind, toCode);
+    if (!a || !b) return null;
+    const d1 = Number(a.distance);
+    const d2 = Number(b.distance);
+    if (!Number.isFinite(d1) || !Number.isFinite(d2)) return null;
+    const diff = Math.round(Math.abs(d2 - d1));
+    return diff > 0 ? diff : null;
+  }
+
+  function formatPaxLabel(adults, children) {
+    return `${adults} Adult${adults === 1 ? "" : "s"}${children > 0 ? `, ${children} Child${children === 1 ? "" : "ren"}` : ""}`;
+  }
+
+  function syncPillGroup(groupSelector, dataAttr, value) {
+    const target = String(value || "").trim();
+    document.querySelectorAll(groupSelector).forEach((btn) => {
+      const match = String(btn.getAttribute(dataAttr) || "") === target;
+      btn.classList.toggle("is-active", match);
+      btn.setAttribute("aria-pressed", match ? "true" : "false");
+    });
+  }
+
+  function syncCalcBadges(kind) {
+    const trainData = calcUi.loadedTrainData[kind];
+    const fromCode = $(`${kind}-from`)?.value || "";
+    const toCode = $(`${kind}-to`)?.value || "";
+    const clsCode = $(`${kind}-class`)?.value || "";
+    const quota = $(`${kind}-quota`)?.value || "GN";
+    const dist = getRouteDistance(kind, fromCode, toCode);
+
+    const trainBadge = $(`${kind}-train-badge`);
+    if (trainBadge) {
+      trainBadge.textContent = trainData ? trainData.category || `Train ${trainData.train_number || ""}` : "Select train";
+      trainBadge.classList.toggle("is-accent", Boolean(trainData));
+    }
+
+    const distPill = $(`${kind}-distance-pill`);
+    if (distPill) distPill.textContent = dist ? `${dist.toLocaleString("en-IN")} km` : "— km";
+
+    syncPillGroup(`[data-${kind}-quota]`, `data-${kind}-quota`, quota);
+
+    if (kind === "fare") {
+      const adults = Math.max(1, parseInt($("fare-adults")?.value, 10) || 1);
+      const children = Math.max(0, parseInt($("fare-children")?.value, 10) || 0);
+      const paxHint = $("fare-pax-hint");
+      if (paxHint) paxHint.textContent = formatPaxLabel(adults, children);
+      const clsHint = $("fare-class-hint");
+      if (clsHint) {
+        clsHint.textContent = fromCode && toCode ? `${fromCode} → ${toCode}` : "Pick route for fares";
+      }
+    } else {
+      const status = $("refund-status")?.value || "confirmed";
+      syncPillGroup("[data-refund-status]", "data-refund-status", status);
+      const gsrBadge = $("refund-gsr-badge");
+      if (gsrBadge) gsrBadge.hidden = !isGsr41eTrain(trainData, clsCode);
+      const warn = $("refund-tatkal-warn");
+      if (warn) {
+        warn.hidden = !(status === "confirmed" && (quota === "TATKAL" || quota === "PREMIUM_TATKAL"));
+      }
+    }
+  }
+
+  function scheduleAutoCalc(kind, delayMs = 90) {
+    clearTimeout(calcUi.autoTimer[kind]);
+    calcUi.autoTimer[kind] = setTimeout(() => {
+      const train = extractTrainNumber($(`${kind}-train`)?.value || "");
+      const from = $(`${kind}-from`)?.value || "";
+      const to = $(`${kind}-to`)?.value || "";
+      const cls = $(`${kind}-class`)?.value || "";
+      if (!train || !from || !to || !cls) return;
+      if (kind === "fare") calculateFare(null, { silentEmpty: true });
+      else calculateRefund(null, { silentEmpty: true });
+    }, delayMs);
+  }
+
+  async function renderCalcClassTiles(kind) {
+    const grid = $(`${kind}-class-grid`);
+    const select = $(`${kind}-class`);
+    if (!grid || !select) return;
+
+    const trainData = calcUi.loadedTrainData[kind];
+    const classes = [...select.options].map((o) => o.value).filter(Boolean);
+    if (!trainData || !classes.length) {
+      grid.innerHTML = `<div class="calc-class-empty">${
+        kind === "fare"
+          ? "Choose a train above to load its available travel classes and live per-adult fares."
+          : "Choose a train above to load its classes and applicable flat cancellation charges."
+      }</div>`;
+      return;
+    }
+
+    const activeCls = select.value || classes[0];
+    if (!select.value && classes[0]) select.value = classes[0];
+
+    const fromCode = $(`${kind}-from`)?.value || "";
+    const toCode = $(`${kind}-to`)?.value || "";
+    const quota = $(`${kind}-quota`)?.value || "GN";
+    const gsrMode = kind === "refund" && isGsr41eTrain(trainData, activeCls);
+    const flatCharges = state.surcharges?.cancellation?.confirmed_ticket?.flat_charge || {};
+
+    grid.innerHTML = classes
+      .map((code) => {
+        const isActive = code === activeCls;
+        const label = CLASS_LABELS[code] || code;
+        const subRight =
+          kind === "refund"
+            ? isGsr41eTrain(trainData, code)
+              ? `<span class="class-tile-tag">25%</span>`
+              : `<span class="class-tile-tag">${flatCharges[code] != null ? `₹${flatCharges[code]}` : "Flat"}</span>`
+            : isActive
+            ? `<span class="class-tile-dot"></span>`
+            : "";
+        return `<button type="button" class="class-tile${isActive ? " is-active" : ""}" data-calc-cls="${esc(code)}" data-calc-kind="${kind}" aria-pressed="${isActive ? "true" : "false"}">
+          <div class="class-tile-top">
+            <span class="class-tile-code">${esc(code)}</span>
+            ${subRight}
+          </div>
+          <span class="class-tile-name">${esc(label)}</span>
+          ${kind === "fare" ? `<span class="class-tile-price" data-cls-price="${esc(code)}">—</span>` : `<span class="class-tile-price">${gsrMode && isGsr41eTrain(trainData, code) ? "G.S.R. 41(E)" : "Standard slab"}</span>`}
+        </button>`;
+      })
+      .join("");
+
+    grid.querySelectorAll("[data-calc-cls]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const picked = btn.dataset.calcCls;
+        select.value = picked;
+        syncCalcBadges(kind);
+        grid.querySelectorAll("[data-calc-cls]").forEach((el) => {
+          const on = el.dataset.calcCls === picked;
+          el.classList.toggle("is-active", on);
+          el.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        scheduleAutoCalc(kind, 20);
+      });
+    });
+
+    if (kind === "fare" && fromCode && toCode) {
+      const token = ++calcUi.classTileToken.fare;
+      const tNum = extractTrainNumber($("fare-train")?.value || "");
+      const dateVal = $("fare-date")?.value || "";
+      const pmode = $("fare-pmode")?.value || 2;
+      const pay = $("fare-payment")?.value || "upi";
+      const gw = $("fare-gateway")?.value || "irctc_ipay";
+      const prices = await Promise.all(
+        classes.map(async (code) => {
+          try {
+            const res = await STATIC.calculateFare({
+              train: tNum,
+              from: fromCode,
+              to: toCode,
+              class: code,
+              quota,
+              payment_method: pay,
+              pmode,
+              gateway: gw,
+              date: dateVal,
+              adults: 1,
+              children: 0
+            });
+            if (res && !res.error) {
+              const val = Number(res.ticket_subtotal ?? res.total ?? 0);
+              return [code, inrFmt(val)];
+            }
+          } catch (_) {}
+          return [code, "—"];
+        })
+      );
+      if (token !== calcUi.classTileToken.fare) return;
+      prices.forEach(([code, text]) => {
+        const span = grid.querySelector(`[data-cls-price="${code}"]`);
+        if (span) span.textContent = text;
+      });
+    }
+  }
+
+  function swapCalcRoute(kind) {
+    const fromEl = $(`${kind}-from`);
+    const toEl = $(`${kind}-to`);
+    const route = state[kind === "fare" ? "fareRoute" : "refundRoute"] || [];
+    const icon = $(`${kind}-swap-icon`);
+    calcUi.swapRot[kind] += 180;
+    if (icon) icon.style.transform = `rotate(${calcUi.swapRot[kind]}deg)`;
+    if (!fromEl?.value || !toEl?.value || !route.length) return;
+
+    const fromIdx = route.findIndex((s) => s.code === fromEl.value);
+    const toIdx = route.findIndex((s) => s.code === toEl.value);
+    if (toIdx < fromIdx) {
+      const oldFrom = fromEl.value;
+      const oldTo = toEl.value;
+      fromEl.value = oldTo;
+      populateTo(kind, oldTo);
+      toEl.value = oldFrom;
+      syncCalcBadges(kind);
+      renderCalcClassTiles(kind);
+      scheduleAutoCalc(kind, 20);
+      return;
+    }
+    const trainNo = state.loadedTrain[kind] || "This train";
+    toast(`${trainNo} runs ${fromEl.value} → ${toEl.value} one-way. Search the return train to reverse.`);
+  }
+
+  function buildFareCliSummary(ctx) {
+    const { data, train, adults, children, paymentLabel } = ctx;
+    const pad = (l, v) => `${l.padEnd(26, " ")} ${String(v).padStart(12, " ")}`;
+    const baseTotal = Number(data.base_total ?? data.base_fare ?? 0);
+    const tatkalTotal = Number(data.tatkal_total ?? data.tatkal_charge ?? 0);
+    const sfTotal = Number(data.superfast_total ?? data.superfast_surcharge ?? 0);
+    const resvTotal = Number(data.reservation_total ?? data.reservation_fee ?? 0);
+    const gstTotal = Number(data.gst_on_fare_total ?? data.gst_on_fare ?? 0);
+    const rounding = Number(data.rounding_adjustment || 0);
+    const subtotal = Number(data.ticket_subtotal ?? baseTotal + tatkalTotal + sfTotal + resvTotal + gstTotal + rounding);
+    const cfee = Number(data.convenience_fee || 0);
+    const cfeeGst = Number(data.convenience_fee_gst || 0);
+    const pgFee = Number(data.payment_gateway_charge || 0);
+    const pgGst = Number(data.payment_gateway_gst || 0);
+    const grand = Number(data.total ?? subtotal + cfee + cfeeGst + pgFee + pgGst);
+    const lines = [
+      `┌────────────────────────────────────────┐`,
+      `│ RAILCLI // FARE BREAKDOWN              │`,
+      `├────────────────────────────────────────┤`,
+      `  Train : ${data.train_number || train} ${data.train_name || ""}`.trimEnd(),
+      `  Route : ${data.from_station} -> ${data.to_station}${data.distance_km ? ` (${data.distance_km} km)` : ""}`,
+      `  Class : ${data.class} | Quota: ${formatQuota(data.quota)}`,
+      `  Pax   : ${formatPaxLabel(adults, children)}`,
+      `  Pay   : ${paymentLabel}${GWL[data.gateway] ? ` via ${GWL[data.gateway]}` : ""}`,
+      `├────────────────────────────────────────┤`,
+      `  ${pad("Base fare", inrFmt(baseTotal))}`
+    ];
+    if (tatkalTotal > 0) lines.push(`  ${pad("Tatkal charge", inrFmt(tatkalTotal))}`);
+    if (sfTotal > 0) lines.push(`  ${pad("Superfast surcharge", inrFmt(sfTotal))}`);
+    if (resvTotal > 0) lines.push(`  ${pad("Reservation fee", inrFmt(resvTotal))}`);
+    if (gstTotal > 0) lines.push(`  ${pad("GST on fare (5%)", inrFmt(gstTotal))}`);
+    if (rounding !== 0) lines.push(`  ${pad("Rounding (to ₹5)", inrFmt(rounding))}`);
+    lines.push(`  ${pad("Ticket subtotal", inrFmt(subtotal))}`);
+    lines.push(`  ${pad("Convenience fee + GST", inrFmt(cfee + cfeeGst, true))}`);
+    if (pgFee + pgGst > 0) lines.push(`  ${pad("Gateway charge + GST", inrFmt(pgFee + pgGst, true))}`);
+    lines.push(`├────────────────────────────────────────┤`);
+    lines.push(`  ${pad("GRAND TOTAL", inrFmt(grand, true))}`);
+    lines.push(`└────────────────────────────────────────┘`);
+    lines.push(`CLI: python main.py fare ${data.train_number || train} --from ${data.from_station} --to ${data.to_station} --class ${data.class} --quota ${data.quota}`);
+    return lines.join("\n");
+  }
+
+  function buildRefundCliSummary(ctx) {
+    const { data, train, hrs, pax } = ctx;
+    const pad = (l, v) => `${l.padEnd(26, " ")} ${String(v).padStart(12, " ")}`;
+    const count = Math.max(1, Number(data.num_passengers || pax || 1));
+    const totalPaid = Number(data.total_paid || 0);
+    const cancelTotal = Number(data.cancellation_charge_per_pax || 0) * count;
+    const cancelGst = Number(data.cancellation_gst_per_pax || 0) * count;
+    const nonRefund = Number(data.non_refundable_fees || 0);
+    const totalDed = Number(data.total_deducted ?? cancelTotal + cancelGst + nonRefund);
+    const net = Number(data.net_refund_total ?? 0);
+    const rate = totalPaid > 0 ? Math.round((net / totalPaid) * 100) : 0;
+    const lines = [
+      `┌────────────────────────────────────────┐`,
+      `│ RAILCLI // REFUND STATEMENT            │`,
+      `├────────────────────────────────────────┤`,
+      `  Train  : ${data.train_number || train} ${data.train_name || ""}`.trimEnd(),
+      `  Route  : ${data.from_station} -> ${data.to_station}`,
+      `  Ticket : ${data.class} | ${formatQuota(data.quota)} | ${formatStatusShort(data.status)} | ${count} pax`,
+      `  Timing : Cancelled ${hrs}h before departure`,
+      `├────────────────────────────────────────┤`,
+      `  ${pad("Total paid", inrFmt(totalPaid, true))}`,
+      `  ${pad("Cancellation charge", cancelTotal ? `-${inrFmt(cancelTotal)}` : "—")}`
+    ];
+    if (cancelGst > 0) lines.push(`  ${pad("GST on cancel (5%)", `-${inrFmt(cancelGst)}`)}`);
+    lines.push(`  ${pad("Non-refundable fees", nonRefund ? `-${inrFmt(nonRefund, true)}` : "—")}`);
+    lines.push(`  ${pad("Total deducted", `-${inrFmt(totalDed, true)}`)}`);
+    lines.push(`├────────────────────────────────────────┤`);
+    lines.push(`  ${pad("NET REFUND", inrFmt(net))}`);
+    lines.push(`  ${pad("RECOVERY RATE", `${rate}%`)}`);
+    lines.push(`└────────────────────────────────────────┘`);
+    lines.push(`CLI: python main.py refund ${data.train_number || train} --from ${data.from_station} --to ${data.to_station} --class ${data.class} --hours ${hrs}`);
+    return lines.join("\n");
+  }
+
+  async function copySummaryText(text, msg = "Copied CLI summary to clipboard") {
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(text);
+        toast(msg);
+        return;
+      }
+    } catch (_) {}
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand("copy");
+      toast(msg);
+    } catch (_) {
+      toast("Unable to copy summary.");
+    }
+    ta.remove();
+  }
+
+  function closeCompareModal() {
+    const modal = $("calc-compare-modal");
+    if (!modal) return;
+    modal.hidden = true;
+    calcUi.modalTrigger?.focus?.();
+    calcUi.modalTrigger = null;
+  }
+
+  async function openCompareModal(kind, triggerEl = null) {
+    const modal = $("calc-compare-modal");
+    const title = $("calc-compare-title");
+    const sub = $("calc-compare-sub");
+    const thead = $("calc-compare-thead");
+    const tbody = $("calc-compare-tbody");
+    const hint = $("calc-compare-hint");
+    if (!modal || !thead || !tbody) return;
+
+    calcUi.modalTrigger = triggerEl;
+    modal.hidden = false;
+
+    if (kind === "fare") {
+      const ctx = calcUi.lastFareCtx;
+      if (!ctx) return closeCompareModal();
+      const { data, train, adults, children } = ctx;
+      const classes = [...($("fare-class")?.options || [])].map((o) => o.value).filter(Boolean);
+      title.textContent = "Compare All Classes";
+      sub.textContent = `${data.train_number || train} ${data.train_name || ""} • ${formatQuota(data.quota)} • ${formatPaxLabel(adults, children)}`;
+      hint.textContent = "Click any class row to switch immediately";
+      thead.innerHTML = `<tr>
+        <th>Class</th>
+        <th>Base</th>
+        <th class="calc-col-hide-sm">Charges + GST</th>
+        <th class="calc-col-hide-sm">Online Fees</th>
+        <th>Grand Total</th>
+      </tr>`;
+      tbody.innerHTML = `<tr><td colspan="5" style="text-align:center;color:var(--muted);">Calculating all classes…</td></tr>`;
+
+      const rows = await Promise.all(
+        classes.map(async (cls) => {
+          const res = await STATIC.calculateFare({
+            train: data.train_number || train,
+            from: data.from_station,
+            to: data.to_station,
+            class: cls,
+            quota: data.quota,
+            payment_method: $("fare-payment").value,
+            pmode: $("fare-pmode").value,
+            gateway: $("fare-gateway").value,
+            date: $("fare-date").value,
+            adults,
+            children
+          });
+          return { cls, res };
+        })
+      );
+
+      tbody.innerHTML = rows
+        .map(({ cls, res }) => {
+          if (!res || res.error) return "";
+          const active = cls === data.class;
+          const base = Number(res.base_total ?? res.base_fare ?? 0);
+          const extra =
+            Number(res.tatkal_total ?? res.tatkal_charge ?? 0) +
+            Number(res.superfast_total ?? res.superfast_surcharge ?? 0) +
+            Number(res.reservation_total ?? res.reservation_fee ?? 0) +
+            Number(res.gst_on_fare_total ?? res.gst_on_fare ?? 0) +
+            Number(res.rounding_adjustment || 0);
+          const online =
+            Number(res.convenience_fee || 0) +
+            Number(res.convenience_fee_gst || 0) +
+            Number(res.payment_gateway_charge || 0) +
+            Number(res.payment_gateway_gst || 0);
+          return `<tr data-pick-fare-cls="${esc(cls)}" class="${active ? "is-current" : ""}">
+            <td><strong>${esc(cls)}</strong> <span style="color:var(--muted);font-size:12px;">${esc(CLASS_LABELS[cls] || cls)}</span>${active ? ` <span class="bp-chip" style="margin-left:6px;color:var(--accent-bright);border-color:var(--accent-border);">Active</span>` : ""}</td>
+            <td>${inrFmt(base)}</td>
+            <td class="calc-col-hide-sm">${inrFmt(extra)}</td>
+            <td class="calc-col-hide-sm">${inrFmt(online, true)}</td>
+            <td style="font-weight:700;color:var(--accent-bright);">${inrFmt(Number(res.total || 0), true)}</td>
+          </tr>`;
+        })
+        .join("");
+
+      tbody.querySelectorAll("[data-pick-fare-cls]").forEach((row) => {
+        row.addEventListener("click", () => {
+          const picked = row.dataset.pickFareCls;
+          $("fare-class").value = picked;
+          syncCalcBadges("fare");
+          renderCalcClassTiles("fare");
+          closeCompareModal();
+          calculateFare(null, { silentEmpty: true });
+        });
+      });
+    } else {
+      const ctx = calcUi.lastRefundCtx;
+      if (!ctx) return closeCompareModal();
+      const { data, train, pax } = ctx;
+      const gsr = isGsr41eTrain(calcUi.loadedTrainData.refund, data.class);
+      const scenarios = gsr
+        ? [
+            { label: "Confirmed — 72h+ before (25% base, G.S.R. 41(E))", status: "confirmed", hours: 96 },
+            { label: "Confirmed — 8h to 72h before (50% base)", status: "confirmed", hours: 36 },
+            { label: "Confirmed — Under 8h (No refund)", status: "confirmed", hours: 4 },
+            { label: "RAC Ticket (Before departure, ₹60 clerkage)", status: "rac", hours: 24 },
+            { label: "Waitlist Ticket (Before departure, ₹60 clerkage)", status: "waiting", hours: 24 }
+          ]
+        : [
+            { label: "Confirmed — 72h+ before (Flat fee)", status: "confirmed", hours: 96 },
+            { label: "Confirmed — 24h to 72h before (25% slab)", status: "confirmed", hours: 48 },
+            { label: "Confirmed — 8h to 24h before (50% slab)", status: "confirmed", hours: 16 },
+            { label: "Confirmed — Under 8h (Cutoff)", status: "confirmed", hours: 4 },
+            { label: "RAC Ticket (Before departure, ₹60 clerkage)", status: "rac", hours: 24 },
+            { label: "Waitlist Ticket (Before departure, ₹60 clerkage)", status: "waiting", hours: 24 }
+          ];
+
+      title.textContent = "Compare Cancellation Slabs";
+      sub.textContent = `${data.train_number || train} ${data.train_name || ""} • ${data.class} • ${formatQuota(data.quota)} • ${pax} pax`;
+      hint.textContent = "Click any scenario to apply it to the estimator";
+      thead.innerHTML = `<tr>
+        <th>Scenario</th>
+        <th class="calc-col-hide-sm">Deducted</th>
+        <th>Back %</th>
+        <th>Net Refund</th>
+      </tr>`;
+      tbody.innerHTML = `<tr><td colspan="4" style="text-align:center;color:var(--muted);">Calculating scenarios…</td></tr>`;
+
+      const rows = await Promise.all(
+        scenarios.map(async (sc) => {
+          const res = await STATIC.calculateRefund({
+            train: data.train_number || train,
+            from: data.from_station,
+            to: data.to_station,
+            class: data.class,
+            quota: data.quota,
+            status: sc.status,
+            hours: sc.hours,
+            pax,
+            payment_method: $("refund-payment").value,
+            pmode: $("refund-pmode").value,
+            gateway: $("refund-gateway").value
+          });
+          return { sc, res };
+        })
+      );
+
+      tbody.innerHTML = rows
+        .map(({ sc, res }) => {
+          if (!res || res.error) return "";
+          const paid = Number(res.total_paid || 0);
+          const net = Number(res.net_refund_total || 0);
+          const ded = Number(res.total_deducted ?? paid - net);
+          const pct = paid > 0 ? Math.round((net / paid) * 100) : 0;
+          return `<tr data-sc-status="${esc(sc.status)}" data-sc-hours="${sc.hours}">
+            <td style="font-weight:600;color:var(--ink);">${esc(sc.label)}</td>
+            <td class="calc-col-hide-sm" style="color:var(--red);">−${inrFmt(ded, true)}</td>
+            <td>${pct}%</td>
+            <td style="font-weight:700;color:${net > 0 ? "var(--green)" : "var(--red)"};">${inrFmt(net)}</td>
+          </tr>`;
+        })
+        .join("");
+
+      tbody.querySelectorAll("[data-sc-status]").forEach((row) => {
+        row.addEventListener("click", () => {
+          $("refund-status").value = row.dataset.scStatus;
+          syncRefundHours(row.dataset.scHours);
+          syncCalcBadges("refund");
+          closeCompareModal();
+          calculateRefund(null, { silentEmpty: true });
+        });
+      });
+    }
+  }
+
+  async function updateRefundDecayUI(currentData) {
+    const grid = $("refund-decay-grid");
+    const slider = $("refund-hours-range");
+    const scale = $("refund-slider-scale");
+    const jumpRow = $("refund-jump-row");
+    const alertEl = $("refund-cliff-alert");
+    if (!grid || !slider || !alertEl) return;
+
+    const trainData = calcUi.loadedTrainData.refund;
+    const cls = $("refund-class")?.value || "";
+    const quota = $("refund-quota")?.value || "GN";
+    const status = $("refund-status")?.value || "confirmed";
+    const hrs = Math.max(0, Number($("refund-hours")?.value) || 0);
+    const gsr = isGsr41eTrain(trainData, cls);
+
+    slider.classList.toggle("is-gsr41e", gsr);
+    grid.classList.toggle("is-gsr41e", gsr);
+
+    if (scale) {
+      scale.innerHTML = gsr
+        ? `<span>0h · No Refund</span><span>8h · 50% base</span><span>72h+ · 25% base</span><span>120h</span>`
+        : `<span>0h · No Refund</span><span>8h · 50%</span><span>24h · 25%</span><span>72h+ · Flat</span><span>120h</span>`;
+    }
+
+    if (jumpRow) {
+      const chips = gsr
+        ? [
+            [96, "96h · 25%"],
+            [36, "36h · 50%"],
+            [4, "4h · Cutoff"]
+          ]
+        : [
+            [96, "96h · Safe"],
+            [48, "48h · 25% Slab"],
+            [16, "16h · 50% Slab"],
+            [4, "4h · Cutoff"]
+          ];
+      jumpRow.innerHTML = chips
+        .map(([hVal, text]) => {
+          const active = gsr
+            ? (hVal === 4 && hrs < 8) || (hVal === 36 && hrs >= 8 && hrs < 72) || (hVal === 96 && hrs >= 72)
+            : (hVal === 4 && hrs < 8) || (hVal === 16 && hrs >= 8 && hrs < 24) || (hVal === 48 && hrs >= 24 && hrs < 72) || (hVal === 96 && hrs >= 72);
+          return `<button type="button" class="jump-chip cliff-preset${active ? " is-active" : ""}" data-hours="${hVal}">${text}</button>`;
+        })
+        .join("");
+      jumpRow.querySelectorAll(".cliff-preset").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          syncRefundHours(btn.dataset.hours);
+          scheduleAutoCalc("refund", 20);
+        });
+      });
+    }
+
+    const fromCode = $("refund-from")?.value || "";
+    const toCode = $("refund-to")?.value || "";
+    const trainNum = extractTrainNumber($("refund-train")?.value || "");
+    if (!trainNum || !fromCode || !toCode || !cls) {
+      grid.innerHTML = "";
+      alertEl.className = "calc-cliff-alert";
+      alertEl.textContent = "Select a train, route, and class to preview exact rupee refunds across cancellation cliffs.";
+      return;
+    }
+
+    const windows = gsr
+      ? [
+          { label: "72h+", sub: "25% base fee", snap: 96, color: "#F59E0B", active: hrs >= 72 },
+          { label: "8–72h", sub: "50% base fee", snap: 36, color: "#F97316", active: hrs >= 8 && hrs < 72 },
+          { label: "<8h", sub: "No refund", snap: 4, color: "#EF4444", active: hrs < 8 }
+        ]
+      : [
+          { label: "72h+", sub: "Flat fee", snap: 96, color: "#10B981", active: hrs >= 72 },
+          { label: "24–72h", sub: "25% fare", snap: 48, color: "#F59E0B", active: hrs >= 24 && hrs < 72 },
+          { label: "8–24h", sub: "50% fare", snap: 16, color: "#F97316", active: hrs >= 8 && hrs < 24 },
+          { label: "<8h", sub: "No refund", snap: 4, color: "#EF4444", active: hrs < 8 }
+        ];
+
+    const token = ++calcUi.decayToken;
+    const pax = Math.max(1, parseInt($("refund-pax")?.value, 10) || 1);
+    const sims = await Promise.all(
+      windows.map(async (w) => {
+        const res = await STATIC.calculateRefund({
+          train: trainNum,
+          from: fromCode,
+          to: toCode,
+          class: cls,
+          quota,
+          status,
+          hours: w.snap,
+          pax,
+          payment_method: $("refund-payment")?.value || "upi",
+          pmode: $("refund-pmode")?.value || 2,
+          gateway: $("refund-gateway")?.value || "irctc_ipay"
+        });
+        return { w, res };
+      })
+    );
+    if (token !== calcUi.decayToken) return;
+
+    grid.innerHTML = sims
+      .map(({ w, res }) => {
+        const net = Number(res?.net_refund_total || 0);
+        const paid = Number(res?.total_paid || 0);
+        const pct = paid > 0 ? Math.round((net / paid) * 100) : 0;
+        const isCurrent = status === "confirmed" && quota === "GN" ? w.active : false;
+        return `<button type="button" class="decay-card${isCurrent ? " is-active" : ""}" data-snap-hrs="${w.snap}" style="--decay-color:${w.color}">
+          <div class="decay-card-top">
+            <span class="decay-card-window">${w.label}</span>
+            <span class="decay-dot"></span>
+          </div>
+          <span class="decay-card-sub">${w.sub}</span>
+          <span class="decay-card-amt${net <= 0 ? " is-zero" : ""}">${inrFmt(net)}</span>
+          <span class="decay-card-pct">${pct}% back</span>
+        </button>`;
+      })
+      .join("");
+
+    grid.querySelectorAll("[data-snap-hrs]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        syncRefundHours(btn.dataset.snapHrs);
+        scheduleAutoCalc("refund", 20);
+      });
+    });
+
+    const curNet = Number(currentData?.net_refund_total ?? 0);
+    if (status !== "confirmed") {
+      alertEl.className = "calc-cliff-alert is-safe";
+      alertEl.textContent = `${formatStatusShort(status)} ticket: ₹60 clerkage per pax applies until departure. Cancel before 0h to recover ${inrFmt(curNet)}.`;
+    } else if (quota === "TATKAL" || quota === "PREMIUM_TATKAL") {
+      alertEl.className = "calc-cliff-alert is-urgent";
+      alertEl.textContent = `Confirmed ${formatQuota(quota)} tickets carry ₹0 refund regardless of cancellation timing.`;
+    } else if (gsr) {
+      if (hrs >= 72) {
+        const nextNet = Number(sims[1]?.res?.net_refund_total || 0);
+        const loss = Math.max(0, Math.round(curNet - nextNet));
+        alertEl.className = "calc-cliff-alert";
+        alertEl.textContent = `G.S.R. 41(E): Cancel within ${(hrs - 72).toFixed(hrs % 1 ? 1 : 0)}h before the 72h cliff to avoid losing an extra ${inrFmt(loss)}.`;
+      } else if (hrs >= 8) {
+        alertEl.className = "calc-cliff-alert is-urgent";
+        alertEl.textContent = `G.S.R. 41(E): Cancel within ${(hrs - 8).toFixed(hrs % 1 ? 1 : 0)}h before the 8h cutoff or lose the remaining ${inrFmt(curNet)}.`;
+      } else {
+        alertEl.className = "calc-cliff-alert is-urgent";
+        alertEl.textContent = `Past the 8h cutoff — no refund is available on confirmed tickets under G.S.R. 41(E).`;
+      }
+    } else if (hrs >= 72) {
+      const nextNet = Number(sims[1]?.res?.net_refund_total || 0);
+      const loss = Math.max(0, Math.round(curNet - nextNet));
+      alertEl.className = "calc-cliff-alert is-safe";
+      alertEl.textContent = loss > 0
+        ? `Safest 72h+ flat-fee window. Cancel within ${(hrs - 72).toFixed(hrs % 1 ? 1 : 0)}h to avoid losing an extra ${inrFmt(loss)}.`
+        : `You are in the safest 72h+ flat-fee cancellation window.`;
+    } else if (hrs >= 24) {
+      const nextNet = Number(sims[2]?.res?.net_refund_total || 0);
+      const loss = Math.max(0, Math.round(curNet - nextNet));
+      alertEl.className = "calc-cliff-alert";
+      alertEl.textContent = `Cancel within ${(hrs - 24).toFixed(hrs % 1 ? 1 : 0)}h before the 24h cliff to avoid losing an extra ${inrFmt(loss)}.`;
+    } else if (hrs >= 8) {
+      alertEl.className = "calc-cliff-alert is-urgent";
+      alertEl.textContent = `Urgent: Cancel within ${(hrs - 8).toFixed(hrs % 1 ? 1 : 0)}h before the 8h cutoff or lose the remaining ${inrFmt(curNet)}.`;
+    } else {
+      alertEl.className = "calc-cliff-alert is-urgent";
+      alertEl.textContent = `Past the 8h cancellation cutoff — no refund is available for confirmed tickets.`;
+    }
+  }
+
+  function bpRow(label, perVal, totalVal, opts = {}) {
+    const cls = ["bp-row", opts.extraClass || ""].filter(Boolean).join(" ");
+    const dataGrp = opts.group ? ` data-group="${opts.group}"` : "";
+    return `<div class="${cls}"${dataGrp}>
+      <div>
+        <div>${esc(label)}</div>
+        ${opts.hint ? `<div class="bp-row-hint">${esc(opts.hint)}</div>` : ""}
+      </div>
+      <div class="bp-ledger-cols">
+        ${opts.showPer ? `<span class="bp-col-per bp-row-num">${perVal === null ? "—" : esc(perVal)}</span>` : ""}
+        <span class="bp-col-tot bp-row-num">${totalVal === null ? "—" : esc(totalVal)}</span>
+      </div>
+    </div>`;
   }
 
   function renderFareStatement(container, data, train, adults, children, paymentLabel) {
+    calcUi.lastFareCtx = { data, train, adults, children, paymentLabel };
+
     const totalPax = Math.max(1, adults + children);
     const basePer = Number(data.base_fare || 0);
     const baseTotal = data.base_total != null ? Number(data.base_total) : basePer * totalPax;
@@ -705,110 +1446,184 @@
         ? Number(data.ticket_subtotal)
         : baseTotal + tatkalTotal + sfTotal + reservationTotal + gstTotal + rounding;
 
-    const convenience = Number(data.convenience_fee || 0) + Number(data.convenience_fee_gst || 0);
-    const gateway = Number(data.payment_gateway_charge || 0) + Number(data.payment_gateway_gst || 0);
-    const grandTotal = Number(data.total ?? subtotalTotal + convenience + gateway);
+    const cfee = Number(data.convenience_fee || 0);
+    const cfeeGst = Number(data.convenience_fee_gst || 0);
+    const pgFee = Number(data.payment_gateway_charge || 0);
+    const pgGst = Number(data.payment_gateway_gst || 0);
+    const onlineTotal = cfee + cfeeGst + pgFee + pgGst;
+    const grandTotal = Number(data.total ?? subtotalTotal + onlineTotal);
     const grandPer = data.total_per_pax != null ? Number(data.total_per_pax) : grandTotal / totalPax;
 
-    const paxLabel = `${adults} Adult${adults === 1 ? "" : "s"}${children > 0 ? `, ${children} Child${children === 1 ? "" : "ren"}` : ""}`;
+    const showPer = totalPax > 1;
+    const paxLabel = formatPaxLabel(adults, children);
     const perColHeader = children > 0 ? "Per pax" : "Per adult";
     const fromC = data.from_station || $("fare-from").value;
     const toC = data.to_station || $("fare-to").value;
-    const cfee = Number(data.convenience_fee || 0), cfeeGst = Number(data.convenience_fee_gst || 0);
-    const pgFee = Number(data.payment_gateway_charge || 0), pgGst = Number(data.payment_gateway_gst || 0);
+    const fromName = getRouteStop("fare", fromC)?.name || fromC;
+    const toName = getRouteStop("fare", toC)?.name || toC;
     const gwName = GWL[data.gateway] || "";
-    const other = Math.round((grandTotal - (subtotalTotal + convenience + gateway)) * 100) / 100;
-    const hasOther = Math.abs(other) > 0.009;
 
-    const parts = [
-      ["Base fare", baseTotal, "s0", "base"],
-      ["Charges", tatkalTotal + sfTotal + reservationTotal, "s1", "charges"],
-      ["GST & rounding", gstTotal + rounding, "s2", "gst"],
-      ["Online fees", convenience + gateway, "s3", "fees"]
-    ].filter((p) => p[1] > 0);
-    const mixSum = parts.reduce((s, p) => s + p[1], 0) || 1;
-    const mixColors = { s0: "var(--mix-0)", s1: "var(--mix-1)", s2: "var(--mix-2)", s3: "var(--mix-3)" };
+    // Update Season Window badge in left card
+    const seasonBox = $("fare-season-badge");
+    let seasonPillHtml = `<span class="bp-status-pill is-good">Regular fare</span>`;
+    if (data.peak_season === true) {
+      seasonPillHtml = `<span class="bp-status-pill is-peak">Peak season</span>`;
+      if (seasonBox) seasonBox.innerHTML = `<span class="calc-season-dot is-peak"></span> Peak season`;
+    } else if (data.peak_season === false) {
+      seasonPillHtml = `<span class="bp-status-pill is-good">Lean season</span>`;
+      if (seasonBox) seasonBox.innerHTML = `<span class="calc-season-dot is-lean"></span> Lean season`;
+    } else if (data.has_peak_lean && data.lean_base_fare != null && data.lean_base_fare < basePer) {
+      seasonPillHtml = `<span class="bp-status-pill is-good">Lean ${inrFmt(data.lean_base_fare)}</span>`;
+      if (seasonBox) seasonBox.innerHTML = `<span class="calc-season-dot is-regular"></span> Peak/Lean varies`;
+    } else if (seasonBox) {
+      seasonBox.innerHTML = `<span class="calc-season-dot is-regular"></span> Standard tariff`;
+    }
 
-    const seasonChip =
-      data.peak_season === true
-        ? `<span class="chip hot">Peak season</span>`
-        : data.peak_season === false
-        ? `<span class="chip cool">Lean season</span>`
-        : data.has_peak_lean && data.lean_base_fare != null && data.lean_base_fare < basePer
-        ? `<span class="chip cool">Lean base: ${inr(data.lean_base_fare)}/pax</span>`
-        : "";
+    const mixGt = grandTotal || 1;
+    const segs = [
+      { key: "base", label: "Base", val: baseTotal, cls: "is-base", color: "#F59E0B" },
+      { key: "charges", label: "Charges", val: tatkalTotal + sfTotal + reservationTotal, cls: "is-charges", color: "#FB923C" },
+      { key: "gst", label: "GST", val: gstTotal + Math.max(0, rounding), cls: "is-gst", color: "#38BDF8" },
+      { key: "fees", label: "Online", val: onlineTotal, cls: "is-fees", color: "#64748B" }
+    ];
 
-    const fareTiles = `<div class="bento-tiles">
-      <div class="bento-tile"><span class="bento-tile-label">Base Fare</span><span class="bento-tile-value">${inr(baseTotal)}</span></div>
-      <div class="bento-tile"><span class="bento-tile-label">Surcharges</span><span class="bento-tile-value">${inr(tatkalTotal + sfTotal + reservationTotal)}</span><span class="bento-tile-sub">Tatkal · Superfast · Resv</span></div>
-      <div class="bento-tile"><span class="bento-tile-label">GST + Round</span><span class="bento-tile-value">${inr(gstTotal + rounding)}</span></div>
-      <div class="bento-tile"><span class="bento-tile-label">Online Fees</span><span class="bento-tile-value">${inr(convenience + gateway)}</span></div>
-      <div class="bento-tile hero"><span class="bento-tile-label">Grand Total</span><span class="bento-tile-value">${inr(grandTotal)}</span><span class="bento-tile-sub">${inr(grandPer)} per ${children > 0 ? "passenger" : "adult"}</span></div>
-    </div>`;
+    const ledgerItems = [
+      { label: "Base fare", per: inrFmt(basePer), total: inrFmt(baseTotal), val: baseTotal, group: "base" },
+      { label: "Tatkal charge", per: tatkalPer ? inrFmt(tatkalPer) : null, total: tatkalTotal ? inrFmt(tatkalTotal) : null, val: tatkalTotal, group: "charges" },
+      { label: "Superfast surcharge", per: sfPer ? inrFmt(sfPer) : null, total: sfTotal ? inrFmt(sfTotal) : null, val: sfTotal, group: "charges" },
+      { label: "Reservation fee", per: reservationPer ? inrFmt(reservationPer) : null, total: reservationTotal ? inrFmt(reservationTotal) : null, val: reservationTotal, group: "charges" },
+      { label: "GST on fare (5%)", per: gstPer ? inrFmt(gstPer) : null, total: gstTotal ? inrFmt(gstTotal) : null, val: gstTotal, group: "gst" },
+      { label: "Rounding (to ₹5)", per: null, total: rounding ? inrFmt(rounding) : null, val: rounding, group: "gst" },
+      { label: "Ticket subtotal", per: inrFmt(subtotalPer), total: inrFmt(subtotalTotal), val: subtotalTotal, extraClass: "is-subtotal", fixed: true },
+      { label: "Convenience fee", per: null, total: cfee ? inrFmt(cfee) : null, val: cfee, extraClass: "is-muted", group: "fees" },
+      { label: "GST on convenience fee (18%)", per: null, total: cfeeGst ? inrFmt(cfeeGst, true) : null, val: cfeeGst, extraClass: "is-muted", group: "fees" },
+      { label: "Gateway charge", per: null, total: pgFee ? inrFmt(pgFee, true) : null, val: pgFee, extraClass: "is-muted", group: "fees" },
+      { label: "GST on gateway charge (18%)", per: null, total: pgGst ? inrFmt(pgGst, true) : null, val: pgGst, extraClass: "is-muted", group: "fees" },
+      { label: "Grand total", per: inrFmt(grandPer, true), total: inrFmt(grandTotal, true), val: grandTotal, extraClass: "is-grand", fixed: true }
+    ];
 
-    container.innerHTML = `${fareTiles}<article class="ticket fare-ticket">
-      <header class="tk-head">
-        <div class="tk-train"><b>${esc(data.train_number || train)}</b><span>${esc(data.train_name || "")}</span></div>
-        <div class="tk-route">
-          <strong>${esc(fromC)}</strong>
-          <i class="track">${data.distance_km ? `<em>${esc(data.distance_km)} km</em>` : ""}</i>
-          <strong>${esc(toC)}</strong>
+    let unusedCount = 0;
+    const rowsHtml = ledgerItems
+      .map((item) => {
+        const isZero = !item.fixed && (!item.val || Math.abs(item.val) < 0.004);
+        if (isZero) unusedCount++;
+        if (isZero && !calcUi.fareShowUnused) return "";
+        return bpRow(item.label, item.per, item.total, {
+          showPer,
+          group: item.group,
+          extraClass: isZero ? "is-zero" : item.extraClass || ""
+        });
+      })
+      .join("");
+
+    container.innerHTML = `<article class="bp-card fare-bp">
+      <div class="bp-accent-bar"></div>
+      <div class="bp-section">
+        <div class="bp-head">
+          <div class="bp-train-meta">
+            <span class="bp-train-num">${esc(data.train_number || train)}</span>
+            <span class="bp-train-name">${esc(data.train_name || "")}</span>
+          </div>
+          ${seasonPillHtml}
         </div>
-      </header>
-      <div class="tk-chips">
-        <span class="chip">${esc(data.class || $("fare-class").value || "-")}</span>
-        <span class="chip">${esc(formatQuota(data.quota || $("fare-quota").value))}</span>
-        <span class="chip">${esc(paxLabel)}</span>
-        <span class="chip">${esc(paymentLabel)}${gwName ? ` via ${esc(gwName)}` : ""}</span>
-        ${seasonChip}
+
+        <div class="bp-route">
+          <div class="bp-station">
+            <div class="bp-st-code">${esc(fromC)}</div>
+            <div class="bp-st-name">${esc(fromName)}</div>
+          </div>
+          <div class="bp-track">
+            <span class="bp-track-dot is-left"></span>
+            <span class="bp-dist-tag">${data.distance_km ? `${esc(data.distance_km)} km` : "—"}</span>
+            <span class="bp-track-dot is-right"></span>
+          </div>
+          <div class="bp-station is-end">
+            <div class="bp-st-code">${esc(toC)}</div>
+            <div class="bp-st-name">${esc(toName)}</div>
+          </div>
+        </div>
+
+        <div class="bp-chips">
+          <span class="bp-chip">${esc(data.class || $("fare-class").value || "—")}</span>
+          <span class="bp-chip">${esc(formatQuota(data.quota || $("fare-quota").value))}</span>
+          <span class="bp-chip">${esc(paxLabel)}</span>
+          <span class="bp-chip">${esc(paymentLabel)}${gwName ? ` via ${esc(gwName)}` : ""}</span>
+        </div>
+
+        <div class="bp-hero-fare">
+          <div class="bp-hero-top">
+            <div>
+              <div class="bp-hero-label">Grand Total</div>
+              <div class="bp-hero-value">${inrFmt(grandTotal, true)}</div>
+            </div>
+            <div class="bp-hero-sub">${inrFmt(grandPer, true)} / ${children > 0 ? "pax avg" : "adult"}</div>
+          </div>
+          <div class="bp-bar-track" role="img" aria-label="Fare composition">
+            ${segs
+              .filter((s) => s.val > 0)
+              .map((s) => `<span class="bp-bar-seg ${s.cls}" data-hl="${s.key}" style="width:${((s.val / mixGt) * 100).toFixed(2)}%" title="${esc(s.label)}: ${inrFmt(s.val, true)}"></span>`)
+              .join("")}
+          </div>
+          <div class="bp-bar-legend">
+            ${segs
+              .map((s) => `<span class="bp-leg-item"><span class="bp-leg-dot" style="background:${s.color}"></span>${s.label} ${((s.val / mixGt) * 100).toFixed(1)}%</span>`)
+              .join("")}
+          </div>
+        </div>
       </div>
-      <div class="tk-total">
-        <div><small>Total to pay</small><strong>${inr(grandTotal)}</strong></div>
-        <span>${inr(grandPer)} per ${children > 0 ? "passenger" : "adult"}</span>
+
+      <div class="bp-divider" aria-hidden="true"><span class="bp-divider-line"></span></div>
+
+      <div class="bp-section" style="padding-top:10px;">
+        <div class="bp-ledger-head">
+          <span>Component</span>
+          <div class="bp-ledger-cols">
+            ${showPer ? `<span class="bp-col-per">${esc(perColHeader)}</span>` : ""}
+            <span class="bp-col-tot">Total</span>
+          </div>
+        </div>
+        <div class="bp-ledger-list">${rowsHtml}</div>
+        ${
+          unusedCount > 0
+            ? `<button type="button" class="bp-unused-toggle" id="fare-unused-toggle">${
+                calcUi.fareShowUnused ? `Hide unused components (${unusedCount})` : `Show all components (${unusedCount} unused)`
+              }</button>`
+            : ""
+        }
+        <div class="bp-disclaimer">Convenience and payment gateway fees are non-refundable upon cancellation. Exact IRCTC tariff estimate.</div>
       </div>
-      <div class="mix" role="img" aria-label="Fare composition">${parts
-        .map((p) => `<i class="${p[2]}" data-hl="${p[3]}" style="width:${((p[1] / mixSum) * 100).toFixed(1)}%"></i>`)
-        .join("")}</div>
-      <div class="legend">${parts
-        .map((p) => `<span style="--c:${mixColors[p[2]]}">${esc(p[0])}</span>`)
-        .join("")}</div>
-      <div class="stub"></div>
-      <div class="table-scroll">
-        <table class="statement-table">
-          <thead><tr><th align="left">Component</th><th class="stmt-num">${esc(perColHeader)}</th><th class="stmt-num">Total</th></tr></thead>
-          <tbody>
-            ${tableRow("Base fare", inr(basePer), inr(baseTotal), "", "base")}
-            ${tableRow("Tatkal charge", tatkalPer ? inr(tatkalPer) : null, tatkalTotal ? inr(tatkalTotal) : null, "", "charges")}
-            ${tableRow("Superfast surcharge", sfPer ? inr(sfPer) : null, sfTotal ? inr(sfTotal) : null, "", "charges")}
-            ${tableRow("Reservation fee", reservationPer ? inr(reservationPer) : null, reservationTotal ? inr(reservationTotal) : null, "", "charges")}
-            ${tableRow("GST on fare (5%)", gstPer ? inr(gstPer) : null, gstTotal ? inr(gstTotal) : null, "", "gst")}
-            ${tableRow("Rounding (to ₹5)", null, rounding ? inr(rounding) : null, "stmt-divider-after", "gst")}
-            ${tableRow("Ticket subtotal", inr(subtotalPer), inr(subtotalTotal), "stmt-subtotal-row")}
-            ${tableRow("Convenience fee", null, cfee ? inr(cfee) : null, "stmt-muted-row", "fees")}
-            ${tableRow("GST on convenience fee (18%)", null, cfeeGst ? inr(cfeeGst) : null, "stmt-muted-row", "fees")}
-            ${tableRow("Gateway charge", null, pgFee ? inr(pgFee) : null, "stmt-muted-row", "fees")}
-            ${tableRow("GST on gateway charge (18%)", null, pgGst ? inr(pgGst) : null, "stmt-muted-row" + (hasOther ? "" : " stmt-divider-after"), "fees")}
-            ${hasOther ? tableRow("Other charges", null, inr(other), "stmt-muted-row stmt-divider-after") : ""}
-            ${tableRow("Grand total", inr(grandPer), inr(grandTotal), "stmt-grand-row")}
-          </tbody>
-        </table>
+
+      <div class="bp-actions">
+        <button type="button" class="bp-btn" id="fare-copy-cli">Copy CLI Summary</button>
+        <button type="button" class="bp-btn is-primary" id="fare-compare-btn">Compare All Classes</button>
       </div>
-      <div class="statement-foot">Convenience and payment gateway fees are non-refundable upon cancellation.</div>
     </article>`;
 
-    container.querySelectorAll(".mix i").forEach((bar) => {
+    container.querySelectorAll(".bp-bar-seg").forEach((bar) => {
       bar.addEventListener("mouseenter", () => {
-        container.querySelectorAll(`tr[data-group="${bar.dataset.hl}"]`).forEach((r) => r.classList.add("is-highlighted"));
+        container.querySelectorAll(`.bp-row[data-group="${bar.dataset.hl}"]`).forEach((r) => r.classList.add("is-highlighted"));
       });
       bar.addEventListener("mouseleave", () => {
-        container.querySelectorAll("tr.is-highlighted").forEach((r) => r.classList.remove("is-highlighted"));
+        container.querySelectorAll(".bp-row.is-highlighted").forEach((r) => r.classList.remove("is-highlighted"));
       });
     });
+
+    $("fare-unused-toggle")?.addEventListener("click", () => {
+      calcUi.fareShowUnused = !calcUi.fareShowUnused;
+      renderFareStatement(container, data, train, adults, children, paymentLabel);
+    });
+    $("fare-copy-cli")?.addEventListener("click", () => {
+      copySummaryText(buildFareCliSummary(calcUi.lastFareCtx), "Copied fare CLI summary!");
+    });
+    $("fare-compare-btn")?.addEventListener("click", (e) => openCompareModal("fare", e.currentTarget));
   }
 
   function renderRefundStatement(container, data, train, hrs, pax) {
+    calcUi.lastRefundCtx = { data, train, hrs, pax };
+
     const breakdown = data.breakdown || {};
     const count = Math.max(1, Number(data.num_passengers || pax || 1));
+    const showPer = count > 1;
     const bf = Number(breakdown.base_fare ?? data.base_fare ?? 0);
     const tatkal = Number(breakdown.tatkal_charge || 0);
     const superfast = Number(breakdown.superfast_surcharge || 0);
@@ -839,66 +1654,174 @@
 
     const netPer = Number(data.net_refund_per_pax || 0);
     const netTotal = Number(data.net_refund_total ?? netPer * count);
-    const refundPercent = totalPaid > 0 ? Math.max(0, Math.min(100, (netTotal / totalPaid) * 100)) : 0;
+    const refundPct = totalPaid > 0 ? Math.max(0, Math.min(100, (netTotal / totalPaid) * 100)) : 0;
+    const ticketDed = Math.max(0, cancelTotal + cancelGstTotal + forfeitedTotal);
+    const barTotal = totalPaid || 1;
+    const pRefund = (netTotal / barTotal) * 100;
+    const pCancel = (ticketDed / barTotal) * 100;
+    const pOnline = (nonRefund / barTotal) * 100;
+
+    const circ = 163.36;
+    const ringOffset = circ - (refundPct / 100) * circ;
+    const ringColor = refundPct >= 50 ? "#10B981" : refundPct > 0 ? "#F59E0B" : "#EF4444";
 
     const hrsDisplay = `${hrs}h`;
     const rFrom = data.from_station || $("refund-from").value;
     const rTo = data.to_station || $("refund-to").value;
-    const bCf = Number(breakdown.convenience_fee || 0), bCfGst = Number(breakdown.convenience_fee_gst || 0);
-    const bPg = Number(breakdown.payment_gateway_charge || 0), bPgGst = Number(breakdown.payment_gateway_gst || 0);
+    const rFromName = getRouteStop("refund", rFrom)?.name || rFrom;
+    const rToName = getRouteStop("refund", rTo)?.name || rTo;
+    const dist = getRouteDistance("refund", rFrom, rTo);
+    const bCf = Number(breakdown.convenience_fee || 0),
+      bCfGst = Number(breakdown.convenience_fee_gst || 0);
+    const bPg = Number(breakdown.payment_gateway_charge || 0),
+      bPgGst = Number(breakdown.payment_gateway_gst || 0);
+    const stShort = formatStatusShort(data.status || $("refund-status").value);
+    const feePill = $("refund-fee-pill");
+    if (feePill) feePill.textContent = `${inrFmt(nonRefund, true)} non-refundable`;
 
-    const refundTiles = `<div class="bento-tiles">
-      <div class="bento-tile"><span class="bento-tile-label">Total Paid</span><span class="bento-tile-value">${inr(totalPaid)}</span></div>
-      <div class="bento-tile"><span class="bento-tile-label">Deducted</span><span class="bento-tile-value">−${inr(totalDeducted)}</span><span class="bento-tile-sub">Cancellation + online fees</span></div>
-      <div class="bento-tile"><span class="bento-tile-label">Recovery Rate</span><span class="bento-tile-value">${refundPercent.toFixed(0)}%</span></div>
-      <div class="bento-tile hero"><span class="bento-tile-label">Net Refund</span><span class="bento-tile-value">${inr(netTotal)}</span><span class="bento-tile-sub">${inr(netPer)} per passenger</span></div>
-    </div>`;
+    const origRowsHtml = calcUi.refundOriginalExpanded
+      ? `${bpRow("Base fare", inrFmt(bf), inrFmt(bf * count), { showPer })}
+         ${bpRow("Reservation / SF / Tatkal", extrasPer ? inrFmt(extrasPer) : null, extrasTotal ? inrFmt(extrasTotal) : null, { showPer })}
+         ${bpRow("GST + rounding", gst ? inrFmt(gst) : null, gstTotal ? inrFmt(gstTotal) : null, { showPer })}
+         <div class="bp-row is-muted">
+           <button type="button" class="bp-sub-toggle" id="refund-online-sub-toggle">
+             <span>Online fees (conv + gateway)</span>
+             <strong style="color:var(--accent-bright);font-family:var(--mono);">${calcUi.refundOnlineExpanded ? "−" : "+"}</strong>
+           </button>
+           <div class="bp-ledger-cols">
+             ${showPer ? `<span class="bp-col-per bp-row-num">—</span>` : ""}
+             <span class="bp-col-tot bp-row-num">${inrFmt(nonRefund, true)}</span>
+           </div>
+         </div>
+         ${
+           calcUi.refundOnlineExpanded
+             ? `<div class="bp-sub-details">
+                 <div><span>Convenience fee</span><span class="bp-row-num">${inrFmt(bCf)}</span></div>
+                 <div><span>GST on convenience (18%)</span><span class="bp-row-num">${inrFmt(bCfGst, true)}</span></div>
+                 ${bPg > 0 ? `<div><span>Gateway charge</span><span class="bp-row-num">${inrFmt(bPg, true)}</span></div>` : ""}
+                 ${bPgGst > 0 ? `<div><span>GST on gateway (18%)</span><span class="bp-row-num">${inrFmt(bPgGst, true)}</span></div>` : ""}
+               </div>`
+             : ""
+         }
+         ${bpRow("Total paid", inrFmt(totalPaidPer, true), inrFmt(totalPaid, true), { showPer, extraClass: "is-subtotal" })}`
+      : "";
 
-    container.innerHTML = `${refundTiles}<article class="ticket refund-ticket">
-      ${data.no_refund ? `<div class="no-refund-stamp">NO REFUND</div>` : ""}
-      <header class="tk-head">
-        <div class="tk-train"><b>${esc(data.train_number || train)}</b><span>${esc(data.train_name || "")}</span></div>
-        <div class="tk-route">
-          <strong>${esc(rFrom)}</strong><i class="track"></i><strong>${esc(rTo)}</strong>
+    container.innerHTML = `<article class="bp-card refund-bp">
+      <div class="bp-accent-bar is-refund"></div>
+      ${data.no_refund ? `<div class="bp-no-refund-stamp">NO REFUND</div>` : ""}
+      <div class="bp-section">
+        <div class="bp-head">
+          <div class="bp-train-meta">
+            <span class="bp-train-num">${esc(data.train_number || train)}</span>
+            <span class="bp-train-name">${esc(data.train_name || "")}</span>
+          </div>
+          <span class="bp-status-pill ${/WL|RAC/.test(stShort) ? "is-peak" : data.no_refund ? "is-hot" : "is-good"}">${esc(stShort)}</span>
         </div>
-      </header>
-      <div class="tk-chips">
-        <span class="chip">${esc(data.class || $("refund-class").value || "-")}</span>
-        <span class="chip">${esc(formatQuota(data.quota || $("refund-quota").value))}</span>
-        <span class="chip">${count} passenger${count === 1 ? "" : "s"}</span>
-        <span class="chip ${/WL|RAC/.test(formatStatusShort(data.status || $("refund-status").value)) ? "hot" : "cool"}">${esc(formatStatusShort(data.status || $("refund-status").value))}</span>
-        <span class="chip">Cancelled ${esc(hrsDisplay)} prior</span>
+
+        <div class="bp-route">
+          <div class="bp-station">
+            <div class="bp-st-code">${esc(rFrom)}</div>
+            <div class="bp-st-name">${esc(rFromName)}</div>
+          </div>
+          <div class="bp-track">
+            <span class="bp-track-dot is-left"></span>
+            <span class="bp-dist-tag">${dist ? `${dist} km` : "—"}</span>
+            <span class="bp-track-dot is-right"></span>
+          </div>
+          <div class="bp-station is-end">
+            <div class="bp-st-code">${esc(rTo)}</div>
+            <div class="bp-st-name">${esc(rToName)}</div>
+          </div>
+        </div>
+
+        <div class="bp-chips">
+          <span class="bp-chip">${esc(data.class || $("refund-class").value || "—")}</span>
+          <span class="bp-chip">${esc(formatQuota(data.quota || $("refund-quota").value))}</span>
+          <span class="bp-chip">${count} pax</span>
+          <span class="bp-chip">${esc(hrsDisplay)} prior</span>
+          ${/G\.S\.R\. 41\(E\)/.test(data.cancellation_note || "") ? `<span class="bp-chip" style="border-color:var(--accent-border);color:var(--accent-bright);">G.S.R. 41(E)</span>` : ""}
+        </div>
+
+        <div class="bp-hero-refund">
+          <div class="bp-refund-hero-main">
+            <div>
+              <div class="bp-refund-hero-label">Net Refund</div>
+              <div class="bp-refund-hero-value${netTotal <= 0 ? " is-zero" : ""}">${inrFmt(netTotal)}</div>
+              <div class="bp-refund-hero-sub">${inrFmt(netPer)} per passenger</div>
+            </div>
+            <div class="bp-ring-wrap" role="img" aria-label="${Math.round(refundPct)}% refunded">
+              <svg class="bp-ring-svg" viewBox="0 0 64 64">
+                <circle class="bp-ring-track" cx="32" cy="32" r="26"></circle>
+                <circle class="bp-ring-arc" cx="32" cy="32" r="26" stroke-dasharray="${circ}" stroke-dashoffset="${ringOffset.toFixed(2)}" style="stroke:${ringColor};"></circle>
+              </svg>
+              <div class="bp-ring-label">
+                <strong>${Math.round(refundPct)}%</strong>
+                <span>back</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bp-refund-stats">
+            <div class="bp-stat-mini"><span>Total Paid</span><strong>${inrFmt(totalPaid, true)}</strong></div>
+            <div class="bp-stat-mini"><span>Total Deducted</span><strong class="is-deduct">−${inrFmt(totalDeducted, true)}</strong></div>
+          </div>
+
+          <div class="bp-bar-track" aria-hidden="true">
+            <span class="bp-bar-seg is-refund" style="width:${pRefund.toFixed(2)}%"></span>
+            <span class="bp-bar-seg is-cancel" style="width:${pCancel.toFixed(2)}%"></span>
+            <span class="bp-bar-seg is-online" style="width:${pOnline.toFixed(2)}%"></span>
+          </div>
+          <div class="bp-bar-legend">
+            <span class="bp-leg-item"><span class="bp-leg-dot" style="background:#10B981"></span>Refund ${Math.round(pRefund)}%</span>
+            <span class="bp-leg-item"><span class="bp-leg-dot" style="background:#EF4444"></span>Cancel ${Math.round(pCancel)}%</span>
+            <span class="bp-leg-item"><span class="bp-leg-dot" style="background:#94A3B8"></span>Online ${Math.round(pOnline)}%</span>
+          </div>
+        </div>
       </div>
-      <div class="tk-total refund">
-        <div class="ring" style="--p:${refundPercent.toFixed(1)}" role="img" aria-label="${refundPercent.toFixed(1)}% refunded"><span>${refundPercent.toFixed(0)}%</span></div>
-        <div><small>Net refund payable</small><strong>${inr(netTotal)}</strong><span>of ${inr(totalPaid)} paid · ${inr(netPer)} per passenger</span></div>
+
+      <div class="bp-divider" aria-hidden="true"><span class="bp-divider-line"></span></div>
+
+      <div class="bp-section" style="padding-top:8px;">
+        <button type="button" class="bp-collapse-btn" id="refund-orig-toggle" aria-expanded="${calcUi.refundOriginalExpanded ? "true" : "false"}">
+          <span class="bp-collapse-left">
+            <span class="bp-collapse-chevron${calcUi.refundOriginalExpanded ? "" : " is-closed"}">▾</span>
+            <span>Original Payment</span>
+          </span>
+          <span class="bp-row-num" style="color:var(--ink-2);">${inrFmt(totalPaid, true)}</span>
+        </button>
+        ${origRowsHtml}
+
+        <div class="bp-section-label">Deductions at ${esc(hrsDisplay)} Before Departure</div>
+        ${bpRow("Cancellation charge", cancelPer ? `-${inrFmt(cancelPer)}` : null, cancelTotal ? `-${inrFmt(cancelTotal)}` : null, { showPer, extraClass: "is-deduct", hint: data.cancellation_note ? "" : `Applied slab at ${hrsDisplay}` })}
+        ${cancelGstTotal > 0 ? bpRow("GST on cancellation (5%)", `-${inrFmt(cancelGstPer)}`, `-${inrFmt(cancelGstTotal)}`, { showPer, extraClass: "is-deduct" }) : ""}
+        ${bpRow("Non-refundable fees", null, nonRefund ? `-${inrFmt(nonRefund, true)}` : null, { showPer, extraClass: "is-deduct" })}
+        ${forfeitedTotal > 0 ? bpRow("Forfeited Tatkal charges", `-${inrFmt(forfeitedPer)}`, `-${inrFmt(forfeitedTotal)}`, { showPer, extraClass: "is-deduct" }) : ""}
+        ${bpRow("Total deducted", `-${inrFmt(totalDeductedPer, true)}`, `-${inrFmt(totalDeducted, true)}`, { showPer, extraClass: "is-deduct-total" })}
+        ${bpRow("Net refund", inrFmt(netPer), inrFmt(netTotal), { showPer, extraClass: `is-net-refund${netTotal <= 0 ? " is-zero" : ""}` })}
+
+        ${data.cancellation_note ? `<div class="bp-note-gsr">${esc(data.cancellation_note)}</div>` : ""}
+        <div class="bp-disclaimer">Estimate only. Final refund is computed by IRCTC at the moment of cancellation.</div>
       </div>
-      ${data.cancellation_note ? `<div class="refund-note">${esc(data.cancellation_note)}</div>` : ""}
-      <div class="stub"></div>
-      <div class="table-scroll">
-        <table class="statement-table">
-          <thead><tr><th align="left">Component</th><th class="stmt-num">Per pax</th><th class="stmt-num">Total</th></tr></thead>
-          <tbody>
-            ${tableRow("Base fare", inr(bf), inr(bf * count))}
-            ${tableRow("Tatkal / superfast / reservation", extrasPer ? inr(extrasPer) : null, extrasTotal ? inr(extrasTotal) : null)}
-            ${tableRow("GST + rounding", gst ? inr(gst) : null, gstTotal ? inr(gstTotal) : null)}
-            ${tableRow("Convenience fee", null, bCf ? inr(bCf) : null, "stmt-muted-row")}
-            ${tableRow("GST on convenience fee (18%)", null, bCfGst ? inr(bCfGst) : null, "stmt-muted-row")}
-            ${tableRow("Gateway charge", null, bPg ? inr(bPg) : null, "stmt-muted-row")}
-            ${tableRow("GST on gateway charge (18%)", null, bPgGst ? inr(bPgGst) : null, "stmt-muted-row stmt-divider-after")}
-            ${tableRow("Total paid", inr(totalPaidPer), inr(totalPaid), "stmt-paid-row")}
-            <tr class="stmt-section-row"><td colspan="3">Deductions at ${esc(hrsDisplay)} before departure</td></tr>
-            ${tableRow("Cancellation charge", cancelPer ? `-${inr(cancelPer)}` : null, cancelTotal ? `-${inr(cancelTotal)}` : null, "stmt-deduction-row")}
-            ${tableRow("GST on cancellation (5%)", cancelGstPer ? `-${inr(cancelGstPer)}` : null, cancelGstTotal ? `-${inr(cancelGstTotal)}` : null, "stmt-deduction-row")}
-            ${tableRow("Non-refundable fees", null, nonRefund ? `-${inr(nonRefund)}` : null, "stmt-deduction-row")}
-            ${tableRow("Forfeited Tatkal charges", forfeitedPer ? `-${inr(forfeitedPer)}` : null, forfeitedTotal ? `-${inr(forfeitedTotal)}` : null, "stmt-deduction-row stmt-divider-after")}
-            ${tableRow("Total deducted", totalDeductedPer ? `-${inr(totalDeductedPer)}` : inr(0), totalDeducted ? `-${inr(totalDeducted)}` : inr(0), "stmt-deducted-total-row stmt-divider-after")}
-            ${tableRow("Net refund", inr(netPer), inr(netTotal), "stmt-net-refund-row")}
-          </tbody>
-        </table>
+
+      <div class="bp-actions">
+        <button type="button" class="bp-btn" id="refund-copy-cli">Copy CLI Summary</button>
+        <button type="button" class="bp-btn is-primary" id="refund-compare-btn">Compare Slabs</button>
       </div>
-      <div class="statement-foot">Estimate only. Final refund is computed by IRCTC at the moment of cancellation.</div>
     </article>`;
+
+    $("refund-orig-toggle")?.addEventListener("click", () => {
+      calcUi.refundOriginalExpanded = !calcUi.refundOriginalExpanded;
+      renderRefundStatement(container, data, train, hrs, pax);
+    });
+    $("refund-online-sub-toggle")?.addEventListener("click", () => {
+      calcUi.refundOnlineExpanded = !calcUi.refundOnlineExpanded;
+      renderRefundStatement(container, data, train, hrs, pax);
+    });
+    $("refund-copy-cli")?.addEventListener("click", () => {
+      copySummaryText(buildRefundCliSummary(calcUi.lastRefundCtx), "Copied refund CLI summary!");
+    });
+    $("refund-compare-btn")?.addEventListener("click", (e) => openCompareModal("refund", e.currentTarget));
+    updateRefundDecayUI(data);
   }
 
   /* ---------- PAYMENT CONFIGURATION ---------- */
@@ -995,16 +1918,18 @@
     const badgeEl = $("refund-hours-badge");
     const text = String(rawHours ?? "").trim();
     const num = Math.max(0, Number(text) || 0);
-    if (rangeEl && source !== "range") rangeEl.value = String(Math.min(96, num));
+    if (rangeEl && source !== "range") rangeEl.value = String(Math.min(120, num));
     if (inputEl && source !== "input") inputEl.value = String(num);
     if (badgeEl) badgeEl.textContent = `${num}h`;
+    const gsr = isGsr41eTrain(calcUi.loadedTrainData.refund, $("refund-class")?.value || "");
     document.querySelectorAll(".cliff-preset").forEach((btn) => {
       const target = Number(btn.dataset.hours);
-      const isActive =
-        (target === 4 && num < 8) ||
-        (target === 8 && num >= 8 && num < 24) ||
-        (target === 24 && num >= 24 && num < 72) ||
-        (target === 72 && num >= 72);
+      const isActive = gsr
+        ? (target === 4 && num < 8) || (target === 36 && num >= 8 && num < 72) || (target === 96 && num >= 72)
+        : (target === 4 && num < 8) ||
+          ((target === 8 || target === 16) && num >= 8 && num < 24) ||
+          ((target === 24 || target === 48) && num >= 24 && num < 72) ||
+          ((target === 72 || target === 96) && num >= 72);
       btn.classList.toggle("is-active", isActive);
     });
   }
@@ -1012,36 +1937,53 @@
   function resetTool(kind) {
     routeReqToken[kind]++;
     calcReqToken[kind]++;
+    clearTimeout(calcUi.autoTimer[kind]);
     $(`${kind}-form`)
       .querySelectorAll("input")
       .forEach((el) => {
         el.value = el.defaultValue;
       });
-    if (kind === "refund") {
-      syncRefundHours($("refund-hours")?.value ?? 48);
-    }
     ["quota", "status", "pmode"].forEach((name) => {
       const el = $(`${kind}-${name}`);
       if (el) el.value = el.options[0].value;
     });
     state[kind === "fare" ? "fareRoute" : "refundRoute"] = null;
     state.loadedTrain[kind] = "";
+    calcUi.loadedTrainData[kind] = null;
+    if (kind === "fare") {
+      calcUi.lastFareCtx = null;
+      calcUi.fareShowUnused = false;
+      const sb = $("fare-season-badge");
+      if (sb) sb.innerHTML = `<span class="calc-season-dot"></span> Standard tariff`;
+    } else {
+      calcUi.lastRefundCtx = null;
+      calcUi.refundOriginalExpanded = false;
+      calcUi.refundOnlineExpanded = false;
+      syncRefundHours($("refund-hours")?.value ?? 24);
+      const feePill = $("refund-fee-pill");
+      if (feePill) feePill.textContent = "— non-refundable";
+      updateRefundDecayUI(null);
+    }
     setOptions($(`${kind}-from`), [], "Select train first");
     setOptions($(`${kind}-to`), [], "Select from first");
     $(`${kind}-class`).innerHTML = `<option value="">Select class</option>`;
     $(`${kind}-payment`).innerHTML = "";
     $(`${kind}-gateway`).innerHTML = "";
     syncPay(kind);
+    syncCalcBadges(kind);
+    renderCalcClassTiles(kind);
     renderEmptyState(kind);
   }
 
-  async function calculateFare(event) {
-    event.preventDefault();
+  async function calculateFare(event, opts = {}) {
+    event?.preventDefault?.();
     const train = extractTrainNumber($("fare-train").value);
     const result = $("fare-result");
     if (!train || !$("fare-from").value || !$("fare-to").value || !$("fare-class").value) {
       calcReqToken.fare++;
-      result.innerHTML = `<div class="result-card error">Choose a train, from station, to station, and travel class.</div>`;
+      if (!opts.silentEmpty) {
+        result.innerHTML = `<div class="result-card error">Choose a train, from station, to station, and travel class.</div>`;
+      }
       return;
     }
 
@@ -1051,7 +1993,9 @@
     const paymentLabel = selectedOptionLabel(paymentSelect);
     const token = ++calcReqToken.fare;
 
-    result.innerHTML = `<div class="result-card loading">Calculating exact IRCTC tariff…</div>`;
+    if (!calcUi.lastFareCtx) {
+      result.innerHTML = `<article class="bp-card"><div class="bp-accent-bar"></div><div class="bp-section" style="text-align:center;color:var(--muted);padding:40px 20px;">Calculating exact IRCTC tariff…</div></article>`;
+    }
     try {
       const data = await STATIC.calculateFare({
         train,
@@ -1075,13 +2019,15 @@
     }
   }
 
-  async function calculateRefund(event) {
-    event.preventDefault();
+  async function calculateRefund(event, opts = {}) {
+    event?.preventDefault?.();
     const train = extractTrainNumber($("refund-train").value);
     const result = $("refund-result");
     if (!train || !$("refund-from").value || !$("refund-to").value || !$("refund-class").value) {
       calcReqToken.refund++;
-      result.innerHTML = `<div class="result-card error">Choose a train, route, and travel class.</div>`;
+      if (!opts.silentEmpty) {
+        result.innerHTML = `<div class="result-card error">Choose a train, route, and travel class.</div>`;
+      }
       return;
     }
 
@@ -1090,7 +2036,9 @@
     const paymentMethod = $("refund-payment")?.value || "upi";
     const token = ++calcReqToken.refund;
 
-    result.innerHTML = `<div class="result-card loading">Calculating refund deductions…</div>`;
+    if (!calcUi.lastRefundCtx) {
+      result.innerHTML = `<article class="bp-card"><div class="bp-accent-bar is-refund"></div><div class="bp-section" style="text-align:center;color:var(--muted);padding:40px 20px;">Calculating refund deductions…</div></article>`;
+    }
     try {
       const data = await STATIC.calculateRefund({
         train,
@@ -2011,6 +2959,8 @@
         $("fare-quota").value = normalizeQuotaValue(data.quota);
         $("fare-adults").value = String(Math.max(1, passengers.length));
         $("fare-children").value = "0";
+        syncCalcBadges("fare");
+        renderCalcClassTiles("fare");
         if ($("fare-from").value && $("fare-to").value && $("fare-class").value) {
           $("fare-form").requestSubmit();
         }
@@ -2028,6 +2978,8 @@
         $("refund-class").value = String(data.travel_class || "").trim().toUpperCase();
         $("refund-quota").value = normalizeQuotaValue(data.quota);
         $("refund-pax").value = String(Math.max(1, passengers.length));
+        syncCalcBadges("refund");
+        renderCalcClassTiles("refund");
         if ($("refund-from").value && $("refund-to").value && $("refund-class").value) {
           $("refund-form").requestSubmit();
         }
@@ -3266,6 +4218,8 @@
       if (dateVal) $("fare-date").value = dateVal;
       $("fare-quota").value = normalizeQuotaValue(quotaVal);
       $("fare-class").value = (train.classes || [])[0] || "";
+      syncCalcBadges("fare");
+      renderCalcClassTiles("fare");
       if ($("fare-from").value && $("fare-to").value && $("fare-class").value) {
         $("fare-form").requestSubmit();
       }
@@ -4131,27 +5085,122 @@
       const max = Number(input.max || 99);
       const next = Math.max(min, Math.min(max, (Number(input.value) || 0) + Number(btn.dataset.step)));
       input.value = String(next);
+      if (btn.dataset.target?.startsWith("fare-")) {
+        syncCalcBadges("fare");
+        scheduleAutoCalc("fare", 40);
+      } else if (btn.dataset.target?.startsWith("refund-")) {
+        syncCalcBadges("refund");
+        scheduleAutoCalc("refund", 40);
+      }
     });
   });
 
   if ($("refund-hours-range") && $("refund-hours")) {
-    $("refund-hours-range").addEventListener("input", () => syncRefundHours($("refund-hours-range").value, "range"));
-    $("refund-hours").addEventListener("input", () => syncRefundHours($("refund-hours").value, "input"));
+    $("refund-hours-range").addEventListener("input", () => {
+      syncRefundHours($("refund-hours-range").value, "range");
+      scheduleAutoCalc("refund", 50);
+    });
+    $("refund-hours").addEventListener("input", () => {
+      syncRefundHours($("refund-hours").value, "input");
+      scheduleAutoCalc("refund", 100);
+    });
     document.querySelectorAll(".cliff-preset").forEach((btn) => {
-      btn.addEventListener("click", () => syncRefundHours(btn.dataset.hours));
+      btn.addEventListener("click", () => {
+        syncRefundHours(btn.dataset.hours);
+        scheduleAutoCalc("refund", 20);
+      });
     });
     syncRefundHours($("refund-hours").value);
   }
 
   $("fare-train").addEventListener("change", () => loadTrainRoute("fare"));
   $("refund-train").addEventListener("change", () => loadTrainRoute("refund"));
-  $("fare-from").addEventListener("change", (event) => populateTo("fare", event.target.value));
-  $("refund-from").addEventListener("change", (event) => populateTo("refund", event.target.value));
+  $("fare-from").addEventListener("change", (event) => {
+    populateTo("fare", event.target.value);
+    renderCalcClassTiles("fare");
+    scheduleAutoCalc("fare", 40);
+  });
+  $("refund-from").addEventListener("change", (event) => {
+    populateTo("refund", event.target.value);
+    renderCalcClassTiles("refund");
+    scheduleAutoCalc("refund", 40);
+  });
+  $("fare-to").addEventListener("change", () => {
+    syncCalcBadges("fare");
+    renderCalcClassTiles("fare");
+    scheduleAutoCalc("fare", 40);
+  });
+  $("refund-to").addEventListener("change", () => {
+    syncCalcBadges("refund");
+    renderCalcClassTiles("refund");
+    scheduleAutoCalc("refund", 40);
+  });
+  $("fare-date")?.addEventListener("change", () => {
+    renderCalcClassTiles("fare");
+    scheduleAutoCalc("fare", 40);
+  });
+  $("fare-adults")?.addEventListener("input", () => {
+    syncCalcBadges("fare");
+    scheduleAutoCalc("fare", 120);
+  });
+  $("fare-children")?.addEventListener("input", () => {
+    syncCalcBadges("fare");
+    scheduleAutoCalc("fare", 120);
+  });
+  $("refund-pax")?.addEventListener("input", () => {
+    syncCalcBadges("refund");
+    scheduleAutoCalc("refund", 120);
+  });
+
+  $("fare-swap")?.addEventListener("click", () => swapCalcRoute("fare"));
+  $("refund-swap")?.addEventListener("click", () => swapCalcRoute("refund"));
+
+  document.querySelectorAll("[data-fare-quota]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      $("fare-quota").value = btn.dataset.fareQuota;
+      syncCalcBadges("fare");
+      renderCalcClassTiles("fare");
+      scheduleAutoCalc("fare", 20);
+    });
+  });
+  document.querySelectorAll("[data-refund-quota]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      $("refund-quota").value = btn.dataset.refundQuota;
+      syncCalcBadges("refund");
+      scheduleAutoCalc("refund", 20);
+    });
+  });
+  document.querySelectorAll("[data-refund-status]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      $("refund-status").value = btn.dataset.refundStatus;
+      syncCalcBadges("refund");
+      scheduleAutoCalc("refund", 20);
+    });
+  });
 
   ["fare", "refund"].forEach((k) => {
-    $(`${k}-pmode`).addEventListener("change", () => syncPay(k));
-    $(`${k}-payment`).addEventListener("change", () => syncPay(k));
+    $(`${k}-pmode`).addEventListener("change", () => {
+      syncPay(k);
+      scheduleAutoCalc(k, 40);
+    });
+    $(`${k}-payment`).addEventListener("change", () => {
+      syncPay(k);
+      scheduleAutoCalc(k, 40);
+    });
+    $(`${k}-gateway`).addEventListener("change", () => scheduleAutoCalc(k, 40));
     syncPay(k);
+    syncCalcBadges(k);
+  });
+
+  $("calc-compare-close")?.addEventListener("click", closeCompareModal);
+  $("calc-compare-done")?.addEventListener("click", closeCompareModal);
+  $("calc-compare-modal")?.addEventListener("click", (e) => {
+    if (e.target === $("calc-compare-modal")) closeCompareModal();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && $("calc-compare-modal") && !$("calc-compare-modal").hidden) {
+      closeCompareModal();
+    }
   });
 
   $("fare-form").addEventListener("submit", calculateFare);
