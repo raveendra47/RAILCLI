@@ -43,7 +43,7 @@ The current category files total **9,329 train records**:
 
 The repository's `fare_reference.html` still shows **9,090 trains / 11,070 stations**. The category lists now sum to 9,329 trains; the earlier station enrichment report has 10,759 unique station records. Rebuild the reference-page KPIs from the current source datasets rather than keeping hard-coded counters.
 
-The separate `data/reference/missing_active_trains.json` inventory describes 1,528 active trains missing from the timetable files, but it is a **25 November 2026 snapshot**. Do not present 1,528 as the current missing count until that list has been diffed against the 27 December dataset. Likewise, the December 22 station-enrichment summary is stale after the December 27 district/state/coordinate backfills.
+The processed category manifest reports 9,370 category memberships, 45 cross-file duplicates, and 9,329 unique trains. Those three metadata values do not reconcile arithmetically (9,370 − 45 = 9,325, not 9,329); regenerate or correct the metadata counters and expose a single canonical unique-train total. The category train files themselves total 9,329 entries in the audit snapshot.\n\nThe separate `data/reference/missing_active_trains.json` inventory describes 1,528 active trains missing from the timetable files, but it is a **25 November 2026 snapshot**. Do not present 1,528 as the current missing count until that list has been diffed against the 27 December dataset. Likewise, the December 22 station-enrichment summary is stale after the December 27 district/state/coordinate backfills.
 
 ## 2. Train-class coverage gaps
 
@@ -61,7 +61,7 @@ A scan of all current timetable classes against the fare-table routing in `src/s
 These are **unresolved train/class mappings**, not 85 confirmed purchasable classes. The next step is to verify each class against a trustworthy timetable/PRS source:
 - Jan Shatabdi EC and Superfast EC may be valid special-service classes or stale/misclassified source metadata. If valid, route the class to the correct fare table (for example, an applicable Executive tariff) only after verifying the relevant train tariff.
 - Passenger/Local CC and 3A require verification; do not silently substitute 2S or another class.
-- `VS` is the Railway Board booking code for **Non-AC Vistadome** (coach code DV), not an alias for ordinary non-AC Mail/Express. The current fare selector falls through to `Mail_Express_NonAC`; VS needs a separately verified fare method or an explicit unsupported result. Railway Board Commercial Circular 07/2021 describes the VS booking code and coach code.
+- `VS` is the Railway Board booking code for **Non-AC Vistadome** (coach code DV), not an alias for ordinary non-AC Mail/Express. The current fare selector falls through to `Mail_Express_NonAC`; VS needs a separately verified fare method or an explicit unsupported result. Railway Board Commercial Circular 07/2021 defines the VS code; the Railway Board circular archive lists CC-07 as “Defining of abbreviation as well as code for Vistadome coaches”.
 
 ## 3. Vande Bharat Sleeper: tariff and train metadata mismatch
 
@@ -101,7 +101,7 @@ The data currently has one `Amrit Bharat` category and 48 train records. The far
 - Amrit Bharat II Express;
 - special/TOD services using an Amrit Bharat rake.
 
-Source: [CC07/2026 PDF](https://rb.indianrailways.gov.in/uploads/directorate/traffic_comm/2026/CC%2007%20of%202026.pdf).
+Source: [CC07/2026 PDF (Railway Board)](https://rb.indianrailways.gov.in/uploads/directorate/traffic_comm/2026/CC%2007%20of%202026.pdf) · [Railway Board circular archive for CC07/2021 (Vistadome class codes)](https://rb.indianrailways.gov.in/public/cms/viewContents?documentMasterId=12241).
 
 ## 5. Amrit Bharat II / Vande Bharat Sleeper cancellation rules
 
