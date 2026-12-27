@@ -19,7 +19,11 @@
     "deduplicated_cross_file": 45,
     "railgrid_matched": 8240,
     "railgrid_run_days_filled": 1581,
-    "railgrid_classes_filled": 224
+    "railgrid_classes_filled": 224,
+    "zone_code_total": 9320,
+    "run_days_total": 8385,
+    "classes_total": 9322,
+    "return_train_total": 7814
   },
   "categories": {
     "Rajdhani": [

@@ -111,7 +111,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02054": {
     "train_number": "02054",
@@ -225,7 +227,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02055": {
     "train_number": "02055",
@@ -321,7 +325,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02056": {
     "train_number": "02056",
@@ -426,7 +432,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02061": {
     "train_number": "02061",
@@ -531,7 +539,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "WCR",
+    "zone_source": "origin_station"
   },
   "02062": {
     "train_number": "02062",
@@ -636,7 +646,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "WCR",
+    "zone_source": "origin_station"
   },
   "02066": {
     "train_number": "02066",
@@ -741,7 +753,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02067": {
     "train_number": "02067",
@@ -846,7 +860,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "02068": {
     "train_number": "02068",
@@ -951,7 +967,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "02069": {
     "train_number": "02069",
@@ -1101,7 +1119,9 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "zone_code": "SECR",
+    "zone_source": "origin_station"
   },
   "12021": {
     "train_number": "12021",
@@ -19430,7 +19450,9 @@
       "Mon",
       "Wed",
       "Fri"
-    ]
+    ],
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "12098": {
     "train_number": "12098",
@@ -19549,7 +19571,9 @@
       "Mon",
       "Wed",
       "Fri"
-    ]
+    ],
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "12365": {
     "train_number": "12365",
@@ -20298,7 +20322,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "zone_source": "origin_station"
   },
   "20950": {
     "train_number": "20950",

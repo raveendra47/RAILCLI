@@ -61646,7 +61646,9 @@
       "Sun"
     ],
     "return_train": "22470",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "NCR",
+    "zone_source": "origin_station"
   },
   "22470": {
     "train_number": "22470",
@@ -62416,7 +62418,9 @@
       "Sun"
     ],
     "return_train": "22469",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "22477": {
     "train_number": "22477",
@@ -73708,7 +73712,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "zone_source": "origin_station"
   },
   "26964": {
     "train_number": "26964",
@@ -73774,7 +73780,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "zone_source": "origin_station"
   },
   "27575": {
     "train_number": "27575",

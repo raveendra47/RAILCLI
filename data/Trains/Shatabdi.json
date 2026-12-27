@@ -66,7 +66,9 @@
       "EC",
       "EA",
       "EV"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02006": {
     "train_number": "02006",
@@ -135,7 +137,9 @@
       "EC",
       "EA",
       "EV"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02011": {
     "train_number": "02011",
@@ -204,7 +208,9 @@
       "EC",
       "EA",
       "EV"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02012": {
     "train_number": "02012",
@@ -273,7 +279,9 @@
       "EC",
       "EA",
       "EV"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02013": {
     "train_number": "02013",
@@ -360,7 +368,9 @@
       "EC",
       "EA",
       "EV"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02014": {
     "train_number": "02014",
@@ -447,7 +457,9 @@
       "EC",
       "EA",
       "EV"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02039": {
     "train_number": "02039",
@@ -534,7 +546,9 @@
       "EC",
       "EA",
       "EV"
-    ]
+    ],
+    "zone_code": "NER",
+    "zone_source": "origin_station"
   },
   "02040": {
     "train_number": "02040",
@@ -621,7 +635,9 @@
       "EC",
       "EA",
       "EV"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "12001": {
     "train_number": "12001",
@@ -18766,7 +18782,9 @@
       "EC",
       "EA",
       "EV"
-    ]
+    ],
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "12086": {
     "train_number": "12086",
@@ -18862,7 +18880,9 @@
       "EC",
       "EA",
       "EV"
-    ]
+    ],
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "12087": {
     "train_number": "12087",

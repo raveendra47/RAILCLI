@@ -182,7 +182,9 @@
       "1A",
       "2A",
       "3A"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02432": {
     "train_number": "02432",
@@ -367,7 +369,9 @@
       "1A",
       "2A",
       "3A"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "12301": {
     "train_number": "12301",

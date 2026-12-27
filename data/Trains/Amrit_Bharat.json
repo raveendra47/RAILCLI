@@ -13410,7 +13410,9 @@
       "Wed"
     ],
     "return_train": "15674",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "SCR",
+    "zone_source": "origin_station"
   },
   "16329": {
     "train_number": "16329",
@@ -16975,7 +16977,9 @@
       "Sat"
     ],
     "return_train": "16357",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "SCR",
+    "zone_source": "origin_station"
   },
   "16597": {
     "train_number": "16597",
@@ -23825,7 +23829,9 @@
       "Tue"
     ],
     "return_train": "17066",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "SCR",
+    "zone_source": "origin_station"
   },
   "17066": {
     "train_number": "17066",
@@ -26174,7 +26180,9 @@
       "Wed"
     ],
     "return_train": "17065",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "SER",
+    "zone_source": "origin_station"
   },
   "22590": {
     "train_number": "22590",
@@ -28394,7 +28402,9 @@
       "Sun"
     ],
     "return_train": "22589",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "CR",
+    "zone_source": "origin_station"
   },
   "13065": {
     "train_number": "13065",
@@ -36660,7 +36670,9 @@
       "Sat"
     ],
     "return_train": "14664",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "14664": {
     "train_number": "14664",
@@ -39828,7 +39840,9 @@
       "Thu"
     ],
     "return_train": "14663",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "15133": {
     "train_number": "15133",
@@ -55342,7 +55356,9 @@
       "Sun"
     ],
     "return_train": "15673",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "15949": {
     "train_number": "15949",
@@ -70559,7 +70575,9 @@
       "Thu"
     ],
     "return_train": "16358",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "16598": {
     "train_number": "16598",
@@ -86600,7 +86618,9 @@
       "Sat"
     ],
     "return_train": "16620",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "16620": {
     "train_number": "16620",
@@ -89651,7 +89671,9 @@
       "Mon"
     ],
     "return_train": "16619",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "ECR",
+    "zone_source": "origin_station"
   },
   "17042": {
     "train_number": "17042",
@@ -119501,7 +119523,9 @@
       "Sun"
     ],
     "return_train": "22590",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "NER",
+    "zone_source": "origin_station"
   },
   "17041": {
     "train_number": "17041",

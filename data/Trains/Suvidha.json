@@ -310,7 +310,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "WR",
+    "zone_source": "origin_station"
   },
   "01265": {
     "train_number": "01265",
@@ -459,7 +461,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "WCR",
+    "zone_source": "origin_station"
   },
   "01266": {
     "train_number": "01266",
@@ -879,7 +883,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "WCR",
+    "zone_source": "origin_station"
   },
   "01272": {
     "train_number": "01272",
@@ -1145,7 +1151,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "WCR",
+    "zone_source": "origin_station"
   },
   "01435": {
     "train_number": "01435",
@@ -1577,7 +1585,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "KR",
+    "zone_source": "origin_station"
   },
   "01596": {
     "train_number": "01596",
@@ -1627,7 +1637,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "KR",
+    "zone_source": "origin_station"
   },
   "01665": {
     "train_number": "01665",
@@ -2491,7 +2503,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "WCR",
+    "zone_source": "origin_station"
   },
   "02052": {
     "train_number": "02052",
@@ -2604,7 +2618,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "WCR",
+    "zone_source": "origin_station"
   },
   "02129": {
     "train_number": "02129",
@@ -2834,7 +2850,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "CR",
+    "zone_source": "origin_station"
   },
   "02147": {
     "train_number": "02147",
@@ -2911,7 +2929,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "CR",
+    "zone_source": "origin_station"
   },
   "02148": {
     "train_number": "02148",
@@ -2988,7 +3008,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "CR",
+    "zone_source": "origin_station"
   },
   "02217": {
     "train_number": "02217",
@@ -3083,7 +3105,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02218": {
     "train_number": "02218",
@@ -3178,7 +3202,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02219": {
     "train_number": "02219",
@@ -3291,7 +3317,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NER",
+    "zone_source": "origin_station"
   },
   "02220": {
     "train_number": "02220",
@@ -3404,7 +3432,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02229": {
     "train_number": "02229",
@@ -3499,7 +3529,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NER",
+    "zone_source": "origin_station"
   },
   "02230": {
     "train_number": "02230",
@@ -3603,7 +3635,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02346": {
     "train_number": "02346",
@@ -3743,7 +3777,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "02445": {
     "train_number": "02445",
@@ -3856,7 +3892,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02446": {
     "train_number": "02446",
@@ -3969,7 +4007,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02469": {
     "train_number": "02469",
@@ -4154,7 +4194,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "CR",
+    "zone_source": "origin_station"
   },
   "02470": {
     "train_number": "02470",
@@ -4330,7 +4372,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "ER",
+    "zone_source": "origin_station"
   },
   "02563": {
     "train_number": "02563",
@@ -4988,7 +5032,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NER",
+    "zone_source": "origin_station"
   },
   "02588": {
     "train_number": "02588",
@@ -5164,7 +5210,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02601": {
     "train_number": "02601",
@@ -5457,7 +5505,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02602": {
     "train_number": "02602",
@@ -5759,7 +5809,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02606": {
     "train_number": "02606",
@@ -5890,7 +5942,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02607": {
     "train_number": "02607",
@@ -6024,7 +6078,9 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02608": {
     "train_number": "02608",
@@ -6155,7 +6211,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SWR",
+    "zone_source": "origin_station"
   },
   "02613": {
     "train_number": "02613",
@@ -6205,7 +6263,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02614": {
     "train_number": "02614",
@@ -6255,7 +6315,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02615": {
     "train_number": "02615",
@@ -6602,7 +6664,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02623": {
     "train_number": "02623",
@@ -6805,7 +6869,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02624": {
     "train_number": "02624",
@@ -7017,7 +7083,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02627": {
     "train_number": "02627",
@@ -7139,7 +7207,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02628": {
     "train_number": "02628",
@@ -7261,7 +7331,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02633": {
     "train_number": "02633",
@@ -7410,7 +7482,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02634": {
     "train_number": "02634",
@@ -7586,7 +7660,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02635": {
     "train_number": "02635",
@@ -7699,7 +7775,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02636": {
     "train_number": "02636",
@@ -7821,7 +7899,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02637": {
     "train_number": "02637",
@@ -7925,7 +8005,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02638": {
     "train_number": "02638",
@@ -8047,7 +8129,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02639": {
     "train_number": "02639",
@@ -8277,7 +8361,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02640": {
     "train_number": "02640",
@@ -8516,7 +8602,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02649": {
     "train_number": "02649",
@@ -8638,7 +8726,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02722": {
     "train_number": "02722",
@@ -9012,7 +9102,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "02747": {
     "train_number": "02747",
@@ -9161,7 +9253,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SCR",
+    "zone_source": "origin_station"
   },
   "02748": {
     "train_number": "02748",
@@ -9310,7 +9404,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SCR",
+    "zone_source": "origin_station"
   },
   "02749": {
     "train_number": "02749",
@@ -9477,7 +9573,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SCR",
+    "zone_source": "origin_station"
   },
   "02750": {
     "train_number": "02750",
@@ -9644,7 +9742,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SCR",
+    "zone_source": "origin_station"
   },
   "02822": {
     "train_number": "02822",
@@ -9982,7 +10082,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "02925": {
     "train_number": "02925",
@@ -10356,7 +10458,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "WR",
+    "zone_source": "origin_station"
   },
   "03182": {
     "train_number": "03182",
@@ -10530,7 +10634,9 @@
       "Wed",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "04849": {
     "train_number": "04849",
@@ -10607,7 +10713,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "zone_source": "origin_station"
   },
   "04850": {
     "train_number": "04850",
@@ -10684,7 +10792,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "zone_source": "origin_station"
   },
   "04851": {
     "train_number": "04851",
@@ -10896,7 +11006,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "zone_source": "origin_station"
   },
   "04852": {
     "train_number": "04852",
@@ -11126,7 +11238,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "zone_source": "origin_station"
   },
   "04879": {
     "train_number": "04879",
@@ -11221,7 +11335,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NWR",
+    "zone_source": "origin_station"
   },
   "05013": {
     "train_number": "05013",
@@ -11579,7 +11695,7 @@
       "SL"
     ],
     "run_days": [
-      "Thu"
+      "Sat"
     ],
     "zone_code": "NER",
     "return_train": "05014",
@@ -11840,7 +11956,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NER",
+    "zone_source": "origin_station"
   },
   "05122": {
     "train_number": "05122",
@@ -12097,7 +12215,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NER",
+    "zone_source": "origin_station"
   },
   "05311": {
     "train_number": "05311",
@@ -12201,7 +12321,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NER",
+    "zone_source": "origin_station"
   },
   "05312": {
     "train_number": "05312",
@@ -12278,7 +12400,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NER",
+    "zone_source": "origin_station"
   },
   "05909": {
     "train_number": "05909",
@@ -13039,7 +13163,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "06269": {
     "train_number": "06269",
@@ -13197,7 +13323,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "zone_source": "origin_station"
   },
   "06270": {
     "train_number": "06270",
@@ -13355,7 +13483,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "zone_source": "origin_station"
   },
   "06525": {
     "train_number": "06525",
@@ -13980,7 +14110,9 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "NFR",
+    "zone_source": "origin_station"
   },
   "07030": {
     "train_number": "07030",
@@ -14321,7 +14453,9 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "SCR",
+    "zone_source": "origin_station"
   },
   "07816": {
     "train_number": "07816",
@@ -14542,7 +14676,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SECR",
+    "zone_source": "origin_station"
   },
   "09165": {
     "train_number": "09165",
@@ -15074,7 +15210,9 @@
       "Mon"
     ],
     "return_train": "09166",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "WR",
+    "zone_source": "origin_station"
   },
   "09167": {
     "train_number": "09167",
@@ -15496,7 +15634,9 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "zone_source": "origin_station"
   },
   "09261": {
     "train_number": "09261",
@@ -15780,7 +15920,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SR",
+    "zone_source": "origin_station"
   },
   "09451": {
     "train_number": "09451",
@@ -17107,7 +17249,9 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "WCR",
+    "zone_source": "origin_station"
   },
   "11754": {
     "train_number": "11754",

@@ -208,7 +208,9 @@
     "classes": [
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "SCR",
+    "zone_source": "origin_station"
   },
   "02752": {
     "train_number": "02752",
@@ -419,7 +421,9 @@
     "classes": [
       "3A",
       "SL"
-    ]
+    ],
+    "zone_code": "NR",
+    "zone_source": "origin_station"
   },
   "04651": {
     "train_number": "04651",
@@ -50705,7 +50709,9 @@
       "Sun"
     ],
     "return_train": "17440",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "SCR",
+    "zone_source": "origin_station"
   },
   "17440": {
     "train_number": "17440",
@@ -52001,7 +52007,9 @@
       "Mon"
     ],
     "return_train": "17439",
-    "train_status": "ACTIVE"
+    "train_status": "ACTIVE",
+    "zone_code": "ECOR",
+    "zone_source": "origin_station"
   },
   "19091": {
     "train_number": "19091",
