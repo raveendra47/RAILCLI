@@ -1,6 +1,7 @@
 import math
 import os
 import shutil
+import sys
 
 from rich.panel import Panel
 from rich.text import Text
@@ -427,6 +428,155 @@ def _render_outline(result, width=None, height=None):
     return text, cols, rows
 
 
+_SIXEL_PALETTE = [
+    (0, 0, 0),          # 0 black background
+    (232, 228, 216),    # 1 ink (borders)
+    (138, 133, 120),    # 2 dim grey (state lines, small stations)
+    (184, 178, 159),    # 3 mid grey (anti-alias / stations)
+    (255, 255, 255),    # 4 white (junctions, metros, legend)
+    (255, 209, 102),    # 5 yellow (train highlight)
+]
+
+
+def render_map_image(result, width_px=1400, height_px=850):
+    """Render the map to a PIL Image (supersampled, then downscaled) for sixel output."""
+    from PIL import Image, ImageDraw, ImageFont
+
+    nodes = {n["code"]: n for n in result.get("nodes", [])}
+    edges = [tuple(e) for e in result.get("edges", [])]
+    highlight = list(result.get("highlight") or [])
+    hl_set = set(highlight)
+    hl_edges = {tuple(sorted(p)) for p in zip(highlight, highlight[1:])}
+    bounds = dict(result.get("bounds") or {})
+    lon_span = bounds.get("max_lon", 97.0) - bounds.get("min_lon", 68.0)
+    lat_span = bounds.get("max_lat", 37.0) - bounds.get("min_lat", 8.0)
+    bounds["min_lon"] = bounds.get("min_lon", 68.0) - lon_span * 0.22
+    bounds["max_lon"] = bounds.get("max_lon", 97.0) + lon_span * 0.22
+    bounds["min_lat"] = bounds.get("min_lat", 8.0) - lat_span * 0.04
+    bounds["max_lat"] = bounds.get("max_lat", 37.0) + lat_span * 0.04
+
+    mean_lat = (bounds["min_lat"] + bounds["max_lat"]) / 2.0
+    cos_lat = max(0.2, math.cos(math.radians(mean_lat)))
+    lon_span_p = max(0.01, (bounds["max_lon"] - bounds["min_lon"]) * cos_lat)
+    lat_span_p = max(0.01, bounds["max_lat"] - bounds["min_lat"])
+    scale = min(width_px / lon_span_p, height_px / lat_span_p)
+    ox = (width_px - lon_span_p * scale) / 2.0
+    oy = (height_px - lat_span_p * scale) / 2.0
+
+    def px(lat, lon):
+        return (ox + (lon - bounds["min_lon"]) * cos_lat * scale,
+                oy + (bounds["max_lat"] - lat) * scale)
+
+    SS = 2
+    img = Image.new("RGB", (width_px * SS, height_px * SS), (0, 0, 0))
+    draw = ImageDraw.Draw(img)
+
+    def sxy(lat, lon):
+        x, y = px(lat, lon)
+        return (x * SS, y * SS)
+
+    ink = _SIXEL_PALETTE[1]
+    dim_grey = _SIXEL_PALETTE[2]
+    # state boundaries (all rings, joint="curve" for smooth joins)
+    for feat in _get_state_features():
+        for poly in _feature_polys(feat.get("geometry") or {}):
+            for ring in poly:
+                pts = [sxy(lat, lon) for lon, lat in _smooth_ring(ring, iterations=1)]
+                if len(pts) > 1:
+                    draw.line(pts, fill=dim_grey, width=max(1, SS), joint="curve")
+
+    # highlighted train route
+    if highlight:
+        route_pts = [sxy(nodes[c]["lat"], nodes[c]["lon"]) for c in highlight if c in nodes]
+        if len(route_pts) > 1:
+            draw.line(route_pts, fill=_SIXEL_PALETTE[5], width=max(2, 2 * SS), joint="curve")
+
+    # station dots
+    r_junction = max(2.0, height_px / 300.0) * SS
+    r_plain = max(1.2, height_px / 600.0) * SS
+    for code, n in nodes.items():
+        x, y = sxy(n["lat"], n["lon"])
+        if code in hl_set:
+            r, col = r_junction, _SIXEL_PALETTE[5]
+        elif (n.get("trains_passing") or 0) >= 50:
+            r, col = r_junction, _SIXEL_PALETTE[4]
+        else:
+            r, col = r_plain, _SIXEL_PALETTE[3]
+        draw.ellipse([x - r, y - r, x + r, y + r], fill=col)
+
+    def _font(size):
+        try:
+            return ImageFont.load_default(size=max(8, int(size)))
+        except TypeError:
+            return ImageFont.load_default()
+
+    metro_r = max(5.0, height_px / 90.0) * SS
+    metro_font = _font(height_px * 0.032 * SS)
+    for metro in _METROS:
+        code, name, is_cap, side = metro[:4]
+        dy = metro[4] if len(metro) > 4 else 0
+        if code not in nodes:
+            continue
+        n = nodes[code]
+        x, y = sxy(n["lat"], n["lon"])
+        draw.ellipse([x - metro_r, y - metro_r, x + metro_r, y + metro_r],
+                     outline=(255, 255, 255), width=max(1, SS))
+        label = f"[{code}] {name} ({'*' if is_cap else 'o'})"
+        ly = y + dy * SS * 10
+        if side == "left":
+            draw.text((x - metro_r - 8 * SS, ly), label, fill=(255, 255, 255), font=metro_font, anchor="rm")
+        else:
+            draw.text((x + metro_r + 8 * SS, ly), label, fill=(255, 255, 255), font=metro_font, anchor="lm")
+
+    # legend box (bottom-left) + north arrow (top-left), in final-pixel coordinates
+    small_font = _font(height_px * 0.028 * SS)
+    lw, lh = width_px * 0.17, height_px * 0.17
+    lx0, ly0 = 10 * SS, (height_px - lh) * SS - 10 * SS
+    lx1, ly1 = lx0 + lw * SS, ly0 + lh * SS
+    draw.rectangle([lx0, ly0, lx1, ly1], outline=_SIXEL_PALETTE[4], width=max(1, SS))
+    draw.text(((lx0 + lx1) / 2, ly0), "LEGEND", fill=_SIXEL_PALETTE[4], font=small_font, anchor="mm")
+    line_h = (lh * SS) / 7.0
+    for i, line in enumerate(_LEGEND_LINES):
+        draw.text((lx0 + 10 * SS, ly0 + line_h * (i + 1.4)), line, fill=_SIXEL_PALETTE[4], font=small_font)
+    nx, ny = 16 * SS, 8 * SS
+    draw.text((nx, ny), "[N]", fill=_SIXEL_PALETTE[4], font=small_font)
+    ax = nx + 14 * SS
+    draw.line([(ax, ny + 36 * SS), (ax, ny + 86 * SS)], fill=_SIXEL_PALETTE[4], width=max(1, SS))
+    draw.line([(ax - 12 * SS, ny + 62 * SS), (ax + 12 * SS, ny + 62 * SS)], fill=_SIXEL_PALETTE[4], width=max(1, SS))
+    draw.polygon([(ax, ny + 24 * SS), (ax - 7 * SS, ny + 38 * SS), (ax + 7 * SS, ny + 38 * SS)], fill=_SIXEL_PALETTE[4])
+
+    return img.resize((width_px, height_px), Image.LANCZOS)
+
+
+def encode_sixel(img):
+    """Encode an RGB PIL image as a sixel string using _SIXEL_PALETTE (no dithering)."""
+    from PIL import Image
+
+    palette_img = Image.new("P", (1, 1))
+    flat = [c for rgb in _SIXEL_PALETTE for c in rgb]
+    palette_img.putpalette(flat + [0] * (768 - len(flat)))
+    q = img.convert("RGB").quantize(palette=palette_img, dither=Image.NONE)
+    w, h = q.size
+    px = q.load()
+    out = [f'\x1bPq"1;1;{w};{h}']
+    for i, (r, g, b) in enumerate(_SIXEL_PALETTE):
+        out.append(f"#{i};2;{r * 100 // 255};{g * 100 // 255};{b * 100 // 255}")
+    for top in range(0, h, 6):
+        for idx in range(len(_SIXEL_PALETTE)):
+            row_chars = []
+            for x in range(w):
+                bits = 0
+                for bit in range(6):
+                    yy = top + bit
+                    if yy < h and px[x, yy] == idx:
+                        bits |= 1 << bit
+                row_chars.append(chr(63 + bits))
+            out.append(f"#{idx}{''.join(row_chars)}$")
+        out.append("-")
+    out.append("\x1b\\")
+    return "".join(out)
+
+
 def render_map_text(result, width=None, height=None, mode="auto", centre_code=None, style="schematic"):
     if style == "ascii":
         return _render_ascii(result, width=width, height=height)
@@ -564,7 +714,21 @@ def render_map_text(result, width=None, height=None, mode="auto", centre_code=No
     return text, cols, rows
 
 
+def print_sixel_map(result, title="Indian Railways Network", width_px=1400, height_px=850):
+    img = render_map_image(result, width_px=width_px, height_px=height_px)
+    sys.stdout.write(encode_sixel(img) + "\n")
+    sys.stdout.flush()
+    _rich_console.print(
+        f"[dim]{title} · sixel {width_px}×{height_px}px · "
+        f"{result.get('node_count', len(result.get('nodes', [])))} stations · "
+        f"{result.get('edge_count', 0)} segments[/dim]"
+    )
+
+
 def print_map(result, title="Indian Railways Network", width=None, height=None, mode="auto", centre_code=None, style="schematic"):
+    if style == "sixel":
+        print_sixel_map(result, title=title, width_px=width or 1400, height_px=height or 850)
+        return
     text, cols, rows = render_map_text(result, width=width, height=height, mode=mode, centre_code=centre_code, style=style)
     nodes = result.get("nodes", [])
     zones_present = sorted({n["zone"] for n in nodes if n.get("zone")})

@@ -6,6 +6,7 @@ cloudscraper==1.2.71
 beautifulsoup4==4.12.3
 lxml==6.0.2
 colorama==0.4.6
+Pillow==13.0.0  # sixel map rendering only (lazy-imported by display/map.py)
 
 # Test runner (python -m pytest tests/)
 pytest==9.1.1

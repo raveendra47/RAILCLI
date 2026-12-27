@@ -1,10 +1,24 @@
 import json
+import os
+import shutil
+import sys
 
 from src.display.map import print_map
 from src.services.network_map import NetworkMap
 from src.services.validators import validate_station, validate_train
 
-USAGE_MAP = "Usage: python main.py map [--zone ZONE] [--state STATE] [--station CODE] [--radius KM] [--train NUMBER] [--width N] [--height N] [--detail|--overview] [--style schematic|ascii|outline] [--json]"
+USAGE_MAP = "Usage: python main.py map [--zone ZONE] [--state STATE] [--station CODE] [--radius KM] [--train NUMBER] [--width N] [--height N] [--detail|--overview] [--style schematic|ascii|outline|sixel] [--json]  (no --style: sixel on capable terminals, else ascii)"
+
+
+def _sixel_capable():
+    if not sys.stdout.isatty():
+        return False
+    if os.environ.get("WT_SESSION"):
+        return True
+    if os.environ.get("TERM_PROGRAM", "") in ("WezTerm", "kitty", "foot", "mlterm", "ghostty"):
+        return True
+    term = os.environ.get("TERM", "")
+    return any(k in term for k in ("kitty", "wezterm", "foot", "sixel", "mlterm", "ghostty"))
 
 _VALUE_FLAGS = {"--zone", "--state", "--station", "--train", "--radius", "--width", "--height", "--style"}
 
@@ -110,10 +124,18 @@ def cli_map(args):
         print(json.dumps(result, indent=2))
         return
 
-    style = (opts.get("--style") or "schematic").strip().lower()
-    if style not in ("schematic", "ascii", "outline"):
-        print(f"Error: --style must be schematic, ascii or outline.\n{USAGE_MAP}")
+    style_raw = (opts.get("--style") or "").strip().lower()
+    if style_raw not in ("", "schematic", "ascii", "outline", "sixel"):
+        print(f"Error: --style must be schematic, ascii, outline or sixel.\n{USAGE_MAP}")
         return
+    style = style_raw or ("sixel" if _sixel_capable() else "ascii")
+    if style == "sixel":
+        if style_raw == "sixel" and not sys.stdout.isatty():
+            print("Warning: --style sixel needs a sixel-capable terminal; output contains raw escape codes.", file=sys.stderr)
+        if width is None or height is None:
+            term_w, term_h = shutil.get_terminal_size((120, 40))
+            width = width or min(1600, term_w * 10)
+            height = height or min(1000, term_h * 20)
 
     mode = "detail" if opts.get("--detail") else "overview" if opts.get("--overview") else "auto"
     parts = ["Indian Railways Network"]
