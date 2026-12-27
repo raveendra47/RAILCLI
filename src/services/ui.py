@@ -437,12 +437,11 @@ def _date_picker(title="SELECT DATE"):
 def _quota_dropdown():
     items = [
         ("GN - General", "GN"), ("TQ - Tatkal", "TQ"),
-        ("LD - Ladies", "LD"), ("SS - Senior Citizen", "SS"),
+        ("LD - Ladies", "LD"), ("SS - Lower Berth / Sr. Citizen", "SS"),
         ("PH - Physically Handicapped", "PH"), ("DP - Duty Pass", "DP"),
     ]
     result = multi_column_select("SELECT QUOTA", items, items_per_column=3)
     return result if result else "GN"
-    return r if r else "GN"
 
 
 def rounded_menu(title, choices, separator_after=None, output=None):

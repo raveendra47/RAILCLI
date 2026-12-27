@@ -39,7 +39,60 @@ def _normalize_station(code):
     return code.strip().upper()
 
 
+from datetime import datetime, timedelta
+
 _RUN_DAY_ORDER = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+
+METRO_CLUSTERS: tuple[frozenset[str], ...] = (
+    frozenset({"SBC", "YPR", "KJM", "SMVB", "BNC", "BAND", "YNK", "WFD"}),
+    frozenset({"SC", "HYB", "KCG", "LPI", "CHZ", "BMT", "FM"}),
+    frozenset({"MAS", "MS", "TBM", "PER", "AVD", "MSB"}),
+    frozenset({"NDLS", "DLI", "NZM", "ANVT", "DEC", "DEE", "GZB"}),
+    frozenset({"CSMT", "CSTM", "DR", "LTT", "BDTS", "MMCT", "BCT", "KYN", "TNA", "PNVL", "ADH"}),
+    frozenset({"HWH", "SDAH", "KOAA", "SHM", "SRC"}),
+    frozenset({"PUNE", "SVJR", "CCH", "LNL"}),
+    frozenset({"BZA", "RGM", "GNT", "TEL"}),
+)
+
+_METRO_LOOKUP: dict[str, frozenset[str]] = {
+    code: cluster for cluster in METRO_CLUSTERS for code in cluster
+}
+
+
+def is_halting_stop(route: list[dict], idx: int) -> bool:
+    """Return True if stop is an endpoint or has a distinct arrival/departure (non pass-through)."""
+    if not route or idx < 0 or idx >= len(route):
+        return False
+    if idx == 0 or idx == len(route) - 1:
+        return True
+    stop = route[idx]
+    arr = re.sub(r"\s+", " ", str(stop.get("arrival") or "")).strip()
+    dep = re.sub(r"\s+", " ", str(stop.get("departure") or "")).strip()
+    if not arr or not dep or arr in ("-", "SRC", "DSTN") or dep in ("-", "SRC", "DSTN"):
+        return False
+    return arr != dep
+
+
+def _runs_on_date(run_days, iso_date: str | None, day_offset: int = 0) -> bool:
+    """Return True if train runs on iso_date + day_offset (or if run_days is unknown)."""
+    if not iso_date or not run_days:
+        return True
+    try:
+        dt = datetime.strptime(str(iso_date).strip()[:10], "%Y-%m-%d").date() + timedelta(days=day_offset)
+    except ValueError:
+        return True
+    wd = dt.weekday()  # Mon=0 .. Sun=6
+    day_abbr = _RUN_DAY_ORDER[wd]
+    if isinstance(run_days, dict):
+        if not any(run_days.values()):
+            return True
+        return bool(run_days.get(day_abbr.upper()) or run_days.get(day_abbr))
+    if isinstance(run_days, str) and len(run_days) == 7 and set(run_days) <= {"0", "1"}:
+        return run_days[wd] == "1"
+    norm = {str(d).strip()[:3].title() for d in run_days if str(d).strip()}
+    if not norm:
+        return True
+    return day_abbr in norm
 
 
 def format_run_days(run_days) -> str:
@@ -219,6 +272,8 @@ class TrainsBetweenStations:
                     continue
                 if from_idx >= to_idx:
                     continue
+                if not is_halting_stop(route, from_idx) or not is_halting_stop(route, to_idx):
+                    continue
 
                 from_stop = route[from_idx]
                 to_stop = route[to_idx]
@@ -282,14 +337,15 @@ class TrainsBetweenStations:
         min_buffer_mins: int = 25,
         max_layover_mins: int = 720,
         max_results: int = 10,
+        date: str | None = None,
+        min_metro_buffer_mins: int = 60,
     ) -> list[dict]:
         """One-change itineraries, mirroring the web static-api finder.
 
-        Hubs must be real halts (>=2 min) on BOTH legs, except origin/
-        terminus stops. Absolute times are repaired monotonic per train so
-        inconsistent "(Day N)" suffixes cannot yield negative durations.
-        Results are deduped to one card per train pair (longest buffer wins)
-        and sorted by total duration.
+        Hubs must be real halts on BOTH legs (except origin/terminus stops).
+        Supports same-metro transfers (60m minimum buffer), dynamic 45m buffer
+        when leg1 > 800 km, optional run_days validation for `date`, common
+        classes intersection, and comfort-score deduplication per train pair.
         """
         from_stn = _normalize_station(from_station)
         to_stn = _normalize_station(to_station)
@@ -344,11 +400,13 @@ class TrainsBetweenStations:
             series_cache[tnum] = series
             return series
 
-        def halt_ok(tnum: str, route: list[dict], idx: int) -> bool:
-            if idx == 0 or idx == len(route) - 1:
+        def halt_ok(tnum: str, route: list[dict], idx_i: int) -> bool:
+            if not is_halting_stop(route, idx_i):
+                return False
+            if idx_i == 0 or idx_i == len(route) - 1:
                 return True
             ser = series_for(tnum, route)
-            arr, dep = ser["arr"][idx], ser["dep"][idx]
+            arr, dep = ser["arr"][idx_i], ser["dep"][idx_i]
             if arr is None or dep is None:
                 return True
             return dep - arr >= 2
@@ -382,7 +440,15 @@ class TrainsBetweenStations:
                     return i
             return -1
 
-        from_trains = [(n, c, t) for n, c, t in trains if first_index(t.get("route") or [], from_stn) >= 0]
+        def comfort_score(layover: int, transfer_type: str) -> float:
+            # Prefer sweet spot 45-150m; lightly penalize metro transfer and long waits.
+            base = 0.0 if 45 <= layover <= 150 else (45 - layover if layover < 45 else (layover - 150) * 0.5)
+            return base + (25.0 if transfer_type == "metro" else 0.0)
+
+        from_trains = [
+            (n, c, t) for n, c, t in trains
+            if first_index(t.get("route") or [], from_stn) >= 0 and _runs_on_date(t.get("run_days"), date, 0)
+        ]
         to_trains = [(n, c, t) for n, c, t in trains if first_index(t.get("route") or [], to_stn) >= 0]
         if not from_trains or not to_trains:
             return []
@@ -391,7 +457,7 @@ class TrainsBetweenStations:
         for tnum, actual_cat, train_data in to_trains:
             route = train_data.get("route") or []
             to_idx = first_index(route, to_stn)
-            if to_idx < 0:
+            if to_idx < 0 or not is_halting_stop(route, to_idx):
                 continue
             for h in range(to_idx):
                 hub = stop_code(route[h])
@@ -411,7 +477,7 @@ class TrainsBetweenStations:
         for tnum, actual_cat, train_data in from_trains:
             route = train_data.get("route") or []
             from_idx = first_index(route, from_stn)
-            if from_idx < 0:
+            if from_idx < 0 or not is_halting_stop(route, from_idx):
                 continue
             dep_origin_abs = series_for(tnum, route)["dep"][from_idx]
             if dep_origin_abs is None:
@@ -420,47 +486,70 @@ class TrainsBetweenStations:
                 hub = stop_code(route[h])
                 if not hub or hub == to_stn:
                     continue
-                leg2s = by_hub.get(hub)
-                if not leg2s:
-                    continue
                 arr_abs = series_for(tnum, route)["arr"][h]
                 if arr_abs is None or not halt_ok(tnum, route, h):
                     continue
-                for leg2 in leg2s:
-                    if leg2["tnum"] == tnum:
+                hub_targets = [hub]
+                cluster = _METRO_LOOKUP.get(hub)
+                if cluster:
+                    hub_targets.extend(sorted(c for c in cluster if c != hub and c in by_hub))
+                leg1_dist = abs(int(route[h].get("distance_km") or 0) - int(route[from_idx].get("distance_km") or 0))
+                day_offset = (arr_abs // 1440) - (dep_origin_abs // 1440)
+                for hub_to in hub_targets:
+                    leg2s = by_hub.get(hub_to)
+                    if not leg2s:
                         continue
-                    layover = leg2["dep_abs"] - arr_abs
-                    if layover < min_buffer_mins or layover > max_layover_mins:
-                        continue
-                    arr_dest_abs = series_for(leg2["tnum"], leg2["data"].get("route") or [])["arr"][leg2["to_idx"]]
-                    if arr_dest_abs is None:
-                        continue
-                    key = f"{tnum}|{hub}|{leg2['tnum']}"
-                    if key in seen:
-                        continue
-                    seen.add(key)
-                    leg1 = leg_view(tnum, actual_cat, train_data, from_idx, h)
-                    leg2_view = leg_view(leg2["tnum"], leg2["cat"], leg2["data"], leg2["hub_idx"], leg2["to_idx"])
-                    results.append({
-                        "hub": hub,
-                        "hub_name": route[h].get("station_name") or hub,
-                        "leg1": leg1,
-                        "leg2": leg2_view,
-                        "layover_mins": layover,
-                        "duration_mins": arr_dest_abs - dep_origin_abs,
-                        "distance_km": leg1["distance_km"] + leg2_view["distance_km"],
-                        "dep_abs": dep_origin_abs,
-                        "leg2_dep_abs": leg2["dep_abs"],
-                        "arr_abs": arr_dest_abs,
-                    })
+                    transfer_type = "same_station" if hub_to == hub else "metro"
+                    req_buf = min_metro_buffer_mins if transfer_type == "metro" else (
+                        max(min_buffer_mins, 45) if leg1_dist > 800 else min_buffer_mins
+                    )
+                    for leg2 in leg2s:
+                        if leg2["tnum"] == tnum:
+                            continue
+                        layover = leg2["dep_abs"] - arr_abs
+                        if layover < req_buf or layover > max_layover_mins:
+                            continue
+                        if not _runs_on_date(leg2["data"].get("run_days"), date, day_offset):
+                            continue
+                        arr_dest_abs = series_for(leg2["tnum"], leg2["data"].get("route") or [])["arr"][leg2["to_idx"]]
+                        if arr_dest_abs is None:
+                            continue
+                        key = f"{tnum}|{hub}|{hub_to}|{leg2['tnum']}"
+                        if key in seen:
+                            continue
+                        seen.add(key)
+                        leg1 = leg_view(tnum, actual_cat, train_data, from_idx, h)
+                        leg2_view = leg_view(leg2["tnum"], leg2["cat"], leg2["data"], leg2["hub_idx"], leg2["to_idx"])
+                        c1 = {str(c).upper() for c in (leg1.get("classes") or [])}
+                        c2 = {str(c).upper() for c in (leg2_view.get("classes") or [])}
+                        common = [c for c in (leg1.get("classes") or []) if str(c).upper() in c2] if (c1 and c2) else []
+                        results.append({
+                            "hub": hub,
+                            "hub_to": hub_to,
+                            "hub_name": route[h].get("station_name") or hub,
+                            "transfer_type": transfer_type,
+                            "common_classes": common,
+                            "leg1": leg1,
+                            "leg2": leg2_view,
+                            "layover_mins": layover,
+                            "duration_mins": arr_dest_abs - dep_origin_abs,
+                            "distance_km": leg1["distance_km"] + leg2_view["distance_km"],
+                            "dep_abs": dep_origin_abs,
+                            "leg2_dep_abs": leg2["dep_abs"],
+                            "arr_abs": arr_dest_abs,
+                            "_score": comfort_score(layover, transfer_type),
+                        })
 
         by_pair: dict[str, dict] = {}
         for r in results:
             key = f"{r['leg1']['train_number']}|{r['leg2']['train_number']}"
             prev = by_pair.get(key)
-            if prev is None or r["layover_mins"] > prev["layover_mins"] or (
-                r["layover_mins"] == prev["layover_mins"] and r["duration_mins"] < prev["duration_mins"]
+            if prev is None or r["_score"] < prev["_score"] or (
+                r["_score"] == prev["_score"] and r["duration_mins"] < prev["duration_mins"]
             ):
                 by_pair[key] = r
-        deduped = sorted(by_pair.values(), key=lambda r: (r["duration_mins"], r["dep_abs"]))
-        return deduped[:max_results]
+        deduped = []
+        for item in sorted(by_pair.values(), key=lambda r: (r["duration_mins"], r["dep_abs"]))[:max_results]:
+            item.pop("_score", None)
+            deduped.append(item)
+        return deduped

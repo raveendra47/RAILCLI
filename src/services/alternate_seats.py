@@ -11,29 +11,19 @@ from typing import Callable
 
 from src.paths import PROCESSED_DIR
 from src.services.fare import FareCalculator
-from src.services.seat_availability import SeatAvailability, _parse_date
-from src.services.train_between import TrainsBetweenStations, _parse_time_minutes
+from src.services.seat_availability import SeatAvailability, _ist_today, _parse_date
+from src.services.train_between import (
+    METRO_CLUSTERS,
+    TrainsBetweenStations,
+    _METRO_LOOKUP,
+    _parse_time_minutes,
+    is_halting_stop,
+)
 from src.utils import load_json
 
 _STATIONS_MASTER_PATH = os.path.join(PROCESSED_DIR, "stations_master.json")
 _DAY_RE = re.compile(r"\(Day\s*(\d+)\)", re.IGNORECASE)
 _NUM_RE = re.compile(r"(\d+)")
-
-# Same-metro station clusters (used even if road distance/state border differs slightly)
-METRO_CLUSTERS: tuple[frozenset[str], ...] = (
-    frozenset({"SBC", "YPR", "KJM", "SMVB", "BNC", "BAND", "YNK", "WFD"}),
-    frozenset({"SC", "HYB", "KCG", "LPI", "CHZ", "BMT", "FM"}),
-    frozenset({"MAS", "MS", "TBM", "PER", "AVD", "MSB"}),
-    frozenset({"NDLS", "DLI", "NZM", "ANVT", "DEC", "DEE", "GZB"}),
-    frozenset({"CSMT", "CSTM", "DR", "LTT", "BDTS", "MMCT", "BCT", "KYN", "TNA", "PNVL", "ADH"}),
-    frozenset({"HWH", "SDAH", "KOAA", "SHM", "SRC"}),
-    frozenset({"PUNE", "SVJR", "CCH", "LNL"}),
-    frozenset({"BZA", "RGM", "GNT", "TEL"}),
-)
-
-_METRO_LOOKUP: dict[str, frozenset[str]] = {
-    code: cluster for cluster in METRO_CLUSTERS for code in cluster
-}
 
 
 def _haversine_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
@@ -395,7 +385,7 @@ class AlternateSeatFinder:
             upstream_pool: list[tuple[int, int, str]] = []
             for idx in range(1, f_idx):
                 c = codes[idx]
-                if not c or c == frm or not self.stations.is_passenger(c):
+                if not c or c == frm or not self.stations.is_passenger(c) or not is_halting_stop(route, idx):
                     continue
                 upstream_pool.append((self.stations.traffic(c), idx, c))
             upstream_pool.sort(key=lambda x: (-x[0], -x[1]))
@@ -429,7 +419,7 @@ class AlternateSeatFinder:
             mid_pool: list[tuple[int, int, str]] = []
             for idx in range(f_idx + 1, t_idx):
                 c = codes[idx]
-                if not c or not self.stations.is_passenger(c):
+                if not c or not self.stations.is_passenger(c) or not is_halting_stop(route, idx):
                     continue
                 mid_pool.append((self.stations.traffic(c), idx, c))
             mid_pool.sort(key=lambda x: -x[0])
@@ -447,7 +437,7 @@ class AlternateSeatFinder:
             ext_pool: list[tuple[int, int, str]] = []
             for idx in range(t_idx + 1, len(codes)):
                 c = codes[idx]
-                if not c or c == to or not self.stations.is_passenger(c):
+                if not c or c == to or not self.stations.is_passenger(c) or not is_halting_stop(route, idx):
                     continue
                 # Slight boost for train terminus (unlocks GNWL)
                 score = self.stations.traffic(c) + (500 if idx == len(codes) - 1 else 0)
@@ -469,7 +459,7 @@ class AlternateSeatFinder:
             near_stops: list[tuple[float, int, str]] = []
             for idx in range(f_idx + 1, len(codes)):
                 c = codes[idx]
-                if c == to or not self.stations.is_passenger(c):
+                if c == to or not self.stations.is_passenger(c) or not is_halting_stop(route, idx):
                     continue
                 meta = self.stations.get(c)
                 if not meta:
@@ -520,7 +510,7 @@ class AlternateSeatFinder:
         dt = _parse_date(date_str)
         if dt is None:
             return AlternateScanResult(
-                from_station=frm, to_station=to, journey_date=date.today(),
+                from_station=frm, to_station=to, journey_date=_ist_today(),
                 quota=q, cls_filter=cls_u, error=f"Invalid date: {date_str}",
             )
 

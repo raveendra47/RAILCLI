@@ -1429,6 +1429,7 @@ test("Selective Glass UI and split-pane Fare/Refund boarding-pass hooks are wire
   assert.match(app, /function openCompareModal/);
   assert.match(app, /function buildFareCliSummary/);
   assert.match(app, /function buildRefundCliSummary/);
+  assert.doesNotMatch(app, /python main\.py (fare|refund)[^\n]*--from/);
   assert.match(app, /bp-ring-svg/);
   assert.match(app, /bp-divider-line/);
   assert.match(mobile, /\.calc-route-row/);
