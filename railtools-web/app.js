@@ -509,7 +509,8 @@
           name,
           distance: item.distance_km ?? item.distance ?? "",
           arrival: item.arrival || "",
-          departure: item.departure || ""
+          departure: item.departure || "",
+          day: item.day ?? ""
         };
       })
       .filter((item) => item.code);
@@ -1668,6 +1669,7 @@
 
       <div class="bp-actions">
         <button type="button" class="bp-btn" id="fare-copy-cli">Copy CLI Summary</button>
+        <button type="button" class="bp-btn" id="fare-ics-btn">Add Alert (.ics)</button>
         <button type="button" class="bp-btn is-primary" id="fare-compare-btn">Compare All Classes</button>
       </div>
     </article>`;
@@ -1688,6 +1690,7 @@
     $("fare-copy-cli")?.addEventListener("click", () => {
       copySummaryText(buildFareCliSummary(calcUi.lastFareCtx), "Copied fare CLI summary!");
     });
+    $("fare-ics-btn")?.addEventListener("click", (e) => openIcsAlertModal("fare", e.currentTarget));
     $("fare-compare-btn")?.addEventListener("click", (e) => openCompareModal("fare", e.currentTarget));
   }
 
@@ -1878,6 +1881,7 @@
 
       <div class="bp-actions">
         <button type="button" class="bp-btn" id="refund-copy-cli">Copy CLI Summary</button>
+        <button type="button" class="bp-btn" id="refund-ics-btn">Add Alert (.ics)</button>
         <button type="button" class="bp-btn is-primary" id="refund-compare-btn">Compare Slabs</button>
       </div>
     </article>`;
@@ -1893,6 +1897,7 @@
     $("refund-copy-cli")?.addEventListener("click", () => {
       copySummaryText(buildRefundCliSummary(calcUi.lastRefundCtx), "Copied refund CLI summary!");
     });
+    $("refund-ics-btn")?.addEventListener("click", (e) => openIcsAlertModal("refund", e.currentTarget));
     $("refund-compare-btn")?.addEventListener("click", (e) => openCompareModal("refund", e.currentTarget));
     updateRefundDecayUI(data);
   }
@@ -5317,17 +5322,291 @@
     const toInput = $("trains-to");
     [fromInput.value, toInput.value] = [toInput.value, fromInput.value];
   });
+  const ICS_FLAT_CHARGES = {
+    "1A": 240, EC: 240, EA: 240, EV: 240, "2A": 200, FC: 200,
+    "3A": 180, CC: 180, "3E": 180, SL: 120, "2S": 60
+  };
+  let activeIcsMode = "fare";
+  let activeIcsEvents = [];
+  let activeIcsReturnFocus = null;
+
+  function parseStopDayOffset(stop) {
+    if (!stop) return 0;
+    const rawDay = parseInt(String(stop.day || "").trim(), 10);
+    if (Number.isFinite(rawDay) && rawDay >= 1) return rawDay - 1;
+    const m = String(stop.departure || stop.arrival || "").match(/\(Day\s*(\d+)\)/i);
+    if (m) return Math.max(0, (parseInt(m[1], 10) || 1) - 1);
+    return 0;
+  }
+
+  function computeIcsModalState(mode, journeyDateIso) {
+    const cal = window.RailToolsCalendarAlerts;
+    if (!cal) return { title: "Calendar Alerts (.ics)", sub: "", originNote: "", events: [] };
+    const nowMs = window.RailToolsClock?.getAdjustedNowMs?.() ?? Date.now();
+
+    if (mode === "trains") {
+      const fromCode = ($("trains-from")?.value || "").trim().toUpperCase().split(/\s+/)[0] || "";
+      const toCode = ($("trains-to")?.value || "").trim().toUpperCase().split(/\s+/)[0] || "";
+      const acEv = cal.buildTatkalEvent({ fromCode, toCode, cls: "3A", journeyDateIso, originDayOffset: 0, nowMs });
+      const slEv = cal.buildTatkalEvent({ fromCode, toCode, cls: "SL", journeyDateIso, originDayOffset: 0, nowMs });
+      return {
+        title: "Tatkal Calendar Alerts (.ics)",
+        sub: [fromCode, toCode].filter(Boolean).length ? `${fromCode} → ${toCode}` : "D-1 from origin station (IST)",
+        originNote: "Times converted to UTC for calendar apps",
+        events: [acEv, slEv].filter(Boolean)
+      };
+    }
+
+    if (mode === "refund" && calcUi.lastRefundCtx) {
+      const { data, train, pax } = calcUi.lastRefundCtx;
+      const fromCode = String(data.from_station || $("refund-from")?.value || "").toUpperCase();
+      const toCode = String(data.to_station || $("refund-to")?.value || "").toUpperCase();
+      const cls = String(data.class || $("refund-class")?.value || "3A").toUpperCase();
+      const quota = String(data.quota || $("refund-quota")?.value || "GN").toUpperCase();
+      const status = String(data.ticket_status || $("refund-status")?.value || "confirmed").toLowerCase();
+      const fromStop = getRouteStop("refund", fromCode);
+      const depTime = fromStop?.departure || fromStop?.arrival || "00:00";
+      const isGsr41e = isGsr41eTrain(train, cls);
+      const baseFarePerPax = Number(data.breakdown?.base_fare ?? data.base_fare ?? 0);
+      const flatChargePerPax = ICS_FLAT_CHARGES[cls] ?? 60;
+      const events = cal.buildRefundCliffEvents({
+        trainNo: train?.train_number || data.train_number || "",
+        trainName: train?.train_name || data.train_name || "",
+        fromCode,
+        toCode,
+        cls,
+        journeyDateIso,
+        depTime,
+        isGsr41e,
+        baseFarePerPax,
+        flatChargePerPax,
+        pax: Number(data.num_passengers || pax || 1),
+        status,
+        quota,
+        nowMs
+      });
+      return {
+        title: "Refund Cutoff Alerts (.ics)",
+        sub: `${train?.train_number || ""} ${fromCode} → ${toCode} · ${cls} · ${isGsr41e ? "G.S.R. 41(E)" : "Standard rules"}`.trim(),
+        originNote: fromStop?.departure ? `Boarding dep: ${String(fromStop.departure).replace(/\s*\(Day.*\)$/i, "")} IST` : "Set departure if needed",
+        events
+      };
+    }
+
+    const fareCtx = calcUi.lastFareCtx;
+    const train = fareCtx?.train || calcUi.loadedTrainData.fare;
+    const data = fareCtx?.data || {};
+    const fromCode = String(data.from_station || $("fare-from")?.value || "").toUpperCase();
+    const toCode = String(data.to_station || $("fare-to")?.value || "").toUpperCase();
+    const cls = String(data.class || $("fare-class")?.value || "3A").toUpperCase();
+    const fromStop = getRouteStop("fare", fromCode);
+    const originDayOffset = parseStopDayOffset(fromStop);
+    const arpEv = cal.buildArpEvent({
+      trainNo: train?.train_number || data.train_number || "",
+      trainName: train?.train_name || data.train_name || "",
+      fromCode,
+      toCode,
+      cls,
+      journeyDateIso,
+      originDayOffset,
+      nowMs
+    });
+    const tqEv = cal.buildTatkalEvent({
+      trainNo: train?.train_number || data.train_number || "",
+      trainName: train?.train_name || data.train_name || "",
+      fromCode,
+      toCode,
+      cls,
+      journeyDateIso,
+      originDayOffset,
+      nowMs
+    });
+    return {
+      title: "Booking Calendar Alerts (.ics)",
+      sub: `${train?.train_number || ""} ${fromCode} → ${toCode} · ${cls}`.trim(),
+      originNote: originDayOffset > 0
+        ? `Day ${originDayOffset + 1} boarding — adjusted to origin departure`
+        : "Origin departs on journey date",
+      events: [arpEv, tqEv].filter(Boolean)
+    };
+  }
+
+  function renderIcsAlertModal() {
+    const dateInput = $("ics-journey-date");
+    const listEl = $("ics-event-list");
+    const downloadAllBtn = $("ics-download-all");
+    if (!dateInput || !listEl) return;
+
+    const info = computeIcsModalState(activeIcsMode, dateInput.value || tomorrowDateValue());
+    activeIcsEvents = info.events;
+    if ($("ics-alert-title")) $("ics-alert-title").textContent = info.title;
+    if ($("ics-alert-sub")) $("ics-alert-sub").textContent = info.sub;
+    if ($("ics-origin-note")) $("ics-origin-note").textContent = info.originNote;
+
+    const futureEvents = info.events.filter((ev) => !ev.isPast);
+    if (downloadAllBtn) {
+      downloadAllBtn.disabled = futureEvents.length === 0;
+      downloadAllBtn.textContent = futureEvents.length > 1
+        ? `Download All (${futureEvents.length})`
+        : "Download (.ics)";
+    }
+
+    if (!info.events.length) {
+      listEl.innerHTML = `<div class="ics-event-empty">No time-based cutoff alerts apply to this quota/status (e.g. Tatkal/Premium Tatkal confirmed tickets are non-refundable; RAC/WL use flat ₹60 clerkage until charting).</div>`;
+      return;
+    }
+
+    listEl.innerHTML = info.events.map((ev, idx) => `
+      <div class="ics-event-card${ev.isPast ? " is-past" : ""}">
+        <div class="ics-event-meta">
+          <div class="ics-event-title">${esc(ev.label)}${ev.isPast ? " · Already passed" : ""}</div>
+          <div class="ics-event-time">${esc(ev.istDisplay)}</div>
+          <div class="ics-event-sub">${esc(ev.description.split("\n")[1] || ev.description.split("\n")[0] || "")}</div>
+        </div>
+        <button type="button" class="bp-btn" data-ics-idx="${idx}" style="min-height:36px;padding:0 12px;"${ev.isPast ? " disabled" : ""}>
+          ${ev.isPast ? "Passed" : "Save .ics"}
+        </button>
+      </div>
+    `).join("");
+
+    listEl.querySelectorAll("[data-ics-idx]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const ev = activeIcsEvents[Number(btn.dataset.icsIdx)];
+        if (!ev || !window.RailToolsCalendarAlerts) return;
+        window.RailToolsCalendarAlerts.downloadIcs(`RailTools_${ev.id}.ics`, [ev]);
+        toast(`Saved ${ev.label} alert (.ics)`);
+      });
+    });
+  }
+
+  function openIcsAlertModal(mode, triggerEl = null) {
+    const modal = $("ics-alert-modal");
+    const dateInput = $("ics-journey-date");
+    if (!modal || !dateInput || !window.RailToolsCalendarAlerts) {
+      toast("Calendar alert module unavailable.");
+      return;
+    }
+    activeIcsMode = mode;
+    activeIcsReturnFocus = triggerEl || document.activeElement;
+    if (mode === "trains" && $("trains-date")?.value) {
+      dateInput.value = $("trains-date").value;
+    } else if (!dateInput.value) {
+      dateInput.value = tomorrowDateValue();
+    }
+    renderIcsAlertModal();
+    modal.hidden = false;
+    $("ics-alert-close")?.focus();
+  }
+
+  function closeIcsAlertModal() {
+    const modal = $("ics-alert-modal");
+    if (!modal) return;
+    modal.hidden = true;
+    if (activeIcsReturnFocus && typeof activeIcsReturnFocus.focus === "function") {
+      activeIcsReturnFocus.focus();
+    }
+    activeIcsReturnFocus = null;
+  }
+
+  $("ics-journey-date")?.addEventListener("change", renderIcsAlertModal);
+  $("ics-alert-close")?.addEventListener("click", closeIcsAlertModal);
+  $("ics-alert-done")?.addEventListener("click", closeIcsAlertModal);
+  $("ics-alert-modal")?.addEventListener("click", (e) => {
+    if (e.target === $("ics-alert-modal")) closeIcsAlertModal();
+  });
+  $("ics-download-all")?.addEventListener("click", () => {
+    const future = activeIcsEvents.filter((ev) => !ev.isPast);
+    if (!future.length || !window.RailToolsCalendarAlerts) return;
+    window.RailToolsCalendarAlerts.downloadIcs(`RailTools_${activeIcsMode}_alerts.ics`, future);
+    toast(`Saved ${future.length} calendar alert${future.length === 1 ? "" : "s"} (.ics)`);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && $("ics-alert-modal") && !$("ics-alert-modal").hidden) {
+      closeIcsAlertModal();
+    }
+  });
+
   function syncTrainsQuotaHint() {
     const hint = $("trains-quota-hint");
     if (!hint) return;
     const quota = String($("trains-quota")?.value || "GN").toUpperCase();
-    const messages = {
-      SS: "Lower Berth / Sr. Citizen (SS): Men 60+ · Women 45+ · Pregnant women (PRS counter) · max 2 eligible passengers per PNR · full fare (no concession).",
-      TQ: "Tatkal (TQ): Opens D-1 from origin station — 10:00 AM IST (AC) / 11:00 AM IST (non-AC). Online booking requires Aadhaar-verified IRCTC account + OTP."
-    };
-    const msg = messages[quota] || "";
-    hint.textContent = msg;
-    hint.hidden = !msg;
+    if (quota === "SS") {
+      hint.textContent = "Lower Berth / Sr. Citizen (SS): Men 60+ · Women 45+ · Pregnant women (PRS counter) · max 2 eligible passengers per PNR · full fare (no concession).";
+      hint.hidden = false;
+      return;
+    }
+    if (quota === "TQ") {
+      hint.innerHTML =
+        `<div class="quota-hint-row">` +
+        `<span>Tatkal (TQ): Opens D-1 from origin station — 10:00 AM IST (AC) / 11:00 AM IST (non-AC). Online booking requires Aadhaar-verified IRCTC account + OTP.</span>` +
+        `<button type="button" id="trains-tatkal-ics-btn" class="quota-hint-btn">Set Tatkal .ics</button>` +
+        `</div>`;
+      hint.hidden = false;
+      $("trains-tatkal-ics-btn")?.addEventListener("click", (e) => openIcsAlertModal("trains", e.currentTarget));
+      return;
+    }
+    hint.textContent = "";
+    hint.hidden = true;
+  }
+
+  // Option-B Tatkal strip events dispatched by flip-clock.js
+  window.addEventListener("railtools:open-tatkal", (event) => {
+    const targetDate = event?.detail?.targetDate || tomorrowDateValue();
+    setTab("trains");
+    const dateInput = $("trains-date");
+    const quotaSelect = $("trains-quota");
+    if (dateInput && dateInput.value !== targetDate) {
+      dateInput.value = targetDate;
+      dateInput.dispatchEvent(new Event("change", { bubbles: true }));
+    }
+    if (quotaSelect && quotaSelect.value !== "TQ") {
+      quotaSelect.value = "TQ";
+      quotaSelect.dispatchEvent(new Event("change", { bubbles: true }));
+    } else {
+      syncTrainsQuotaHint();
+    }
+    const fromInput = $("trains-from");
+    if (fromInput && !fromInput.value.trim()) {
+      fromInput.focus();
+    }
+    toast(`Tatkal (TQ) ready for ${targetDate} (IST)`);
+  });
+
+  window.addEventListener("railtools:tatkal-phase", (event) => {
+    const st = event?.detail;
+    if (!st || st.phase === "idle") return;
+    if (st.phase === "open") {
+      toast(`${st.quotaClass} Tatkal booking is now OPEN (${st.targetDate} origin departures)`);
+    } else if (st.urgent) {
+      toast(`${st.quotaClass} Tatkal opens in under 2 minutes`);
+    }
+  });
+
+  // Offline indicator + Service Worker registration (HTTPS or localhost only)
+  function syncOnlineStatus(notify) {
+    const pill = $("offline-pill");
+    const isOffline = navigator.onLine === false;
+    if (pill) pill.hidden = !isOffline;
+    if (notify) {
+      toast(isOffline ? "You're offline — calculators & cached routes still work." : "Back online.");
+    }
+  }
+  window.addEventListener("online", () => syncOnlineStatus(true));
+  window.addEventListener("offline", () => syncOnlineStatus(true));
+  syncOnlineStatus(false);
+
+  function registerServiceWorker() {
+    if (!("serviceWorker" in navigator)) return;
+    const isLocalhost = ["localhost", "127.0.0.1"].includes(location.hostname);
+    if (location.protocol !== "https:" && !isLocalhost) return;
+    const hadController = Boolean(navigator.serviceWorker.controller);
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+    let reloadedOnce = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!hadController || reloadedOnce) return;
+      reloadedOnce = true;
+      toast("RailTools updated — refresh anytime to use the latest version.");
+    });
   }
 
   ["trains-date", "trains-quota"].forEach((id) => {
@@ -5377,4 +5656,5 @@
   renderRecentStationChips();
   renderRecentTrainChips();
   renderRecentRouteChips();
+  registerServiceWorker();
 })();

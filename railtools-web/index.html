@@ -22,8 +22,8 @@
       document.documentElement.setAttribute("data-theme", "light");
     }
   </script>
-  <link rel="stylesheet" href="styles.css?v=glassy-perf-20261227-1">
-  <link rel="stylesheet" href="mobile.css?v=glassy-calc-20261227-1" media="screen and (max-width: 820px)">
+  <link rel="stylesheet" href="styles.css?v=tatkal-ics-20261227-1">
+  <link rel="stylesheet" href="mobile.css?v=tatkal-ics-20261227-1" media="screen and (max-width: 820px)">
 </head>
 <body>
   <header class="topbar">
@@ -48,6 +48,7 @@
       </nav>
 
       <div class="topbar-right">
+        <span id="offline-pill" class="offline-pill" hidden role="status" aria-live="polite" title="Offline mode — static calculators and cached routes remain available">Offline</span>
         <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch theme" title="Toggle Obsidian / Daylight Paper theme">
           <span class="theme-icon" aria-hidden="true">☀</span>
           <span class="theme-label">Daylight</span>
@@ -788,6 +789,35 @@
     </div>
   </div>
 
+  <div id="ics-alert-modal" class="calc-modal" hidden role="dialog" aria-modal="true" aria-labelledby="ics-alert-title">
+    <div class="calc-modal-panel">
+      <div class="calc-modal-head">
+        <div>
+          <h2 id="ics-alert-title">Calendar Alerts (.ics)</h2>
+          <p id="ics-alert-sub" class="calc-modal-sub"></p>
+        </div>
+        <button id="ics-alert-close" type="button" class="calc-modal-close" aria-label="Close calendar alerts dialog">✕</button>
+      </div>
+      <div class="calc-modal-body">
+        <div class="ics-date-row">
+          <label for="ics-journey-date">
+            Journey date
+            <input id="ics-journey-date" type="date">
+          </label>
+          <span id="ics-origin-note" class="text-muted"></span>
+        </div>
+        <div id="ics-event-list" class="ics-event-list"></div>
+      </div>
+      <div class="calc-modal-foot">
+        <span id="ics-alert-hint">Works with Google, Apple &amp; Outlook calendars (IST → UTC)</span>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button id="ics-download-all" type="button" class="bp-btn is-primary" style="min-height:36px;padding:0 12px;">Download All (.ics)</button>
+          <button id="ics-alert-done" type="button" class="ghost-btn">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div id="toast" role="status" aria-live="polite"></div>
   <div id="map-overlay" class="map-overlay" hidden role="dialog" aria-label="Network map">
   <div class="map-overlay-head">
@@ -810,12 +840,13 @@
   <script src="static-api.js?v=rules-20261227-1"></script>
   <script src="availability-api.js?v=per-train-refresh-20261227-1"></script>
   <script src="alternate-seats.js?v=rules-20261227-1"></script>
-  <script src="flip-clock.js"></script>
+  <script src="flip-clock.js?v=tatkal-ics-20261227-1"></script>
+  <script src="calendar-alerts.js?v=tatkal-ics-20261227-1"></script>
   <script src="live-train-api.js"></script>
   <script src="insights.js?v=ux-fixes-20261226-2"></script>
   <script src="coach-position.js?v=coach-aero-20261221-1"></script>
   <script src="map-view.js?v=map-explorer-20261226-1"></script>
   <script src="map-explorer.js?v=map-explorer-20261226-1"></script>
-  <script src="app.js?v=return-train-20261227-1"></script>
+  <script src="app.js?v=tatkal-ics-20261227-1"></script>
 </body>
 </html>

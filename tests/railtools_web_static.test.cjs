@@ -930,7 +930,7 @@ test("topbar flip clock is well-formed and themed", () => {
   const app = read("railtools-web/app.js");
 
   assert.match(html, /id="flip-clock-host" data-compact="true"/);
-  assert.match(html, /<script src="flip-clock\.js"><\/script>/);
+  assert.match(html, /<script src="flip-clock\.js(?:\?v=[^"]*)?"><\/script>/);
   assert.doesNotMatch(html, /id="ist-clock"/);
   assert.doesNotMatch(app, /updateIstClock/);
 
@@ -1438,6 +1438,190 @@ test("Selective Glass UI and split-pane Fare/Refund boarding-pass hooks are wire
   assert.match(app, /bp-divider-line/);
   assert.match(mobile, /\.calc-route-row/);
   assert.match(mobile, /\.calc-decay-grid/);
+});
+
+test("offline service worker uses relative subpath URLs, bypasses live APIs, and is stamped at build time", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const sw = read("railtools-web/sw.js");
+  const builder = read("scripts/build_railtools_pages.py");
+  const html = read("railtools-web/index.html");
+  const app = read("railtools-web/app.js");
+
+  assert.match(sw, /__RAILTOOLS_SW_VERSION__/);
+  assert.match(sw, /railtools-shell-/);
+  assert.match(sw, /railtools-data-/);
+  assert.match(sw, /MAX_DATA_ENTRIES\s*=/);
+  // All precache paths must be relative ./ for GitHub Pages /RAILCLI/ subpath safety.
+  assert.match(sw, /"\.\/index\.html"/);
+  assert.doesNotMatch(sw, /"\/index\.html"/);
+  assert.doesNotMatch(sw, /"\/styles\.css"/);
+  // Same-origin GET guard + live API bypass.
+  assert.match(sw, /request\.method\s*!==\s*"GET"/);
+  assert.match(sw, /url\.origin\s*===\s*self\.location\.origin/);
+  assert.match(sw, /rel\.startsWith\("api\/"\)/);
+  assert.match(sw, /rel\s*===\s*"sw\.js"/);
+
+  assert.match(builder, /__RAILTOOLS_SW_VERSION__/);
+  assert.match(html, /id="offline-pill"/);
+  assert.match(app, /navigator\.serviceWorker\.register\("sw\.js"\)/);
+  assert.match(app, /controllerchange/);
+});
+
+test("flip-clock.js Tatkal window state machine handles AC/SL boundaries in IST", () => {
+  const clock = require(path.join(root, "railtools-web", "flip-clock.js"));
+  const ist = (isoDate, hh, mm, ss) => {
+    const [y, mo, d] = isoDate.split("-").map(Number);
+    return new Date(Date.UTC(y, mo - 1, d, hh, mm, ss) - (5 * 60 + 30) * 60 * 1000);
+  };
+
+  assert.equal(clock.getTatkalWindowState(ist("2026-12-27", 9, 44, 59)).phase, "idle");
+
+  const acStart = clock.getTatkalWindowState(ist("2026-12-27", 9, 45, 0));
+  assert.equal(acStart.phase, "countdown");
+  assert.equal(acStart.urgent, false);
+  assert.equal(acStart.quotaClass, "AC");
+  assert.equal(acStart.label, "AC TQ · 15:00");
+  assert.equal(acStart.targetDate, "2026-12-28");
+
+  const acUrgent = clock.getTatkalWindowState(ist("2026-12-27", 9, 58, 0));
+  assert.equal(acUrgent.phase, "countdown");
+  assert.equal(acUrgent.urgent, true);
+  assert.equal(acUrgent.label, "AC TQ · 02:00");
+
+  const acOpen = clock.getTatkalWindowState(ist("2026-12-27", 10, 0, 15));
+  assert.equal(acOpen.phase, "open");
+  assert.equal(acOpen.quotaClass, "AC");
+  assert.equal(acOpen.label, "AC TQ OPEN");
+
+  assert.equal(clock.getTatkalWindowState(ist("2026-12-27", 10, 5, 0)).phase, "idle");
+
+  const slPre = clock.getTatkalWindowState(ist("2026-12-27", 10, 45, 30));
+  assert.equal(slPre.phase, "countdown");
+  assert.equal(slPre.quotaClass, "SL");
+  assert.equal(slPre.urgent, false);
+  assert.equal(slPre.label, "SL TQ · 14:30");
+
+  const slUrgent = clock.getTatkalWindowState(ist("2026-12-27", 10, 59, 40));
+  assert.equal(slUrgent.phase, "countdown");
+  assert.equal(slUrgent.urgent, true);
+  assert.equal(slUrgent.quotaClass, "SL");
+
+  const slOpen = clock.getTatkalWindowState(ist("2026-12-27", 11, 2, 0));
+  assert.equal(slOpen.phase, "open");
+  assert.equal(slOpen.label, "SL TQ OPEN");
+
+  assert.equal(clock.getTatkalWindowState(ist("2026-12-27", 11, 5, 0)).phase, "idle");
+});
+
+test("calendar-alerts.js generates RFC 5545 .ics events with exact IST->UTC math, origin D-1 offset, and GSR 41(E) cliffs", () => {
+  const read = (relative) => fs.readFileSync(path.join(root, relative), "utf8");
+  const cal = require(path.join(root, "railtools-web", "calendar-alerts.js"));
+  const html = read("railtools-web/index.html");
+  const css = read("railtools-web/styles.css");
+  const app = read("railtools-web/app.js");
+
+  // 08:00 IST -> 02:30:00Z, 10:00 IST -> 04:30:00Z, 11:00 IST -> 05:30:00Z
+  assert.equal(cal.formatUtcIcs(cal.istToUtcMs("2026-12-27", 8, 0, 0)), "20261227T023000Z");
+  assert.equal(cal.formatUtcIcs(cal.istToUtcMs("2026-12-27", 10, 0, 0)), "20261227T043000Z");
+  assert.equal(cal.formatUtcIcs(cal.istToUtcMs("2026-12-27", 11, 0, 0)), "20261227T053000Z");
+
+  // Day-2 boarding (2026-12-29, originDayOffset=1) => origin departs 2026-12-28 => Tatkal opens 2026-12-27
+  const tqAc = cal.buildTatkalEvent({
+    trainNo: "12951",
+    trainName: "Tejas Rajdhani",
+    fromCode: "BRC",
+    toCode: "NDLS",
+    cls: "3A",
+    journeyDateIso: "2026-12-29",
+    originDayOffset: 1,
+    nowMs: 0
+  });
+  assert.equal(cal.formatUtcIcs(tqAc.startUtc), "20261227T043000Z");
+  assert.equal(tqAc.isAc, true);
+
+  const tqSl = cal.buildTatkalEvent({
+    trainNo: "12627",
+    fromCode: "SBC",
+    toCode: "NDLS",
+    cls: "SL",
+    journeyDateIso: "2026-12-28",
+    originDayOffset: 0,
+    nowMs: 0
+  });
+  assert.equal(cal.formatUtcIcs(tqSl.startUtc), "20261227T053000Z");
+  assert.equal(tqSl.isAc, false);
+
+  const arp = cal.buildArpEvent({
+    trainNo: "12951",
+    fromCode: "MMCT",
+    toCode: "NDLS",
+    cls: "2A",
+    journeyDateIso: "2027-02-26",
+    originDayOffset: 0,
+    nowMs: 0
+  });
+  assert.equal(cal.formatUtcIcs(arp.startUtc), "20261228T023000Z");
+
+  // Standard (72h, 24h, 8h) vs G.S.R. 41(E) (72h, 8h) refund cliffs
+  const stdCliffs = cal.buildRefundCliffEvents({
+    trainNo: "12951",
+    fromCode: "MMCT",
+    toCode: "NDLS",
+    cls: "3A",
+    journeyDateIso: "2027-01-10",
+    depTime: "17:00",
+    isGsr41e: false,
+    baseFarePerPax: 2000,
+    flatChargePerPax: 180,
+    pax: 2,
+    status: "confirmed",
+    quota: "GN",
+    nowMs: 0
+  });
+  assert.deepEqual(stdCliffs.map((e) => e.hoursBefore), [72, 24, 8]);
+  assert.ok(stdCliffs[0].deltaSavings > 0);
+
+  const gsrCliffs = cal.buildRefundCliffEvents({
+    trainNo: "27575",
+    fromCode: "HWH",
+    toCode: "KYQ",
+    cls: "3A",
+    journeyDateIso: "2027-01-10",
+    depTime: "18:20",
+    isGsr41e: true,
+    baseFarePerPax: 2000,
+    flatChargePerPax: 180,
+    pax: 1,
+    status: "confirmed",
+    quota: "GN",
+    nowMs: 0
+  });
+  assert.deepEqual(gsrCliffs.map((e) => e.hoursBefore), [72, 8]);
+  assert.equal(cal.buildRefundCliffEvents({ journeyDateIso: "2027-01-10", status: "rac", quota: "GN" }).length, 0);
+  assert.equal(cal.buildRefundCliffEvents({ journeyDateIso: "2027-01-10", status: "confirmed", quota: "TQ" }).length, 0);
+
+  // RFC 5545 CRLF, VALARM, escaping, and 75-octet folding
+  const ics = cal.buildIcs([tqAc, arp], { nowMs: cal.istToUtcMs("2026-12-27", 9, 0, 0) });
+  assert.ok(ics.startsWith("BEGIN:VCALENDAR\r\n"));
+  assert.ok(ics.endsWith("END:VCALENDAR\r\n"));
+  assert.match(ics, /BEGIN:VALARM\r\n/);
+  assert.match(ics, /TRIGGER:-PT15M\r\n/);
+  assert.equal(cal.escapeIcsText("a;b,c\\d\ne"), "a\\;b\\,c\\\\d\\ne");
+  const folded = cal.foldIcsLine("DESCRIPTION:" + "x".repeat(120));
+  for (const part of folded.split("\r\n")) {
+    assert.ok(Buffer.byteLength(part, "utf8") <= 75, `line exceeded 75 bytes: ${part.length}`);
+  }
+
+  // Wiring checks
+  assert.match(html, /id="ics-alert-modal"/);
+  assert.match(html, /src="calendar-alerts\.js\?/);
+  assert.match(app, /id="fare-ics-btn"/);
+  assert.match(app, /id="refund-ics-btn"/);
+  assert.match(app, /id="trains-tatkal-ics-btn"/);
+  assert.match(app, /railtools:open-tatkal/);
+  assert.match(app, /railtools:tatkal-phase/);
+  assert.doesNotMatch(css, /\.fc-tatkal-strip\s*\{[^}]*backdrop-filter:\s*blur/);
+  assert.doesNotMatch(css, /\.offline-pill\s*\{[^}]*backdrop-filter:\s*blur/);
 });
 
 
