@@ -22,7 +22,8 @@
       "verified_section1 (web-verified route stations)",
       "operational_categories_v1 (9-category filter)",
       "verified_passenger_gaps_dec2026 (68 active passenger stations, >2 empty fields)",
-      "verified_passenger_coords_dec2026 (22 OSM/Wikimapia/centroid pins; MORY district fix)"
+      "verified_passenger_coords_dec2026 (22 OSM/Wikimapia/centroid pins; MORY district fix)",
+      "verified_active_passenger_div_state_dec2026 (44 active passenger stations)"
     ],
     "station_types": {
       "foreign": 6,
@@ -4147,7 +4148,7 @@
     {
       "code": "ALUH",
       "name": "Alauli",
-      "district": "",
+      "district": "Khagaria",
       "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -4159,7 +4160,9 @@
         "lat": 25.64572,
         "lon": 86.411249
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMASTIPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "ALUR",
@@ -4842,7 +4845,7 @@
     {
       "code": "AMRA",
       "name": "Amha Pipra",
-      "district": "",
+      "district": "Supaul",
       "state": "Bihar",
       "trains_passing": 2,
       "station_type": "passenger",
@@ -4854,7 +4857,9 @@
         "lat": 26.14536,
         "lon": 86.796117
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMASTIPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "AMRI",
@@ -9127,7 +9132,7 @@
     {
       "code": "BABH",
       "name": "Behlba Halt",
-      "district": "",
+      "district": "Rohtak",
       "state": "Haryana",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -9139,7 +9144,9 @@
         "lat": 28.931116,
         "lon": 76.30849
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "DELHI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "BABR",
@@ -17351,7 +17358,9 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "SAMASTIPUR",
+      "division_source": "inferred-from-route-neighbors"
     },
     {
       "code": "BIH",
@@ -23560,7 +23569,7 @@
     {
       "code": "BOUH",
       "name": "Boudh",
-      "district": "",
+      "district": "Boudh",
       "state": "Odisha",
       "trains_passing": 10,
       "station_type": "passenger",
@@ -23572,7 +23581,9 @@
         "lat": 20.803396,
         "lon": 84.300449
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "BOV",
@@ -26288,7 +26299,7 @@
     {
       "code": "BRSR",
       "name": "Biranarsinghpur",
-      "district": "",
+      "district": "Boudh",
       "state": "Odisha",
       "trains_passing": 6,
       "station_type": "passenger",
@@ -26300,7 +26311,9 @@
         "lat": 20.73547,
         "lon": 84.349103
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "BRST",
@@ -27331,7 +27344,7 @@
     {
       "code": "BSNP",
       "name": "Bishunpur",
-      "district": "",
+      "district": "Khagaria",
       "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -27343,7 +27356,9 @@
         "lat": 25.543928,
         "lon": 86.422995
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMASTIPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "BSP",
@@ -28141,7 +28156,7 @@
     {
       "code": "BTHN",
       "name": "Bithan",
-      "district": "",
+      "district": "Samastipur",
       "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -28153,7 +28168,9 @@
         "lat": 25.698386,
         "lon": 86.280836
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMASTIPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "BTI",
@@ -33976,7 +33993,7 @@
     {
       "code": "CHAA",
       "name": "Chapar",
-      "district": "",
+      "district": "Dhubri",
       "state": "Assam",
       "trains_passing": 2,
       "station_type": "passenger",
@@ -33988,7 +34005,9 @@
         "lat": 26.274838,
         "lon": 90.437432
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "RANGIYA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "CHAF",
@@ -37967,7 +37986,9 @@
       },
       "coordinates_source": "station_enrichment.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "PRAYAGRAJ",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "COL",
@@ -39348,7 +39369,9 @@
       },
       "coordinates_source": "station_enrichment.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "MUMBAI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "CSTN",
@@ -42779,7 +42802,7 @@
     {
       "code": "DEIA",
       "name": "Deoria",
-      "district": "",
+      "district": "Muzaffarpur",
       "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -42791,7 +42814,9 @@
         "lat": 26.182777,
         "lon": 84.99837
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SONPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "DEIT",
@@ -47786,8 +47811,8 @@
     {
       "code": "DOG",
       "name": "Donigal",
-      "district": "",
-      "state": "",
+      "district": "Hassan",
+      "state": "Karnataka",
       "trains_passing": 1,
       "zone": "SWR",
       "zone_source": "manual-verified",
@@ -47799,7 +47824,8 @@
       },
       "coordinates_source": "manual-verified",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "DOGL",
@@ -50426,7 +50452,7 @@
     {
       "code": "DUGA",
       "name": "Dugga",
-      "district": "",
+      "district": "Reasi",
       "state": "Jammu And Kashmir",
       "trains_passing": 8,
       "station_type": "passenger",
@@ -50438,7 +50464,9 @@
         "lat": 33.177679,
         "lon": 74.938308
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "DUGD",
@@ -55898,7 +55926,7 @@
     {
       "code": "GEBL",
       "name": "Gorebal",
-      "district": "",
+      "district": "Raichur",
       "state": "Karnataka",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -55910,7 +55938,9 @@
         "lat": 15.682014,
         "lon": 76.739035
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "HUBBALLI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "GED",
@@ -61105,7 +61135,7 @@
     {
       "code": "GRHI",
       "name": "Garhi",
-      "district": "",
+      "district": "Hisar",
       "state": "Haryana",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -61117,7 +61147,9 @@
         "lat": 29.063631,
         "lon": 76.004308
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "DELHI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "GRHM",
@@ -67878,7 +67910,7 @@
     {
       "code": "HRTK",
       "name": "Hortoki",
-      "district": "",
+      "district": "Kolasib",
       "state": "Mizoram",
       "trains_passing": 8,
       "station_type": "passenger",
@@ -67890,7 +67922,9 @@
         "lat": 24.077789,
         "lon": 92.628275
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "LUMDING",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "HRV",
@@ -75487,7 +75521,7 @@
     {
       "code": "JOBT",
       "name": "Jobat",
-      "district": "",
+      "district": "Alirajpur",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
@@ -75499,7 +75533,9 @@
         "lat": 22.413774,
         "lon": 74.59103
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "JOC",
@@ -76377,7 +76413,7 @@
     {
       "code": "JRMA",
       "name": "Jharmunda",
-      "district": "",
+      "district": "Boudh",
       "state": "Odisha",
       "trains_passing": 10,
       "station_type": "passenger",
@@ -76389,7 +76425,9 @@
         "lat": 20.772229,
         "lon": 84.093928
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "JRMG",
@@ -76563,7 +76601,7 @@
     {
       "code": "JRTB",
       "name": "Jhartarbha",
-      "district": "",
+      "district": "Subarnapur",
       "state": "Odisha",
       "trains_passing": 14,
       "station_type": "passenger",
@@ -76575,7 +76613,9 @@
         "lat": 20.74948,
         "lon": 83.709879
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "JRTR",
@@ -78350,7 +78390,7 @@
     {
       "code": "KADA",
       "name": "Khandala MP",
-      "district": "",
+      "district": "Alirajpur",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
@@ -78362,7 +78402,9 @@
         "lat": 22.35591,
         "lon": 74.472344
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "KADH",
@@ -88315,7 +88357,7 @@
     {
       "code": "KMHN",
       "name": "Kamathan",
-      "district": "",
+      "district": "Khagaria",
       "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -88327,7 +88369,9 @@
         "lat": 25.543928,
         "lon": 86.422995
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMASTIPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "KMHT",
@@ -93102,7 +93146,7 @@
     {
       "code": "KRKH",
       "name": "Kharkara Halt",
-      "district": "",
+      "district": "Rohtak",
       "state": "Haryana",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -93114,7 +93158,9 @@
         "lat": 28.908348,
         "lon": 76.424962
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "DELHI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "KRKM",
@@ -95767,7 +95813,7 @@
     {
       "code": "KTHN",
       "name": "Kathoun",
-      "district": "",
+      "district": "Godda",
       "state": "Jharkhand",
       "trains_passing": 17,
       "station_type": "passenger",
@@ -95779,7 +95825,9 @@
         "lat": 24.769185,
         "lon": 87.189958
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "MALDA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "KTHU",
@@ -97162,7 +97210,9 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "SR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "PALGHAT",
+      "division_source": "inferred-from-route-neighbors"
     },
     {
       "code": "KULE",
@@ -98545,7 +98595,7 @@
     {
       "code": "KWNI",
       "name": "Kawnpui",
-      "district": "",
+      "district": "Kolasib",
       "state": "Mizoram",
       "trains_passing": 8,
       "station_type": "passenger",
@@ -98557,7 +98607,9 @@
         "lat": 23.995251,
         "lon": 92.645149
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "LUMDING",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "KWO",
@@ -105137,7 +105189,7 @@
     {
       "code": "MAHM",
       "name": "Meham",
-      "district": "",
+      "district": "Rohtak",
       "state": "Haryana",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -105149,7 +105201,9 @@
         "lat": 28.981289,
         "lon": 76.258556
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "DELHI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "MAHO",
@@ -105244,7 +105298,7 @@
     {
       "code": "MAKG",
       "name": "Maulkhang",
-      "district": "",
+      "district": "Kolasib",
       "state": "Mizoram",
       "trains_passing": 8,
       "station_type": "passenger",
@@ -105256,7 +105310,9 @@
         "lat": 23.900724,
         "lon": 92.664312
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "LUMDING",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "MAKH",
@@ -111578,7 +111634,7 @@
     {
       "code": "MKGD",
       "name": "Manikagoda",
-      "district": "",
+      "district": "Khordha",
       "state": "Odisha",
       "trains_passing": 8,
       "station_type": "passenger",
@@ -111590,7 +111646,9 @@
         "lat": 20.156665,
         "lon": 85.17877
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "KHURDA ROAD",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "MKH",
@@ -111775,7 +111833,7 @@
     {
       "code": "MKMN",
       "name": "Mokhra-Madina",
-      "district": "",
+      "district": "Rohtak",
       "state": "Haryana",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -111787,7 +111845,9 @@
         "lat": 28.905955,
         "lon": 76.447762
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "DELHI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "MKMP",
@@ -112616,7 +112676,7 @@
     {
       "code": "MLKN",
       "name": "Mundhal Kalan",
-      "district": "",
+      "district": "Bhiwani",
       "state": "Haryana",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -112628,7 +112688,9 @@
         "lat": 28.998928,
         "lon": 76.199956
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "DELHI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "MLKP",
@@ -129178,7 +129240,7 @@
     {
       "code": "NSGR",
       "name": "Narasinghgarh",
-      "district": "",
+      "district": "Subarnapur",
       "state": "Odisha",
       "trains_passing": 14,
       "station_type": "passenger",
@@ -129190,7 +129252,9 @@
         "lat": 20.805972,
         "lon": 83.762102
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "NSI",
@@ -138524,7 +138588,7 @@
     {
       "code": "PNPI",
       "name": "Purunapani",
-      "district": "",
+      "district": "Boudh",
       "state": "Odisha",
       "trains_passing": 10,
       "station_type": "passenger",
@@ -138536,7 +138600,9 @@
         "lat": 20.807353,
         "lon": 83.926139
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "PNPL",
@@ -143030,7 +143096,7 @@
     {
       "code": "PUKK",
       "name": "Purunakatak",
-      "district": "",
+      "district": "Boudh",
       "state": "Odisha",
       "trains_passing": 6,
       "station_type": "passenger",
@@ -143042,12 +143108,14 @@
         "lat": 20.640415,
         "lon": 84.422914
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "PUKS",
       "name": "Paru Khas",
-      "district": "",
+      "district": "Muzaffarpur",
       "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -143059,7 +143127,9 @@
         "lat": 26.081343,
         "lon": 85.056395
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SONPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "PUL",
@@ -150007,7 +150077,9 @@
         "lat": 33.926632,
         "lon": 74.959124
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "RPAR",
@@ -153256,7 +153328,7 @@
     {
       "code": "SAPD",
       "name": "Sanapadar PH",
-      "district": "",
+      "district": "Khordha",
       "state": "Odisha",
       "trains_passing": 8,
       "station_type": "passenger",
@@ -153268,7 +153340,9 @@
         "lat": 20.175615,
         "lon": 85.393918
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "KHURDA ROAD",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "SAPE",
@@ -153363,7 +153437,7 @@
     {
       "code": "SARY",
       "name": "Saraiya Halt",
-      "district": "",
+      "district": "Muzaffarpur",
       "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -153375,7 +153449,9 @@
         "lat": 26.021698,
         "lon": 85.118746
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SONPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "SAS",
@@ -163553,7 +163629,7 @@
     {
       "code": "SNPU",
       "name": "Sonepur",
-      "district": "",
+      "district": "Subarnapur",
       "state": "Odisha",
       "trains_passing": 14,
       "station_type": "passenger",
@@ -163565,7 +163641,9 @@
         "lat": 20.838362,
         "lon": 83.872905
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "SNQ",
@@ -165866,7 +165944,7 @@
     {
       "code": "SRBH",
       "name": "Shaheed Ramphal Balhara Halt",
-      "district": "",
+      "district": "Rohtak",
       "state": "Haryana",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -165878,7 +165956,9 @@
         "lat": 28.895176,
         "lon": 76.467965
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "DELHI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "SRBR",
@@ -170353,7 +170433,7 @@
     {
       "code": "SWKE",
       "name": "Sawalkote",
-      "district": "",
+      "district": "Ramban",
       "state": "Jammu And Kashmir",
       "trains_passing": 8,
       "station_type": "passenger",
@@ -170365,7 +170445,9 @@
         "lat": 33.16955,
         "lon": 75.04123
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "SWLN",
@@ -172690,7 +172772,7 @@
     {
       "code": "TDOK",
       "name": "Taroki",
-      "district": "",
+      "district": "Uttar Bastar Kanker",
       "state": "Chhatisgarh",
       "trains_passing": 2,
       "station_type": "passenger",
@@ -172702,7 +172784,9 @@
         "lat": 19.971905,
         "lon": 81.152671
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "RAIPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "TDP",
@@ -176366,7 +176450,7 @@
     {
       "code": "TMHA",
       "name": "Thumha",
-      "district": "",
+      "district": "Supaul",
       "state": "Bihar",
       "trains_passing": 2,
       "station_type": "passenger",
@@ -176378,7 +176462,9 @@
         "lat": 26.163727,
         "lon": 86.715143
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMASTIPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "TMJ",
@@ -185586,8 +185672,8 @@
     {
       "code": "VNC",
       "name": "Vijayawada North",
-      "district": "",
-      "state": "",
+      "district": "Krishna",
+      "state": "Andhra Pradesh",
       "trains_passing": 1,
       "zone": "SCoR",
       "zone_source": "manual-verified",
@@ -185599,7 +185685,8 @@
       },
       "coordinates_source": "manual-verified",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "VNCW",
@@ -195318,7 +195405,7 @@
     "ALUH": {
       "code": "ALUH",
       "name": "Alauli",
-      "district": "",
+      "district": "Khagaria",
       "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -195330,7 +195417,9 @@
         "lat": 25.64572,
         "lon": 86.411249
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMASTIPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "ALUR": {
       "code": "ALUR",
@@ -196013,7 +196102,7 @@
     "AMRA": {
       "code": "AMRA",
       "name": "Amha Pipra",
-      "district": "",
+      "district": "Supaul",
       "state": "Bihar",
       "trains_passing": 2,
       "station_type": "passenger",
@@ -196025,7 +196114,9 @@
         "lat": 26.14536,
         "lon": 86.796117
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMASTIPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "AMRI": {
       "code": "AMRI",
@@ -200298,7 +200389,7 @@
     "BABH": {
       "code": "BABH",
       "name": "Behlba Halt",
-      "district": "",
+      "district": "Rohtak",
       "state": "Haryana",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -200310,7 +200401,9 @@
         "lat": 28.931116,
         "lon": 76.30849
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "DELHI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "BABR": {
       "code": "BABR",
@@ -208522,7 +208615,9 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "ECR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "SAMASTIPUR",
+      "division_source": "inferred-from-route-neighbors"
     },
     "BIH": {
       "code": "BIH",
@@ -214731,7 +214826,7 @@
     "BOUH": {
       "code": "BOUH",
       "name": "Boudh",
-      "district": "",
+      "district": "Boudh",
       "state": "Odisha",
       "trains_passing": 10,
       "station_type": "passenger",
@@ -214743,7 +214838,9 @@
         "lat": 20.803396,
         "lon": 84.300449
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "BOV": {
       "code": "BOV",
@@ -217459,7 +217556,7 @@
     "BRSR": {
       "code": "BRSR",
       "name": "Biranarsinghpur",
-      "district": "",
+      "district": "Boudh",
       "state": "Odisha",
       "trains_passing": 6,
       "station_type": "passenger",
@@ -217471,7 +217568,9 @@
         "lat": 20.73547,
         "lon": 84.349103
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "BRST": {
       "code": "BRST",
@@ -218502,7 +218601,7 @@
     "BSNP": {
       "code": "BSNP",
       "name": "Bishunpur",
-      "district": "",
+      "district": "Khagaria",
       "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -218514,7 +218613,9 @@
         "lat": 25.543928,
         "lon": 86.422995
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMASTIPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "BSP": {
       "code": "BSP",
@@ -219312,7 +219413,7 @@
     "BTHN": {
       "code": "BTHN",
       "name": "Bithan",
-      "district": "",
+      "district": "Samastipur",
       "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -219324,7 +219425,9 @@
         "lat": 25.698386,
         "lon": 86.280836
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMASTIPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "BTI": {
       "code": "BTI",
@@ -225147,7 +225250,7 @@
     "CHAA": {
       "code": "CHAA",
       "name": "Chapar",
-      "district": "",
+      "district": "Dhubri",
       "state": "Assam",
       "trains_passing": 2,
       "station_type": "passenger",
@@ -225159,7 +225262,9 @@
         "lat": 26.274838,
         "lon": 90.437432
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "RANGIYA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "CHAF": {
       "code": "CHAF",
@@ -229138,7 +229243,9 @@
       },
       "coordinates_source": "station_enrichment.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "PRAYAGRAJ",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "COL": {
       "code": "COL",
@@ -230519,7 +230626,9 @@
       },
       "coordinates_source": "station_enrichment.json",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "MUMBAI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "CSTN": {
       "code": "CSTN",
@@ -233950,7 +234059,7 @@
     "DEIA": {
       "code": "DEIA",
       "name": "Deoria",
-      "district": "",
+      "district": "Muzaffarpur",
       "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -233962,7 +234071,9 @@
         "lat": 26.182777,
         "lon": 84.99837
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SONPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "DEIT": {
       "code": "DEIT",
@@ -238957,8 +239068,8 @@
     "DOG": {
       "code": "DOG",
       "name": "Donigal",
-      "district": "",
-      "state": "",
+      "district": "Hassan",
+      "state": "Karnataka",
       "trains_passing": 1,
       "zone": "SWR",
       "zone_source": "manual-verified",
@@ -238970,7 +239081,8 @@
       },
       "coordinates_source": "manual-verified",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "DOGL": {
       "code": "DOGL",
@@ -241597,7 +241709,7 @@
     "DUGA": {
       "code": "DUGA",
       "name": "Dugga",
-      "district": "",
+      "district": "Reasi",
       "state": "Jammu And Kashmir",
       "trains_passing": 8,
       "station_type": "passenger",
@@ -241609,7 +241721,9 @@
         "lat": 33.177679,
         "lon": 74.938308
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "DUGD": {
       "code": "DUGD",
@@ -247069,7 +247183,7 @@
     "GEBL": {
       "code": "GEBL",
       "name": "Gorebal",
-      "district": "",
+      "district": "Raichur",
       "state": "Karnataka",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -247081,7 +247195,9 @@
         "lat": 15.682014,
         "lon": 76.739035
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "HUBBALLI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "GED": {
       "code": "GED",
@@ -252276,7 +252392,7 @@
     "GRHI": {
       "code": "GRHI",
       "name": "Garhi",
-      "district": "",
+      "district": "Hisar",
       "state": "Haryana",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -252288,7 +252404,9 @@
         "lat": 29.063631,
         "lon": 76.004308
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "DELHI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "GRHM": {
       "code": "GRHM",
@@ -259049,7 +259167,7 @@
     "HRTK": {
       "code": "HRTK",
       "name": "Hortoki",
-      "district": "",
+      "district": "Kolasib",
       "state": "Mizoram",
       "trains_passing": 8,
       "station_type": "passenger",
@@ -259061,7 +259179,9 @@
         "lat": 24.077789,
         "lon": 92.628275
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "LUMDING",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "HRV": {
       "code": "HRV",
@@ -266658,7 +266778,7 @@
     "JOBT": {
       "code": "JOBT",
       "name": "Jobat",
-      "district": "",
+      "district": "Alirajpur",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
@@ -266670,7 +266790,9 @@
         "lat": 22.413774,
         "lon": 74.59103
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "JOC": {
       "code": "JOC",
@@ -267548,7 +267670,7 @@
     "JRMA": {
       "code": "JRMA",
       "name": "Jharmunda",
-      "district": "",
+      "district": "Boudh",
       "state": "Odisha",
       "trains_passing": 10,
       "station_type": "passenger",
@@ -267560,7 +267682,9 @@
         "lat": 20.772229,
         "lon": 84.093928
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "JRMG": {
       "code": "JRMG",
@@ -267734,7 +267858,7 @@
     "JRTB": {
       "code": "JRTB",
       "name": "Jhartarbha",
-      "district": "",
+      "district": "Subarnapur",
       "state": "Odisha",
       "trains_passing": 14,
       "station_type": "passenger",
@@ -267746,7 +267870,9 @@
         "lat": 20.74948,
         "lon": 83.709879
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "JRTR": {
       "code": "JRTR",
@@ -269521,7 +269647,7 @@
     "KADA": {
       "code": "KADA",
       "name": "Khandala MP",
-      "district": "",
+      "district": "Alirajpur",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
@@ -269533,7 +269659,9 @@
         "lat": 22.35591,
         "lon": 74.472344
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "KADH": {
       "code": "KADH",
@@ -279486,7 +279614,7 @@
     "KMHN": {
       "code": "KMHN",
       "name": "Kamathan",
-      "district": "",
+      "district": "Khagaria",
       "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -279498,7 +279626,9 @@
         "lat": 25.543928,
         "lon": 86.422995
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMASTIPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "KMHT": {
       "code": "KMHT",
@@ -284273,7 +284403,7 @@
     "KRKH": {
       "code": "KRKH",
       "name": "Kharkara Halt",
-      "district": "",
+      "district": "Rohtak",
       "state": "Haryana",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -284285,7 +284415,9 @@
         "lat": 28.908348,
         "lon": 76.424962
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "DELHI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "KRKM": {
       "code": "KRKM",
@@ -286938,7 +287070,7 @@
     "KTHN": {
       "code": "KTHN",
       "name": "Kathoun",
-      "district": "",
+      "district": "Godda",
       "state": "Jharkhand",
       "trains_passing": 17,
       "station_type": "passenger",
@@ -286950,7 +287082,9 @@
         "lat": 24.769185,
         "lon": 87.189958
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "MALDA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "KTHU": {
       "code": "KTHU",
@@ -288333,7 +288467,9 @@
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "SR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "PALGHAT",
+      "division_source": "inferred-from-route-neighbors"
     },
     "KULE": {
       "code": "KULE",
@@ -289716,7 +289852,7 @@
     "KWNI": {
       "code": "KWNI",
       "name": "Kawnpui",
-      "district": "",
+      "district": "Kolasib",
       "state": "Mizoram",
       "trains_passing": 8,
       "station_type": "passenger",
@@ -289728,7 +289864,9 @@
         "lat": 23.995251,
         "lon": 92.645149
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "LUMDING",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "KWO": {
       "code": "KWO",
@@ -296308,7 +296446,7 @@
     "MAHM": {
       "code": "MAHM",
       "name": "Meham",
-      "district": "",
+      "district": "Rohtak",
       "state": "Haryana",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -296320,7 +296458,9 @@
         "lat": 28.981289,
         "lon": 76.258556
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "DELHI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "MAHO": {
       "code": "MAHO",
@@ -296415,7 +296555,7 @@
     "MAKG": {
       "code": "MAKG",
       "name": "Maulkhang",
-      "district": "",
+      "district": "Kolasib",
       "state": "Mizoram",
       "trains_passing": 8,
       "station_type": "passenger",
@@ -296427,7 +296567,9 @@
         "lat": 23.900724,
         "lon": 92.664312
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "LUMDING",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "MAKH": {
       "code": "MAKH",
@@ -302749,7 +302891,7 @@
     "MKGD": {
       "code": "MKGD",
       "name": "Manikagoda",
-      "district": "",
+      "district": "Khordha",
       "state": "Odisha",
       "trains_passing": 8,
       "station_type": "passenger",
@@ -302761,7 +302903,9 @@
         "lat": 20.156665,
         "lon": 85.17877
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "KHURDA ROAD",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "MKH": {
       "code": "MKH",
@@ -302946,7 +303090,7 @@
     "MKMN": {
       "code": "MKMN",
       "name": "Mokhra-Madina",
-      "district": "",
+      "district": "Rohtak",
       "state": "Haryana",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -302958,7 +303102,9 @@
         "lat": 28.905955,
         "lon": 76.447762
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "DELHI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "MKMP": {
       "code": "MKMP",
@@ -303787,7 +303933,7 @@
     "MLKN": {
       "code": "MLKN",
       "name": "Mundhal Kalan",
-      "district": "",
+      "district": "Bhiwani",
       "state": "Haryana",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -303799,7 +303945,9 @@
         "lat": 28.998928,
         "lon": 76.199956
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "DELHI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "MLKP": {
       "code": "MLKP",
@@ -320349,7 +320497,7 @@
     "NSGR": {
       "code": "NSGR",
       "name": "Narasinghgarh",
-      "district": "",
+      "district": "Subarnapur",
       "state": "Odisha",
       "trains_passing": 14,
       "station_type": "passenger",
@@ -320361,7 +320509,9 @@
         "lat": 20.805972,
         "lon": 83.762102
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "NSI": {
       "code": "NSI",
@@ -329695,7 +329845,7 @@
     "PNPI": {
       "code": "PNPI",
       "name": "Purunapani",
-      "district": "",
+      "district": "Boudh",
       "state": "Odisha",
       "trains_passing": 10,
       "station_type": "passenger",
@@ -329707,7 +329857,9 @@
         "lat": 20.807353,
         "lon": 83.926139
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "PNPL": {
       "code": "PNPL",
@@ -334201,7 +334353,7 @@
     "PUKK": {
       "code": "PUKK",
       "name": "Purunakatak",
-      "district": "",
+      "district": "Boudh",
       "state": "Odisha",
       "trains_passing": 6,
       "station_type": "passenger",
@@ -334213,12 +334365,14 @@
         "lat": 20.640415,
         "lon": 84.422914
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "PUKS": {
       "code": "PUKS",
       "name": "Paru Khas",
-      "district": "",
+      "district": "Muzaffarpur",
       "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -334230,7 +334384,9 @@
         "lat": 26.081343,
         "lon": 85.056395
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SONPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "PUL": {
       "code": "PUL",
@@ -341178,7 +341334,9 @@
         "lat": 33.926632,
         "lon": 74.959124
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "RPAR": {
       "code": "RPAR",
@@ -344427,7 +344585,7 @@
     "SAPD": {
       "code": "SAPD",
       "name": "Sanapadar PH",
-      "district": "",
+      "district": "Khordha",
       "state": "Odisha",
       "trains_passing": 8,
       "station_type": "passenger",
@@ -344439,7 +344597,9 @@
         "lat": 20.175615,
         "lon": 85.393918
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "KHURDA ROAD",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "SAPE": {
       "code": "SAPE",
@@ -344534,7 +344694,7 @@
     "SARY": {
       "code": "SARY",
       "name": "Saraiya Halt",
-      "district": "",
+      "district": "Muzaffarpur",
       "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -344546,7 +344706,9 @@
         "lat": 26.021698,
         "lon": 85.118746
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SONPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "SAS": {
       "code": "SAS",
@@ -354724,7 +354886,7 @@
     "SNPU": {
       "code": "SNPU",
       "name": "Sonepur",
-      "district": "",
+      "district": "Subarnapur",
       "state": "Odisha",
       "trains_passing": 14,
       "station_type": "passenger",
@@ -354736,7 +354898,9 @@
         "lat": 20.838362,
         "lon": 83.872905
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMBALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "SNQ": {
       "code": "SNQ",
@@ -357037,7 +357201,7 @@
     "SRBH": {
       "code": "SRBH",
       "name": "Shaheed Ramphal Balhara Halt",
-      "district": "",
+      "district": "Rohtak",
       "state": "Haryana",
       "trains_passing": 4,
       "station_type": "passenger",
@@ -357049,7 +357213,9 @@
         "lat": 28.895176,
         "lon": 76.467965
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "DELHI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "SRBR": {
       "code": "SRBR",
@@ -361524,7 +361690,7 @@
     "SWKE": {
       "code": "SWKE",
       "name": "Sawalkote",
-      "district": "",
+      "district": "Ramban",
       "state": "Jammu And Kashmir",
       "trains_passing": 8,
       "station_type": "passenger",
@@ -361536,7 +361702,9 @@
         "lat": 33.16955,
         "lon": 75.04123
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "SWLN": {
       "code": "SWLN",
@@ -363861,7 +364029,7 @@
     "TDOK": {
       "code": "TDOK",
       "name": "Taroki",
-      "district": "",
+      "district": "Uttar Bastar Kanker",
       "state": "Chhatisgarh",
       "trains_passing": 2,
       "station_type": "passenger",
@@ -363873,7 +364041,9 @@
         "lat": 19.971905,
         "lon": 81.152671
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "RAIPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "TDP": {
       "code": "TDP",
@@ -367537,7 +367707,7 @@
     "TMHA": {
       "code": "TMHA",
       "name": "Thumha",
-      "district": "",
+      "district": "Supaul",
       "state": "Bihar",
       "trains_passing": 2,
       "station_type": "passenger",
@@ -367549,7 +367719,9 @@
         "lat": 26.163727,
         "lon": 86.715143
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "division": "SAMASTIPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "TMJ": {
       "code": "TMJ",
@@ -376757,8 +376929,8 @@
     "VNC": {
       "code": "VNC",
       "name": "Vijayawada North",
-      "district": "",
-      "state": "",
+      "district": "Krishna",
+      "state": "Andhra Pradesh",
       "trains_passing": 1,
       "zone": "SCoR",
       "zone_source": "manual-verified",
@@ -376770,7 +376942,8 @@
       },
       "coordinates_source": "manual-verified",
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "VNCW": {
       "code": "VNCW",
