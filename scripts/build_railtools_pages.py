@@ -1576,6 +1576,26 @@ def build(
     )
     build_map_data(output_dir, stops, route_names, enrichment, map_edges, train_meta=train_meta)
 
+    sw_path = output_dir / "sw.js"
+    if sw_path.exists():
+        import hashlib
+
+        digest = hashlib.sha256()
+        for src in sorted((ROOT / "railtools-web").iterdir()):
+            if src.is_file() and src.name != "sw.js" and src.suffix in {".html", ".js", ".css", ".webmanifest"}:
+                digest.update(src.name.encode("utf-8"))
+                digest.update(src.read_bytes())
+        cfg_path = output_dir / "data" / "config.json"
+        if cfg_path.exists():
+            digest.update(cfg_path.read_bytes())
+        sw_version = digest.hexdigest()[:12]
+        sw_text = sw_path.read_text(encoding="utf-8")
+        if "__RAILTOOLS_SW_VERSION__" in sw_text:
+            sw_path.write_text(
+                sw_text.replace("__RAILTOOLS_SW_VERSION__", sw_version),
+                encoding="utf-8",
+            )
+
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
