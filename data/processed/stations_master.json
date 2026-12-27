@@ -20,7 +20,8 @@
       "data/processed/station_data_master.csv",
       "verified_renames (renamed IR stations)",
       "verified_section1 (web-verified route stations)",
-      "operational_categories_v1 (9-category filter)"
+      "operational_categories_v1 (9-category filter)",
+      "verified_passenger_gaps_dec2026 (68 active passenger stations, >2 empty fields)"
     ],
     "station_types": {
       "foreign": 6,
@@ -28,7 +29,7 @@
       "passenger": 10378,
       "technical": 287
     },
-    "station_type_note": "Every station has station_type: passenger|technical|foreign|invalid. Technical stations (cabins/yards/sheds) appear in train route data and must remain in code_lookup — consumers should filter by station_type when showing a passenger-facing station list.",
+    "station_type_note": "Every station has station_type: passenger|technical|foreign|invalid. Technical stations (cabins/yards/sheds) appear in train route data and must remain in code_lookup \u2014 consumers should filter by station_type when showing a passenger-facing station list.",
     "operational_categories": {
       "border_interchange": 7,
       "defense_railhead": 2,
@@ -616,8 +617,8 @@
     {
       "code": "ABRV",
       "name": "Ambari Richhavi",
-      "district": "",
-      "state": "",
+      "district": "Alirajpur",
+      "state": "Madhya Pradesh",
       "trains_passing": 6,
       "station_type": "passenger",
       "coordinates": {
@@ -625,7 +626,12 @@
         "lon": 74.2721954
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "ABS",
@@ -3919,8 +3925,8 @@
     {
       "code": "ALMG",
       "name": "Alamganj",
-      "district": "",
-      "state": "",
+      "district": "Dhubri",
+      "state": "Assam",
       "trains_passing": 1,
       "station_type": "passenger",
       "coordinates": {
@@ -3928,7 +3934,12 @@
         "lon": 90.0255749
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NFR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "RANGIYA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "ALMR",
@@ -6881,8 +6892,8 @@
     {
       "code": "ARPR",
       "name": "Alirajpur",
-      "district": "",
-      "state": "",
+      "district": "Alirajpur",
+      "state": "Madhya Pradesh",
       "trains_passing": 6,
       "station_type": "passenger",
       "coordinates": {
@@ -6890,7 +6901,12 @@
         "lon": 74.3981
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "ARQ",
@@ -7998,8 +8014,8 @@
     {
       "code": "ATWN",
       "name": "Asthwan",
-      "district": "",
-      "state": "",
+      "district": "Nalanda",
+      "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -8007,7 +8023,12 @@
         "lon": 85.631944444
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "DANAPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "ATX",
@@ -9583,8 +9604,8 @@
     {
       "code": "BAKK",
       "name": "Bakkal",
-      "district": "",
-      "state": "",
+      "district": "Reasi",
+      "state": "Jammu And Kashmir",
       "trains_passing": 7,
       "station_type": "passenger",
       "coordinates": {
@@ -9592,7 +9613,12 @@
         "lon": 74.8943497
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "BAKL",
@@ -11515,14 +11541,16 @@
     {
       "code": "BCMR",
       "name": "Bechimari",
-      "district": "",
+      "district": "Bongaigaon",
       "state": "Assam",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NFR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "RANGIYA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "BCN",
@@ -13373,8 +13401,8 @@
     {
       "code": "BEED",
       "name": "Beed",
-      "district": "",
-      "state": "",
+      "district": "Beed",
+      "state": "Maharashtra",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -13382,7 +13410,12 @@
         "lon": 75.7388
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "CR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "PUNE",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "BEF",
@@ -13884,14 +13917,16 @@
     {
       "code": "BETA",
       "name": "Barethiya",
-      "district": "",
+      "district": "Satna",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "BETI",
@@ -14447,8 +14482,8 @@
     {
       "code": "BGBI",
       "name": "Bagribari",
-      "district": "",
-      "state": "",
+      "district": "Dhubri",
+      "state": "Assam",
       "trains_passing": 2,
       "station_type": "passenger",
       "coordinates": {
@@ -14456,7 +14491,12 @@
         "lon": 90.1205867
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NFR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "RANGIYA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "BGBR",
@@ -15317,14 +15357,16 @@
     {
       "code": "BGWR",
       "name": "Baghwar",
-      "district": "",
+      "district": "Sidhi",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "BGX",
@@ -20110,8 +20152,8 @@
     {
       "code": "BLPA",
       "name": "Bilasipara",
-      "district": "",
-      "state": "",
+      "district": "Dhubri",
+      "state": "Assam",
       "trains_passing": 2,
       "station_type": "passenger",
       "coordinates": {
@@ -20119,7 +20161,12 @@
         "lon": 90.2352163
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NFR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "RANGIYA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "BLPE",
@@ -24770,8 +24817,8 @@
     {
       "code": "BRBG",
       "name": "Barbigha",
-      "district": "",
-      "state": "",
+      "district": "Sheikhpura",
+      "state": "Bihar",
       "trains_passing": 2,
       "station_type": "passenger",
       "coordinates": {
@@ -24779,7 +24826,12 @@
         "lon": 85.8525
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "DANAPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "BRBH",
@@ -32275,8 +32327,8 @@
     {
       "code": "CBDH",
       "name": "Cbd Naya Raipur",
-      "district": "",
-      "state": "",
+      "district": "Raipur",
+      "state": "Chhatisgarh",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -32284,7 +32336,12 @@
         "lon": 81.763615
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "RAIPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "CBE",
@@ -33961,7 +34018,11 @@
       "trains_passing": 8,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NER",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "IZZATNAGAR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "CHAR",
@@ -34501,8 +34562,8 @@
     {
       "code": "CHLI",
       "name": "Chikhloli",
-      "district": "",
-      "state": "",
+      "district": "Thane",
+      "state": "Maharashtra",
       "trains_passing": 100,
       "station_type": "passenger",
       "coordinates": {
@@ -34510,7 +34571,12 @@
         "lon": 73.220777
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "CR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "MUMBAI",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "CHLK",
@@ -34950,14 +35016,16 @@
     {
       "code": "CHRT",
       "name": "Churhat",
-      "district": "",
+      "district": "Sidhi",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "CHRU",
@@ -35364,8 +35432,8 @@
     {
       "code": "CIM",
       "name": "Chettipalayam",
-      "district": "",
-      "state": "",
+      "district": "Coimbatore",
+      "state": "Tamil Nadu",
       "trains_passing": 1,
       "station_type": "passenger",
       "coordinates": {
@@ -35373,7 +35441,12 @@
         "lon": 77.033429
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "SA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "CIN",
@@ -42056,8 +42129,8 @@
     {
       "code": "DDDA",
       "name": "Duddeda",
-      "district": "",
-      "state": "",
+      "district": "Siddipet",
+      "state": "Telangana",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -42065,7 +42138,12 @@
         "lon": 78.891047022
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SCR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "HYDERABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "DDDM",
@@ -42571,14 +42649,16 @@
     {
       "code": "DED",
       "name": "Dandeli",
-      "district": "",
+      "district": "Uttara Kannada",
       "state": "Karnataka",
       "trains_passing": 4,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "SWR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "HUBBALLI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "DEE",
@@ -48705,12 +48785,16 @@
     {
       "code": "DRDG",
       "name": "Daridag",
-      "district": "",
+      "district": "Ramgarh",
       "state": "Jharkhand",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "DHANBAD",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "DRE",
@@ -50926,14 +51010,16 @@
     {
       "code": "DVNR",
       "name": "Devendra Nagar",
-      "district": "",
+      "district": "Panna",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "DVR",
@@ -52114,8 +52200,8 @@
     {
       "code": "EKNR",
       "name": "Ekta Nagar",
-      "district": "",
-      "state": "",
+      "district": "Narmada",
+      "state": "Gujarat",
       "trains_passing": 22,
       "station_type": "passenger",
       "coordinates": {
@@ -52123,7 +52209,12 @@
         "lon": 73.688899
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "EKR",
@@ -55644,14 +55735,16 @@
     {
       "code": "GDWR",
       "name": "Garudeshwar",
-      "district": "",
+      "district": "Narmada",
       "state": "Gujarat",
       "trains_passing": 10,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "GDX",
@@ -56388,14 +56481,16 @@
     {
       "code": "GGWT",
       "name": "Govindgarh White Tiger",
-      "district": "",
+      "district": "Rewa",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "GGY",
@@ -63999,14 +64094,16 @@
     {
       "code": "HAY",
       "name": "Hautley",
-      "district": "",
+      "district": "Golaghat",
       "state": "Assam",
       "trains_passing": 6,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NFR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "TINSUKIA",
+      "division_source": "inferred-from-route-neighbors"
     },
     {
       "code": "HB",
@@ -65110,7 +65207,11 @@
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "DHANBAD",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "HHB",
@@ -67648,8 +67749,8 @@
     {
       "code": "HRSG",
       "name": "Harsingra Halt",
-      "district": "",
-      "state": "",
+      "district": "Gaya",
+      "state": "Bihar",
       "trains_passing": 2,
       "station_type": "passenger",
       "operational_category": "passenger",
@@ -67657,7 +67758,12 @@
         "lat": 25.076348,
         "lon": 85.224295
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "DANAPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "HRSN",
@@ -73561,8 +73667,8 @@
     {
       "code": "JKDA",
       "name": "Jamkundia",
-      "district": "",
-      "state": "",
+      "district": "Pashchimi Singhbhum",
+      "state": "Jharkhand",
       "trains_passing": 6,
       "station_type": "passenger",
       "coordinates": {
@@ -73570,7 +73676,12 @@
         "lon": 85.523016666
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SER",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "CHAKRADHARPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "JKDK",
@@ -77038,8 +77149,8 @@
     {
       "code": "JTHR",
       "name": "Jethantri Halt",
-      "district": "",
-      "state": "",
+      "district": "Barmer",
+      "state": "Rajasthan",
       "trains_passing": 15,
       "station_type": "passenger",
       "coordinates": {
@@ -77047,7 +77158,12 @@
         "lon": 72.484742
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NWR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "JODHPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "JTHT",
@@ -78141,8 +78257,8 @@
     {
       "code": "KAC",
       "name": "Kasap",
-      "district": "",
-      "state": "",
+      "district": "Bhojpur",
+      "state": "Bihar",
       "trains_passing": 2,
       "station_type": "passenger",
       "operational_category": "passenger",
@@ -78150,7 +78266,12 @@
         "lat": 25.514466,
         "lon": 84.623089
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "DEEN DAYAL UPADHYAYA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "KAD",
@@ -79026,8 +79147,8 @@
     {
       "code": "KARI",
       "name": "Khari",
-      "district": "",
-      "state": "",
+      "district": "Ramban",
+      "state": "Jammu And Kashmir",
       "trains_passing": 11,
       "station_type": "passenger",
       "coordinates": {
@@ -79035,7 +79156,12 @@
         "lon": 75.1400793
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "KARJ",
@@ -79141,8 +79267,8 @@
     {
       "code": "KASA",
       "name": "Kansa",
-      "district": "",
-      "state": "",
+      "district": "Patan",
+      "state": "Gujarat",
       "trains_passing": 24,
       "station_type": "passenger",
       "coordinates": {
@@ -79150,7 +79276,12 @@
         "lon": 72.0649804
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "AHMEDABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "KASH",
@@ -80991,8 +81122,8 @@
     {
       "code": "KDKL",
       "name": "Kodakandla",
-      "district": "",
-      "state": "",
+      "district": "Siddipet",
+      "state": "Telangana",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -81000,7 +81131,12 @@
         "lon": 78.759360665
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SCR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "HYDERABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "KDKN",
@@ -82129,7 +82265,7 @@
     {
       "code": "KEU",
       "name": "Kettur",
-      "district": "",
+      "district": "Solapur",
       "state": "Maharashtra",
       "trains_passing": 12,
       "station_type": "passenger",
@@ -82139,7 +82275,11 @@
         "lat": 18.290045,
         "lon": 74.953589
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "zone": "CR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "SOLAPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "KEV",
@@ -84343,8 +84483,8 @@
     {
       "code": "KIAD",
       "name": "Kempegowda Int Airport",
-      "district": "",
-      "state": "",
+      "district": "Bangalore Rural",
+      "state": "Karnataka",
       "trains_passing": 11,
       "station_type": "passenger",
       "coordinates": {
@@ -84352,7 +84492,12 @@
         "lon": 77.67617
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SWR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "BENGALORE CITY",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "KIAT",
@@ -86005,8 +86150,8 @@
     {
       "code": "KKMP",
       "name": "Katlakunta Medipally",
-      "district": "",
-      "state": "",
+      "district": "Jagtial",
+      "state": "Telangana",
       "trains_passing": 3,
       "station_type": "passenger",
       "coordinates": {
@@ -86014,7 +86159,12 @@
         "lon": 78.8236947
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SCR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "SECUNDERABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "KKN",
@@ -88378,8 +88528,8 @@
     {
       "code": "KMNA",
       "name": "Khemana",
-      "district": "",
-      "state": "",
+      "district": "Banas Kantha",
+      "state": "Gujarat",
       "trains_passing": 22,
       "station_type": "passenger",
       "coordinates": {
@@ -88387,7 +88537,12 @@
         "lon": 71.974912
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "AHMEDABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "KMNC",
@@ -92672,14 +92827,16 @@
     {
       "code": "KRHI",
       "name": "Karhi",
-      "district": "",
+      "district": "Satna",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "KRHR",
@@ -93838,12 +93995,16 @@
     {
       "code": "KRTP",
       "name": "Kartoli Punjab",
-      "district": "",
+      "district": "Hoshiarpur",
       "state": "Punjab",
       "trains_passing": 4,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "AMBALA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "KRTR",
@@ -95854,14 +96015,16 @@
     {
       "code": "KTLO",
       "name": "Kotlo",
-      "district": "",
+      "district": "Khunti",
       "state": "Jharkhand",
       "trains_passing": 29,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "SER",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "RANCHI",
+      "division_source": "inferred-from-route-neighbors"
     },
     {
       "code": "KTLP",
@@ -109310,8 +109473,8 @@
     {
       "code": "MHBD",
       "name": "Mohanbari",
-      "district": "",
-      "state": "",
+      "district": "Jhajjar",
+      "state": "Haryana",
       "trains_passing": 7,
       "station_type": "passenger",
       "coordinates": {
@@ -109319,7 +109482,12 @@
         "lon": 76.398679
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NWR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "BIKANER",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "MHBG",
@@ -111182,8 +111350,8 @@
     {
       "code": "MKBN",
       "name": "Makutban",
-      "district": "",
-      "state": "",
+      "district": "Yavatmal",
+      "state": "Maharashtra",
       "trains_passing": 7,
       "station_type": "passenger",
       "coordinates": {
@@ -111191,7 +111359,12 @@
         "lon": 78.856269444
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "CR",
+      "zone_source": "inferred-from-route-neighbors",
+      "division": "NAGPUR",
+      "division_source": "inferred-from-route-neighbors",
+      "state_source": "inferred-from-route-neighbors"
     },
     {
       "code": "MKC",
@@ -114970,14 +115143,16 @@
     {
       "code": "MORY",
       "name": "Moriya",
-      "district": "",
+      "district": "Banas Kantha",
       "state": "Gujarat",
       "trains_passing": 10,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "MOT",
@@ -116478,8 +116653,8 @@
     {
       "code": "MRJN",
       "name": "Mirjan",
-      "district": "",
-      "state": "",
+      "district": "Uttara Kannada",
+      "state": "Karnataka",
       "trains_passing": 44,
       "station_type": "passenger",
       "coordinates": {
@@ -116487,7 +116662,12 @@
         "lon": 74.425018
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "KR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "KAWR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "MRK",
@@ -118510,8 +118690,8 @@
     {
       "code": "MTSI",
       "name": "Moti Sadhli",
-      "district": "",
-      "state": "",
+      "district": "Chhota Udaipur",
+      "state": "Gujarat",
       "trains_passing": 6,
       "station_type": "passenger",
       "coordinates": {
@@ -118519,7 +118699,12 @@
         "lon": 74.1841469
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "MTSK",
@@ -121352,14 +121537,16 @@
     {
       "code": "NAGD",
       "name": "Nagod",
-      "district": "",
+      "district": "Satna",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "NAH",
@@ -122589,8 +122776,8 @@
     {
       "code": "NDAM",
       "name": "Nadigam",
-      "district": "",
-      "state": "",
+      "district": "Budgam",
+      "state": "Jammu And Kashmir",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -122598,7 +122785,12 @@
         "lon": 74.66178
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "NDAZ",
@@ -125158,11 +125350,16 @@
     {
       "code": "NJAJ",
       "name": "New Jhajha Jn",
-      "district": "",
-      "state": "",
+      "district": "Supaul",
+      "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "SAMASTIPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "NJB",
@@ -132956,8 +133153,8 @@
     {
       "code": "PCD",
       "name": "Pattakudi",
-      "district": "",
-      "state": "",
+      "district": "Karaikal",
+      "state": "Puduchery",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -132965,7 +133162,12 @@
         "lon": 79.77025
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "TRICHY",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "PCDR",
@@ -135356,14 +135558,16 @@
     {
       "code": "PHWI",
       "name": "Phulwari",
-      "district": "",
+      "district": "Panna",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "PHWR",
@@ -137050,8 +137254,8 @@
     {
       "code": "PLRD",
       "name": "Padaliya Road",
-      "district": "",
-      "state": "",
+      "district": "Chhota Udaipur",
+      "state": "Gujarat",
       "trains_passing": 6,
       "station_type": "passenger",
       "coordinates": {
@@ -137059,7 +137263,12 @@
         "lon": 74.0737257
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "PLS",
@@ -145356,12 +145565,16 @@
     {
       "code": "RDHR",
       "name": "Riddhapur",
-      "district": "",
+      "district": "Amravati",
       "state": "Maharashtra",
       "trains_passing": 4,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "CR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "NAGPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "RDI",
@@ -145652,8 +145865,8 @@
     {
       "code": "REAI",
       "name": "Reasi",
-      "district": "",
-      "state": "",
+      "district": "Reasi",
+      "state": "Jammu And Kashmir",
       "trains_passing": 8,
       "station_type": "passenger",
       "coordinates": {
@@ -145661,7 +145874,12 @@
         "lon": 74.8792436
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "RECH",
@@ -147971,14 +148189,16 @@
     {
       "code": "RLPL",
       "name": "Rama Lingaya Palle",
-      "district": "",
+      "district": "Kurnool",
       "state": "Andhra Pradesh",
       "trains_passing": 24,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "SCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "GUNTAKAL",
+      "division_source": "inferred-from-route-neighbors"
     },
     {
       "code": "RLR",
@@ -149746,14 +149966,16 @@
     {
       "code": "RPCA",
       "name": "Rompicharla",
-      "district": "",
+      "district": "Palnadu",
       "state": "Andhra Pradesh",
       "trains_passing": 1,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "SCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "GUNTUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "RPD",
@@ -149976,14 +150198,16 @@
     {
       "code": "RPNN",
       "name": "Rampur Naikin",
-      "district": "",
+      "district": "Sidhi",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "RPO",
@@ -152799,8 +153023,8 @@
     {
       "code": "SANG",
       "name": "Sairang",
-      "district": "",
-      "state": "",
+      "district": "Aizawl",
+      "state": "Mizoram",
       "trains_passing": 8,
       "station_type": "passenger",
       "coordinates": {
@@ -152808,7 +153032,12 @@
         "lon": 92.652222222
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NFR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "LUMDING",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "SANH",
@@ -158160,8 +158389,8 @@
     {
       "code": "SIHI",
       "name": "Shihori",
-      "district": "",
-      "state": "",
+      "district": "Banas Kantha",
+      "state": "Gujarat",
       "trains_passing": 24,
       "station_type": "passenger",
       "coordinates": {
@@ -158169,7 +158398,12 @@
         "lon": 71.8167
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "AHMEDABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "SIHO",
@@ -158365,14 +158599,16 @@
     {
       "code": "SILP",
       "name": "Silpara",
-      "district": "",
+      "district": "Rewa",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "SILR",
@@ -158620,8 +158856,8 @@
     {
       "code": "SIPT",
       "name": "Siddipet",
-      "district": "",
-      "state": "",
+      "district": "Siddipet",
+      "state": "Telangana",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -158629,7 +158865,12 @@
         "lon": 78.885491
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SCR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "HYDERABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "SIQ",
@@ -161313,8 +161554,8 @@
     {
       "code": "SMBR",
       "name": "Sumber",
-      "district": "",
-      "state": "",
+      "district": "Ramban",
+      "state": "Jammu And Kashmir",
       "trains_passing": 12,
       "station_type": "passenger",
       "coordinates": {
@@ -161322,7 +161563,12 @@
         "lon": 75.1168024
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "SMBX",
@@ -163094,8 +163340,8 @@
     {
       "code": "SNNR",
       "name": "Sindhanur",
-      "district": "",
-      "state": "",
+      "district": "Raichur",
+      "state": "Karnataka",
       "trains_passing": 6,
       "station_type": "passenger",
       "coordinates": {
@@ -163103,7 +163349,12 @@
         "lon": 76.768
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SWR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "HUBBALLI",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "SNO",
@@ -165902,8 +166153,8 @@
     {
       "code": "SRJR",
       "name": "Sarsa Jarnalpur",
-      "district": "",
-      "state": "",
+      "district": "Sheikhpura",
+      "state": "Bihar",
       "trains_passing": 2,
       "station_type": "passenger",
       "coordinates": {
@@ -165911,7 +166162,12 @@
         "lon": 85.783055555
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "DANAPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "SRK",
@@ -172185,8 +172441,8 @@
     {
       "code": "TDE",
       "name": "Thudiyalur",
-      "district": "",
-      "state": "",
+      "district": "Coimbatore",
+      "state": "Tamil Nadu",
       "trains_passing": 10,
       "station_type": "passenger",
       "coordinates": {
@@ -172194,7 +172450,12 @@
         "lon": 76.948188
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "SA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "TDH",
@@ -175041,8 +175302,8 @@
     {
       "code": "TKWA",
       "name": "Tilakwada",
-      "district": "",
-      "state": "",
+      "district": "Narmada",
+      "state": "Gujarat",
       "trains_passing": 10,
       "station_type": "passenger",
       "coordinates": {
@@ -175050,7 +175311,12 @@
         "lon": 73.58988965
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "TKWD",
@@ -182013,7 +182279,7 @@
     {
       "code": "URGR",
       "name": "Udayagiri Ratnagiri Road",
-      "district": "",
+      "district": "Jajpur",
       "state": "Odisha",
       "trains_passing": 2,
       "station_type": "passenger",
@@ -182023,7 +182289,11 @@
         "lat": 20.637011,
         "lon": 86.206788
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "zone": "ECOR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "KHURDA ROAD",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "URH",
@@ -185512,8 +185782,8 @@
     {
       "code": "VNTD",
       "name": "Vantada Halt",
-      "district": "",
-      "state": "",
+      "district": "Sabarkantha",
+      "state": "Gujarat",
       "trains_passing": 5,
       "station_type": "passenger",
       "operational_category": "passenger",
@@ -185521,7 +185791,12 @@
         "lat": 23.612746,
         "lon": 73.079692
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "zone": "NWR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "AJMER",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "VNUP",
@@ -187496,8 +187771,8 @@
     {
       "code": "WAAD",
       "name": "Wayad",
-      "district": "",
-      "state": "",
+      "district": "Patan",
+      "state": "Gujarat",
       "trains_passing": 24,
       "station_type": "passenger",
       "coordinates": {
@@ -187505,7 +187780,12 @@
         "lon": 72.0341418
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "AHMEDABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     {
       "code": "WAB",
@@ -191398,8 +191678,8 @@
     "ABRV": {
       "code": "ABRV",
       "name": "Ambari Richhavi",
-      "district": "",
-      "state": "",
+      "district": "Alirajpur",
+      "state": "Madhya Pradesh",
       "trains_passing": 6,
       "station_type": "passenger",
       "coordinates": {
@@ -191407,7 +191687,12 @@
         "lon": 74.2721954
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "ABS": {
       "code": "ABS",
@@ -194701,8 +194986,8 @@
     "ALMG": {
       "code": "ALMG",
       "name": "Alamganj",
-      "district": "",
-      "state": "",
+      "district": "Dhubri",
+      "state": "Assam",
       "trains_passing": 1,
       "station_type": "passenger",
       "coordinates": {
@@ -194710,7 +194995,12 @@
         "lon": 90.0255749
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NFR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "RANGIYA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "ALMR": {
       "code": "ALMR",
@@ -197663,8 +197953,8 @@
     "ARPR": {
       "code": "ARPR",
       "name": "Alirajpur",
-      "district": "",
-      "state": "",
+      "district": "Alirajpur",
+      "state": "Madhya Pradesh",
       "trains_passing": 6,
       "station_type": "passenger",
       "coordinates": {
@@ -197672,7 +197962,12 @@
         "lon": 74.3981
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "ARQ": {
       "code": "ARQ",
@@ -198780,8 +199075,8 @@
     "ATWN": {
       "code": "ATWN",
       "name": "Asthwan",
-      "district": "",
-      "state": "",
+      "district": "Nalanda",
+      "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -198789,7 +199084,12 @@
         "lon": 85.631944444
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "DANAPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "ATX": {
       "code": "ATX",
@@ -200365,8 +200665,8 @@
     "BAKK": {
       "code": "BAKK",
       "name": "Bakkal",
-      "district": "",
-      "state": "",
+      "district": "Reasi",
+      "state": "Jammu And Kashmir",
       "trains_passing": 7,
       "station_type": "passenger",
       "coordinates": {
@@ -200374,7 +200674,12 @@
         "lon": 74.8943497
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "BAKL": {
       "code": "BAKL",
@@ -202297,14 +202602,16 @@
     "BCMR": {
       "code": "BCMR",
       "name": "Bechimari",
-      "district": "",
+      "district": "Bongaigaon",
       "state": "Assam",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NFR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "RANGIYA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "BCN": {
       "code": "BCN",
@@ -204155,8 +204462,8 @@
     "BEED": {
       "code": "BEED",
       "name": "Beed",
-      "district": "",
-      "state": "",
+      "district": "Beed",
+      "state": "Maharashtra",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -204164,7 +204471,12 @@
         "lon": 75.7388
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "CR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "PUNE",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "BEF": {
       "code": "BEF",
@@ -204666,14 +204978,16 @@
     "BETA": {
       "code": "BETA",
       "name": "Barethiya",
-      "district": "",
+      "district": "Satna",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "BETI": {
       "code": "BETI",
@@ -205229,8 +205543,8 @@
     "BGBI": {
       "code": "BGBI",
       "name": "Bagribari",
-      "district": "",
-      "state": "",
+      "district": "Dhubri",
+      "state": "Assam",
       "trains_passing": 2,
       "station_type": "passenger",
       "coordinates": {
@@ -205238,7 +205552,12 @@
         "lon": 90.1205867
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NFR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "RANGIYA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "BGBR": {
       "code": "BGBR",
@@ -206099,14 +206418,16 @@
     "BGWR": {
       "code": "BGWR",
       "name": "Baghwar",
-      "district": "",
+      "district": "Sidhi",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "BGX": {
       "code": "BGX",
@@ -210892,8 +211213,8 @@
     "BLPA": {
       "code": "BLPA",
       "name": "Bilasipara",
-      "district": "",
-      "state": "",
+      "district": "Dhubri",
+      "state": "Assam",
       "trains_passing": 2,
       "station_type": "passenger",
       "coordinates": {
@@ -210901,7 +211222,12 @@
         "lon": 90.2352163
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NFR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "RANGIYA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "BLPE": {
       "code": "BLPE",
@@ -215552,8 +215878,8 @@
     "BRBG": {
       "code": "BRBG",
       "name": "Barbigha",
-      "district": "",
-      "state": "",
+      "district": "Sheikhpura",
+      "state": "Bihar",
       "trains_passing": 2,
       "station_type": "passenger",
       "coordinates": {
@@ -215561,7 +215887,12 @@
         "lon": 85.8525
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "DANAPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "BRBH": {
       "code": "BRBH",
@@ -223057,8 +223388,8 @@
     "CBDH": {
       "code": "CBDH",
       "name": "Cbd Naya Raipur",
-      "district": "",
-      "state": "",
+      "district": "Raipur",
+      "state": "Chhatisgarh",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -223066,7 +223397,12 @@
         "lon": 81.763615
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "RAIPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "CBE": {
       "code": "CBE",
@@ -224743,7 +225079,11 @@
       "trains_passing": 8,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NER",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "IZZATNAGAR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "CHAR": {
       "code": "CHAR",
@@ -225283,8 +225623,8 @@
     "CHLI": {
       "code": "CHLI",
       "name": "Chikhloli",
-      "district": "",
-      "state": "",
+      "district": "Thane",
+      "state": "Maharashtra",
       "trains_passing": 100,
       "station_type": "passenger",
       "coordinates": {
@@ -225292,7 +225632,12 @@
         "lon": 73.220777
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "CR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "MUMBAI",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "CHLK": {
       "code": "CHLK",
@@ -225732,14 +226077,16 @@
     "CHRT": {
       "code": "CHRT",
       "name": "Churhat",
-      "district": "",
+      "district": "Sidhi",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "CHRU": {
       "code": "CHRU",
@@ -226146,8 +226493,8 @@
     "CIM": {
       "code": "CIM",
       "name": "Chettipalayam",
-      "district": "",
-      "state": "",
+      "district": "Coimbatore",
+      "state": "Tamil Nadu",
       "trains_passing": 1,
       "station_type": "passenger",
       "coordinates": {
@@ -226155,7 +226502,12 @@
         "lon": 77.033429
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "SA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "CIN": {
       "code": "CIN",
@@ -232838,8 +233190,8 @@
     "DDDA": {
       "code": "DDDA",
       "name": "Duddeda",
-      "district": "",
-      "state": "",
+      "district": "Siddipet",
+      "state": "Telangana",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -232847,7 +233199,12 @@
         "lon": 78.891047022
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SCR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "HYDERABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "DDDM": {
       "code": "DDDM",
@@ -233353,14 +233710,16 @@
     "DED": {
       "code": "DED",
       "name": "Dandeli",
-      "district": "",
+      "district": "Uttara Kannada",
       "state": "Karnataka",
       "trains_passing": 4,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "SWR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "HUBBALLI",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "DEE": {
       "code": "DEE",
@@ -239487,12 +239846,16 @@
     "DRDG": {
       "code": "DRDG",
       "name": "Daridag",
-      "district": "",
+      "district": "Ramgarh",
       "state": "Jharkhand",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "DHANBAD",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "DRE": {
       "code": "DRE",
@@ -241708,14 +242071,16 @@
     "DVNR": {
       "code": "DVNR",
       "name": "Devendra Nagar",
-      "district": "",
+      "district": "Panna",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "DVR": {
       "code": "DVR",
@@ -242896,8 +243261,8 @@
     "EKNR": {
       "code": "EKNR",
       "name": "Ekta Nagar",
-      "district": "",
-      "state": "",
+      "district": "Narmada",
+      "state": "Gujarat",
       "trains_passing": 22,
       "station_type": "passenger",
       "coordinates": {
@@ -242905,7 +243270,12 @@
         "lon": 73.688899
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "EKR": {
       "code": "EKR",
@@ -246426,14 +246796,16 @@
     "GDWR": {
       "code": "GDWR",
       "name": "Garudeshwar",
-      "district": "",
+      "district": "Narmada",
       "state": "Gujarat",
       "trains_passing": 10,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "GDX": {
       "code": "GDX",
@@ -247170,14 +247542,16 @@
     "GGWT": {
       "code": "GGWT",
       "name": "Govindgarh White Tiger",
-      "district": "",
+      "district": "Rewa",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "GGY": {
       "code": "GGY",
@@ -254781,14 +255155,16 @@
     "HAY": {
       "code": "HAY",
       "name": "Hautley",
-      "district": "",
+      "district": "Golaghat",
       "state": "Assam",
       "trains_passing": 6,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "NFR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "TINSUKIA",
+      "division_source": "inferred-from-route-neighbors"
     },
     "HB": {
       "code": "HB",
@@ -255892,7 +256268,11 @@
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "DHANBAD",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "HHB": {
       "code": "HHB",
@@ -258430,8 +258810,8 @@
     "HRSG": {
       "code": "HRSG",
       "name": "Harsingra Halt",
-      "district": "",
-      "state": "",
+      "district": "Gaya",
+      "state": "Bihar",
       "trains_passing": 2,
       "station_type": "passenger",
       "operational_category": "passenger",
@@ -258439,7 +258819,12 @@
         "lat": 25.076348,
         "lon": 85.224295
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "DANAPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "HRSN": {
       "code": "HRSN",
@@ -264343,8 +264728,8 @@
     "JKDA": {
       "code": "JKDA",
       "name": "Jamkundia",
-      "district": "",
-      "state": "",
+      "district": "Pashchimi Singhbhum",
+      "state": "Jharkhand",
       "trains_passing": 6,
       "station_type": "passenger",
       "coordinates": {
@@ -264352,7 +264737,12 @@
         "lon": 85.523016666
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SER",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "CHAKRADHARPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "JKDK": {
       "code": "JKDK",
@@ -267820,8 +268210,8 @@
     "JTHR": {
       "code": "JTHR",
       "name": "Jethantri Halt",
-      "district": "",
-      "state": "",
+      "district": "Barmer",
+      "state": "Rajasthan",
       "trains_passing": 15,
       "station_type": "passenger",
       "coordinates": {
@@ -267829,7 +268219,12 @@
         "lon": 72.484742
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NWR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "JODHPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "JTHT": {
       "code": "JTHT",
@@ -268923,8 +269318,8 @@
     "KAC": {
       "code": "KAC",
       "name": "Kasap",
-      "district": "",
-      "state": "",
+      "district": "Bhojpur",
+      "state": "Bihar",
       "trains_passing": 2,
       "station_type": "passenger",
       "operational_category": "passenger",
@@ -268932,7 +269327,12 @@
         "lat": 25.514466,
         "lon": 84.623089
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "DEEN DAYAL UPADHYAYA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "KAD": {
       "code": "KAD",
@@ -269808,8 +270208,8 @@
     "KARI": {
       "code": "KARI",
       "name": "Khari",
-      "district": "",
-      "state": "",
+      "district": "Ramban",
+      "state": "Jammu And Kashmir",
       "trains_passing": 11,
       "station_type": "passenger",
       "coordinates": {
@@ -269817,7 +270217,12 @@
         "lon": 75.1400793
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "KARJ": {
       "code": "KARJ",
@@ -269923,8 +270328,8 @@
     "KASA": {
       "code": "KASA",
       "name": "Kansa",
-      "district": "",
-      "state": "",
+      "district": "Patan",
+      "state": "Gujarat",
       "trains_passing": 24,
       "station_type": "passenger",
       "coordinates": {
@@ -269932,7 +270337,12 @@
         "lon": 72.0649804
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "AHMEDABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "KASH": {
       "code": "KASH",
@@ -271773,8 +272183,8 @@
     "KDKL": {
       "code": "KDKL",
       "name": "Kodakandla",
-      "district": "",
-      "state": "",
+      "district": "Siddipet",
+      "state": "Telangana",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -271782,7 +272192,12 @@
         "lon": 78.759360665
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SCR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "HYDERABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "KDKN": {
       "code": "KDKN",
@@ -272911,7 +273326,7 @@
     "KEU": {
       "code": "KEU",
       "name": "Kettur",
-      "district": "",
+      "district": "Solapur",
       "state": "Maharashtra",
       "trains_passing": 12,
       "station_type": "passenger",
@@ -272921,7 +273336,11 @@
         "lat": 18.290045,
         "lon": 74.953589
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "zone": "CR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "SOLAPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "KEV": {
       "code": "KEV",
@@ -275125,8 +275544,8 @@
     "KIAD": {
       "code": "KIAD",
       "name": "Kempegowda Int Airport",
-      "district": "",
-      "state": "",
+      "district": "Bangalore Rural",
+      "state": "Karnataka",
       "trains_passing": 11,
       "station_type": "passenger",
       "coordinates": {
@@ -275134,7 +275553,12 @@
         "lon": 77.67617
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SWR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "BENGALORE CITY",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "KIAT": {
       "code": "KIAT",
@@ -276787,8 +277211,8 @@
     "KKMP": {
       "code": "KKMP",
       "name": "Katlakunta Medipally",
-      "district": "",
-      "state": "",
+      "district": "Jagtial",
+      "state": "Telangana",
       "trains_passing": 3,
       "station_type": "passenger",
       "coordinates": {
@@ -276796,7 +277220,12 @@
         "lon": 78.8236947
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SCR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "SECUNDERABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "KKN": {
       "code": "KKN",
@@ -279160,8 +279589,8 @@
     "KMNA": {
       "code": "KMNA",
       "name": "Khemana",
-      "district": "",
-      "state": "",
+      "district": "Banas Kantha",
+      "state": "Gujarat",
       "trains_passing": 22,
       "station_type": "passenger",
       "coordinates": {
@@ -279169,7 +279598,12 @@
         "lon": 71.974912
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "AHMEDABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "KMNC": {
       "code": "KMNC",
@@ -283454,14 +283888,16 @@
     "KRHI": {
       "code": "KRHI",
       "name": "Karhi",
-      "district": "",
+      "district": "Satna",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "KRHR": {
       "code": "KRHR",
@@ -284620,12 +285056,16 @@
     "KRTP": {
       "code": "KRTP",
       "name": "Kartoli Punjab",
-      "district": "",
+      "district": "Hoshiarpur",
       "state": "Punjab",
       "trains_passing": 4,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "AMBALA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "KRTR": {
       "code": "KRTR",
@@ -286636,14 +287076,16 @@
     "KTLO": {
       "code": "KTLO",
       "name": "Kotlo",
-      "district": "",
+      "district": "Khunti",
       "state": "Jharkhand",
       "trains_passing": 29,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "SER",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "RANCHI",
+      "division_source": "inferred-from-route-neighbors"
     },
     "KTLP": {
       "code": "KTLP",
@@ -300092,8 +300534,8 @@
     "MHBD": {
       "code": "MHBD",
       "name": "Mohanbari",
-      "district": "",
-      "state": "",
+      "district": "Jhajjar",
+      "state": "Haryana",
       "trains_passing": 7,
       "station_type": "passenger",
       "coordinates": {
@@ -300101,7 +300543,12 @@
         "lon": 76.398679
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NWR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "BIKANER",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "MHBG": {
       "code": "MHBG",
@@ -301964,8 +302411,8 @@
     "MKBN": {
       "code": "MKBN",
       "name": "Makutban",
-      "district": "",
-      "state": "",
+      "district": "Yavatmal",
+      "state": "Maharashtra",
       "trains_passing": 7,
       "station_type": "passenger",
       "coordinates": {
@@ -301973,7 +302420,12 @@
         "lon": 78.856269444
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "CR",
+      "zone_source": "inferred-from-route-neighbors",
+      "division": "NAGPUR",
+      "division_source": "inferred-from-route-neighbors",
+      "state_source": "inferred-from-route-neighbors"
     },
     "MKC": {
       "code": "MKC",
@@ -305752,14 +306204,16 @@
     "MORY": {
       "code": "MORY",
       "name": "Moriya",
-      "district": "",
+      "district": "Banas Kantha",
       "state": "Gujarat",
       "trains_passing": 10,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "MOT": {
       "code": "MOT",
@@ -307260,8 +307714,8 @@
     "MRJN": {
       "code": "MRJN",
       "name": "Mirjan",
-      "district": "",
-      "state": "",
+      "district": "Uttara Kannada",
+      "state": "Karnataka",
       "trains_passing": 44,
       "station_type": "passenger",
       "coordinates": {
@@ -307269,7 +307723,12 @@
         "lon": 74.425018
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "KR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "KAWR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "MRK": {
       "code": "MRK",
@@ -309292,8 +309751,8 @@
     "MTSI": {
       "code": "MTSI",
       "name": "Moti Sadhli",
-      "district": "",
-      "state": "",
+      "district": "Chhota Udaipur",
+      "state": "Gujarat",
       "trains_passing": 6,
       "station_type": "passenger",
       "coordinates": {
@@ -309301,7 +309760,12 @@
         "lon": 74.1841469
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "MTSK": {
       "code": "MTSK",
@@ -312134,14 +312598,16 @@
     "NAGD": {
       "code": "NAGD",
       "name": "Nagod",
-      "district": "",
+      "district": "Satna",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "NAH": {
       "code": "NAH",
@@ -313371,8 +313837,8 @@
     "NDAM": {
       "code": "NDAM",
       "name": "Nadigam",
-      "district": "",
-      "state": "",
+      "district": "Budgam",
+      "state": "Jammu And Kashmir",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -313380,7 +313846,12 @@
         "lon": 74.66178
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "NDAZ": {
       "code": "NDAZ",
@@ -315940,11 +316411,16 @@
     "NJAJ": {
       "code": "NJAJ",
       "name": "New Jhajha Jn",
-      "district": "",
-      "state": "",
+      "district": "Supaul",
+      "state": "Bihar",
       "trains_passing": 4,
       "station_type": "passenger",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "SAMASTIPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "NJB": {
       "code": "NJB",
@@ -323738,8 +324214,8 @@
     "PCD": {
       "code": "PCD",
       "name": "Pattakudi",
-      "district": "",
-      "state": "",
+      "district": "Karaikal",
+      "state": "Puduchery",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -323747,7 +324223,12 @@
         "lon": 79.77025
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "TRICHY",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "PCDR": {
       "code": "PCDR",
@@ -326138,14 +326619,16 @@
     "PHWI": {
       "code": "PHWI",
       "name": "Phulwari",
-      "district": "",
+      "district": "Panna",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "PHWR": {
       "code": "PHWR",
@@ -327832,8 +328315,8 @@
     "PLRD": {
       "code": "PLRD",
       "name": "Padaliya Road",
-      "district": "",
-      "state": "",
+      "district": "Chhota Udaipur",
+      "state": "Gujarat",
       "trains_passing": 6,
       "station_type": "passenger",
       "coordinates": {
@@ -327841,7 +328324,12 @@
         "lon": 74.0737257
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "PLS": {
       "code": "PLS",
@@ -336138,12 +336626,16 @@
     "RDHR": {
       "code": "RDHR",
       "name": "Riddhapur",
-      "district": "",
+      "district": "Amravati",
       "state": "Maharashtra",
       "trains_passing": 4,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "CR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "NAGPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "RDI": {
       "code": "RDI",
@@ -336434,8 +336926,8 @@
     "REAI": {
       "code": "REAI",
       "name": "Reasi",
-      "district": "",
-      "state": "",
+      "district": "Reasi",
+      "state": "Jammu And Kashmir",
       "trains_passing": 8,
       "station_type": "passenger",
       "coordinates": {
@@ -336443,7 +336935,12 @@
         "lon": 74.8792436
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "RECH": {
       "code": "RECH",
@@ -338753,14 +339250,16 @@
     "RLPL": {
       "code": "RLPL",
       "name": "Rama Lingaya Palle",
-      "district": "",
+      "district": "Kurnool",
       "state": "Andhra Pradesh",
       "trains_passing": 24,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "SCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "GUNTAKAL",
+      "division_source": "inferred-from-route-neighbors"
     },
     "RLR": {
       "code": "RLR",
@@ -340528,14 +341027,16 @@
     "RPCA": {
       "code": "RPCA",
       "name": "Rompicharla",
-      "district": "",
+      "district": "Palnadu",
       "state": "Andhra Pradesh",
       "trains_passing": 1,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "SCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "GUNTUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "RPD": {
       "code": "RPD",
@@ -340758,14 +341259,16 @@
     "RPNN": {
       "code": "RPNN",
       "name": "Rampur Naikin",
-      "district": "",
+      "district": "Sidhi",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "RPO": {
       "code": "RPO",
@@ -343581,8 +344084,8 @@
     "SANG": {
       "code": "SANG",
       "name": "Sairang",
-      "district": "",
-      "state": "",
+      "district": "Aizawl",
+      "state": "Mizoram",
       "trains_passing": 8,
       "station_type": "passenger",
       "coordinates": {
@@ -343590,7 +344093,12 @@
         "lon": 92.652222222
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NFR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "LUMDING",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "SANH": {
       "code": "SANH",
@@ -348942,8 +349450,8 @@
     "SIHI": {
       "code": "SIHI",
       "name": "Shihori",
-      "district": "",
-      "state": "",
+      "district": "Banas Kantha",
+      "state": "Gujarat",
       "trains_passing": 24,
       "station_type": "passenger",
       "coordinates": {
@@ -348951,7 +349459,12 @@
         "lon": 71.8167
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "AHMEDABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "SIHO": {
       "code": "SIHO",
@@ -349147,14 +349660,16 @@
     "SILP": {
       "code": "SILP",
       "name": "Silpara",
-      "district": "",
+      "district": "Rewa",
       "state": "Madhya Pradesh",
       "trains_passing": 2,
       "station_type": "passenger",
       "state_source": "manual-verified (Section 1 web review)",
       "zone": "WCR",
       "zone_source": "manual-verified (Section 1 web review)",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "division": "JABALPUR",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "SILR": {
       "code": "SILR",
@@ -349402,8 +349917,8 @@
     "SIPT": {
       "code": "SIPT",
       "name": "Siddipet",
-      "district": "",
-      "state": "",
+      "district": "Siddipet",
+      "state": "Telangana",
       "trains_passing": 4,
       "station_type": "passenger",
       "coordinates": {
@@ -349411,7 +349926,12 @@
         "lon": 78.885491
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SCR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "HYDERABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "SIQ": {
       "code": "SIQ",
@@ -352095,8 +352615,8 @@
     "SMBR": {
       "code": "SMBR",
       "name": "Sumber",
-      "district": "",
-      "state": "",
+      "district": "Ramban",
+      "state": "Jammu And Kashmir",
       "trains_passing": 12,
       "station_type": "passenger",
       "coordinates": {
@@ -352104,7 +352624,12 @@
         "lon": 75.1168024
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "NR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "JAMMU",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "SMBX": {
       "code": "SMBX",
@@ -353876,8 +354401,8 @@
     "SNNR": {
       "code": "SNNR",
       "name": "Sindhanur",
-      "district": "",
-      "state": "",
+      "district": "Raichur",
+      "state": "Karnataka",
       "trains_passing": 6,
       "station_type": "passenger",
       "coordinates": {
@@ -353885,7 +354410,12 @@
         "lon": 76.768
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SWR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "HUBBALLI",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "SNO": {
       "code": "SNO",
@@ -356684,8 +357214,8 @@
     "SRJR": {
       "code": "SRJR",
       "name": "Sarsa Jarnalpur",
-      "district": "",
-      "state": "",
+      "district": "Sheikhpura",
+      "state": "Bihar",
       "trains_passing": 2,
       "station_type": "passenger",
       "coordinates": {
@@ -356693,7 +357223,12 @@
         "lon": 85.783055555
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "ECR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "DANAPUR",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "SRK": {
       "code": "SRK",
@@ -362967,8 +363502,8 @@
     "TDE": {
       "code": "TDE",
       "name": "Thudiyalur",
-      "district": "",
-      "state": "",
+      "district": "Coimbatore",
+      "state": "Tamil Nadu",
       "trains_passing": 10,
       "station_type": "passenger",
       "coordinates": {
@@ -362976,7 +363511,12 @@
         "lon": 76.948188
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "SR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "SA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "TDH": {
       "code": "TDH",
@@ -365823,8 +366363,8 @@
     "TKWA": {
       "code": "TKWA",
       "name": "Tilakwada",
-      "district": "",
-      "state": "",
+      "district": "Narmada",
+      "state": "Gujarat",
       "trains_passing": 10,
       "station_type": "passenger",
       "coordinates": {
@@ -365832,7 +366372,12 @@
         "lon": 73.58988965
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "VADODARA",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "TKWD": {
       "code": "TKWD",
@@ -372795,7 +373340,7 @@
     "URGR": {
       "code": "URGR",
       "name": "Udayagiri Ratnagiri Road",
-      "district": "",
+      "district": "Jajpur",
       "state": "Odisha",
       "trains_passing": 2,
       "station_type": "passenger",
@@ -372805,7 +373350,11 @@
         "lat": 20.637011,
         "lon": 86.206788
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "zone": "ECOR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "KHURDA ROAD",
+      "division_source": "manual-verified (web review Dec 2026)"
     },
     "URH": {
       "code": "URH",
@@ -376294,8 +376843,8 @@
     "VNTD": {
       "code": "VNTD",
       "name": "Vantada Halt",
-      "district": "",
-      "state": "",
+      "district": "Sabarkantha",
+      "state": "Gujarat",
       "trains_passing": 5,
       "station_type": "passenger",
       "operational_category": "passenger",
@@ -376303,7 +376852,12 @@
         "lat": 23.612746,
         "lon": 73.079692
       },
-      "coordinates_source": "railgrid_geo.json"
+      "coordinates_source": "railgrid_geo.json",
+      "zone": "NWR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "AJMER",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "VNUP": {
       "code": "VNUP",
@@ -378278,8 +378832,8 @@
     "WAAD": {
       "code": "WAAD",
       "name": "Wayad",
-      "district": "",
-      "state": "",
+      "district": "Patan",
+      "state": "Gujarat",
       "trains_passing": 24,
       "station_type": "passenger",
       "coordinates": {
@@ -378287,7 +378841,12 @@
         "lon": 72.0341418
       },
       "coordinates_source": "station_enrichment.json",
-      "operational_category": "passenger"
+      "operational_category": "passenger",
+      "zone": "WR",
+      "zone_source": "manual-verified (web review Dec 2026)",
+      "division": "AHMEDABAD",
+      "division_source": "manual-verified (web review Dec 2026)",
+      "state_source": "manual-verified (web review Dec 2026)"
     },
     "WAB": {
       "code": "WAB",
