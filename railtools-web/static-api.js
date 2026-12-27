@@ -453,6 +453,74 @@
     return h ? `${h}h ${String(m).padStart(2, "0")}m` : `${m}m`;
   }
 
+  const METRO_CLUSTERS = [
+    ["SBC", "YPR", "KJM", "SMVB", "BNC", "BAND", "YNK", "WFD"],
+    ["SC", "HYB", "KCG", "LPI", "CHZ", "BMT", "FM"],
+    ["MAS", "MS", "TBM", "PER", "AVD", "MSB"],
+    ["NDLS", "DLI", "NZM", "ANVT", "DEC", "DEE", "GZB"],
+    ["CSMT", "CSTM", "DR", "LTT", "BDTS", "MMCT", "BCT", "KYN", "TNA", "PNVL", "ADH"],
+    ["HWH", "SDAH", "KOAA", "SHM", "SRC"],
+    ["PUNE", "SVJR", "CCH", "LNL"],
+    ["BZA", "RGM", "GNT", "TEL"],
+  ];
+  const METRO_LOOKUP = new Map();
+  for (const cluster of METRO_CLUSTERS) {
+    for (const code of cluster) METRO_LOOKUP.set(code, cluster);
+  }
+  const WEEKDAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
+
+  function isHaltingStop(route, idx, minHaltMins = 1) {
+    if (!Array.isArray(route) || idx < 0 || idx >= route.length) return false;
+    if (idx === 0 || idx === route.length - 1) return true;
+    const stop = route[idx] || {};
+    const arr = parseTimeMinutes(stop.arrival);
+    const dep = parseTimeMinutes(stop.departure);
+    if (arr === null && dep === null) return false;
+    if (arr !== null && dep !== null) {
+      if (dep === arr) return false;
+      const diff = dep >= arr ? dep - arr : (dep + 1440) - arr;
+      return diff >= minHaltMins;
+    }
+    return true;
+  }
+
+  function shiftIsoDate(dateStr, offsetDays) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(dateStr || ""))) return null;
+    const [y, m, d] = String(dateStr).split("-").map(Number);
+    const dt = new Date(Date.UTC(y, m - 1, d));
+    dt.setUTCDate(dt.getUTCDate() + Number(offsetDays || 0));
+    return dt.toISOString().slice(0, 10);
+  }
+
+  function runsOnDate(train, isoDate) {
+    if (!isoDate || !/^\d{4}-\d{2}-\d{2}$/.test(String(isoDate))) return true;
+    const raw = train?.run_days;
+    if (!raw) return true;
+    const [y, m, d] = String(isoDate).split("-").map(Number);
+    const weekday = WEEKDAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
+    if (Array.isArray(raw)) {
+      if (!raw.length) return true;
+      return raw.some((item) => String(item).trim().toUpperCase().slice(0, 3) === weekday);
+    }
+    if (typeof raw === "object") {
+      const vals = Object.values(raw);
+      if (!vals.some(Boolean)) return true;
+      const match = Object.entries(raw).find(([k]) => String(k).trim().toUpperCase().slice(0, 3) === weekday);
+      return match ? Boolean(match[1]) : false;
+    }
+    return true;
+  }
+
+  function connectionComfortScore(layoverMins, isMetroTransfer, minBuffer) {
+    // Sweet spot: 60–120 min buffer; penalize tight transfers harder than modest waits.
+    let penalty = 0;
+    if (layoverMins < 60) penalty = (60 - layoverMins) * 3;
+    else if (layoverMins > 120) penalty = (layoverMins - 120) * 0.5;
+    if (layoverMins < minBuffer) penalty += 1000;
+    if (isMetroTransfer) penalty += 35;
+    return penalty;
+  }
+
   // Port of TrainsBetweenStations.find_trains (src/services/train_between.py):
   // intersect the trains serving both stations, then load only those candidates.
   async function findTrainsBetween(fromStation, toStation, { getTrain, getStationTrains, category = null } = {}) {
@@ -483,6 +551,7 @@
         if (code === toCode) toIdx = i;
       });
       if (fromIdx === null || toIdx === null || fromIdx >= toIdx) return;
+      if (!isHaltingStop(route, fromIdx) || !isHaltingStop(route, toIdx)) return;
 
       const fromStop = route[fromIdx];
       const toStop = route[toIdx];
@@ -523,9 +592,23 @@
   }
 
   // One-change itineraries AAA -> HUB -> BBB via static timetable graph.
-  // Leg2 candidates are indexed by hub from destination trains; leg1 walks
-  // origin trains' stops and matches hubs with dep >= arr + buffer.
-  async function findConnectionsBetween(fromStation, toStation, { getTrain, getStationTrains, category = null, minBufferMins = 25, maxLayoverMins = 720, maxResults = 10 } = {}) {
+  // Supports running-day validation (when `date` is provided), metro-cluster
+  // transfers with a wider buffer, halt-only hubs, and comfort-scored dedup.
+  async function findConnectionsBetween(
+    fromStation,
+    toStation,
+    {
+      getTrain,
+      getStationTrains,
+      category = null,
+      date = null,
+      minBufferMins = 25,
+      minMetroBufferMins = 60,
+      maxLayoverMins = 720,
+      includeMetroTransfers = true,
+      maxResults = 10
+    } = {}
+  ) {
     const fromCode = String(fromStation || "").trim().toUpperCase();
     const toCode = String(toStation || "").trim().toUpperCase();
     if (!fromCode || !toCode || fromCode === toCode) return [];
@@ -548,9 +631,6 @@
       }
       return null;
     };
-    // Monotonic absolute-time series per train: some timetable entries have
-    // inconsistent "(Day N)" suffixes (time appears to go backwards); repair
-    // by rolling forward a day at a time so durations stay sane.
     const seriesCache = new Map();
     const seriesFor = (train) => {
       const num = String(train.train_number || "");
@@ -593,16 +673,9 @@
       };
     };
 
-    // A hub only counts where BOTH trains actually halt for passengers
-    // (>=2 min), except origin/terminus stops which are legitimate changes.
-    const haltOk = (train, idx) => {
-      const route = train.route || [];
-      if (idx === 0 || idx === route.length - 1) return true;
-      const ser = seriesFor(train);
-      const arr = ser.arr[idx], dep = ser.dep[idx];
-      if (arr === null || dep === null) return true;
-      return dep - arr >= 2;
-    };
+    // A hub only counts where BOTH trains actually halt for passengers (>=2 min),
+    // except origin/terminus stops which are legitimate changes. Missing times are rejected.
+    const haltOk = (train, idx) => isHaltingStop(train.route || [], idx, 2);
 
     const byHub = new Map();
     toTrains.forEach((train) => {
@@ -610,14 +683,14 @@
       if (category && train.category !== category) return;
       const route = train.route || [];
       const toIdx = route.findIndex((s) => stopCode(s) === toCode);
-      if (toIdx < 0) return;
+      if (toIdx < 0 || !isHaltingStop(route, toIdx)) return;
       for (let h = 0; h < toIdx; h++) {
         const hub = stopCode(route[h]);
         if (!hub || hub === fromCode || hub === toCode) continue;
         const depAbs = seriesFor(train).dep[h];
         if (depAbs === null || !haltOk(train, h)) continue;
         if (!byHub.has(hub)) byHub.set(hub, []);
-        byHub.get(hub).push({ train, hubIdx: h, toIdx, depAbs });
+        byHub.get(hub).push({ train, hubIdx: h, hubCode: hub, toIdx, depAbs });
       }
     });
     if (!byHub.size) return [];
@@ -629,54 +702,93 @@
       if (category && train.category !== category) return;
       const route = train.route || [];
       const fromIdx = route.findIndex((s) => stopCode(s) === fromCode);
-      if (fromIdx < 0) return;
+      if (fromIdx < 0 || !isHaltingStop(route, fromIdx)) return;
       const depOriginAbs = seriesFor(train).dep[fromIdx];
       if (depOriginAbs === null) return;
+      if (date) {
+        const leg1OriginOffset = Math.floor(depOriginAbs / 1440);
+        const leg1OriginDate = shiftIsoDate(date, -leg1OriginOffset);
+        if (!runsOnDate(train, leg1OriginDate)) return;
+      }
+      const fromKm = Number(route[fromIdx].distance_km || 0);
       for (let h = fromIdx + 1; h < route.length; h++) {
         const hub = stopCode(route[h]);
         if (!hub || hub === toCode) continue;
-        const leg2s = byHub.get(hub);
-        if (!leg2s) continue;
         const arrAbs = seriesFor(train).arr[h];
         if (arrAbs === null || !haltOk(train, h)) continue;
-        for (const leg2 of leg2s) {
-          if (String(leg2.train.train_number) === String(train.train_number)) continue;
-          const layover = leg2.depAbs - arrAbs;
-          if (layover < minBufferMins || layover > maxLayoverMins) continue;
-          const arrDestAbs = seriesFor(leg2.train).arr[leg2.toIdx];
-          if (arrDestAbs === null) continue;
-          const key = `${train.train_number}|${hub}|${leg2.train.train_number}`;
-          if (seen.has(key)) continue;
-          seen.add(key);
-          const l1 = legView(train, fromIdx, h);
-          const l2 = legView(leg2.train, leg2.hubIdx, leg2.toIdx);
-          results.push({
-            hub,
-            hub_name: route[h].station_name || hub,
-            leg1: l1,
-            leg2: l2,
-            layover_mins: layover,
-            duration_mins: arrDestAbs - depOriginAbs,
-            distance_km: l1.distance_km + l2.distance_km,
-            dep_abs: depOriginAbs,
-            leg2_dep_abs: leg2.depAbs,
-            arr_abs: arrDestAbs,
-          });
+        const l1Dist = Math.abs(Number(route[h].distance_km || 0) - fromKm);
+
+        const transferHubs = [hub];
+        if (includeMetroTransfers) {
+          const cluster = METRO_LOOKUP.get(hub);
+          if (cluster) {
+            for (const alt of cluster) {
+              if (alt !== hub && alt !== fromCode && alt !== toCode) transferHubs.push(alt);
+            }
+          }
+        }
+
+        for (const leg2Hub of transferHubs) {
+          const leg2s = byHub.get(leg2Hub);
+          if (!leg2s) continue;
+          const isMetro = leg2Hub !== hub;
+          const effMinBuffer = isMetro
+            ? Math.max(minBufferMins, minMetroBufferMins)
+            : (l1Dist > 800 ? Math.max(minBufferMins, 45) : minBufferMins);
+
+          for (const leg2 of leg2s) {
+            if (String(leg2.train.train_number) === String(train.train_number)) continue;
+            const layover = leg2.depAbs - arrAbs;
+            if (layover < effMinBuffer || layover > maxLayoverMins) continue;
+            if (date) {
+              const leg2DepDayOffset = Math.floor(leg2.depAbs / 1440) - Math.floor(depOriginAbs / 1440);
+              const leg2BoardDate = shiftIsoDate(date, leg2DepDayOffset);
+              const leg2OriginDate = shiftIsoDate(leg2BoardDate, -Math.floor(leg2.depAbs / 1440));
+              if (!runsOnDate(leg2.train, leg2OriginDate)) continue;
+            }
+            const arrDestAbs = seriesFor(leg2.train).arr[leg2.toIdx];
+            if (arrDestAbs === null) continue;
+            const key = `${train.train_number}|${hub}|${leg2Hub}|${leg2.train.train_number}`;
+            if (seen.has(key)) continue;
+            seen.add(key);
+            const l1 = legView(train, fromIdx, h);
+            const l2 = legView(leg2.train, leg2.hubIdx, leg2.toIdx);
+            const c1 = new Set((l1.classes || []).map((c) => String(c).toUpperCase()));
+            const commonClasses = (l2.classes || []).map((c) => String(c).toUpperCase()).filter((c) => c1.has(c));
+            const leg2Stop = (leg2.train.route || [])[leg2.hubIdx] || {};
+            results.push({
+              hub,
+              hub_name: route[h].station_name || hub,
+              hub_to: isMetro ? leg2Hub : hub,
+              hub_to_name: isMetro ? (leg2Stop.station_name || leg2Hub) : (route[h].station_name || hub),
+              transfer_type: isMetro ? "metro" : "same_station",
+              common_classes: commonClasses,
+              leg1: l1,
+              leg2: l2,
+              layover_mins: layover,
+              duration_mins: arrDestAbs - depOriginAbs,
+              distance_km: l1.distance_km + l2.distance_km,
+              dep_abs: depOriginAbs,
+              leg2_dep_abs: leg2.depAbs,
+              arr_abs: arrDestAbs,
+              _comfort: connectionComfortScore(layover, isMetro, effMinBuffer),
+            });
+          }
         }
       }
     });
 
-    // One card per train pair: keep the hub with the safest (longest) buffer.
+    // One card per train pair: pick the hub with the best comfort score (60–120m sweet spot, same-station preferred).
     const byPair = new Map();
     for (const r of results) {
       const key = `${r.leg1.train_number}|${r.leg2.train_number}`;
       const prev = byPair.get(key);
-      if (!prev || r.layover_mins > prev.layover_mins ||
-          (r.layover_mins === prev.layover_mins && r.duration_mins < prev.duration_mins)) {
+      if (!prev || r._comfort < prev._comfort ||
+          (r._comfort === prev._comfort && r.duration_mins < prev.duration_mins)) {
         byPair.set(key, r);
       }
     }
-    const deduped = [...byPair.values()];
+    const deduped = [...byPair.values()].map(({ _comfort, ...rest }) => rest);
     deduped.sort((a, b) => a.duration_mins - b.duration_mins || a.dep_abs - b.dep_abs);
     return deduped.slice(0, maxResults);
   }
@@ -742,8 +854,8 @@
       findTrainsBetween(from, to, category = null) {
         return findTrainsBetween(from, to, { getTrain: loadTrain, getStationTrains: loadStationTrains, category });
       },
-      findConnectionsBetween(from, to, category = null) {
-        return findConnectionsBetween(from, to, { getTrain: loadTrain, getStationTrains: loadStationTrains, category });
+      findConnectionsBetween(from, to, category = null, opts = {}) {
+        return findConnectionsBetween(from, to, { getTrain: loadTrain, getStationTrains: loadStationTrains, category, ...opts });
       },
       async calculateFare(params) {
         await loadConfig();
