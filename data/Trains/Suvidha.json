@@ -140,7 +140,10 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "01041",
+    "train_status": "ACTIVE"
   },
   "01095": {
     "train_number": "01095",
@@ -608,7 +611,9 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "CR",
+    "train_status": "ACTIVE"
   },
   "01271": {
     "train_number": "01271",
@@ -1328,7 +1333,10 @@
     ],
     "run_days": [
       "Tue"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "01436",
+    "train_status": "ACTIVE"
   },
   "01436": {
     "train_number": "01436",
@@ -1516,7 +1524,10 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "01435",
+    "train_status": "ACTIVE"
   },
   "01595": {
     "train_number": "01595",
@@ -1984,7 +1995,10 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "01666",
+    "train_status": "ACTIVE"
   },
   "01666": {
     "train_number": "01666",
@@ -2361,7 +2375,10 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "01665",
+    "train_status": "ACTIVE"
   },
   "02051": {
     "train_number": "02051",
@@ -4417,7 +4434,19 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "ECR",
+    "return_train": "02564",
+    "train_status": "ACTIVE"
   },
   "02564": {
     "train_number": "02564",
@@ -4530,7 +4559,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "02563",
+    "train_status": "ACTIVE"
   },
   "02569": {
     "train_number": "02569",
@@ -4652,7 +4684,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "02570",
+    "train_status": "ACTIVE"
   },
   "02570": {
     "train_number": "02570",
@@ -4774,7 +4809,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "02569",
+    "train_status": "ACTIVE"
   },
   "02587": {
     "train_number": "02587",
@@ -10485,6 +10523,13 @@
       "2A",
       "3A",
       "SL"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Sat",
+      "Sun"
     ]
   },
   "04849": {
@@ -10553,6 +10598,15 @@
       "2A",
       "3A",
       "SL"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "04850": {
@@ -10621,6 +10675,15 @@
       "2A",
       "3A",
       "SL"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "04851": {
@@ -10824,6 +10887,15 @@
       "2A",
       "3A",
       "SL"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "04852": {
@@ -11045,6 +11117,15 @@
       "2A",
       "3A",
       "SL"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "04879": {
@@ -11496,7 +11577,13 @@
       "2A",
       "3A",
       "SL"
-    ]
+    ],
+    "run_days": [
+      "Thu"
+    ],
+    "zone_code": "NER",
+    "return_train": "05014",
+    "train_status": "ACTIVE"
   },
   "05121": {
     "train_number": "05121",
@@ -13101,6 +13188,15 @@
       "2A",
       "3A",
       "SL"
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
     ]
   },
   "06270": {
@@ -13399,7 +13495,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "train_status": "ACTIVE"
   },
   "06526": {
     "train_number": "06526",
@@ -13539,7 +13637,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "train_status": "ACTIVE"
   },
   "07029": {
     "train_number": "07029",
@@ -14972,7 +15072,9 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "return_train": "09166",
+    "train_status": "ACTIVE"
   },
   "09167": {
     "train_number": "09167",
@@ -16028,7 +16130,10 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "09452",
+    "train_status": "ACTIVE"
   },
   "09452": {
     "train_number": "09452",
@@ -16369,14 +16474,17 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "09451",
+    "train_status": "ACTIVE"
   },
   "09465": {
     "train_number": "09465",
     "train_name": "ADI DBG SPL",
     "origin": "AHMEDABAD JN",
     "destination": "DARBHANGA JN",
-    "total_stations": 15,
+    "total_stations": 22,
     "route": [
       {
         "station_code": "ADI",
@@ -16406,84 +16514,147 @@
         "day": "2"
       },
       {
-        "station_code": "UJN",
-        "station_name": "UJJAIN JN",
+        "station_code": "NAD",
+        "station_name": "NAGDA JN",
         "arrival": "03:00 (Day 2)",
-        "departure": "03:10 (Day 2)",
+        "departure": "03:02 (Day 2)",
         "halt": "-",
-        "distance_km": 447,
+        "distance_km": 392,
         "day": "2"
       },
       {
-        "station_code": "GUNA",
-        "station_name": "GUNA",
-        "arrival": "07:50 (Day 2)",
-        "departure": "08:00 (Day 2)",
+        "station_code": "RMA",
+        "station_name": "RAMGANJ MANDI",
+        "arrival": "04:40 (Day 2)",
+        "departure": "04:42 (Day 2)",
         "halt": "-",
-        "distance_km": 702,
+        "distance_km": 544,
         "day": "2"
       },
       {
-        "station_code": "BINA",
-        "station_name": "BINA JN",
-        "arrival": "10:10 (Day 2)",
-        "departure": "10:20 (Day 2)",
+        "station_code": "KOTA",
+        "station_name": "KOTA JN",
+        "arrival": "05:30 (Day 2)",
+        "departure": "05:40 (Day 2)",
         "halt": "-",
-        "distance_km": 820,
+        "distance_km": 617,
         "day": "2"
       },
       {
-        "station_code": "VGLJ",
-        "station_name": "V LAKSHMIBAI JHANSI",
-        "arrival": "12:30 (Day 2)",
-        "departure": "12:40 (Day 2)",
+        "station_code": "SWM",
+        "station_name": "SAWAI MADHOPUR",
+        "arrival": "07:10 (Day 2)",
+        "departure": "07:12 (Day 2)",
         "halt": "-",
-        "distance_km": 973,
+        "distance_km": 724,
         "day": "2"
       },
       {
-        "station_code": "CNB",
-        "station_name": "KANPUR CENTRAL",
-        "arrival": "16:35 (Day 2)",
-        "departure": "16:45 (Day 2)",
+        "station_code": "GGC",
+        "station_name": "GANGAPUR CITY",
+        "arrival": "08:25 (Day 2)",
+        "departure": "08:30 (Day 2)",
         "halt": "-",
-        "distance_km": 1193,
+        "distance_km": 788,
         "day": "2"
       },
       {
-        "station_code": "LKO",
-        "station_name": "LUCKNOW NR",
-        "arrival": "18:15 (Day 2)",
+        "station_code": "BXN",
+        "station_name": "BAYANA JN",
+        "arrival": "10:39 (Day 2)",
+        "departure": "10:40 (Day 2)",
+        "halt": "-",
+        "distance_km": 865,
+        "day": "2"
+      },
+      {
+        "station_code": "IDH",
+        "station_name": "IDGAH AGRA JN",
+        "arrival": "13:10 (Day 2)",
+        "departure": "13:15 (Day 2)",
+        "halt": "-",
+        "distance_km": 948,
+        "day": "2"
+      },
+      {
+        "station_code": "TDL",
+        "station_name": "TUNDLA JN",
+        "arrival": "14:50 (Day 2)",
+        "departure": "14:55 (Day 2)",
+        "halt": "-",
+        "distance_km": 972,
+        "day": "2"
+      },
+      {
+        "station_code": "GOY",
+        "station_name": "GOVINDPURI",
+        "arrival": "18:25 (Day 2)",
         "departure": "18:30 (Day 2)",
         "halt": "-",
-        "distance_km": 1267,
+        "distance_km": 1200,
         "day": "2"
       },
       {
-        "station_code": "AYC",
-        "station_name": "AYODHYA CANT",
-        "arrival": "20:31 (Day 2)",
-        "departure": "20:36 (Day 2)",
+        "station_code": "FTP",
+        "station_name": "FATEHPUR",
+        "arrival": "19:55 (Day 2)",
+        "departure": "19:57 (Day 2)",
         "halt": "-",
-        "distance_km": 1395,
+        "distance_km": 1279,
         "day": "2"
       },
       {
-        "station_code": "SHG",
-        "station_name": "SHAHGANJ JN",
-        "arrival": "23:25 (Day 2)",
-        "departure": "23:35 (Day 2)",
+        "station_code": "PRYJ",
+        "station_name": "PRAYAGRAJ JN",
+        "arrival": "21:35 (Day 2)",
+        "departure": "21:45 (Day 2)",
         "halt": "-",
-        "distance_km": 1500,
+        "distance_km": 1396,
         "day": "2"
+      },
+      {
+        "station_code": "GYN",
+        "station_name": "GYANPUR ROAD",
+        "arrival": "23:00 (Day 2)",
+        "departure": "23:05 (Day 2)",
+        "halt": "-",
+        "distance_km": 1460,
+        "day": "2"
+      },
+      {
+        "station_code": "BSB",
+        "station_name": "VARANASI JN",
+        "arrival": "00:30 (Day 3)",
+        "departure": "00:40 (Day 3)",
+        "halt": "-",
+        "distance_km": 1520,
+        "day": "3"
+      },
+      {
+        "station_code": "ARJ",
+        "station_name": "AUNRIHAR JN",
+        "arrival": "01:30 (Day 3)",
+        "departure": "01:35 (Day 3)",
+        "halt": "-",
+        "distance_km": 1555,
+        "day": "3"
+      },
+      {
+        "station_code": "GCT",
+        "station_name": "GHAZIPUR CITY",
+        "arrival": "02:15 (Day 3)",
+        "departure": "02:20 (Day 3)",
+        "halt": "-",
+        "distance_km": 1595,
+        "day": "3"
       },
       {
         "station_code": "CPR",
-        "station_name": "CHHAPRA",
-        "arrival": "04:50 (Day 3)",
+        "station_name": "CHHAPRA JN",
+        "arrival": "04:45 (Day 3)",
         "departure": "04:55 (Day 3)",
         "halt": "-",
-        "distance_km": 1734,
+        "distance_km": 1726,
         "day": "3"
       },
       {
@@ -16492,7 +16663,7 @@
         "arrival": "07:00 (Day 3)",
         "departure": "07:05 (Day 3)",
         "halt": "-",
-        "distance_km": 1847,
+        "distance_km": 1839,
         "day": "3"
       },
       {
@@ -16501,7 +16672,7 @@
         "arrival": "08:30 (Day 3)",
         "departure": "08:55 (Day 3)",
         "halt": "-",
-        "distance_km": 1898,
+        "distance_km": 1890,
         "day": "3"
       },
       {
@@ -16510,7 +16681,7 @@
         "arrival": "10:30 (Day 3)",
         "departure": "-",
         "halt": "-",
-        "distance_km": 1936,
+        "distance_km": 1928,
         "day": "3"
       }
     ],
@@ -16521,14 +16692,17 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "09466",
+    "train_status": "ACTIVE"
   },
   "09466": {
     "train_number": "09466",
     "train_name": "DBG ADI SPL",
     "origin": "DARBHANGA JN",
     "destination": "AHMEDABAD JN",
-    "total_stations": 15,
+    "total_stations": 21,
     "route": [
       {
         "station_code": "DBG",
@@ -16559,7 +16733,7 @@
       },
       {
         "station_code": "CPR",
-        "station_name": "CHHAPRA",
+        "station_name": "CHHAPRA JN",
         "arrival": "08:35 (Day 1)",
         "departure": "08:40 (Day 1)",
         "halt": "-",
@@ -16567,75 +16741,129 @@
         "day": "1"
       },
       {
-        "station_code": "SHG",
-        "station_name": "SHAHGANJ JN",
-        "arrival": "13:45 (Day 1)",
-        "departure": "13:55 (Day 1)",
+        "station_code": "GCT",
+        "station_name": "GHAZIPUR CITY",
+        "arrival": "11:10 (Day 1)",
+        "departure": "11:15 (Day 1)",
         "halt": "-",
-        "distance_km": 436,
+        "distance_km": 333,
         "day": "1"
       },
       {
-        "station_code": "AYC",
-        "station_name": "AYODHYA CANT",
-        "arrival": "15:50 (Day 1)",
-        "departure": "15:55 (Day 1)",
+        "station_code": "ARJ",
+        "station_name": "AUNRIHAR JN",
+        "arrival": "12:15 (Day 1)",
+        "departure": "12:20 (Day 1)",
         "halt": "-",
-        "distance_km": 542,
+        "distance_km": 373,
         "day": "1"
       },
       {
-        "station_code": "LKO",
-        "station_name": "LUCKNOW NR",
-        "arrival": "18:00 (Day 1)",
-        "departure": "18:15 (Day 1)",
+        "station_code": "BSB",
+        "station_name": "VARANASI JN",
+        "arrival": "13:35 (Day 1)",
+        "departure": "13:45 (Day 1)",
         "halt": "-",
-        "distance_km": 669,
+        "distance_km": 408,
         "day": "1"
       },
       {
-        "station_code": "CNB",
-        "station_name": "KANPUR CENTRAL",
-        "arrival": "20:25 (Day 1)",
-        "departure": "20:30 (Day 1)",
+        "station_code": "GYN",
+        "station_name": "GYANPUR ROAD",
+        "arrival": "15:15 (Day 1)",
+        "departure": "15:20 (Day 1)",
         "halt": "-",
-        "distance_km": 743,
+        "distance_km": 468,
         "day": "1"
       },
       {
-        "station_code": "VGLJ",
-        "station_name": "V LAKSHMIBAI JHANSI",
-        "arrival": "00:05 (Day 2)",
-        "departure": "00:15 (Day 2)",
+        "station_code": "PRYJ",
+        "station_name": "PRAYAGRAJ JN",
+        "arrival": "17:35 (Day 1)",
+        "departure": "17:45 (Day 1)",
         "halt": "-",
-        "distance_km": 964,
+        "distance_km": 532,
+        "day": "1"
+      },
+      {
+        "station_code": "FTP",
+        "station_name": "FATEHPUR",
+        "arrival": "19:00 (Day 1)",
+        "departure": "19:02 (Day 1)",
+        "halt": "-",
+        "distance_km": 649,
+        "day": "1"
+      },
+      {
+        "station_code": "GOY",
+        "station_name": "GOVINDPURI",
+        "arrival": "20:30 (Day 1)",
+        "departure": "20:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 729,
+        "day": "1"
+      },
+      {
+        "station_code": "TDL",
+        "station_name": "TUNDLA JN",
+        "arrival": "23:30 (Day 1)",
+        "departure": "23:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 956,
+        "day": "1"
+      },
+      {
+        "station_code": "IDH",
+        "station_name": "IDGAH AGRA JN",
+        "arrival": "00:50 (Day 2)",
+        "departure": "00:55 (Day 2)",
+        "halt": "-",
+        "distance_km": 981,
         "day": "2"
       },
       {
-        "station_code": "BINA",
-        "station_name": "BINA JN",
-        "arrival": "02:40 (Day 2)",
-        "departure": "02:50 (Day 2)",
+        "station_code": "GGC",
+        "station_name": "GANGAPUR CITY",
+        "arrival": "04:00 (Day 2)",
+        "departure": "04:05 (Day 2)",
         "halt": "-",
-        "distance_km": 1116,
+        "distance_km": 1140,
         "day": "2"
       },
       {
-        "station_code": "GUNA",
-        "station_name": "GUNA",
-        "arrival": "05:00 (Day 2)",
-        "departure": "05:10 (Day 2)",
+        "station_code": "SWM",
+        "station_name": "SAWAI MADHOPUR",
+        "arrival": "04:40 (Day 2)",
+        "departure": "04:42 (Day 2)",
         "halt": "-",
-        "distance_km": 1235,
+        "distance_km": 1204,
         "day": "2"
       },
       {
-        "station_code": "UJN",
-        "station_name": "UJJAIN JN",
-        "arrival": "09:20 (Day 2)",
-        "departure": "09:25 (Day 2)",
+        "station_code": "KOTA",
+        "station_name": "KOTA JN",
+        "arrival": "05:50 (Day 2)",
+        "departure": "06:00 (Day 2)",
         "halt": "-",
-        "distance_km": 1490,
+        "distance_km": 1312,
+        "day": "2"
+      },
+      {
+        "station_code": "RMA",
+        "station_name": "RAMGANJ MANDI",
+        "arrival": "07:00 (Day 2)",
+        "departure": "07:02 (Day 2)",
+        "halt": "-",
+        "distance_km": 1384,
+        "day": "2"
+      },
+      {
+        "station_code": "NAD",
+        "station_name": "NAGDA JN",
+        "arrival": "10:05 (Day 2)",
+        "departure": "10:07 (Day 2)",
+        "halt": "-",
+        "distance_km": 1537,
         "day": "2"
       },
       {
@@ -16644,7 +16872,7 @@
         "arrival": "10:50 (Day 2)",
         "departure": "11:00 (Day 2)",
         "halt": "-",
-        "distance_km": 1586,
+        "distance_km": 1578,
         "day": "2"
       },
       {
@@ -16653,7 +16881,7 @@
         "arrival": "14:52 (Day 2)",
         "departure": "14:55 (Day 2)",
         "halt": "-",
-        "distance_km": 1840,
+        "distance_km": 1832,
         "day": "2"
       },
       {
@@ -16662,7 +16890,7 @@
         "arrival": "16:35 (Day 2)",
         "departure": "-",
         "halt": "-",
-        "distance_km": 1936,
+        "distance_km": 1928,
         "day": "2"
       }
     ],
@@ -16673,7 +16901,10 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "09465",
+    "train_status": "ACTIVE"
   },
   "09813": {
     "train_number": "09813",
@@ -17633,7 +17864,10 @@
       "Mon",
       "Wed",
       "Sat"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "11755",
+    "train_status": "ACTIVE"
   },
   "12571": {
     "train_number": "12571",
@@ -18823,7 +19057,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "12572",
+    "train_status": "ACTIVE"
   },
   "12572": {
     "train_number": "12572",
@@ -20022,7 +20259,10 @@
       "Thu",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "12571",
+    "train_status": "ACTIVE"
   },
   "15778": {
     "train_number": "15778",
@@ -20126,7 +20366,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "15777",
+    "train_status": "ACTIVE"
   },
   "17321": {
     "train_number": "17321",
@@ -23482,7 +23725,10 @@
     ],
     "run_days": [
       "Fri"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "17322",
+    "train_status": "ACTIVE"
   },
   "17322": {
     "train_number": "17322",
@@ -26973,7 +27219,10 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "17321",
+    "train_status": "ACTIVE"
   },
   "17663": {
     "train_number": "17663",
@@ -28058,7 +28307,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "17664",
+    "train_status": "ACTIVE"
   },
   "17664": {
     "train_number": "17664",
@@ -29143,7 +29395,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "17663",
+    "train_status": "ACTIVE"
   },
   "18044": {
     "train_number": "18044",
@@ -29526,7 +29781,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "18043",
+    "train_status": "ACTIVE"
   },
   "18250": {
     "train_number": "18250",
@@ -29630,7 +29888,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SECR",
+    "return_train": "18249",
+    "train_status": "ACTIVE"
   },
   "19435": {
     "train_number": "19435",
@@ -33166,7 +33427,10 @@
     ],
     "run_days": [
       "Thu"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "19436",
+    "train_status": "ACTIVE"
   },
   "19436": {
     "train_number": "19436",
@@ -36693,7 +36957,10 @@
     ],
     "run_days": [
       "Sat"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "19435",
+    "train_status": "ACTIVE"
   },
   "20501": {
     "train_number": "20501",
@@ -40778,7 +41045,10 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "20502",
+    "train_status": "ACTIVE"
   },
   "20502": {
     "train_number": "20502",
@@ -44917,6 +45187,9 @@
     ],
     "run_days": [
       "Wed"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "20501",
+    "train_status": "ACTIVE"
   }
 }

@@ -1827,7 +1827,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12022",
+    "train_status": "ACTIVE"
   },
   "12022": {
     "train_number": "12022",
@@ -2544,7 +2547,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ER",
+    "return_train": "12021",
+    "train_status": "ACTIVE"
   },
   "12023": {
     "train_number": "12023",
@@ -2711,7 +2717,10 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "12024",
+    "train_status": "ACTIVE"
   },
   "12024": {
     "train_number": "12024",
@@ -2878,7 +2887,10 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "12023",
+    "train_status": "ACTIVE"
   },
   "12035": {
     "train_number": "12035",
@@ -3127,7 +3139,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "12036",
+    "train_status": "ACTIVE"
   },
   "12036": {
     "train_number": "12036",
@@ -3376,7 +3391,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "12035",
+    "train_status": "ACTIVE"
   },
   "12037": {
     "train_number": "12037",
@@ -3508,7 +3526,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12038",
+    "train_status": "ACTIVE"
   },
   "12038": {
     "train_number": "12038",
@@ -3640,7 +3661,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12037",
+    "train_status": "ACTIVE"
   },
   "12047": {
     "train_number": "12047",
@@ -3740,7 +3764,10 @@
     "run_days": [
       "Tue",
       "Wed"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12048",
+    "train_status": "ACTIVE"
   },
   "12048": {
     "train_number": "12048",
@@ -3840,7 +3867,10 @@
     "run_days": [
       "Tue",
       "Wed"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12047",
+    "train_status": "ACTIVE"
   },
   "12051": {
     "train_number": "12051",
@@ -3963,7 +3993,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12052",
+    "train_status": "ACTIVE"
   },
   "12052": {
     "train_number": "12052",
@@ -4086,7 +4119,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12051",
+    "train_status": "ACTIVE"
   },
   "12053": {
     "train_number": "12053",
@@ -4739,7 +4775,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12054",
+    "train_status": "ACTIVE"
   },
   "12054": {
     "train_number": "12054",
@@ -5392,7 +5431,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12053",
+    "train_status": "ACTIVE"
   },
   "12055": {
     "train_number": "12055",
@@ -5497,7 +5539,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12056",
+    "train_status": "ACTIVE"
   },
   "12056": {
     "train_number": "12056",
@@ -5611,7 +5656,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12055",
+    "train_status": "ACTIVE"
   },
   "12057": {
     "train_number": "12057",
@@ -6220,7 +6268,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12058",
+    "train_status": "ACTIVE"
   },
   "12058": {
     "train_number": "12058",
@@ -6820,7 +6871,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "12057",
+    "train_status": "ACTIVE"
   },
   "12059": {
     "train_number": "12059",
@@ -6943,7 +6997,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "12060",
+    "train_status": "ACTIVE"
   },
   "12060": {
     "train_number": "12060",
@@ -7066,7 +7123,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "12059",
+    "train_status": "ACTIVE"
   },
   "12061": {
     "train_number": "12061",
@@ -7432,7 +7492,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "12062",
+    "train_status": "ACTIVE"
   },
   "12062": {
     "train_number": "12062",
@@ -7798,7 +7861,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WCR",
+    "return_train": "12061",
+    "train_status": "ACTIVE"
   },
   "12063": {
     "train_number": "12063",
@@ -7939,7 +8005,15 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "run_days": [
+      "Tue",
+      "Fri",
+      "Sun"
+    ],
+    "zone_code": "NR",
+    "return_train": "12064",
+    "train_status": "HISTORICAL"
   },
   "12064": {
     "train_number": "12064",
@@ -8080,7 +8154,15 @@
       "EC",
       "EV",
       "2S"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Sat"
+    ],
+    "zone_code": "NR",
+    "return_train": "12063",
+    "train_status": "HISTORICAL"
   },
   "12065": {
     "train_number": "12065",
@@ -8615,7 +8697,10 @@
       "Wed",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "12066",
+    "train_status": "ACTIVE"
   },
   "12066": {
     "train_number": "12066",
@@ -9195,7 +9280,10 @@
       "Wed",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "12065",
+    "train_status": "ACTIVE"
   },
   "12067": {
     "train_number": "12067",
@@ -9722,7 +9810,10 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "12068",
+    "train_status": "ACTIVE"
   },
   "12068": {
     "train_number": "12068",
@@ -10249,7 +10340,10 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "12067",
+    "train_status": "ACTIVE"
   },
   "12069": {
     "train_number": "12069",
@@ -11001,7 +11095,10 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "SECR",
+    "return_train": "12070",
+    "train_status": "ACTIVE"
   },
   "12070": {
     "train_number": "12070",
@@ -11744,7 +11841,10 @@
       "Thu",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "SECR",
+    "return_train": "12069",
+    "train_status": "ACTIVE"
   },
   "12071": {
     "train_number": "12071",
@@ -11903,7 +12003,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12072",
+    "train_status": "ACTIVE"
   },
   "12072": {
     "train_number": "12072",
@@ -12062,7 +12165,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "12071",
+    "train_status": "ACTIVE"
   },
   "12073": {
     "train_number": "12073",
@@ -12185,7 +12291,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "12074",
+    "train_status": "ACTIVE"
   },
   "12074": {
     "train_number": "12074",
@@ -12308,7 +12417,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "12073",
+    "train_status": "ACTIVE"
   },
   "12075": {
     "train_number": "12075",
@@ -13061,7 +13173,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12076",
+    "train_status": "ACTIVE"
   },
   "12076": {
     "train_number": "12076",
@@ -13814,7 +13929,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12075",
+    "train_status": "ACTIVE"
   },
   "12077": {
     "train_number": "12077",
@@ -14566,7 +14684,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12078",
+    "train_status": "ACTIVE"
   },
   "12078": {
     "train_number": "12078",
@@ -15318,7 +15439,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12077",
+    "train_status": "ACTIVE"
   },
   "12079": {
     "train_number": "12079",
@@ -15450,7 +15574,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "12080",
+    "train_status": "ACTIVE"
   },
   "12080": {
     "train_number": "12080",
@@ -15582,7 +15709,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "12079",
+    "train_status": "ACTIVE"
   },
   "12081": {
     "train_number": "12081",
@@ -16504,7 +16634,10 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12082",
+    "train_status": "ACTIVE"
   },
   "12082": {
     "train_number": "12082",
@@ -17417,7 +17550,10 @@
       "Thu",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12081",
+    "train_status": "ACTIVE"
   },
   "12083": {
     "train_number": "12083",
@@ -18061,7 +18197,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12084",
+    "train_status": "ACTIVE"
   },
   "12084": {
     "train_number": "12084",
@@ -18705,7 +18844,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "12083",
+    "train_status": "ACTIVE"
   },
   "12089": {
     "train_number": "12089",
@@ -18819,7 +18961,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "12090",
+    "train_status": "ACTIVE"
   },
   "12090": {
     "train_number": "12090",
@@ -18933,7 +19078,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "12089",
+    "train_status": "ACTIVE"
   },
   "12091": {
     "train_number": "12091",
@@ -19045,7 +19193,10 @@
       "Thu",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "12092",
+    "train_status": "ACTIVE"
   },
   "12092": {
     "train_number": "12092",
@@ -19157,7 +19308,10 @@
       "Thu",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "12091",
+    "train_status": "ACTIVE"
   },
   "12097": {
     "train_number": "12097",
@@ -19536,7 +19690,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "12366",
+    "train_status": "ACTIVE"
   },
   "12366": {
     "train_number": "12366",
@@ -19677,7 +19834,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "12365",
+    "train_status": "ACTIVE"
   },
   "15125": {
     "train_number": "15125",
@@ -19800,7 +19960,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "15126",
+    "train_status": "ACTIVE"
   },
   "15126": {
     "train_number": "15126",
@@ -19923,7 +20086,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "15125",
+    "train_status": "ACTIVE"
   },
   "20947": {
     "train_number": "20947",
@@ -19992,7 +20158,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "train_status": "ACTIVE"
   },
   "20948": {
     "train_number": "20948",
@@ -20199,6 +20367,8 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "train_status": "ACTIVE"
   }
 }

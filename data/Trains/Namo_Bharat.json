@@ -4,120 +4,444 @@
     "train_name": "NAMO BHARAT RAPID RAIL",
     "origin": "AHMEDABAD JN",
     "destination": "BHUJ",
-    "total_stations": 13,
+    "total_stations": 49,
     "route": [
       {
         "station_code": "ADI",
         "station_name": "AHMEDABAD JN",
         "arrival": "-",
-        "departure": "17:25 (Day 1)",
+        "departure": "17:30 (Day 1)",
         "halt": "-",
         "distance_km": 0,
         "day": "1"
       },
       {
+        "station_code": "SBTA",
+        "station_name": "SABARMATI A CABIN",
+        "arrival": "17:35 (Day 1)",
+        "departure": "17:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 2,
+        "day": "1"
+      },
+      {
         "station_code": "SBT",
         "station_name": "SABARMATI JN",
-        "arrival": "17:36 (Day 1)",
-        "departure": "17:37 (Day 1)",
+        "arrival": "17:40 (Day 1)",
+        "departure": "17:42 (Day 1)",
         "halt": "-",
         "distance_km": 5,
         "day": "1"
       },
       {
+        "station_code": "SMYD",
+        "station_name": "SABARMATI YARD",
+        "arrival": "17:42 (Day 1)",
+        "departure": "17:42 (Day 1)",
+        "halt": "-",
+        "distance_km": 7,
+        "day": "1"
+      },
+      {
+        "station_code": "SBTF",
+        "station_name": "SABARMATI F CABIN",
+        "arrival": "17:44 (Day 1)",
+        "departure": "17:44 (Day 1)",
+        "halt": "-",
+        "distance_km": 9,
+        "day": "1"
+      },
+      {
         "station_code": "CLDY",
         "station_name": "CHANDLODIYA",
-        "arrival": "17:41 (Day 1)",
-        "departure": "17:42 (Day 1)",
+        "arrival": "17:47 (Day 1)",
+        "departure": "17:49 (Day 1)",
         "halt": "-",
         "distance_km": 11,
         "day": "1"
       },
       {
+        "station_code": "CBCC",
+        "station_name": "CHANDLODIYA (B)",
+        "arrival": "17:50 (Day 1)",
+        "departure": "17:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 14,
+        "day": "1"
+      },
+      {
         "station_code": "ABD",
         "station_name": "AMBLI ROAD",
-        "arrival": "17:48 (Day 1)",
-        "departure": "17:50 (Day 1)",
+        "arrival": "17:54 (Day 1)",
+        "departure": "17:54 (Day 1)",
         "halt": "-",
         "distance_km": 17,
         "day": "1"
       },
       {
+        "station_code": "GGM",
+        "station_name": "GORA GHUMA",
+        "arrival": "17:57 (Day 1)",
+        "departure": "17:57 (Day 1)",
+        "halt": "-",
+        "distance_km": 22,
+        "day": "1"
+      },
+      {
         "station_code": "SAU",
         "station_name": "SANAND",
-        "arrival": "17:58 (Day 1)",
-        "departure": "18:00 (Day 1)",
+        "arrival": "18:02 (Day 1)",
+        "departure": "18:02 (Day 1)",
         "halt": "-",
         "distance_km": 28,
         "day": "1"
       },
       {
+        "station_code": "WSE",
+        "station_name": "VASAN IYAWA",
+        "arrival": "18:07 (Day 1)",
+        "departure": "18:07 (Day 1)",
+        "halt": "-",
+        "distance_km": 34,
+        "day": "1"
+      },
+      {
+        "station_code": "CE",
+        "station_name": "CHHARODI",
+        "arrival": "18:11 (Day 1)",
+        "departure": "18:11 (Day 1)",
+        "halt": "-",
+        "distance_km": 40,
+        "day": "1"
+      },
+      {
+        "station_code": "VCN",
+        "station_name": "VIROCHANNAGAR",
+        "arrival": "18:15 (Day 1)",
+        "departure": "18:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 46,
+        "day": "1"
+      },
+      {
+        "station_code": "JKA",
+        "station_name": "JAKHVADA",
+        "arrival": "18:19 (Day 1)",
+        "departure": "18:19 (Day 1)",
+        "halt": "-",
+        "distance_km": 53,
+        "day": "1"
+      },
+      {
+        "station_code": "XSK",
+        "station_name": "SOKALI",
+        "arrival": "18:22 (Day 1)",
+        "departure": "18:22 (Day 1)",
+        "halt": "-",
+        "distance_km": 59,
+        "day": "1"
+      },
+      {
         "station_code": "VG",
         "station_name": "VIRAMGAM JN",
-        "arrival": "18:25 (Day 1)",
-        "departure": "18:27 (Day 1)",
+        "arrival": "18:26 (Day 1)",
+        "departure": "18:28 (Day 1)",
         "halt": "-",
         "distance_km": 65,
         "day": "1"
       },
       {
+        "station_code": "VGDC",
+        "station_name": "VIRAMGAM D CABIN",
+        "arrival": "18:29 (Day 1)",
+        "departure": "18:29 (Day 1)",
+        "halt": "-",
+        "distance_km": 74,
+        "day": "1"
+      },
+      {
+        "station_code": "JN",
+        "station_name": "JHUND",
+        "arrival": "18:38 (Day 1)",
+        "departure": "18:38 (Day 1)",
+        "halt": "-",
+        "distance_km": 84,
+        "day": "1"
+      },
+      {
+        "station_code": "SADL",
+        "station_name": "SADLA",
+        "arrival": "18:45 (Day 1)",
+        "departure": "18:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 93,
+        "day": "1"
+      },
+      {
+        "station_code": "BAJN",
+        "station_name": "BAJANA",
+        "arrival": "18:52 (Day 1)",
+        "departure": "18:52 (Day 1)",
+        "halt": "-",
+        "distance_km": 103,
+        "day": "1"
+      },
+      {
+        "station_code": "JTX",
+        "station_name": "JATPIPLI",
+        "arrival": "18:58 (Day 1)",
+        "departure": "18:58 (Day 1)",
+        "halt": "-",
+        "distance_km": 112,
+        "day": "1"
+      },
+      {
+        "station_code": "VSV",
+        "station_name": "VASADVA",
+        "arrival": "19:08 (Day 1)",
+        "departure": "19:08 (Day 1)",
+        "halt": "-",
+        "distance_km": 122,
+        "day": "1"
+      },
+      {
         "station_code": "DHG",
-        "station_name": "DHRANGADHRA",
-        "arrival": "19:12 (Day 1)",
-        "departure": "19:14 (Day 1)",
+        "station_name": "DHRANGDHRA",
+        "arrival": "19:19 (Day 1)",
+        "departure": "19:21 (Day 1)",
         "halt": "-",
         "distance_km": 131,
         "day": "1"
       },
       {
+        "station_code": "GSY",
+        "station_name": "GHANSHYAMGADH",
+        "arrival": "19:26 (Day 1)",
+        "departure": "19:26 (Day 1)",
+        "halt": "-",
+        "distance_km": 139,
+        "day": "1"
+      },
+      {
+        "station_code": "CUL",
+        "station_name": "CHULI",
+        "arrival": "19:33 (Day 1)",
+        "departure": "19:33 (Day 1)",
+        "halt": "-",
+        "distance_km": 146,
+        "day": "1"
+      },
+      {
+        "station_code": "SUK",
+        "station_name": "SUKHPUR",
+        "arrival": "19:42 (Day 1)",
+        "departure": "19:42 (Day 1)",
+        "halt": "-",
+        "distance_km": 154,
+        "day": "1"
+      },
+      {
         "station_code": "HVD",
         "station_name": "HALVAD",
-        "arrival": "19:38 (Day 1)",
-        "departure": "19:40 (Day 1)",
+        "arrival": "19:48 (Day 1)",
+        "departure": "19:50 (Day 1)",
         "halt": "-",
         "distance_km": 162,
         "day": "1"
       },
       {
+        "station_code": "DHNL",
+        "station_name": "DHANALA",
+        "arrival": "19:58 (Day 1)",
+        "departure": "19:58 (Day 1)",
+        "halt": "-",
+        "distance_km": 173,
+        "day": "1"
+      },
+      {
+        "station_code": "DVY",
+        "station_name": "DEVALIYA",
+        "arrival": "20:04 (Day 1)",
+        "departure": "20:04 (Day 1)",
+        "halt": "-",
+        "distance_km": 184,
+        "day": "1"
+      },
+      {
+        "station_code": "KHXB",
+        "station_name": "KHAKHRECHI",
+        "arrival": "20:13 (Day 1)",
+        "departure": "20:13 (Day 1)",
+        "halt": "-",
+        "distance_km": 194,
+        "day": "1"
+      },
+      {
+        "station_code": "WDHR",
+        "station_name": "WADHARVA",
+        "arrival": "20:19 (Day 1)",
+        "departure": "20:19 (Day 1)",
+        "halt": "-",
+        "distance_km": 205,
+        "day": "1"
+      },
+      {
+        "station_code": "MALB",
+        "station_name": "MALIYA MIYANA",
+        "arrival": "20:25 (Day 1)",
+        "departure": "20:25 (Day 1)",
+        "halt": "-",
+        "distance_km": 216,
+        "day": "1"
+      },
+      {
+        "station_code": "SRBR",
+        "station_name": "SURBARI",
+        "arrival": "20:37 (Day 1)",
+        "departure": "20:37 (Day 1)",
+        "halt": "-",
+        "distance_km": 226,
+        "day": "1"
+      },
+      {
+        "station_code": "KATR",
+        "station_name": "KATARIYA",
+        "arrival": "20:46 (Day 1)",
+        "departure": "20:46 (Day 1)",
+        "halt": "-",
+        "distance_km": 237,
+        "day": "1"
+      },
+      {
         "station_code": "SIOB",
-        "station_name": "SAMAKHIALI B G",
-        "arrival": "20:50 (Day 1)",
-        "departure": "20:52 (Day 1)",
+        "station_name": "SAMAKHIALI JN",
+        "arrival": "20:55 (Day 1)",
+        "departure": "20:57 (Day 1)",
         "halt": "-",
         "distance_km": 248,
         "day": "1"
       },
       {
+        "station_code": "VONB",
+        "station_name": "VONDH",
+        "arrival": "21:07 (Day 1)",
+        "departure": "21:07 (Day 1)",
+        "halt": "-",
+        "distance_km": 256,
+        "day": "1"
+      },
+      {
         "station_code": "BCOB",
         "station_name": "BHACHAU BG",
-        "arrival": "21:05 (Day 1)",
-        "departure": "21:07 (Day 1)",
+        "arrival": "21:13 (Day 1)",
+        "departure": "21:15 (Day 1)",
         "halt": "-",
         "distance_km": 264,
         "day": "1"
       },
       {
+        "station_code": "CHIB",
+        "station_name": "CHIRAI BG",
+        "arrival": "21:30 (Day 1)",
+        "departure": "21:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 273,
+        "day": "1"
+      },
+      {
+        "station_code": "BMSB",
+        "station_name": "BHIMASAR BG",
+        "arrival": "21:37 (Day 1)",
+        "departure": "21:37 (Day 1)",
+        "halt": "-",
+        "distance_km": 282,
+        "day": "1"
+      },
+      {
+        "station_code": "GIMC",
+        "station_name": "GANDHIDHAM CABIN",
+        "arrival": "21:47 (Day 1)",
+        "departure": "21:47 (Day 1)",
+        "halt": "-",
+        "distance_km": 292,
+        "day": "1"
+      },
+      {
         "station_code": "GIMB",
         "station_name": "GANDHIDHAM BG",
-        "arrival": "21:45 (Day 1)",
-        "departure": "21:55 (Day 1)",
+        "arrival": "21:50 (Day 1)",
+        "departure": "22:00 (Day 1)",
         "halt": "-",
         "distance_km": 301,
         "day": "1"
       },
       {
+        "station_code": "GPPR",
+        "station_name": "GOPALPUR",
+        "arrival": "22:06 (Day 1)",
+        "departure": "22:06 (Day 1)",
+        "halt": "-",
+        "distance_km": 306,
+        "day": "1"
+      },
+      {
+        "station_code": "AI",
+        "station_name": "ADIPUR",
+        "arrival": "22:09 (Day 1)",
+        "departure": "22:09 (Day 1)",
+        "halt": "-",
+        "distance_km": 312,
+        "day": "1"
+      },
+      {
         "station_code": "AJE",
         "station_name": "ANJAR",
-        "arrival": "22:13 (Day 1)",
-        "departure": "22:15 (Day 1)",
+        "arrival": "22:18 (Day 1)",
+        "departure": "22:20 (Day 1)",
         "halt": "-",
         "distance_km": 317,
         "day": "1"
       },
       {
+        "station_code": "SPDA",
+        "station_name": "SAPDA",
+        "arrival": "22:30 (Day 1)",
+        "departure": "22:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 325,
+        "day": "1"
+      },
+      {
+        "station_code": "RUT",
+        "station_name": "RATNAL",
+        "arrival": "22:40 (Day 1)",
+        "departure": "22:40 (Day 1)",
+        "halt": "-",
+        "distance_km": 334,
+        "day": "1"
+      },
+      {
+        "station_code": "KEMA",
+        "station_name": "KUKMA",
+        "arrival": "22:57 (Day 1)",
+        "departure": "22:57 (Day 1)",
+        "halt": "-",
+        "distance_km": 342,
+        "day": "1"
+      },
+      {
+        "station_code": "MADP",
+        "station_name": "MADHAPUR ROAD",
+        "arrival": "23:04 (Day 1)",
+        "departure": "23:04 (Day 1)",
+        "halt": "-",
+        "distance_km": 351,
+        "day": "1"
+      },
+      {
         "station_code": "BHUJ",
         "station_name": "BHUJ",
-        "arrival": "23:15 (Day 1)",
+        "arrival": "23:10 (Day 1)",
         "departure": "-",
         "halt": "-",
         "distance_km": 359,
@@ -134,31 +458,88 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "94802",
+    "train_status": "ACTIVE"
   },
   "94802": {
     "train_number": "94802",
     "train_name": "NAMO BHARAT RAPID RAIL",
     "origin": "BHUJ",
     "destination": "AHMEDABAD JN",
-    "total_stations": 13,
+    "total_stations": 48,
     "route": [
       {
         "station_code": "BHUJ",
         "station_name": "BHUJ",
         "arrival": "-",
-        "departure": "05:15 (Day 1)",
+        "departure": "05:05 (Day 1)",
         "halt": "-",
         "distance_km": 0,
         "day": "1"
       },
       {
+        "station_code": "MADP",
+        "station_name": "MADHAPUR ROAD",
+        "arrival": "05:08 (Day 1)",
+        "departure": "05:08 (Day 1)",
+        "halt": "-",
+        "distance_km": 8,
+        "day": "1"
+      },
+      {
+        "station_code": "KEMA",
+        "station_name": "KUKMA",
+        "arrival": "05:12 (Day 1)",
+        "departure": "05:12 (Day 1)",
+        "halt": "-",
+        "distance_km": 17,
+        "day": "1"
+      },
+      {
+        "station_code": "RUT",
+        "station_name": "RATNAL",
+        "arrival": "05:22 (Day 1)",
+        "departure": "05:22 (Day 1)",
+        "halt": "-",
+        "distance_km": 25,
+        "day": "1"
+      },
+      {
+        "station_code": "SPDA",
+        "station_name": "SAPDA",
+        "arrival": "05:28 (Day 1)",
+        "departure": "05:28 (Day 1)",
+        "halt": "-",
+        "distance_km": 34,
+        "day": "1"
+      },
+      {
         "station_code": "AJE",
         "station_name": "ANJAR",
-        "arrival": "05:40 (Day 1)",
-        "departure": "05:42 (Day 1)",
+        "arrival": "05:34 (Day 1)",
+        "departure": "05:36 (Day 1)",
         "halt": "-",
         "distance_km": 42,
+        "day": "1"
+      },
+      {
+        "station_code": "AI",
+        "station_name": "ADIPUR",
+        "arrival": "05:45 (Day 1)",
+        "departure": "05:45 (Day 1)",
+        "halt": "-",
+        "distance_km": 47,
+        "day": "1"
+      },
+      {
+        "station_code": "GPPR",
+        "station_name": "GOPALPUR",
+        "arrival": "05:49 (Day 1)",
+        "departure": "05:49 (Day 1)",
+        "halt": "-",
+        "distance_km": 53,
         "day": "1"
       },
       {
@@ -171,6 +552,33 @@
         "day": "1"
       },
       {
+        "station_code": "GIMC",
+        "station_name": "GANDHIDHAM CABIN",
+        "arrival": "06:07 (Day 1)",
+        "departure": "06:07 (Day 1)",
+        "halt": "-",
+        "distance_km": 67,
+        "day": "1"
+      },
+      {
+        "station_code": "BMSB",
+        "station_name": "BHIMASAR BG",
+        "arrival": "06:16 (Day 1)",
+        "departure": "06:16 (Day 1)",
+        "halt": "-",
+        "distance_km": 76,
+        "day": "1"
+      },
+      {
+        "station_code": "CHIB",
+        "station_name": "CHIRAI BG",
+        "arrival": "06:22 (Day 1)",
+        "departure": "06:22 (Day 1)",
+        "halt": "-",
+        "distance_km": 86,
+        "day": "1"
+      },
+      {
         "station_code": "BCOB",
         "station_name": "BHACHAU BG",
         "arrival": "06:36 (Day 1)",
@@ -180,12 +588,84 @@
         "day": "1"
       },
       {
+        "station_code": "VONB",
+        "station_name": "VONDH",
+        "arrival": "06:44 (Day 1)",
+        "departure": "06:44 (Day 1)",
+        "halt": "-",
+        "distance_km": 103,
+        "day": "1"
+      },
+      {
         "station_code": "SIOB",
-        "station_name": "SAMAKHIALI B G",
-        "arrival": "06:56 (Day 1)",
-        "departure": "06:58 (Day 1)",
+        "station_name": "SAMAKHIALI JN",
+        "arrival": "06:54 (Day 1)",
+        "departure": "06:56 (Day 1)",
         "halt": "-",
         "distance_km": 111,
+        "day": "1"
+      },
+      {
+        "station_code": "KATR",
+        "station_name": "KATARIYA",
+        "arrival": "07:04 (Day 1)",
+        "departure": "07:04 (Day 1)",
+        "halt": "-",
+        "distance_km": 122,
+        "day": "1"
+      },
+      {
+        "station_code": "SRBR",
+        "station_name": "SURBARI",
+        "arrival": "07:12 (Day 1)",
+        "departure": "07:12 (Day 1)",
+        "halt": "-",
+        "distance_km": 132,
+        "day": "1"
+      },
+      {
+        "station_code": "MALB",
+        "station_name": "MALIYA MIYANA",
+        "arrival": "07:23 (Day 1)",
+        "departure": "07:23 (Day 1)",
+        "halt": "-",
+        "distance_km": 143,
+        "day": "1"
+      },
+      {
+        "station_code": "WDHR",
+        "station_name": "WADHARVA",
+        "arrival": "07:29 (Day 1)",
+        "departure": "07:29 (Day 1)",
+        "halt": "-",
+        "distance_km": 154,
+        "day": "1"
+      },
+      {
+        "station_code": "KHXB",
+        "station_name": "KHAKHRECHI",
+        "arrival": "07:35 (Day 1)",
+        "departure": "07:35 (Day 1)",
+        "halt": "-",
+        "distance_km": 164,
+        "day": "1"
+      },
+      {
+        "station_code": "DVY",
+        "station_name": "DEVALIYA",
+        "arrival": "07:43 (Day 1)",
+        "departure": "07:43 (Day 1)",
+        "halt": "-",
+        "distance_km": 175,
+        "day": "1"
+      },
+      {
+        "station_code": "DHNL",
+        "station_name": "DHANALA",
+        "arrival": "07:48 (Day 1)",
+        "departure": "07:48 (Day 1)",
+        "halt": "-",
+        "distance_km": 185,
         "day": "1"
       },
       {
@@ -198,8 +678,35 @@
         "day": "1"
       },
       {
+        "station_code": "SUK",
+        "station_name": "SUKHPUR",
+        "arrival": "08:03 (Day 1)",
+        "departure": "08:03 (Day 1)",
+        "halt": "-",
+        "distance_km": 204,
+        "day": "1"
+      },
+      {
+        "station_code": "CUL",
+        "station_name": "CHULI",
+        "arrival": "08:12 (Day 1)",
+        "departure": "08:12 (Day 1)",
+        "halt": "-",
+        "distance_km": 212,
+        "day": "1"
+      },
+      {
+        "station_code": "GSY",
+        "station_name": "GHANSHYAMGADH",
+        "arrival": "08:20 (Day 1)",
+        "departure": "08:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 219,
+        "day": "1"
+      },
+      {
         "station_code": "DHG",
-        "station_name": "DHRANGADHRA",
+        "station_name": "DHRANGDHRA",
         "arrival": "08:25 (Day 1)",
         "departure": "08:27 (Day 1)",
         "halt": "-",
@@ -207,28 +714,136 @@
         "day": "1"
       },
       {
+        "station_code": "VSV",
+        "station_name": "VASADVA",
+        "arrival": "08:39 (Day 1)",
+        "departure": "08:39 (Day 1)",
+        "halt": "-",
+        "distance_km": 236,
+        "day": "1"
+      },
+      {
+        "station_code": "JTX",
+        "station_name": "JATPIPLI",
+        "arrival": "08:50 (Day 1)",
+        "departure": "08:50 (Day 1)",
+        "halt": "-",
+        "distance_km": 246,
+        "day": "1"
+      },
+      {
+        "station_code": "BAJN",
+        "station_name": "BAJANA",
+        "arrival": "08:57 (Day 1)",
+        "departure": "08:57 (Day 1)",
+        "halt": "-",
+        "distance_km": 255,
+        "day": "1"
+      },
+      {
+        "station_code": "SADL",
+        "station_name": "SADLA",
+        "arrival": "09:05 (Day 1)",
+        "departure": "09:05 (Day 1)",
+        "halt": "-",
+        "distance_km": 265,
+        "day": "1"
+      },
+      {
+        "station_code": "JN",
+        "station_name": "JHUND",
+        "arrival": "09:13 (Day 1)",
+        "departure": "09:13 (Day 1)",
+        "halt": "-",
+        "distance_km": 274,
+        "day": "1"
+      },
+      {
+        "station_code": "VGDC",
+        "station_name": "VIRAMGAM D CABIN",
+        "arrival": "09:23 (Day 1)",
+        "departure": "09:23 (Day 1)",
+        "halt": "-",
+        "distance_km": 284,
+        "day": "1"
+      },
+      {
         "station_code": "VG",
         "station_name": "VIRAMGAM JN",
-        "arrival": "09:21 (Day 1)",
-        "departure": "09:23 (Day 1)",
+        "arrival": "09:25 (Day 1)",
+        "departure": "09:27 (Day 1)",
         "halt": "-",
         "distance_km": 293,
         "day": "1"
       },
       {
+        "station_code": "XSK",
+        "station_name": "SOKALI",
+        "arrival": "09:30 (Day 1)",
+        "departure": "09:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 299,
+        "day": "1"
+      },
+      {
+        "station_code": "JKA",
+        "station_name": "JAKHVADA",
+        "arrival": "09:33 (Day 1)",
+        "departure": "09:33 (Day 1)",
+        "halt": "-",
+        "distance_km": 305,
+        "day": "1"
+      },
+      {
+        "station_code": "VCN",
+        "station_name": "VIROCHANNAGAR",
+        "arrival": "09:37 (Day 1)",
+        "departure": "09:37 (Day 1)",
+        "halt": "-",
+        "distance_km": 312,
+        "day": "1"
+      },
+      {
+        "station_code": "CE",
+        "station_name": "CHHARODI",
+        "arrival": "09:41 (Day 1)",
+        "departure": "09:41 (Day 1)",
+        "halt": "-",
+        "distance_km": 318,
+        "day": "1"
+      },
+      {
+        "station_code": "WSE",
+        "station_name": "VASAN IYAWA",
+        "arrival": "09:46 (Day 1)",
+        "departure": "09:46 (Day 1)",
+        "halt": "-",
+        "distance_km": 324,
+        "day": "1"
+      },
+      {
         "station_code": "SAU",
         "station_name": "SANAND",
-        "arrival": "09:49 (Day 1)",
+        "arrival": "09:51 (Day 1)",
         "departure": "09:51 (Day 1)",
         "halt": "-",
         "distance_km": 330,
         "day": "1"
       },
       {
+        "station_code": "GGM",
+        "station_name": "GORA GHUMA",
+        "arrival": "09:56 (Day 1)",
+        "departure": "09:56 (Day 1)",
+        "halt": "-",
+        "distance_km": 336,
+        "day": "1"
+      },
+      {
         "station_code": "ABD",
         "station_name": "AMBLI ROAD",
-        "arrival": "10:00 (Day 1)",
-        "departure": "10:02 (Day 1)",
+        "arrival": "09:59 (Day 1)",
+        "departure": "09:59 (Day 1)",
         "halt": "-",
         "distance_km": 342,
         "day": "1"
@@ -236,19 +851,46 @@
       {
         "station_code": "CLDY",
         "station_name": "CHANDLODIYA",
-        "arrival": "10:09 (Day 1)",
-        "departure": "10:11 (Day 1)",
+        "arrival": "10:03 (Day 1)",
+        "departure": "10:05 (Day 1)",
         "halt": "-",
         "distance_km": 347,
         "day": "1"
       },
       {
+        "station_code": "SBTF",
+        "station_name": "SABARMATI F CABIN",
+        "arrival": "10:10 (Day 1)",
+        "departure": "10:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 349,
+        "day": "1"
+      },
+      {
+        "station_code": "SMYD",
+        "station_name": "SABARMATI YARD",
+        "arrival": "10:14 (Day 1)",
+        "departure": "10:14 (Day 1)",
+        "halt": "-",
+        "distance_km": 351,
+        "day": "1"
+      },
+      {
         "station_code": "SBT",
         "station_name": "SABARMATI JN",
-        "arrival": "10:18 (Day 1)",
-        "departure": "10:20 (Day 1)",
+        "arrival": "10:15 (Day 1)",
+        "departure": "10:17 (Day 1)",
         "halt": "-",
         "distance_km": 353,
+        "day": "1"
+      },
+      {
+        "station_code": "SBTA",
+        "station_name": "SABARMATI A CABIN",
+        "arrival": "10:34 (Day 1)",
+        "departure": "10:34 (Day 1)",
+        "halt": "-",
+        "distance_km": 356,
         "day": "1"
       },
       {
@@ -271,7 +913,10 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "94801",
+    "train_status": "ACTIVE"
   },
   "94803": {
     "train_number": "94803",
@@ -372,7 +1017,10 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "94804",
+    "train_status": "ACTIVE"
   },
   "94804": {
     "train_number": "94804",
@@ -473,6 +1121,9 @@
       "Thu",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "94803",
+    "train_status": "ACTIVE"
   }
 }

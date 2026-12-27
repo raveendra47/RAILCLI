@@ -972,7 +972,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "20608",
+    "train_status": "ACTIVE"
   },
   "20608": {
     "train_number": "20608",
@@ -1956,7 +1959,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "20607",
+    "train_status": "ACTIVE"
   },
   "20633": {
     "train_number": "20633",
@@ -3012,7 +3018,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "20634",
+    "train_status": "ACTIVE"
   },
   "20634": {
     "train_number": "20634",
@@ -4068,7 +4077,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "20633",
+    "train_status": "ACTIVE"
   },
   "20642": {
     "train_number": "20642",
@@ -4539,7 +4551,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "20641",
+    "train_status": "ACTIVE"
   },
   "20643": {
     "train_number": "20643",
@@ -4605,7 +4620,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "20644",
+    "train_status": "ACTIVE"
   },
   "20644": {
     "train_number": "20644",
@@ -4663,7 +4681,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SR",
+    "return_train": "20643",
+    "train_status": "ACTIVE"
   },
   "20645": {
     "train_number": "20645",
@@ -4720,7 +4749,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "20646",
+    "train_status": "ACTIVE"
   },
   "20646": {
     "train_number": "20646",
@@ -4769,7 +4801,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SR",
+    "return_train": "20645",
+    "train_status": "ACTIVE"
   },
   "20664": {
     "train_number": "20664",
@@ -5745,7 +5788,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SWR",
+    "return_train": "20663",
+    "train_status": "ACTIVE"
   },
   "20665": {
     "train_number": "20665",
@@ -5848,7 +5902,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SR",
+    "return_train": "20666",
+    "train_status": "ACTIVE"
   },
   "20670": {
     "train_number": "20670",
@@ -6527,7 +6592,15 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Thu",
+      "Sat"
+    ],
+    "zone_code": "SWR",
+    "return_train": "20669",
+    "train_status": "ACTIVE"
   },
   "20673": {
     "train_number": "20673",
@@ -6945,7 +7018,15 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Thu",
+      "Sat"
+    ],
+    "zone_code": "SWR",
+    "return_train": "20674",
+    "train_status": "ACTIVE"
   },
   "20674": {
     "train_number": "20674",
@@ -7363,7 +7444,15 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Wed",
+      "Fri",
+      "Sun"
+    ],
+    "zone_code": "SWR",
+    "return_train": "20673",
+    "train_status": "ACTIVE"
   },
   "20677": {
     "train_number": "20677",
@@ -7457,7 +7546,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SR",
+    "return_train": "20678",
+    "train_status": "ACTIVE"
   },
   "20678": {
     "train_number": "20678",
@@ -7551,7 +7651,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SR",
+    "return_train": "20677",
+    "train_status": "ACTIVE"
   },
   "20701": {
     "train_number": "20701",
@@ -7627,7 +7738,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SCR",
+    "return_train": "20702",
+    "train_status": "ACTIVE"
   },
   "20703": {
     "train_number": "20703",
@@ -7703,7 +7825,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SCR",
+    "return_train": "20704",
+    "train_status": "ACTIVE"
   },
   "20705": {
     "train_number": "20705",
@@ -7806,7 +7939,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SCR",
+    "return_train": "20706",
+    "train_status": "ACTIVE"
   },
   "20706": {
     "train_number": "20706",
@@ -7909,7 +8053,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SCR",
+    "return_train": "20705",
+    "train_status": "ACTIVE"
   },
   "20707": {
     "train_number": "20707",
@@ -9038,7 +9193,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SCR",
+    "return_train": "20708",
+    "train_status": "ACTIVE"
   },
   "20911": {
     "train_number": "20911",
@@ -9843,7 +10009,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "zone_code": "WR",
+    "return_train": "20912",
+    "train_status": "ACTIVE"
   },
   "20977": {
     "train_number": "20977",
@@ -10882,7 +11059,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NWR",
+    "return_train": "20978",
+    "train_status": "ACTIVE"
   },
   "20978": {
     "train_number": "20978",
@@ -11929,7 +12117,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "20977",
+    "train_status": "ACTIVE"
   },
   "22223": {
     "train_number": "22223",
@@ -12004,7 +12195,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "22224",
+    "train_status": "ACTIVE"
   },
   "22224": {
     "train_number": "22224",
@@ -12079,7 +12273,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "22223",
+    "train_status": "ACTIVE"
   },
   "22226": {
     "train_number": "22226",
@@ -13036,7 +13233,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "22225",
+    "train_status": "ACTIVE"
   },
   "22230": {
     "train_number": "22230",
@@ -13138,7 +13338,10 @@
       "Thu",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "22229",
+    "train_status": "ACTIVE"
   },
   "22231": {
     "train_number": "22231",
@@ -13807,7 +14010,10 @@
       "Thu",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "22232",
+    "train_status": "ACTIVE"
   },
   "22232": {
     "train_number": "22232",
@@ -14503,7 +14709,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "22231",
+    "train_status": "ACTIVE"
   },
   "22447": {
     "train_number": "22447",
@@ -15082,7 +15291,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22448",
+    "train_status": "ACTIVE"
   },
   "22448": {
     "train_number": "22448",
@@ -15661,7 +15873,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22447",
+    "train_status": "ACTIVE"
   },
   "26101": {
     "train_number": "26101",
@@ -15790,7 +16005,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "26102",
+    "train_status": "ACTIVE"
   },
   "26102": {
     "train_number": "26102",
@@ -15919,7 +16137,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "26101",
+    "train_status": "ACTIVE"
   },
   "26481": {
     "train_number": "26481",
@@ -16039,7 +16260,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "26482",
+    "train_status": "ACTIVE"
   },
   "26651": {
     "train_number": "26651",
@@ -17032,7 +17256,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "26652",
+    "train_status": "ACTIVE"
   },
   "26901": {
     "train_number": "26901",
@@ -17584,7 +17811,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "26902",
+    "train_status": "ACTIVE"
   },
   "26902": {
     "train_number": "26902",
@@ -18136,7 +18366,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "26901",
+    "train_status": "ACTIVE"
   },
   "12461": {
     "train_number": "12461",
@@ -18832,7 +19065,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "12462",
+    "train_status": "ACTIVE"
   },
   "12462": {
     "train_number": "12462",
@@ -19520,7 +19756,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NWR",
+    "return_train": "12461",
+    "train_status": "ACTIVE"
   },
   "20101": {
     "train_number": "20101",
@@ -20297,7 +20544,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "20102",
+    "train_status": "ACTIVE"
   },
   "20102": {
     "train_number": "20102",
@@ -21074,7 +21324,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "20101",
+    "train_status": "ACTIVE"
   },
   "20171": {
     "train_number": "20171",
@@ -21969,7 +22222,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sun"
+    ],
+    "zone_code": "NR",
+    "return_train": "20172",
+    "train_status": "ACTIVE"
   },
   "20172": {
     "train_number": "20172",
@@ -22864,7 +23128,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sun"
+    ],
+    "zone_code": "NR",
+    "return_train": "20171",
+    "train_status": "ACTIVE"
   },
   "20173": {
     "train_number": "20173",
@@ -23471,7 +23746,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "WCR",
+    "return_train": "20174",
+    "train_status": "ACTIVE"
   },
   "20174": {
     "train_number": "20174",
@@ -24078,7 +24364,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "WCR",
+    "return_train": "20173",
+    "train_status": "ACTIVE"
   },
   "20175": {
     "train_number": "20175",
@@ -24145,7 +24442,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NCR",
+    "return_train": "20176",
+    "train_status": "ACTIVE"
   },
   "20627": {
     "train_number": "20627",
@@ -24239,7 +24547,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SR",
+    "return_train": "20628",
+    "train_status": "ACTIVE"
   },
   "20628": {
     "train_number": "20628",
@@ -24333,7 +24652,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SR",
+    "return_train": "20627",
+    "train_status": "ACTIVE"
   },
   "20631": {
     "train_number": "20631",
@@ -25453,7 +25783,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SR",
+    "return_train": "20632",
+    "train_status": "ACTIVE"
   },
   "20632": {
     "train_number": "20632",
@@ -26573,7 +26914,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SR",
+    "return_train": "20631",
+    "train_status": "ACTIVE"
   },
   "20641": {
     "train_number": "20641",
@@ -27045,7 +27397,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SR",
+    "return_train": "20642",
+    "train_status": "ACTIVE"
   },
   "20661": {
     "train_number": "20661",
@@ -27121,7 +27484,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SWR",
+    "return_train": "20662",
+    "train_status": "ACTIVE"
   },
   "20662": {
     "train_number": "20662",
@@ -27197,7 +27571,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SWR",
+    "return_train": "20661",
+    "train_status": "ACTIVE"
   },
   "20663": {
     "train_number": "20663",
@@ -28182,7 +28567,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SWR",
+    "return_train": "20664",
+    "train_status": "ACTIVE"
   },
   "20666": {
     "train_number": "20666",
@@ -28285,7 +28681,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SR",
+    "return_train": "20665",
+    "train_status": "ACTIVE"
   },
   "20669": {
     "train_number": "20669",
@@ -28964,7 +29371,15 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Wed",
+      "Fri",
+      "Sun"
+    ],
+    "zone_code": "SWR",
+    "return_train": "20670",
+    "train_status": "ACTIVE"
   },
   "20671": {
     "train_number": "20671",
@@ -29796,7 +30211,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "SR",
+    "return_train": "20672",
+    "train_status": "ACTIVE"
   },
   "20672": {
     "train_number": "20672",
@@ -30636,7 +31062,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "20671",
+    "train_status": "ACTIVE"
   },
   "20702": {
     "train_number": "20702",
@@ -30720,7 +31149,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "20701",
+    "train_status": "ACTIVE"
   },
   "20704": {
     "train_number": "20704",
@@ -30804,7 +31236,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "20703",
+    "train_status": "ACTIVE"
   },
   "20708": {
     "train_number": "20708",
@@ -31905,7 +32340,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SCR",
+    "return_train": "20707",
+    "train_status": "ACTIVE"
   },
   "20825": {
     "train_number": "20825",
@@ -32619,7 +33057,10 @@
       "Thu",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "SECR",
+    "return_train": "20826",
+    "train_status": "ACTIVE"
   },
   "20826": {
     "train_number": "20826",
@@ -33333,7 +33774,10 @@
       "Thu",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "SECR",
+    "return_train": "20825",
+    "train_status": "ACTIVE"
   },
   "20830": {
     "train_number": "20830",
@@ -34272,7 +34716,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SECR",
+    "return_train": "20829",
+    "train_status": "ACTIVE"
   },
   "20833": {
     "train_number": "20833",
@@ -34356,7 +34803,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "20834",
+    "train_status": "ACTIVE"
   },
   "20834": {
     "train_number": "20834",
@@ -35466,7 +35916,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "20833",
+    "train_status": "ACTIVE"
   },
   "20835": {
     "train_number": "20835",
@@ -35586,7 +36039,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "20836",
+    "train_status": "ACTIVE"
   },
   "20836": {
     "train_number": "20836",
@@ -35706,7 +36162,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "20835",
+    "train_status": "ACTIVE"
   },
   "20841": {
     "train_number": "20841",
@@ -36330,7 +36789,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "20842",
+    "train_status": "ACTIVE"
   },
   "20842": {
     "train_number": "20842",
@@ -36954,7 +37416,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "20841",
+    "train_status": "ACTIVE"
   },
   "20871": {
     "train_number": "20871",
@@ -37083,7 +37548,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "20872",
+    "train_status": "ACTIVE"
   },
   "20872": {
     "train_number": "20872",
@@ -37869,7 +38337,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "20871",
+    "train_status": "ACTIVE"
   },
   "20887": {
     "train_number": "20887",
@@ -37971,7 +38442,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "20888",
+    "train_status": "ACTIVE"
   },
   "20888": {
     "train_number": "20888",
@@ -38073,7 +38547,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECOR",
+    "return_train": "20887",
+    "train_status": "ACTIVE"
   },
   "20891": {
     "train_number": "20891",
@@ -38877,7 +39354,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "20892",
+    "train_status": "ACTIVE"
   },
   "20892": {
     "train_number": "20892",
@@ -39672,7 +40152,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "20891",
+    "train_status": "ACTIVE"
   },
   "20893": {
     "train_number": "20893",
@@ -39772,7 +40255,10 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "20894",
+    "train_status": "ACTIVE"
   },
   "20894": {
     "train_number": "20894",
@@ -39872,7 +40358,10 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "20893",
+    "train_status": "ACTIVE"
   },
   "20897": {
     "train_number": "20897",
@@ -40721,7 +41210,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "20898",
+    "train_status": "ACTIVE"
   },
   "20898": {
     "train_number": "20898",
@@ -41570,7 +42062,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "20897",
+    "train_status": "ACTIVE"
   },
   "20901": {
     "train_number": "20901",
@@ -42680,7 +43175,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "20902",
+    "train_status": "ACTIVE"
   },
   "20902": {
     "train_number": "20902",
@@ -43790,7 +44288,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "20901",
+    "train_status": "ACTIVE"
   },
   "20912": {
     "train_number": "20912",
@@ -44603,7 +45104,10 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "20911",
+    "train_status": "ACTIVE"
   },
   "21893": {
     "train_number": "21893",
@@ -44700,7 +45204,10 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "21894",
+    "train_status": "ACTIVE"
   },
   "21894": {
     "train_number": "21894",
@@ -44797,7 +45304,10 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "21895",
+    "train_status": "ACTIVE"
   },
   "21895": {
     "train_number": "21895",
@@ -44894,7 +45404,10 @@
     ],
     "run_days": [
       "Mon"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "21896",
+    "train_status": "ACTIVE"
   },
   "21896": {
     "train_number": "21896",
@@ -44991,7 +45504,10 @@
     ],
     "run_days": [
       "Sun"
-    ]
+    ],
+    "zone_code": "SER",
+    "return_train": "21895",
+    "train_status": "ACTIVE"
   },
   "22225": {
     "train_number": "22225",
@@ -45948,7 +46464,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "CR",
+    "return_train": "22226",
+    "train_status": "ACTIVE"
   },
   "22227": {
     "train_number": "22227",
@@ -46474,7 +46993,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NFR",
+    "return_train": "22228",
+    "train_status": "ACTIVE"
   },
   "22228": {
     "train_number": "22228",
@@ -47000,7 +47530,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NFR",
+    "return_train": "22227",
+    "train_status": "ACTIVE"
   },
   "22229": {
     "train_number": "22229",
@@ -47094,7 +47635,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "CR",
+    "return_train": "22230",
+    "train_status": "ACTIVE"
   },
   "22233": {
     "train_number": "22233",
@@ -47674,7 +48226,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "ECR",
+    "return_train": "22234",
+    "train_status": "ACTIVE"
   },
   "22234": {
     "train_number": "22234",
@@ -48650,7 +49213,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NFR",
+    "return_train": "22233",
+    "train_status": "ACTIVE"
   },
   "22301": {
     "train_number": "22301",
@@ -49770,7 +50344,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "ER",
+    "return_train": "22302",
+    "train_status": "ACTIVE"
   },
   "22302": {
     "train_number": "22302",
@@ -50890,7 +51475,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "ER",
+    "return_train": "22301",
+    "train_status": "ACTIVE"
   },
   "22303": {
     "train_number": "22303",
@@ -50966,7 +51562,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "ECR",
+    "return_train": "22304",
+    "train_status": "ACTIVE"
   },
   "22304": {
     "train_number": "22304",
@@ -51042,7 +51649,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "ECR",
+    "return_train": "22303",
+    "train_status": "ACTIVE"
   },
   "22309": {
     "train_number": "22309",
@@ -51145,7 +51763,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "ER",
+    "return_train": "22310",
+    "train_status": "ACTIVE"
   },
   "22310": {
     "train_number": "22310",
@@ -51248,7 +51877,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "ER",
+    "return_train": "22309",
+    "train_status": "ACTIVE"
   },
   "22345": {
     "train_number": "22345",
@@ -51324,7 +51964,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "ECR",
+    "return_train": "22346",
+    "train_status": "ACTIVE"
   },
   "22346": {
     "train_number": "22346",
@@ -51400,7 +52051,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "ECOR",
+    "return_train": "22345",
+    "train_status": "ACTIVE"
   },
   "22347": {
     "train_number": "22347",
@@ -51503,7 +52165,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "ECR",
+    "return_train": "22348",
+    "train_status": "ACTIVE"
   },
   "22348": {
     "train_number": "22348",
@@ -51606,7 +52279,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "ECR",
+    "return_train": "22347",
+    "train_status": "ACTIVE"
   },
   "22349": {
     "train_number": "22349",
@@ -51691,7 +52375,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "ECR",
+    "return_train": "22350",
+    "train_status": "ACTIVE"
   },
   "22350": {
     "train_number": "22350",
@@ -51784,7 +52479,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "22349",
+    "train_status": "ACTIVE"
   },
   "22415": {
     "train_number": "22415",
@@ -52903,7 +53601,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22416",
+    "train_status": "ACTIVE"
   },
   "22416": {
     "train_number": "22416",
@@ -54022,7 +54723,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22417",
+    "train_status": "ACTIVE"
   },
   "22425": {
     "train_number": "22425",
@@ -54898,7 +55602,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "22426",
+    "train_status": "ACTIVE"
   },
   "22426": {
     "train_number": "22426",
@@ -55774,7 +56481,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "22425",
+    "train_status": "ACTIVE"
   },
   "22435": {
     "train_number": "22435",
@@ -56893,7 +57603,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22436",
+    "train_status": "ACTIVE"
   },
   "22436": {
     "train_number": "22436",
@@ -58012,7 +58725,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22435",
+    "train_status": "ACTIVE"
   },
   "22439": {
     "train_number": "22439",
@@ -58987,7 +59703,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22440",
+    "train_status": "ACTIVE"
   },
   "22440": {
     "train_number": "22440",
@@ -59962,7 +60681,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22439",
+    "train_status": "ACTIVE"
   },
   "22457": {
     "train_number": "22457",
@@ -60055,7 +60777,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22458",
+    "train_status": "ACTIVE"
   },
   "22458": {
     "train_number": "22458",
@@ -60148,7 +60873,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22457",
+    "train_status": "ACTIVE"
   },
   "22469": {
     "train_number": "22469",
@@ -60916,7 +61644,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "return_train": "22470",
+    "train_status": "ACTIVE"
   },
   "22470": {
     "train_number": "22470",
@@ -61684,7 +62414,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "return_train": "22469",
+    "train_status": "ACTIVE"
   },
   "22477": {
     "train_number": "22477",
@@ -62659,7 +63391,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22478",
+    "train_status": "ACTIVE"
   },
   "22478": {
     "train_number": "22478",
@@ -63634,7 +64369,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NWR",
+    "return_train": "22477",
+    "train_status": "ACTIVE"
   },
   "22487": {
     "train_number": "22487",
@@ -63718,7 +64456,10 @@
       "Thu",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22488",
+    "train_status": "ACTIVE"
   },
   "22488": {
     "train_number": "22488",
@@ -63802,7 +64543,10 @@
       "Thu",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22487",
+    "train_status": "ACTIVE"
   },
   "22489": {
     "train_number": "22489",
@@ -63886,7 +64630,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22490",
+    "train_status": "ACTIVE"
   },
   "22490": {
     "train_number": "22490",
@@ -63970,7 +64717,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22489",
+    "train_status": "ACTIVE"
   },
   "22499": {
     "train_number": "22499",
@@ -64063,7 +64813,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22500",
+    "train_status": "ACTIVE"
   },
   "22500": {
     "train_number": "22500",
@@ -64156,7 +64909,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NR",
+    "return_train": "22499",
+    "train_status": "ACTIVE"
   },
   "22545": {
     "train_number": "22545",
@@ -64231,7 +64987,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "22546",
+    "train_status": "ACTIVE"
   },
   "22546": {
     "train_number": "22546",
@@ -64306,7 +65065,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "22545",
+    "train_status": "ACTIVE"
   },
   "22549": {
     "train_number": "22549",
@@ -65074,7 +65836,10 @@
       "Thu",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "22550",
+    "train_status": "ACTIVE"
   },
   "22550": {
     "train_number": "22550",
@@ -65149,7 +65914,10 @@
       "Thu",
       "Fri",
       "Sun"
-    ]
+    ],
+    "zone_code": "NER",
+    "return_train": "22549",
+    "train_status": "ACTIVE"
   },
   "22895": {
     "train_number": "22895",
@@ -65251,7 +66019,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SECR",
+    "return_train": "22896",
+    "train_status": "ACTIVE"
   },
   "22896": {
     "train_number": "22896",
@@ -65353,7 +66124,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SECR",
+    "return_train": "22895",
+    "train_status": "ACTIVE"
   },
   "22925": {
     "train_number": "22925",
@@ -65464,7 +66238,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "22926",
+    "train_status": "ACTIVE"
   },
   "22926": {
     "train_number": "22926",
@@ -65575,7 +66352,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "22925",
+    "train_status": "ACTIVE"
   },
   "22961": {
     "train_number": "22961",
@@ -66613,7 +67393,10 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "22962",
+    "train_status": "ACTIVE"
   },
   "22962": {
     "train_number": "22962",
@@ -67651,7 +68434,10 @@
       "Thu",
       "Fri",
       "Sat"
-    ]
+    ],
+    "zone_code": "WR",
+    "return_train": "22961",
+    "train_status": "ACTIVE"
   },
   "26301": {
     "train_number": "26301",
@@ -67790,7 +68576,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "ECR",
+    "return_train": "26302",
+    "train_status": "ACTIVE"
   },
   "26302": {
     "train_number": "26302",
@@ -67937,7 +68734,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "ECR",
+    "return_train": "26301",
+    "train_status": "ACTIVE"
   },
   "26401": {
     "train_number": "26401",
@@ -68202,7 +69002,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NR",
+    "return_train": "26402",
+    "train_status": "ACTIVE"
   },
   "26402": {
     "train_number": "26402",
@@ -68467,7 +69278,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NR",
+    "return_train": "26403",
+    "train_status": "ACTIVE"
   },
   "26403": {
     "train_number": "26403",
@@ -68732,7 +69554,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NR",
+    "return_train": "26404",
+    "train_status": "ACTIVE"
   },
   "26404": {
     "train_number": "26404",
@@ -68997,7 +69830,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NR",
+    "return_train": "26403",
+    "train_status": "ACTIVE"
   },
   "26405": {
     "train_number": "26405",
@@ -69334,7 +70178,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sun"
+    ],
+    "zone_code": "NR",
+    "return_train": "26406",
+    "train_status": "ACTIVE"
   },
   "26406": {
     "train_number": "26406",
@@ -69707,7 +70562,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sun"
+    ],
+    "zone_code": "NR",
+    "return_train": "26405",
+    "train_status": "ACTIVE"
   },
   "26461": {
     "train_number": "26461",
@@ -69801,7 +70667,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NR",
+    "return_train": "26462",
+    "train_status": "ACTIVE"
   },
   "26462": {
     "train_number": "26462",
@@ -69895,7 +70772,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NR",
+    "return_train": "26461",
+    "train_status": "ACTIVE"
   },
   "26471": {
     "train_number": "26471",
@@ -69989,7 +70877,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NWR",
+    "return_train": "26472",
+    "train_status": "ACTIVE"
   },
   "26472": {
     "train_number": "26472",
@@ -70083,7 +70982,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NWR",
+    "return_train": "26471",
+    "train_status": "ACTIVE"
   },
   "26482": {
     "train_number": "26482",
@@ -70195,7 +71105,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NWR",
+    "return_train": "26481",
+    "train_status": "ACTIVE"
   },
   "26501": {
     "train_number": "26501",
@@ -70298,7 +71219,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sun"
+    ],
+    "zone_code": "NER",
+    "return_train": "26502",
+    "train_status": "ACTIVE"
   },
   "26502": {
     "train_number": "26502",
@@ -70401,7 +71333,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sun"
+    ],
+    "zone_code": "NER",
+    "return_train": "26501",
+    "train_status": "ACTIVE"
   },
   "26505": {
     "train_number": "26505",
@@ -70945,7 +71888,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NER",
+    "return_train": "26506",
+    "train_status": "ACTIVE"
   },
   "26506": {
     "train_number": "26506",
@@ -71489,7 +72443,18 @@
     "classes": [
       "CC",
       "EC"
-    ]
+    ],
+    "run_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "zone_code": "NER",
+    "return_train": "26505",
+    "train_status": "ACTIVE"
   },
   "26652": {
     "train_number": "26652",
@@ -72482,7 +73447,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SR",
+    "return_train": "26651",
+    "train_status": "ACTIVE"
   },
   "26751": {
     "train_number": "26751",
@@ -72575,7 +73543,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "26752",
+    "train_status": "ACTIVE"
   },
   "26752": {
     "train_number": "26752",
@@ -72668,7 +73639,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "SWR",
+    "return_train": "26751",
+    "train_status": "ACTIVE"
   },
   "26963": {
     "train_number": "26963",
@@ -74558,7 +75532,10 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
+    ],
+    "zone_code": "NFR",
+    "return_train": "27576",
+    "train_status": "ACTIVE"
   },
   "27576": {
     "train_number": "27576",
@@ -76316,1125 +77293,9 @@
       "Fri",
       "Sat",
       "Sun"
-    ]
-  },
-  "94801": {
-    "train_number": "94801",
-    "train_name": "NAMO BHARAT RAPID RAIL",
-    "origin": "AHMEDABAD JN",
-    "destination": "BHUJ",
-    "total_stations": 13,
-    "route": [
-      {
-        "station_code": "ADI",
-        "station_name": "AHMEDABAD JN",
-        "arrival": "-",
-        "departure": "17:30 (Day 1)",
-        "halt": "-",
-        "distance_km": 0,
-        "day": "1"
-      },
-      {
-        "station_code": "SBTA",
-        "station_name": "SABARMATI A CABIN",
-        "arrival": "17:35 (Day 1)",
-        "departure": "17:35 (Day 1)",
-        "halt": "-",
-        "distance_km": 2,
-        "day": "1"
-      },
-      {
-        "station_code": "SBT",
-        "station_name": "SABARMATI JN",
-        "arrival": "17:40 (Day 1)",
-        "departure": "17:42 (Day 1)",
-        "halt": "-",
-        "distance_km": 5,
-        "day": "1"
-      },
-      {
-        "station_code": "SMYD",
-        "station_name": "SABARMATI YARD",
-        "arrival": "17:42 (Day 1)",
-        "departure": "17:42 (Day 1)",
-        "halt": "-",
-        "distance_km": 7,
-        "day": "1"
-      },
-      {
-        "station_code": "SBTF",
-        "station_name": "SABARMATI F CABIN",
-        "arrival": "17:44 (Day 1)",
-        "departure": "17:44 (Day 1)",
-        "halt": "-",
-        "distance_km": 9,
-        "day": "1"
-      },
-      {
-        "station_code": "CLDY",
-        "station_name": "CHANDLODIYA",
-        "arrival": "17:47 (Day 1)",
-        "departure": "17:49 (Day 1)",
-        "halt": "-",
-        "distance_km": 11,
-        "day": "1"
-      },
-      {
-        "station_code": "CBCC",
-        "station_name": "CHANDLODIYA (B)",
-        "arrival": "17:50 (Day 1)",
-        "departure": "17:50 (Day 1)",
-        "halt": "-",
-        "distance_km": 14,
-        "day": "1"
-      },
-      {
-        "station_code": "ABD",
-        "station_name": "AMBLI ROAD",
-        "arrival": "17:54 (Day 1)",
-        "departure": "17:54 (Day 1)",
-        "halt": "-",
-        "distance_km": 17,
-        "day": "1"
-      },
-      {
-        "station_code": "GGM",
-        "station_name": "GORA GHUMA",
-        "arrival": "17:57 (Day 1)",
-        "departure": "17:57 (Day 1)",
-        "halt": "-",
-        "distance_km": 22,
-        "day": "1"
-      },
-      {
-        "station_code": "SAU",
-        "station_name": "SANAND",
-        "arrival": "18:02 (Day 1)",
-        "departure": "18:02 (Day 1)",
-        "halt": "-",
-        "distance_km": 28,
-        "day": "1"
-      },
-      {
-        "station_code": "WSE",
-        "station_name": "VASAN IYAWA",
-        "arrival": "18:07 (Day 1)",
-        "departure": "18:07 (Day 1)",
-        "halt": "-",
-        "distance_km": 34,
-        "day": "1"
-      },
-      {
-        "station_code": "CE",
-        "station_name": "CHHARODI",
-        "arrival": "18:11 (Day 1)",
-        "departure": "18:11 (Day 1)",
-        "halt": "-",
-        "distance_km": 40,
-        "day": "1"
-      },
-      {
-        "station_code": "VCN",
-        "station_name": "VIROCHANNAGAR",
-        "arrival": "18:15 (Day 1)",
-        "departure": "18:15 (Day 1)",
-        "halt": "-",
-        "distance_km": 46,
-        "day": "1"
-      },
-      {
-        "station_code": "JKA",
-        "station_name": "JAKHVADA",
-        "arrival": "18:19 (Day 1)",
-        "departure": "18:19 (Day 1)",
-        "halt": "-",
-        "distance_km": 53,
-        "day": "1"
-      },
-      {
-        "station_code": "XSK",
-        "station_name": "SOKALI",
-        "arrival": "18:22 (Day 1)",
-        "departure": "18:22 (Day 1)",
-        "halt": "-",
-        "distance_km": 59,
-        "day": "1"
-      },
-      {
-        "station_code": "VG",
-        "station_name": "VIRAMGAM JN",
-        "arrival": "18:26 (Day 1)",
-        "departure": "18:28 (Day 1)",
-        "halt": "-",
-        "distance_km": 65,
-        "day": "1"
-      },
-      {
-        "station_code": "VGDC",
-        "station_name": "VIRAMGAM D CABIN",
-        "arrival": "18:29 (Day 1)",
-        "departure": "18:29 (Day 1)",
-        "halt": "-",
-        "distance_km": 74,
-        "day": "1"
-      },
-      {
-        "station_code": "JN",
-        "station_name": "JHUND",
-        "arrival": "18:38 (Day 1)",
-        "departure": "18:38 (Day 1)",
-        "halt": "-",
-        "distance_km": 84,
-        "day": "1"
-      },
-      {
-        "station_code": "SADL",
-        "station_name": "SADLA",
-        "arrival": "18:45 (Day 1)",
-        "departure": "18:45 (Day 1)",
-        "halt": "-",
-        "distance_km": 93,
-        "day": "1"
-      },
-      {
-        "station_code": "BAJN",
-        "station_name": "BAJANA",
-        "arrival": "18:52 (Day 1)",
-        "departure": "18:52 (Day 1)",
-        "halt": "-",
-        "distance_km": 103,
-        "day": "1"
-      },
-      {
-        "station_code": "JTX",
-        "station_name": "JATPIPLI",
-        "arrival": "18:58 (Day 1)",
-        "departure": "18:58 (Day 1)",
-        "halt": "-",
-        "distance_km": 112,
-        "day": "1"
-      },
-      {
-        "station_code": "VSV",
-        "station_name": "VASADVA",
-        "arrival": "19:08 (Day 1)",
-        "departure": "19:08 (Day 1)",
-        "halt": "-",
-        "distance_km": 122,
-        "day": "1"
-      },
-      {
-        "station_code": "DHG",
-        "station_name": "DHRANGDHRA",
-        "arrival": "19:19 (Day 1)",
-        "departure": "19:21 (Day 1)",
-        "halt": "-",
-        "distance_km": 131,
-        "day": "1"
-      },
-      {
-        "station_code": "GSY",
-        "station_name": "GHANSHYAMGADH",
-        "arrival": "19:26 (Day 1)",
-        "departure": "19:26 (Day 1)",
-        "halt": "-",
-        "distance_km": 139,
-        "day": "1"
-      },
-      {
-        "station_code": "CUL",
-        "station_name": "CHULI",
-        "arrival": "19:33 (Day 1)",
-        "departure": "19:33 (Day 1)",
-        "halt": "-",
-        "distance_km": 146,
-        "day": "1"
-      },
-      {
-        "station_code": "SUK",
-        "station_name": "SUKHPUR",
-        "arrival": "19:42 (Day 1)",
-        "departure": "19:42 (Day 1)",
-        "halt": "-",
-        "distance_km": 154,
-        "day": "1"
-      },
-      {
-        "station_code": "HVD",
-        "station_name": "HALVAD",
-        "arrival": "19:48 (Day 1)",
-        "departure": "19:50 (Day 1)",
-        "halt": "-",
-        "distance_km": 162,
-        "day": "1"
-      },
-      {
-        "station_code": "DHNL",
-        "station_name": "DHANALA",
-        "arrival": "19:58 (Day 1)",
-        "departure": "19:58 (Day 1)",
-        "halt": "-",
-        "distance_km": 173,
-        "day": "1"
-      },
-      {
-        "station_code": "DVY",
-        "station_name": "DEVALIYA",
-        "arrival": "20:04 (Day 1)",
-        "departure": "20:04 (Day 1)",
-        "halt": "-",
-        "distance_km": 184,
-        "day": "1"
-      },
-      {
-        "station_code": "KHXB",
-        "station_name": "KHAKHRECHI",
-        "arrival": "20:13 (Day 1)",
-        "departure": "20:13 (Day 1)",
-        "halt": "-",
-        "distance_km": 194,
-        "day": "1"
-      },
-      {
-        "station_code": "WDHR",
-        "station_name": "WADHARVA",
-        "arrival": "20:19 (Day 1)",
-        "departure": "20:19 (Day 1)",
-        "halt": "-",
-        "distance_km": 205,
-        "day": "1"
-      },
-      {
-        "station_code": "MALB",
-        "station_name": "MALIYA MIYANA",
-        "arrival": "20:25 (Day 1)",
-        "departure": "20:25 (Day 1)",
-        "halt": "-",
-        "distance_km": 216,
-        "day": "1"
-      },
-      {
-        "station_code": "SRBR",
-        "station_name": "SURBARI",
-        "arrival": "20:37 (Day 1)",
-        "departure": "20:37 (Day 1)",
-        "halt": "-",
-        "distance_km": 226,
-        "day": "1"
-      },
-      {
-        "station_code": "KATR",
-        "station_name": "KATARIYA",
-        "arrival": "20:46 (Day 1)",
-        "departure": "20:46 (Day 1)",
-        "halt": "-",
-        "distance_km": 237,
-        "day": "1"
-      },
-      {
-        "station_code": "SIOB",
-        "station_name": "SAMAKHIALI JN",
-        "arrival": "20:55 (Day 1)",
-        "departure": "20:57 (Day 1)",
-        "halt": "-",
-        "distance_km": 248,
-        "day": "1"
-      },
-      {
-        "station_code": "VONB",
-        "station_name": "VONDH",
-        "arrival": "21:07 (Day 1)",
-        "departure": "21:07 (Day 1)",
-        "halt": "-",
-        "distance_km": 256,
-        "day": "1"
-      },
-      {
-        "station_code": "BCOB",
-        "station_name": "BHACHAU BG",
-        "arrival": "21:13 (Day 1)",
-        "departure": "21:15 (Day 1)",
-        "halt": "-",
-        "distance_km": 264,
-        "day": "1"
-      },
-      {
-        "station_code": "CHIB",
-        "station_name": "CHIRAI BG",
-        "arrival": "21:30 (Day 1)",
-        "departure": "21:30 (Day 1)",
-        "halt": "-",
-        "distance_km": 273,
-        "day": "1"
-      },
-      {
-        "station_code": "BMSB",
-        "station_name": "BHIMASAR BG",
-        "arrival": "21:37 (Day 1)",
-        "departure": "21:37 (Day 1)",
-        "halt": "-",
-        "distance_km": 282,
-        "day": "1"
-      },
-      {
-        "station_code": "GIMC",
-        "station_name": "GANDHIDHAM CABIN",
-        "arrival": "21:47 (Day 1)",
-        "departure": "21:47 (Day 1)",
-        "halt": "-",
-        "distance_km": 292,
-        "day": "1"
-      },
-      {
-        "station_code": "GIMB",
-        "station_name": "GANDHIDHAM BG",
-        "arrival": "21:50 (Day 1)",
-        "departure": "22:00 (Day 1)",
-        "halt": "-",
-        "distance_km": 301,
-        "day": "1"
-      },
-      {
-        "station_code": "GPPR",
-        "station_name": "GOPALPUR",
-        "arrival": "22:06 (Day 1)",
-        "departure": "22:06 (Day 1)",
-        "halt": "-",
-        "distance_km": 306,
-        "day": "1"
-      },
-      {
-        "station_code": "AI",
-        "station_name": "ADIPUR",
-        "arrival": "22:09 (Day 1)",
-        "departure": "22:09 (Day 1)",
-        "halt": "-",
-        "distance_km": 312,
-        "day": "1"
-      },
-      {
-        "station_code": "AJE",
-        "station_name": "ANJAR",
-        "arrival": "22:18 (Day 1)",
-        "departure": "22:20 (Day 1)",
-        "halt": "-",
-        "distance_km": 317,
-        "day": "1"
-      },
-      {
-        "station_code": "SPDA",
-        "station_name": "SAPDA",
-        "arrival": "22:30 (Day 1)",
-        "departure": "22:30 (Day 1)",
-        "halt": "-",
-        "distance_km": 325,
-        "day": "1"
-      },
-      {
-        "station_code": "RUT",
-        "station_name": "RATNAL",
-        "arrival": "22:40 (Day 1)",
-        "departure": "22:40 (Day 1)",
-        "halt": "-",
-        "distance_km": 334,
-        "day": "1"
-      },
-      {
-        "station_code": "KEMA",
-        "station_name": "KUKMA",
-        "arrival": "22:57 (Day 1)",
-        "departure": "22:57 (Day 1)",
-        "halt": "-",
-        "distance_km": 342,
-        "day": "1"
-      },
-      {
-        "station_code": "MADP",
-        "station_name": "MADHAPUR ROAD",
-        "arrival": "23:04 (Day 1)",
-        "departure": "23:04 (Day 1)",
-        "halt": "-",
-        "distance_km": 351,
-        "day": "1"
-      },
-      {
-        "station_code": "BHUJ",
-        "station_name": "BHUJ",
-        "arrival": "23:10 (Day 1)",
-        "departure": "-",
-        "halt": "-",
-        "distance_km": 359,
-        "day": "1"
-      }
     ],
-    "classes": [
-      "CC",
-      "EC"
-    ],
-    "run_days": [
-      "Mon",
-      "Tue",
-      "Wed",
-      "Thu",
-      "Fri",
-      "Sat"
-    ]
-  },
-  "94802": {
-    "train_number": "94802",
-    "train_name": "NAMO BHARAT RAPID RAIL",
-    "origin": "BHUJ",
-    "destination": "AHMEDABAD JN",
-    "total_stations": 13,
-    "route": [
-      {
-        "station_code": "BHUJ",
-        "station_name": "BHUJ",
-        "arrival": "-",
-        "departure": "05:05 (Day 1)",
-        "halt": "-",
-        "distance_km": 0,
-        "day": "1"
-      },
-      {
-        "station_code": "MADP",
-        "station_name": "MADHAPUR ROAD",
-        "arrival": "05:08 (Day 1)",
-        "departure": "05:08 (Day 1)",
-        "halt": "-",
-        "distance_km": 8,
-        "day": "1"
-      },
-      {
-        "station_code": "KEMA",
-        "station_name": "KUKMA",
-        "arrival": "05:12 (Day 1)",
-        "departure": "05:12 (Day 1)",
-        "halt": "-",
-        "distance_km": 17,
-        "day": "1"
-      },
-      {
-        "station_code": "RUT",
-        "station_name": "RATNAL",
-        "arrival": "05:22 (Day 1)",
-        "departure": "05:22 (Day 1)",
-        "halt": "-",
-        "distance_km": 25,
-        "day": "1"
-      },
-      {
-        "station_code": "SPDA",
-        "station_name": "SAPDA",
-        "arrival": "05:28 (Day 1)",
-        "departure": "05:28 (Day 1)",
-        "halt": "-",
-        "distance_km": 34,
-        "day": "1"
-      },
-      {
-        "station_code": "AJE",
-        "station_name": "ANJAR",
-        "arrival": "05:34 (Day 1)",
-        "departure": "05:36 (Day 1)",
-        "halt": "-",
-        "distance_km": 42,
-        "day": "1"
-      },
-      {
-        "station_code": "AI",
-        "station_name": "ADIPUR",
-        "arrival": "05:45 (Day 1)",
-        "departure": "05:45 (Day 1)",
-        "halt": "-",
-        "distance_km": 47,
-        "day": "1"
-      },
-      {
-        "station_code": "GPPR",
-        "station_name": "GOPALPUR",
-        "arrival": "05:49 (Day 1)",
-        "departure": "05:49 (Day 1)",
-        "halt": "-",
-        "distance_km": 53,
-        "day": "1"
-      },
-      {
-        "station_code": "GIMB",
-        "station_name": "GANDHIDHAM BG",
-        "arrival": "05:55 (Day 1)",
-        "departure": "06:05 (Day 1)",
-        "halt": "-",
-        "distance_km": 58,
-        "day": "1"
-      },
-      {
-        "station_code": "GIMC",
-        "station_name": "GANDHIDHAM CABIN",
-        "arrival": "06:07 (Day 1)",
-        "departure": "06:07 (Day 1)",
-        "halt": "-",
-        "distance_km": 67,
-        "day": "1"
-      },
-      {
-        "station_code": "BMSB",
-        "station_name": "BHIMASAR BG",
-        "arrival": "06:16 (Day 1)",
-        "departure": "06:16 (Day 1)",
-        "halt": "-",
-        "distance_km": 76,
-        "day": "1"
-      },
-      {
-        "station_code": "CHIB",
-        "station_name": "CHIRAI BG",
-        "arrival": "06:22 (Day 1)",
-        "departure": "06:22 (Day 1)",
-        "halt": "-",
-        "distance_km": 86,
-        "day": "1"
-      },
-      {
-        "station_code": "BCOB",
-        "station_name": "BHACHAU BG",
-        "arrival": "06:36 (Day 1)",
-        "departure": "06:38 (Day 1)",
-        "halt": "-",
-        "distance_km": 95,
-        "day": "1"
-      },
-      {
-        "station_code": "VONB",
-        "station_name": "VONDH",
-        "arrival": "06:44 (Day 1)",
-        "departure": "06:44 (Day 1)",
-        "halt": "-",
-        "distance_km": 103,
-        "day": "1"
-      },
-      {
-        "station_code": "SIOB",
-        "station_name": "SAMAKHIALI JN",
-        "arrival": "06:54 (Day 1)",
-        "departure": "06:56 (Day 1)",
-        "halt": "-",
-        "distance_km": 111,
-        "day": "1"
-      },
-      {
-        "station_code": "KATR",
-        "station_name": "KATARIYA",
-        "arrival": "07:04 (Day 1)",
-        "departure": "07:04 (Day 1)",
-        "halt": "-",
-        "distance_km": 122,
-        "day": "1"
-      },
-      {
-        "station_code": "SRBR",
-        "station_name": "SURBARI",
-        "arrival": "07:12 (Day 1)",
-        "departure": "07:12 (Day 1)",
-        "halt": "-",
-        "distance_km": 132,
-        "day": "1"
-      },
-      {
-        "station_code": "MALB",
-        "station_name": "MALIYA MIYANA",
-        "arrival": "07:23 (Day 1)",
-        "departure": "07:23 (Day 1)",
-        "halt": "-",
-        "distance_km": 143,
-        "day": "1"
-      },
-      {
-        "station_code": "WDHR",
-        "station_name": "WADHARVA",
-        "arrival": "07:29 (Day 1)",
-        "departure": "07:29 (Day 1)",
-        "halt": "-",
-        "distance_km": 154,
-        "day": "1"
-      },
-      {
-        "station_code": "KHXB",
-        "station_name": "KHAKHRECHI",
-        "arrival": "07:35 (Day 1)",
-        "departure": "07:35 (Day 1)",
-        "halt": "-",
-        "distance_km": 164,
-        "day": "1"
-      },
-      {
-        "station_code": "DVY",
-        "station_name": "DEVALIYA",
-        "arrival": "07:43 (Day 1)",
-        "departure": "07:43 (Day 1)",
-        "halt": "-",
-        "distance_km": 175,
-        "day": "1"
-      },
-      {
-        "station_code": "DHNL",
-        "station_name": "DHANALA",
-        "arrival": "07:48 (Day 1)",
-        "departure": "07:48 (Day 1)",
-        "halt": "-",
-        "distance_km": 185,
-        "day": "1"
-      },
-      {
-        "station_code": "HVD",
-        "station_name": "HALVAD",
-        "arrival": "07:55 (Day 1)",
-        "departure": "07:57 (Day 1)",
-        "halt": "-",
-        "distance_km": 196,
-        "day": "1"
-      },
-      {
-        "station_code": "SUK",
-        "station_name": "SUKHPUR",
-        "arrival": "08:03 (Day 1)",
-        "departure": "08:03 (Day 1)",
-        "halt": "-",
-        "distance_km": 204,
-        "day": "1"
-      },
-      {
-        "station_code": "CUL",
-        "station_name": "CHULI",
-        "arrival": "08:12 (Day 1)",
-        "departure": "08:12 (Day 1)",
-        "halt": "-",
-        "distance_km": 212,
-        "day": "1"
-      },
-      {
-        "station_code": "GSY",
-        "station_name": "GHANSHYAMGADH",
-        "arrival": "08:20 (Day 1)",
-        "departure": "08:20 (Day 1)",
-        "halt": "-",
-        "distance_km": 219,
-        "day": "1"
-      },
-      {
-        "station_code": "DHG",
-        "station_name": "DHRANGDHRA",
-        "arrival": "08:25 (Day 1)",
-        "departure": "08:27 (Day 1)",
-        "halt": "-",
-        "distance_km": 227,
-        "day": "1"
-      },
-      {
-        "station_code": "VSV",
-        "station_name": "VASADVA",
-        "arrival": "08:39 (Day 1)",
-        "departure": "08:39 (Day 1)",
-        "halt": "-",
-        "distance_km": 236,
-        "day": "1"
-      },
-      {
-        "station_code": "JTX",
-        "station_name": "JATPIPLI",
-        "arrival": "08:50 (Day 1)",
-        "departure": "08:50 (Day 1)",
-        "halt": "-",
-        "distance_km": 246,
-        "day": "1"
-      },
-      {
-        "station_code": "BAJN",
-        "station_name": "BAJANA",
-        "arrival": "08:57 (Day 1)",
-        "departure": "08:57 (Day 1)",
-        "halt": "-",
-        "distance_km": 255,
-        "day": "1"
-      },
-      {
-        "station_code": "SADL",
-        "station_name": "SADLA",
-        "arrival": "09:05 (Day 1)",
-        "departure": "09:05 (Day 1)",
-        "halt": "-",
-        "distance_km": 265,
-        "day": "1"
-      },
-      {
-        "station_code": "JN",
-        "station_name": "JHUND",
-        "arrival": "09:13 (Day 1)",
-        "departure": "09:13 (Day 1)",
-        "halt": "-",
-        "distance_km": 274,
-        "day": "1"
-      },
-      {
-        "station_code": "VGDC",
-        "station_name": "VIRAMGAM D CABIN",
-        "arrival": "09:23 (Day 1)",
-        "departure": "09:23 (Day 1)",
-        "halt": "-",
-        "distance_km": 284,
-        "day": "1"
-      },
-      {
-        "station_code": "VG",
-        "station_name": "VIRAMGAM JN",
-        "arrival": "09:25 (Day 1)",
-        "departure": "09:27 (Day 1)",
-        "halt": "-",
-        "distance_km": 293,
-        "day": "1"
-      },
-      {
-        "station_code": "XSK",
-        "station_name": "SOKALI",
-        "arrival": "09:30 (Day 1)",
-        "departure": "09:30 (Day 1)",
-        "halt": "-",
-        "distance_km": 299,
-        "day": "1"
-      },
-      {
-        "station_code": "JKA",
-        "station_name": "JAKHVADA",
-        "arrival": "09:33 (Day 1)",
-        "departure": "09:33 (Day 1)",
-        "halt": "-",
-        "distance_km": 305,
-        "day": "1"
-      },
-      {
-        "station_code": "VCN",
-        "station_name": "VIROCHANNAGAR",
-        "arrival": "09:37 (Day 1)",
-        "departure": "09:37 (Day 1)",
-        "halt": "-",
-        "distance_km": 312,
-        "day": "1"
-      },
-      {
-        "station_code": "CE",
-        "station_name": "CHHARODI",
-        "arrival": "09:41 (Day 1)",
-        "departure": "09:41 (Day 1)",
-        "halt": "-",
-        "distance_km": 318,
-        "day": "1"
-      },
-      {
-        "station_code": "WSE",
-        "station_name": "VASAN IYAWA",
-        "arrival": "09:46 (Day 1)",
-        "departure": "09:46 (Day 1)",
-        "halt": "-",
-        "distance_km": 324,
-        "day": "1"
-      },
-      {
-        "station_code": "SAU",
-        "station_name": "SANAND",
-        "arrival": "09:51 (Day 1)",
-        "departure": "09:51 (Day 1)",
-        "halt": "-",
-        "distance_km": 330,
-        "day": "1"
-      },
-      {
-        "station_code": "GGM",
-        "station_name": "GORA GHUMA",
-        "arrival": "09:56 (Day 1)",
-        "departure": "09:56 (Day 1)",
-        "halt": "-",
-        "distance_km": 336,
-        "day": "1"
-      },
-      {
-        "station_code": "ABD",
-        "station_name": "AMBLI ROAD",
-        "arrival": "09:59 (Day 1)",
-        "departure": "09:59 (Day 1)",
-        "halt": "-",
-        "distance_km": 342,
-        "day": "1"
-      },
-      {
-        "station_code": "CLDY",
-        "station_name": "CHANDLODIYA",
-        "arrival": "10:03 (Day 1)",
-        "departure": "10:05 (Day 1)",
-        "halt": "-",
-        "distance_km": 347,
-        "day": "1"
-      },
-      {
-        "station_code": "SBTF",
-        "station_name": "SABARMATI F CABIN",
-        "arrival": "10:10 (Day 1)",
-        "departure": "10:10 (Day 1)",
-        "halt": "-",
-        "distance_km": 349,
-        "day": "1"
-      },
-      {
-        "station_code": "SMYD",
-        "station_name": "SABARMATI YARD",
-        "arrival": "10:14 (Day 1)",
-        "departure": "10:14 (Day 1)",
-        "halt": "-",
-        "distance_km": 351,
-        "day": "1"
-      },
-      {
-        "station_code": "SBT",
-        "station_name": "SABARMATI JN",
-        "arrival": "10:15 (Day 1)",
-        "departure": "10:17 (Day 1)",
-        "halt": "-",
-        "distance_km": 353,
-        "day": "1"
-      },
-      {
-        "station_code": "SBTA",
-        "station_name": "SABARMATI A CABIN",
-        "arrival": "10:34 (Day 1)",
-        "departure": "10:34 (Day 1)",
-        "halt": "-",
-        "distance_km": 356,
-        "day": "1"
-      },
-      {
-        "station_code": "ADI",
-        "station_name": "AHMEDABAD JN",
-        "arrival": "10:50 (Day 1)",
-        "departure": "-",
-        "halt": "-",
-        "distance_km": 359,
-        "day": "1"
-      }
-    ],
-    "classes": [
-      "CC",
-      "EC"
-    ],
-    "run_days": [
-      "Mon",
-      "Tue",
-      "Wed",
-      "Thu",
-      "Fri",
-      "Sat"
-    ]
-  },
-  "94803": {
-    "train_number": "94803",
-    "train_name": "NAMO BHARAT RAPID RAIL",
-    "origin": "JAYNAGAR",
-    "destination": "PATNA JN",
-    "total_stations": 9,
-    "route": [
-      {
-        "station_code": "JYG",
-        "station_name": "JAYNAGAR",
-        "arrival": "-",
-        "departure": "05:00 (Day 1)",
-        "halt": "-",
-        "distance_km": 0,
-        "day": "1"
-      },
-      {
-        "station_code": "MBI",
-        "station_name": "MADHUBANI",
-        "arrival": "05:28 (Day 1)",
-        "departure": "05:30 (Day 1)",
-        "halt": "-",
-        "distance_km": 32,
-        "day": "1"
-      },
-      {
-        "station_code": "SKI",
-        "station_name": "SAKRI JN",
-        "arrival": "05:43 (Day 1)",
-        "departure": "05:45 (Day 1)",
-        "halt": "-",
-        "distance_km": 49,
-        "day": "1"
-      },
-      {
-        "station_code": "DBG",
-        "station_name": "DARBHANGA JN",
-        "arrival": "06:15 (Day 1)",
-        "departure": "06:20 (Day 1)",
-        "halt": "-",
-        "distance_km": 68,
-        "day": "1"
-      },
-      {
-        "station_code": "SPJ",
-        "station_name": "SAMASTIPUR JN",
-        "arrival": "07:25 (Day 1)",
-        "departure": "07:30 (Day 1)",
-        "halt": "-",
-        "distance_km": 105,
-        "day": "1"
-      },
-      {
-        "station_code": "BJU",
-        "station_name": "BARAUNI JN",
-        "arrival": "08:45 (Day 1)",
-        "departure": "08:50 (Day 1)",
-        "halt": "-",
-        "distance_km": 156,
-        "day": "1"
-      },
-      {
-        "station_code": "MKA",
-        "station_name": "MOKAMEH JN",
-        "arrival": "09:24 (Day 1)",
-        "departure": "09:26 (Day 1)",
-        "halt": "-",
-        "distance_km": 175,
-        "day": "1"
-      },
-      {
-        "station_code": "BARH",
-        "station_name": "BARH",
-        "arrival": "09:41 (Day 1)",
-        "departure": "09:43 (Day 1)",
-        "halt": "-",
-        "distance_km": 201,
-        "day": "1"
-      },
-      {
-        "station_code": "PNBE",
-        "station_name": "PATNA JN",
-        "arrival": "10:30 (Day 1)",
-        "departure": "-",
-        "halt": "-",
-        "distance_km": 264,
-        "day": "1"
-      }
-    ],
-    "classes": [
-      "CC",
-      "EC"
-    ],
-    "run_days": [
-      "Mon",
-      "Tue",
-      "Wed",
-      "Thu",
-      "Fri",
-      "Sat"
-    ]
-  },
-  "94804": {
-    "train_number": "94804",
-    "train_name": "NAMO BHARAT RAPID RAIL",
-    "origin": "PATNA JN",
-    "destination": "JAYNAGAR",
-    "total_stations": 9,
-    "route": [
-      {
-        "station_code": "PNBE",
-        "station_name": "PATNA JN",
-        "arrival": "-",
-        "departure": "18:05 (Day 1)",
-        "halt": "-",
-        "distance_km": 0,
-        "day": "1"
-      },
-      {
-        "station_code": "BARH",
-        "station_name": "BARH",
-        "arrival": "18:42 (Day 1)",
-        "departure": "18:44 (Day 1)",
-        "halt": "-",
-        "distance_km": 63,
-        "day": "1"
-      },
-      {
-        "station_code": "MKA",
-        "station_name": "MOKAMEH JN",
-        "arrival": "18:58 (Day 1)",
-        "departure": "19:00 (Day 1)",
-        "halt": "-",
-        "distance_km": 89,
-        "day": "1"
-      },
-      {
-        "station_code": "BJU",
-        "station_name": "BARAUNI JN",
-        "arrival": "20:00 (Day 1)",
-        "departure": "20:05 (Day 1)",
-        "halt": "-",
-        "distance_km": 108,
-        "day": "1"
-      },
-      {
-        "station_code": "SPJ",
-        "station_name": "SAMASTIPUR JN",
-        "arrival": "21:00 (Day 1)",
-        "departure": "21:05 (Day 1)",
-        "halt": "-",
-        "distance_km": 159,
-        "day": "1"
-      },
-      {
-        "station_code": "DBG",
-        "station_name": "DARBHANGA JN",
-        "arrival": "22:08 (Day 1)",
-        "departure": "22:13 (Day 1)",
-        "halt": "-",
-        "distance_km": 196,
-        "day": "1"
-      },
-      {
-        "station_code": "SKI",
-        "station_name": "SAKRI JN",
-        "arrival": "22:38 (Day 1)",
-        "departure": "22:40 (Day 1)",
-        "halt": "-",
-        "distance_km": 215,
-        "day": "1"
-      },
-      {
-        "station_code": "MBI",
-        "station_name": "MADHUBANI",
-        "arrival": "23:00 (Day 1)",
-        "departure": "23:02 (Day 1)",
-        "halt": "-",
-        "distance_km": 232,
-        "day": "1"
-      },
-      {
-        "station_code": "JYG",
-        "station_name": "JAYNAGAR",
-        "arrival": "23:45 (Day 1)",
-        "departure": "-",
-        "halt": "-",
-        "distance_km": 264,
-        "day": "1"
-      }
-    ],
-    "classes": [
-      "CC",
-      "EC"
-    ],
-    "run_days": [
-      "Mon",
-      "Tue",
-      "Wed",
-      "Thu",
-      "Fri",
-      "Sun"
-    ]
+    "zone_code": "NFR",
+    "return_train": "27575",
+    "train_status": "ACTIVE"
   }
 }
