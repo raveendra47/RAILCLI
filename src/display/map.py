@@ -109,7 +109,7 @@ _METROS = [
 
 _ASCII_INK = "#e8e4d8"
 _LEGEND_LINES = ["* National Capital", "o Major City", "# Mountain Ranges", ": Coastal/Plains", ". Coastline"]
-_OUTLINE_LEGEND_LINES = ["* National Capital", "o Major City", ". National border", ": State border", "• Station"]
+_OUTLINE_LEGEND_LINES = ["* National Capital", "o Major City", ". National border", ": State border", "- Station"]
 
 
 def _smooth_ring(ring, iterations=2):
@@ -455,15 +455,29 @@ def _sixel_geojson():
     return load_json(path)
 
 
-def render_map_image(result, width_px=1400, height_px=850):
-    """Outline-only sixel source image, faithful to india_sixel.py.
+def _edge_geoms():
+    path = os.path.join(PROJECT_ROOT, "data", "reference", "map-edge-geom.json")
+    return load_json(path).get("geoms", {})
 
-    Draws every GeoJSON ring as a white polyline at 3x supersample on black,
-    then LANCZOS-downscales. Width is derived from height (aspect preserved),
-    capped by width_px. `result` is accepted for signature compatibility and
-    intentionally unused: sixel mode is the plain outline, like the script.
+
+def render_map_image(result, width_px=1400, height_px=850, network=False):
+    """Sixel source image.
+
+    Plain mode (no network layer, no highlighted train) is byte-faithful to
+    india_sixel.py: outline-only white width-4 joint-curve lines at 3x
+    supersample from the raw GeoJSON rings, LANCZOS-downscaled. Layered mode
+    (network=True or a highlighted train) dims the boundaries and paints, in
+    order: curved rail network, the route over a black halo underlay,
+    station dots with dark outlines, metro rings with stroke-halo labels,
+    north arrow, and an opaque legend box — so routes/stations never mix
+    up with the border lines underneath.
     """
-    from PIL import Image, ImageDraw
+    from PIL import Image, ImageDraw, ImageFont
+
+    nodes = {n["code"]: n for n in (result or {}).get("nodes", [])}
+    edges = [tuple(e) for e in (result or {}).get("edges", [])]
+    highlight = list((result or {}).get("highlight") or [])
+    layered = bool(network or any(c in nodes for c in highlight))
 
     k = math.cos(math.radians(22))
     shapes = [[(p[0] * k, p[1]) for p in s] for s in _geojson_rings(_sixel_geojson())]
@@ -472,24 +486,178 @@ def render_map_image(result, width_px=1400, height_px=850):
     y0 = min(y for s in shapes for _, y in s)
     y1 = max(y for s in shapes for _, y in s)
 
-    scale = (height_px - 10) / (y1 - y0)
-    W = int((x1 - x0) * scale) + 10
-    H = height_px
-    if W > width_px:
-        scale = (width_px - 10) / (x1 - x0)
-        W = width_px
-        H = int((y1 - y0) * scale) + 10
+    if not layered:
+        scale = (height_px - 10) / (y1 - y0)
+        W = int((x1 - x0) * scale) + 10
+        H = height_px
+        if W > width_px:
+            scale = (width_px - 10) / (x1 - x0)
+            W = width_px
+            H = int((y1 - y0) * scale) + 10
+        img = Image.new("L", (W * 3, H * 3), 0)
+        draw = ImageDraw.Draw(img)
+        for s in shapes:
+            draw.line([(((x - x0) * scale + 5) * 3, ((y1 - y) * scale + 5) * 3)
+                       for x, y in s], fill=255, width=4, joint="curve")
+        return img.resize((W, H), Image.LANCZOS)
 
-    img = Image.new("L", (W * 3, H * 3), 0)
+    # layered bounds: zoom to a filtered result (<=1000 nodes), else geojson extent; both padded for labels
+    rb = (result or {}).get("bounds") or {}
+    if nodes and len(nodes) <= 1000 and rb:
+        bx0 = rb.get("min_lon", x0 / k) * k
+        bx1 = rb.get("max_lon", x1 / k) * k
+        by0 = rb.get("min_lat", y0)
+        by1 = rb.get("max_lat", y1)
+        pad_x = (bx1 - bx0) * 0.22
+        pad_y = (by1 - by0) * 0.05
+        bx0 -= pad_x; bx1 += pad_x; by0 -= pad_y; by1 += pad_y
+    else:
+        pad_x = (x1 - x0) * 0.14
+        pad_y = (y1 - y0) * 0.03
+        bx0, bx1, by0, by1 = x0 - pad_x, x1 + pad_x, y0 - pad_y, y1 + pad_y
+    scale = min((width_px - 10) / (bx1 - bx0), (height_px - 10) / (by1 - by0))
+    W = int((bx1 - bx0) * scale) + 10
+    H = int((by1 - by0) * scale) + 10
+    SS = 3
+
+    def sxy(lat, lon):
+        return (((lon * k - bx0) * scale + 5) * SS, ((by1 - lat) * scale + 5) * SS)
+
+    img = Image.new("RGB", (W * SS, H * SS), (0, 0, 0))
     draw = ImageDraw.Draw(img)
+    # 1. boundaries, dim and thin
     for s in shapes:
-        draw.line([(((x - x0) * scale + 5) * 3, ((y1 - y) * scale + 5) * 3)
-                   for x, y in s], fill=255, width=4, joint="curve")
+        pts = [(((x - bx0) * scale + 5) * SS, ((by1 - y) * scale + 5) * SS) for x, y in s]
+        if len(pts) > 1:
+            draw.line(pts, fill=(150, 145, 130), width=2, joint="curve")
+    # 2. full rail network on curved geometries when requested
+    if network:
+        geoms = _edge_geoms()
+        for a, b in edges:
+            geom = geoms.get(f"{a}|{b}") or geoms.get(f"{b}|{a}")
+            if geom:
+                pts = [sxy(lat, lon) for lon, lat in geom]
+            elif a in nodes and b in nodes:
+                pts = [sxy(nodes[a]["lat"], nodes[a]["lon"]), sxy(nodes[b]["lat"], nodes[b]["lon"])]
+            else:
+                continue
+            if len(pts) > 1:
+                draw.line(pts, fill=(185, 180, 160), width=2, joint="curve" if len(pts) > 2 else None)
+    # 3. highlighted route: black halo underlay, then yellow
+    if highlight:
+        route_pts = [sxy(nodes[c]["lat"], nodes[c]["lon"]) for c in highlight if c in nodes]
+        if len(route_pts) > 1:
+            draw.line(route_pts, fill=(0, 0, 0), width=10, joint="curve")
+            draw.line(route_pts, fill=(255, 209, 102), width=5, joint="curve")
+    # 4. station dots with dark outline halo
+    hl_set = set(highlight)
+    r_j = max(2.5, H / 300.0) * SS
+    r_p = max(1.2, H / 600.0) * SS
+    for code, n in nodes.items():
+        x, y = sxy(n["lat"], n["lon"])
+        if code in hl_set:
+            r, col = r_j, (255, 209, 102)
+        elif (n.get("trains_passing") or 0) >= 50:
+            r, col = r_j, (255, 255, 255)
+        else:
+            r, col = r_p, (190, 185, 165)
+        draw.ellipse([x - r - 1.5 * SS, y - r - 1.5 * SS, x + r + 1.5 * SS, y + r + 1.5 * SS], fill=(0, 0, 0))
+        draw.ellipse([x - r, y - r, x + r, y + r], fill=col)
+
+    def _font(size):
+        try:
+            return ImageFont.load_default(size=max(8, int(size)))
+        except TypeError:
+            return ImageFont.load_default()
+
+    # 7. legend box with opaque black fill (only layers actually drawn)
+    legend_lines = ["* National Capital", "o Major City", ". National border", ": State border", "- Station"]
+    if network:
+        legend_lines.append("- Rail network")
+    if highlight:
+        legend_lines.append("- Train route")
+    font_size = max(11.0, H * 0.028)
+    line_h = font_size * 1.5
+    bw = max(230.0, W * 0.19)
+    bh = (len(legend_lines) + 2) * line_h + 8
+    lx0, ly1 = 10 * SS, (H - 10) * SS
+    ly0 = ly1 - bh * SS
+    lx1 = lx0 + bw * SS
+    draw.rectangle([lx0, ly0, lx1, ly1], fill=(0, 0, 0), outline=(255, 255, 255), width=max(1, SS))
+    draw.text(((lx0 + lx1) / 2, ly0), "LEGEND", fill=(255, 255, 255), font=_font(font_size * SS), anchor="mm")
+    for i, line in enumerate(legend_lines):
+        draw.text((lx0 + 10 * SS, ly0 + line_h * SS * (i + 1.35)), line,
+                  fill=(255, 255, 255), font=_font(font_size * SS))
+    # 6. north arrow
+    small_font = _font(H * 0.028 * SS)
+    nx, ny = 16 * SS, 8 * SS
+    draw.text((nx, ny), "[N]", fill=(255, 255, 255), font=small_font)
+    ax = nx + 14 * SS
+    draw.line([(ax, ny + 36 * SS), (ax, ny + 86 * SS)], fill=(255, 255, 255), width=max(1, SS))
+    draw.line([(ax - 12 * SS, ny + 62 * SS), (ax + 12 * SS, ny + 62 * SS)], fill=(255, 255, 255), width=max(1, SS))
+    draw.polygon([(ax, ny + 24 * SS), (ax - 7 * SS, ny + 38 * SS), (ax + 7 * SS, ny + 38 * SS)], fill=(255, 255, 255))
+    # 5. metros: ring + stroke-halo label
+    metro_r = max(5.0, H / 90.0) * SS
+    metro_font = _font(H * 0.032 * SS)
+    for metro in _METROS:
+        code, name, is_cap, side = metro[:4]
+        dy = metro[4] if len(metro) > 4 else 0
+        if code not in nodes:
+            continue
+        n = nodes[code]
+        x, y = sxy(n["lat"], n["lon"])
+        draw.ellipse([x - metro_r, y - metro_r, x + metro_r, y + metro_r],
+                     outline=(255, 255, 255), width=max(2, SS))
+        label = f"[{code}] {name} ({'*' if is_cap else 'o'})"
+        ly = y + dy * H * 0.04 * SS
+        tw = draw.textlength(label, font=metro_font)
+        if side == "left":
+            tx, anchor = x - metro_r - 8 * SS, "rm"
+            if tx - tw < 4 * SS:  # would clip off left edge -> flip to the right of the marker
+                tx, anchor = x + metro_r + 8 * SS, "lm"
+        else:
+            tx, anchor = x + metro_r + 8 * SS, "lm"
+            if tx + tw > (W - 4) * SS:  # would clip off right edge -> flip to the left
+                tx, anchor = x - metro_r - 8 * SS, "rm"
+        draw.text((tx, ly), label, fill=(255, 255, 255), font=metro_font,
+                  anchor=anchor, stroke_width=max(2, SS), stroke_fill=(0, 0, 0))
     return img.resize((W, H), Image.LANCZOS)
 
 
+_LAYER_PALETTE = [(0, 0, 0), (150, 145, 130), (232, 228, 216), (255, 255, 255), (255, 209, 102), (96, 92, 82)]
+
+
 def encode_sixel(img):
-    """Encode a grayscale PIL image as sixel with 5 grey levels (india_sixel.py scheme)."""
+    """Encode a PIL image as sixel.
+
+    Grayscale ('L') images use the exact india_sixel.py 5-grey scheme;
+    RGB layered images are palette-quantized first.
+    """
+    if img.mode != "L":
+        from PIL import Image
+        pal = Image.new("P", (1, 1))
+        flat = [c for rgb in _LAYER_PALETTE for c in rgb]
+        pal.putpalette(flat + [0] * (768 - len(flat)))
+        q = img.convert("RGB").quantize(palette=pal, dither=Image.NONE)
+        w, h = q.size
+        px = q.load()
+        out = [f'\x1bPq"1;1;{w};{h}']
+        for i, (r, g, b) in enumerate(_LAYER_PALETTE):
+            out.append(f"#{i};2;{r * 100 // 255};{g * 100 // 255};{b * 100 // 255}")
+        for top in range(0, h, 6):
+            for idx in range(len(_LAYER_PALETTE)):
+                row_chars = []
+                for x in range(w):
+                    bits = 0
+                    for bit in range(6):
+                        yy = top + bit
+                        if yy < h and px[x, yy] == idx:
+                            bits |= 1 << bit
+                    row_chars.append(chr(63 + bits))
+                out.append(f"#{idx}{''.join(row_chars)}$")
+            out.append("-")
+        out.append("\x1b\\")
+        return "".join(out)
     w, h = img.size
     px = img.load()
     out = [f'\x1bPq"1;1;{w};{h}']
@@ -506,8 +674,8 @@ def encode_sixel(img):
     return "".join(out)
 
 
-def print_sixel_map(result, title="Indian Railways Network", width_px=1400, height_px=850):
-    img = render_map_image(result, width_px=width_px, height_px=height_px)
+def print_sixel_map(result, title="Indian Railways Network", width_px=1400, height_px=850, network=False):
+    img = render_map_image(result, width_px=width_px, height_px=height_px, network=network)
     sys.stdout.write(encode_sixel(img) + "\n")
     sys.stdout.flush()
     _rich_console.print(
@@ -517,9 +685,9 @@ def print_sixel_map(result, title="Indian Railways Network", width_px=1400, heig
     )
 
 
-def print_map(result, title="Indian Railways Network", width=None, height=None, mode="auto", centre_code=None, style="schematic"):
+def print_map(result, title="Indian Railways Network", width=None, height=None, mode="auto", centre_code=None, style="schematic", network=False):
     if style == "sixel":
-        print_sixel_map(result, title=title, width_px=width or 1400, height_px=height or 850)
+        print_sixel_map(result, title=title, width_px=width or 1400, height_px=height or 850, network=network)
         return
     text, cols, rows = render_map_text(result, width=width, height=height, mode=mode, centre_code=centre_code, style=style)
     nodes = result.get("nodes", [])

@@ -7,7 +7,7 @@ from src.display.map import print_map
 from src.services.network_map import NetworkMap
 from src.services.validators import validate_station, validate_train
 
-USAGE_MAP = "Usage: python main.py map [--zone ZONE] [--state STATE] [--station CODE] [--radius KM] [--train NUMBER] [--width N] [--height N] [--detail|--overview] [--style schematic|ascii|outline|sixel] [--json]  (no --style: sixel on capable terminals, else ascii)"
+USAGE_MAP = "Usage: python main.py map [--zone ZONE] [--state STATE] [--station CODE] [--radius KM] [--train NUMBER] [--width N] [--height N] [--detail|--overview] [--style schematic|ascii|outline|sixel] [--network] [--json]  (no --style: sixel on capable terminals, else ascii)"
 
 
 def _sixel_capable():
@@ -33,7 +33,7 @@ def _parse_args(args):
                 return None, f"Flag {tok} needs a value."
             opts[tok] = args[i + 1]
             i += 2
-        elif tok in ("--detail", "--overview", "--json"):
+        elif tok in ("--detail", "--overview", "--json", "--network"):
             opts[tok] = True
             i += 1
         else:
@@ -147,4 +147,4 @@ def cli_map(args):
         parts.append(f"near {centre_code}")
     if train_no:
         parts.append(f"Train {train_no}")
-    print_map(result, title=" · ".join(parts), width=width, height=height, mode=mode, centre_code=centre_code, style=style)
+    print_map(result, title=" · ".join(parts), width=width, height=height, mode=mode, centre_code=centre_code, style=style, network=bool(opts.get("--network")))
