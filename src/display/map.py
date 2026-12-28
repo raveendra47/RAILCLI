@@ -460,24 +460,23 @@ def _edge_geoms():
     return load_json(path).get("geoms", {})
 
 
-def render_map_image(result, width_px=1400, height_px=850, network=False):
+def render_map_image(result, width_px=1400, height_px=850, network=True, outline_only=False):
     """Sixel source image.
 
-    Plain mode (no network layer, no highlighted train) is byte-faithful to
-    india_sixel.py: outline-only white width-4 joint-curve lines at 3x
-    supersample from the raw GeoJSON rings, LANCZOS-downscaled. Layered mode
-    (network=True or a highlighted train) dims the boundaries and paints, in
-    order: curved rail network, the route over a black halo underlay,
-    station dots with dark outlines, metro rings with stroke-halo labels,
-    north arrow, and an opaque legend box — so routes/stations never mix
-    up with the border lines underneath.
+    outline_only=True is byte-faithful to india_sixel.py: outline-only white
+    width-4 joint-curve lines at 3x supersample from the raw GeoJSON rings,
+    LANCZOS-downscaled. The default layered mode (network=True, or a
+    highlighted train) dims the boundaries and paints, in order: curved rail
+    network, the route over a black halo underlay, station dots with dark
+    outlines, metro rings with stroke-halo labels, north arrow, and an opaque
+    legend box — so routes/stations never mix up with the border lines.
     """
     from PIL import Image, ImageDraw, ImageFont
 
     nodes = {n["code"]: n for n in (result or {}).get("nodes", [])}
     edges = [tuple(e) for e in (result or {}).get("edges", [])]
     highlight = list((result or {}).get("highlight") or [])
-    layered = bool(network or any(c in nodes for c in highlight))
+    layered = bool(not outline_only and (network or any(c in nodes for c in highlight)))
 
     k = math.cos(math.radians(22))
     shapes = [[(p[0] * k, p[1]) for p in s] for s in _geojson_rings(_sixel_geojson())]
@@ -619,6 +618,9 @@ def render_map_image(result, width_px=1400, height_px=850, network=False):
             tx, anchor = x + metro_r + 8 * SS, "lm"
             if tx + tw > (W - 4) * SS:  # would clip off right edge -> flip to the left
                 tx, anchor = x - metro_r - 8 * SS, "rm"
+        bbox = draw.textbbox((tx, ly), label, font=metro_font, anchor=anchor, stroke_width=max(2, SS))
+        if bbox[0] < lx1 and bbox[2] > lx0 and bbox[1] < ly1 and bbox[3] > ly0:
+            ly -= (bbox[3] - ly0 + 6 * SS)  # shift clear of the legend box
         draw.text((tx, ly), label, fill=(255, 255, 255), font=metro_font,
                   anchor=anchor, stroke_width=max(2, SS), stroke_fill=(0, 0, 0))
     return img.resize((W, H), Image.LANCZOS)
@@ -674,20 +676,21 @@ def encode_sixel(img):
     return "".join(out)
 
 
-def print_sixel_map(result, title="Indian Railways Network", width_px=1400, height_px=850, network=False):
-    img = render_map_image(result, width_px=width_px, height_px=height_px, network=network)
+def print_sixel_map(result, title="Indian Railways Network", width_px=1400, height_px=850, network=True, outline_only=False):
+    img = render_map_image(result, width_px=width_px, height_px=height_px, network=network, outline_only=outline_only)
     sys.stdout.write(encode_sixel(img) + "\n")
     sys.stdout.flush()
+    _mode = "outline-only" if outline_only else "network" if network else "plain"
     _rich_console.print(
-        f"[dim]{title} · sixel {img.size[0]}×{img.size[1]}px · "
+        f"[dim]{title} · sixel ({_mode}) {img.size[0]}×{img.size[1]}px · "
         f"{result.get('node_count', len(result.get('nodes', [])))} stations · "
         f"{result.get('edge_count', 0)} segments[/dim]"
     )
 
 
-def print_map(result, title="Indian Railways Network", width=None, height=None, mode="auto", centre_code=None, style="schematic", network=False):
+def print_map(result, title="Indian Railways Network", width=None, height=None, mode="auto", centre_code=None, style="schematic", network=True, outline_only=False):
     if style == "sixel":
-        print_sixel_map(result, title=title, width_px=width or 1400, height_px=height or 850, network=network)
+        print_sixel_map(result, title=title, width_px=width or 1400, height_px=height or 850, network=network, outline_only=outline_only)
         return
     text, cols, rows = render_map_text(result, width=width, height=height, mode=mode, centre_code=centre_code, style=style)
     nodes = result.get("nodes", [])
