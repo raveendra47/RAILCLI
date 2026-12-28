@@ -152,4 +152,4 @@ def cli_map(args):
         print("Warning: --outline-only only applies to --style sixel; ignoring for other styles.", file=sys.stderr)
     if outline_only and train_no:
         print("Warning: --outline-only draws the plain outline; --train highlighting is ignored.", file=sys.stderr)
-    print_map(result, title=" · ".join(parts), width=width, height=height, mode=mode, centre_code=centre_code, style=style, network=True, outline_only=outline_only)
+    print_map(result, title=" · ".join(parts), width=width, height=height, mode=mode, centre_code=centre_code, style=style, network=bool(opts.get("--network")), outline_only=outline_only)

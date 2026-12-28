@@ -460,23 +460,23 @@ def _edge_geoms():
     return load_json(path).get("geoms", {})
 
 
-def render_map_image(result, width_px=1400, height_px=850, network=True, outline_only=False):
+def render_map_image(result, width_px=1400, height_px=850, network=False, outline_only=False):
     """Sixel source image.
 
     outline_only=True is byte-faithful to india_sixel.py: outline-only white
     width-4 joint-curve lines at 3x supersample from the raw GeoJSON rings,
-    LANCZOS-downscaled. The default layered mode (network=True, or a
-    highlighted train) dims the boundaries and paints, in order: curved rail
+    LANCZOS-downscaled. The default layered mode keeps those exact plain
+    boundaries and paints rail data on top, in order: optional curved rail
     network, the route over a black halo underlay, station dots with dark
     outlines, metro rings with stroke-halo labels, north arrow, and an opaque
-    legend box — so routes/stations never mix up with the border lines.
+    legend box — separation comes from the halos, not from restyling the base.
     """
     from PIL import Image, ImageDraw, ImageFont
 
     nodes = {n["code"]: n for n in (result or {}).get("nodes", [])}
     edges = [tuple(e) for e in (result or {}).get("edges", [])]
     highlight = list((result or {}).get("highlight") or [])
-    layered = bool(not outline_only and (network or any(c in nodes for c in highlight)))
+    layered = not outline_only
 
     k = math.cos(math.radians(22))
     shapes = [[(p[0] * k, p[1]) for p in s] for s in _geojson_rings(_sixel_geojson())]
@@ -524,11 +524,11 @@ def render_map_image(result, width_px=1400, height_px=850, network=True, outline
 
     img = Image.new("RGB", (W * SS, H * SS), (0, 0, 0))
     draw = ImageDraw.Draw(img)
-    # 1. boundaries, dim and thin
+    # 1. boundaries: exact plain style (white, width 4) — layers go on top, base never restyles
     for s in shapes:
         pts = [(((x - bx0) * scale + 5) * SS, ((by1 - y) * scale + 5) * SS) for x, y in s]
         if len(pts) > 1:
-            draw.line(pts, fill=(150, 145, 130), width=2, joint="curve")
+            draw.line(pts, fill=(255, 255, 255), width=4, joint="curve")
     # 2. full rail network on curved geometries when requested
     if network:
         geoms = _edge_geoms()
@@ -676,11 +676,11 @@ def encode_sixel(img):
     return "".join(out)
 
 
-def print_sixel_map(result, title="Indian Railways Network", width_px=1400, height_px=850, network=True, outline_only=False):
+def print_sixel_map(result, title="Indian Railways Network", width_px=1400, height_px=850, network=False, outline_only=False):
     img = render_map_image(result, width_px=width_px, height_px=height_px, network=network, outline_only=outline_only)
     sys.stdout.write(encode_sixel(img) + "\n")
     sys.stdout.flush()
-    _mode = "outline-only" if outline_only else "network" if network else "plain"
+    _mode = "outline-only" if outline_only else "network+stations" if network else "stations"
     _rich_console.print(
         f"[dim]{title} · sixel ({_mode}) {img.size[0]}×{img.size[1]}px · "
         f"{result.get('node_count', len(result.get('nodes', [])))} stations · "
@@ -688,7 +688,7 @@ def print_sixel_map(result, title="Indian Railways Network", width_px=1400, heig
     )
 
 
-def print_map(result, title="Indian Railways Network", width=None, height=None, mode="auto", centre_code=None, style="schematic", network=True, outline_only=False):
+def print_map(result, title="Indian Railways Network", width=None, height=None, mode="auto", centre_code=None, style="schematic", network=False, outline_only=False):
     if style == "sixel":
         print_sixel_map(result, title=title, width_px=width or 1400, height_px=height or 850, network=network, outline_only=outline_only)
         return
