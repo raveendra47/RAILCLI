@@ -4,6 +4,7 @@ import shutil
 import sys
 
 from rich.panel import Panel
+from rich.table import Table
 from rich.text import Text
 
 from src.paths import PROJECT_ROOT
@@ -526,12 +527,13 @@ def render_map_image(result, width_px=1400, height_px=850, network=False, outlin
     north arrow are drawn in sixel mode. The `network` parameter is accepted
     for compatibility; routes are always drawn when not outline_only.
     """
-    from PIL import Image, ImageDraw
+    from PIL import Image, ImageDraw, ImageFont
 
     nodes = {n["code"]: n for n in (result or {}).get("nodes", [])}
     edges = [tuple(e) for e in (result or {}).get("edges", [])]
     highlight = list((result or {}).get("highlight") or [])
     layered = not outline_only
+    _live = (result or {}).get("live") or {}
 
     k = math.cos(math.radians(22))
     shapes = [[(p[0] * k, p[1]) for p in s] for s in _geojson_rings(_sixel_geojson())]
@@ -577,7 +579,8 @@ def render_map_image(result, width_px=1400, height_px=850, network=False, outlin
     def sxy(lat, lon):
         return (((lon * k - bx0) * scale + 5) * SS, ((by1 - lat) * scale + 5) * SS)
 
-    img = Image.new("RGB", (W * SS, H * SS), (0, 0, 0))
+    _panel_w = max(280, int(width_px * 0.26)) if _live else 0
+    img = Image.new("RGB", ((W + _panel_w) * SS, H * SS), (0, 0, 0))
     draw = ImageDraw.Draw(img)
     # 1. boundaries: exact plain style (white, width 4) — layers go on top, base never restyles
     for s in shapes:
@@ -681,7 +684,44 @@ def render_map_image(result, width_px=1400, height_px=850, network=False, outlin
         draw.ellipse([_mxy[0] - _mr, _mxy[1] - _mr, _mxy[0] + _mr, _mxy[1] + _mr], outline=yellow, width=max(2, SS))
         _ri = _mr * 0.35
         draw.ellipse([_mxy[0] - _ri, _mxy[1] - _ri, _mxy[0] + _ri, _mxy[1] + _ri], fill=yellow)
-    return img.resize((W, H), Image.LANCZOS)
+    if _live:
+        def _pfont(size):
+            try:
+                return ImageFont.load_default(size=max(8, int(size)))
+            except TypeError:
+                return ImageFont.load_default()
+
+        _pf = _pfont(H * 0.026 * SS)
+        _px0 = (W + 6) * SS
+        _px1 = (W + _panel_w - 6) * SS
+        _py0 = 10 * SS
+        _py1 = (H - 10) * SS
+        draw.rectangle([_px0, _py0, _px1, _py1], fill=(0, 0, 0), outline=(255, 255, 255), width=max(1, SS))
+        draw.text(((_px0 + _px1) / 2, _py0 + 14 * SS), "LIVE STATUS", fill=(255, 255, 255), font=_pf, anchor="ma")
+        _inner_w = (_px1 - _px0) - 16 * SS
+        _yy = _py0 + 44 * SS
+        _lh = H * 0.026 * SS * 1.45
+        _panel_lines = [_l.replace("→", "->").replace("─", "-").replace("▓", "#").replace("░", ".")
+                        for _l in _live_stats_lines(_live)]
+        for _line in _panel_lines:
+            _words = _line.split()
+            _cur = ""
+            _wrapped = []
+            for _w in _words:
+                _trial = (_cur + " " + _w).strip()
+                if draw.textlength(_trial, font=_pf) <= _inner_w or not _cur:
+                    _cur = _trial
+                else:
+                    _wrapped.append(_cur)
+                    _cur = _w
+            if _cur:
+                _wrapped.append(_cur)
+            for _seg in _wrapped:
+                if _yy > _py1 - _lh:
+                    break
+                draw.text((_px0 + 8 * SS, _yy), _seg, fill=(255, 255, 255), font=_pf)
+                _yy += _lh
+    return img.resize((W + _panel_w, H), Image.LANCZOS)
 
 
 _LAYER_PALETTE = [(0, 0, 0), (150, 145, 130), (232, 228, 216), (255, 255, 255), (255, 209, 102), (96, 92, 82)]
@@ -911,16 +951,78 @@ def _live_footer_text(live):
     return " · ".join(bits)
 
 
+def _live_stats_lines(live):
+    lines = []
+    lines.append(f"{live.get('train_number') or ''} {live.get('train_name') or ''}".strip())
+    route = f"{live.get('origin_code') or ''} → {live.get('dest_code') or ''}"
+    if live.get("total_km"):
+        route += f" · {live['total_km']} km"
+    lines.append(route)
+    lines.append("─" * 30)
+    ts = live.get("train_status")
+    status = "Running" if live.get("source") == "live" else "Scheduled"
+    if ts == "yet_to_start":
+        status = "Yet to start"
+    elif ts == "reached_destination":
+        status = "Reached destination"
+    elif ts == "cancelled":
+        status = "Cancelled"
+    elif ts == "terminated":
+        status = "Terminated"
+    lines.append(f"STATUS    {status}")
+    pct = live.get("progress_pct") or 0
+    filled = round(pct / 100 * 8)
+    bar = "▓" * filled + "░" * (8 - filled)
+    lines.append(f"POSITION  {live.get('marker_distance_km') or 0:.0f} km · {pct}% {bar}")
+    if live.get("source") == "live":
+        recent = [r for r in (live.get("recent") or []) if r.get("actual")]
+        if recent:
+            r = recent[-1]
+            late = f" ({r['delay']}m late)" if r.get("delay") else ""
+            lines.append(f"LAST DEP  {r['code']} {r['actual']}{late}")
+        upcoming = live.get("upcoming") or []
+        if upcoming:
+            u = upcoming[0]
+            eta = f" · ETA {u['eta']}" if u.get("eta") else ""
+            pf = f" · {u['platform']}" if u.get("platform") else ""
+            lines.append(f"NEXT      {u['code']}{eta}{pf}")
+        if live.get("delay_min"):
+            lines.append(f"DELAY     {live['delay_min']} min late")
+        else:
+            lines.append("DELAY     On time")
+        if live.get("speed_kmh"):
+            lines.append(f"SPEED     ~{live['speed_kmh']:.0f} km/h")
+    else:
+        if live.get("origin_sched_dep"):
+            lines.append(f"STARTS    {live.get('origin_code')} {live['origin_sched_dep']}")
+        if live.get("dest_sched_arr"):
+            lines.append(f"DEST      {live.get('dest_code')} {live['dest_sched_arr']}")
+    upcoming = live.get("upcoming") or []
+    if upcoming:
+        lines.append("─" * 30)
+        lines.append("NEXT HALTS")
+        for u in upcoming:
+            pf = f" {u['platform']}" if u.get("platform") else ""
+            lines.append(f"  {u['code']}  {u.get('eta') or ''}{pf}")
+    recent = [r for r in (live.get("recent") or []) if r.get("actual")]
+    if recent:
+        lines.append("─" * 30)
+        lines.append("RECENT")
+        for r in recent:
+            late = f" +{r['delay']}m" if r.get("delay") else ""
+            lines.append(f"  {r['code']}  {r['actual']}{late}")
+    return lines
+
+
 def print_sixel_map(result, title="Indian Railways Network", width_px=1400, height_px=850, network=False, outline_only=False):
     img = render_map_image(result, width_px=width_px, height_px=height_px, network=network, outline_only=outline_only)
     sys.stdout.write(encode_sixel(img) + "\n")
     sys.stdout.flush()
     _mode = "outline-only" if outline_only else "routes"
-    _live_txt = f" · {_live_footer_text(result['live'])}" if result.get("live") else ""
     _rich_console.print(
         f"[dim]{title} · sixel ({_mode}) {img.size[0]}×{img.size[1]}px · "
         f"{result.get('node_count', len(result.get('nodes', [])))} stations · "
-        f"{result.get('edge_count', 0)} segments{_live_txt}[/dim]"
+        f"{result.get('edge_count', 0)} segments[/dim]"
     )
 
 
@@ -928,7 +1030,13 @@ def print_map(result, title="Indian Railways Network", width=None, height=None, 
     if style == "sixel":
         print_sixel_map(result, title=title, width_px=width or 1400, height_px=height or 850, network=network, outline_only=outline_only)
         return
-    text, cols, rows = render_map_text(result, width=width, height=height, mode=mode, centre_code=centre_code, style=style)
+    live = result.get("live") or {}
+    _use_panel = bool(live)
+    _map_width = width
+    if _use_panel:
+        _aw, _ = _avail_size(width, height)
+        _map_width = max(40, _aw - 48)
+    text, cols, rows = render_map_text(result, width=_map_width, height=height, mode=mode, centre_code=centre_code, style=style)
     nodes = result.get("nodes", [])
     zones_present = sorted({n["zone"] for n in nodes if n.get("zone")})
     bounds = result.get("bounds") or {}
@@ -950,11 +1058,24 @@ def print_map(result, title="Indian Railways Network", width=None, height=None, 
         ]
     if result.get("highlight"):
         footer_lines.append(f"Highlighted route: {' → '.join(result['highlight'][:2])} … ({len(result['highlight'])} stations)")
-    if result.get("live"):
+    if result.get("live") and not _use_panel:
         footer_lines.append(_live_footer_text(result["live"]))
     if len(zones_present) > 1 and style not in ("ascii", "outline"):
         footer_lines.append("Zones: " + "  ".join(zones_present))
-    body = Text()
-    body.append_text(text)
-    body.append("\n" + "\n".join(footer_lines), style="dim")
-    _rich_console.print(Panel(body, title=title, expand=False))
+    _footer = Text("\n" + "\n".join(footer_lines), style="dim")
+    if _use_panel:
+        _grid = Table.grid(expand=False, padding=(0, 1), pad_edge=False)
+        _grid.add_column(no_wrap=True)
+        _grid.add_column(width=44)
+        _stats = Panel(Text("\n".join(_live_stats_lines(live))), title="Live", expand=False)
+        _grid.add_row(text, _stats)
+        _outer = Table.grid(expand=False, padding=(0, 0), pad_edge=False)
+        _outer.add_column(no_wrap=True)
+        _outer.add_row(_grid)
+        _outer.add_row(_footer)
+        _rich_console.print(Panel(_outer, title=title, expand=False))
+    else:
+        body = Text()
+        body.append_text(text)
+        body.append_text(_footer)
+        _rich_console.print(Panel(body, title=title, expand=False))

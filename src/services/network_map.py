@@ -152,6 +152,49 @@ class NetworkMap:
         except (TypeError, ValueError):
             return None
 
+    def _stats_fields(self, stations, codes, dist, marker_dist, upto_idx, train_name=None, train_number=None):
+        """Panel statistics for the live map: route, progress, upcoming/recent halts."""
+        def name_of(code):
+            if not code:
+                return ""
+            for s in stations:
+                if s.get("station_code") == code and s.get("station_name"):
+                    return s["station_name"]
+            rec = self._load_master().get(str(code).upper()) or {}
+            return rec.get("name") or code
+
+        total = dist.get(codes[-1]) if codes else None
+        if not total and stations:
+            total = stations[-1].get("distance_km") or 0
+        upcoming = [{
+            "code": s["station_code"],
+            "name": name_of(s["station_code"]),
+            "eta": self._fmt_clock(self._parse_abs_min(s.get("scheduled_arrival"))),
+            "platform": s.get("platform") or "",
+        } for s in stations[upto_idx + 1: upto_idx + 6]]
+        recent = [{
+            "code": s["station_code"],
+            "name": name_of(s["station_code"]),
+            "actual": s.get("actual_departure") or s.get("actual_arrival") or "",
+            "delay": s.get("delay_departure") or s.get("delay_arrival") or 0,
+        } for s in stations[max(0, upto_idx - 2): upto_idx + 1]]
+        origin = stations[0] if stations else {}
+        dest = stations[-1] if stations else {}
+        return {
+            "train_number": train_number,
+            "train_name": train_name,
+            "origin_code": origin.get("station_code") or (codes[0] if codes else None),
+            "origin_name": name_of(origin.get("station_code") or (codes[0] if codes else "")),
+            "dest_code": dest.get("station_code") or (codes[-1] if codes else None),
+            "dest_name": name_of(dest.get("station_code") or (codes[-1] if codes else "")),
+            "origin_sched_dep": self._fmt_clock(self._parse_abs_min(origin.get("scheduled_departure"))),
+            "dest_sched_arr": self._fmt_clock(self._parse_abs_min(dest.get("scheduled_arrival"))),
+            "total_km": round(total) if total else None,
+            "progress_pct": round(100 * marker_dist / total) if total else 0,
+            "upcoming": upcoming,
+            "recent": recent,
+        }
+
     def live_position(self, train_number):
         """Current-position estimate for a train, joining LiveStatus to station coordinates.
 
@@ -166,10 +209,10 @@ class NetworkMap:
         codes = [c for c, _ in stops]
         dist = {c: d for c, d in stops}
 
-        def scheduled(note=None, train_status=None):
+        def scheduled(note=None, train_status=None, stations=None, train_name=None):
             cur = codes[0] if codes else None
             co = self._coords_of(cur) if cur else None
-            return {
+            out = {
                 "source": "scheduled",
                 "train_status": train_status,
                 "current_code": cur,
@@ -185,6 +228,8 @@ class NetworkMap:
                 "passed_codes": [],
                 "note": note,
             }
+            out.update(self._stats_fields(stations or [], codes, dist, 0.0, 0, train_name, train_number=str(train_number)))
+            return out
 
         try:
             from src.services.live_status import LiveStatus
@@ -195,7 +240,7 @@ class NetworkMap:
         if not status or status.get("error") or not status.get("stations"):
             return scheduled((status or {}).get("error"))
         if status.get("train_status") == "yet_to_start":
-            return scheduled(None, train_status="yet_to_start")
+            return scheduled(None, train_status="yet_to_start", stations=status.get("stations") or [], train_name=status.get("train_name"))
 
         stations = status["stations"]
         scodes = [s["station_code"] for s in stations]
@@ -225,7 +270,7 @@ class NetworkMap:
             # at the current station, not yet departed (or no usable actuals)
             cur = stations[idx]
             co = self._coords_of(cur["station_code"])
-            return {
+            out = {
                 "source": "live" if cur_code else "scheduled",
                 "train_status": status.get("train_status"),
                 "current_code": cur["station_code"],
@@ -241,6 +286,8 @@ class NetworkMap:
                 "passed_codes": codes[: codes.index(cur["station_code"])] if cur["station_code"] in codes else [],
                 "note": None,
             }
+            out.update(self._stats_fields(stations, codes, dist, dist.get(cur["station_code"], cur.get("distance_km") or 0), idx, status.get("train_name"), train_number=str(train_number)))
+            return out
 
         seg_from = stations[dep_idx]
         seg_to = stations[dep_idx + 1]
@@ -261,7 +308,7 @@ class NetworkMap:
         if c_from and c_to:
             marker_lat = c_from[0] + frac * (c_to[0] - c_from[0])
             marker_lon = c_from[1] + frac * (c_to[1] - c_from[1])
-        return {
+        out = {
             "source": "live",
             "train_status": status.get("train_status"),
             "current_code": seg_from["station_code"],
@@ -277,6 +324,8 @@ class NetworkMap:
             "passed_codes": [c for c in codes if dist.get(c, 1e18) <= marker_dist],
             "note": None,
         }
+        out.update(self._stats_fields(stations, codes, dist, marker_dist, dep_idx, status.get("train_name"), train_number=str(train_number)))
+        return out
 
     def filtered(self, zone=None, state=None, centre=None, radius_km=None, highlight_codes=None):
         """centre: (lat, lon) tuple. Returns JSON-ready graph dict."""
