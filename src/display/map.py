@@ -282,6 +282,13 @@ def _render_ascii(result, width=None, height=None):
     pos = {code: project(n["lat"], n["lon"]) for code, n in nodes.items()}
     cells = _rasterize_edges(nodes, edges, pos, hl_edges)
 
+    _live = result.get("live") or {}
+    _passed = set(_live.get("passed_codes") or []) if _live.get("source") == "live" else set()
+    _passed_edges = [(highlight[i], highlight[i + 1]) for i in range(len(highlight) - 1)
+                     if highlight[i] in _passed and highlight[i + 1] in _passed]
+    _passed_cells = set(_rasterize_edges(nodes, _passed_edges, pos, set()).keys()) if _passed_edges else set()
+    _marker_cell = project(_live["marker_lat"], _live["marker_lon"]) if _live.get("source") == "live" and _live.get("marker_lat") is not None else None
+
     # state boundaries (smoothed, dotted outline) + land polygons
     feat_polys, segments = _state_data()
     boundary_cells = _boundary_cells(project_raw, segments, cols, rows)
@@ -329,7 +336,7 @@ def _render_ascii(result, width=None, height=None):
             else:
                 glyph, style = "%", _ASCII_INK
             if is_hl:
-                style = "bold yellow"
+                style = "dim yellow" if (x, y) in _passed_cells else "bold yellow"
             grid[y][x] = (glyph, style)
 
     _draw_metros(grid, pos, cols, rows)
@@ -354,6 +361,9 @@ def _render_ascii(result, width=None, height=None):
             if highlight[-1] in pos:
                 _x, _y = pos[highlight[-1]]
                 grid[_y][_x] = ("⚑", "bold yellow")
+    if _marker_cell is not None:
+        _mx, _my = _marker_cell
+        grid[_my][_mx] = ("◉", "bold yellow")
     _draw_north(grid, cols, rows)
     _draw_legend(grid, cols, rows, _LEGEND_LINES)
 
@@ -407,12 +417,17 @@ def _render_outline(result, width=None, height=None):
         if 0 <= x < cols and 0 <= y < rows:
             grid[y][x] = (".", _ASCII_INK)
 
-    # highlighted train path over the clean outline
+    # highlighted train path over the clean outline (passed portion dim when live)
+    _live = result.get("live") or {}
+    _passed = set(_live.get("passed_codes") or []) if _live.get("source") == "live" else set()
+    _passed_edges = [(highlight[i], highlight[i + 1]) for i in range(len(highlight) - 1)
+                     if highlight[i] in _passed and highlight[i + 1] in _passed]
+    _passed_cells = set(_rasterize_edges(nodes, _passed_edges, pos, set()).keys()) if _passed_edges else set()
     if highlight:
         hl_cells = _rasterize_edges(nodes, [e for e in edges if tuple(sorted(e)) in hl_edges], pos, hl_edges)
         for (x, y) in hl_cells:
             if 0 <= x < cols and 0 <= y < rows:
-                grid[y][x] = ("•", "bold yellow")
+                grid[y][x] = ("•", "dim yellow" if (x, y) in _passed_cells else "bold yellow")
 
     _draw_metros(grid, pos, cols, rows)
 
@@ -423,7 +438,8 @@ def _render_outline(result, width=None, height=None):
         elif highlight and code == highlight[-1]:
             grid[y][x] = ("⚑", "bold yellow")
         elif code in hl_set:
-            grid[y][x] = ("◆" if (nodes[code].get("trains_passing") or 0) >= 50 else "●", "bold yellow")
+            grid[y][x] = ("◆" if (nodes[code].get("trains_passing") or 0) >= 50 else "●",
+                          "dim yellow" if code in _passed else "bold yellow")
         elif (nodes[code].get("trains_passing") or 0) >= 50:
             grid[y][x] = ("●", "white")
         else:
@@ -437,6 +453,10 @@ def _render_outline(result, width=None, height=None):
         if highlight[-1] in pos:
             _x, _y = pos[highlight[-1]]
             grid[_y][_x] = ("⚑", "bold yellow")
+
+    if _live.get("source") == "live" and _live.get("marker_lat") is not None:
+        _mx, _my = project(_live["marker_lat"], _live["marker_lon"])
+        grid[_my][_mx] = ("◉", "bold yellow")
 
     # endpoint labels for a highlighted route (non-metro endpoints only)
     metro_codes = {m[0] for m in _METROS}
@@ -576,11 +596,27 @@ def render_map_image(result, width_px=1400, height_px=850, network=False, outlin
             continue
         if len(pts) > 1:
             draw.line(pts, fill=(185, 180, 160), width=2, joint="curve" if len(pts) > 2 else None)
-    # 3. highlighted route: black halo underlay, then yellow
+    # 3. highlighted route: black halo underlay, then yellow; passed portion dim when live
+    _live = (result or {}).get("live") or {}
+    _split = None
     if highlight:
-        route_pts = [sxy(nodes[c]["lat"], nodes[c]["lon"]) for c in highlight if c in nodes]
+        hl_nodes = [c for c in highlight if c in nodes]
+        route_pts = [sxy(nodes[c]["lat"], nodes[c]["lon"]) for c in hl_nodes]
         if len(route_pts) > 1:
             draw.line(route_pts, fill=(0, 0, 0), width=13, joint="curve")
+        if _live.get("source") == "live" and _live.get("marker_lat") is not None and len(route_pts) > 1:
+            _passed = set(_live.get("passed_codes") or [])
+            _mxy = sxy(_live["marker_lat"], _live["marker_lon"])
+            _pp = [pt for c, pt in zip(hl_nodes, route_pts) if c in _passed]
+            _up = [pt for c, pt in zip(hl_nodes, route_pts) if c not in _passed]
+            passed_pts = _pp + ([_mxy] if _pp and _mxy != _pp[-1] else [])
+            upcoming_pts = ([_mxy] if (_pp or _up) else []) + _up
+            _split = (passed_pts, upcoming_pts, _mxy)
+            if len(passed_pts) > 1:
+                draw.line(passed_pts, fill=(176, 141, 87), width=9, joint="curve")
+            if len(upcoming_pts) > 1:
+                draw.line(upcoming_pts, fill=(255, 209, 102), width=9, joint="curve")
+        elif len(route_pts) > 1:
             draw.line(route_pts, fill=(255, 209, 102), width=9, joint="curve")
     # 3b. route markers: halo discs first, route core redrawn over them, then fills.
     # (One-pass halo+fill punched gaps in the line at every station.)
@@ -609,7 +645,12 @@ def render_map_image(result, width_px=1400, height_px=850, network=False, outlin
                     draw.polygon([(x, y - r - 1.5 * SS), (x + r + 1.5 * SS, y), (x, y + r + 1.5 * SS), (x - r - 1.5 * SS, y)], fill=(0, 0, 0))
                 else:
                     draw.ellipse([x - r - 1.5 * SS, y - r - 1.5 * SS, x + r + 1.5 * SS, y + r + 1.5 * SS], fill=(0, 0, 0))
-        if len(route_pts) > 1:
+        if _split:
+            if len(_split[0]) > 1:
+                draw.line(_split[0], fill=(176, 141, 87), width=9, joint="curve")
+            if len(_split[1]) > 1:
+                draw.line(_split[1], fill=yellow, width=9, joint="curve")
+        elif len(route_pts) > 1:
             draw.line(route_pts, fill=yellow, width=9, joint="curve")
         for idx, code in enumerate(hl_nodes):
             n = nodes[code]
@@ -633,6 +674,13 @@ def render_map_image(result, width_px=1400, height_px=850, network=False, outlin
                     draw.polygon([(x, y - r), (x + r, y), (x, y + r), (x - r, y)], fill=yellow)
                 else:
                     draw.ellipse([x - r, y - r, x + r, y + r], fill=yellow)
+    if _split:
+        _mxy = _split[2]
+        _mr = max(5.0, H / 90.0) * SS
+        draw.ellipse([_mxy[0] - _mr - 1.5 * SS, _mxy[1] - _mr - 1.5 * SS, _mxy[0] + _mr + 1.5 * SS, _mxy[1] + _mr + 1.5 * SS], fill=(0, 0, 0))
+        draw.ellipse([_mxy[0] - _mr, _mxy[1] - _mr, _mxy[0] + _mr, _mxy[1] + _mr], outline=yellow, width=max(2, SS))
+        _ri = _mr * 0.35
+        draw.ellipse([_mxy[0] - _ri, _mxy[1] - _ri, _mxy[0] + _ri, _mxy[1] + _ri], fill=yellow)
     return img.resize((W, H), Image.LANCZOS)
 
 
@@ -782,6 +830,13 @@ def render_map_text(result, width=None, height=None, mode="auto", centre_code=No
         if cur is None or (nodes[code].get("trains_passing") or 0) > (nodes[cur].get("trains_passing") or 0):
             node_at[p] = code
 
+    live = result.get("live") or {}
+    _passed = set(live.get("passed_codes") or []) if live.get("source") == "live" else set()
+    _passed_edges = [(highlight[i], highlight[i + 1]) for i in range(len(highlight) - 1)
+                     if highlight[i] in _passed and highlight[i + 1] in _passed]
+    _passed_cells = set(_rasterize_edges(nodes, _passed_edges, pos, set()).keys()) if _passed_edges else set()
+    _marker_cell = project(live["marker_lat"], live["marker_lon"]) if live.get("source") == "live" and live.get("marker_lat") is not None else None
+
     text = Text()
     for y in range(rows):
         x = 0
@@ -791,6 +846,10 @@ def render_map_text(result, width=None, height=None, mode="auto", centre_code=No
                 text.append(label, style=style)
                 x += len(label)
                 continue
+            if _marker_cell is not None and (x, y) == _marker_cell:
+                text.append("◉", style="bold yellow")
+                x += 1
+                continue
             cell = cells.get((x, y))
             code = node_at.get((x, y))
             if code is not None:
@@ -799,7 +858,8 @@ def render_map_text(result, width=None, height=None, mode="auto", centre_code=No
                 elif highlight and code == highlight[-1]:
                     text.append("⚑", style="bold yellow")
                 elif code in hl_set:
-                    text.append("◆" if (nodes[code].get("trains_passing") or 0) >= 50 else "●", style="bold yellow")
+                    text.append("◆" if (nodes[code].get("trains_passing") or 0) >= 50 else "●",
+                                style="dim yellow" if code in _passed else "bold yellow")
                 elif (nodes[code].get("trains_passing") or 0) >= 50:
                     z = (nodes[code].get("zone") or "").upper()
                     text.append("●", style=ZONE_STYLES.get(z, "white") if not single_zone else "white")
@@ -809,7 +869,7 @@ def render_map_text(result, width=None, height=None, mode="auto", centre_code=No
                 text.append(" ")
             else:
                 dirs, count, is_hl, zone = cell
-                style = edge_style(zone, is_hl)
+                style = "dim yellow" if is_hl and (x, y) in _passed_cells else edge_style(zone, is_hl)
                 if detail:
                     glyph = DIR_GLYPHS.get(next(iter(dirs)), "·") if len(dirs) == 1 else "┼"
                     text.append(glyph, style=style)
@@ -836,15 +896,31 @@ def print_sixel_map(result, title="Indian Railways Network", width_px=1400, heig
     )
 
 
+def _live_footer_text(live):
+    bits = ["Live" if live.get("source") == "live" else "Scheduled"]
+    if live.get("current_code"):
+        bits.append(f"at {live['current_code']}")
+    if live.get("next_code"):
+        bits.append(f"next {live['next_code']}")
+    if live.get("eta_next") and live.get("next_code"):
+        bits.append(f"ETA {live['eta_next']}")
+    if live.get("delay_min"):
+        bits.append(f"delay {live['delay_min']} min")
+    if live.get("speed_kmh"):
+        bits.append(f"~{live['speed_kmh']:.0f} km/h")
+    return " · ".join(bits)
+
+
 def print_sixel_map(result, title="Indian Railways Network", width_px=1400, height_px=850, network=False, outline_only=False):
     img = render_map_image(result, width_px=width_px, height_px=height_px, network=network, outline_only=outline_only)
     sys.stdout.write(encode_sixel(img) + "\n")
     sys.stdout.flush()
     _mode = "outline-only" if outline_only else "routes"
+    _live_txt = f" · {_live_footer_text(result['live'])}" if result.get("live") else ""
     _rich_console.print(
         f"[dim]{title} · sixel ({_mode}) {img.size[0]}×{img.size[1]}px · "
         f"{result.get('node_count', len(result.get('nodes', [])))} stations · "
-        f"{result.get('edge_count', 0)} segments[/dim]"
+        f"{result.get('edge_count', 0)} segments{_live_txt}[/dim]"
     )
 
 
@@ -874,6 +950,8 @@ def print_map(result, title="Indian Railways Network", width=None, height=None, 
         ]
     if result.get("highlight"):
         footer_lines.append(f"Highlighted route: {' → '.join(result['highlight'][:2])} … ({len(result['highlight'])} stations)")
+    if result.get("live"):
+        footer_lines.append(_live_footer_text(result["live"]))
     if len(zones_present) > 1 and style not in ("ascii", "outline"):
         footer_lines.append("Zones: " + "  ".join(zones_present))
     body = Text()

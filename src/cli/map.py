@@ -7,7 +7,7 @@ from src.display.map import print_map
 from src.services.network_map import NetworkMap
 from src.services.validators import validate_station, validate_train
 
-USAGE_MAP = "Usage: python main.py map [--zone ZONE] [--state STATE] [--station CODE] [--radius KM] [--train NUMBER] [--width N] [--height N] [--detail|--overview] [--style schematic|ascii|outline|sixel] [--network] [--outline-only] [--json]  (no --style: sixel on capable terminals, else ascii)"
+USAGE_MAP = "Usage: python main.py map [--zone ZONE] [--state STATE] [--station CODE] [--radius KM] [--train NUMBER] [--width N] [--height N] [--detail|--overview] [--style schematic|ascii|outline|sixel] [--network] [--outline-only] [--live] [--json]  (no --style: sixel on capable terminals, else ascii)"
 
 
 def _sixel_capable():
@@ -33,7 +33,7 @@ def _parse_args(args):
                 return None, f"Flag {tok} needs a value."
             opts[tok] = args[i + 1]
             i += 2
-        elif tok in ("--detail", "--overview", "--json", "--network", "--outline-only"):
+        elif tok in ("--detail", "--overview", "--json", "--network", "--outline-only", "--live"):
             opts[tok] = True
             i += 1
         else:
@@ -45,6 +45,9 @@ def cli_map(args):
     opts, err = _parse_args(args)
     if err:
         print(f"Error: {err}\n{USAGE_MAP}")
+        return
+    if opts.get("--live") and not opts.get("--train"):
+        print(f"Error: --live needs --train NUMBER.\n{USAGE_MAP}")
         return
 
     svc = NetworkMap()
@@ -117,6 +120,8 @@ def cli_map(args):
     if not result["nodes"]:
         print("Error: No stations match the given filters.")
         return
+    if opts.get("--live"):
+        result["live"] = svc.live_position(train_no)
 
     if opts.get("--json"):
         result["centre"] = {"code": centre_code, "lat": centre[0], "lon": centre[1]} if centre else None
