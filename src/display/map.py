@@ -465,13 +465,14 @@ def render_map_image(result, width_px=1400, height_px=850, network=False, outlin
 
     outline_only=True is byte-faithful to india_sixel.py: outline-only white
     width-4 joint-curve lines at 3x supersample from the raw GeoJSON rings,
-    LANCZOS-downscaled. The default layered mode keeps those exact plain
-    boundaries and paints rail data on top, in order: optional curved rail
-    network, the route over a black halo underlay, station dots with dark
-    outlines, metro rings with stroke-halo labels, north arrow, and an opaque
-    legend box — separation comes from the halos, not from restyling the base.
+    LANCZOS-downscaled. The default mode keeps those exact plain boundaries
+    and paints only rail routes on top, thinner than the outline: the curved
+    rail network (width 2) and, for a highlighted train, its route over a slim
+    black halo underlay (halo 5 / yellow 3). No stations, metros, legend or
+    north arrow are drawn in sixel mode. The `network` parameter is accepted
+    for compatibility; routes are always drawn when not outline_only.
     """
-    from PIL import Image, ImageDraw, ImageFont
+    from PIL import Image, ImageDraw
 
     nodes = {n["code"]: n for n in (result or {}).get("nodes", [])}
     edges = [tuple(e) for e in (result or {}).get("edges", [])]
@@ -529,100 +530,24 @@ def render_map_image(result, width_px=1400, height_px=850, network=False, outlin
         pts = [(((x - bx0) * scale + 5) * SS, ((by1 - y) * scale + 5) * SS) for x, y in s]
         if len(pts) > 1:
             draw.line(pts, fill=(255, 255, 255), width=4, joint="curve")
-    # 2. full rail network on curved geometries when requested
-    if network:
-        geoms = _edge_geoms()
-        for a, b in edges:
-            geom = geoms.get(f"{a}|{b}") or geoms.get(f"{b}|{a}")
-            if geom:
-                pts = [sxy(lat, lon) for lon, lat in geom]
-            elif a in nodes and b in nodes:
-                pts = [sxy(nodes[a]["lat"], nodes[a]["lon"]), sxy(nodes[b]["lat"], nodes[b]["lon"])]
-            else:
-                continue
-            if len(pts) > 1:
-                draw.line(pts, fill=(185, 180, 160), width=2, joint="curve" if len(pts) > 2 else None)
+    # 2. full rail network on curved geometries, thinner than the outline (width 2 vs 4)
+    geoms = _edge_geoms()
+    for a, b in edges:
+        geom = geoms.get(f"{a}|{b}") or geoms.get(f"{b}|{a}")
+        if geom:
+            pts = [sxy(lat, lon) for lon, lat in geom]
+        elif a in nodes and b in nodes:
+            pts = [sxy(nodes[a]["lat"], nodes[a]["lon"]), sxy(nodes[b]["lat"], nodes[b]["lon"])]
+        else:
+            continue
+        if len(pts) > 1:
+            draw.line(pts, fill=(185, 180, 160), width=2, joint="curve" if len(pts) > 2 else None)
     # 3. highlighted route: black halo underlay, then yellow
     if highlight:
         route_pts = [sxy(nodes[c]["lat"], nodes[c]["lon"]) for c in highlight if c in nodes]
         if len(route_pts) > 1:
-            draw.line(route_pts, fill=(0, 0, 0), width=10, joint="curve")
-            draw.line(route_pts, fill=(255, 209, 102), width=5, joint="curve")
-    # 4. station dots with dark outline halo
-    hl_set = set(highlight)
-    r_j = max(2.5, H / 300.0) * SS
-    r_p = max(1.2, H / 600.0) * SS
-    for code, n in nodes.items():
-        x, y = sxy(n["lat"], n["lon"])
-        if code in hl_set:
-            r, col = r_j, (255, 209, 102)
-        elif (n.get("trains_passing") or 0) >= 50:
-            r, col = r_j, (255, 255, 255)
-        else:
-            r, col = r_p, (190, 185, 165)
-        draw.ellipse([x - r - 1.5 * SS, y - r - 1.5 * SS, x + r + 1.5 * SS, y + r + 1.5 * SS], fill=(0, 0, 0))
-        draw.ellipse([x - r, y - r, x + r, y + r], fill=col)
-
-    def _font(size):
-        try:
-            return ImageFont.load_default(size=max(8, int(size)))
-        except TypeError:
-            return ImageFont.load_default()
-
-    # 7. legend box with opaque black fill (only layers actually drawn)
-    legend_lines = ["* National Capital", "o Major City", ". National border", ": State border", "- Station"]
-    if network:
-        legend_lines.append("- Rail network")
-    if highlight:
-        legend_lines.append("- Train route")
-    font_size = max(11.0, H * 0.028)
-    line_h = font_size * 1.5
-    bw = max(230.0, W * 0.19)
-    bh = (len(legend_lines) + 2) * line_h + 8
-    lx0, ly1 = 10 * SS, (H - 10) * SS
-    ly0 = ly1 - bh * SS
-    lx1 = lx0 + bw * SS
-    draw.rectangle([lx0, ly0, lx1, ly1], fill=(0, 0, 0), outline=(255, 255, 255), width=max(1, SS))
-    draw.text(((lx0 + lx1) / 2, ly0), "LEGEND", fill=(255, 255, 255), font=_font(font_size * SS), anchor="mm")
-    for i, line in enumerate(legend_lines):
-        draw.text((lx0 + 10 * SS, ly0 + line_h * SS * (i + 1.35)), line,
-                  fill=(255, 255, 255), font=_font(font_size * SS))
-    # 6. north arrow
-    small_font = _font(H * 0.028 * SS)
-    nx, ny = 16 * SS, 8 * SS
-    draw.text((nx, ny), "[N]", fill=(255, 255, 255), font=small_font)
-    ax = nx + 14 * SS
-    draw.line([(ax, ny + 36 * SS), (ax, ny + 86 * SS)], fill=(255, 255, 255), width=max(1, SS))
-    draw.line([(ax - 12 * SS, ny + 62 * SS), (ax + 12 * SS, ny + 62 * SS)], fill=(255, 255, 255), width=max(1, SS))
-    draw.polygon([(ax, ny + 24 * SS), (ax - 7 * SS, ny + 38 * SS), (ax + 7 * SS, ny + 38 * SS)], fill=(255, 255, 255))
-    # 5. metros: ring + stroke-halo label
-    metro_r = max(5.0, H / 90.0) * SS
-    metro_font = _font(H * 0.032 * SS)
-    for metro in _METROS:
-        code, name, is_cap, side = metro[:4]
-        dy = metro[4] if len(metro) > 4 else 0
-        if code not in nodes:
-            continue
-        n = nodes[code]
-        x, y = sxy(n["lat"], n["lon"])
-        draw.ellipse([x - metro_r, y - metro_r, x + metro_r, y + metro_r],
-                     outline=(255, 255, 255), width=max(2, SS))
-        label = f"[{code}] {name} ({'*' if is_cap else 'o'})"
-        ly = y + dy * H * 0.04 * SS
-        tw = draw.textlength(label, font=metro_font)
-        if side == "left":
-            tx, anchor = x - metro_r - 8 * SS, "rm"
-            if tx - tw < 4 * SS:  # would clip off left edge -> flip to the right of the marker
-                tx, anchor = x + metro_r + 8 * SS, "lm"
-        else:
-            tx, anchor = x + metro_r + 8 * SS, "lm"
-            if tx + tw > (W - 4) * SS:  # would clip off right edge -> flip to the left
-                tx, anchor = x - metro_r - 8 * SS, "rm"
-        bbox = draw.textbbox((tx, ly), label, font=metro_font, anchor=anchor, stroke_width=max(2, SS))
-        if bbox[0] < lx1 and bbox[2] > lx0 and bbox[1] < ly1 and bbox[3] > ly0:
-            ly -= (bbox[3] - ly0 + 6 * SS)  # shift clear of the legend box
-        draw.text((tx, ly), label, fill=(255, 255, 255), font=metro_font,
-                  anchor=anchor, stroke_width=max(2, SS), stroke_fill=(0, 0, 0))
+            draw.line(route_pts, fill=(0, 0, 0), width=5, joint="curve")
+            draw.line(route_pts, fill=(255, 209, 102), width=3, joint="curve")
     return img.resize((W, H), Image.LANCZOS)
 
 
@@ -680,7 +605,7 @@ def print_sixel_map(result, title="Indian Railways Network", width_px=1400, heig
     img = render_map_image(result, width_px=width_px, height_px=height_px, network=network, outline_only=outline_only)
     sys.stdout.write(encode_sixel(img) + "\n")
     sys.stdout.flush()
-    _mode = "outline-only" if outline_only else "network+stations" if network else "stations"
+    _mode = "outline-only" if outline_only else "routes"
     _rich_console.print(
         f"[dim]{title} · sixel ({_mode}) {img.size[0]}×{img.size[1]}px · "
         f"{result.get('node_count', len(result.get('nodes', [])))} stations · "
