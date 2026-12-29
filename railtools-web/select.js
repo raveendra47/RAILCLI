@@ -62,7 +62,16 @@
 
     function open() {
       document.querySelectorAll(".dd.open").forEach((d) => d !== wrap && d.classList.remove("open"));
+      panel.style.marginLeft = "";
       wrap.classList.add("open");
+      // Keep the panel inside the viewport: shift left if it would spill past
+      // the right edge (panels are min-width:240px, wider than narrow fields).
+      const rect = panel.getBoundingClientRect();
+      const gutter = 8;
+      const shiftRight = gutter - rect.left;
+      const shiftLeft = rect.right - (window.innerWidth - gutter);
+      if (shiftLeft > 0) panel.style.marginLeft = `${-Math.min(shiftLeft, Math.max(rect.left - gutter, 0))}px`;
+      else if (shiftRight > 0) panel.style.marginLeft = `${shiftRight}px`;
       btn.setAttribute("aria-expanded", "true");
       search.value = "";
       renderList();

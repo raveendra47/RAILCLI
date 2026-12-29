@@ -2605,6 +2605,19 @@ button.train-no-pill:hover {
   transform: translate(-50%, 0);
 }
 
+/* Mobile chrome: rendered only <=820px by mobile.css; always hidden on desktop. */
+.mobile-nav,
+.mobile-more-sheet,
+.mobile-more-backdrop,
+.mobile-summary-bar {
+  display: none;
+}
+.mobile-more-sheet[hidden],
+.mobile-more-backdrop[hidden],
+.mobile-summary-bar[hidden] {
+  display: none !important;
+}
+
 /* ---------- RESPONSIVE ---------- */
 @media (max-width: 1024px) {
   .cmd-grid-fare,

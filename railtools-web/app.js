@@ -689,6 +689,10 @@
     document.querySelectorAll(".tab").forEach((button) => {
       button.classList.toggle("active", button.dataset.tab === valid);
     });
+    // Mobile bottom nav: the "More" button stands in for sheet-only tools.
+    const primaryTabs = ["fare", "pnr", "live", "trains"];
+    $("mnav-more-btn")?.classList.toggle("is-active", !primaryTabs.includes(valid));
+    closeMobileMore();
     document.querySelectorAll(".tool").forEach((tool) => tool.classList.remove("active"));
     $(`${valid}-tool`)?.classList.add("active");
     document.querySelector(".app-shell")?.classList.toggle("is-map-tab", valid === "map");
@@ -708,8 +712,75 @@
     }
 
     if (window.matchMedia("(max-width: 820px)").matches) {
-      document.querySelector(".tab.active")?.scrollIntoView({ inline: "nearest", block: "nearest" });
+      document.querySelector(".mnav-btn.tab.active, #mnav-more-btn.is-active")?.scrollIntoView({ inline: "nearest", block: "nearest" });
     }
+    updateMobileSummary();
+  }
+
+  /* ---------- MOBILE CHROME (bottom nav sheet + sticky fare/refund summary) ---------- */
+  function closeMobileMore() {
+    const sheet = $("mobile-more-sheet");
+    const backdrop = $("mobile-more-backdrop");
+    const moreBtn = $("mnav-more-btn");
+    if (sheet) sheet.hidden = true;
+    if (backdrop) backdrop.hidden = true;
+    moreBtn?.setAttribute("aria-expanded", "false");
+  }
+
+  function toggleMobileMore(force) {
+    const sheet = $("mobile-more-sheet");
+    const backdrop = $("mobile-more-backdrop");
+    const moreBtn = $("mnav-more-btn");
+    if (!sheet || !backdrop || !moreBtn) return;
+    const open = force !== undefined ? force : sheet.hidden;
+    sheet.hidden = !open;
+    backdrop.hidden = !open;
+    moreBtn.setAttribute("aria-expanded", String(open));
+    moreBtn.classList.toggle("is-active", open || !["fare", "pnr", "live", "trains"].includes(document.querySelector(".tool.active")?.id.replace(/-tool$/, "") || ""));
+  }
+
+  // Sticky summary mirrors the rendered boarding-pass hero; no fare logic lives here.
+  function updateMobileSummary() {
+    const bar = $("mobile-summary-bar");
+    if (!bar) return;
+    const activeId = document.querySelector(".tool.active")?.id || "";
+    let value = null;
+    let label = "";
+    if (activeId === "fare-tool") {
+      value = document.querySelector("#fare-result .bp-hero-value")?.textContent.trim() || null;
+      label = "Fare total";
+    } else if (activeId === "refund-tool") {
+      value = document.querySelector("#refund-result .bp-refund-hero-value")?.textContent.trim() || null;
+      label = "Net refund";
+    }
+    bar.hidden = !value;
+    document.body.classList.toggle("has-mobile-summary", Boolean(value));
+    if (value) {
+      const labelEl = $("mobile-summary-label");
+      const valueEl = $("mobile-summary-value");
+      if (labelEl) labelEl.textContent = label;
+      if (valueEl) valueEl.textContent = value;
+    }
+  }
+
+  function initMobileChrome() {
+    $("mnav-more-btn")?.addEventListener("click", () => toggleMobileMore());
+    $("mobile-more-close")?.addEventListener("click", () => closeMobileMore());
+    $("mobile-more-backdrop")?.addEventListener("click", () => closeMobileMore());
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeMobileMore();
+    });
+    $("mobile-summary-go")?.addEventListener("click", () => {
+      const activeId = document.querySelector(".tool.active")?.id || "";
+      const target = activeId === "refund-tool" ? $("refund-result") : $("fare-result");
+      target?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    const observer = new MutationObserver(() => updateMobileSummary());
+    ["fare-result", "refund-result"].forEach((id) => {
+      const host = $(id);
+      if (host) observer.observe(host, { childList: true, subtree: true, characterData: true });
+    });
+    updateMobileSummary();
   }
 
   /* ---------- FARE & REFUND SPLIT-PANE + BOARDING-PASS STATEMENTS ---------- */
@@ -5156,6 +5227,7 @@
   document.querySelectorAll(".tab").forEach((button) => {
     button.addEventListener("click", () => setTab(button.dataset.tab));
   });
+  initMobileChrome();
   window.addEventListener("hashchange", () => setTab(location.hash.slice(1) || "fare", false));
 
   document.querySelectorAll(".step-btn").forEach((btn) => {

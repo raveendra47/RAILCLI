@@ -598,14 +598,37 @@ test("mobile structural stylesheet is scoped to small screens only", () => {
   assert.match(mobileCss, /\.pnr-slot\s*\{[^}]*flex:\s*1 1 0/);
   assert.match(mobileCss, /\.pnr-slot\s*\{[^}]*aspect-ratio:\s*1/);
   assert.match(mobileCss, /\.pnr-slot\s*\{[^}]*width:\s*auto !important/);
-  assert.match(mobileCss, /\.tabs\s*\{[^}]*overflow-x:\s*auto/);
-  assert.match(mobileCss, /\.tab\s*\{[^}]*flex:\s*0 0 auto/);
   assert.match(mobileCss, /font-size:\s*16px/);
   assert.match(mobileCss, /\.refresh-pill\s*\{[^}]*flex:\s*0 0 auto/);
   assert.match(mobileCss, /\.refresh-pill\s*\{[^}]*white-space:\s*nowrap/);
   assert.match(mobileCss, /min-width:\s*0/);
   assert.match(app, /matchMedia\("\(max-width: 820px\)"\)/);
   assert.match(app, /scrollIntoView\(\{ inline: "nearest", block: "nearest" \}\)/);
+
+  // Mobile restructure: bottom nav replaces the top tab row; the flip clock
+  // leaves the header; panels/charts are clamped to the viewport width.
+  assert.match(html, /viewport-fit=cover/);
+  assert.match(html, /id="mobile-nav"/);
+  assert.match(html, /class="tab mnav-btn active" data-tab="fare"/);
+  assert.match(html, /class="tab mnav-btn" data-tab="pnr"/);
+  assert.match(html, /class="tab mnav-btn" data-tab="live"/);
+  assert.match(html, /class="tab mnav-btn" data-tab="trains"/);
+  assert.match(html, /id="mnav-more-btn"/);
+  assert.match(html, /id="mobile-more-sheet"/);
+  assert.match(html, /class="tab mobile-more-item" data-tab="refund"/);
+  assert.match(html, /class="tab mobile-more-item" data-tab="map"/);
+  assert.match(html, /id="mobile-summary-bar"/);
+  assert.match(mobileCss, /\.tabs\s*\{[^}]*display:\s*none/);
+  assert.match(mobileCss, /\.ist-pill\s*\{[^}]*display:\s*none/);
+  assert.match(mobileCss, /\.mobile-nav\s*\{[^}]*position:\s*fixed/);
+  assert.match(mobileCss, /safe-area-inset-bottom/);
+  assert.match(mobileCss, /\.dd-panel\s*\{[^}]*max-width:\s*calc\(100vw - 24px\)/s);
+  assert.match(mobileCss, /\.ri-hchart\s*\{[^}]*min-width:\s*0/);
+  assert.match(mobileCss, /overflow-x:\s*clip/);
+  assert.doesNotMatch(mobileCss, /existing code/);
+  assert.match(app, /function initMobileChrome\(\)/);
+  assert.match(app, /function updateMobileSummary\(\)/);
+  assert.match(app, /\$\("mnav-more-btn"\)\?\.classList\.toggle\("is-active", !primaryTabs\.includes\(valid\)\)/);
 });
 
 test("station info renderer falls back to arr/dep hourlies and graph nearby", () => {
