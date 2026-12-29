@@ -768,9 +768,19 @@
     }
   }
 
+  // Centre the train's current-station row in the live timeline. Shared by
+  // the summary strip's Details button and the timeline's floating jump.
+  function scrollToLiveCurrent() {
+    const row = $("rr-current-row") || document.querySelector("#live-result .rr-row.is-current");
+    if (!row) return false;
+    row.scrollIntoView({ behavior: "smooth", block: "center" });
+    return true;
+  }
+
   function initMobileChrome() {
     $("mobile-summary-go")?.addEventListener("click", () => {
       const activeId = document.querySelector(".tool.active")?.id || "";
+      if (activeId === "live-tool" && scrollToLiveCurrent()) return;
       const targetId = activeId === "refund-tool" ? "refund-result" : activeId === "live-tool" ? "live-result" : "fare-result";
       $(targetId)?.scrollIntoView({ behavior: "smooth", block: "start" });
     });
@@ -5111,7 +5121,7 @@
     </div>`;
 
     $("rr-jump-current")?.addEventListener("click", () => {
-      $("rr-current-row")?.scrollIntoView({ behavior: "smooth", block: "center" });
+      scrollToLiveCurrent();
     });
 
     if (window.RailCoachPosition) {

@@ -658,6 +658,11 @@ test("mobile structural stylesheet is scoped to small screens only", () => {
   assert.match(mobileCss, /\.mobile-summary-value\.is-late\s*\{[^}]*color:\s*var\(--amber\)/);
   assert.match(mobileCss, /\.mobile-summary-value\.is-severe\s*\{[^}]*color:\s*var\(--red\)/);
   assert.match(mobileCss, /\.mobile-summary-value\.is-ontime\s*\{[^}]*color:\s*var\(--green\)/);
+  // Details on the live strip centres the current-station timeline row
+  // (shared helper with the timeline's floating jump button).
+  assert.match(app, /function scrollToLiveCurrent\(\)/);
+  assert.match(app, /activeId === "live-tool" && scrollToLiveCurrent\(\)/);
+  assert.match(app, /\$\("rr-jump-current"\)\?\.addEventListener\("click", \(\) => \{\s*scrollToLiveCurrent\(\);/);
 });
 
 test("station info renderer falls back to arr/dep hourlies and graph nearby", () => {
