@@ -92,6 +92,10 @@
     font: 700 18px var(--display); color: var(--ink);
     overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   }
+  .mobile-summary-value.is-live { font-size: 16px; }
+  .mobile-summary-value.is-late { color: var(--amber); }
+  .mobile-summary-value.is-severe { color: var(--red); }
+  .mobile-summary-value.is-ontime { color: var(--green); }
   .mobile-summary-go {
     flex: 0 0 auto; min-height: 44px; padding: 0 14px;
     border: 0; border-radius: 999px; background: var(--accent); color: var(--on-accent);

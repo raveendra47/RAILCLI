@@ -714,39 +714,68 @@
     updateMobileSummary();
   }
 
-  /* ---------- MOBILE CHROME (scrollable bottom nav + sticky fare/refund summary) ---------- */
-  // Sticky summary mirrors the rendered boarding-pass hero; no fare logic lives here.
+  /* ---------- MOBILE CHROME (scrollable bottom nav + sticky summaries) ---------- */
+  // Sticky summary mirrors the rendered result (fare/refund hero, live stats
+  // tiles); no fare or live-state logic lives here, it only reads the DOM.
   function updateMobileSummary() {
     const bar = $("mobile-summary-bar");
     if (!bar) return;
     const activeId = document.querySelector(".tool.active")?.id || "";
     let value = null;
     let label = "";
+    let statusCls = "";
     if (activeId === "fare-tool") {
       value = document.querySelector("#fare-result .bp-hero-value")?.textContent.trim() || null;
       label = "Fare total";
     } else if (activeId === "refund-tool") {
       value = document.querySelector("#refund-result .bp-refund-hero-value")?.textContent.trim() || null;
       label = "Net refund";
+    } else if (activeId === "live-tool") {
+      const stat = (name) => {
+        const tile = [...document.querySelectorAll("#live-result .rr-stat")].find(
+          (el) => el.querySelector(".rr-stat-label")?.textContent.trim() === name
+        );
+        const valEl = tile?.querySelector(".rr-stat-value");
+        return { text: valEl?.textContent.trim() || "", cls: valEl?.className || "" };
+      };
+      const status = stat("Live Status");
+      const loc = stat("Current Location");
+      const next = stat("Next Halt + ETA");
+      const trainNo = document.querySelector("#live-result .train-no-pill")?.textContent.trim() || "";
+      if (loc.text && loc.text !== "—") {
+        label = [trainNo, status.text].filter(Boolean).join(" · ") || "Live train";
+        value = loc.text;
+        if (next.text && next.text !== "—" && next.text !== "Destination Reached") {
+          const withNext = `${loc.text} · Next ${next.text}`;
+          const codeMatch = loc.text.match(/\(([^)]+)\)$/);
+          value = withNext.length > 28 && codeMatch ? `${codeMatch[1]} · Next ${next.text}` : withNext;
+        }
+        statusCls = ["is-late", "is-severe", "is-ontime"].find((c) => status.cls.includes(c)) || "";
+      }
     }
     bar.hidden = !value;
     document.body.classList.toggle("has-mobile-summary", Boolean(value));
     if (value) {
       const labelEl = $("mobile-summary-label");
       const valueEl = $("mobile-summary-value");
+      const goEl = $("mobile-summary-go");
       if (labelEl) labelEl.textContent = label;
-      if (valueEl) valueEl.textContent = value;
+      if (valueEl) {
+        valueEl.textContent = value;
+        valueEl.className = `mobile-summary-value${activeId === "live-tool" ? " is-live" : ""}${statusCls ? ` ${statusCls}` : ""}`;
+      }
+      if (goEl) goEl.textContent = activeId === "live-tool" ? "Details ↓" : "Breakdown ↓";
     }
   }
 
   function initMobileChrome() {
     $("mobile-summary-go")?.addEventListener("click", () => {
       const activeId = document.querySelector(".tool.active")?.id || "";
-      const target = activeId === "refund-tool" ? $("refund-result") : $("fare-result");
-      target?.scrollIntoView({ behavior: "smooth", block: "start" });
+      const targetId = activeId === "refund-tool" ? "refund-result" : activeId === "live-tool" ? "live-result" : "fare-result";
+      $(targetId)?.scrollIntoView({ behavior: "smooth", block: "start" });
     });
     const observer = new MutationObserver(() => updateMobileSummary());
-    ["fare-result", "refund-result"].forEach((id) => {
+    ["fare-result", "refund-result", "live-result"].forEach((id) => {
       const host = $(id);
       if (host) observer.observe(host, { childList: true, subtree: true, characterData: true });
     });

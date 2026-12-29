@@ -645,6 +645,19 @@ test("mobile structural stylesheet is scoped to small screens only", () => {
   assert.match(app, /function initMobileChrome\(\)/);
   assert.match(app, /function updateMobileSummary\(\)/);
   assert.doesNotMatch(app, /mnav-more-btn|mobile-more|primaryTabs/);
+  // Live Train rides the same sticky strip: mirrored from the rendered
+  // .rr-stat tiles, observed for auto-refresh re-renders, Details button.
+  assert.match(app, /activeId === "live-tool"/);
+  assert.match(app, /\["fare-result", "refund-result", "live-result"\]/);
+  assert.match(app, /stat\("Live Status"\)/);
+  assert.match(app, /stat\("Current Location"\)/);
+  assert.match(app, /stat\("Next Halt \+ ETA"\)/);
+  assert.match(app, /"Details ↓"/);
+  assert.match(app, /codeMatch/);
+  assert.match(mobileCss, /\.mobile-summary-value\.is-live\s*\{[^}]*font-size:\s*16px/);
+  assert.match(mobileCss, /\.mobile-summary-value\.is-late\s*\{[^}]*color:\s*var\(--amber\)/);
+  assert.match(mobileCss, /\.mobile-summary-value\.is-severe\s*\{[^}]*color:\s*var\(--red\)/);
+  assert.match(mobileCss, /\.mobile-summary-value\.is-ontime\s*\{[^}]*color:\s*var\(--green\)/);
 });
 
 test("station info renderer falls back to arr/dep hourlies and graph nearby", () => {
