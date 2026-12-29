@@ -286,3 +286,75 @@ font-size: 9.5px;
 gap: 4px;
 }
 }
+@media (max-width: 560px) {
+/ Header: lock .theme-toggle to a fixed 32x32 circle so the wider ☀ glyph
+in dark mode never makes the button wider than ☾ in light mode and
+forces .topbar-right to wrap onto a second row. */
+.topbar-inner {
+gap: 8px 6px;
+}
+.topbar-right {
+margin-left: auto;
+gap: 5px;
+min-width: 0;
+}
+.theme-toggle {
+width: 32px;
+height: 32px;
+padding: 0;
+flex-shrink: 0;
+justify-content: center;
+}
+.theme-icon {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+width: 1em;
+line-height: 1;
+}
+​.cmd-grid-fare,
+/* ... existing code ... */
+.fc-tatkal-strip {
+font-size: 9.5px;
+gap: 4px;
+}
+}
+​/* Narrow phones (e.g. 360px): gently scale brand and flip clock so the
+top row still fits in both themes without wrapping. */
+@media (max-width: 400px) {
+.brand {
+gap: 7px;
+font-size: 16px;
+}
+.brand-mark {
+width: 28px;
+height: 28px;
+}
+.flip-clock,
+.flip-clock[data-tatkal-state] {
+padding: 3px 6px 4px;
+gap: 3px;
+}
+.fc-meta {
+gap: 4px;
+}
+.fc-tz,
+.fc-date {
+font-size: 8.5px;
+}
+.fc-time {
+gap: 2px;
+}
+.fc-group {
+gap: 2px;
+}
+.fc-sep {
+font-size: 12px;
+padding: 0;
+}
+.fc-digit {
+width: 17px;
+height: 23px;
+font-size: 12.5px;
+}
+}
