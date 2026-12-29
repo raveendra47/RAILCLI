@@ -14,8 +14,8 @@
   svg { max-width: 100%; }
 
   .app-shell {
-    width: calc(100% - 24px);
-    margin: 14px auto 0;
+    width: calc(100% - 32px);
+    margin: 26px auto 0;
     padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
   }
   body.has-mobile-summary .app-shell {
@@ -36,11 +36,10 @@
   .result-card,
   #rr-coach-host { min-width: 0; max-width: 100%; }
 
-  /* ---- Header: one row (brand + theme). Top tabs and the flip clock are
-     replaced on mobile by the bottom nav; the clock is decorative chrome. */
+  /* ---- Header: one row (brand + theme + restored flip clock). The top tab
+     row is replaced on mobile by the scrollable bottom nav. */
   .topbar-inner { flex-wrap: nowrap; min-height: 56px; padding: 6px 0; gap: 8px; }
   .tabs { display: none; }
-  .ist-pill { display: none; }
   .brand { min-width: 0; flex: 1 1 auto; }
   .brand-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .topbar-right { flex: 0 0 auto; margin-left: 0; }
@@ -51,57 +50,30 @@
   .theme-label { display: none; }
   .theme-icon { display: inline-flex; align-items: center; justify-content: center; width: 1em; line-height: 1; }
 
-  /* ---- Bottom navigation + More sheet + sticky summary ---- */
+  /* ---- Scrollable bottom navigation + sticky summary ---- */
   .mobile-nav {
     display: flex;
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
-    gap: 2px; padding: 6px 4px calc(6px + env(safe-area-inset-bottom, 0px));
+    gap: 2px; padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px));
+    overflow-x: auto; scrollbar-width: none;
+    scroll-padding-inline: 8px;
+    -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 24px), transparent 100%);
+    mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 24px), transparent 100%);
     background: var(--glass-bg-strong);
     -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
     border-top: 1px solid var(--line-strong);
   }
+  .mobile-nav::-webkit-scrollbar { display: none; }
   .mobile-nav .mnav-btn {
-    flex: 1 1 0; min-width: 0; min-height: 52px;
+    flex: 0 0 auto; min-width: 68px; min-height: 52px;
     display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
-    padding: 6px 2px; border: 0; border-radius: 10px; background: transparent;
+    padding: 6px 10px; border: 0; border-radius: 10px; background: transparent;
     color: var(--muted); font: 600 11px var(--body); cursor: pointer;
   }
-  .mobile-nav .mnav-btn.active,
-  .mobile-nav .mnav-btn.is-active { color: var(--accent-bright); background: var(--accent-soft); }
+  .mobile-nav .mnav-btn.active { color: var(--accent-bright); background: var(--accent-soft); }
   .mobile-nav .mnav-btn.active::after { display: none; }
   .mnav-ico { font-size: 17px; line-height: 1; }
   .mnav-label { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-
-  .mobile-more-backdrop {
-    display: block; position: fixed; inset: 0; z-index: 65;
-    background: rgba(0, 0, 0, 0.42);
-  }
-  .mobile-more-sheet {
-    display: flex; flex-direction: column;
-    position: fixed; left: 8px; right: 8px; z-index: 70;
-    bottom: calc(72px + env(safe-area-inset-bottom, 0px));
-    max-height: calc(100dvh - 96px); overflow-y: auto;
-    padding: 8px; border-radius: 16px;
-    background: var(--surface); border: 1px solid var(--line-strong);
-    box-shadow: var(--shadow-float);
-  }
-  .mobile-more-head {
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 4px 6px 8px 10px; font-size: 14px;
-  }
-  .mobile-more-close {
-    width: 44px; height: 44px; flex: 0 0 auto;
-    border: 0; background: transparent; color: var(--muted); font-size: 18px; cursor: pointer;
-  }
-  .mobile-more-sheet .mobile-more-item {
-    display: flex; flex-direction: column; align-items: flex-start; gap: 1px;
-    min-height: 52px; padding: 10px 12px;
-    border: 0; border-radius: 10px; background: transparent;
-    color: var(--ink); font: 600 15px var(--body); text-align: left; cursor: pointer;
-  }
-  .mobile-more-sheet .mobile-more-item.active { background: var(--accent-soft); color: var(--accent-bright); }
-  .mobile-more-sheet .mobile-more-item.active::after { display: none; }
-  .mobile-more-sub { font-size: 12px; font-weight: 500; color: var(--muted); }
 
   .mobile-summary-bar {
     display: flex; align-items: center; justify-content: space-between; gap: 12px;
@@ -127,7 +99,7 @@
   }
 
   /* Toast clears the bottom nav (+ summary bar when present). */
-  #toast { left: 12px; right: 12px; bottom: calc(80px + env(safe-area-inset-bottom, 0px)); transform: translateY(120px); }
+  #toast { left: 12px; right: 12px; bottom: calc(80px + env(safe-area-inset-bottom, 0px)); transform: translateY(120px); pointer-events: none; }
   #toast.show { transform: translateY(0); }
   body.has-mobile-summary #toast { bottom: calc(140px + env(safe-area-inset-bottom, 0px)); }
 
@@ -140,10 +112,6 @@
   .span-2 { grid-column: 1 / -1; }
   .field-swap { display: flex; grid-column: 1 / -1; justify-self: center; }
   .field-swap .lbl { display: none; }
-  .calc-meta-row,
-  .calc-pax-grid,
-  .calc-pay-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-
   /* Touch: 16px inputs stop iOS focus zoom; 44px targets. */
   input,
   select,
@@ -161,8 +129,7 @@
   .refresh-pill { flex: 0 0 auto; white-space: nowrap; height: auto; min-height: 44px; }
   .cmd-head,
   .cmd-head-actions { flex-wrap: wrap; }
-  .cmd-head h1 { font-size: 20px; }
-  .cmd-bar { padding: 18px 16px 20px; border-radius: 16px; }
+
 
   /* ---- Edge containment for panels, menus, and fixed-width offenders ---- */
   .dd-panel {
@@ -190,24 +157,15 @@
   .pnr-pass-notch.is-bottom { right: -11px; }
   .coach-unit.guard::after { right: 0; }
 
-  /* Ticket header: the route track shrinks instead of pushing past the edge. */
-  .tk-head { padding: 16px; gap: 12px; }
-  .tk-chips,
-  .legend { padding-left: 16px; padding-right: 16px; }
-  .tk-total { padding: 16px 16px 8px; }
-  .ticket .table-scroll,
-  .statement-foot,
-  .refund-note { padding-left: 16px; padding-right: 16px; }
+  /* Ticket header containment (invisible when content fits): the route track
+     shrinks instead of pushing past the card edge at narrow widths. */
   .tk-route { min-width: 0; flex: 1 1 120px; }
   .track { flex: 1 1 40px; width: auto; min-width: 24px; }
-  .mix { margin-left: 16px; margin-right: 16px; }
 
   /* Tables: contained scroll as a safety net, tighter cells, no min-widths. */
   .table-scroll { overflow-x: auto; max-width: 100%; }
   .data-table,
   .statement-table { min-width: 0; }
-  .bento-tiles { grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); }
-
   /* PNR digit circles shrink to fit the card (flex + aspect-ratio). */
   .pnr-bar { grid-template-columns: minmax(0, 1fr); }
   .pnr-input-group { min-width: 0; }
@@ -289,6 +247,18 @@
 @media (max-width: 560px) {
   .brand { gap: 7px; font-size: 16px; }
   .brand-mark { width: 28px; height: 28px; }
+  .topbar-right { margin-left: auto; gap: 5px; min-width: 0; }
+  .theme-toggle { width: 32px; height: 32px; }
+  .flip-clock,
+  .flip-clock[data-tatkal-state] { padding: 3px 6px 4px; gap: 3px; }
+  .fc-meta { gap: 4px; }
+  .fc-tz,
+  .fc-date { font-size: 8.5px; }
+  .fc-time { gap: 2px; }
+  .fc-group { gap: 2px; }
+  .fc-sep { font-size: 12px; padding: 0; }
+  .fc-digit { width: 16px; height: 22px; font-size: 12px; }
+  .fc-tatkal-strip { font-size: 9.5px; gap: 4px; }
 
   .cmd-grid-fare,
   .cmd-grid-refund,
@@ -319,18 +289,12 @@
   .bp-ledger-cols { gap: 8px; }
 
   .ics-event-card { flex-direction: column; align-items: stretch; }
-  .data-table th,
-  .data-table td { padding: 9px 6px; }
-  .pnr-pass-code { font-size: 24px; }
-  .pnr-pass-headline { font-size: 17px; }
-  .pnr-pass-city { max-width: 110px; }
 }
 
 /* ============================ <=400px ============================ */
 @media (max-width: 400px) {
   .brand { gap: 7px; font-size: 15px; }
   .brand-mark { width: 28px; height: 28px; }
+  .fc-digit { width: 17px; height: 23px; font-size: 12.5px; }
   .mobile-nav .mnav-btn { font-size: 10px; }
-  .cmd-bar { padding: 16px 12px 18px; }
-  .calc-card { padding: 12px; }
 }

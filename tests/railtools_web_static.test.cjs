@@ -613,14 +613,30 @@ test("mobile structural stylesheet is scoped to small screens only", () => {
   assert.match(html, /class="tab mnav-btn" data-tab="pnr"/);
   assert.match(html, /class="tab mnav-btn" data-tab="live"/);
   assert.match(html, /class="tab mnav-btn" data-tab="trains"/);
-  assert.match(html, /id="mnav-more-btn"/);
-  assert.match(html, /id="mobile-more-sheet"/);
-  assert.match(html, /class="tab mobile-more-item" data-tab="refund"/);
-  assert.match(html, /class="tab mobile-more-item" data-tab="map"/);
+  // Bottom nav carries ALL 9 tabs in current-ranking order (More expanded
+  // in place); the More button/sheet no longer exist.
+  assert.match(html, /class="tab mnav-btn" data-tab="refund"/);
+  assert.match(html, /class="tab mnav-btn" data-tab="station"/);
+  assert.match(html, /class="tab mnav-btn" data-tab="station-info"/);
+  assert.match(html, /class="tab mnav-btn" data-tab="train"/);
+  assert.match(html, /class="tab mnav-btn" data-tab="map"/);
+  assert.doesNotMatch(html, /mnav-more-btn|mobile-more-sheet|mobile-more-backdrop/);
+  const navAt = html.indexOf('id="mobile-nav"');
+  const navOrder = ["fare", "pnr", "live", "trains", "refund", "station", "station-info", "train", "map"]
+    .map((t) => html.indexOf(`data-tab="${t}"`, navAt));
+  assert.ok(
+    navAt !== -1 && navOrder.every((v, i) => v > navAt && (i === 0 || v > navOrder[i - 1])),
+    "mobile nav must list all 9 tabs in current-ranking order"
+  );
   assert.match(html, /id="mobile-summary-bar"/);
   assert.match(mobileCss, /\.tabs\s*\{[^}]*display:\s*none/);
-  assert.match(mobileCss, /\.ist-pill\s*\{[^}]*display:\s*none/);
+  // Clock is restored on mobile: pill not hidden, compact <=560px sizing back.
+  assert.doesNotMatch(mobileCss, /\.ist-pill\s*\{[^}]*display:\s*none/);
+  assert.match(mobileCss, /\.fc-digit\s*\{[^}]*width:\s*16px;[^}]*height:\s*22px/);
   assert.match(mobileCss, /\.mobile-nav\s*\{[^}]*position:\s*fixed/);
+  assert.match(mobileCss, /\.mobile-nav\s*\{[^}]*overflow-x:\s*auto/);
+  assert.match(mobileCss, /\.mobile-nav \.mnav-btn\s*\{[^}]*flex:\s*0 0 auto/);
+  assert.doesNotMatch(mobileCss, /mobile-more/);
   assert.match(mobileCss, /safe-area-inset-bottom/);
   assert.match(mobileCss, /\.dd-panel\s*\{[^}]*max-width:\s*calc\(100vw - 24px\)/s);
   assert.match(mobileCss, /\.ri-hchart\s*\{[^}]*min-width:\s*0/);
@@ -628,7 +644,7 @@ test("mobile structural stylesheet is scoped to small screens only", () => {
   assert.doesNotMatch(mobileCss, /existing code/);
   assert.match(app, /function initMobileChrome\(\)/);
   assert.match(app, /function updateMobileSummary\(\)/);
-  assert.match(app, /\$\("mnav-more-btn"\)\?\.classList\.toggle\("is-active", !primaryTabs\.includes\(valid\)\)/);
+  assert.doesNotMatch(app, /mnav-more-btn|mobile-more|primaryTabs/);
 });
 
 test("station info renderer falls back to arr/dep hourlies and graph nearby", () => {

@@ -22,8 +22,8 @@
       document.documentElement.setAttribute("data-theme", "light");
     }
   </script>
-  <link rel="stylesheet" href="styles.css?v=mobile-restructure-20261230-1">
-  <link rel="stylesheet" href="mobile.css?v=mobile-restructure-20261230-1" media="screen and (max-width: 820px)">
+  <link rel="stylesheet" href="styles.css?v=mobile-restructure-20261230-2">
+  <link rel="stylesheet" href="mobile.css?v=mobile-restructure-20261230-2" media="screen and (max-width: 820px)">
 </head>
 <body>
   <header class="topbar">
@@ -823,21 +823,16 @@
     <span class="mobile-summary-text"><span id="mobile-summary-label" class="mobile-summary-label">Fare total</span><span id="mobile-summary-value" class="mobile-summary-value">—</span></span>
     <button id="mobile-summary-go" type="button" class="mobile-summary-go">Breakdown ↓</button>
   </div>
-  <div id="mobile-more-backdrop" class="mobile-more-backdrop" hidden></div>
-  <div id="mobile-more-sheet" class="mobile-more-sheet" hidden role="dialog" aria-label="More tools">
-    <div class="mobile-more-head"><strong>More tools</strong><button id="mobile-more-close" type="button" class="mobile-more-close" aria-label="Close more tools">✕</button></div>
-    <button type="button" class="tab mobile-more-item" data-tab="refund"><span>Refund</span><span class="mobile-more-sub">Cancellation estimator</span></button>
-    <button type="button" class="tab mobile-more-item" data-tab="station"><span>Departures</span><span class="mobile-more-sub">Live station board</span></button>
-    <button type="button" class="tab mobile-more-item" data-tab="station-info"><span>Station Info</span><span class="mobile-more-sub">Directory &amp; facilities</span></button>
-    <button type="button" class="tab mobile-more-item" data-tab="train"><span>Train Info</span><span class="mobile-more-sub">Route &amp; leg insights</span></button>
-    <button type="button" class="tab mobile-more-item" data-tab="map"><span>Map</span><span class="mobile-more-sub">Stations &amp; routes explorer</span></button>
-  </div>
   <nav id="mobile-nav" class="mobile-nav" aria-label="Railway tools mobile">
-    <button type="button" class="tab mnav-btn active" data-tab="fare"><span class="mnav-ico" aria-hidden="true">₹</span><span class="mnav-label">Fare</span></button>
-    <button type="button" class="tab mnav-btn" data-tab="pnr"><span class="mnav-ico" aria-hidden="true">◈</span><span class="mnav-label">PNR</span></button>
-    <button type="button" class="tab mnav-btn" data-tab="live"><span class="mnav-ico" aria-hidden="true">◉</span><span class="mnav-label">Live</span></button>
-    <button type="button" class="tab mnav-btn" data-tab="trains"><span class="mnav-ico" aria-hidden="true">⇄</span><span class="mnav-label">Trains</span></button>
-    <button type="button" id="mnav-more-btn" class="mnav-btn mnav-more-btn" aria-haspopup="dialog" aria-expanded="false"><span class="mnav-ico" aria-hidden="true">⋯</span><span class="mnav-label">More</span></button>
+    <button type="button" class="tab mnav-btn active" data-tab="fare" aria-label="Fare"><span class="mnav-ico" aria-hidden="true">₹</span><span class="mnav-label">Fare</span></button>
+    <button type="button" class="tab mnav-btn" data-tab="pnr" aria-label="PNR Status"><span class="mnav-ico" aria-hidden="true">◈</span><span class="mnav-label">PNR</span></button>
+    <button type="button" class="tab mnav-btn" data-tab="live" aria-label="Live Train"><span class="mnav-ico" aria-hidden="true">◉</span><span class="mnav-label">Live</span></button>
+    <button type="button" class="tab mnav-btn" data-tab="trains" aria-label="Trains + Seats"><span class="mnav-ico" aria-hidden="true">⇄</span><span class="mnav-label">Trains</span></button>
+    <button type="button" class="tab mnav-btn" data-tab="refund" aria-label="Refund"><span class="mnav-ico" aria-hidden="true">↩</span><span class="mnav-label">Refund</span></button>
+    <button type="button" class="tab mnav-btn" data-tab="station" aria-label="Departures"><span class="mnav-ico" aria-hidden="true">▦</span><span class="mnav-label">Departures</span></button>
+    <button type="button" class="tab mnav-btn" data-tab="station-info" aria-label="Station Info"><span class="mnav-ico" aria-hidden="true">ⓘ</span><span class="mnav-label">Station Info</span></button>
+    <button type="button" class="tab mnav-btn" data-tab="train" aria-label="Train Info"><span class="mnav-ico" aria-hidden="true">☰</span><span class="mnav-label">Train Info</span></button>
+    <button type="button" class="tab mnav-btn" data-tab="map" aria-label="Map"><span class="mnav-ico" aria-hidden="true">⌖</span><span class="mnav-label">Map</span></button>
   </nav>
 
   <div id="toast" role="status" aria-live="polite"></div>
@@ -869,6 +864,6 @@
   <script src="coach-position.js?v=coach-aero-20261221-1"></script>
   <script src="map-view.js?v=map-explorer-20261226-1"></script>
   <script src="map-explorer.js?v=map-explorer-20261226-1"></script>
-  <script src="app.js?v=mobile-restructure-20261230-1"></script>
+  <script src="app.js?v=mobile-restructure-20261230-2"></script>
 </body>
 </html>

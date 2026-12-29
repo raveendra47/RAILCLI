@@ -689,10 +689,7 @@
     document.querySelectorAll(".tab").forEach((button) => {
       button.classList.toggle("active", button.dataset.tab === valid);
     });
-    // Mobile bottom nav: the "More" button stands in for sheet-only tools.
-    const primaryTabs = ["fare", "pnr", "live", "trains"];
-    $("mnav-more-btn")?.classList.toggle("is-active", !primaryTabs.includes(valid));
-    closeMobileMore();
+
     document.querySelectorAll(".tool").forEach((tool) => tool.classList.remove("active"));
     $(`${valid}-tool`)?.classList.add("active");
     document.querySelector(".app-shell")?.classList.toggle("is-map-tab", valid === "map");
@@ -712,33 +709,12 @@
     }
 
     if (window.matchMedia("(max-width: 820px)").matches) {
-      document.querySelector(".mnav-btn.tab.active, #mnav-more-btn.is-active")?.scrollIntoView({ inline: "nearest", block: "nearest" });
+      document.querySelector(".mnav-btn.tab.active")?.scrollIntoView({ inline: "nearest", block: "nearest" });
     }
     updateMobileSummary();
   }
 
-  /* ---------- MOBILE CHROME (bottom nav sheet + sticky fare/refund summary) ---------- */
-  function closeMobileMore() {
-    const sheet = $("mobile-more-sheet");
-    const backdrop = $("mobile-more-backdrop");
-    const moreBtn = $("mnav-more-btn");
-    if (sheet) sheet.hidden = true;
-    if (backdrop) backdrop.hidden = true;
-    moreBtn?.setAttribute("aria-expanded", "false");
-  }
-
-  function toggleMobileMore(force) {
-    const sheet = $("mobile-more-sheet");
-    const backdrop = $("mobile-more-backdrop");
-    const moreBtn = $("mnav-more-btn");
-    if (!sheet || !backdrop || !moreBtn) return;
-    const open = force !== undefined ? force : sheet.hidden;
-    sheet.hidden = !open;
-    backdrop.hidden = !open;
-    moreBtn.setAttribute("aria-expanded", String(open));
-    moreBtn.classList.toggle("is-active", open || !["fare", "pnr", "live", "trains"].includes(document.querySelector(".tool.active")?.id.replace(/-tool$/, "") || ""));
-  }
-
+  /* ---------- MOBILE CHROME (scrollable bottom nav + sticky fare/refund summary) ---------- */
   // Sticky summary mirrors the rendered boarding-pass hero; no fare logic lives here.
   function updateMobileSummary() {
     const bar = $("mobile-summary-bar");
@@ -764,12 +740,6 @@
   }
 
   function initMobileChrome() {
-    $("mnav-more-btn")?.addEventListener("click", () => toggleMobileMore());
-    $("mobile-more-close")?.addEventListener("click", () => closeMobileMore());
-    $("mobile-more-backdrop")?.addEventListener("click", () => closeMobileMore());
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") closeMobileMore();
-    });
     $("mobile-summary-go")?.addEventListener("click", () => {
       const activeId = document.querySelector(".tool.active")?.id || "";
       const target = activeId === "refund-tool" ? $("refund-result") : $("fare-result");
