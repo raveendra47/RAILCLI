@@ -21,9 +21,9 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
-TRAIN_DIR = ROOT / "data" / "Trains"
+TRAIN_DIR = ROOT / "data" / "processed" / "Routes"
 FARE_RATES_PATH = ROOT / "data" / "reference" / "fare_rates.json"
-CATEGORIES_PATH = ROOT / "data" / "processed" / "categorized_trains.json"
+CATEGORIES_PATH = ROOT / "data" / "processed" / "Trains" / "categorized_trains.json"
 
 AC_CLASSES = {"1A", "2A", "3A", "3E", "CC", "EC", "EA", "EV"}
 CLASS_ALIASES = {
