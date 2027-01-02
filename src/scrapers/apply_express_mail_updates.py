@@ -25,16 +25,22 @@ try:
 except ImportError:
     _PROJECT_ROOT = Path(__file__).resolve().parents[2]
     _PROCESSED_DIR = _PROJECT_ROOT / "data" / "processed"
-    _TIMETABLE_DIR = _PROJECT_ROOT / "data" / "Trains"
+    _TIMETABLE_DIR = _PROJECT_ROOT / "data" / "processed" / "Routes"
 
 from src.scrapers.update_train_data import parse_schedule
+
+try:
+    from src.scrapers.audit_log import record_operation
+except Exception:  # logging must never break an apply
+    def record_operation(*a, **k):
+        return None
 
 PROJECT_ROOT = Path(str(_PROJECT_ROOT))
 PROCESSED_DIR = Path(str(_PROCESSED_DIR))
 TIMETABLE_DIR = Path(str(_TIMETABLE_DIR))
 
 TIMETABLE_PATH = TIMETABLE_DIR / "Express_Mail.json"
-CATEGORY_PATH = PROCESSED_DIR / "categorized_trains.json"
+CATEGORY_PATH = PROCESSED_DIR / "Trains" / "categorized_trains.json"
 
 
 def load_json(path: Path) -> Any:
@@ -163,8 +169,19 @@ def run(args: argparse.Namespace) -> int:
         "category_backup": str(category_backup.relative_to(PROJECT_ROOT)),
         "new_category_count": count,
     }
-    report_path = PROCESSED_DIR / "express_mail_apply_report.json"
+    report_path = PROCESSED_DIR / "Trains" / "Reports" / "express_mail_apply_report.json"
     atomic_write(report_path, report)
+
+    record_operation(
+        kind="updation",
+        title="apply_express_mail_updates: Express/Mail applied",
+        summary=f"Express/Mail: updated {len(staged)} trains (targeted {len(targets)}, failed {len(failures)}); "
+                f"category count {count}.",
+        artifacts=[str(report_path.relative_to(PROJECT_ROOT)),
+                   report["timetable_backup"], report["category_backup"]],
+        details={"category": "Express/Mail", "targeted": len(targets),
+                 "valid_schedules": len(staged), "failed_count": len(failures)},
+    )
 
     print("\nApplied successfully")
     print(f"  Updated records: {len(staged)}")
@@ -181,7 +198,7 @@ def parse_args() -> argparse.Namespace:
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--apply", action="store_true", help="write valid actionable updates")
     mode.add_argument("--dry-run", action="store_true", help="preview without writing (default)")
-    parser.add_argument("--discovery", default=str(PROCESSED_DIR / "express_mail_discovery_report.json"))
+    parser.add_argument("--discovery", default=str(PROCESSED_DIR / "Trains" / "Reports" / "express_mail_discovery_report.json"))
     parser.add_argument("--timeout", type=int, default=25)
     parser.add_argument("--delay-min", type=float, default=1.5)
     parser.add_argument("--delay-max", type=float, default=3.0)

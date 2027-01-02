@@ -1,0 +1,24 @@
+IRI PDF AUDIT FIX APPLY (2027-01-02) — batch #10 via stage_batch -> apply_batch
+Source of truth: IRI train PDFs (generated 2027-01-02) in D:\Downloads\Documents\IndianRailInfo
+Pre-audit: reports/iri_pdf_audit_2027-01-02.md (99 IDENTICAL, 4 differing)
+Staging: reports/stage_batch_10.txt; preview: reports/apply_batch_10_preview.txt
+Backup: data/processed/Backups/database/railways-pre-batch-10.db
+Recorded in reports/AUDIT_LOG.md + audit_log.jsonl (updation: apply_batch batch 10 applied)
+
+ADJUDICATED CHANGES (preview changed=3, added=0, removed=0):
+17641 CHANGED_HALTS: dropped HKR stop (29 -> 28 stops). PDF: MRSH dep 21:30 -> WOC arr 22:03 direct, km 667->702; reverse 17642 identical without HKR in both sources.
+22185 CHANGED_ENDPOINT: moved ASV stop (dep 20:00 Day1, km0) to front of route; origin ND/'AHMEDABAD JN' -> ASV/ASARVA. Repairs Jan-2 halt-merge residue (ND km48 was first, ASV km0 second, origin name mismatched to code).
+22186 CHANGED_ENDPOINT: dropped ADI stop (18 -> 17 stops); destination ADI -> ASV/ASARVA. PDF final: ND dep 06:25 km583 -> ASV arr 07:49 km632; DB had ASV 07:49 then ADI 07:35 (out of order).
+11094 CATEGORY_MISMATCH: moved Express/Mail -> Superfast (PDF Type: SuperFast; Mahanagari SF Express). All 227 stops unchanged (category move via staged Superfast file + Express_Mail without 11094; DB trains.category updated, JSON exports regenerated).
+
+CONTRADICTIONS NOTED (RailGrid snapshot 2026-11-25, data/processed/Trains/railgrid_trains.json):
+22185/22186 RailGrid endpoints ADI ('ADI PUNE SF') vs PDF ASV both directions — PDF (2027-01-02, explicit halt sequence, no ADI halt) followed.
+11094 RailGrid classification 'Mail & Express' vs PDF Type SuperFast + SF name — PDF followed.
+
+HELD FOLLOW-UPS (not changed):
+11093 (CSMT->BNRS pair of 11094): no PDF in folder; category still Express/Mail, zone_code WCR. Obtain PDF before moving.
+11094 zone_code WCR vs PDF header CR (zone not part of audit diff) — held.
+
+INCIDENT: first --apply attempt failed in make_backup before any transaction (retention pruned the just-created batch-10 backup due to lexicographic sort, then stat failed). Fixed in Scripts/apply_batch.py (exclude current backup, sort by mtime). Batch 10 then applied cleanly; retry backup railways-pre-batch-10.db present.
+
+POST-VERIFY: re-audit 2027-01-02 (reports/iri_pdf_audit_2027-01-02.csv regenerated): 103 IDENTICAL / 0 differing. JSON: 11094 in Superfast.json only; 22185 origin ASARVA/ASV; 22186 destination ASARVA/ASV.

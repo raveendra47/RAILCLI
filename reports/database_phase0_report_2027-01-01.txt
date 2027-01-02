@@ -1,0 +1,13 @@
+Railway SQLite DB - Phase 0 build report (2027-01-01)
+
+stations: 11166
+station_names: 18466
+station_aliases: 45
+trains: 9349
+train_classes: 26312
+train_run_days: 44206
+route_stops: 638511
+integrity_log: 149
+
+integrity_log by kind: [('dangling_return', 99), ('route_stub', 50)]
+Build: Scripts\python.exe scripts\build_database.py (schema: scripts/schema.sql)

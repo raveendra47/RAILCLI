@@ -1,0 +1,8 @@
+STAGE BATCH #10 - iri-audit-fix-20270102-130004
+source: D:\Codes\Python\Railways\data\processed\Trains\Reports\staging-iri-audit-fix-20270102-130004
+status: staged
+trains staged: 5160  stops staged: 494387
+new station codes vs stations table: 0 []
+warnings: {'time_order_violation_trains': 562, 'km_decreasing_trains': 5}
+vs live (scoped categories ['Express/Mail', 'Superfast']): added=0 removed=0 changed=3
+change examples: [('17641', ['route_stops']), ('22185', ['origin_name', 'route_stops']), ('22186', ['destination_name', 'route_stops'])]

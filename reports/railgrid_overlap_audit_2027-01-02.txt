@@ -1,0 +1,5 @@
+RAILGRID OVERLAP AUDIT vs MASTER (2027-01-02)
+common trains: 8275
+codes_exact: 6279  exact_codes_and_times: 0  codes_exact_times_diff: 6279  codes_differ: 1996  no_master_stops: 0
+time diffs (min, rg-master): n=241146 median=0.0 within±5min=96.11148432899572%
+examples: [('01007', 'rg=26 master_halts=17 common=17'), ('01008', 'rg=26 master_halts=17 common=17'), ('01011', ['CSMT', 'HYB'], 18), ('01012', ['HYB', 'CSMT'], 19), ('01013', 'rg=26 master_halts=23 common=21'), ('01014', 'rg=26 master_halts=23 common=21'), ('01015', 'rg=25 master_halts=25 common=23'), ('01016', 'rg=25 master_halts=25 common=23')]

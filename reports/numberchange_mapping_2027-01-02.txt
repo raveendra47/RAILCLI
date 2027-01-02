@@ -1,0 +1,96 @@
+NUMBER CHANGE MAPPING (report only - no renames applied)
+
+11051: list ('RTM', 'BIX', '17:25', '09:50') candidates=['21125'] inDB_same_number=None
+11052: list ('BIX', 'RTM', '17:20', '10:00') candidates=['21126'] inDB_same_number=None
+11053: list (None, 'KRMI', '00:45', '10:45') candidates=[] inDB_same_number={'train_name': 'LTT AZAMGARH EXP', 'category': 'Express/Mail', 'origin_code': 'LTT', 'destination_code': 'AMH'}
+11054: list ('KRMI', 'LTT', '14:30', '00:10') candidates=['22116'] inDB_same_number={'train_name': 'AMH LTT EXP', 'category': 'Express/Mail', 'origin_code': 'AMH', 'destination_code': 'LTT'}
+11063: list ('CSMT', 'MS', '22:52', '22:15') candidates=['22157'] inDB_same_number=None
+11064: list ('MS', 'CSMT', '06:35', '05:50') candidates=['22158'] inDB_same_number=None
+11065: list ('LTT', 'AYC', '06:00', '12:30') candidates=[] inDB_same_number=None
+11066: list ('AYC', 'LTT', '14:50', '20:50') candidates=['22130'] inDB_same_number=None
+11067: list ('LTT', 'BNRS', '22:45', '01:55') candidates=['12167'] inDB_same_number={'train_name': 'SAKET EXPRESS', 'category': 'Express/Mail', 'origin_code': 'LTT', 'destination_code': 'RBL'}
+11068: list ('BNRS', 'LTT', '10:10', '12:45') candidates=['12168'] inDB_same_number={'train_name': 'SAKET EXPRESS', 'category': 'Express/Mail', 'origin_code': 'AYC', 'destination_code': 'LTT'}
+11069: list ('CSMT', 'HNL', '12:10', '00:30') candidates=['11069'] inDB_same_number={'train_name': 'JAN SHATABDI EXP', 'category': 'Jan Shatabdi', 'origin_code': 'CSMT', 'destination_code': 'HNL'}
+11070: list ('HNL', 'CSMT', '04:15', '16:50') candidates=['11070'] inDB_same_number={'train_name': 'JANSHATABDI EXP', 'category': 'Jan Shatabdi', 'origin_code': 'HNL', 'destination_code': 'CSMT'}
+11073: list ('LTT', 'TVCN', '16:45', '20:25') candidates=['12201', '22113'] inDB_same_number=None
+11075: list ('CSMT', 'MAS', '12:45', '10:45') candidates=['22159'] inDB_same_number={'train_name': 'LTT BIDR EXPRESS', 'category': 'Express/Mail', 'origin_code': 'LTT', 'destination_code': 'BIDR'}
+11076: list ('MAS', 'CSMT', '13:15', '13:05') candidates=['22160'] inDB_same_number={'train_name': 'BIDR LTT EXP', 'category': 'Express/Mail', 'origin_code': 'BIDR', 'destination_code': 'LTT'}
+11093: list ('CSMT', 'BNRS', '00:15', '03:40') candidates=[] inDB_same_number={'train_name': 'MAHANAGARI EXP', 'category': 'Express/Mail', 'origin_code': 'CSMT', 'destination_code': 'BNRS'}
+11094: list ('BNRS', 'CSMT', '09:30', '11:40') candidates=['11094'] inDB_same_number={'train_name': 'MAHANAGARI EXP', 'category': 'Express/Mail', 'origin_code': 'BNRS', 'destination_code': 'CSMT'}
+11435: list ('CSMT', 'PUNE', '16:25', '20:00') candidates=[] inDB_same_number=None
+11436: list ('PUNE', 'CSMT', '07:45', '11:25') candidates=['12126'] inDB_same_number=None
+11437: list ('PUNE', 'KZJ', '22:00', '19:20') candidates=['22151'] inDB_same_number=None
+11438: list ('KZJ', 'PUNE', '13:30', '10:50') candidates=[] inDB_same_number=None
+12469: list ('CNB', 'JAT', '14:05', '08:45') candidates=['14669', '12469'] inDB_same_number={'train_name': 'CNB JAT SF EXP', 'category': 'Superfast', 'origin_code': 'CNB', 'destination_code': 'JAT'}
+12470: list ('JAT', 'CNB', '17:38', '12:15') candidates=['14670', '12470'] inDB_same_number={'train_name': 'JAT CNB EXPRESS', 'category': 'Superfast', 'origin_code': 'JAT', 'destination_code': 'CNB'}
+12729: list ('CHZ', 'TCNR', '18:55', '07:50') candidates=[] inDB_same_number={'train_name': 'HDP NANDED EXP', 'category': 'Superfast', 'origin_code': 'CHZ', 'destination_code': 'TCNR'}
+12730: list ('TCNR', 'CHZ', '16:50', '06:10') candidates=[] inDB_same_number=None
+13255: list ('PPTA', 'CDG', '20:15', '17:25') candidates=[] inDB_same_number={'train_name': 'PPTA CDG EXP', 'category': 'Express/Mail', 'origin_code': 'PPTA', 'destination_code': 'CDG'}
+13256: list ('CDG', 'PPTA', '21:30', '19:00') candidates=['13256', '22356'] inDB_same_number={'train_name': 'CDG PPTA EXP', 'category': 'Express/Mail', 'origin_code': 'CDG', 'destination_code': 'PPTA'}
+13265: list ('PNBE', 'RNC', '06:10', '13:55') candidates=['12365'] inDB_same_number=None
+13266: list ('RNC', 'PNBE', '14:25', '22:40') candidates=[] inDB_same_number=None
+13291: list ('RGD', 'NDLS', '07:40', '04:40') candidates=[] inDB_same_number={'train_name': 'SHRAMJEEVI EXP', 'category': 'Express/Mail', 'origin_code': 'RGD', 'destination_code': 'NDLS'}
+13292: list ('NDLS', 'RGD', '13:10', '11:00') candidates=[] inDB_same_number={'train_name': 'SHRAMJIVI EXP', 'category': 'Express/Mail', 'origin_code': 'NDLS', 'destination_code': 'RGD'}
+13387: list ('HWH', 'DHN', '06:15', '11:18') candidates=['22387'] inDB_same_number=None
+13388: list ('DHN', 'HWH', '16:20', '21:30') candidates=['22388'] inDB_same_number=None
+14019: list ('NDLS', 'HSR', '18:20', '22:50') candidates=['54423'] inDB_same_number={'train_name': 'ANVT SUNDARI EXP', 'category': 'Express/Mail', 'origin_code': 'AGTL', 'destination_code': 'ANVT'}
+14020: list ('HSR', 'NDLS', '05:20', '09:40') candidates=['54424'] inDB_same_number={'train_name': 'AGTL SUNDRI EXP', 'category': 'Express/Mail', 'origin_code': 'ANVT', 'destination_code': 'AGTL'}
+14025: list ('AMH', 'DLI', '16:30', '07:25') candidates=['12225'] inDB_same_number=None
+14026: list ('DLI', 'AMH', '20:25', '10:55') candidates=['12226'] inDB_same_number=None
+14695: list ('KGM', 'JAT', '18:15', '09:30') candidates=['12207'] inDB_same_number=None
+14696: list ('JAT', 'KGM', '23:20', '13:40') candidates=['12208'] inDB_same_number=None
+14697: list ('CNB', 'KGM', '06:05', '15:50') candidates=['12209'] inDB_same_number=None
+14698: list ('KGM', 'CNB', '18:15', '04:35') candidates=['12210'] inDB_same_number=None
+15313: list ('JSM', 'RMR', '02:15', '04:15') candidates=[] inDB_same_number=None
+15315: list ('DDN', 'KGM', '15:55', '23:45') candidates=[] inDB_same_number=None
+15316: list ('KGM', 'DDN', '05:15', '12:38') candidates=[] inDB_same_number=None
+15317: list ('TPU', 'DLI', '11:20', '21:35') candidates=['15317'] inDB_same_number={'train_name': 'PURNAGIRI JANST', 'category': 'Express/Mail', 'origin_code': 'TPU', 'destination_code': 'DLI'}
+15318: list ('DLI', 'TPU', '06:25', '16:10') candidates=['15318'] inDB_same_number={'train_name': 'PURNAGIRI JANST', 'category': 'Express/Mail', 'origin_code': 'DLI', 'destination_code': 'TPU'}
+15319: list ('LJN', 'R', '14:10', '07:15') candidates=['12535'] inDB_same_number=None
+15320: list ('R', 'LJN', '12:05', '05:10') candidates=['12536'] inDB_same_number=None
+15335: list ('DLI', 'RMR', '16:00', '20:55') candidates=[] inDB_same_number=None
+15336: list ('RMR', 'MB', '09:50', '11:45') candidates=[] inDB_same_number=None
+15541: list ('DBG', 'JUC', '03:25', '05:10') candidates=['22551'] inDB_same_number=None
+15542: list ('JUC', 'DBG', '10:00', '12:55') candidates=[] inDB_same_number=None
+15545: list ('RXL', 'LTT', '16:55', '05:30') candidates=['12545'] inDB_same_number=None
+15546: list ('LTT', 'RXL', '16:35', '07:50') candidates=[] inDB_same_number=None
+15577: list ('MFP', 'ANVT', '11:35', '07:45') candidates=['15577'] inDB_same_number={'train_name': 'SAPT KRANTI EXP', 'category': 'Express/Mail', 'origin_code': 'MFP', 'destination_code': 'ANVT'}
+15578: list ('ANVT', 'MFP', '14:35', '11:05') candidates=['12558'] inDB_same_number=None
+15677: list ('GHY', 'JTTN', '06:10', '13:05') candidates=[] inDB_same_number=None
+15678: list ('JTTN', 'GHY', '14:35', '21:20') candidates=['12068'] inDB_same_number=None
+15679: list ('KOAA', 'AGTL', '21:45', '07:10') candidates=[] inDB_same_number=None
+15680: list ('AGTL', 'KOAA', '07:00', '14:35') candidates=['12502'] inDB_same_number=None
+16123: list ('AP', 'SBC', '08:20', '11:05') candidates=['20623'] inDB_same_number=None
+16124: list ('SBC', 'AP', '13:30', '16:45') candidates=[] inDB_same_number=None
+16229: list ('MAQ', 'TVC', '18:15', '08:30') candidates=['16630'] inDB_same_number=None
+16230: list ('TVC', 'MAQ', '18:40', '10:15') candidates=['16629'] inDB_same_number=None
+16233: list ('MAQ', 'TVC', '17:35', '06:20') candidates=[] inDB_same_number=None
+16234: list ('TVC', 'MAQ', '19:25', '08:15') candidates=['16604'] inDB_same_number=None
+16237: list ('MAQ', 'TVC', '07:15', '21:15') candidates=[] inDB_same_number=None
+16238: list ('TVC', 'MAQ', '03:40', '17:40') candidates=['16606'] inDB_same_number=None
+16241: list ('MAQ', 'RMM', '19:25', '10:50') candidates=[] inDB_same_number=None
+16242: list ('RMM', 'MAQ', '15:30', '06:55') candidates=['16621'] inDB_same_number=None
+16243: list ('MAQ', 'CBE', '09:00', '20:00') candidates=['16324'] inDB_same_number=None
+16244: list ('CBE', 'MAQ', '07:50', '18:40') candidates=['16323'] inDB_same_number=None
+16245: list ('MAQ', 'PGT', '05:10', '13:05') candidates=[] inDB_same_number=None
+16246: list ('PGT', 'CAN', '13:50', '19:25') candidates=['16611'] inDB_same_number=None
+16249: list ('MAQ', 'CAPE', '04:55', '21:30') candidates=[] inDB_same_number=None
+16250: list ('CAPE', 'MAQ', '03:45', '21:20') candidates=['16650'] inDB_same_number=None
+16275: list ('MYS', 'BGM', '07:00', '21:20') candidates=[] inDB_same_number=None
+16276: list ('BGM', 'MYS', '07:00', '20:35') candidates=['20675'] inDB_same_number=None
+16359: list ('ERS', 'PNBE', '17:20', '20:00') candidates=['22643'] inDB_same_number=None
+16360: list ('PNBE', 'ERS', '14:00', '15:20') candidates=['22644'] inDB_same_number=None
+16372: list ('TVCN', 'LTT', '09:10', '11:45') candidates=['12202'] inDB_same_number=None
+16375: list ('CLT', 'TVC', '13:45', '21:25') candidates=['12075'] inDB_same_number=None
+16376: list ('TVC', 'CLT', '05:55', '13:00') candidates=['12076'] inDB_same_number=None
+16379: list ('CAN', 'TVC', '04:50', '14:10') candidates=['12081'] inDB_same_number=None
+16380: list ('TVC', 'CAN', '14:50', '00:50') candidates=['12082'] inDB_same_number=None
+16537: list ('YPR', 'TVCN', '20:45', '13:20') candidates=['12257'] inDB_same_number=None
+16627: list ('TPTY', 'SMVB', '14:50', '20:55') candidates=['22617'] inDB_same_number=None
+16628: list ('SMVB', 'TPTY', '07:00', '13:25') candidates=[] inDB_same_number=None
+17081: list ('HYB', 'CSMT', '22:40', '13:50') candidates=['22731'] inDB_same_number=None
+17082: list ('CSMT', 'HYB', '14:10', '04:30') candidates=['22732'] inDB_same_number=None
+17083: list ('CHZ', 'KYQ', '19:40', '22:15') candidates=[] inDB_same_number=None
+17084: list ('KYQ', 'CHZ', '19:00', '15:10') candidates=[] inDB_same_number=None
+17241: list ('NS', 'NSL', '11:15', '07:20') candidates=[] inDB_same_number={'train_name': 'NS NSL EXP', 'category': 'Express/Mail', 'origin_code': 'NS', 'destination_code': 'NSL'}
+17242: list ('NSL', 'NS', '12:50', '08:35') candidates=['17242', '12788'] inDB_same_number={'train_name': 'NSL NS EXPRESS', 'category': 'Express/Mail', 'origin_code': 'NSL', 'destination_code': 'NS'}

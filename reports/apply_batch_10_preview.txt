@@ -1,0 +1,5 @@
+batch=10 cats=['Express/Mail', 'Superfast']
+added=0 []
+removed=0 []
+changed=3 [('17641', ['route_stops']), ('22185', ['origin_name', 'route_stops']), ('22186', ['destination_name', 'route_stops'])]
+new_codes=[]

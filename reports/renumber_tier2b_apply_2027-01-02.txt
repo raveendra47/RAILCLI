@@ -1,0 +1,31 @@
+TIER-2B RENUMBER APPLY REPORT
+applied batch #9
+renames=9
+22113 -> 11073
+12125 -> 11435
+12366 -> 13266
+12091 -> 15315
+15035 -> 15335
+12546 -> 15546
+02067 -> 15677
+15673 -> 17083
+15674 -> 17084
+held=18
+HELD ('11053', 'occupied by LTT AZAMGARH EXP')
+HELD ('11054', 'occupied by AMH LTT EXP')
+HELD ('11067', 'occupied by SAKET EXPRESS')
+HELD ('11068', 'occupied by SAKET EXPRESS')
+HELD ('11075', 'occupied by LTT BIDR EXPRESS')
+HELD ('11076', 'occupied by BIDR LTT EXP')
+HELD ('12730', 'no dep-match for TCNR->CHZ dep=16:50')
+HELD ('14019', 'occupied by ANVT SUNDARI EXP')
+HELD ('14020', 'occupied by AGTL SUNDRI EXP')
+HELD ('15313', 'no dep-match for JSM->RMR dep=02:15')
+HELD ('15316', 'no dep-match for KGM->DDN dep=05:15')
+HELD ('15336', 'no dep-match for RMR->MB dep=09:50')
+HELD ('15542', 'no dep-match for JUC->DBG dep=10:00')
+HELD ('16233', 'no dep-match for MAQ->TVC dep=17:35')
+HELD ('16237', 'no dep-match for MAQ->TVC dep=07:15')
+HELD ('16241', 'no dep-match for MAQ->RMM dep=19:25')
+HELD ('16245', 'no dep-match for MAQ->PGT dep=05:10')
+HELD ('16249', 'no dep-match for MAQ->CAPE dep=04:55')
