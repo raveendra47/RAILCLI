@@ -4,6 +4,7 @@ import sys
 import time
 import random
 import re
+from pathlib import Path
 import cloudscraper
 from bs4 import BeautifulSoup
 
@@ -25,7 +26,8 @@ def load_mappings():
                 
     # 2. Load Categories
     categories_map = {}
-    with open("categorized_trains.json", "r", encoding="utf-8") as f:
+    from src.paths import TRAINS_DIR as _TRAINS_DIR
+    with open(Path(_TRAINS_DIR) / "categorized_trains.json", "r", encoding="utf-8") as f:
         raw_cats = json.load(f).get("categories", {})
         for cat, trains in raw_cats.items():
             clean_cat = cat.strip()

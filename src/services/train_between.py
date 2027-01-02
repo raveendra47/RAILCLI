@@ -2,13 +2,13 @@ import os
 import re
 import logging
 from prompt_toolkit.completion import Completer, Completion
-from src.paths import PROJECT_ROOT, TIMETABLE_DIR, PROCESSED_DIR
+from src.paths import PROJECT_ROOT, TIMETABLE_DIR, PROCESSED_DIR, DATA_MODE
 from src.utils import load_json
 from src.constants import CATEGORY_TO_FILE as _CATEGORY_TO_FILE
 from src.services.seat_availability import SeatAvailability
 
 _TT_DIR = TIMETABLE_DIR
-_CAT_FILE = os.path.join(PROCESSED_DIR, "categorized_trains.json")
+_CAT_FILE = os.path.join(PROCESSED_DIR, "Trains", "categorized_trains.json")
 
 _TIME_RE = re.compile(r"(\d+):(\d+)\s*\(Day\s*(\d+)\)")
 
@@ -141,8 +141,12 @@ class TrainsBetweenStations:
     def cat_lookup(self) -> dict:
         if self._cat_lookup is None:
             self._cat_lookup = {}
-            if os.path.exists(self.cat_file):
+            if DATA_MODE == "db":
+                from src.services.db import get_db
+                self._categories = get_db().categories()
+            elif os.path.exists(self.cat_file):
                 self._categories = load_json(self.cat_file)
+            if self._categories:
                 for cat, trains in (self._categories or {}).get("categories", {}).items():
                     for tn in trains:
                         self._cat_lookup[str(tn)] = cat
@@ -152,9 +156,13 @@ class TrainsBetweenStations:
     def station_list(self) -> list[str]:
         if self._station_list is None:
             stations: dict[str, str] = {}
-            master_path = os.path.join(PROCESSED_DIR, "stations_master.json")
-            if os.path.exists(master_path):
-                lookup = (load_json(master_path) or {}).get("code_lookup") or {}
+            if DATA_MODE == "db":
+                from src.services.db import get_db
+                lookup = get_db().stations_lookup()
+            else:
+                master_path = os.path.join(PROCESSED_DIR, "Stations", "stations_master.json")
+                lookup = (load_json(master_path) or {}).get("code_lookup") or {} if os.path.exists(master_path) else {}
+            if lookup:
                 for code, rec in lookup.items():
                     c = str(code or "").strip().upper()
                     if c and c != "-":
@@ -197,6 +205,10 @@ class TrainsBetweenStations:
 
     def _load_tt(self, category: str) -> dict:
         if category not in self._tt_cache:
+            if DATA_MODE == "db":
+                from src.services.db import get_db
+                self._tt_cache[category] = get_db().load_timetable(category)
+                return self._tt_cache[category]
             fname = _CATEGORY_TO_FILE.get(category)
             if not fname:
                 self._tt_cache[category] = {}

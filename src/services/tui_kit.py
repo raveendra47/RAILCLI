@@ -48,7 +48,7 @@ THEME = {
     "alt_bg": "bold bg:#00e5ff fg:#0b0e14",
 }
 
-_STATE_PATH = os.path.join(PROJECT_ROOT, "data", "railcli_recents.json")
+_STATE_PATH = os.path.join(PROJECT_ROOT, "data", "state", "railcli_recents.json")
 _PENDING_NAV: dict = {}
 
 NAV_MODULES = [

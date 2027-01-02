@@ -21,7 +21,10 @@ pnr_state.json
 *.log
 
 # Runtime application state
-data/railcli_recents.json
+data/state/railcli_recents.json
+
+# SQLite database (rebuildable via scripts/build_database.py)
+data/railways.db*
 
 # Generated/debug artifacts
 .pages-build/
@@ -30,18 +33,22 @@ graphify-out/
 _status_preview.py
 .graphify_chunk_*.txt
 
-data/Trains/*.bak-rescrape-*
-data/Trains/*.bak-prerepair-*
+data/processed/Backups/
+
+# Staging copies of full category files (regenerable, ~800 MB total)
+data/processed/Trains/Reports/staging-*/
+# Backup snapshots
+data/reference/*.bak-*
+*.bak-*
 
 # Keep project source, data, web UI, and tests
 # Separate PNR watcher repository
 pnr_watcher/
 
 # station enrichment intermediates and backups
-data/processed/*.bak-*
-data/processed/stations_master_enriched*.json
-data/processed/stations.json
-data/processed/incomplete_stations.*
-data/processed/incomplete_classified/
+data/processed/Stations/stations_master_enriched*.json
+data/processed/Stations/stations.json
+data/processed/Stations/incomplete_stations.*
+data/processed/Stations/incomplete_classified/
 railgrid_stations.*
 folder_tree.txt

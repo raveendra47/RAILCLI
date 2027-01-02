@@ -504,7 +504,7 @@ def _sixel_geojson():
     used only as a local enhancement; fresh clones fall back to the committed
     india-states-simplified.geojson.
     """
-    local = os.path.join(PROJECT_ROOT, "in.json")
+    local = os.path.join(PROJECT_ROOT, "data", "reference", "in.json")
     path = local if os.path.exists(local) else os.path.join(
         PROJECT_ROOT, "data", "reference", "india-states-simplified.geojson")
     return load_json(path)

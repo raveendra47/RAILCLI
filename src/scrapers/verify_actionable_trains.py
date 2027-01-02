@@ -22,7 +22,7 @@ try:
 except ImportError:
     _PROJECT_ROOT = Path(__file__).resolve().parents[2]
     _PROCESSED_DIR = _PROJECT_ROOT / "data" / "processed"
-    _TIMETABLE_DIR = _PROJECT_ROOT / "data" / "Trains"
+    _TIMETABLE_DIR = _PROJECT_ROOT / "data" / "processed" / "Routes"
 
 from src.scrapers.update_train_data import parse_schedule
 
@@ -81,7 +81,7 @@ def run(args: argparse.Namespace) -> int:
 
     slug = category.lower().replace("/", "_").replace(" ", "_")
     discovery_path = (Path(args.discovery).resolve() if args.discovery else
-                      (PROCESSED_DIR / f"{slug}_discovery_report.json"))
+                      (PROCESSED_DIR / "Trains" / "Reports" / f"{slug}_discovery_report.json"))
     existing_path = TIMETABLE_DIR / CATEGORY_MAP[category]
     discovery = load_json(discovery_path)
     existing = load_json(existing_path)
@@ -171,7 +171,7 @@ def run(args: argparse.Namespace) -> int:
     }
 
     json_path = (Path(args.output).resolve() if args.output else
-                 (PROCESSED_DIR / f"{slug}_actionable_verification.json"))
+                 (PROCESSED_DIR / "Trains" / "Reports" / f"{slug}_actionable_verification.json"))
     json_path.parent.mkdir(parents=True, exist_ok=True)
     json_path.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
