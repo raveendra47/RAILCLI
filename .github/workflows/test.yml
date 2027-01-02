@@ -12,6 +12,9 @@ permissions:
 jobs:
   python-tests:
     runs-on: ubuntu-latest
+    env:
+      # Fresh clones have no railways.db (gitignored); test against JSON masters.
+      RAILCLI_DATA: json
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
