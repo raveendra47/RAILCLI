@@ -24,14 +24,20 @@ try:
 except ImportError:
     _PROJECT_ROOT = Path(__file__).resolve().parents[2]
     _PROCESSED_DIR = _PROJECT_ROOT / "data" / "processed"
-    _TIMETABLE_DIR = _PROJECT_ROOT / "data" / "Trains"
+    _TIMETABLE_DIR = _PROJECT_ROOT / "data" / "processed" / "Routes"
 
 from src.scrapers.update_train_data import parse_schedule
+
+try:
+    from src.scrapers.audit_log import record_operation
+except Exception:  # logging must never break an apply
+    def record_operation(*a, **k):
+        return None
 
 PROJECT_ROOT = Path(str(_PROJECT_ROOT))
 PROCESSED_DIR = Path(str(_PROCESSED_DIR))
 TIMETABLE_DIR = Path(str(_TIMETABLE_DIR))
-CATEGORY_PATH = PROCESSED_DIR / "categorized_trains.json"
+CATEGORY_PATH = PROCESSED_DIR / "Trains" / "categorized_trains.json"
 
 CATEGORY_MAP = {
     "Express/Mail": "Express_Mail.json",
@@ -72,7 +78,7 @@ def run(args: argparse.Namespace) -> int:
     slug = category_slug(category)
 
     discovery_path = (Path(args.discovery).resolve() if args.discovery else
-                      (PROCESSED_DIR / f"{slug}_discovery_report.json"))
+                      (PROCESSED_DIR / "Trains" / "Reports" / f"{slug}_discovery_report.json"))
     discovery = load_json(discovery_path)
 
     groups = {
@@ -167,8 +173,19 @@ def run(args: argparse.Namespace) -> int:
         "category_backup": str(category_backup.relative_to(PROJECT_ROOT)),
         "category_count": len(category_sorted),
     }
-    report_path = PROCESSED_DIR / f"{slug}_apply_report.json"
+    report_path = PROCESSED_DIR / "Trains" / "Reports" / f"{slug}_apply_report.json"
     atomic_write(report_path, report)
+
+    record_operation(
+        kind="updation",
+        title=f"apply_category_updates: {category} applied",
+        summary=f"{category}: updated {len(staged)} trains (targeted {len(targets)}, failed {len(failures)}); "
+                f"category count {len(category_sorted)}.",
+        artifacts=[str(report_path.relative_to(PROJECT_ROOT)),
+                   report["timetable_backup"], report["category_backup"]],
+        details={"category": category, "targeted": len(targets),
+                 "valid_schedules": len(staged), "failed_count": len(failures)},
+    )
 
     print("\nApplied successfully")
     print(f"  Updated records: {len(staged)}")

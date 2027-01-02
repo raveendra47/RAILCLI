@@ -1,0 +1,1 @@
+scope=suburban candidates=6585 dup_master=39 dup_within=184 skipped_nocoords=4 batch=4 stamp=20270102-110556

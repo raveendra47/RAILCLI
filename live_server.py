@@ -37,7 +37,7 @@ import json
 from urllib.parse import parse_qs, urlparse
 
 from src.constants import CATEGORY_TO_FILE, CLASS_LABELS, QUOTA_OPTIONS
-from src.paths import DATA_DIR, PROCESSED_DIR, PROJECT_ROOT, REFERENCE_DIR, TIMETABLE_DIR
+from src.paths import DATA_DIR, PROCESSED_DIR, PROJECT_ROOT, REFERENCE_DIR, TIMETABLE_DIR, DATA_MODE
 from src.services.fare import FareCalculator
 from src.services.live_status import LiveStatus
 from src.services.pnr_lookup import PNRLookup
@@ -134,8 +134,21 @@ class LocalDataStore:
 
             stations: dict[str, dict] = {}
 
-            master_path = os.path.join(PROCESSED_DIR, "stations_master.json")
-            if os.path.exists(master_path):
+            if DATA_MODE == "db":
+                from src.services.db import get_db
+                for code, row in get_db().stations_lookup().items():
+                    stations[code] = {
+                        "code": code,
+                        "name": row.get("name", "") or "",
+                        "district": row.get("district") or "",
+                        "state": row.get("state") or "",
+                        "zone": row.get("zone") or "",
+                        "division": row.get("division") or "",
+                        "passing": int(row.get("trains_passing") or 0),
+                    }
+
+            master_path = os.path.join(PROCESSED_DIR, "Stations", "stations_master.json")
+            if DATA_MODE != "db" and os.path.exists(master_path):
                 master = load_json(master_path)
                 for row in master.get("all_stations_list", []):
                     code = str(row.get("code", "")).strip().upper()
@@ -151,8 +164,8 @@ class LocalDataStore:
                         "passing": int(row.get("trains_passing") or 0),
                     }
 
-            zoned_path = os.path.join(PROCESSED_DIR, "stations_with_zone.json")
-            if os.path.exists(zoned_path):
+            zoned_path = os.path.join(PROCESSED_DIR, "Stations", "stations_with_zone.json")
+            if DATA_MODE != "db" and os.path.exists(zoned_path):
                 zoned = load_json(zoned_path)
                 for zone, rows in zoned.items():
                     if not isinstance(rows, list):
@@ -184,8 +197,15 @@ class LocalDataStore:
 
             cat_lookup: dict[str, str] = {}
             cat_counts: dict[str, int] = {}
-            cat_file = os.path.join(PROCESSED_DIR, "categorized_trains.json")
-            if os.path.exists(cat_file):
+            if DATA_MODE == "db":
+                from src.services.db import get_db
+                _cats = get_db().categories()
+                cat_counts = {c: len(v) for c, v in _cats.get("categories", {}).items()}
+                for cat, tlist in _cats.get("categories", {}).items():
+                    for tn in tlist:
+                        cat_lookup[str(tn)] = cat
+            cat_file = os.path.join(PROCESSED_DIR, "Trains", "categorized_trains.json")
+            if DATA_MODE != "db" and os.path.exists(cat_file):
                 cat_data = load_json(cat_file)
                 cat_counts = cat_data.get("metadata", {}).get("category_counts", {})
                 for cat, tlist in cat_data.get("categories", {}).items():
@@ -202,10 +222,14 @@ class LocalDataStore:
                 if fname in loaded_files:
                     continue
                 loaded_files.add(fname)
-                path = os.path.join(TIMETABLE_DIR, fname)
-                if not os.path.exists(path):
-                    continue
-                raw_trains = load_json(path)
+                if DATA_MODE == "db":
+                    from src.services.db import get_db
+                    raw_trains = get_db().load_timetable(cat)
+                else:
+                    path = os.path.join(TIMETABLE_DIR, fname)
+                    if not os.path.exists(path):
+                        continue
+                    raw_trains = load_json(path)
                 for tnum, tdata in raw_trains.items():
                     tnum_str = str(tnum).strip()
                     route = tdata.get("route") or []

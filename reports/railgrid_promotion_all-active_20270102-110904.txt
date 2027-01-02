@@ -1,0 +1,1 @@
+scope=all-active candidates=1336 dup_master=433 dup_within=69 skipped_nocoords=13 batch=5 stamp=20270102-110904

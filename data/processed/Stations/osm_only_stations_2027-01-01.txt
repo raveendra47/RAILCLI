@@ -1,0 +1,200 @@
+OSM-ONLY STATION CODES - in clean_indian_railways_stations.csv but NOT in stations_master.json
+Generated: 2027-01-01 | Candidates for master addition (not auto-added)
+Count: 195 | Format: CODE | Name | Type | Operator | lat,lon | platforms
+Note: ARKV and TALKL are referenced by master train routes; GHDA/CBCC/BAKKAL/HLKK/UAMR absent from OSM.
+
+AJMI | Adraj Moti | station | WR | 23.258206,72.565157 | -
+AKSMP | Araniya Kalan Salempura | station | NWR | 26.647063,76.311927 | -
+AMHA | Ametha | station | WCR | 24.405576,76.438728 | -
+ANNG |  | station | SR | 13.098539,80.201006 | -
+ARKV | Araku Valley | halt | ECoR | 18.302793,82.910352 | -
+ARPI | Adurupalli | station | SCR | 14.275927,79.61339 | -
+AWGKL | Awangkhal | station | NFR | 24.831786,93.563009 | -
+BAGMA | Bagma | station | NFR | 23.555555,91.421459 | -
+BCSD | Bengal Chemical | station | - | 22.580067,88.401296 | -
+BHRJR | Behrajor | station | Eastern Railways | 24.7706,87.190719 | 1.0
+BINRI | Binauri | station | NWR | 26.514915,76.36559 | -
+BIRT | Biratoli | station | ECR | 23.722784,84.777866 | -
+BITAN | Bithan | station | ECR | 25.698477,86.28099 | -
+BJBGA | Birju Bigha | halt | ECR | 25.443725,85.138587 | -
+BJPRA | Bajipara | station | ECoR | 20.53999,86.363783 | -
+BKND | Bikna | station | SER | 23.244528,87.097222 | -
+BMDR | Baman-Dongri | station | Central Railways | 18.975196,73.024401 | 2.0
+BMNWS | Bamanwas | station | NWR | 26.534971,76.578629 | -
+BNDR | Bhanduri | station | WR | 21.105277,70.284716 | -
+BNYNA | Baniyana | station | NWR | 26.823003,76.296731 | -
+BPNPL | Bapanapalli | station | SCR | 14.31526,79.775765 | -
+BUKR | Bukru | station | ECR | 23.845537,84.864559 | -
+BUMH | Balumath | station | ECR | 23.816161,84.802592 | -
+BUN | Bund Garden | station | - | 18.540593,73.883439 | 2.0
+BWCH | Bovaichandi | station | SER | 23.131627,87.726608 | 1.0
+BZRA | Bira | station | ER | 22.789751,88.572234 | -
+CASK | Chikka-Shellikeri | halt | SWR | 16.160507,75.497658 | -
+CDC | Chandan Chauki | station | NER | 28.54502,80.769769 | -
+CHDKA | Chandikhole Road | station | ECoR | 20.707398,86.146567 | -
+CROP | Cherlopalli | station | SCR | 14.142056,79.399272 | -
+CTE | Chhitauni | station | - | 27.148199,83.956101 | -
+CVC | District Court | station | - | 18.526786,73.856899 | -
+CVM | Kovilpalaiyam | station | SR | 10.747474,77.018136 | -
+CXR | Chandsara Halt | halt | NR | 28.893502,77.719683 | -
+DDWNA | Deedwana | station | NWR | 26.610637,76.314792 | -
+DERIA | Deoria | station | ECR | 26.18289,84.998504 | -
+DGFJ | Dahej | station | WR | 21.709301,72.589396 | 1.0
+DGK | Deccan Gymkhana | station | - | 18.516448,73.844446 | -
+DHAT | Dhat | halt | NR | 30.824618,75.620265 | -
+DIGH | Digha Gaon | station | Central Railways | 19.1805,72.994317 | -
+DMJG | Dharamjaigarh Road | station | - | 22.423939,83.171887 | -
+DNG | D. N. Nagar | station | - | 19.128336,72.830173 | 4.0
+DRNGR | Dronagiri | station | CR | 18.881333,72.964731 | 3.0
+DU | Dhrub | station | WR | 22.796833,69.672372 | -
+DVRD | Devalia Road | station | WR | 23.034079,69.988679 | -
+EDV | Edavai | station | SR | 8.763244,76.697428 | -
+ETH | Etah | station | NCR | 27.572166,78.65396 | 1.0
+FZLCK | Fazalchak | station | ECR | 25.43643,85.163795 | -
+GAJWL | Gajwel | station | SCR | 17.859765,78.667764 | -
+GANPR | Ganpura | station | - | 25.533898,85.045102 | -
+GWAPR | Gawaspur | station | ECR | 25.429376,85.193237 | -
+GWC | Garware College | station | - | 18.511989,73.83805 | 2.0
+HACHN | Haochong | station | NFR | 24.838321,93.717829 | -
+HSKUR | Huskuru | halt | SWR | 12.859884,77.710456 | 1.0
+ICHG | Ichchangadu | halt | SR | 11.354755,79.212923 | -
+IMPAL | Imphal | station | NFR | 24.763945,93.865498 | -
+IRNGR | Iranagaram | station | SCR | 17.864332,78.624695 | -
+JNPD | Janpahad | station | SCR | 16.724757,79.703836 | -
+JPTN | Jaggayyapeta Town | station | SCR | 16.891915,80.113933 | -
+JPTR | Jitpur | halt | ECR | 24.21708,86.220158 | -
+KAPT | Krishnapatnam | station | SCR | 14.259241,80.056476 | -
+KARP | Kharkopar | station | Central Railways | 18.959934,73.014208 | 2.0
+KBBP | Haipo Jadonang | station | NFR | 24.735857,93.306132 | -
+KDR | Kuda | station | WR | 23.135588,71.391901 | -
+KDRT | Khidrat | station | NWR | 27.554308,72.59596 | -
+KG | Kashmere Gate | station | - | 28.668673,77.228051 | -
+KHND | Khunvad | station | WR | 22.141082,73.609211 | -
+KHNDA | Khandala | station | WR | 22.356049,74.47262 | -
+KHNTL | Khuntla | station | NWR | 26.516396,76.659065 | -
+KHP | Khalipur | station | WR | 23.881469,72.067341 | -
+KKBR | Kakwara Halt | halt | ER | 24.841158,86.872359 | -
+KKBT | Kilambakkam | halt | Southern Railway | 12.874362,80.076522 | 3.0
+KKVS | Kavi Subhash | station | - | 22.472144,88.397799 | -
+KLADI | Kaladi | station | SR | 10.165329,76.427575 | -
+KLGHR | Kalaghar | station | ECoR | 20.382094,86.510097 | -
+KLKRS | Kalikapur Railway Station | station | - | 22.411943,88.476004 | -
+KMLJ | Kamalajari | station | NFR | 26.090733,91.946291 | -
+KMPKR | Kamarpukur | station | - | 22.911257,87.656109 | 2.0
+KNAJ | Kanaji | halt | SCR | 17.913231,77.308644 | 1.0
+KNKGT | Kungalagunta | station | SCR | 16.293834,79.905184 | -
+KNPRA | Kendrapara | station | ECoR | 20.496219,86.412002 | -
+KOBL | Kechobahal | station | SECR | 21.9205,83.872212 | -
+KRUH | Kharaundh | station | ECR | 24.643123,85.442509 | -
+KSANG | Khongsang | station | NFR | 24.835836,93.488254 | 1.0
+KSRYA | Kesariya | station | - | 26.349152,84.859702 | -
+KSS | Kusheshwar Asthan | station | ECR | 25.812726,86.302347 | -
+KTAI | Kattalli | halt | SCR | 17.725554,77.121089 | 1.0
+KUHM | Kusmahi | station | ECR | 23.783224,84.7832 | -
+KUMU | Kasumuru | station | SCR | 14.319272,79.84385 | -
+KWNPI | Kawnpui | station | NFR | 23.99519,92.645359 | -
+LATU | Shahbazpur | station | - | 24.804231,92.236862 | -
+LLGRI | Lalitgiri | station | ECoR | 20.597627,86.287347 | -
+LLSOT | Lalsot | station | NWR | 26.54919,76.354993 | 2.0
+LNDHH | Laundh | station | ECR | 24.709306,85.423258 | -
+LNLA | Lanela | station | NWR | 27.101215,70.826207 | -
+LXMPR | Laxmapur | station | SCR | 18.125328,78.367882 | -
+MACU | Mellacheruvu | station | SCR | 16.812612,79.936508 | -
+MAGN | Mahagaon | halt | SCR | 17.512337,76.927591 | -
+MAPA | Makkapeta | station | SCR | 16.912749,80.189395 | -
+MASE | Mathnashipur | station | SER | 23.10183,87.964891 | 1.0
+MATL | Matla Halt | halt | ER | 22.333092,88.63026 | -
+MBR | Meghahatuburu | station | SER | 22.099065,85.252879 | -
+MDAR | Mundra Airport Road | station | WR | 22.835335,69.759076 | -
+MEDAK | Medak | station | SCR | 18.061076,78.282496 | 2.0
+MGPR | Mangampet Road | station | SCR | 14.055025,79.302691 | -
+MLKNG | Mualkhang | station | NFR | 23.901266,92.664059 | -
+MLMI | Malmori | halt | NR | 31.412996,74.994278 | -
+MLVOM | Molvom | station | NFR | 25.742709,93.850183 | -
+MNDWR | Mandawari | station | NWR | 26.474298,76.425666 | -
+MQF | Barah Maufi | station | WCR | 25.042896,81.020704 | -
+MRNCH | Maranchi Halt | halt | ECR | 25.448923,85.115279 | -
+MRSGR | Marshaghai Road | station | ECoR | 20.451226,86.467048 | -
+MTKHR | Matokhar | station | ECR | 25.131954,85.806313 | 1.0
+MTMP | Mattampally | station | SCR | 16.782728,79.856304 | -
+MUGI | Margutti | halt | SCR | 17.639832,77.057555 | -
+MYAP | Mayapur | station | ER | 22.869022,87.867193 | 2.0
+NADI | Nawadgi | halt | SCR | 17.547127,76.959157 | -
+NBMGN | New Bamour Gaon | station | - | 26.343732,78.091595 | -
+NCHRM | Nacharam | station | SCR | 17.832562,78.525466 | -
+NCTPA | Nischintapur | station | NFR | 23.799098,91.240755 | 1.0
+NGME | New Gummandev | halt | WR | 21.703412,73.136689 | 1.0
+NGPM | Nidiguntapalem | station | SCR | 14.264427,80.005981 | -
+NGRWT | Nangal Rajawatan | station | NWR | 26.741766,76.328246 | -
+NHAT | Ashti | station | CR | 18.837804,75.181896 | -
+NHVSV | Nhava Sheva | station | CR | 18.898061,72.987797 | 3.0
+NIDM | Nandai Gram | station | ER | 23.307454,88.315212 | -
+NKRKL | Nemalipuri | station | SCR | 16.425714,79.933566 | -
+NLPM | Nallattipalaiyam | station | SR | 10.78598,77.021244 | -
+NONEY | Noney | station | NFR | 24.85911,93.632503 | -
+NRHTH | Narhat Halt | halt | ECR | 24.775878,85.405223 | -
+NST | SNDT College | station | - | 18.507357,73.828782 | 2.0
+NUAGN | Nuagaon | station | ECoR | 20.364549,86.56062 | -
+NVI | Navinal | station | WR | 22.808867,69.602412 | -
+PADI | Padi | halt | SR | 13.103661,80.194809 | 1.0
+PAGT | Pasighat | station | NFR | 28.02739,95.329855 | -
+PAROO | Paru Khas | station | - | 26.081336,85.056246 | -
+PBGB | Phoolbagan | station | - | 22.572127,88.390241 | -
+PHYNG | Phayeng | station | NFR | 24.819512,93.820538 | -
+PILT | Piler Town | halt | SCR | 13.652518,78.942499 | -
+PKJN | Pakhajan | station | WR | 21.798633,72.728553 | 1.0
+PLBS | Phulbasia | station | ECR | 23.864114,84.910621 | -
+PLON | Pulgaon Jn. (NG) | station | CR | 20.726865,78.318776 | 1.0
+PMC | PMC Bhavan | station | - | 18.522744,73.85335 | -
+PPALI | Piplai | station | NWR | 26.50845,76.551635 | -
+PWKHI | Pawakhali | station | - | 26.336297,87.94977 | -
+QWB | Qabarwala | halt | NR | 30.176975,74.420233 | -
+RAPR | Rapuru | station | SCR | 14.229859,79.55896 | -
+RCPT | Ramachandrapuram TS | station | SCR | 17.51022,78.282446 | 2.0
+RJNPD | Ranjanpada | station | CR | 18.909258,73.015849 | 3.0
+RJUA | Rajura | station | SCR | 19.771207,79.369635 | -
+RMPCL | Rompicherla | station | SCR | 16.239047,79.895622 | -
+RNRI | Raneri | halt | NWR | 27.655171,72.723268 | -
+RRPM | Revur Ramapuram | station | SCR | 16.852008,80.006795 | -
+RTNGR | Ratnagiri Road | station | ECoR | 20.637006,86.206858 | -
+RUC | Ruby Hall Clinic | station | - | 18.532718,73.877749 | -
+SACH | Suchitra Centre | station | South Central Railway | 17.489226,78.472906 | 2.0
+SATUA | Sarthua | station | ECR | 25.421045,85.246324 | -
+SDHM | Sealdah | station | - | 22.566606,88.369782 | 7.0
+SHBGJ | Sahebganj | station | - | 26.296695,84.914851 | -
+SHNPR | Shamnapur | station | SCR | 18.102323,78.320482 | -
+SILE | Sille | station | NFR | 27.937767,95.298749 | -
+SNGA | Singra | station | NFR | 25.985136,91.141307 | 1.0
+SNKHN | Sunakhani | station | ECoR | 21.03374,85.157202 | 1.0
+SNTR | Shantinagar Halt | station | ER | 23.293105,88.637783 | -
+SNWS | Sainiwas | halt | NWR | 28.824572,75.56167 | -
+SONU | Sanu | halt | NWR | 27.256277,70.648975 | -
+SRANG | Sairang | station | NFR | 23.79819,92.651229 | -
+SRAYA | Saraiya | station | - | 26.022759,85.118511 | -
+SRD | Surawadi | station | CR | 18.020062,74.334946 | 1.0
+SSJMP | Sarsa Jamalpur | station | ECR | 25.184234,85.782999 | 1.0
+SSLM | Sri Santh Sevalal Maharaj | station | SCR | 16.771299,79.797596 | -
+SSSA | Salt Lake Stadium | station | - | 22.573111,88.403089 | 1.0
+SUKR | Sukhpur | station | WR | 23.209618,69.603486 | -
+SVPO | Shivpur | station | ECR | 23.918077,84.97115 | -
+SXSB | Shobhasan | station | WR | 23.556971,72.389583 | -
+TALKL | Talakal | station | - | 15.398545,75.986976 | 1.0
+TDG | Taradgaon | station | CR | 18.036446,74.254018 | -
+THCN | Tirath | station | WCR | 25.248958,75.859433 | -
+THMA | Tham | station | WR | 21.739724,72.941473 | 1.0
+TIHI | Tihi | station | WR | 22.619,75.733933 | 1.0
+TNGUU | Thingu | station | NFR | 24.808696,93.405236 | 2.0
+TPSB | Trapaj Bungalow | station | WR | 21.454512,72.112711 | -
+TRGHR | Targhar | station | Central Railways | 18.989893,73.034154 | 2.0
+TUPUL | Tupul | station | NFR | 24.804899,93.674755 | -
+UDKLN | UDei Kalan | station | NWR | 26.515471,76.715992 | -
+VGRA | Vagara | station | WR | 21.849534,72.84449 | 1.0
+VLKLU | Vellikallu | station | SCR | 14.176419,79.497027 | -
+VLPNT | Velpuru | station | SCR | 16.140604,79.853321 | -
+VNPN | Vain Puin | halt | NR | 31.395114,75.034414 | -
+VNZ | Vanaz | station | - | 18.507185,73.805195 | 2.0
+VRJN | Venkatachalam Road Junction | station | SCR | 14.293996,79.933405 | -
+VRMS | Sahasralingam | station | - | 26.38047,84.932312 | -
+VSRD | Vasai Third Road | station | WR | 22.962345,69.917306 | -
+WPA | West Port | station | WR | 22.763814,69.557582 | -
+ZPT | Zero Point Khokhrapar | station | - | 25.732076,70.257113 | 1.0

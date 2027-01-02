@@ -5,7 +5,7 @@ import bisect
 from datetime import datetime
 from typing import Any
 
-from src.paths import PROJECT_ROOT, TIMETABLE_DIR
+from src.paths import PROJECT_ROOT, TIMETABLE_DIR, DATA_MODE
 from src.utils import load_json
 from src.constants import AC_CLASSES, CLASS_ALIASES, CATEGORY_TO_FILE
 
@@ -70,7 +70,11 @@ class FareCalculator:
     @property
     def categories(self) -> dict:
         if self._categories is None:
-            self._categories = load_json(os.path.join(self.scrape_dir, "data", "processed", "categorized_trains.json"))
+            if DATA_MODE == "db":
+                from src.services.db import get_db
+                self._categories = get_db().categories()
+            else:
+                self._categories = load_json(os.path.join(self.scrape_dir, "data", "processed", "Trains", "categorized_trains.json"))
             self._cat_lookup = {}
             for cat, trains in self._categories["categories"].items():
                 for tnum in trains:
@@ -103,6 +107,10 @@ class FareCalculator:
 
     def _load_tt(self, category: str) -> dict:
         if category not in self._tt_cache:
+            if DATA_MODE == "db":
+                from src.services.db import get_db
+                self._tt_cache[category] = get_db().load_timetable(category)
+                return self._tt_cache[category]
             fname = CATEGORY_TO_FILE.get(category)
             if not fname:
                 return {}

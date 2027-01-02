@@ -1,0 +1,25 @@
+ROOT REORGANIZATION MANIFEST (2027-01-01)
+Moves: 17, Deletions: 5
+
+clean_indian_railways_stations.csv  ->  data\reference\clean_indian_railways_stations.csv
+fare_reference.html  ->  data\reference\fare_reference.html
+in.json  ->  data\reference\in.json
+RAILCLI_AI_REFERENCE.pdf  ->  data\reference\RAILCLI_AI_REFERENCE.pdf
+indian_stations_platforms.csv  ->  data\Source\indian_stations_platforms.csv
+data\railcli_recents.json  ->  data\state\railcli_recents.json
+pnr_state.json  ->  data\state\pnr_state.json
+platform_clean.py  ->  scripts\platform_clean.py
+platform_locate.py  ->  scripts\platform_locate.py
+compare_json.py  ->  scripts\compare_json.py
+enrich_master.py  ->  scripts\enrich_master.py
+extract_incomplete.py  ->  scripts\extract_incomplete.py
+inspect_stations.py  ->  scripts\inspect_stations.py
+india_map_outline.py  ->  scripts\india_map_outline.py
+india_sixel.py  ->  scripts\india_sixel.py
+_status_preview.py  ->  scripts\_status_preview.py
+vande-bharat-dryrun.txt  ->  reports\vande-bharat-dryrun.txt
+DELETED (stale Jun-2026 graphify chunk): .graphify_chunk_01.txt
+DELETED (stale Jun-2026 graphify chunk): .graphify_chunk_02.txt
+DELETED (stale Jun-2026 graphify chunk): .graphify_chunk_03.txt
+DELETED (stale Jun-2026 graphify chunk): .graphify_chunk_04.txt
+DELETED (stale Jun-2026 graphify chunk): .graphify_chunk_05.txt

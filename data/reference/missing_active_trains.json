@@ -1,24 +1,24 @@
 {
   "metadata": {
     "description": "Active non-suburban trains present in RailGrid (2026-11-25) but missing from data/Trains/*.json",
-    "count": 1528,
+    "count": 1524,
     "by_type": {
-      "Special": 1076,
-      "MEMU": 125,
-      "Express": 87,
-      "DEMU": 71,
-      "Passenger": 51,
-      "Amrit Bharat": 23,
-      "Superfast": 22,
-      "Vande Bharat": 20,
-      "Garib Rath": 17,
-      "Jan Shatabdi": 11,
-      "Tejas": 10,
-      "Antyodaya": 7,
       "Rajdhani": 3,
-      "Humsafar": 3,
       "Shatabdi": 1,
-      "Mail": 1
+      "Vande Bharat": 20,
+      "Tejas": 10,
+      "Amrit Bharat": 23,
+      "Jan Shatabdi": 10,
+      "Garib Rath": 17,
+      "Humsafar": 3,
+      "Antyodaya": 7,
+      "Superfast": 21,
+      "Express": 86,
+      "Mail": 1,
+      "Passenger": 51,
+      "MEMU": 125,
+      "DEMU": 71,
+      "Special": 1075
     },
     "missing_endpoint_station_codes": [
       "AMTA",
@@ -1429,37 +1429,6 @@
       "return_train": "22364"
     },
     {
-      "train_number": "11070",
-      "train_name": "TULSI EXPRESS",
-      "train_type": "Jan Shatabdi",
-      "service_type": "REGULAR",
-      "origin_code": "HNL",
-      "origin_name": "Hingoli Deccan",
-      "destination_code": "CSMT",
-      "destination_name": "C Shivaji Maharaj T",
-      "zone_code": "CR",
-      "departure_time": "04:15",
-      "arrival_time": "16:50",
-      "total_distance_km": 660,
-      "stop_count": 15,
-      "classes": [
-        "2A",
-        "3A",
-        "SL",
-        "GN"
-      ],
-      "operating_days": [
-        "Mon",
-        "Tue",
-        "Wed",
-        "Thu",
-        "Fri",
-        "Sat",
-        "Sun"
-      ],
-      "return_train": "11069"
-    },
-    {
       "train_number": "13265",
       "train_name": "PNBE-RNC JANSHATABDI",
       "train_type": "Jan Shatabdi",
@@ -2359,34 +2328,6 @@
       "return_train": "22877"
     },
     {
-      "train_number": "11069",
-      "train_name": "JANSHATABDTI EXP",
-      "train_type": "Superfast",
-      "service_type": "REGULAR",
-      "origin_code": "CSMT",
-      "origin_name": "C Shivaji Maharaj T",
-      "destination_code": "HNL",
-      "destination_name": "Hingoli Deccan",
-      "zone_code": "CR",
-      "departure_time": "12:10",
-      "arrival_time": "00:30",
-      "total_distance_km": 660,
-      "stop_count": 15,
-      "classes": [
-        "GN"
-      ],
-      "operating_days": [
-        "Mon",
-        "Tue",
-        "Wed",
-        "Thu",
-        "Fri",
-        "Sat",
-        "Sun"
-      ],
-      "return_train": "11070"
-    },
-    {
       "train_number": "12507",
       "train_name": "KARMABHOOMI EXPRESS",
       "train_type": "Superfast",
@@ -3164,34 +3105,6 @@
         "Thu"
       ],
       "return_train": "11073"
-    },
-    {
-      "train_number": "11094",
-      "train_name": "MAHANAGARI EXP",
-      "train_type": "Express",
-      "service_type": "REGULAR",
-      "origin_code": "BNRS",
-      "origin_name": "Banaras",
-      "destination_code": "CSMT",
-      "destination_name": "C Shivaji Maharaj T",
-      "zone_code": "CR",
-      "departure_time": "09:30",
-      "arrival_time": "11:40",
-      "total_distance_km": 1519,
-      "stop_count": 30,
-      "classes": [
-        "GN"
-      ],
-      "operating_days": [
-        "Mon",
-        "Tue",
-        "Wed",
-        "Thu",
-        "Fri",
-        "Sat",
-        "Sun"
-      ],
-      "return_train": "11093"
     },
     {
       "train_number": "11435",
@@ -38008,34 +37921,6 @@
         "Sun"
       ],
       "return_train": "09803"
-    },
-    {
-      "train_number": "11093",
-      "train_name": "MAHANAGARI EXP",
-      "train_type": "Special",
-      "service_type": "SPECIAL",
-      "origin_code": "CSMT",
-      "origin_name": "C Shivaji Maharaj T",
-      "destination_code": "BNRS",
-      "destination_name": "Banaras",
-      "zone_code": "CR",
-      "departure_time": "00:15",
-      "arrival_time": "03:45",
-      "total_distance_km": 1519,
-      "stop_count": 31,
-      "classes": [
-        "GN"
-      ],
-      "operating_days": [
-        "Mon",
-        "Tue",
-        "Wed",
-        "Thu",
-        "Fri",
-        "Sat",
-        "Sun"
-      ],
-      "return_train": "11094"
     },
     {
       "train_number": "18531",

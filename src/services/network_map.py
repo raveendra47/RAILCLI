@@ -2,7 +2,7 @@ import glob
 import math
 import os
 
-from src.paths import PROJECT_ROOT, TIMETABLE_DIR
+from src.paths import PROJECT_ROOT, TIMETABLE_DIR, DATA_MODE
 from src.utils import load_json
 
 MAX_EDGE_KM = 250.0  # bogus/sparse timetable jumps beyond this are dropped (same rule as web build)
@@ -32,24 +32,32 @@ class NetworkMap:
 
     def _load_master(self):
         if self._master_by_code is None:
-            master = load_json(os.path.join(PROJECT_ROOT, "data", "processed", "stations_master.json"))
-            rows = master.get("all_stations_list") or list((master.get("code_lookup") or {}).values())
-            self._master_by_code = {x["code"]: x for x in rows}
+            if DATA_MODE == "db":
+                from src.services.db import get_db
+                self._master_by_code = get_db().stations_lookup()
+            else:
+                master = load_json(os.path.join(PROJECT_ROOT, "data", "processed", "Stations", "stations_master.json"))
+                rows = master.get("all_stations_list") or list((master.get("code_lookup") or {}).values())
+                self._master_by_code = {x["code"]: x for x in rows}
         return self._master_by_code
 
     def _build(self):
         if self._nodes is not None:
             return
         by_code = self._load_master()
-        edge_set = set()
-        for fp in glob.glob(os.path.join(TIMETABLE_DIR, "*.json")):
-            data = load_json(fp)
-            trains = data.values() if isinstance(data, dict) else data
-            for t in trains:
-                route = [s.get("station_code") for s in t.get("route", [])]
-                for a, b in zip(route, route[1:]):
-                    if a and b and a != b:
-                        edge_set.add((a, b) if a < b else (b, a))
+        if DATA_MODE == "db":
+            from src.services.db import get_db
+            edge_set = get_db().edges()
+        else:
+            edge_set = set()
+            for fp in glob.glob(os.path.join(TIMETABLE_DIR, "*.json")):
+                data = load_json(fp)
+                trains = data.values() if isinstance(data, dict) else data
+                for t in trains:
+                    route = [s.get("station_code") for s in t.get("route", [])]
+                    for a, b in zip(route, route[1:]):
+                        if a and b and a != b:
+                            edge_set.add((a, b) if a < b else (b, a))
         nodes = {}
         for code in {c for e in edge_set for c in e}:
             rec = by_code.get(code)

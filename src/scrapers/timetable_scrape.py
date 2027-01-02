@@ -3,6 +3,7 @@ import os
 import time
 import random
 import re
+from pathlib import Path
 import cloudscraper
 from bs4 import BeautifulSoup
 
@@ -103,7 +104,7 @@ def scrape_railyatri_timetable(train_number, scraper):
         return None
 
 def main():
-    input_file = "categorized_trains.json"
+    input_file = str(Path(__file__).resolve().parents[2] / "data" / "processed" / "Trains" / "categorized_trains.json")
     output_dir = "railyatri_timetables"
     os.makedirs(output_dir, exist_ok=True)
     

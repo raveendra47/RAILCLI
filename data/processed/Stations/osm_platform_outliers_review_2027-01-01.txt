@@ -1,0 +1,19 @@
+OSM PLATFORM OUTLIER REVIEW - OSM coords >10km from master coords (platform counts NOT applied)
+Generated: 2027-01-01 | Format: CODE | dist_km | OSM name/coords/platforms | Master name/coords/platforms(existing)
+Count: 15
+
+SVZ | 1601.6km | OSM: Sivadi (12.039066,78.118278) pf=2.0 | Master: Sarai Harkhu (25.835891,82.506309) pf=-
+AND | 916.1km | OSM: Anandnagar (18.509572,73.814075) pf=2.0 | Master: Andampaliam (12.088426380000001,79.16898527) pf=-
+AKLA | 413.2km | OSM: Akola Junction (20.724169,77.005624) pf=2.0 | Master: Aklera (24.416204,76.546426) pf=-
+MUW | 307.6km | OSM: Mathurapur Road (22.140539,88.390568) pf=2.0 | Master: Mathurapur (24.386518000000002,86.631692) pf=-
+HYG | 39.2km | OSM: Hooghly Ghat (22.904902,88.396563) pf=2.0 | Master: Hooghly Ghat (22.5572086,88.3319472) pf=-
+BNG | 24.2km | OSM: Barnagar (23.060305,75.376897) pf=2.0 | Master: Barnagar (23.0304117,75.6111208) pf=-
+BMPR | 20.7km | OSM: Badampahar (22.088791,86.112118) pf=1.0 | Master: Badampahar (22.2640234,86.18081819999999) pf=-
+MORY | 16.5km | OSM: Moriya (22.000101,73.500906) pf=1.0 | Master: Moriya (21.852,73.512) pf=-
+PTD | 14.7km | OSM: Petlad Junction (22.485725,72.801711) pf=3.0 | Master: Petlad Jn (22.5452909,72.9294731) pf=-
+KRDL | 13.2km | OSM: Kirandul (18.63893,81.259872) pf=1.0 | Master: Kirandul (18.757486,81.25813099999999) pf=-
+BAA | 12.9km | OSM: Barala (24.265991,88.16174) pf=2.0 | Master: Barala (24.300532,88.039851) pf=-
+THDR | 11.1km | OSM: Thandla Road (22.963066,74.589325) pf=3.0 | Master: Thandla Rd (23.032708,74.666939) pf=-
+SUBR | 10.8km | OSM: Subhagpur (27.172831,81.976725) pf=3.0 | Master: Subhagpur (27.26251,82.01764299999999) pf=-
+BWP | 10.6km | OSM: Bhawanipur Kalan (27.349969,82.082696) pf=1.0 | Master: Bhawanipur Kaln (27.415623,82.161102) pf=-
+NGTG | 10.6km | OSM: New Gitaldaha (26.034926,89.48894) pf=1.0 | Master: New Gitaldaha Jn (26.0707762,89.5868746) pf=-

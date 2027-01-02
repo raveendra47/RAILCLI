@@ -28,7 +28,7 @@ try:
 except ImportError:
     _PROJECT_ROOT = Path(__file__).resolve().parents[2]
     _PROCESSED_DIR = _PROJECT_ROOT / "data" / "processed"
-    _TIMETABLE_DIR = _PROJECT_ROOT / "data" / "Trains"
+    _TIMETABLE_DIR = _PROJECT_ROOT / "data" / "processed" / "Routes"
 
 PROJECT_ROOT = Path(str(_PROJECT_ROOT))
 PROCESSED_DIR = Path(str(_PROCESSED_DIR))
@@ -246,9 +246,9 @@ def run(args: argparse.Namespace) -> int:
 
     slug = category_slug(args.category)
     output_path = (Path(args.output).resolve() if args.output else
-                   (PROCESSED_DIR / f"discovered_{slug}.json"))
+                   (PROCESSED_DIR / "Trains" / "Reports" / f"discovered_{slug}.json"))
     report_path = (Path(args.report).resolve() if args.report else
-                   (PROCESSED_DIR / f"{slug}_discovery_report.json"))
+                   (PROCESSED_DIR / "Trains" / "Reports" / f"{slug}_discovery_report.json"))
     output_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.parent.mkdir(parents=True, exist_ok=True)
 

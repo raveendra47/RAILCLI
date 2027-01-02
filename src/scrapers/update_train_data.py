@@ -15,6 +15,7 @@ import os
 import random
 import re
 import sys
+import subprocess
 import tempfile
 import time
 from collections import defaultdict
@@ -32,13 +33,19 @@ try:
 except ImportError:
     PROJECT_ROOT = Path(__file__).resolve().parents[2]
     PROCESSED_DIR = PROJECT_ROOT / "data" / "processed"
-    TIMETABLE_DIR = PROJECT_ROOT / "data" / "Trains"
+    TIMETABLE_DIR = PROJECT_ROOT / "data" / "processed" / "Routes"
 PROJECT_ROOT = Path(PROJECT_ROOT)
 PROCESSED_DIR = Path(PROCESSED_DIR)
 TIMETABLE_DIR = Path(TIMETABLE_DIR)
 
-CATEGORIZED_FILE = PROCESSED_DIR / "categorized_trains.json"
-DEFAULT_LIST_CANDIDATES = (PROJECT_ROOT / "etrain_all_trains_list.json", PROCESSED_DIR / "etrain_all_trains_list.json")
+try:
+    from src.scrapers.audit_log import record_operation
+except Exception:  # logging must never break an apply
+    def record_operation(*a, **k):
+        return None
+
+CATEGORIZED_FILE = PROCESSED_DIR / "Trains" / "categorized_trains.json"
+DEFAULT_LIST_CANDIDATES = (PROJECT_ROOT / "etrain_all_trains_list.json", PROCESSED_DIR / "Trains" / "etrain_all_trains_list.json")
 MIN_STATIONS = 2
 
 
@@ -325,12 +332,37 @@ def run(args: argparse.Namespace) -> int:
     if not success_count:
         print("No valid schedules; refusing to write.", file=sys.stderr)
         return 1
+    if args.target == "staging":
+        stamp = time.strftime("%Y%m%d-%H%M%S")
+        out_dir = PROCESSED_DIR / "Trains" / "Reports" / f"staging-{stamp}"
+        out_dir.mkdir(parents=True, exist_ok=True)
+        for category, records in staged.items():
+            path = Path(TIMETABLE_DIR) / category_filename(category)
+            data = load_existing(path)
+            data.update(records)
+            atomic_write_json(out_dir / category_filename(category), data)
+            print(f"Staged {len(records)} records to {(out_dir / category_filename(category)).relative_to(PROJECT_ROOT)}")
+        proc = subprocess.run([sys.executable, str(PROJECT_ROOT / "scripts" / "stage_batch.py"),
+                               "--source", str(out_dir), "--label", f"update_train_data-{stamp}"])
+        print("Staging done. Review the stage report, then run scripts/apply_batch.py --batch <id> --apply to promote.")
+        return proc.returncode
+    written = []
     for category, records in staged.items():
         path = Path(TIMETABLE_DIR) / category_filename(category)
         data = load_existing(path)
         data.update(records)
         atomic_write_json(path, data)
+        written.append(str(path.relative_to(PROJECT_ROOT)))
         print(f"Wrote {len(records)} records to {path.relative_to(PROJECT_ROOT)}")
+    record_operation(
+        kind="updation",
+        title="update_train_data: Routes JSON written",
+        summary=f"Wrote {success_count} schedules to Routes JSON "
+                f"(categories: {', '.join(sorted(staged))}; failed {len(failures)}).",
+        artifacts=written,
+        details={"valid_schedules": success_count, "failed": len(failures),
+                 "categories": sorted(staged)},
+    )
     print("Done. Existing records were retained for failed requests; no trains were removed.")
     return 0
 
@@ -344,6 +376,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--train-list", help="optional train-list JSON containing numbers/names/categories")
     parser.add_argument("--categories", default=str(CATEGORIZED_FILE), help="categorized_trains.json path")
     parser.add_argument("--timeout", type=int, default=25, help="per-request timeout in seconds")
+    parser.add_argument("--target", choices=["json", "staging"], default="json",
+                        help="json: write Routes files directly (legacy); staging: write merged files to a staging dir and run stage_batch.py")
     parser.add_argument("--delay-min", type=float, default=2.0, help="minimum delay between requests")
     parser.add_argument("--delay-max", type=float, default=4.0, help="maximum delay between requests")
     args = parser.parse_args()

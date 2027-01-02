@@ -30,7 +30,7 @@ def cli_pnr(args):
     trigger = "any_change"
     max_polls = None
     notify_raw = "console"
-    state_file = "pnr_state.json"
+    state_file = None
 
     def _pop(flag, cast, default):
         if flag in args:

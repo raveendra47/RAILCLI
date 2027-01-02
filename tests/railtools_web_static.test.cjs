@@ -11,14 +11,14 @@ const RailMapView = require("../railtools-web/map-view.js");
 
 const root = path.resolve(__dirname, "..");
 const readJson = (relativePath) => JSON.parse(fs.readFileSync(path.join(root, relativePath), "utf8"));
-const categorized = readJson("data/processed/categorized_trains.json").categories;
+const categorized = readJson("data/processed/Trains/categorized_trains.json").categories;
 const categoryByNumber = new Map(
   Object.entries(categorized).flatMap(([category, numbers]) => numbers.map((number) => [String(number), category]))
 );
 const trainFiles = ["Express_Mail.json", "Superfast.json"];
 const rawTrains = Object.assign(
   {},
-  ...trainFiles.map((file) => readJson(path.join("data", "Trains", file)))
+  ...trainFiles.map((file) => readJson(path.join("data", "processed", "Routes", file)))
 );
 const config = {
   fareRates: readJson("data/reference/fare_rates.json"),

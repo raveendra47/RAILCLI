@@ -11,6 +11,7 @@ import requests
 from src.services.pnr_lookup import CAN, CNF, RAC, WL, norm_kind, norm_status
 
 _TRIGGERS = ("rac_to_cnf", "to_cnf", "any_change", "periodic")
+DEFAULT_STATE_FILE = Path(__file__).resolve().parents[2] / "data" / "state" / "pnr_state.json"
 _CHANNELS = ("console", "telegram", "email")
 _OPEN_KINDS = {RAC, WL}
 
@@ -346,7 +347,7 @@ def build_notifier(
 def check_pnr_once(
     pnr_lookup,
     pnr: str,
-    state_file: str | os.PathLike = "pnr_state.json",
+    state_file: str | os.PathLike | None = None,
     trigger: str = "rac_to_cnf",
     notify=None,
     fetch=None,
@@ -358,7 +359,8 @@ def check_pnr_once(
     pnr = str(pnr).strip()
     fetch = fetch or pnr_lookup.get_pnr_data
     notify = notify or console_notify
-    path = Path(state_file)
+    path = Path(state_file) if state_file else DEFAULT_STATE_FILE
+    path.parent.mkdir(parents=True, exist_ok=True)
     send_periodic = periodic or trigger == "periodic"
 
     state: dict = {}

@@ -1,0 +1,7 @@
+RailGrid km adapter addendum - traversal haversine (m3) + subset breakdown (2027-01-02)
+Method: cumulative haversine over route_traversal nodes (boarding stops sampled), anchored to railgrid total_distance_km.
+Overall (154,847 matched stops): median_abs=1.69km, <=1km 39.1%, <=5km 71.8%, <=10km 83.4%, <=25km 93.5%, slab mismatch 14.6%
+Suburban subset (372 matched stops): median_abs=0.45km, <=1km 74.5%, <=5km 98.1%, <=10km 99.2%, slab mismatch 9.7%
+Short routes <=100km (18,040 matched stops): median_abs=0.51km, <=1km 69.4%, <=5km 94.9%, <=10km 97.7%, slab mismatch 11.6%
+Compare (step-4 main validation): m1_anchored overall <=5km 73.9% slab 14.0%; hav_scaled <=5km 68.8% slab 14.9%.
+Verdict: traversal haversine does not beat section-anchored overall; both pass for suburban/short scope.

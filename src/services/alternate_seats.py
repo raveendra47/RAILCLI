@@ -9,7 +9,7 @@ import re
 import time
 from typing import Callable
 
-from src.paths import PROCESSED_DIR
+from src.paths import PROCESSED_DIR, DATA_MODE
 from src.services.fare import FareCalculator
 from src.services.seat_availability import SeatAvailability, _ist_today, _parse_date
 from src.services.train_between import (
@@ -21,7 +21,7 @@ from src.services.train_between import (
 )
 from src.utils import load_json
 
-_STATIONS_MASTER_PATH = os.path.join(PROCESSED_DIR, "stations_master.json")
+_STATIONS_MASTER_PATH = os.path.join(PROCESSED_DIR, "Stations", "stations_master.json")
 _DAY_RE = re.compile(r"\(Day\s*(\d+)\)", re.IGNORECASE)
 _NUM_RE = re.compile(r"(\d+)")
 
@@ -199,7 +199,7 @@ class AlternateScanResult:
 
 
 class StationIndex:
-    """Lazy reader over data/processed/stations_master.json."""
+    """Lazy reader over data/processed/Stations/stations_master.json."""
 
     def __init__(self, path: str = _STATIONS_MASTER_PATH) -> None:
         self.path = path
@@ -209,13 +209,17 @@ class StationIndex:
         if self._by_code is not None:
             return self._by_code
         by_code: dict[str, StationMeta] = {}
-        if not self.path or not os.path.exists(self.path):
+        if DATA_MODE == "db":
+            from src.services.db import get_db
+            items = list(get_db().stations_lookup().values())
+        elif not self.path or not os.path.exists(self.path):
             self._by_code = by_code
             return by_code
-        raw = load_json(self.path) or {}
-        items = raw.get("all_stations_list")
-        if not isinstance(items, list) and isinstance(raw.get("code_lookup"), dict):
-            items = list(raw["code_lookup"].values())
+        else:
+            raw = load_json(self.path) or {}
+            items = raw.get("all_stations_list")
+            if not isinstance(items, list) and isinstance(raw.get("code_lookup"), dict):
+                items = list(raw["code_lookup"].values())
         for st in items or []:
             if not isinstance(st, dict):
                 continue

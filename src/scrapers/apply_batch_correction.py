@@ -6,7 +6,7 @@ Workflow per batch:
      (keyed by station code, applied after generic fill logic).
   3. This script builds reports/batch_NNN_corrected.csv (final values per station:
      existing master value kept unless corrected / AI-filled; blanks never overwrite)
-     then merges it into data/processed/station_data_master.csv (backup first).
+     then merges it into data/processed/Stations/station_data_master.csv (backup first).
 
 Rules baked in from Batch-1 review:
   - Zone: code extracted from "(CODE)"; SCoR normalized to SCR (existing vocabulary).
@@ -33,8 +33,14 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+try:
+    from src.scrapers.audit_log import record_operation
+except Exception:  # logging must never break an apply
+    def record_operation(*a, **k):
+        return None
 AUDIT = ROOT / "reports" / "station_enrichment_audit.csv"
-MASTER = ROOT / "data" / "processed" / "station_data_master.csv"
+MASTER = ROOT / "data" / "processed" / "Stations" / "station_data_master.csv"
 REPORTS = ROOT / "reports"
 
 ZONE_ALIASES = {"SCOR": "SCR"}
@@ -241,6 +247,16 @@ def main():
     print(f"field changes this batch: {dict(changed)}")
     for f in ["district", "state", "hindi_name", "regional_name", "latitude", "zone", "division", "platforms"]:
         print(f"  {f:15s} missing {before[f]} -> {after[f]}")
+
+    record_operation(
+        kind="updation",
+        title=f"apply_batch_correction: station batch {args.batch} merged",
+        summary=f"Batch {args.batch}: merged {len(corrected)} corrected rows into station_data_master.csv; "
+                f"field changes {dict(changed)}.",
+        artifacts=[str(out_csv.relative_to(ROOT)), str(MASTER.relative_to(ROOT))],
+        details={"batch": args.batch, "corrected_rows": len(corrected),
+                 "field_changes": dict(changed)},
+    )
 
 
 if __name__ == "__main__":

@@ -26,9 +26,9 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[2]
 
-MASTER = ROOT / "data" / "processed" / "stations_master.json"
-INCOMPLETE = ROOT / "data" / "processed" / "incomplete_stations.json"
-CLASSIFIED_DIR = ROOT / "data" / "processed" / "incomplete_classified"
+MASTER = ROOT / "data" / "processed" / "Stations" / "stations_master.json"
+INCOMPLETE = ROOT / "data" / "processed" / "Stations" / "incomplete_stations.json"
+CLASSIFIED_DIR = ROOT / "data" / "processed" / "Stations" / "incomplete_classified"
 OUT_CSV = ROOT / "reports" / "iri_station_pilot.csv"
 HTML_DIR = Path(os.environ.get("LOCALAPPDATA", ".")) / "Temp" / "opencode" / "iri_station_pilot"
 CDX = "https://web.archive.org/cdx/search/cdx"
