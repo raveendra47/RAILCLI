@@ -34,7 +34,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src" / "scrapers"))
 from indiarailinfo_station_pilot import fetch_snapshot, harvest_id_map, parse_snapshot  # noqa: E402
 
-MASTER = ROOT / "data" / "processed" / "stations_master.json"
+MASTER = ROOT / "data" / "processed" / "Stations" / "stations_master.json"
 IRI_IDS = ROOT / "data" / "processed" / "iri_ids.json"
 STAGING = ROOT / "data" / "processed" / "iri_station_enrichment.json"
 REPORT = ROOT / "reports" / "iri_station_backfill_report.csv"

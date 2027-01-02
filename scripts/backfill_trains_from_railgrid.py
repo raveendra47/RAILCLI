@@ -13,11 +13,11 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TRAINS_DIR = ROOT / "data" / "Trains"
+TRAINS_DIR = ROOT / "data" / "processed" / "Routes"
 RAILGRID_PATH = ROOT / "data" / "processed" / "railgrid_trains.json"
-CAT_PATH = ROOT / "data" / "processed" / "categorized_trains.json"
+CAT_PATH = ROOT / "data" / "processed" / "Trains" / "categorized_trains.json"
 MISSING_OUT = ROOT / "data" / "reference" / "missing_active_trains.json"
-STATIONS_PATH = ROOT / "data" / "processed" / "stations_master.json"
+STATIONS_PATH = ROOT / "data" / "processed" / "Stations" / "stations_master.json"
 
 FILE_TO_CATEGORY = {
     "Rajdhani.json": "Rajdhani",

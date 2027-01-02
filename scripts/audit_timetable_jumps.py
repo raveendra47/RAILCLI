@@ -57,7 +57,7 @@ def load_coords_names():
 
 
 def iter_trains():
-    for path in sorted((ROOT / "data" / "Trains").glob("*.json")):
+    for path in sorted((ROOT / "data" / "processed" / "Routes").glob("*.json")):
         try:
             d = json.loads(path.read_text(encoding="utf-8"))
         except Exception:

@@ -32,9 +32,9 @@ from pathlib import Path
 import cloudscraper
 
 ROOT = Path(__file__).resolve().parent.parent
-TRAINS_DIR = ROOT / "data" / "Trains"
-MASTER_DIR = ROOT / "data" / "processed" / "stations_letter-wise_data"
-CATEGORIZED = ROOT / "data" / "processed" / "categorized_trains.json"
+TRAINS_DIR = ROOT / "data" / "processed" / "Routes"
+MASTER_DIR = ROOT / "data" / "processed" / "Stations" / "stations_letter-wise_data"
+CATEGORIZED = ROOT / "data" / "processed" / "Trains" / "categorized_trains.json"
 REPORT = ROOT / "data" / "processed" / "rescrape_report.json"
 CACHE_DIR = Path(tempfile.gettempdir()) / "railtools-rescrape-cache"
 CATEGORY_FILES = {

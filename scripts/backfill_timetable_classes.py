@@ -41,7 +41,7 @@ def main():
     # Pass 1: per-category consensus from entries that carry classes.
     per_cat = {}
     files = {}
-    for path in sorted((ROOT / "data" / "Trains").glob("*.json")):
+    for path in sorted((ROOT / "data" / "processed" / "Routes").glob("*.json")):
         category = brp.FILE_CATEGORIES.get(path.name)
         if not category:
             continue

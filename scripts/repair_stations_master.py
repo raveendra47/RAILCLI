@@ -31,12 +31,12 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MASTER = ROOT / "data" / "processed" / "stations_master.json"
-ENRICHED_ZONES = ROOT / "data" / "processed" / "stations_enriched.json"
+MASTER = ROOT / "data" / "processed" / "Stations" / "stations_master.json"
+ENRICHED_ZONES = ROOT / "data" / "processed" / "Stations" / "stations_enriched.json"
 ENRICHMENT_COORDS = ROOT / "data" / "reference" / "station_enrichment.json"
 RAILGRID_GEO_COORDS = ROOT / "data" / "reference" / "railgrid_geo_coords.json"
 MASTER_CSV = ROOT / "data" / "processed" / "station_data_master.csv"
-TRAINS_DIR = ROOT / "data" / "Trains"
+TRAINS_DIR = ROOT / "data" / "processed" / "Routes"
 
 SENTINELS = {"", "#n/a", "n/a", "na", "null", "none", "unknown", "-", "--", "—", "?"}
 

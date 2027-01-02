@@ -22,7 +22,7 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MASTER = ROOT / "data" / "processed" / "stations_master.json"
+MASTER = ROOT / "data" / "processed" / "Stations" / "stations_master.json"
 STAGING = ROOT / "data" / "processed" / "iri_station_enrichment.json"
 BACKUP_DIR = Path.home() / "AppData" / "Local" / "Temp" / "opencode" / "backups"
 SOURCE_LABEL = "indiarailinfo_wayback"

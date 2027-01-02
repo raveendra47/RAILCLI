@@ -160,7 +160,7 @@ def main() -> None:
         wanted.add(brp.FILE_CATEGORIES.get(value + ".json", value))
 
     files = []
-    for path in sorted((ROOT / "data" / "Trains").glob("*.json")):
+    for path in sorted((ROOT / "data" / "processed" / "Routes").glob("*.json")):
         category = brp.FILE_CATEGORIES.get(path.name)
         if not category:
             continue
