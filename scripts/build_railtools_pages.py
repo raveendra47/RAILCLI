@@ -15,10 +15,11 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TRAIN_DATA = ROOT / "data" / "Trains"
+TRAIN_DATA = ROOT / "data" / "processed" / "Routes"
 REFERENCE_DATA = ROOT / "data" / "reference"
 PROCESSED_DATA = ROOT / "data" / "processed"
-STATION_DATA = PROCESSED_DATA / "stations_letter-wise_data"
+STATIONS_DATA = PROCESSED_DATA / "Stations"
+STATION_DATA = STATIONS_DATA / "stations_letter-wise_data"
 ENRICHMENT_CACHE = REFERENCE_DATA / "station_enrichment.json"
 OVERRIDES_FILE = REFERENCE_DATA / "station_overrides.json"
 
@@ -762,7 +763,7 @@ def build_stations(
 
     # Supplement the station master with the existing zone/division dataset.
     # The latter is keyed by railway zone code and also contains ABE → NCR/Jhansi.
-    zone_data_path = PROCESSED_DATA / "stations_with_zone.json"
+    zone_data_path = STATIONS_DATA / "stations_with_zone.json"
     if zone_data_path.exists():
         zone_data = read_json(zone_data_path)
         for zone_code, rows in zone_data.items():
@@ -782,7 +783,7 @@ def build_stations(
 
     # Supplement from the enriched station master (zone/division/state),
     # fill-only: letter-wise shards predate several enrichment passes.
-    master_path = PROCESSED_DATA / "stations_master.json"
+    master_path = STATIONS_DATA / "stations_master.json"
     if master_path.exists():
         master_lookup = read_json(master_path).get("code_lookup") or {}
         for code, rec in master_lookup.items():
@@ -1259,7 +1260,7 @@ def build_map_data(
     falling back to the enrichment zone name, else "Unknown".
     """
     zone_by_station: dict[str, str] = {}
-    zone_path = PROCESSED_DATA / "stations_with_zone.json"
+    zone_path = STATIONS_DATA / "stations_with_zone.json"
     if zone_path.exists():
         for zone_code, rows in read_json(zone_path).items():
             if zone_code == "Unknown":
@@ -1300,7 +1301,7 @@ def build_map_data(
             district_zone_code[_d] = _zc
 
     master_lookup: dict[str, dict] = {}
-    master_path = PROCESSED_DATA / "stations_master.json"
+    master_path = STATIONS_DATA / "stations_master.json"
     if master_path.exists():
         raw_master = read_json(master_path)
         if isinstance(raw_master, dict) and isinstance(raw_master.get("code_lookup"), dict):
@@ -1442,7 +1443,7 @@ def build(
         if isinstance(raw_ovr, dict):
             overrides = {str(k).strip().upper(): v for k, v in raw_ovr.items() if isinstance(v, dict)}
 
-    categorized = read_json(PROCESSED_DATA / "categorized_trains.json")
+    categorized = read_json(PROCESSED_DATA / "Trains" / "categorized_trains.json")
     category_by_number = {
         str(number): category
         for category, numbers in categorized.get("categories", {}).items()
