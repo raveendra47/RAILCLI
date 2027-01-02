@@ -1,4 +1,87 @@
 {
+  "02158": {
+    "train_number": "02158",
+    "train_name": "HBJ HUMSAFAR SPL",
+    "origin": "Hazrat Nizamuddin",
+    "destination": "Rani Kamlapati(Bhopal)",
+    "total_stations": 7,
+    "route": [
+      {
+        "station_code": "NZM",
+        "station_name": "Hazrat Nizamuddin",
+        "arrival": "-",
+        "departure": "12:10 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "MTJ",
+        "station_name": "Mathura Jn",
+        "arrival": "14:15 (Day 1)",
+        "departure": "14:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 135,
+        "day": "1"
+      },
+      {
+        "station_code": "GWL",
+        "station_name": "Gwalior Jn",
+        "arrival": "16:45 (Day 1)",
+        "departure": "16:47 (Day 1)",
+        "halt": "-",
+        "distance_km": 299,
+        "day": "1"
+      },
+      {
+        "station_code": "VGLJ",
+        "station_name": "Virangana Lakshmibai(Jhanshi)",
+        "arrival": "18:15 (Day 1)",
+        "departure": "18:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 398,
+        "day": "1"
+      },
+      {
+        "station_code": "BINA",
+        "station_name": "Bina Jn",
+        "arrival": "20:25 (Day 1)",
+        "departure": "20:30 (Day 1)",
+        "halt": "-",
+        "distance_km": 553,
+        "day": "1"
+      },
+      {
+        "station_code": "BHS",
+        "station_name": "Vidisha",
+        "arrival": "21:46 (Day 1)",
+        "departure": "21:48 (Day 1)",
+        "halt": "-",
+        "distance_km": 640,
+        "day": "1"
+      },
+      {
+        "station_code": "RKMP",
+        "station_name": "Rani Kamlapati(Bhopal)",
+        "arrival": "23:15 (Day 1)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 700,
+        "day": "1"
+      }
+    ],
+    "classes": [
+      "1A",
+      "2A",
+      "3A",
+      "SL",
+      "GS"
+    ],
+    "run_days": [
+      "Sun"
+    ],
+    "zone_code": "NR"
+  },
   "02751": {
     "train_number": "02751",
     "train_name": "JAT HUMSAFAR SPL",
@@ -50708,9 +50791,9 @@
     "run_days": [
       "Sun"
     ],
+    "zone_code": "SCR",
     "return_train": "17440",
     "train_status": "ACTIVE",
-    "zone_code": "SCR",
     "zone_source": "origin_station"
   },
   "17440": {
@@ -52006,9 +52089,9 @@
     "run_days": [
       "Mon"
     ],
+    "zone_code": "ECOR",
     "return_train": "17439",
     "train_status": "ACTIVE",
-    "zone_code": "ECOR",
     "zone_source": "origin_station"
   },
   "19091": {
@@ -181004,6 +181087,148 @@
     "zone_code": "WR",
     "return_train": "22913",
     "train_status": "ACTIVE"
+  },
+  "22919": {
+    "train_number": "22919",
+    "train_name": "Chennai Central Ahmedabad Jn HUMSAFAR",
+    "origin": "Mgr Chennai Ctr",
+    "destination": "Ahmedabad Jn",
+    "total_stations": 14,
+    "route": [
+      {
+        "station_code": "MAS",
+        "station_name": "Mgr Chennai Ctr",
+        "arrival": "-",
+        "departure": "16:00 (Day 1)",
+        "halt": "-",
+        "distance_km": 0,
+        "day": "1"
+      },
+      {
+        "station_code": "RU",
+        "station_name": "Renigunta Jn",
+        "arrival": "18:10 (Day 1)",
+        "departure": "18:15 (Day 1)",
+        "halt": "-",
+        "distance_km": 116,
+        "day": "1"
+      },
+      {
+        "station_code": "GTL",
+        "station_name": "Guntakal Jn",
+        "arrival": "23:15 (Day 1)",
+        "departure": "23:20 (Day 1)",
+        "halt": "-",
+        "distance_km": 437,
+        "day": "1"
+      },
+      {
+        "station_code": "RC",
+        "station_name": "Raichur",
+        "arrival": "01:18 (Day 2)",
+        "departure": "01:20 (Day 2)",
+        "halt": "-",
+        "distance_km": 559,
+        "day": "2"
+      },
+      {
+        "station_code": "KLBG",
+        "station_name": "Kalaburagi",
+        "arrival": "03:57 (Day 2)",
+        "departure": "04:00 (Day 2)",
+        "halt": "-",
+        "distance_km": 711,
+        "day": "2"
+      },
+      {
+        "station_code": "SUR",
+        "station_name": "Solapur Jn",
+        "arrival": "06:35 (Day 2)",
+        "departure": "06:40 (Day 2)",
+        "halt": "-",
+        "distance_km": 825,
+        "day": "2"
+      },
+      {
+        "station_code": "PUNE",
+        "station_name": "Pune Jn",
+        "arrival": "11:00 (Day 2)",
+        "departure": "11:05 (Day 2)",
+        "halt": "-",
+        "distance_km": 1087,
+        "day": "2"
+      },
+      {
+        "station_code": "KYN",
+        "station_name": "Kalyan Jn",
+        "arrival": "13:22 (Day 2)",
+        "departure": "13:25 (Day 2)",
+        "halt": "-",
+        "distance_km": 1227,
+        "day": "2"
+      },
+      {
+        "station_code": "BSR",
+        "station_name": "Vasai Road",
+        "arrival": "14:20 (Day 2)",
+        "departure": "14:25 (Day 2)",
+        "halt": "-",
+        "distance_km": 1279,
+        "day": "2"
+      },
+      {
+        "station_code": "PLG",
+        "station_name": "Palghar",
+        "arrival": "14:53 (Day 2)",
+        "departure": "14:55 (Day 2)",
+        "halt": "-",
+        "distance_km": 1318,
+        "day": "2"
+      },
+      {
+        "station_code": "ST",
+        "station_name": "Surat",
+        "arrival": "16:52 (Day 2)",
+        "departure": "16:55 (Day 2)",
+        "halt": "-",
+        "distance_km": 1496,
+        "day": "2"
+      },
+      {
+        "station_code": "BRC",
+        "station_name": "Vadodara Jn",
+        "arrival": "18:25 (Day 2)",
+        "departure": "18:30 (Day 2)",
+        "halt": "-",
+        "distance_km": 1626,
+        "day": "2"
+      },
+      {
+        "station_code": "ANND",
+        "station_name": "Anand Jn",
+        "arrival": "19:10 (Day 2)",
+        "departure": "19:12 (Day 2)",
+        "halt": "-",
+        "distance_km": 1662,
+        "day": "2"
+      },
+      {
+        "station_code": "ADI",
+        "station_name": "Ahmedabad Jn",
+        "arrival": "21:15 (Day 2)",
+        "departure": "-",
+        "halt": "-",
+        "distance_km": 1727,
+        "day": "2"
+      }
+    ],
+    "classes": [
+      "1A"
+    ],
+    "run_days": [
+      "Wed"
+    ],
+    "zone_code": "SR"
   },
   "22920": {
     "train_number": "22920",

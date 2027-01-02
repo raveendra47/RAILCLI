@@ -164,7 +164,7 @@
         "code": "GAMN",
         "name": "Gamani",
         "district": "#N/A",
-        "state": "",
+        "state": "Assam",
         "trains_passing": 0
     },
     {
@@ -1001,6 +1001,13 @@
         "trains_passing": 35
     },
     {
+        "code": "GHDA",
+        "name": "Gholabagda",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "trains_passing": 2
+    },
+    {
         "code": "GHE",
         "name": "Ghevra",
         "district": "North West",
@@ -1213,8 +1220,8 @@
     {
         "code": "GIG",
         "name": "Gohari Gram Halt",
-        "district": "#N/A",
-        "state": "",
+        "district": "Lakhisarai",
+        "state": "Bihar",
         "trains_passing": 0
     },
     {
@@ -3103,8 +3110,8 @@
     {
         "code": "GSX",
         "name": "Gandhi Smrak Rd",
-        "district": "#N/A",
-        "state": "",
+        "district": "Akola",
+        "state": "Maharashtra",
         "trains_passing": 0
     },
     {

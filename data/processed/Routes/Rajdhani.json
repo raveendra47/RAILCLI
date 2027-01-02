@@ -55508,8 +55508,8 @@
       {
         "station_code": "MX",
         "station_name": "MUMBAI MAHALAKSHMI",
-        "arrival": "17:11 (Day 1)",
-        "departure": "17:11 (Day 1)",
+        "arrival": "17:12 (Day 1)",
+        "departure": "17:12 (Day 1)",
         "halt": "-",
         "distance_km": 2,
         "day": "1"
@@ -55526,8 +55526,8 @@
       {
         "station_code": "PBHD",
         "station_name": "PRABHADEVI",
-        "arrival": "17:13 (Day 1)",
-        "departure": "17:13 (Day 1)",
+        "arrival": "17:14 (Day 1)",
+        "departure": "17:14 (Day 1)",
         "halt": "-",
         "distance_km": 5,
         "day": "1"
@@ -55535,8 +55535,8 @@
       {
         "station_code": "EPR",
         "station_name": "MUMBAI ELPHINSTONE ROAD",
-        "arrival": "17:13 (Day 1)",
-        "departure": "17:13 (Day 1)",
+        "arrival": "17:15 (Day 1)",
+        "departure": "17:15 (Day 1)",
         "halt": "-",
         "distance_km": 6,
         "day": "1"
@@ -55544,8 +55544,8 @@
       {
         "station_code": "DDR",
         "station_name": "MUMBAI DADAR WEST",
-        "arrival": "17:14 (Day 1)",
-        "departure": "17:14 (Day 1)",
+        "arrival": "17:16 (Day 1)",
+        "departure": "17:16 (Day 1)",
         "halt": "-",
         "distance_km": 8,
         "day": "1"
@@ -55553,8 +55553,8 @@
       {
         "station_code": "MRU",
         "station_name": "MUMBAI MATUNGA ROAD",
-        "arrival": "17:15 (Day 1)",
-        "departure": "17:15 (Day 1)",
+        "arrival": "17:17 (Day 1)",
+        "departure": "17:17 (Day 1)",
         "halt": "-",
         "distance_km": 9,
         "day": "1"
@@ -55562,8 +55562,8 @@
       {
         "station_code": "MM",
         "station_name": "MUMBAI MAHIM JN",
-        "arrival": "17:16 (Day 1)",
-        "departure": "17:16 (Day 1)",
+        "arrival": "17:18 (Day 1)",
+        "departure": "17:18 (Day 1)",
         "halt": "-",
         "distance_km": 11,
         "day": "1"
@@ -55571,8 +55571,8 @@
       {
         "station_code": "BA",
         "station_name": "BANDRA",
-        "arrival": "17:17 (Day 1)",
-        "departure": "17:17 (Day 1)",
+        "arrival": "17:20 (Day 1)",
+        "departure": "17:20 (Day 1)",
         "halt": "-",
         "distance_km": 13,
         "day": "1"
@@ -55580,8 +55580,8 @@
       {
         "station_code": "KHAR",
         "station_name": "KHAR",
-        "arrival": "17:19 (Day 1)",
-        "departure": "17:19 (Day 1)",
+        "arrival": "17:21 (Day 1)",
+        "departure": "17:21 (Day 1)",
         "halt": "-",
         "distance_km": 14,
         "day": "1"
@@ -55589,8 +55589,8 @@
       {
         "station_code": "STC",
         "station_name": "SANTA CRUZ",
-        "arrival": "17:20 (Day 1)",
-        "departure": "17:20 (Day 1)",
+        "arrival": "17:22 (Day 1)",
+        "departure": "17:22 (Day 1)",
         "halt": "-",
         "distance_km": 16,
         "day": "1"
@@ -55598,8 +55598,8 @@
       {
         "station_code": "VLP",
         "station_name": "VILE PARLE",
-        "arrival": "17:22 (Day 1)",
-        "departure": "17:22 (Day 1)",
+        "arrival": "17:23 (Day 1)",
+        "departure": "17:23 (Day 1)",
         "halt": "-",
         "distance_km": 17,
         "day": "1"
@@ -55607,8 +55607,8 @@
       {
         "station_code": "ADH",
         "station_name": "ANDHERI",
-        "arrival": "17:24 (Day 1)",
-        "departure": "17:24 (Day 1)",
+        "arrival": "17:25 (Day 1)",
+        "departure": "17:25 (Day 1)",
         "halt": "-",
         "distance_km": 19,
         "day": "1"
@@ -55625,8 +55625,8 @@
       {
         "station_code": "RMAR",
         "station_name": "RAM MANDIR OSHIWARA",
-        "arrival": "17:28 (Day 1)",
-        "departure": "17:28 (Day 1)",
+        "arrival": "17:27 (Day 1)",
+        "departure": "17:27 (Day 1)",
         "halt": "-",
         "distance_km": 22,
         "day": "1"
@@ -55634,8 +55634,8 @@
       {
         "station_code": "GMN",
         "station_name": "GOREGAON",
-        "arrival": "17:29 (Day 1)",
-        "departure": "17:29 (Day 1)",
+        "arrival": "17:28 (Day 1)",
+        "departure": "17:28 (Day 1)",
         "halt": "-",
         "distance_km": 24,
         "day": "1"
@@ -55643,8 +55643,8 @@
       {
         "station_code": "MDD",
         "station_name": "MALAD",
-        "arrival": "17:31 (Day 1)",
-        "departure": "17:31 (Day 1)",
+        "arrival": "17:29 (Day 1)",
+        "departure": "17:29 (Day 1)",
         "halt": "-",
         "distance_km": 25,
         "day": "1"
@@ -55652,8 +55652,8 @@
       {
         "station_code": "KILE",
         "station_name": "KANDIVLI",
-        "arrival": "17:33 (Day 1)",
-        "departure": "17:33 (Day 1)",
+        "arrival": "17:31 (Day 1)",
+        "departure": "17:31 (Day 1)",
         "halt": "-",
         "distance_km": 27,
         "day": "1"
@@ -55661,8 +55661,8 @@
       {
         "station_code": "KDKC",
         "station_name": "KANDIVLI EMU SHED",
-        "arrival": "17:34 (Day 1)",
-        "departure": "17:34 (Day 1)",
+        "arrival": "17:31 (Day 1)",
+        "departure": "17:31 (Day 1)",
         "halt": "-",
         "distance_km": 28,
         "day": "1"
@@ -55670,8 +55670,8 @@
       {
         "station_code": "BVI",
         "station_name": "BORIVALI",
-        "arrival": "17:38 (Day 1)",
-        "departure": "17:40 (Day 1)",
+        "arrival": "17:33 (Day 1)",
+        "departure": "17:35 (Day 1)",
         "halt": "-",
         "distance_km": 30,
         "day": "1"
@@ -55877,10 +55877,10 @@
       {
         "station_code": "VAPI",
         "station_name": "VAPI",
-        "arrival": "18:53 (Day 1)",
-        "departure": "18:55 (Day 1)",
+        "arrival": "18:55 (Day 1)",
+        "departure": "18:57 (Day 1)",
         "halt": "-",
-        "distance_km": 170,
+        "distance_km": 168,
         "day": "1"
       },
       {
@@ -55922,8 +55922,8 @@
       {
         "station_code": "BL",
         "station_name": "VALSAD",
-        "arrival": "19:13 (Day 1)",
-        "departure": "19:15 (Day 1)",
+        "arrival": "19:17 (Day 1)",
+        "departure": "19:19 (Day 1)",
         "halt": "-",
         "distance_km": 194,
         "day": "1"
@@ -56276,7 +56276,7 @@
         "arrival": "21:44 (Day 1)",
         "departure": "21:54 (Day 1)",
         "halt": "-",
-        "distance_km": 392,
+        "distance_km": 393,
         "day": "1"
       },
       {
@@ -56645,7 +56645,7 @@
         "arrival": "01:13 (Day 2)",
         "departure": "01:15 (Day 2)",
         "halt": "-",
-        "distance_km": 653,
+        "distance_km": 654,
         "day": "2"
       },
       {
@@ -57113,7 +57113,7 @@
         "arrival": "05:23 (Day 2)",
         "departure": "05:25 (Day 2)",
         "halt": "-",
-        "distance_km": 1027,
+        "distance_km": 1028,
         "day": "2"
       },
       {
@@ -57581,7 +57581,7 @@
         "arrival": "09:43 (Day 2)",
         "departure": "-",
         "halt": "-",
-        "distance_km": 1377,
+        "distance_km": 1378,
         "day": "2"
       }
     ],
@@ -57608,7 +57608,7 @@
     "train_name": "AG KRANTI RJDHN",
     "origin": "H NIZAMUDDIN",
     "destination": "MUMBAI CENTRAL",
-    "total_stations": 96,
+    "total_stations": 97,
     "route": [
       {
         "station_code": "NZM",
@@ -58093,7 +58093,16 @@
         "arrival": "01:05 (Day 2)",
         "departure": "01:07 (Day 2)",
         "halt": "-",
-        "distance_km": 724,
+        "distance_km": 725,
+        "day": "2"
+      },
+      {
+        "station_code": "DHD",
+        "station_name": "DAHOD",
+        "arrival": "02:31 (Day 2)",
+        "departure": "02:33 (Day 2)",
+        "halt": "-",
+        "distance_km": 839,
         "day": "2"
       },
       {
@@ -58243,17 +58252,17 @@
       {
         "station_code": "BL",
         "station_name": "VALSAD",
-        "arrival": "07:03 (Day 2)",
-        "departure": "07:05 (Day 2)",
+        "arrival": "07:10 (Day 2)",
+        "departure": "07:12 (Day 2)",
         "halt": "-",
-        "distance_km": 1183,
+        "distance_km": 1184,
         "day": "2"
       },
       {
         "station_code": "ATUL",
         "station_name": "ATUL",
-        "arrival": "07:10 (Day 2)",
-        "departure": "07:10 (Day 2)",
+        "arrival": "07:15 (Day 2)",
+        "departure": "07:15 (Day 2)",
         "halt": "-",
         "distance_km": 1188,
         "day": "2"
@@ -58261,8 +58270,8 @@
       {
         "station_code": "PAD",
         "station_name": "PARDI",
-        "arrival": "07:13 (Day 2)",
-        "departure": "07:13 (Day 2)",
+        "arrival": "07:18 (Day 2)",
+        "departure": "07:18 (Day 2)",
         "halt": "-",
         "distance_km": 1193,
         "day": "2"
@@ -58270,8 +58279,8 @@
       {
         "station_code": "UVD",
         "station_name": "UDVADA",
-        "arrival": "07:17 (Day 2)",
-        "departure": "07:17 (Day 2)",
+        "arrival": "07:20 (Day 2)",
+        "departure": "07:20 (Day 2)",
         "halt": "-",
         "distance_km": 1197,
         "day": "2"
@@ -58279,8 +58288,8 @@
       {
         "station_code": "BAGD",
         "station_name": "BAGWADA",
-        "arrival": "07:19 (Day 2)",
-        "departure": "07:19 (Day 2)",
+        "arrival": "07:24 (Day 2)",
+        "departure": "07:24 (Day 2)",
         "halt": "-",
         "distance_km": 1202,
         "day": "2"
@@ -58288,19 +58297,19 @@
       {
         "station_code": "VAPI",
         "station_name": "VAPI",
-        "arrival": "07:23 (Day 2)",
-        "departure": "07:25 (Day 2)",
+        "arrival": "07:29 (Day 2)",
+        "departure": "07:31 (Day 2)",
         "halt": "-",
-        "distance_km": 1207,
+        "distance_km": 1210,
         "day": "2"
       },
       {
         "station_code": "BVI",
         "station_name": "BORIVALI",
-        "arrival": "09:08 (Day 2)",
-        "departure": "09:10 (Day 2)",
+        "arrival": "09:10 (Day 2)",
+        "departure": "09:12 (Day 2)",
         "halt": "-",
-        "distance_km": 1347,
+        "distance_km": 1349,
         "day": "2"
       },
       {
@@ -58471,7 +58480,7 @@
         "arrival": "10:05 (Day 2)",
         "departure": "-",
         "halt": "-",
-        "distance_km": 1377,
+        "distance_km": 1378,
         "day": "2"
       }
     ],
@@ -58785,7 +58794,7 @@
         "arrival": "21:05 (Day 1)",
         "departure": "21:07 (Day 1)",
         "halt": "-",
-        "distance_km": 128,
+        "distance_km": 130,
         "day": "1"
       },
       {
@@ -58857,7 +58866,7 @@
         "arrival": "21:38 (Day 1)",
         "departure": "21:45 (Day 1)",
         "halt": "-",
-        "distance_km": 181,
+        "distance_km": 182,
         "day": "1"
       },
       {
@@ -58983,7 +58992,7 @@
         "arrival": "22:50 (Day 1)",
         "departure": "22:52 (Day 1)",
         "halt": "-",
-        "distance_km": 280,
+        "distance_km": 281,
         "day": "1"
       },
       {
@@ -59253,7 +59262,7 @@
         "arrival": "01:05 (Day 2)",
         "departure": "01:10 (Day 2)",
         "halt": "-",
-        "distance_km": 486,
+        "distance_km": 487,
         "day": "2"
       },
       {
@@ -59460,7 +59469,7 @@
         "arrival": "02:40 (Day 2)",
         "departure": "02:50 (Day 2)",
         "halt": "-",
-        "distance_km": 621,
+        "distance_km": 622,
         "day": "2"
       },
       {
@@ -59847,7 +59856,7 @@
         "arrival": "06:24 (Day 2)",
         "departure": "06:26 (Day 2)",
         "halt": "-",
-        "distance_km": 897,
+        "distance_km": 899,
         "day": "2"
       },
       {
@@ -59901,7 +59910,7 @@
         "arrival": "06:40 (Day 2)",
         "departure": "06:42 (Day 2)",
         "halt": "-",
-        "distance_km": 914,
+        "distance_km": 916,
         "day": "2"
       },
       {
@@ -59964,7 +59973,7 @@
         "arrival": "07:30 (Day 2)",
         "departure": "-",
         "halt": "-",
-        "distance_km": 929,
+        "distance_km": 931,
         "day": "2"
       }
     ],
@@ -60053,7 +60062,7 @@
         "arrival": "20:23 (Day 1)",
         "departure": "20:25 (Day 1)",
         "halt": "-",
-        "distance_km": 16,
+        "distance_km": 15,
         "day": "1"
       },
       {
@@ -60701,7 +60710,7 @@
         "arrival": "01:35 (Day 2)",
         "departure": "01:40 (Day 2)",
         "halt": "-",
-        "distance_km": 443,
+        "distance_km": 444,
         "day": "2"
       },
       {
@@ -61097,7 +61106,7 @@
         "arrival": "04:53 (Day 2)",
         "departure": "05:00 (Day 2)",
         "halt": "-",
-        "distance_km": 748,
+        "distance_km": 749,
         "day": "2"
       },
       {
@@ -61166,8 +61175,8 @@
       {
         "station_code": "PNU",
         "station_name": "PALANPUR JN",
-        "arrival": "05:50 (Day 2)",
-        "departure": "05:52 (Day 2)",
+        "arrival": "05:58 (Day 2)",
+        "departure": "06:00 (Day 2)",
         "halt": "-",
         "distance_km": 801,
         "day": "2"
@@ -61175,8 +61184,8 @@
       {
         "station_code": "UM",
         "station_name": "UMARDASHI",
-        "arrival": "05:58 (Day 2)",
-        "departure": "05:58 (Day 2)",
+        "arrival": "06:05 (Day 2)",
+        "departure": "06:05 (Day 2)",
         "halt": "-",
         "distance_km": 808,
         "day": "2"
@@ -61184,8 +61193,8 @@
       {
         "station_code": "CHP",
         "station_name": "CHHAPI",
-        "arrival": "06:03 (Day 2)",
-        "departure": "06:03 (Day 2)",
+        "arrival": "06:10 (Day 2)",
+        "departure": "06:10 (Day 2)",
         "halt": "-",
         "distance_km": 815,
         "day": "2"
@@ -61193,8 +61202,8 @@
       {
         "station_code": "DRW",
         "station_name": "DHAREWADA",
-        "arrival": "06:09 (Day 2)",
-        "departure": "06:09 (Day 2)",
+        "arrival": "06:16 (Day 2)",
+        "departure": "06:16 (Day 2)",
         "halt": "-",
         "distance_km": 823,
         "day": "2"
@@ -61202,8 +61211,8 @@
       {
         "station_code": "SID",
         "station_name": "SIDDHPUR",
-        "arrival": "06:12 (Day 2)",
-        "departure": "06:12 (Day 2)",
+        "arrival": "06:21 (Day 2)",
+        "departure": "06:21 (Day 2)",
         "halt": "-",
         "distance_km": 830,
         "day": "2"
@@ -61211,8 +61220,8 @@
       {
         "station_code": "KMLI",
         "station_name": "KAMLI",
-        "arrival": "06:16 (Day 2)",
-        "departure": "06:16 (Day 2)",
+        "arrival": "06:26 (Day 2)",
+        "departure": "06:26 (Day 2)",
         "halt": "-",
         "distance_km": 837,
         "day": "2"
@@ -61220,8 +61229,8 @@
       {
         "station_code": "UJA",
         "station_name": "UNJHA",
-        "arrival": "06:21 (Day 2)",
-        "departure": "06:21 (Day 2)",
+        "arrival": "06:31 (Day 2)",
+        "departure": "06:31 (Day 2)",
         "halt": "-",
         "distance_km": 844,
         "day": "2"
@@ -61229,8 +61238,8 @@
       {
         "station_code": "UAR",
         "station_name": "UNAWA AITHOR",
-        "arrival": "06:24 (Day 2)",
-        "departure": "06:24 (Day 2)",
+        "arrival": "06:37 (Day 2)",
+        "departure": "06:37 (Day 2)",
         "halt": "-",
         "distance_km": 852,
         "day": "2"
@@ -61238,8 +61247,8 @@
       {
         "station_code": "BHU",
         "station_name": "BHANDU MOTIDAU",
-        "arrival": "06:28 (Day 2)",
-        "departure": "06:28 (Day 2)",
+        "arrival": "06:42 (Day 2)",
+        "departure": "06:42 (Day 2)",
         "halt": "-",
         "distance_km": 859,
         "day": "2"
@@ -61247,17 +61256,17 @@
       {
         "station_code": "MSH",
         "station_name": "MAHESANA JN",
-        "arrival": "06:38 (Day 2)",
-        "departure": "06:40 (Day 2)",
+        "arrival": "06:48 (Day 2)",
+        "departure": "06:50 (Day 2)",
         "halt": "-",
-        "distance_km": 866,
+        "distance_km": 868,
         "day": "2"
       },
       {
         "station_code": "SXS",
         "station_name": "SHOBHASAN",
-        "arrival": "06:49 (Day 2)",
-        "departure": "06:49 (Day 2)",
+        "arrival": "06:51 (Day 2)",
+        "departure": "06:51 (Day 2)",
         "halt": "-",
         "distance_km": 869,
         "day": "2"
@@ -61265,8 +61274,8 @@
       {
         "station_code": "JDN",
         "station_name": "JAGUDAN",
-        "arrival": "06:52 (Day 2)",
-        "departure": "06:52 (Day 2)",
+        "arrival": "06:55 (Day 2)",
+        "departure": "06:55 (Day 2)",
         "halt": "-",
         "distance_km": 872,
         "day": "2"
@@ -61274,8 +61283,8 @@
       {
         "station_code": "JDNM",
         "station_name": "JAGUDAN",
-        "arrival": "06:52 (Day 2)",
-        "departure": "06:52 (Day 2)",
+        "arrival": "06:58 (Day 2)",
+        "departure": "06:58 (Day 2)",
         "halt": "-",
         "distance_km": 875,
         "day": "2"
@@ -61283,8 +61292,8 @@
       {
         "station_code": "UMN",
         "station_name": "AMBLIYASAN",
-        "arrival": "07:04 (Day 2)",
-        "departure": "07:04 (Day 2)",
+        "arrival": "07:01 (Day 2)",
+        "departure": "07:01 (Day 2)",
         "halt": "-",
         "distance_km": 877,
         "day": "2"
@@ -61292,8 +61301,8 @@
       {
         "station_code": "KYSB",
         "station_name": "KAIYAL SEDHAVI",
-        "arrival": "07:07 (Day 2)",
-        "departure": "07:07 (Day 2)",
+        "arrival": "07:04 (Day 2)",
+        "departure": "07:04 (Day 2)",
         "halt": "-",
         "distance_km": 880,
         "day": "2"
@@ -61301,8 +61310,8 @@
       {
         "station_code": "KYSD",
         "station_name": "KAIYAL SEDHAVI",
-        "arrival": "07:07 (Day 2)",
-        "departure": "07:07 (Day 2)",
+        "arrival": "07:08 (Day 2)",
+        "departure": "07:08 (Day 2)",
         "halt": "-",
         "distance_km": 883,
         "day": "2"
@@ -61328,8 +61337,8 @@
       {
         "station_code": "GUS",
         "station_name": "GHUMASAN",
-        "arrival": "07:15 (Day 2)",
-        "departure": "07:15 (Day 2)",
+        "arrival": "07:19 (Day 2)",
+        "departure": "07:19 (Day 2)",
         "halt": "-",
         "distance_km": 892,
         "day": "2"
@@ -61337,8 +61346,8 @@
       {
         "station_code": "JUL",
         "station_name": "JHULASAN",
-        "arrival": "07:23 (Day 2)",
-        "departure": "07:23 (Day 2)",
+        "arrival": "07:22 (Day 2)",
+        "departure": "07:22 (Day 2)",
         "halt": "-",
         "distance_km": 895,
         "day": "2"
@@ -61355,8 +61364,8 @@
       {
         "station_code": "PNSR",
         "station_name": "PANSAR BG",
-        "arrival": "07:26 (Day 2)",
-        "departure": "07:26 (Day 2)",
+        "arrival": "07:28 (Day 2)",
+        "departure": "07:28 (Day 2)",
         "halt": "-",
         "distance_km": 900,
         "day": "2"
@@ -61364,8 +61373,8 @@
       {
         "station_code": "EN",
         "station_name": "ISAND",
-        "arrival": "07:28 (Day 2)",
-        "departure": "07:28 (Day 2)",
+        "arrival": "07:32 (Day 2)",
+        "departure": "07:32 (Day 2)",
         "halt": "-",
         "distance_km": 903,
         "day": "2"
@@ -61373,8 +61382,8 @@
       {
         "station_code": "ENBG",
         "station_name": "ISAND BG",
-        "arrival": "07:29 (Day 2)",
-        "departure": "07:29 (Day 2)",
+        "arrival": "07:35 (Day 2)",
+        "departure": "07:35 (Day 2)",
         "halt": "-",
         "distance_km": 906,
         "day": "2"
@@ -61382,8 +61391,8 @@
       {
         "station_code": "KLL",
         "station_name": "KALOL JN",
-        "arrival": "07:36 (Day 2)",
-        "departure": "07:36 (Day 2)",
+        "arrival": "07:39 (Day 2)",
+        "departure": "07:39 (Day 2)",
         "halt": "-",
         "distance_km": 909,
         "day": "2"
@@ -61391,8 +61400,8 @@
       {
         "station_code": "SHRD",
         "station_name": "SAIJ SERTHA RD",
-        "arrival": "07:41 (Day 2)",
-        "departure": "07:41 (Day 2)",
+        "arrival": "07:42 (Day 2)",
+        "departure": "07:42 (Day 2)",
         "halt": "-",
         "distance_km": 912,
         "day": "2"
@@ -61400,8 +61409,8 @@
       {
         "station_code": "KHDB",
         "station_name": "KHODIYAR",
-        "arrival": "07:50 (Day 2)",
-        "departure": "07:50 (Day 2)",
+        "arrival": "07:46 (Day 2)",
+        "departure": "07:46 (Day 2)",
         "halt": "-",
         "distance_km": 915,
         "day": "2"
@@ -61409,8 +61418,8 @@
       {
         "station_code": "CDK",
         "station_name": "CHANDKHERA ROAD",
-        "arrival": "07:57 (Day 2)",
-        "departure": "07:57 (Day 2)",
+        "arrival": "07:50 (Day 2)",
+        "departure": "07:50 (Day 2)",
         "halt": "-",
         "distance_km": 918,
         "day": "2"
@@ -61418,8 +61427,8 @@
       {
         "station_code": "SBID",
         "station_name": "SABARMATI D CABIN",
-        "arrival": "07:59 (Day 2)",
-        "departure": "07:59 (Day 2)",
+        "arrival": "07:52 (Day 2)",
+        "departure": "07:52 (Day 2)",
         "halt": "-",
         "distance_km": 920,
         "day": "2"
@@ -61427,8 +61436,8 @@
       {
         "station_code": "KLRD",
         "station_name": "KALI ROAD",
-        "arrival": "08:00 (Day 2)",
-        "departure": "08:00 (Day 2)",
+        "arrival": "07:55 (Day 2)",
+        "departure": "07:55 (Day 2)",
         "halt": "-",
         "distance_km": 923,
         "day": "2"
@@ -61436,8 +61445,8 @@
       {
         "station_code": "SBI",
         "station_name": "SABARMATI JN",
-        "arrival": "08:04 (Day 2)",
-        "departure": "08:04 (Day 2)",
+        "arrival": "07:59 (Day 2)",
+        "departure": "07:59 (Day 2)",
         "halt": "-",
         "distance_km": 926,
         "day": "2"
@@ -61448,7 +61457,7 @@
         "arrival": "08:05 (Day 2)",
         "departure": "-",
         "halt": "-",
-        "distance_km": 929,
+        "distance_km": 931,
         "day": "2"
       }
     ],

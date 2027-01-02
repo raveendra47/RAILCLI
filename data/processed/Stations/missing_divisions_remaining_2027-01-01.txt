@@ -1,0 +1,202 @@
+STATIONS MISSING DIVISION - remaining after technical + invalid fills
+Generated: 2027-01-01 | Source: data/processed/stations_master.json (11116 stations)
+Total missing division: 180 | passenger: 0 | invalid: 123 | technical: 1 | foreign: 56
+By operational_category: invalid_unmatched=120, border_interchange=56, signaling=2, industrial_siding=1, technical_unmatched=1
+Format: CODE | Name | operational_category | station_type | Zone | District | State | lat,lon (if present)
+
+====================================================================================================
+SECTION: station_type=passenger (0)
+====================================================================================================
+
+====================================================================================================
+SECTION: station_type=invalid (123)
+====================================================================================================
+ABV | Ambuga | invalid_unmatched | invalid | SWR | - | -
+AMBT | Ambaltek | invalid_unmatched | invalid | SCR | - | -
+ANZ | Anattidal | invalid_unmatched | invalid | SR | - | -
+AVCD | Avcd | invalid_unmatched | invalid | NCR | - | -
+AXM | Xxx | invalid_unmatched | invalid | SR | - | -
+BCM | Buranpudi | invalid_unmatched | invalid | ECR | - | -
+BDRD | Bhadravadi | invalid_unmatched | invalid | WR | - | -
+BDSR | Bdsr | invalid_unmatched | invalid | ECOR | - | - | 22.882483,69.834298
+BLKA | Delshakarga | invalid_unmatched | invalid | SCR | - | -
+BMX | Bamankuwa | invalid_unmatched | invalid | WR | - | -
+BNPP | Banpimpla | invalid_unmatched | invalid | SCR | - | -
+BOA | Baheriya Road | invalid_unmatched | invalid | WR | - | -
+BRWN | Baherawan Halt | invalid_unmatched | invalid | NER | - | -
+BSAR | Bhaiyasar | invalid_unmatched | invalid | WR | - | -
+BTBG | Betheriaghola Halt | invalid_unmatched | invalid | ER | - | -
+BWJ | Barwadag | invalid_unmatched | invalid | SER | - | -
+BWNU | Bwnu | invalid_unmatched | invalid | - | - | -
+CBS | Chunbhati | invalid_unmatched | invalid | - | - | -
+CCHR | Chhachhar | invalid_unmatched | invalid | WR | - | -
+CDO | Chandipur Bh | signaling | invalid | ER | - | -
+CHBJ | Channai Brijala | invalid_unmatched | invalid | NWR | - | -
+CHPU | Chuttakpuri | invalid_unmatched | invalid | - | - | -
+CKY | Chakra | invalid_unmatched | invalid | NER | - | -
+CRNM | Crnm | invalid_unmatched | invalid | CR | - | -
+DM | Dimow | invalid_unmatched | invalid | - | - | -
+DQH | Daula Kot Bhai | invalid_unmatched | invalid | NR | - | -
+DRMT | Dhrumath | invalid_unmatched | invalid | WR | - | -
+DTD | Dasalwada A Rd | invalid_unmatched | invalid | WR | - | -
+DUV | Dunggarpur Qury | invalid_unmatched | invalid | WR | - | -
+DUY | Dumiyani | invalid_unmatched | invalid | WR | - | -
+DW | Dw | invalid_unmatched | invalid | CR | - | -
+FGN | Fagunagaon | invalid_unmatched | invalid | - | - | -
+FRK | Phaphara Kund | invalid_unmatched | invalid | ECR | - | -
+FRN | Fareni | invalid_unmatched | invalid | WR | - | -
+GBY | Guabari | invalid_unmatched | invalid | - | - | -
+GDF | Ganidham | invalid_unmatched | invalid | ER | - | -
+GKJ2 | Gkj2 | invalid_unmatched | invalid | - | 0 | Assam
+GNTP | Gntp | invalid_unmatched | invalid | - | - | -
+GQR | Gopal Road | invalid_unmatched | invalid | WCR | - | -
+GTH | Ghanta | invalid_unmatched | invalid | WR | - | -
+GUP2 | Gup2 | invalid_unmatched | invalid | - | 0 | Assam
+GWE | Ghotgewadi | invalid_unmatched | invalid | SWR | - | -
+HBZ | Heslabera | invalid_unmatched | invalid | SER | - | -
+HKRH | Hatkatora Halt | invalid_unmatched | invalid | ER | - | -
+HNGL | Hangarahalli Ha | invalid_unmatched | invalid | SWR | - | -
+HRKR | Hridayapur Kura | invalid_unmatched | invalid | NR | - | -
+IVI | Itlamvaripalli | invalid_unmatched | invalid | SCR | - | -
+JAHR | Jageshwar | invalid_unmatched | invalid | SCR | - | -
+JASR | Jaloda Shajapur | invalid_unmatched | invalid | WCR | - | -
+JHAR | Jhar | invalid_unmatched | invalid | WR | - | -
+K | Block Hut K | signaling | invalid | NCR | - | -
+KAS | Kankret | invalid_unmatched | invalid | NCR | - | -
+KFG | Khorabar | invalid_unmatched | invalid | NER | - | -
+KGWD | Kagwad | invalid_unmatched | invalid | WR | - | -
+KHDA | Khandia | invalid_unmatched | invalid | WR | - | -
+KHMP | Khempur | invalid_unmatched | invalid | - | - | -
+KHRT | Karhauta | invalid_unmatched | invalid | NWR | - | -
+KJNY | Khajpur Naya | invalid_unmatched | invalid | NWR | - | -
+KLNG | Klng | invalid_unmatched | invalid | CR | - | -
+KNHL | Kantenahalli | invalid_unmatched | invalid | SWR | - | -
+KPHR | Khallipur | invalid_unmatched | invalid | NWR | - | -
+KPPH | Kushalpura Harnaha Halt | invalid_unmatched | invalid | ECR | - | -
+KSLP | Kushalpura | invalid_unmatched | invalid | NWR | - | -
+KTVR | Kautavari Agrm | invalid_unmatched | invalid | SCR | - | -
+KWDH | Kuwandih | invalid_unmatched | invalid | NER | - | -
+KWG | Kawargaon | invalid_unmatched | invalid | ECOR | - | -
+KXC | Kagmal | invalid_unmatched | invalid | NWR | - | -
+KYDH | Kyadi | invalid_unmatched | invalid | SECR | - | -
+LGP | Lingojipallie | invalid_unmatched | invalid | SCR | - | -
+LMTD | Latemda | invalid_unmatched | invalid | SER | - | -
+LU | Lavara | invalid_unmatched | invalid | SCR | - | -
+MAW | Machai Siding | industrial_siding | invalid | - | - | -
+MCE | Mochia | invalid_unmatched | invalid | - | - | - | 24.969252,88.215553
+MNGP | Manhgupur | invalid_unmatched | invalid | NER | - | -
+MONE | Mone | invalid_unmatched | invalid | SWR | - | -
+MZNC | Mznc | invalid_unmatched | invalid | CR | - | -
+NAR | Nar | invalid_unmatched | invalid | - | - | -
+NCBD2 | Ncbd2 | invalid_unmatched | invalid | - | - | -
+NGBG | New Ganga Bridge | invalid_unmatched | invalid | NR | - | -
+NKZ | Nayakanali | invalid_unmatched | invalid | ECR | - | -
+NLO | Xxx | invalid_unmatched | invalid | NWR | - | -
+NMI | Nemathathanpati | invalid_unmatched | invalid | SR | - | -
+NT | Nathpura | invalid_unmatched | invalid | WR | - | -
+PAKM | Panahkulam | invalid_unmatched | invalid | SR | - | -
+PJW | Phaujuwala | invalid_unmatched | invalid | NWR | - | -
+POJ | Punoti | invalid_unmatched | invalid | SCR | - | -
+PRPT | Prshtampatnam | invalid_unmatched | invalid | SCR | - | -
+RCPH | Ram Chandra Pur | invalid_unmatched | invalid | SCR | - | -
+RMUA | Rampur | invalid_unmatched | invalid | NER | - | -
+RNZ | Ramnagar Road | invalid_unmatched | invalid | NR | - | -
+RRR | Rajarampur Halt | invalid_unmatched | invalid | NCR | - | -
+RVSD | Rvsd | invalid_unmatched | invalid | ECR | - | -
+RYSI | Xxx | invalid_unmatched | invalid | - | Raigad | Maharashtra
+SGH | Sgh | invalid_unmatched | invalid | SER | - | -
+SIX | Sidheswar | invalid_unmatched | invalid | SCR | - | -
+SNGI | Singhnali | invalid_unmatched | invalid | WR | - | -
+SNND | Snnd | invalid_unmatched | invalid | KR | - | -
+SOTE | Sutarpete Halt | invalid_unmatched | invalid | SR | - | -
+SPNR | Sriramnagar | invalid_unmatched | invalid | SCR | - | -
+SSDP | Xxx | invalid_unmatched | invalid | - | Vikarabad | Telangana
+SSNG | Shri Sharada Na | invalid_unmatched | invalid | SWR | - | -
+STAR | Satar Halt | invalid_unmatched | invalid | - | - | -
+STDA | Satarda | invalid_unmatched | invalid | KR | - | -
+SURH | Sukhra | invalid_unmatched | invalid | ECR | - | -
+SVRY | Savri | invalid_unmatched | invalid | SCR | - | -
+SWZ | Siora | invalid_unmatched | invalid | WCR | - | -
+THH | Thana Halt | invalid_unmatched | invalid | SECR | - | -
+TIKE | Tikoree | invalid_unmatched | invalid | WCR | - | -
+TMJ | Tamara Kulam | invalid_unmatched | invalid | SR | - | -
+TMM | Tambadmal | invalid_unmatched | invalid | CR | - | -
+TNB | Tnb | invalid_unmatched | invalid | ECOR | - | -
+TNWR | Tonkarwar | invalid_unmatched | invalid | NWR | - | -
+TPMP | Tippampatti | invalid_unmatched | invalid | SR | - | -
+TRTH | Tirth | invalid_unmatched | invalid | WCR | - | -
+TSM | Traisamadh | invalid_unmatched | invalid | WR | - | -
+TVD | Tvd | invalid_unmatched | invalid | KR | - | -
+VHU | Vhu | invalid_unmatched | invalid | - | - | -
+VJC | Vijayanagara Co | invalid_unmatched | invalid | SWR | - | -
+VPM | Vaithillngapuram | invalid_unmatched | invalid | SR | - | -
+WAD | Wadali | invalid_unmatched | invalid | WR | - | -
+WPH | West Point Halt | invalid_unmatched | invalid | - | - | -
+YMP | Yerrampalli | invalid_unmatched | invalid | SWR | - | -
+ZAR | Jharola | invalid_unmatched | invalid | WR | - | -
+
+====================================================================================================
+SECTION: station_type=technical (1)
+====================================================================================================
+XXXX | Bpt Station | technical_unmatched | technical | - | - | -
+
+====================================================================================================
+SECTION: station_type=foreign (56)
+====================================================================================================
+ADG | Alamdanga | border_interchange | foreign | BR | - | -
+BEN | Benepole | border_interchange | foreign | BR | - | -
+BEZ | Bejerdanga | border_interchange | foreign | BR | - | -
+BOO | Bhangura | border_interchange | foreign | BR | - | -
+BRBE | Boral Bridge | border_interchange | foreign | BR | - | -
+BYM | Bheramara Jn | border_interchange | foreign | BR | - | -
+CGT | Chengutia | border_interchange | foreign | BR | - | -
+CMO | Chatmohar | border_interchange | foreign | BR | - | -
+CO | Chuadanga | border_interchange | foreign | BR | - | -
+DABB | Dhaka Bimanbandar | border_interchange | foreign | BR | - | -
+DACT | Dhaka Cantt | border_interchange | foreign | BR | - | -
+DAKA | Dhaka | border_interchange | foreign | - | - | - | 26.676008,85.177646
+DHCA | Dhaka Cantt | border_interchange | foreign | BR | - | - | 23.815527,90.410617
+DIS | Dilpasar Road | border_interchange | foreign | BR | - | -
+DRM | Dhirasram | border_interchange | foreign | BR | - | -
+DRSA | Darsana | border_interchange | foreign | BR | - | -
+DSN | Darsana | border_interchange | foreign | - | - | - | 23.523411,88.795843
+DSNB | Darsana Border | border_interchange | foreign | BR | - | - | 23.815500,90.410600
+DSNJ | Darsana Jn Cabin | border_interchange | foreign | BR | - | -
+DT | Daulatpur | border_interchange | foreign | BR | - | -
+DTZ | Daulatpur College | border_interchange | foreign | BR | - | -
+GAK | Guakhra | border_interchange | foreign | BR | - | -
+GBJ | Golbathan | border_interchange | foreign | BR | - | -
+GFB | Gofurabad | border_interchange | foreign | BR | - | -
+HS | Halsa | border_interchange | foreign | BR | - | -
+ISD | Ishwardi Jn | border_interchange | foreign | - | - | -
+JCG | Jhikargaccha | border_interchange | foreign | BR | - | -
+JESR | Jessore | border_interchange | foreign | BR | - | -
+JKDN | Janakpur Dham | border_interchange | foreign | - | - | Nepal
+JOI | Jamtoil Jn | border_interchange | foreign | BR | - | -
+JRP | Joyrampur | border_interchange | foreign | BR | - | -
+JS | Jessore Jn | border_interchange | foreign | - | - | -
+JYR | Joydebpur | border_interchange | foreign | BR | - | -
+KLNB | Khulna Jn | border_interchange | foreign | - | - | -
+KLNJ | Khulna Jn Cabin | border_interchange | foreign | BR | - | -
+LMR | Lahari Mohanpur | border_interchange | foreign | BR | - | -
+MHRA | Mohera | border_interchange | foreign | BR | - | -
+MIP | Mirpur | border_interchange | foreign | BR | - | -
+MOCK | Mauchak | border_interchange | foreign | BR | - | -
+MODI | Muladuli | border_interchange | foreign | BR | - | -
+MRZP | Mirzapur Bangladesh | border_interchange | foreign | BR | - | -
+MSG | Munshiganj | border_interchange | foreign | BR | - | -
+MZRA | Majhgram | border_interchange | foreign | BR | - | -
+NAP | Noapara | border_interchange | foreign | BR | - | -
+NBN | Navaron | border_interchange | foreign | BR | - | - | 23.055610,88.994496
+PDB | Poradoho Jn | border_interchange | foreign | BR | - | -
+PEY | Pakshi | border_interchange | foreign | BR | - | -
+PLZ | Phultala | border_interchange | foreign | BR | - | -
+RDA | Rupdia | border_interchange | foreign | BR | - | -
+RIP | Rohanpur | border_interchange | foreign | BR | - | -
+SGN | Singia | border_interchange | foreign | BR | - | -
+SMA | Shahid Monsur Ali | border_interchange | foreign | BR | - | -
+SOV | Salop | border_interchange | foreign | BR | - | -
+TAGL | Tangail | border_interchange | foreign | BR | - | -
+TGI | Tongi | border_interchange | foreign | BR | - | -
+ULP | Ullapara | border_interchange | foreign | BR | - | -
+

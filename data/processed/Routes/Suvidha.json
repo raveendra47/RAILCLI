@@ -15209,9 +15209,9 @@
     "run_days": [
       "Mon"
     ],
+    "zone_code": "WR",
     "return_train": "09166",
     "train_status": "ACTIVE",
-    "zone_code": "WR",
     "zone_source": "origin_station"
   },
   "09167": {

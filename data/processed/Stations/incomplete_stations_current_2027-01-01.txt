@@ -1,0 +1,1328 @@
+INCOMPLETE STATIONS - Railways master (stations_master.json)
+Generated: 2027-01-01 | Source: data/processed/stations_master.json (11116 stations)
+Incomplete = missing any of: coordinates, district, state, zone, division
+Passenger incomplete: 549 | Non-passenger incomplete: 715 | TOTAL: 1264
+
+====================================================================================================
+SECTION 1: PASSENGER INCOMPLETE (549) - search these
+Format: CODE | Name | missing: ... | District | State | Zone | Division | lat,lon (if present)
+====================================================================================================
+
+--- missing: coordinates (507) ---
+AAV | Ambav | missing: coordinates | Kheda | Gujarat | WR | VADODARA
+ABM | Ambapuram | missing: coordinates | Krishna | Andhra Pradesh | SCR | GUNTUR
+ABT | Ambagarattur | missing: coordinates | Karaikal | Puduchery | SR | TRICHY
+ACCI | Adichunchanagiri Halt | missing: coordinates | Mandya | Karnataka | SWR | BANGALORE CITY
+ACV | Achchuntanvayal | missing: coordinates | Ramanathapuram | Tamil Nadu | SR | MADURAI
+ADLP | Adalpur Halt | missing: coordinates | Darbhanga | Bihar | ER | MALDA TOWN
+ADP | Ahmadpur Jn | missing: coordinates | Birbhum | West Bengal | ER | HOWRAH
+ADRL | Adderley | missing: coordinates | Nilgiris | Tamil Nadu | SR | Salem
+AGSN | Agasan | missing: coordinates | Thane | Maharashtra | CR | MUMBAI
+AIAP | Amari Adalpur | missing: coordinates | Munger | Bihar | ER | MALDA
+AKSP | Anksapur | missing: coordinates | Nizamabad | Telangana | SCR | Secunderabad
+ALE | Amletha | missing: coordinates | Narmada | Gujarat | WR | Vadodara
+ALI | Alai | missing: coordinates | Nagaur | Rajasthan | NWR | JODHPUR
+ALQ | Aulant | missing: coordinates | Rewari | Haryana | NWR | JAIPUR
+AMN | Amin | missing: coordinates | Kurukshetra | Haryana | NR | DELHI
+ANKI | Anakhi | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+ANL | Antroli | missing: coordinates | Vadodara | Gujarat | WR | Vadodara
+ANLG | Aman Lodge | missing: coordinates | Raigad | Maharashtra | CR | MUMBAI
+ANW | Anawal | missing: coordinates | Navsari | Gujarat | WR | MUMBAI CENTRAL
+AQM | Adaikalapuram | missing: coordinates | Thoothukkudi | Tamil Nadu | SR | MADURAI
+ARGI | Arangi | missing: coordinates | Gumla | Jharkhand | ECR | RANCHI
+ASW | Harsawa | missing: coordinates | Sikar | Rajasthan | NWR | JAIPUR
+AVH | Avidha | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+AWZ | Ahiwara | missing: coordinates | Durg | Chhatisgarh | SECR | RAIPUR
+AYS | Adharsatra | missing: coordinates | Golaghat | Assam | NFR | Tinsukia
+BAG | Bagasara | missing: coordinates | Amreli | Gujarat | WR | BHAVNAGAR
+BASA | Banosa | missing: coordinates | Amravati | Maharashtra | CR | BHUSAWAL
+BATS | Bhatsar | missing: coordinates | Mahesana | Gujarat | WR | AHMEDABAD
+BBNH | Bedra Bommanahalli | missing: coordinates | Chitradurga | Karnataka | SWR | MYSORE
+BCHR | Bachar | missing: coordinates | Vadodara | Gujarat | WR | VADODARA
+BCO | Bhachau | missing: coordinates | Kutch | Gujarat | WR | AHMEDABAD
+BELG | Beliaghata Cross Sliding | missing: coordinates | Howrah | West Bengal | ER | SEALDAH
+BF | Bagetar | missing: coordinates | Dima Hasao | Assam | NFR | LUMDING
+BFB | Bihubar | missing: coordinates | Sivasagar | Assam | NFR | TINSUKIA
+BHAE | Bhadreshwar Gha | missing: coordinates | Hooghly | West Bengal | ER | Howrah
+BHOJ | Bhoj Padra | missing: coordinates | Vadodara | Gujarat | WR | Vadodara
+BHRD | Baghara Raod | missing: coordinates | Pratapgarh | Uttar Pradesh | SER | LUCKNOW
+BHVP | Bhavpura | missing: coordinates | Morbi | Gujarat | WR | Rajkot
+BIGN | Baigani | missing: coordinates | Darbhanga | Bihar | ECR | SAMASTIPUR
+BII | Boridra | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+BIU | Bidupur | missing: coordinates | Vaishali | Bihar | ECR | SONPUR
+BKHP | Bhikhampur | missing: coordinates | Lakhimpur Kheri | Uttar Pradesh | NER | LUCKNOW
+BKV | Bendikonda | missing: coordinates | Srikakulam | Andhra Pradesh | ECOR | WALTAIR
+BLGJ | Belanganj | missing: coordinates | Agra | Uttar Pradesh | NCR | AGRA
+BLOR | Bilaspur Road | missing: coordinates | Rampur | Uttar Pradesh | NER | Izzatnagar
+BNAP | Baniapur Halt | missing: coordinates | Saran | Bihar | NER | BANARAS
+BNJH | Baranjh | missing: coordinates | Narsinghpur | Madhya Pradesh | WCR | JABALPUR
+BNKR | Banka Road | missing: coordinates | Banka | Bihar | ER | Malda Town
+BNPA | Baniapur Halt | missing: coordinates | Mau | Uttar Pradesh | NER | BANARAS
+BNPL | Bondapalle | missing: coordinates | Vizianagaram | Andhra Pradesh | ECOR | WALTAIR
+BNUD | Bhanvad | missing: coordinates | Devbhoomi Dwarka | Gujarat | WR | RAJKOT
+BOX | Bhojasar | missing: coordinates | Jhunjhunu | Rajasthan | NWR | JAIPUR
+BPJ | Bara Hapjan | missing: coordinates | Tinsukia | Assam | NFR | TINSUKIA
+BQK | Bankura | missing: coordinates | Bankura | West Bengal | SER | ADRA
+BRBY | Barahibari | missing: coordinates | Sivasagar | Assam | NFR | TINSUKIA
+BRCA | Bhiti Rawat (Chkia G) | missing: coordinates | Gorakhpur | Uttar Pradesh | NER | BANARAS
+BRTL | Bharthali | missing: coordinates | Vadodara | Gujarat | WR | VADODARA
+BSGE | Baskotwa | missing: coordinates | Gaya | Bihar | ECR | DANAPUR
+BSLR | Besroli | missing: coordinates | Nagaur | Rajasthan | NWR | JODHPUR
+BSV | Basavapuram | missing: coordinates | Jogulamba Gadwal | Telangana | SCR | HYDERABAD
+BTCC | Btcc | missing: coordinates | Bathinda | Punjab | NR | AMBALA
+BVCJ | Bhavnagar Concrete Jetty | missing: coordinates | Bhavnagar | Gujarat | WR | Bhavnagar Para
+BVRB | Bhavnagar Docks | missing: coordinates | Bhavnagar | Gujarat | WR | Bhavnagar Para
+BWY | Bangarapet | missing: coordinates | Kolar | Karnataka | SWR | BENGALORE CITY
+BXD | Buxa Road | missing: coordinates | Alipurduar | West Bengal | NFR | Alipur Duar
+BXW | Burdwan | missing: coordinates | Purba Bardhaman | West Bengal | ER | HOWRAH
+BYKT | Burakayalakota | missing: coordinates | Chittoor | Andhra Pradesh | SCR | GUNTAKAL
+CAIR | Ajaibpur | missing: coordinates | Gautam Buddha Nagar | Uttar Pradesh | NCR | PRAYAGRAJ
+CARD | Charudu | missing: coordinates | Mahesana | Gujarat | WR | AHMEDABAD
+CBEE | Coimbatore | missing: coordinates | Coimbatore | Tamil Nadu | SR | SA
+CDBH | Chandrabanda Halt | missing: coordinates | Raichur | Karnataka | SCR | GUNTAKAL
+CDLD | Chandlodiya | missing: coordinates | Ahmadabad | Gujarat | WR | AHMEDABAD
+CED | Cossipore Road | missing: coordinates | Kolkata | West Bengal | ER | SEALDAH
+CHDN | Chandan | missing: coordinates | Banka | Bihar | ER | MALDA
+CHII | Chirai | missing: coordinates | Kutch | Gujarat | WR | AHMEDABAD
+CHO | Cho | missing: coordinates | Indore | Madhya Pradesh | WR | RATLAM
+CHOD | Charduar | missing: coordinates | Sonitpur | Assam | NFR | RANGIYA
+CHPA | Chhapar Halt | missing: coordinates | Ranchi | Jharkhand | ECR | DHANBAD
+CHRK | Churki | missing: coordinates | Singrauli | Madhya Pradesh | ECR | DHANBAD
+CKC | Chakicherla | missing: coordinates | Prakasam | Andhra Pradesh | SCR | VIJAYAWADA
+CNP | Cavery North Point | missing: coordinates | Mandya | Karnataka | SWR | MYSORE
+COT | Cuddalore Jn | missing: coordinates | Cuddalore | Tamil Nadu | SR | Tiruchchirappalli
+CPC | Kanpur Central | missing: coordinates | Kanpur Nagar | Uttar Pradesh | NCR | PRAYAGRAJ
+CPMR | Chapramari | missing: coordinates | Jalpaiguri | West Bengal | NFR | Alipur Duar
+CPYZ | Chipyana Buzurg | missing: coordinates | Gautam Buddha Nagar | Uttar Pradesh | NR | Delhi
+CRA | Churulia | missing: coordinates | Paschim Bardhaman | West Bengal | ER | ASANSOL
+CTRP | Chhatrapura | missing: coordinates | Kota | Rajasthan | WCR | KOTA
+CTY | Chintaparti | missing: coordinates | Chittoor | Andhra Pradesh | SCR | GUNTAKAL
+CUKI | Churki | missing: coordinates | Singrauli | Madhya Pradesh | ECR | DHANBAD
+DAY | Dayadara | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+DBJ | Sarai Banjara | missing: coordinates | Patiala | Punjab | NR | AMBALA
+DBSC | Daya Basti Flyover | missing: coordinates | North | Delhi | NR | DELHI
+DDG | Digha Ghat | missing: coordinates | Patna | Bihar | ECR | DANAPUR
+DDQ | Dhan Dhuka City | missing: coordinates | Ahmadabad | Gujarat | WR | AHMEDABAD
+DEH | Diara | missing: coordinates | Hooghly | West Bengal | ER | Howrah
+DEWA | Dewa | missing: coordinates | Anand | Gujarat | WR | VADODARA
+DGHT | Digha Ghat | missing: coordinates | Patna | Bihar | ECR | Danapur
+DHM | Dadhal Inam | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+DKPM | Dekapam | missing: coordinates | Dhemaji | Assam | NFR | Rangiya
+DKSA | Draksharama | missing: coordinates | East Godavari | Andhra Pradesh | SCR | VIJAYAWADA
+DLTR | Daulatpur Halt | missing: coordinates | Munger | Bihar | ER | MALDA
+DMJ | Dharmaj | missing: coordinates | Anand | Gujarat | WR | VADODARA
+DMLI | Damlai | missing: coordinates | Bharuch | Gujarat | WR | VADODARA
+DNC | Dhone | missing: coordinates | Kurnool | Andhra Pradesh | SCR | Guntakal
+DNGD | Dungarda | missing: coordinates | Dang | Gujarat | WR | MUMBAI CENTRAL
+DOLK | Dholikua | missing: coordinates | Navsari | Gujarat | WR | MUMBAI CENTRAL
+DPF | Dabpal | missing: coordinates | Dakshin Bastar Dantewada | Chhatisgarh | ECOR | Waltair
+DQS | Dhansar | missing: coordinates | Dhanbad | Jharkhand | ECR | Dhanbad
+DRDG | Daridag | missing: coordinates | Ramgarh | Jharkhand | ECR | DHANBAD
+DRGD | Dharangadhra Jn | missing: coordinates | Surendranagar | Gujarat | WR | RAJKOT
+DSEY | Durgapur Steel | missing: coordinates | Paschim Bardhaman | West Bengal | ER | ASANSOL
+DSPR | Dhansiripar | missing: coordinates | Dimapur | Nagaland | NFR | LUMDING
+DUF | Dubalvel | missing: coordinates | Washim | Maharashtra | SCR | NANDED
+DUGD | Dugda | missing: coordinates | Bokaro | Jharkhand | ECR | Dhanbad
+DUT | Dum Duma Town | missing: coordinates | Tinsukia | Assam | NFR | TINSUKIA
+DWRK | Dewri Rukhara | missing: coordinates | Lucknow | Uttar Pradesh | NER | LUCKNOW
+DYG | Dhubri Ghat | missing: coordinates | Dhubri | Assam | NFR | ALIPURDUAR
+EC32 | Imlibhaga Halt | missing: coordinates | Nalanda | Bihar | ECR | DANAPUR
+ELG | Elangakurichi | missing: coordinates | Tiruchirappalli | Tamil Nadu | SR | TRICHY
+EM | Ekma | missing: coordinates | Saran | Bihar | NER | Varanasi
+ENBG | Isand Bg | missing: coordinates | Gandhinagar | Gujarat | WR | Ahmedabad
+ER08 | Kalinagar | missing: coordinates | Purba Bardhaman | West Bengal | ER | HOWRAH
+ERNC | Ernakulam Town | missing: coordinates | Ernakulam | Kerala | SR | TVC
+ESC | Central | missing: coordinates | Firozabad | Uttar Pradesh | NCR | Allahabad
+FKD | Farrukhabad | missing: coordinates | Farrukhabad | Uttar Pradesh | NCR | PRAYAGRAJ
+FKK | Farakka | missing: coordinates | Murshidabad | West Bengal | NFR | MALDA
+FNHL | Fernhill | missing: coordinates | Nilgiris | Tamil Nadu | SR | SA
+FPMP | Fatehpur Makrandpur | missing: coordinates | Bulandshahr | Uttar Pradesh | NCR | PRAYAGRAJ
+GAU | Gaur | missing: coordinates | Basti | Uttar Pradesh | NER | LUCKNOW
+GGS | Ghugus | missing: coordinates | Chandrapur | Maharashtra | CR | NAGPUR
+GHI | Gambhirpura | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+GHTI | Ghantoli | missing: coordinates | Vadodara | Gujarat | WR | VADODARA
+GIM | Gandhidham Jn | missing: coordinates | Kutch | Gujarat | WR | AHMEDABAD
+GKY | Gorakhpur City | missing: coordinates | Gorakhpur | Uttar Pradesh | NER | BANARAS
+GME | Gummandev | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+GNI | Gourandi | missing: coordinates | Paschim Bardhaman | West Bengal | ER | ASANSOL
+GNV | Gandevi | missing: coordinates | Navsari | Gujarat | WR | MUMBAI CENTRAL
+GOIND | Goindwal Sahib | missing: coordinates | Kapurthala | Punjab | NR | FEROZPUR
+GON | Gotegaon | missing: coordinates | Narsinghpur | Madhya Pradesh | WCR | JABALPUR
+GONR | Goner Road | missing: coordinates | Jaipur | Rajasthan | NWR | JAIPUR
+GOV | Govindpuri | missing: coordinates | Kanpur Nagar | Uttar Pradesh | NCR | PRAYAGRAJ
+GPF | Gauri Phanta | missing: coordinates | Lakhimpur Kheri | Uttar Pradesh | NR | LUCKNOW
+GPK | Gopalapatnam Ca | missing: coordinates | Visakhapatnam | Andhra Pradesh | ECOR | WALTAIR
+GPS | Gojapur Sankheda | missing: coordinates | Vadodara | Gujarat | WR | VADODARA
+GRTA | Goratiya | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+GRW | Ghorawadi | missing: coordinates | Pune | Maharashtra | CR | PUNE
+GTG | Gitaldaha | missing: coordinates | Cooch Behar | West Bengal | NFR | Alipur Duar
+GTLJ | Guntakal Jn | missing: coordinates | Anantapur | Andhra Pradesh | SCR | GUNTAKAL
+GVMH | Gangavaram | missing: coordinates | East Godavari | Andhra Pradesh | SCR | VIJAYAWADA
+GVV | Galvav | missing: coordinates | Junagadh | Gujarat | WR | BHAVNAGAR
+H | Venkatagiri Kote Halt | missing: coordinates | Bangalore Rural | Karnataka | SWR | Danapur
+HACG | Hindustan | missing: coordinates | Sonbhadra | Uttar Pradesh | ECR | DHANBAD
+HAK | Hadala Khari | missing: coordinates | Surendranagar | Gujarat | WR | RAJKOT
+HESK | Hire Shellikeri | missing: coordinates | Bagalkot | Karnataka | SWR | HUBBALLI
+HFG | Haflong Hill | missing: coordinates | Dima Hasao | Assam | NFR | LUMDING
+HJO | Harangajao | missing: coordinates | Cachar | Assam | NFR | LUMDING
+HLL | Halol | missing: coordinates | Panchmahal | Gujarat | WR | Vadodara
+HLT | Hole Narsipur T | missing: coordinates | Hassan | Karnataka | SWR | MYSORE
+HPIL | Hempur Ismile | missing: coordinates | Udham Singh Nagar | Uttarakhand | NER | Izzatnagar
+HTR | Hatkarota Halt | missing: coordinates | Munger | Bihar | ER | Malda Town
+HZME | Hazaribagh Town | missing: coordinates | Hazaribagh | Jharkhand | ECR | Dhanbad Departures Arrivals
+IPT | Ichchiputtur | missing: coordinates | Thiruvallur | Tamil Nadu | SR | CHENNAI CENTRAL
+ITU | Jaitipur | missing: coordinates | Shahjahanpur | Uttar Pradesh | NR | MORADABAD
+JAS | Jasdan | missing: coordinates | Rajkot | Gujarat | WR | Bhavnagar Para
+JBH | Jiabharali | missing: coordinates | Sonitpur | Assam | NFR | Rangiya
+JBY | Jore Bunglow | missing: coordinates | Darjeeling | West Bengal | NFR | KATIHAR
+JCZ | Jhingurdah | missing: coordinates | Singrauli | Madhya Pradesh | ECR | DHANBAD
+JDQ | Jibdharpur | missing: coordinates | Birbhum | West Bengal | ER | HOWRAH
+JEV | Jeeva | missing: coordinates | Coimbatore | Tamil Nadu | SR | SA
+JJPR | Jhanjharpur Bazar Halt | missing: coordinates | Madhubani | Bihar | ECR | SAMASTIPUR
+JMBC | Jambusar City | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+JONA | Jonha | missing: coordinates | Ranchi | Jharkhand | SER | RANCHI
+JRI | Jharia | missing: coordinates | Dhanbad | Jharkhand | ECR | Dhanbad
+JRV | Juna Rajuvadiya | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+JT | Jorhat | missing: coordinates | Jorhat | Assam | NFR | TINSUKIA
+JTJA | Jolarpettai A | missing: coordinates | Tirupattur | Tamil Nadu | SR | CHENNAI CENTRAL
+JTSR | Jyotisar Halt | missing: coordinates | Kurukshetra | Haryana | NR | Delhi
+KAK | Khakhi Jaliya | missing: coordinates | Rajkot | Gujarat | WR | RAJKOT
+KALD | Kalanad | missing: coordinates | Kasaragod | Kerala | SR | PALGHAT
+KALE | Kalay | missing: coordinates | South Goa | Goa | KR | KAWR
+KAND | Kandla | missing: coordinates | Kutch | Gujarat | WR | Ahmedabad
+KBC | Kiul Bridge | missing: coordinates | Lakhisarai | Bihar | ECR | Danapur
+KCH | Kasim Kota Halt | missing: coordinates | Visakhapatnam | Andhra Pradesh | SCR | VIJAYAWADA
+KDBS | Kotda Bavishi | missing: coordinates | Junagadh | Gujarat | WR | BHAVNAGAR
+KDLP | Kandla Port | missing: coordinates | Kutch | Gujarat | WR | Ahmedabad
+KDUH | Kunduru | missing: coordinates | East Godavari | Andhra Pradesh | SCR | VIJAYAWADA
+KERD | Kujang Erasama | missing: coordinates | Jagatsinghapur | Odisha | ECOR | KHURDA ROAD
+KGNH | Kargaon Halt | missing: coordinates | Jalgaon | Maharashtra | SECR | BHUSAWAL
+KGT | Kauriyalaghat Halt | missing: coordinates | Lakhimpur Kheri | Uttar Pradesh | NR | LUCKNOW
+KHPA | Khapa | missing: coordinates | Nagpur | Maharashtra | SECR | Nagpur
+KJRG | Keshra-Katjuridanga | missing: coordinates | Bankura | West Bengal | SER | ADRA
+KKEC | Kankaria South | missing: coordinates | Ahmadabad | Gujarat | WR | AHMEDABAD
+KKMA | Kukurmara | missing: coordinates | Kamrup | Assam | NFR | RANGIYA
+KKMI | Kerakalamatti | missing: coordinates | Bagalkot | Karnataka | SWR | HUBBALLI
+KKUR | Kakkalur H | missing: coordinates | Thiruvallur | Tamil Nadu | SR | CHENNAI CENTRAL
+KLBR | Kolida Beri | missing: coordinates | Sikar | Rajasthan | NWR | JAIPUR
+KLKD | Kalladaka | missing: coordinates | Sabarkantha | Gujarat | WR | Vadodara
+KLN | Kanalus Jn | missing: coordinates | Jamnagar | Gujarat | BR | RAJKOT
+KMB | Kalv Amba | missing: coordinates | Dang | Gujarat | WR | MUMBAI CENTRAL
+KMBH | Kamlabad Barhau | missing: coordinates | Lucknow | Uttar Pradesh | NER | LUCKNOW
+KMBK | Kadambankulam | missing: coordinates | Tiruchirappalli | Tamil Nadu | SR | MADURAI
+KMDH | Kamardanga Halt | missing: coordinates | Howrah | West Bengal | ER | Sealdah
+KMLK | Kamalapur | missing: coordinates | Kalaburagi | Karnataka | SCR | SECUNDERABAD
+KMPD | Karampadu | missing: coordinates | Pashchimi Singhbhum | Jharkhand | SER | CHAKRADHARPUR
+KNDR | Kandari | missing: coordinates | Vadodara | Gujarat | WR | Vadodara
+KNGM | Kangam | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+KNTR | Kanthariya | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+KNWA | Khandwa (Sc) | missing: coordinates | Khandwa | Madhya Pradesh | CR | BHUSAWAL
+KNWB | Khandwa (Wr) | missing: coordinates | Khandwa | Madhya Pradesh | CR | BHUSAWAL
+KOH | Koteshwar | missing: coordinates | Kutch | Gujarat | WR | Vadodara
+KOHA | Kottakota | missing: coordinates | Kurnool | Andhra Pradesh | SCR | GUNTAKAL
+KOKG | Korukkupet Good | missing: coordinates | Chennai | Tamil Nadu | SR | MGR Chennai
+KOLG | Kaushal Ganj | missing: coordinates | Rampur | Uttar Pradesh | NER | IZZATNAGAR
+KORA | Kora | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+KORL | Kural | missing: coordinates | Vadodara | Gujarat | WR | Vadodara
+KOVH | Kovvada | missing: coordinates | East Godavari | Andhra Pradesh | SCR | VIJAYAWADA
+KPT | Kambarasampetai | missing: coordinates | Tiruchirappalli | Tamil Nadu | SR | TRICHY
+KQG | Kolagallu | missing: coordinates | Ballari | Karnataka | SWR | HUBBALLI
+KRAP | Karapa | missing: coordinates | East Godavari | Andhra Pradesh | SCR | VIJAYAWADA
+KRBU | Kiriburu | missing: coordinates | Kendujhar | Odisha | SER | CHAKRADHARPUR
+KRJN | Karanjali Halt | missing: coordinates | South 24 Parganas | West Bengal | ER | SEALDAH
+KRKT | Kshirarkot | missing: coordinates | Jalpaiguri | West Bengal | NFR | ALIPURDUAR
+KRML | Kurumalai | missing: coordinates | Thoothukkudi | Tamil Nadu | SR | MADURAI
+KRTLA | Korutla | missing: coordinates | Jagtial | Telangana | SCR | Secunderabad
+KSAI | Kosadi Halt | missing: coordinates | Surat | Gujarat | WR | Vadodara
+KSRN | Kusarna | missing: coordinates | Jaunpur | Uttar Pradesh | NER | BANARAS
+KTKT | Kattukottai | missing: coordinates | Salem | Tamil Nadu | SR | SA
+KTTL | Katrathal | missing: coordinates | Jhunjhunu | Rajasthan | NWR | JAIPUR
+KULA | Kulashekara | missing: coordinates | Dakshina Kannada | Karnataka | SR | PALGHAT
+KULE | Kolamb | missing: coordinates | Sindhudurg | Maharashtra | CR | RN
+KVF | Kherua | missing: coordinates | Purba Bardhaman | West Bengal | ER | HOWRAH
+KVO | Kevdi Road | missing: coordinates | Dang | Gujarat | WR | MUMBAI CENTRAL
+KVPT | Karai-Kovilpathu | missing: coordinates | Karaikal | Puduchery | SR | TRICHY
+KVT | Kunkavav Town | missing: coordinates | Amreli | Gujarat | WR | BHAVNAGAR
+KVY | Kavulur U | missing: coordinates | Krishna | Andhra Pradesh | SCR | VIJAYAWADA
+KZPB | Kazipara Barasat | missing: coordinates | North 24 Parganas | West Bengal | ER | Sealdah
+LAG | Lalaghat | missing: coordinates | Hailakandi | Assam | NFR | LUMDING
+LAKN | Lakhan | missing: coordinates | Hapur | Uttar Pradesh | NR | MORADABAD
+LDJE | Lodna | missing: coordinates | Dhanbad | Jharkhand | ECR | DHANBAD
+LFG | Lower Haflong | missing: coordinates | Dima Hasao | Assam | NFR | LUMDING
+LJO | Longrangajao | missing: coordinates | Cachar | Assam | NFR | LUMDING
+LKKA | Lal Kuan | missing: coordinates | Nainital | Uttarakhand | NER | IZZATNAGAR
+LLG | Lalganj | missing: coordinates | Rae Bareli | Uttar Pradesh | NR | LUCKNOW
+LNV | Lunavada | missing: coordinates | Panchmahal | Gujarat | WR | Vadodara
+LPK | Lepekata | missing: coordinates | Dibrugarh | Assam | NFR | TINSUKIA
+LTP | Lattipur | missing: coordinates | Bhagalpur | Bihar | ECR | SONPUR
+MAL | Mal Jn | missing: coordinates | Jalpaiguri | West Bengal | NFR | ALIPURDUAR
+MALX | Maliya | missing: coordinates | Morbi | Gujarat | WR | Ahmedabad
+MANS | Mansar | missing: coordinates | Nagpur | Maharashtra | SECR | NAGPUR
+MBCT | Moradabad City | missing: coordinates | Moradabad | Uttar Pradesh | NR | MORADABAD
+MBH | Mobha Road | missing: coordinates | Vadodara | Gujarat | WR | VADODARA
+MCC | Mumbai Central | missing: coordinates | Mumbai Suburban | Maharashtra | WR | MUMBAI CENTRAL
+MCSK | Maheshpur Halt | missing: coordinates | Koderma | Jharkhand | ECR | Dhanbad
+MDPI | Madugulapalli | missing: coordinates | Visakhapatnam | Andhra Pradesh | SCR | VIJAYAWADA
+MDPLI | Medipalli | missing: coordinates | Jagtial | Telangana | SCR | Secunderabad
+MDRW | Murdeshwar | missing: coordinates | Uttara Kannada | Karnataka | KR | KAWR
+MDVH | Mandar Vidyapith Halt | missing: coordinates | Banka | Bihar | ER | MALDA
+MEGN | Mehgaon | missing: coordinates | Satna | Madhya Pradesh | WCR | JABALPUR
+MGHP | Meghpur | missing: coordinates | Morbi | Gujarat | WR | RAJKOT
+MGP | Mahadeopur Ghat | missing: coordinates | Jayashankar Bhupapally | Telangana | ECR | GUNTUR
+MGPM | Mangapuram | missing: coordinates | Khammam | Telangana | SCR | SECUNDERABAD
+MGX | Mailongdisa | missing: coordinates | Cachar | Assam | NFR | Lumding
+MHND | Mohandi | missing: coordinates | Durg | Chhatisgarh | ECOR | RAIPUR
+MIDP | Mamidipalle | missing: coordinates | Nizamabad | Telangana | SCR | Secunderabad
+MJNS | Maa Jagdamba Nawada Halt | missing: coordinates | Darbhanga | Bihar | ECR | SAMASTIPUR
+MKCA | Maksi | missing: coordinates | Shajapur | Madhya Pradesh | WR | RATLAM
+MKMP | Mokhampura | missing: coordinates | Jaipur | Rajasthan | NWR | JAIPUR
+MLDR | Melamarudur | missing: coordinates | Nagapattinam | Tamil Nadu | SR | Tiruchchirappalli
+MLHL | Mallenahalli | missing: coordinates | Chikkamagaluru | Karnataka | SWR | MYSORE
+MLQR | Milkapur Halt | missing: coordinates | Varanasi | Uttar Pradesh | NR | LUCKNOW
+MNKH | Maranayakanahalli | missing: coordinates | Bangalore | Karnataka | SWR | BENGALORE CITY
+MNKR | Mallankinar | missing: coordinates | Virudhunagar | Tamil Nadu | SR | Madurai
+MORY | Moriya | missing: coordinates | Narmada | Gujarat | WR | VADODARA
+MPM | Muktapuram | missing: coordinates | Srikakulam | Andhra Pradesh | SCR | VSKP
+MPX | Merpanaikkadu | missing: coordinates | Pudukkottai | Tamil Nadu | SR | MADURAI
+MRAJ | Marwar Jn | missing: coordinates | Pali | Rajasthan | NWR | AJMER
+MSVN | Meswan | missing: coordinates | Junagadh | Gujarat | WR | BHAVNAGAR
+MTHH | Mothala Halt | missing: coordinates | Kutch | Gujarat | WR | Ahmedabad
+MTKN | Motasar Khuni | missing: coordinates | Bikaner | Rajasthan | NWR | BIKANER
+MTPLY | Metpally | missing: coordinates | Jagtial | Telangana | SCR | Secunderabad
+MTZ | Muttanendal | missing: coordinates | Sivaganga | Tamil Nadu | SR | MADURAI
+MVHL | Mavinahalli Halt | missing: coordinates | Bidar | Karnataka | SWR | SECUNDERABAD
+MVM | Mayuram Town | missing: coordinates | Mayiladuthurai | Tamil Nadu | SR | Tiruchchirappalli
+MWL | Muthirevula Halt | missing: coordinates | Chittoor | Andhra Pradesh | SCR | GUNTAKAL
+MXD | Masor Road | missing: coordinates | Vadodara | Gujarat | WR | Vadodara
+MYN | Miyana | missing: coordinates | Guna | Madhya Pradesh | BR | Dhaka
+NADA | Nada | missing: coordinates | Vadodara | Gujarat | WR | VADODARA
+NBHM | Nana Bhamodra | missing: coordinates | Amreli | Gujarat | WR | BHAVNAGAR
+NBRL | Nani Baral | missing: coordinates | Morbi | Gujarat | WR | Rajkot
+NDG | Nadgam | missing: coordinates | Kheda | Gujarat | WR | VADODARA
+NDKH | Nandarkha | missing: coordinates | Junagadh | Gujarat | WR | Vadodara
+NET | Netrang | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+NGH | Nageshwadi Halt | missing: coordinates | Latur | Maharashtra | SCR | SECUNDERABAD
+NGJA | Narayanappavalasa Halt | missing: coordinates | Vizianagaram | Andhra Pradesh | ECOR | WALTAIR
+NGMN | New Gumandev | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+NGMW | Nagamalai West | missing: coordinates | Madurai | Tamil Nadu | SR | MADURAI
+NGNH | Nandagaon Halli | missing: coordinates | Bidar | Karnataka | SCR | SECUNDERABAD
+NGPA | Nagpur (Se) Bg | missing: coordinates | Nagpur | Maharashtra | CR | Nagpur
+NILD | Nild | missing: coordinates | Thane | Maharashtra | CR | MUMBAI
+NKXJ | New Karimganj | missing: coordinates | Karimganj | Assam | NFR | LUMDING
+NLPI | Nemalipuri | missing: coordinates | Palnadu | Andhra Pradesh | SCR | GUNTUR
+NLT | Nalatinputtur | missing: coordinates | Thoothukkudi | Tamil Nadu | SR | MADURAI
+NNV | Nanwara | missing: coordinates | Satna | Madhya Pradesh | WCR | Jabalpur
+NOG | Nogong Assam | missing: coordinates | Golaghat | Assam | NFR | TINSUKIA
+NOM | Naginimora | missing: coordinates | Mon | Nagaland | NFR | Tinsukia
+NPKRP | Nandanpur Kerarpara Halt | missing: coordinates | Jalpaiguri | West Bengal | NFR | KATIHAR
+NRGM | Nainanagaram | missing: coordinates | Tenkasi | Tamil Nadu | SR | MADURAI
+NRLM | Nirolgram | missing: coordinates | Purba Bardhaman | West Bengal | ER | Howrah
+NRPD | Narayanpet Rd | missing: coordinates | Yadgir | Karnataka | SCR | GUNTAKAL
+NSK | Nagsankar | missing: coordinates | Sonitpur | Assam | NFR | Rangiya
+NSPH | Narasapurapupeta | missing: coordinates | East Godavari | Andhra Pradesh | SCR | VIJAYAWADA
+NSW | Naswadi | missing: coordinates | Chhota Udaipur | Gujarat | WR | VADODARA
+NVR | Nautar | missing: coordinates | Kushinagar | Uttar Pradesh | NER | BANARAS
+NVY | Neyveli Exchange | missing: coordinates | Cuddalore | Tamil Nadu | SR | TRICHY
+PBAP | Pabbapuram Halt | missing: coordinates | Y.S.R. | Andhra Pradesh | SCR | Guntakal
+PCHT | Punaichak Halt | missing: coordinates | Patna | Bihar | ECR | Danapur
+PCLS | Pirpainti Siding | missing: coordinates | Bhagalpur | Bihar | ER | Malda Town
+PDM | Pandikanmoi | missing: coordinates | Ramanathapuram | Tamil Nadu | SR | MADURAI
+PDUR | Pudur | missing: coordinates | Virudhunagar | Tamil Nadu | SR | MADURAI
+PERR | Perur | missing: coordinates | Medak | Telangana | SCR | HYDERABAD
+PGRN | New Piduguralla Jn | missing: coordinates | Palnadu | Andhra Pradesh | SCR | GUNTUR
+PHPH | Phooph | missing: coordinates | Bhind | Madhya Pradesh | NCR | JHANSI
+PHVP | Paschima Vahini Point | missing: coordinates | Mandya | Karnataka | SWR | MYSORE
+PID | Pipardi | missing: coordinates | Bhavnagar | Gujarat | WR | Bhavnagar Para
+PIJ | Pij | missing: coordinates | Kheda | Gujarat | WR | Vadodara
+PKCI | Pkci | missing: coordinates | Sonbhadra | Uttar Pradesh | ECR | DHANBAD
+PKP | Pallikere | missing: coordinates | Kasaragod | Kerala | SR | PALGHAT
+PLKN | Palakkanuthu | missing: coordinates | Dindigul | Tamil Nadu | SR | MADURAI
+PLKR | Pulankinar | missing: coordinates | Coimbatore | Tamil Nadu | SR | Madurai
+PLN | Piplani | missing: coordinates | Bhopal | Madhya Pradesh | WCR | BHOPAL
+PLQ | Pulakurthi | missing: coordinates | Anantapur | Andhra Pradesh | SWR | BENGALORE CITY
+PLSV | Palasava | missing: coordinates | Kutch | Gujarat | WR | AHMEDABAD
+PLVI | Paluvayi Halt | missing: coordinates | Guntur | Andhra Pradesh | SCR | GUNTUR
+PLYM | Palaiyam Ii | missing: coordinates | Coimbatore | Tamil Nadu | SR | SA
+PNBG | Patna Rajendra Nagar | missing: coordinates | Patna | Bihar | ECR | DANAPUR
+PNMB | Panamburu | missing: coordinates | Dakshina Kannada | Karnataka | SR | PALGHAT
+PNN | Pani Mines | missing: coordinates | Panchmahal | Gujarat | WR | Vadodara
+PNSR | Pansar Bg | missing: coordinates | Gandhinagar | Gujarat | WR | Ahmedabad
+PPQ | Pach Pahar | missing: coordinates | Jhalawar | Rajasthan | WCR | KOTA
+PQTS | Pabli Khas Qts | missing: coordinates | Meerut | Uttar Pradesh | NR | DELHI
+PRA | Pora | missing: coordinates | Dhanbad | Jharkhand | ECR | DHANBAD
+PRCY | Parvatsar Mela | missing: coordinates | Nagaur | Rajasthan | NWR | JODHPUR
+PRKA | Parikha | missing: coordinates | Vadodara | Gujarat | WR | VADODARA
+PRNL | Parsanavroli | missing: coordinates | Supaul | Bihar | ECR | SAMASTIPUR
+PRSK | Pargaon Sudrik | missing: coordinates | Ahmednagar | Maharashtra | CR | SOLAPUR
+PTAG | Panotiya | missing: coordinates | Rajsamand | Rajasthan | NWR | AJMER
+PTBY | Puttaparthi Oa | missing: coordinates | Anantapur | Andhra Pradesh | SCR | GUNTAKAL
+PTCR | Patan Cheru | missing: coordinates | Hyderabad | Telangana | SCR | Secunderabad
+PUV | Khudiram B Pusa | missing: coordinates | Samastipur | Bihar | ECR | SONPUR
+PVG | Pavagarh | missing: coordinates | Panchmahal | Gujarat | WR | Vadodara
+PWI | Padwaniya | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+PWKP | Pawani Kamarpur | missing: coordinates | Buxar | Bihar | ECR | DANAPUR
+PYN | Pallinelianur | missing: coordinates | Viluppuram | Tamil Nadu | SR | TRICHY
+RANG | Ramling | missing: coordinates | Pune | Maharashtra | CR | PUNE
+RAPN | Rajpura Pipran | missing: coordinates | Ganganagar | Rajasthan | NWR | BIKANER
+RBHT | R Block | missing: coordinates | Patna | Bihar | ECR | Danapur
+RED | Reddlarchatram | missing: coordinates | Dindigul | Tamil Nadu | SR | MADURAI
+RGJN | Ramganga Jn | missing: coordinates | Bareilly | Uttar Pradesh | NR | MORADABAD
+RGZ | Rangra | missing: coordinates | Sundargarh | Odisha | SER | Chakradharpur
+RID | Ridhore | missing: coordinates | Solapur | Maharashtra | CR | SOLAPUR
+RJD | Raj Pardi | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+RKAE | Ramkistopore | missing: coordinates | Howrah | West Bengal | ER | SEALDAH
+RKSI | Rakshi | missing: coordinates | Sundargarh | Odisha | SER | Chakradharpur
+RMS | Ramshai | missing: coordinates | Jalpaiguri | West Bengal | NFR | ALIPURDUAR
+RMUL | Ramgarh Ujalbas | missing: coordinates | Hanumangarh | Rajasthan | NWR | BIKANER
+RNMD | Runnymede | missing: coordinates | Nilgiris | Tamil Nadu | SR | Salem
+RPP | Ranu Pipri | missing: coordinates | Jamnagar | Gujarat | WR | Vadodara
+RRH | Rura | missing: coordinates | Kanpur Dehat | Uttar Pradesh | NCR | JHANSI
+RTS | Rehta | missing: coordinates | Lakhimpur Kheri | Uttar Pradesh | NER | LUCKNOW
+RTW | Rahatwas | missing: coordinates | Ashoknagar | Madhya Pradesh | WCR | BHOPAL
+RVJ | Mumbai Ravli Jn | missing: coordinates | Mumbai Suburban | Maharashtra | CR | Mumbai CST
+RVT | Revelganj Ghat | missing: coordinates | Saran | Bihar | NER | BANARAS
+RW | Rankua | missing: coordinates | Navsari | Gujarat | WR | MUMBAI CENTRAL
+RYGA | Rayanguda | missing: coordinates | Suryapet | Telangana | SCR | Guntur
+RYL | Rahiiyol | missing: coordinates | Sabarkantha | Gujarat | WR | Vadodara
+RYPS | Rayanapadu Shop | missing: coordinates | Krishna | Andhra Pradesh | SCR | VIJAYAWADA
+SATV | Satv | missing: coordinates | Prakasam | Andhra Pradesh | SCR | VIJAYAWADA
+SBS | Sangrana Sahib | missing: coordinates | Amritsar | Punjab | NR | Firozpur
+SBTI | Sambheti | missing: coordinates | Bharuch | Gujarat | WR | VADODARA
+SBTL | Sahebtala | missing: coordinates | Purba Bardhaman | West Bengal | ER | Howrah
+SCX | Salesian College | missing: coordinates | Darjeeling | West Bengal | NFR | KATIHAR
+SDRT | Sindri Town | missing: coordinates | Dhanbad | Jharkhand | ECR | DHANBAD
+SEPA | Sepoydhura | missing: coordinates | Darjeeling | West Bengal | NFR | KATIHAR
+SFS | Safiasarai | missing: coordinates | Munger | Bihar | ER | Malda Town
+SIHT | Sameli Halt | missing: coordinates | Katihar | Bihar | ECR | SONPUR
+SIK | Sikkampatti Halt | missing: coordinates | Madurai | Tamil Nadu | SR | Madurai
+SIO | Samakhiali | missing: coordinates | Kutch | Gujarat | WR | AHMEDABAD
+SJ | Singaji | missing: coordinates | Khandwa | Madhya Pradesh | WCR | BHOPAL
+SJTR | Sojitra | missing: coordinates | Anand | Gujarat | WR | VADODARA
+SKJS | Sri Krishna Janam Sthan | missing: coordinates | Mathura | Uttar Pradesh | NCR | Agra
+SMBA | Shambhua | missing: coordinates | Kanpur Nagar | Uttar Pradesh | NCR | PRAYAGRAJ
+SMG | Shahamatganj | missing: coordinates | Bareilly | Uttar Pradesh | NER | Izzatnagar
+SNAD | Saniyad | missing: coordinates | Vadodara | Gujarat | WR | VADODARA
+SNAG | Sanathnagar New | missing: coordinates | Hyderabad | Telangana | SCR | Secunderabad
+SNDA | Sandhia | missing: coordinates | Vadodara | Gujarat | WR | VADODARA
+SNDP | Sandispur | missing: coordinates | Munger | Bihar | ER | Malda Town
+SNIA | Soniana | missing: coordinates | Bhilwara | Rajasthan | NWR | AJMER
+SNNA | Singhana | missing: coordinates | Nagaur | Rajasthan | NWR | JODHPUR
+SNPT | Sannasipatti | missing: coordinates | Tiruchirappalli | Tamil Nadu | SR | TRICHY
+SNRP | Sonipur Rupal | missing: coordinates | Gandhinagar | Gujarat | WR | AHMEDABAD
+SNSY | Sanosari | missing: coordinates | Jamnagar | Gujarat | WR | RAJKOT
+SNY | Songari | missing: coordinates | Mandsaur | Madhya Pradesh | WR | RATLAM
+SO | Chennai Salt Cotaurs | missing: coordinates | Chennai | Tamil Nadu | SR | CHENNAI CENTRAL
+SOMA | Somaguddu | missing: coordinates | Chitradurga | Karnataka | SWR | MYSORE
+SOZ | Soladi | missing: coordinates | Surendranagar | Gujarat | WR | RAJKOT
+SPHT | Shivpuri Halt | missing: coordinates | Patna | Bihar | ECR | Danapur
+SQC | Santak | missing: coordinates | Sivasagar | Assam | NFR | Tinsukia
+SQV | Sakegav | missing: coordinates | Jalgaon | Maharashtra | CR | BHUSAWAL
+SRDA | Saradiya | missing: coordinates | Vadodara | Gujarat | WR | VADODARA
+SRVA | Shirva | missing: coordinates | Kutch | Gujarat | WR | Ahmedabad
+SSGM | Sarsogram | missing: coordinates | Mirzapur | Uttar Pradesh | NCR | PRAYAGRAJ
+STBR | Satbariya Halt | missing: coordinates | North 24 Parganas | West Bengal | ER | Sealdah
+STHL | Sinthal Halt | missing: coordinates | Bikaner | Rajasthan | NWR | BIKANER
+STT | Sookerating | missing: coordinates | Tinsukia | Assam | NFR | TINSUKIA
+SU | Surapur | missing: coordinates | Ambedkar Nagar | Uttar Pradesh | NR | Lucknow Charbagh NR
+SUKP | Sukhpur | missing: coordinates | Kutch | Gujarat | WR | Ahmedabad
+SUMA | Solu Majra Halt | missing: coordinates | Kaithal | Haryana | NR | Delhi
+SUND | Sundarna | missing: coordinates | Anand | Gujarat | WR | Vadodara
+SUQ | Sulakarai | missing: coordinates | Virudhunagar | Tamil Nadu | SR | MADURAI
+SURC | Sholapur Cb | missing: coordinates | Solapur | Maharashtra | CR | SOLAPUR
+SVNI | Sivni | missing: coordinates | Janjgir Champa | Chhatisgarh | SECR | BILASPUR
+SVU | Shivrajpur | missing: coordinates | Devbhoomi Dwarka | Gujarat | WR | Vadodara
+SWCR | Simen Chapari | missing: coordinates | Dhemaji | Assam | NFR | RANGIYA
+SWMM | Sawai Mdhopr Jn | missing: coordinates | Sawai Madhopur | Rajasthan | WCR | KOTA
+SXW | Sanha | missing: coordinates | Begusarai | Bihar | ECR | SONPUR
+SYI | Singareni Collieries | missing: coordinates | Bhadradri Kothagudem | Telangana | SCR | Secunderabad
+TAPG | Turbhe Apm Complex | missing: coordinates | Thane | Maharashtra | CR | Mumbai CST
+TAX | Tati | missing: coordinates | Simdega | Jharkhand | SER | RANCHI
+TCC | Tcc | missing: coordinates | Firozabad | Uttar Pradesh | NCR | PRAYAGRAJ
+TCM | Ottankadu | missing: coordinates | Thanjavur | Tamil Nadu | SR | TRICHY
+TD | Tanda | missing: coordinates | Ambedkar Nagar | Uttar Pradesh | NR | Lucknow Charbagh NR
+TDT | Talamadugu Halt | missing: coordinates | Adilabad | Telangana | SCR | Hazur Sahib Nanded
+TGPT | Thangamapatti | missing: coordinates | Namakkal | Tamil Nadu | SR | SA
+THZI | Takazhi | missing: coordinates | Alappuzha | Kerala | SR | TVC
+TKDA | Tuglakabad (Cr) | missing: coordinates | South | Delhi | NR | DELHI
+TLEW | Talgoria West Block | missing: coordinates | Dhanbad | Jharkhand | SER | ADRA
+TLP | Talpur | missing: coordinates | Hooghly | West Bengal | ER | HOWRAH
+TMBY | Trombay | missing: coordinates | Mumbai Suburban | Maharashtra | CR | MUMBAI
+TNPM | Tondiarpet Mars | missing: coordinates | Chennai | Tamil Nadu | SR | MGR Chennai
+TPDH | Tupadih | missing: coordinates | Kendujhar | Odisha | SER | CHAKRADHARPUR
+TPKS | Tikiapera Car Sh | missing: coordinates | Howrah | West Bengal | SER | KHARAGPUR
+TPL | Tadepalle | missing: coordinates | Guntur | Andhra Pradesh | SCR | GUNTUR
+TRF | Taropa | missing: coordinates | Narmada | Gujarat | WR | Vadodara
+TRNA | Torna | missing: coordinates | Kheda | Gujarat | WR | VADODARA
+TRV | Tarva | missing: coordinates | Vadodara | Gujarat | WR | VADODARA
+TV | Ten Talav | missing: coordinates | Vadodara | Gujarat | WR | Vadodara
+TVF | Tiruvangur | missing: coordinates | Kozhikode | Kerala | SR | PALGHAT
+TWF | Tilwara Mela | missing: coordinates | Barmer | Rajasthan | NWR | JODHPUR
+UAL | Upariyala | missing: coordinates | Surendranagar | Gujarat | WR | RAJKOT
+UDA | Ultadanga Jn | missing: coordinates | Kolkata | West Bengal | ER | SEALDAH
+UDP | Uadiyanpatti | missing: coordinates | Tiruchirappalli | Tamil Nadu | SR | TRICHY
+UDV | Undavalli Halt | missing: coordinates | Guntur | Andhra Pradesh | SCR | Hyderabad Deccan Nampally
+UML | Umalla | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+UNCT | Uran City | missing: coordinates | Raigad | Maharashtra | CR | MUMBAI
+URH | Umarha | missing: coordinates | Varanasi | Uttar Pradesh | NER | BANARAS
+URT | Umrala | missing: coordinates | Bhavnagar | Gujarat | WR | BHAVNAGAR
+VAD | Velavadar | missing: coordinates | Bhavnagar | Gujarat | WR | BHAVNAGAR
+VAI | Bani | missing: coordinates | Rae Bareli | Uttar Pradesh | NR | LUCKNOW
+VASO | Vaso | missing: coordinates | Kheda | Gujarat | WR | Vadodara
+VBM | Vemvaditalam | missing: coordinates | Salem | Tamil Nadu | SR | SA
+VCA | Vinchiya | missing: coordinates | Rajkot | Gujarat | WR | Bhavnagar Para
+VCH | Vachhnad | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+VCT | Victor | missing: coordinates | Amreli | Gujarat | WR | Bhavnagar Para
+VDU | Vadavaru | missing: coordinates | Thanjavur | Tamil Nadu | SR | TRICHY
+VED | Verad | missing: coordinates | Devbhoomi Dwarka | Gujarat | WR | RAJKOT
+VEML | Vemula | missing: coordinates | Jogulamba Gadwal | Telangana | SCR | HYDERABAD
+VEP | Velpuru Road | missing: coordinates | Guntur | Andhra Pradesh | SCR | GUNTUR
+VGH | Velangi | missing: coordinates | East Godavari | Andhra Pradesh | SCR | VIJAYAWADA
+VGP | Veganpur | missing: coordinates | Panchmahal | Gujarat | WR | VADODARA
+VGR | Vagra | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+VH | Vakada | missing: coordinates | East Godavari | Andhra Pradesh | SCR | VIJAYAWADA
+VHL | Vahlyal | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+VMN | Vimana Pura | missing: coordinates | Bangalore | Karnataka | SWR | BENGALORE CITY
+VMR | Vemar | missing: coordinates | Vadodara | Gujarat | WR | VADODARA
+VNCW | Vishakhapatnam | missing: coordinates | Visakhapatnam | Andhra Pradesh | ECOR | WALTAIR
+VNGR | Vanchanagiri | missing: coordinates | Warangal Rural | Telangana | SCR | SECUNDERABAD
+VNKA | Vankiya | missing: coordinates | Jamnagar | Gujarat | WR | RAJKOT
+VNL | Velanandal | missing: coordinates | Tiruvannamalai | Tamil Nadu | SR | TRICHY
+VNP | Venpura | missing: coordinates | Mahesana | Gujarat | WR | AHMEDABAD
+VOL | Virol | missing: coordinates | Anand | Gujarat | WR | VADODARA
+VON | Vondh | missing: coordinates | Kutch | Gujarat | WR | AHMEDABAD
+VPC | Veppilaipatti C | missing: coordinates | Virudhunagar | Tamil Nadu | SR | MADURAI
+VPP | Vadamalapuram | missing: coordinates | Virudhunagar | Tamil Nadu | SR | MADURAI
+VPTB | Virdhunagar Jn | missing: coordinates | Virudhunagar | Tamil Nadu | SR | MADURAI
+VPTN | Virdhunagar Jn | missing: coordinates | Virudhunagar | Tamil Nadu | SR | MADURAI
+VPTS | Virdhunagar Jn | missing: coordinates | Virudhunagar | Tamil Nadu | SR | MADURAI
+VRD | Virdel Road | missing: coordinates | Dhule | Maharashtra | CR | BHUSAWAL
+VRO | Vajdi Road | missing: coordinates | Rajkot | Gujarat | WR | RAJKOT
+VRS | Virsad | missing: coordinates | Anand | Gujarat | WR | VADODARA
+VSI | Vishvamitri | missing: coordinates | Vadodara | Gujarat | WR | Vadodara
+VVE | Valivade | missing: coordinates | Kolhapur | Maharashtra | CR | PUNE
+VVL | Vadviyala | missing: coordinates | Gir Somnath | Gujarat | WR | BHAVNAGAR
+VWG | Viswanathganj | missing: coordinates | Pratapgarh | Uttar Pradesh | NR | LUCKNOW
+VWP | Vishwanath Puri | missing: coordinates | Mirzapur | Uttar Pradesh | NCR | Allahabad
+VYP | Virapandiynpatnam | missing: coordinates | Thoothukkudi | Tamil Nadu | SR | MADURAI
+VZP | Vishakhapatnam Port | missing: coordinates | Visakhapatnam | Andhra Pradesh | ECOR | WALTAIR
+WEN | Wena | missing: coordinates | Nalanda | Bihar | ECR | DANAPUR
+WGR | Waghoriya | missing: coordinates | Vadodara | Gujarat | WR | Vadodara
+WIDO | Wadoda | missing: coordinates | Buldhana | Maharashtra | CR | BHUSAWAL
+WMP | Vishrampura | missing: coordinates | Anand | Gujarat | WR | Vadodara
+WRE | Wardha East | missing: coordinates | Wardha | Maharashtra | CR | NAGPUR
+WRSC | Wrs Colony Halt | missing: coordinates | Raipur | Chhatisgarh | SECR | RAIPUR
+WSR | Wa Sojintra | missing: coordinates | Mahesana | Gujarat | WR | AHMEDABAD
+WTS | Sorath Vanthil | missing: coordinates | Junagadh | Gujarat | WR | BHAVNAGAR
+XBAC | Bachharpur | missing: coordinates | Sitamarhi | Bihar | ECR | SAMASTIPUR
+ZR | Jhajhpor | missing: coordinates | Bharuch | Gujarat | WR | Vadodara
+ZRD | Ziradei | missing: coordinates | Siwan | Bihar | NER | Varanasi
+
+--- missing: division (26) ---
+BLCA | Block Hut Beas | missing: division | Kangra | Himachal Pradesh | NR | - | 32.101414,75.614477
+COP | Kanpur M G Goods | missing: division | Kanpur Nagar | Uttar Pradesh | NER | - | 26.452480,80.341969
+CPNL | Kanpur C Panel | missing: division | Kanpur Nagar | Uttar Pradesh | NCR | - | 26.453655,80.318069
+DVBH | Makudan Virapandi Block Hut | missing: division | Salem | Tamil Nadu | SR | - | 11.580796,78.037941
+ERG | Ernakulam (Goods) | missing: division | Ernakulam | Kerala | SR | - | 9.987000,76.275000
+GMC | Kanpur Goods Marshal | missing: division | Kanpur Nagar | Uttar Pradesh | NCR | - | 26.452292,80.339560
+HLIN | Holding Line | missing: division | Kanpur Nagar | Uttar Pradesh | NCR | - | 26.438271,80.260213
+IBH1 | Ibh1 | missing: division | Sundargarh | Odisha | SECR | - | 21.861847,83.625911
+IBH2 | Ibh2 | missing: division | Sundargarh | Odisha | SECR | - | 21.874770,83.794136
+IBH3 | Ibh3 | missing: division | Janjgir Champa | Chhatisgarh | SECR | - | 22.016210,82.892472
+IBH4 | Ibh4 | missing: division | Janjgir Champa | Chhatisgarh | SECR | - | 22.029944,82.431192
+IBH5 | Ibh5 | missing: division | Janjgir Champa | Chhatisgarh | SECR | - | 22.019762,82.620084
+IBH6 | Ibh6 | missing: division | Janjgir Champa | Chhatisgarh | SECR | - | 22.021243,82.737917
+IBHA | Ibha | missing: division | Durg | Chhatisgarh | SECR | - | 21.206629,81.384639
+IBHC | Ibhc | missing: division | Raipur | Chhatisgarh | SECR | - | 21.386370,81.741998
+IBHD | Ibhd | missing: division | Raipur | Chhatisgarh | SECR | - | 21.443752,81.763465
+IBHE | Ibhe | missing: division | Raipur | Chhatisgarh | SECR | - | 21.600830,81.815212
+IBHF | Ibhf | missing: division | Raipur | Chhatisgarh | SECR | - | 21.682533,81.896133
+IBHG | Ibhg | missing: division | Raipur | Chhatisgarh | SECR | - | 21.775184,81.988429
+IBHH | Ibhh | missing: division | Durg | Chhatisgarh | SECR | - | 21.846442,82.057491
+JBPN | Jabalpur Jn (Ng) | missing: division | Jabalpur | Madhya Pradesh | WCR | - | 23.164248,79.950772
+KBS | Kusmuda Block Station | missing: division | Korba | Chhatisgarh | SECR | - | 22.342991,82.680149
+KMPS | Kumara Patnam Bg Sdg | missing: division | Davanagere | Karnataka | SWR | - | 14.527464,75.780127
+NABN | Nagbhir Jn (Ng) | missing: division | Chandrapur | Maharashtra | SECR | - | 20.580232,79.700558
+SGTY | Sankrail Goods | missing: division | Howrah | West Bengal | CR | - | 22.561300,88.209100
+VRLF | Veraval Mg | missing: division | Gir Somnath | Gujarat | WR | - | 20.913261,70.370599
+
+--- missing: coordinates+division (16) ---
+BBBH | Bommidi Budireddy Block Hut | missing: coordinates+division | Dharmapuri | Tamil Nadu | SR | -
+BHEG | Bhel Khajraha | missing: coordinates+division | Jhansi | Uttar Pradesh | NCR | -
+CSRR | Ravatha Rd Siding | missing: coordinates+division | Kota | Rajasthan | WCR | -
+DE | Delhi Mg | missing: coordinates+division | New Delhi | Delhi | NR | -
+DEBS | Delhi Cantt Siding | missing: coordinates+division | New Delhi | Delhi | NR | -
+GDS | Giddapahar Siding | missing: coordinates+division | Darjeeling | West Bengal | NFR | -
+IGCS | Irugur Siding | missing: coordinates+division | Coimbatore | Tamil Nadu | SR | -
+JPF | Jaipur Jn Mg | missing: coordinates+division | Jaipur | Rajasthan | NWR | -
+KDAG | Kyatsandra Goods Terminal | missing: coordinates+division | Tumakuru | Karnataka | SWR | -
+PTKN | Pathankot Junction Ng | missing: coordinates+division | Pathankot | Punjab | NR | -
+PWO | Perambur Works | missing: coordinates+division | Chennai | Tamil Nadu | SR | -
+RXUL | Raxaul Jn (Mg) | missing: coordinates+division | Purba Champaran | Bihar | ECR | -
+SZMG | Subzi Mandi Goods | missing: coordinates+division | North East | Delhi | NR | -
+TDMS | Tuglakabad Mine | missing: coordinates+division | South | Delhi | NR | -
+TWS | Tisco Works Si | missing: coordinates+division | Purbi Singhbhum | Jharkhand | SER | -
+VRLB | Veraval Docks | missing: coordinates+division | Gir Somnath | Gujarat | WR | -
+
+====================================================================================================
+SECTION 2: NON-PASSENGER INCOMPLETE (715) - invalid/technical/foreign stubs (appendix)
+====================================================================================================
+
+--- type=invalid missing: coordinates+district+state+division (283) ---
+ABV | Ambuga | missing: coordinates+district+state+division | - | - | SWR | -
+AC | Armemian Ghat C | missing: coordinates+district+state+division | - | - | SER | -
+ACT | Asakalattur | missing: coordinates+district+state+division | - | - | SR | -
+AJT | Anji Shahabad | missing: coordinates+district+state+division | - | - | NR | -
+ALH | Lucknow Wesh | missing: coordinates+district+state+division | - | - | NR | -
+ALSR | Alisagar | missing: coordinates+district+state+division | - | - | SCR | -
+AMAN | Aman Lodge | missing: coordinates+district+state+division | - | - | CR | -
+AMBT | Ambaltek | missing: coordinates+district+state+division | - | - | SCR | -
+ANKY | Ankai | missing: coordinates+district+state+division | - | - | SCR | -
+ANZ | Anattidal | missing: coordinates+district+state+division | - | - | SR | -
+ASVL | Aranmansi Srvyl | missing: coordinates+district+state+division | - | - | SR | -
+AVBH | Ibh Between Ab | missing: coordinates+district+state+division | - | - | SR | -
+AVCD | Avcd | missing: coordinates+district+state+division | - | - | NCR | -
+AXM | Xxx | missing: coordinates+district+state+division | - | - | SR | -
+BATA | Bantva | missing: coordinates+district+state+division | - | - | WR | -
+BCM | Buranpudi | missing: coordinates+district+state+division | - | - | ECR | -
+BCS | Barkuhi | missing: coordinates+district+state+division | - | - | SECR | -
+BDP | Bahadurpur Halt | missing: coordinates+district+state+division | - | - | NR | -
+BDRD | Bhadravadi | missing: coordinates+district+state+division | - | - | WR | -
+BDWH | Bhandewadi Halt | missing: coordinates+district+state+division | - | - | SECR | -
+BHCY | Bharauch City | missing: coordinates+district+state+division | - | - | WR | -
+BHDY | Budhi | missing: coordinates+district+state+division | - | - | NR | -
+BHHB | Bhuli Block Hut | missing: coordinates+district+state+division | - | - | ECR | -
+BHUL | Bahauli | missing: coordinates+district+state+division | - | - | NR | -
+BKFO | Bokaro Steel Ci | missing: coordinates+district+state+division | - | - | SER | -
+BLKA | Delshakarga | missing: coordinates+district+state+division | - | - | SCR | -
+BLNH | Bolenahalli Hal | missing: coordinates+district+state+division | - | - | SWR | -
+BLPL | Balel Pipariya | missing: coordinates+district+state+division | - | - | WR | -
+BMX | Bamankuwa | missing: coordinates+district+state+division | - | - | WR | -
+BNDB | Bonda Munda Lin | missing: coordinates+district+state+division | - | - | SER | -
+BNDC | Bonda Munda Lin | missing: coordinates+district+state+division | - | - | SER | -
+BNDD | Bonda Munda Lin | missing: coordinates+district+state+division | - | - | SER | -
+BNDE | Bonda Munda Lin | missing: coordinates+district+state+division | - | - | SER | -
+BNKT | Bankat | missing: coordinates+district+state+division | - | - | NR | -
+BNPP | Banpimpla | missing: coordinates+district+state+division | - | - | SCR | -
+BOA | Baheriya Road | missing: coordinates+district+state+division | - | - | WR | -
+BRCY | Vadodara Marsha | missing: coordinates+district+state+division | - | - | WR | -
+BRWN | Baherawan Halt | missing: coordinates+district+state+division | - | - | NER | -
+BSAR | Bhaiyasar | missing: coordinates+district+state+division | - | - | WR | -
+BSBA | Varanasi Jn | missing: coordinates+district+state+division | - | - | NER | -
+BSPC | Steel Auth Bhilai Power House | missing: coordinates+district+state+division | - | - | SECR | -
+BTBG | Betheriaghola Halt | missing: coordinates+district+state+division | - | - | ER | -
+BTGA | Bhutgoria | missing: coordinates+district+state+division | - | - | SER | -
+BWDC | Vijayawada West | missing: coordinates+district+state+division | - | - | SCR | -
+BWJ | Barwadag | missing: coordinates+district+state+division | - | - | SER | -
+BYK | Bastakulha | missing: coordinates+district+state+division | - | - | ECR | -
+BZAW | Vijaywada West | missing: coordinates+district+state+division | - | - | SCR | -
+BZZ | Bagdigi Halt | missing: coordinates+district+state+division | - | - | ECR | -
+CAE | Chandameta | missing: coordinates+district+state+division | - | - | SECR | -
+CBKB | Concor Siding Bgkt | missing: coordinates+district+state+division | - | - | NWR | -
+CCB | Mumbai Carnac Bundar | missing: coordinates+district+state+division | - | - | WR | -
+CCHR | Chhachhar | missing: coordinates+district+state+division | - | - | WR | -
+CCSJ | Jamtara Siding | missing: coordinates+district+state+division | - | - | ER | -
+CDO | Chandipur Bh | missing: coordinates+district+state+division | - | - | ER | -
+CHBJ | Channai Brijala | missing: coordinates+district+state+division | - | - | NWR | -
+CHTX | Kochi | missing: coordinates+district+state+division | - | - | SR | -
+CKLI | Chak Kali Halt | missing: coordinates+district+state+division | - | - | NR | -
+CKY | Chakra | missing: coordinates+district+state+division | - | - | NER | -
+CLAT | Lokmanya Tilak T | missing: coordinates+district+state+division | - | - | CR | -
+CMM | Chaka Maharajka | missing: coordinates+district+state+division | - | - | NWR | -
+CRNM | Crnm | missing: coordinates+district+state+division | - | - | CR | -
+DCCS | Daulatabad Siding | missing: coordinates+district+state+division | - | - | SCR | -
+DFSD | Fci Sliding Dankuni | missing: coordinates+district+state+division | - | - | ER | -
+DHZM | Dhola Mazra | missing: coordinates+district+state+division | - | - | NR | -
+DIQ | Dinagaon | missing: coordinates+district+state+division | - | - | SCR | -
+DLBS | Durg Link Block | missing: coordinates+district+state+division | - | - | SECR | -
+DOKA | Dokra Block Hut | missing: coordinates+district+state+division | - | - | ECR | -
+DQH | Daula Kot Bhai | missing: coordinates+district+state+division | - | - | NR | -
+DRJ | Dadar Jn | missing: coordinates+district+state+division | - | - | CR | -
+DRMT | Dhrumath | missing: coordinates+district+state+division | - | - | WR | -
+DTD | Dasalwada A Rd | missing: coordinates+district+state+division | - | - | WR | -
+DUV | Dunggarpur Qury | missing: coordinates+district+state+division | - | - | WR | -
+DUY | Dumiyani | missing: coordinates+district+state+division | - | - | WR | -
+DW | Dw | missing: coordinates+district+state+division | - | - | CR | -
+EGW | Magarwara | missing: coordinates+district+state+division | - | - | NR | -
+ERM | Ernakulam Marsh | missing: coordinates+district+state+division | - | - | SR | -
+ERMC | Ernakulam Marsh | missing: coordinates+district+state+division | - | - | SR | -
+ERMD | Ernakulam Marsh | missing: coordinates+district+state+division | - | - | SR | -
+ERSS | Ernakulam | missing: coordinates+district+state+division | - | - | SR | -
+FBGA | Forbebganj | missing: coordinates+district+state+division | - | - | ECR | -
+FGJ | Fatehgarh Jodhe | missing: coordinates+district+state+division | - | - | NWR | -
+FGS | Fort Gloster | missing: coordinates+district+state+division | - | - | SER | -
+FRK | Phaphara Kund | missing: coordinates+district+state+division | - | - | ECR | -
+FRN | Fareni | missing: coordinates+district+state+division | - | - | WR | -
+FRTK | Fartikui | missing: coordinates+district+state+division | - | - | WR | -
+GADG | Gandhinagar Jai | missing: coordinates+district+state+division | - | - | NWR | -
+GAV | Gavadaka | missing: coordinates+district+state+division | - | - | WR | -
+GBC | Godawari Bridge | missing: coordinates+district+state+division | - | - | SCR | -
+GBH | Gurrah Bridge | missing: coordinates+district+state+division | - | - | NR | -
+GBRS | Gobarsanda Halt | missing: coordinates+district+state+division | - | - | NR | -
+GDF | Ganidham | missing: coordinates+district+state+division | - | - | ER | -
+GGNC | Ganapur City Gd | missing: coordinates+district+state+division | - | - | WCR | -
+GHZ | Garhara Goods M | missing: coordinates+district+state+division | - | - | ECR | -
+GLK | Gola Ka Mandir | missing: coordinates+district+state+division | - | - | NCR | -
+GLL | Gill | missing: coordinates+district+state+division | - | - | NR | -
+GMP | Garh Madhupur | missing: coordinates+district+state+division | - | - | ECOR | -
+GOI | Gevrai | missing: coordinates+district+state+division | - | - | SCR | -
+GPMA | Gop Mota | missing: coordinates+district+state+division | - | - | WR | -
+GQR | Gopal Road | missing: coordinates+district+state+division | - | - | WCR | -
+GSNG | Gosain Gram | missing: coordinates+district+state+division | - | - | ER | -
+GTH | Ghanta | missing: coordinates+district+state+division | - | - | WR | -
+GWE | Ghotgewadi | missing: coordinates+district+state+division | - | - | SWR | -
+HBZ | Heslabera | missing: coordinates+district+state+division | - | - | SER | -
+HDCG | Haldia Dock Com | missing: coordinates+district+state+division | - | - | SER | -
+HESG | Bharat Heavy Electricals | missing: coordinates+district+state+division | - | - | WCR | -
+HHB | Hullohur Bridge | missing: coordinates+district+state+division | - | - | ECR | -
+HHZ | Raika Bag Palace | missing: coordinates+district+state+division | - | - | NWR | -
+HKRH | Hatkatora Halt | missing: coordinates+district+state+division | - | - | ER | -
+HNGL | Hangarahalli Ha | missing: coordinates+district+state+division | - | - | SWR | -
+HOM | Chennai Harbour | missing: coordinates+district+state+division | - | - | SR | -
+HRKR | Hridayapur Kura | missing: coordinates+district+state+division | - | - | NR | -
+HSC | Hasan City | missing: coordinates+district+state+division | - | - | SWR | -
+IND | Indor | missing: coordinates+district+state+division | - | - | WR | -
+IPN | Irimbanam | missing: coordinates+district+state+division | - | - | SR | -
+IVI | Itlamvaripalli | missing: coordinates+district+state+division | - | - | SCR | -
+JAHR | Jageshwar | missing: coordinates+district+state+division | - | - | SCR | -
+JASR | Jaloda Shajapur | missing: coordinates+district+state+division | - | - | WCR | -
+JGPM | Jaggayapalem | missing: coordinates+district+state+division | - | - | ECOR | -
+JGT | Jagaduri Town O | missing: coordinates+district+state+division | - | - | NR | -
+JHAR | Jhar | missing: coordinates+district+state+division | - | - | WR | -
+JNQS | Jamalpur New Quarry Siding | missing: coordinates+district+state+division | - | - | ER | -
+JTHT | Mughalsarai Jn Hut | missing: coordinates+district+state+division | - | - | ECR | -
+K | Block Hut K | missing: coordinates+district+state+division | - | - | NCR | -
+KAS | Kankret | missing: coordinates+district+state+division | - | - | NCR | -
+KBV | Khan Bhankri | missing: coordinates+district+state+division | - | - | NWR | -
+KDRK | Kondrapole | missing: coordinates+district+state+division | - | - | SCR | -
+KFG | Khorabar | missing: coordinates+district+state+division | - | - | NER | -
+KGFL | Kathghar Left | missing: coordinates+district+state+division | - | - | NR | -
+KGWD | Kagwad | missing: coordinates+district+state+division | - | - | WR | -
+KHCN | Khinchan | missing: coordinates+district+state+division | - | - | NWR | -
+KHDA | Khandia | missing: coordinates+district+state+division | - | - | WR | -
+KHRT | Karhauta | missing: coordinates+district+state+division | - | - | NWR | -
+KIBH | Koshi Block Hut | missing: coordinates+district+state+division | - | - | ECR | -
+KJNY | Khajpur Naya | missing: coordinates+district+state+division | - | - | NWR | -
+KKDN | Khapri Kheda | missing: coordinates+district+state+division | - | - | SECR | -
+KLDA | Kalediya | missing: coordinates+district+state+division | - | - | WR | -
+KLDK | Kalladaka | missing: coordinates+district+state+division | - | - | SWR | -
+KLMI | Kalamboli Exchange | missing: coordinates+district+state+division | - | - | CR | -
+KLNG | Klng | missing: coordinates+district+state+division | - | - | CR | -
+KLSR | Kalasar | missing: coordinates+district+state+division | - | - | WR | -
+KMDG | Kurmadanga | missing: coordinates+district+state+division | - | - | ER | -
+KMY | Kamudakkudi | missing: coordinates+district+state+division | - | - | SR | -
+KNHL | Kantenahalli | missing: coordinates+district+state+division | - | - | SWR | -
+KONC | Concor Term Kudalnagar | missing: coordinates+district+state+division | - | - | SR | -
+KPHR | Khallipur | missing: coordinates+district+state+division | - | - | NWR | -
+KPPH | Kushalpura Harnaha Halt | missing: coordinates+district+state+division | - | - | ECR | -
+KQUF | Kamarkundu Flag | missing: coordinates+district+state+division | - | - | ER | -
+KRIR | Khari Rohar Road | missing: coordinates+district+state+division | - | - | WR | -
+KRQT | Kartarpur Qts | missing: coordinates+district+state+division | - | - | NR | -
+KSBN | Kasbe Sukene | missing: coordinates+district+state+division | - | - | WR | -
+KSKA | Kausika | missing: coordinates+district+state+division | - | - | SWR | -
+KSLL | Khasoli | missing: coordinates+district+state+division | - | - | NWR | -
+KSLP | Kushalpura | missing: coordinates+district+state+division | - | - | NWR | -
+KSTS | Krisnamsetipali | missing: coordinates+district+state+division | - | - | SCR | -
+KSVL | Kansavali | missing: coordinates+district+state+division | - | - | SWR | -
+KTCY | Kota City | missing: coordinates+district+state+division | - | - | WCR | -
+KTIA | Kothia | missing: coordinates+district+state+division | - | - | WCR | -
+KTVR | Kautavari Agrm | missing: coordinates+district+state+division | - | - | SCR | -
+KURI | Kuri | missing: coordinates+district+state+division | - | - | SR | -
+KUTS | Kutcheedana | missing: coordinates+district+state+division | - | - | SECR | -
+KVNR | Karivlmvndanlur | missing: coordinates+district+state+division | - | - | SR | -
+KWDH | Kuwandih | missing: coordinates+district+state+division | - | - | NER | -
+KWG | Kawargaon | missing: coordinates+district+state+division | - | - | ECOR | -
+KXC | Kagmal | missing: coordinates+district+state+division | - | - | NWR | -
+KYDH | Kyadi | missing: coordinates+district+state+division | - | - | SECR | -
+KYNX | Kalyan Siding | missing: coordinates+district+state+division | - | - | CR | -
+LBGN | Lakshmipur Bhor | missing: coordinates+district+state+division | - | - | ER | -
+LBNG | Laxmipur Bhoran | missing: coordinates+district+state+division | - | - | ER | -
+LGP | Lingojipallie | missing: coordinates+district+state+division | - | - | SCR | -
+LMTD | Latemda | missing: coordinates+district+state+division | - | - | SER | -
+LQTS | Ludhiana Quick | missing: coordinates+district+state+division | - | - | NR | -
+LU | Lavara | missing: coordinates+district+state+division | - | - | SCR | -
+MAC | Machiyala | missing: coordinates+district+state+division | - | - | WR | -
+MATK | Matyakheri | missing: coordinates+district+state+division | - | - | WR | -
+MDKL | Mandiyai Kalan( | missing: coordinates+district+state+division | - | - | NWR | -
+MEI | Milakpur Halt | missing: coordinates+district+state+division | - | - | NR | -
+MHE | Mayen | missing: coordinates+district+state+division | - | - | SR | -
+MLBN | Mohalboni | missing: coordinates+district+state+division | - | - | SER | -
+MNGP | Manhgupur | missing: coordinates+district+state+division | - | - | NER | -
+MNVG | Navbharat | missing: coordinates+district+state+division | - | - | SCR | -
+MONE | Mone | missing: coordinates+district+state+division | - | - | SWR | -
+MQTS | Moradabad Qts | missing: coordinates+district+state+division | - | - | NR | -
+MTF | Masulipatam Port | missing: coordinates+district+state+division | - | - | SCR | -
+MTUJ | Mathura Jn | missing: coordinates+district+state+division | - | - | NCR | -
+MXX | Meerut City Mandi Si | missing: coordinates+district+state+division | - | - | NR | -
+MZNC | Mznc | missing: coordinates+district+state+division | - | - | CR | -
+NAH | Nahiyer | missing: coordinates+district+state+division | - | - | WR | -
+NBUB | Nibkaror | missing: coordinates+district+state+division | - | - | NCR | -
+NBVJ | New Bhuj | missing: coordinates+district+state+division | - | - | WR | -
+NF | Nagaur Mela | missing: coordinates+district+state+division | - | - | NWR | -
+NGBG | New Ganga Bridge | missing: coordinates+district+state+division | - | - | NR | -
+NGJ | Narayanappavala | missing: coordinates+district+state+division | - | - | ECOR | -
+NGK | Nagercoil O A | missing: coordinates+district+state+division | - | - | SR | -
+NGSM | New Muland Good | missing: coordinates+district+state+division | - | - | CR | -
+NKMS | Namkon Military Siding | missing: coordinates+district+state+division | - | - | SER | -
+NKZ | Nayakanali | missing: coordinates+district+state+division | - | - | ECR | -
+NLO | Xxx | missing: coordinates+district+state+division | - | - | NWR | -
+NLSP | Niyalishpara | missing: coordinates+district+state+division | - | - | ER | -
+NMI | Nemathathanpati | missing: coordinates+district+state+division | - | - | SR | -
+NT | Nathpura | missing: coordinates+district+state+division | - | - | WR | -
+NYNA | Naini | missing: coordinates+district+state+division | - | - | NCR | -
+ORD | Orcha Dham | missing: coordinates+district+state+division | - | - | NCR | -
+OSHI | Oshiwara | missing: coordinates+district+state+division | - | - | WR | -
+PAKM | Panahkulam | missing: coordinates+district+state+division | - | - | SR | -
+PCMN | Chandrapur Maha | missing: coordinates+district+state+division | - | - | SECR | -
+PDGR | Bombay Gr | missing: coordinates+district+state+division | - | - | WR | -
+PJW | Phaujuwala | missing: coordinates+district+state+division | - | - | NWR | -
+POJ | Punoti | missing: coordinates+district+state+division | - | - | SCR | -
+PRPT | Prshtampatnam | missing: coordinates+district+state+division | - | - | SCR | -
+PSKT | Parsik Tunnel | missing: coordinates+district+state+division | - | - | CR | -
+PTQT | Panipat Qts | missing: coordinates+district+state+division | - | - | NR | -
+PTX | Pata | missing: coordinates+district+state+division | - | - | NCR | -
+PXX | Bombay Parel Jn | missing: coordinates+district+state+division | - | - | CR | -
+RCPH | Ram Chandra Pur | missing: coordinates+district+state+division | - | - | SCR | -
+REW | Rewa | missing: coordinates+district+state+division | - | - | WCR | -
+RMUA | Rampur | missing: coordinates+district+state+division | - | - | NER | -
+RNZ | Ramnagar Road | missing: coordinates+district+state+division | - | - | NR | -
+ROHE | Rohe Road | missing: coordinates+district+state+division | - | - | CR | -
+RPMY | Royapuram Halt | missing: coordinates+district+state+division | - | - | SR | -
+RQTS | Rae Bareli Qt | missing: coordinates+district+state+division | - | - | NR | -
+RRR | Rajarampur Halt | missing: coordinates+district+state+division | - | - | NCR | -
+RSY | Rusha Bhdev Upa | missing: coordinates+district+state+division | - | - | WR | -
+RVSD | Rvsd | missing: coordinates+district+state+division | - | - | ECR | -
+RWSR | Mazhama Rajwansher | missing: coordinates+district+state+division | - | - | NR | -
+SALK | Salkea Goods | missing: coordinates+district+state+division | - | - | ER | -
+SDPA | Sundarpura | missing: coordinates+district+state+division | - | - | NWR | -
+SGH | Sgh | missing: coordinates+district+state+division | - | - | SER | -
+SH | Sher | missing: coordinates+district+state+division | - | - | NER | -
+SHIG | Singanallur Goods | missing: coordinates+district+state+division | - | - | SR | -
+SHRA | Shahera | missing: coordinates+district+state+division | - | - | WR | -
+SIX | Sidheswar | missing: coordinates+district+state+division | - | - | SCR | -
+SLTP | Sultanpur | missing: coordinates+district+state+division | - | - | CR | -
+SNGI | Singhnali | missing: coordinates+district+state+division | - | - | WR | -
+SNND | Snnd | missing: coordinates+district+state+division | - | - | KR | -
+SOTE | Sutarpete Halt | missing: coordinates+district+state+division | - | - | SR | -
+SPNR | Sriramnagar | missing: coordinates+district+state+division | - | - | SCR | -
+SPSG | Strutt Pit | missing: coordinates+district+state+division | - | - | SCR | -
+SQTS | Saharanpur Qt | missing: coordinates+district+state+division | - | - | NR | -
+SSNG | Shri Sharada Na | missing: coordinates+district+state+division | - | - | SWR | -
+STDA | Satarda | missing: coordinates+district+state+division | - | - | KR | -
+STRC | Satara Oa | missing: coordinates+district+state+division | - | - | CR | -
+SUNC | Surendranagar Halt | missing: coordinates+district+state+division | - | - | WR | -
+SUNN | Surendranagar Halt | missing: coordinates+district+state+division | - | - | WR | -
+SURH | Sukhra | missing: coordinates+district+state+division | - | - | ECR | -
+SURM | Solapur Jn | missing: coordinates+district+state+division | - | - | NWR | -
+SVRY | Savri | missing: coordinates+district+state+division | - | - | SCR | -
+SWZ | Siora | missing: coordinates+district+state+division | - | - | WCR | -
+SXH | Shingatgeri | missing: coordinates+district+state+division | - | - | SWR | -
+THAL | Thal | missing: coordinates+district+state+division | - | - | CR | -
+THH | Thana Halt | missing: coordinates+district+state+division | - | - | SECR | -
+TIKE | Tikoree | missing: coordinates+district+state+division | - | - | WCR | -
+TMJ | Tamara Kulam | missing: coordinates+district+state+division | - | - | SR | -
+TMM | Tambadmal | missing: coordinates+district+state+division | - | - | CR | -
+TNB | Tnb | missing: coordinates+district+state+division | - | - | ECOR | -
+TNWR | Tonkarwar | missing: coordinates+district+state+division | - | - | NWR | -
+TPGY | Tiruchirappalli | missing: coordinates+district+state+division | - | - | SR | -
+TPMP | Tippampatti | missing: coordinates+district+state+division | - | - | SR | -
+TPYS | Tirupati Work S | missing: coordinates+district+state+division | - | - | SCR | -
+TRPT | Tirupparaithuri | missing: coordinates+district+state+division | - | - | SR | -
+TRTH | Tirth | missing: coordinates+district+state+division | - | - | WCR | -
+TSH | Talshahi | missing: coordinates+district+state+division | - | - | NCR | -
+TSM | Traisamadh | missing: coordinates+district+state+division | - | - | WR | -
+TVD | Tvd | missing: coordinates+district+state+division | - | - | KR | -
+UHM | Udhampur | missing: coordinates+district+state+division | - | - | NR | -
+ULR | Ultadanga Road | missing: coordinates+district+state+division | - | - | ER | -
+UNIC | Vijayawada North | missing: coordinates+district+state+division | - | - | SCR | -
+UNWC | Vijayawada New | missing: coordinates+district+state+division | - | - | SCR | -
+UQTS | Unnao Quick Transit Service | missing: coordinates+district+state+division | - | - | NR | -
+VDPD | Vadla Pudi | missing: coordinates+district+state+division | - | - | ECOR | -
+VJBA | Brijbehra | missing: coordinates+district+state+division | - | - | NR | -
+VJC | Vijayanagara Co | missing: coordinates+district+state+division | - | - | SWR | -
+VKBH | Ibh Between Vm | missing: coordinates+district+state+division | - | - | SR | -
+VPD | Valappadi | missing: coordinates+district+state+division | - | - | SR | -
+VPM | Vaithillngapuram | missing: coordinates+district+state+division | - | - | SR | -
+VQTS | Varanasi Quick | missing: coordinates+district+state+division | - | - | NR | -
+VVBH | Ibh Between Vgm | missing: coordinates+district+state+division | - | - | SR | -
+VZT | Vishakhapatinam | missing: coordinates+district+state+division | - | - | ECOR | -
+WAD | Wadali | missing: coordinates+district+state+division | - | - | WR | -
+WB | Mumbai (Wadi Bandar) | missing: coordinates+district+state+division | - | - | CR | -
+WD | Wadi | missing: coordinates+district+state+division | - | - | CR | -
+WGN | Waghaniya | missing: coordinates+district+state+division | - | - | WR | -
+YMP | Yerrampalli | missing: coordinates+district+state+division | - | - | SWR | -
+ZAR | Jharola | missing: coordinates+district+state+division | - | - | WR | -
+
+--- type=technical missing: coordinates+division (120) ---
+AJLS | Arakkonam Loco Shed | missing: coordinates+division | Ranipet | Tamil Nadu | SR | -
+AKB | Akola B Cabin | missing: coordinates+division | Akola | Maharashtra | CR | -
+AMIC | Amravati Coach Yard | missing: coordinates+division | Amravati | Maharashtra | CR | -
+AMLX | Amla Yard | missing: coordinates+division | Betul | Madhya Pradesh | CR | -
+AQ | Ajni Electric Loco Shed | missing: coordinates+division | Nagpur | Maharashtra | CR | -
+AQX | Ajni Yard | missing: coordinates+division | Nagpur | Maharashtra | CR | -
+BDLS | Badnera Old Steam Loco Shed | missing: coordinates+division | Amravati | Maharashtra | CR | -
+BDRW | Badnera Wagon Repair Workshop | missing: coordinates+division | Amravati | Maharashtra | CR | -
+BDYD | Bhilai H Cabin | missing: coordinates+division | Durg | Chhatisgarh | SECR | -
+BDYX | Badnera Jn Yard | missing: coordinates+division | Amravati | Maharashtra | CR | -
+BIEC | Baikunth East Cabin | missing: coordinates+division | Raipur | Chhatisgarh | SECR | -
+BJUP | Barauni Bypass | missing: coordinates+division | Begusarai | Bihar | ECR | -
+BKLC | Barkakana Linc Cabin | missing: coordinates+division | Ramgarh | Jharkhand | ECR | -
+BPHI | Baiyyappanahalli Cabin | missing: coordinates+division | Bangalore | Karnataka | SWR | -
+BTIA | Bhatinda A Cabin | missing: coordinates+division | Bathinda | Punjab | NR | -
+BTSS | Barauni Thermal Power Stn | missing: coordinates+division | Begusarai | Bihar | ECR | -
+BYP1 | Baiyappanahalli Yard | missing: coordinates+division | Bangalore | Karnataka | SWR | -
+CCTA | Concor Container Terminal | missing: coordinates+division | Bharuch | Gujarat | WR | -
+CLWS | Chitranjan Loco Works | missing: coordinates+division | Paschim Bardhaman | West Bengal | ER | -
+DDCL | Dombivli Control Cabin | missing: coordinates+division | Thane | Maharashtra | CR | -
+DLS-ERS | Ernakulam Diesel Loco Shed | missing: coordinates+division | Ernakulam | Kerala | SR | -
+DTCC | Dativli Chord Cabin | missing: coordinates+division | Thane | Maharashtra | CR | -
+ED-DLS | Erode Diesel Loco Shed | missing: coordinates+division | Erode | Tamil Nadu | SR | -
+ESDS | Er Store Depot | missing: coordinates+division | North 24 Parganas | West Bengal | ER | -
+ETBC | Itarsi B Cabin | missing: coordinates+division | Hoshangabad | Madhya Pradesh | WCR | -
+FOCS | Flyover Cabin Sonenagar | missing: coordinates+division | Aurangabad | Bihar | ECR | -
+GCCN | Gurla C Cabin | missing: coordinates+division | Bundi | Rajasthan | WCR | -
+GQLC | Gurla C Cabin | missing: coordinates+division | Bundi | Rajasthan | WCR | -
+GQLD | Gurla D Cabin | missing: coordinates+division | Bundi | Rajasthan | WCR | -
+HEOC | Hathbandh East Outer Cabin | missing: coordinates+division | Raipur | Chhatisgarh | SECR | -
+JNCB | Junction Cabin | missing: coordinates+division | Rupnagar | Punjab | NR | -
+JNCV | Morinda Bypass Cabin | missing: coordinates+division | Rupnagar | Punjab | NR | -
+JTJB | Jolarpettai B Cabin | missing: coordinates+division | Tirupattur | Tamil Nadu | SR | -
+KDKC | Kandivli Emu Shed | missing: coordinates+division | Mumbai Suburban | Maharashtra | WR | -
+KGBC | Karimganj Bypass Cabin | missing: coordinates+division | Karimganj | Assam | NFR | -
+KIRO | Katihar Outer | missing: coordinates+division | Katihar | Bihar | ECR | -
+KIRW | Katihar Cabin | missing: coordinates+division | Katihar | Bihar | ECR | -
+KSCN | Kanalus South Cabin | missing: coordinates+division | Jamnagar | Gujarat | WR | -
+KTTY | Kota Yard | missing: coordinates+division | Kota | Rajasthan | WCR | -
+LLHW | Liluah Workshop | missing: coordinates+division | Howrah | West Bengal | ER | -
+LNKB | Link B Cabin | missing: coordinates+division | Sundargarh | Odisha | SER | -
+MBCA | Mahananda A Cabin | missing: coordinates+division | Malda | West Bengal | ER | -
+MBCB | Mahananda B Cabin | missing: coordinates+division | Malda | West Bengal | ER | -
+MGSO | Mughal Sarai Outer | missing: coordinates+division | Chandauli | Uttar Pradesh | ECR | -
+NFKA | New Farakka A Cabin | missing: coordinates+division | Murshidabad | West Bengal | ER | -
+NGPD | Nagpur D Cabin | missing: coordinates+division | Nagpur | Maharashtra | SECR | -
+OKAC | Okhla Cabin | missing: coordinates+division | East | Delhi | NR | -
+PFMA | Pfm Cabin A | missing: coordinates+division | Prayagraj | Uttar Pradesh | NR | -
+PFMB | Pfm Cabin B | missing: coordinates+division | Prayagraj | Uttar Pradesh | NR | -
+RGCR | Ratanagarh Jn Cabin | missing: coordinates+division | Churu | Rajasthan | NWR | -
+RPM-ELS | Royapuram Electric Loco Shed | missing: coordinates+division | Chennai | Tamil Nadu | SR | -
+SDBR | Shedubhar | missing: coordinates+division | Amreli | Gujarat | WR | -
+SGBB | Bhilai Marshaling Yard | missing: coordinates+division | Durg | Chhatisgarh | SECR | -
+SNEC | Surendranagar East Cabin | missing: coordinates+division | Surendranagar | Gujarat | WR | -
+SRRA | Shoranur A Cabin | missing: coordinates+division | Palakkad | Kerala | SR | -
+TGR1 | Block And Catch Siding Cabine No1 | missing: coordinates+division | Thane | Maharashtra | CR | -
+TRNL | Tirunelveli Cabin | missing: coordinates+division | Tirunelveli | Tamil Nadu | SR | -
+UGNC | Ujjain C Cabin | missing: coordinates+division | Ujjain | Madhya Pradesh | WR | -
+UKWC | Urkura West Cabin | missing: coordinates+division | Raipur | Chhatisgarh | SECR | -
+X101 | Ksra Igp Cabin 1 | missing: coordinates+division | Thane | Maharashtra | CR | -
+X102 | Ksra Igp Cabin 2 | missing: coordinates+division | Thane | Maharashtra | CR | -
+X103 | Ksra Igp Cabin 3 | missing: coordinates+division | Thane | Maharashtra | CR | -
+XX-AMIB | Amravati Bypass Cabin | missing: coordinates+division | Amravati | Maharashtra | CR | -
+XX-AMIO | Amravati Outer Cabin | missing: coordinates+division | Amravati | Maharashtra | CR | -
+XX-ANNB | Anand Bypass Cabin | missing: coordinates+division | Anand | Gujarat | WR | -
+XX-ANNC | Anand Chord Cabin | missing: coordinates+division | Anand | Gujarat | WR | -
+XX-ASKC | Arsikere Junction Cabin | missing: coordinates+division | Hassan | Karnataka | SWR | -
+XX-AWRB | Alwar Bypass Cabin | missing: coordinates+division | Alwar | Rajasthan | NWR | -
+XX-AWRC | Alwar Chord Cabin | missing: coordinates+division | Alwar | Rajasthan | NWR | -
+XX-AWRO | Alwar Outer Cabin | missing: coordinates+division | Alwar | Rajasthan | NWR | -
+XX-BAYL | Ballari Link Cabin | missing: coordinates+division | Ballari | Karnataka | SWR | -
+XX-BDBY | Badnera Bypass Cabin | missing: coordinates+division | Amravati | Maharashtra | CR | -
+XX-BDCB | Bhadrachalam Road Bypass Cabin | missing: coordinates+division | Bhadradri Kothagudem | Telangana | SCR | -
+XX-BDCC | Bhadrachalam Road Chord Cabin | missing: coordinates+division | Bhadradri Kothagudem | Telangana | SCR | -
+XX-BDWO | Biradhwal Outer Cabin | missing: coordinates+division | Ganganagar | Rajasthan | NWR | -
+XX-BDXO | Badnera Outer Cabin | missing: coordinates+division | Amravati | Maharashtra | CR | -
+XX-BECD | Berach D Cabin | missing: coordinates+division | Chittorgarh | Rajasthan | NWR | -
+XX-BECE | Berach E Cabin | missing: coordinates+division | Chittorgarh | Rajasthan | NWR | -
+XX-BGKB | Bangurkela Bypass Cabin | missing: coordinates+division | Sundargarh | Odisha | ECOR | -
+XX-BGKC | Bangurkela Chord Cabin | missing: coordinates+division | Sundargarh | Odisha | ECOR | -
+XX-BGPB | Baghupal Bypass Cabin | missing: coordinates+division | Jajpur | Odisha | ECOR | -
+XX-BHBC | Baruch Bypass Cabin | missing: coordinates+division | Bharuch | Gujarat | WR | -
+XX-BHCC | Bharuch Chord Cabin | missing: coordinates+division | Bharuch | Gujarat | WR | -
+XX-BHRO | Bharoli Outer Cabin | missing: coordinates+division | Pathankot | Punjab | NR | -
+XX-BKNC | Bankra Nayabaj Cabin | missing: coordinates+division | Howrah | West Bengal | ER | -
+XX-BSBC | Varanasi Outer Cabin | missing: coordinates+division | Varanasi | Uttar Pradesh | NR | -
+XX-BTEC | Bharatpur Chord Cabin | missing: coordinates+division | Bharatpur | Rajasthan | NWR | -
+XX-BTEO | Bharatpur Outer Cabin | missing: coordinates+division | Bharatpur | Rajasthan | NWR | -
+XX-BTIC | Bathinda Chord Cabin | missing: coordinates+division | Bathinda | Punjab | NR | -
+XX-BTICO | Bathinda Cantt Outer Cabin | missing: coordinates+division | Bathinda | Punjab | NR | -
+XX-BTIO | Bathinda Outer Cabin | missing: coordinates+division | Bathinda | Punjab | NR | -
+XX-CHRB | Chirmiri Bypass Cabin | missing: coordinates+division | Koriya | Chhatisgarh | SECR | -
+XX-CHTB | Chanehti Bypass Cabin | missing: coordinates+division | Bareilly | Uttar Pradesh | NR | -
+XX-CLDO | Chandlodiya Outer Cabin | missing: coordinates+division | Ahmadabad | Gujarat | WR | -
+XX-CNAO | Chanderiya Outer Cabin | missing: coordinates+division | Chittorgarh | Rajasthan | NWR | -
+XX-CPHC | Champa Chord Cabin | missing: coordinates+division | Korba | Chhatisgarh | SECR | -
+XX-DDBC | Daund Block Cabin | missing: coordinates+division | Pune | Maharashtra | CR | -
+XX-DDCC | Daund Chord Cabin | missing: coordinates+division | Pune | Maharashtra | CR | -
+XX-DKZO | Delhi Kishan Ganj Outer Cabin | missing: coordinates+division | North East | Delhi | NR | -
+XX-DMGC | Dhamalgaon Chord Cabin | missing: coordinates+division | Dibrugarh | Assam | NFR | -
+XX-DSAO | Delhi Shahadra Outer Cabin | missing: coordinates+division | East | Delhi | NR | -
+XX-ERNO | Ernakulam Town Outer Cabin | missing: coordinates+division | Ernakulam | Kerala | SR | -
+XX-FBB | Faridabad B Cabin | missing: coordinates+division | Faridabad | Haryana | NR | -
+XX-GIMB | Gandhidham Bypass Cabin | missing: coordinates+division | Kutch | Gujarat | WR | -
+XX-GOCB | Ponmalai Golden Rock Bypass Cabin | missing: coordinates+division | Tiruchirappalli | Tamil Nadu | SR | -
+XX-HGB | Hotgi Bypass Cabin | missing: coordinates+division | Solapur | Maharashtra | CR | -
+XX-HGO | Hotgi Outer Cabin | missing: coordinates+division | Solapur | Maharashtra | CR | -
+XX-HPTB | Hosapete Bypass Cabin | missing: coordinates+division | Ballari | Karnataka | SWR | -
+XX-HSRC | Hisar Bypass Cabin | missing: coordinates+division | Hisar | Haryana | NR | -
+XX-IAAO | Indara Outer Cabin | missing: coordinates+division | Mau | Uttar Pradesh | NR | -
+XX-ICF | Integral Coach Factory | missing: coordinates+division | Chennai | Tamil Nadu | SR | -
+XX-JKEB | Jukehi Bypass Cabin | missing: coordinates+division | Katni | Madhya Pradesh | WCR | -
+XX-JMOA | Jalamb Outer A Cabin | missing: coordinates+division | Buldhana | Maharashtra | CR | -
+XX-JMOB | Jalamb Outer B Cabin | missing: coordinates+division | Buldhana | Maharashtra | CR | -
+XX-JNNB | Jamuniatanr Bridge Cabin | missing: coordinates+division | Dhanbad | Jharkhand | SER | -
+XX-JSGB | Jharsuguda Bypass Cabin | missing: coordinates+division | Jharsuguda | Odisha | ECOR | -
+XX-JSGO | Jharsuguda East Outer Cabin | missing: coordinates+division | Jharsuguda | Odisha | ECOR | -
+XX-JSPO | Jashapar Outer Cabin | missing: coordinates+division | Jamnagar | Gujarat | WR | -
+YPRA | Yesvantpur Cabin | missing: coordinates+division | Bangalore | Karnataka | SWR | -
+YYNGPI | Itwari Bypass Cabin | missing: coordinates+division | Nagpur | Maharashtra | SECR | -
+
+--- type=invalid missing: coordinates+district+state+zone+division (76) ---
+ADG | Alamdanga | missing: coordinates+district+state+zone+division | - | - | - | -
+ANKX | Ank Mmr Direct | missing: coordinates+district+state+zone+division | - | - | - | -
+BEN | Benepole | missing: coordinates+district+state+zone+division | - | - | - | -
+BEZ | Bejerdanga | missing: coordinates+district+state+zone+division | - | - | - | -
+BOO | Bhangura | missing: coordinates+district+state+zone+division | - | - | - | -
+BRBE | Boral Bridge | missing: coordinates+district+state+zone+division | - | - | - | -
+BWNU | Bwnu | missing: coordinates+district+state+zone+division | - | - | - | -
+BYM | Bheramara Jn | missing: coordinates+district+state+zone+division | - | - | - | -
+C | Kidderpore Dock | missing: coordinates+district+state+zone+division | - | - | - | -
+CAL | Howrah Jn | missing: coordinates+district+state+zone+division | - | - | - | -
+CBS | Chunbhati | missing: coordinates+district+state+zone+division | - | - | - | -
+CGT | Chengutia | missing: coordinates+district+state+zone+division | - | - | - | -
+CHPU | Chuttakpuri | missing: coordinates+district+state+zone+division | - | - | - | -
+CMO | Chatmohar | missing: coordinates+district+state+zone+division | - | - | - | -
+CO | Chuadanga | missing: coordinates+district+state+zone+division | - | - | - | -
+CSTN | Sanatnagar Siding | missing: coordinates+district+state+zone+division | - | - | - | -
+DABB | Dhaka Bimanbandar | missing: coordinates+district+state+zone+division | - | - | - | -
+DACT | Dhaka Cantt | missing: coordinates+district+state+zone+division | - | - | - | -
+DIS | Dilpasar Road | missing: coordinates+district+state+zone+division | - | - | - | -
+DM | Dimow | missing: coordinates+district+state+zone+division | - | - | - | -
+DRM | Dhirasram | missing: coordinates+district+state+zone+division | - | - | - | -
+DRSA | Darsana | missing: coordinates+district+state+zone+division | - | - | - | -
+DT | Daulatpur | missing: coordinates+district+state+zone+division | - | - | - | -
+DTZ | Daulatpur College | missing: coordinates+district+state+zone+division | - | - | - | -
+FGN | Fagunagaon | missing: coordinates+district+state+zone+division | - | - | - | -
+GAK | Guakhra | missing: coordinates+district+state+zone+division | - | - | - | -
+GBJ | Golbathan | missing: coordinates+district+state+zone+division | - | - | - | -
+GBY | Guabari | missing: coordinates+district+state+zone+division | - | - | - | -
+GFB | Gofurabad | missing: coordinates+district+state+zone+division | - | - | - | -
+GNTP | Gntp | missing: coordinates+district+state+zone+division | - | - | - | -
+GOEP | Goethals Siding | missing: coordinates+district+state+zone+division | - | - | - | -
+HS | Halsa | missing: coordinates+district+state+zone+division | - | - | - | -
+JCG | Jhikargaccha | missing: coordinates+district+state+zone+division | - | - | - | -
+JESR | Jessore | missing: coordinates+district+state+zone+division | - | - | - | -
+JOI | Jamtoil Jn | missing: coordinates+district+state+zone+division | - | - | - | -
+JRP | Joyrampur | missing: coordinates+district+state+zone+division | - | - | - | -
+JYR | Joydebpur | missing: coordinates+district+state+zone+division | - | - | - | -
+KDCR | Sanvardam Crchm | missing: coordinates+district+state+zone+division | - | - | - | -
+KHMP | Khempur | missing: coordinates+district+state+zone+division | - | - | - | -
+KPET | Kidderpore East | missing: coordinates+district+state+zone+division | - | - | - | -
+KTLI | Kathaltali Halt | missing: coordinates+district+state+zone+division | - | - | - | -
+LMR | Lahari Mohanpur | missing: coordinates+district+state+zone+division | - | - | - | -
+MAW | Machai Siding | missing: coordinates+district+state+zone+division | - | - | - | -
+MHRA | Mohera | missing: coordinates+district+state+zone+division | - | - | - | -
+MIP | Mirpur | missing: coordinates+district+state+zone+division | - | - | - | -
+MLDA | Maldatown | missing: coordinates+district+state+zone+division | - | - | - | -
+MNG | Manihari Ghat | missing: coordinates+district+state+zone+division | - | - | - | -
+MOCK | Mauchak | missing: coordinates+district+state+zone+division | - | - | - | -
+MODI | Muladuli | missing: coordinates+district+state+zone+division | - | - | - | -
+MRZP | Mirzapur Bangladesh | missing: coordinates+district+state+zone+division | - | - | - | -
+MSG | Munshiganj | missing: coordinates+district+state+zone+division | - | - | - | -
+MZRA | Majhgram | missing: coordinates+district+state+zone+division | - | - | - | -
+NAP | Noapara | missing: coordinates+district+state+zone+division | - | - | - | -
+NAR | Nar | missing: coordinates+district+state+zone+division | - | - | - | -
+NBUJ | New Bhuj | missing: coordinates+district+state+zone+division | - | - | - | -
+NCBD2 | Ncbd2 | missing: coordinates+district+state+zone+division | - | - | - | -
+PDB | Poradoho Jn | missing: coordinates+district+state+zone+division | - | - | - | -
+PEY | Pakshi | missing: coordinates+district+state+zone+division | - | - | - | -
+PLZ | Phultala | missing: coordinates+district+state+zone+division | - | - | - | -
+RDA | Rupdia | missing: coordinates+district+state+zone+division | - | - | - | -
+RIP | Rohanpur | missing: coordinates+district+state+zone+division | - | - | - | -
+SGN | Singia | missing: coordinates+district+state+zone+division | - | - | - | -
+SGUR | Siliguri Jn Ng | missing: coordinates+district+state+zone+division | - | - | - | -
+SMA | Shahid Monsur Ali | missing: coordinates+district+state+zone+division | - | - | - | -
+SOC | Shillong O A | missing: coordinates+district+state+zone+division | - | - | - | -
+SOV | Salop | missing: coordinates+district+state+zone+division | - | - | - | -
+STAR | Satar Halt | missing: coordinates+district+state+zone+division | - | - | - | -
+TAGL | Tangail | missing: coordinates+district+state+zone+division | - | - | - | -
+TGI | Tongi | missing: coordinates+district+state+zone+division | - | - | - | -
+TKKD | Tikekarwadi | missing: coordinates+district+state+zone+division | - | - | - | -
+TOB | Tetonbari | missing: coordinates+district+state+zone+division | - | - | - | -
+TSKG | Tinsukia Goods | missing: coordinates+district+state+zone+division | - | - | - | -
+TTH | Tirumlai Hls Oa | missing: coordinates+district+state+zone+division | - | - | - | -
+ULP | Ullapara | missing: coordinates+district+state+zone+division | - | - | - | -
+VHU | Vhu | missing: coordinates+district+state+zone+division | - | - | - | -
+WPH | West Point Halt | missing: coordinates+district+state+zone+division | - | - | - | -
+
+--- type=technical missing: division (76) ---
+AJLE | Azimganj Jn Cabin | missing: division | Murshidabad | West Bengal | ER | - | 24.238270,88.257363
+BDA | Vadodara C Cabin | missing: division | Vadodara | Gujarat | WR | - | 22.318357,73.177830
+BDLC | Bonidanga Link Cabin | missing: division | Murshidabad | West Bengal | ER | - | 24.822167,87.798331
+BEC | Berach Jn Cabin | missing: division | Chittorgarh | Rajasthan | WR | - | 24.896442,74.615232
+BHBT | Block Hut Basantpur | missing: division | Kathua | Jammu And Kashmir | NR | - | 32.559965,75.059067
+BHCH | Block Cabin Chakki Bank | missing: division | Pathankot | Punjab | NR | - | 32.241975,75.651062
+BKCA | Bokaro Steel City A Cabin | missing: division | Bokaro | Jharkhand | SER | - | 23.649514,86.087726
+BKSN | Bksc North Cabin | missing: division | Bokaro | Jharkhand | SER | - | 23.671356,86.078541
+BRGY | Vadodara D Cabin | missing: division | Vadodara | Gujarat | WR | - | 22.344458,73.159087
+BRGZ | Vadodara E Cabin | missing: division | Vadodara | Gujarat | WR | - | 22.363671,73.159395
+BSBN | Bhusawal B Cabin | missing: division | Jalgaon | Maharashtra | CR | - | 21.049919,75.822458
+BTIB | Bhatinda B Cabin | missing: division | Bathinda | Punjab | NR | - | 30.150805,74.940231
+BTWN | Betwa Cabin | missing: division | Vidisha | Madhya Pradesh | WCR | - | 23.509201,77.787463
+BYPY | Baiyyappanahalli Yard Cabin | missing: division | Bangalore | Karnataka | SWR | - | 13.006731,77.625580
+CABN | Bhilai Cabin | missing: division | Durg | Chhatisgarh | SECR | - | 21.236052,81.499084
+CNJO | Juhi Outer Cabin | missing: division | Kanpur Nagar | Uttar Pradesh | NCR | - | 26.453190,80.323910
+CORD | Bilaspur Chord Cabin | missing: division | Bilaspur | Chhatisgarh | SECR | - | 22.082796,82.125212
+DCAB | Bhilai D Cabin | missing: division | Durg | Chhatisgarh | SECR | - | 21.226612,81.477969
+DCOP | Durgapur Coke Oven Plant Exchange Yard Sdg Waria | missing: division | Paschim Bardhaman | West Bengal | ER | - | 23.505136,87.298232
+DDJA | Daund Goods Yard | missing: division | Pune | Maharashtra | CR | - | 18.465937,74.560762
+DLCB | Durg Link Cabin | missing: division | Durg | Chhatisgarh | SECR | - | 21.197156,81.300896
+DSBC | Delhi Shahdara Block Cabin | missing: division | East | Delhi | NR | - | 28.677357,77.300220
+EOC | Udl East Outer Cabin | missing: division | Paschim Bardhaman | West Bengal | ER | - | 23.569452,87.203608
+ERSD | Ernakulam D Cabin | missing: division | Ernakulam | Kerala | SR | - | 9.979712,76.306549
+ETB | Itarsi B Cabin | missing: division | Hoshangabad | Madhya Pradesh | WCR | - | 22.591346,77.709215
+ETF | Itarsi F Cabin | missing: division | Hoshangabad | Madhya Pradesh | WCR | - | 22.615210,77.774856
+FOCM | Flyover Cabin Mughalsarai | missing: division | Chandauli | Uttar Pradesh | ECR | - | 25.289359,83.172391
+GIMC | Gandhidham Cabin | missing: division | Kutch | Gujarat | WR | - | 23.095023,70.150716
+GYJ | Gooty Junction Cabin | missing: division | Anantapur | Andhra Pradesh | SCR | - | 15.140041,77.650955
+HBQ | Hubli East Cab | missing: division | Dharwad | Karnataka | SWR | - | 15.348063,75.155355
+HJN | Howrah Jn Cabin | missing: division | Howrah | West Bengal | ER | - | 22.583533,88.342811
+IFCO | Iffco Cabin | missing: division | Ahmadabad | Gujarat | WR | - | 23.179203,72.535718
+IFFC | Iffco Cabin | missing: division | Gandhinagar | Gujarat | WR | - | 23.212087,72.520108
+ITMA | Itarsi Marshaling Yard | missing: division | Hoshangabad | Madhya Pradesh | WCR | - | 22.606346,77.759442
+JBCN | Joda Block Cabin | missing: division | Kendujhar | Odisha | SER | - | 22.024168,85.433830
+JHSA | Jhansi A Cabin | missing: division | Jhansi | Uttar Pradesh | NCR | - | 25.419490,78.545787
+KPAW | Kanchrapara Workshop Gate | missing: division | North 24 Parganas | West Bengal | ER | - | 22.935794,88.445352
+KRPB | Koraput B Cabin Bh | missing: division | Koraput | Odisha | ECOR | - | 18.797786,82.724006
+KZJE | Kazipet E Cabin | missing: division | Warangal Urban | Telangana | SCR | - | 17.975697,79.561183
+KZJF | Kazipet F Cabin | missing: division | Warangal Urban | Telangana | SCR | - | 17.974824,79.577271
+LBH | Dilkusha Cabin | missing: division | Lucknow | Uttar Pradesh | NR | - | 26.831130,80.966867
+LJKR | Lajkura Cabin | missing: division | Jharsuguda | Odisha | SECR | - | 21.809025,83.888267
+LRJC | Laksar North Cabin | missing: division | Haridwar | Uttarakhand | NR | - | 29.767009,78.001760
+LRNC | Laksar North Cabin | missing: division | Haridwar | Uttarakhand | NR | - | 29.771552,78.011318
+MGMY | Mughal Sarai Marshaling Yard | missing: division | Chandauli | Uttar Pradesh | ECR | - | 25.287126,83.136170
+MIX | Manipuram Cabin | missing: division | Guntur | Andhra Pradesh | SCR | - | 16.299530,80.457590
+MMRB | Manmad B Cabin | missing: division | Nashik | Maharashtra | CR | - | 20.231474,74.449556
+NBQY | New Bongaigaon Yard | missing: division | Bongaigaon | Assam | NFR | - | 26.472113,90.521486
+NEWC | New West Cabin | missing: division | Chandauli | Uttar Pradesh | ECR | - | 25.273790,83.109210
+NEYT | Ntpc Exchange Yard Talcher | missing: division | Angul | Odisha | ECoR | - | 20.919626,85.208100
+NFKB | New Farakka B Cabin | missing: division | Murshidabad | West Bengal | ER | - | 24.782115,87.915793
+NNCN | Nagnath Cabin | missing: division | Raigad | Maharashtra | CR | - | 18.854079,73.359131
+NPTY | Nimpura Through Yard | missing: division | Paschim Medinipur | West Bengal | SER | - | 22.325255,87.265053
+OBAC | Obra A Cabin | missing: division | Sonbhadra | Uttar Pradesh | ECR | - | 24.446331,82.988313
+OHAN | Ohancabin | missing: division | Chitrakoot | Uttar Pradesh | NCR | - | 25.102455,81.017247
+RTD | Ratlam A Cabin | missing: division | Ratlam | Madhya Pradesh | WR | - | 23.335631,75.042913
+RTME | Ratlam East Cabin | missing: division | Ratlam | Madhya Pradesh | WR | - | 23.359790,75.067019
+SBID | Sabarmati D Cabin | missing: division | Ahmadabad | Gujarat | WR | - | 23.101488,72.570275
+SBTA | Sabarmati A Cabin | missing: division | Ahmadabad | Gujarat | WR | - | 23.050805,72.592931
+SBTF | Sabarmati F Cabin | missing: division | Ahmadabad | Gujarat | WR | - | 23.085912,72.570106
+SMPC | Shambhupura C Cabin | missing: division | Udaipur | Rajasthan | WR | - | 24.792781,74.638449
+SRRB | Shoranur B Cabin | missing: division | Palakkad | Kerala | SR | - | 10.759868,76.271000
+STNC | Sitarampur Link Cabin | missing: division | Paschim Bardhaman | West Bengal | ER | - | 23.745854,86.885648
+SUNW | Surendra Nagar (W) Cabin | missing: division | Surendranagar | Gujarat | WR | - | 22.734875,71.636363
+TGR2 | Block And Catch Siding Cabine No2 | missing: division | Thane | Maharashtra | CR | - | 19.701406,73.499954
+TGR3 | Block And Catch Siding Cabine No3 | missing: division | Thane | Maharashtra | CR | - | 19.674468,73.485951
+TKDC | Tuglakabad Cabin | missing: division | South | Delhi | NR | - | 28.458853,77.303032
+TLTM | Talcher Thermal | missing: division | Angul | Odisha | ECoR | - | 20.910535,85.214161
+UDLE | Andal East Cabin | missing: division | Paschim Bardhaman | West Bengal | ER | - | 23.571720,87.199696
+UDLW | Andal West Cabin | missing: division | Paschim Bardhaman | West Bengal | ECR | - | 23.584024,87.168796
+UJNC | Ujn C Cabin | missing: division | Ujjain | Madhya Pradesh | WR | - | 23.184543,75.801153
+ULTL | Kulti Link Cabin | missing: division | Paschim Bardhaman | West Bengal | ER | - | 23.734566,86.865534
+VGDC | Viramgam D Cabin | missing: division | Ahmadabad | Gujarat | WR | - | 23.137395,72.042828
+VHCH | Block Cabin Chakki | missing: division | Patna | Bihar | ECR | - | 25.559662,84.806277
+WCB | West Cabin Gaya | missing: division | Gaya | Bihar | ECR | - | 24.798676,84.971299
+WML | Bedeshwar   Windmill | missing: division | Jamnagar | Gujarat | WR | - | 22.504480,70.041934
+
+--- type=technical missing: coordinates (56) ---
+ACDA | Ajni Container Depot | missing: coordinates | Nagpur | Maharashtra | CR | NAGPUR
+ADAW | Adra Workshop | missing: coordinates | Purulia | West Bengal | SER | ADRA
+AMBH | Aghwanpur Block Hut | missing: coordinates | Moradabad | Uttar Pradesh | NR | MORADABAD
+BAMY | Bandra Marshalling Yard | missing: coordinates | Mumbai Suburban | Maharashtra | WR | Mumbai
+BAYP | Ballari Bypass Cabin | missing: coordinates | Ballari | Karnataka | SWR | HUBBALLI
+BBNB | Bogibeel Bridge North Block Hut | missing: coordinates | Dhemaji | Assam | NFR | RANGIYA
+BDX | Badnera Yard | missing: coordinates | Amravati | Maharashtra | CR | Bhusaval
+BKHA | Lucknow Block Hut A | missing: coordinates | Lucknow | Uttar Pradesh | NER | LUCKNOW
+BKPL | Bakhtiyarpur Link Cabin | missing: coordinates | Patna | Bihar | ECR | DANAPUR
+BLEY | Bhilai Exchange Yard | missing: coordinates | Durg | Chhatisgarh | SECR | RAIPUR
+BPQX | Balharshah Yard | missing: coordinates | Chandrapur | Maharashtra | CR | NAGPUR
+BZAY | Vijayawada Yard | missing: coordinates | Krishna | Andhra Pradesh | SCR | Vijayawada
+CBBH | Chodiala Block Hut | missing: coordinates | Haridwar | Uttarakhand | NR | MORADABAD
+CLAS | Kurla Emu Carshed | missing: coordinates | Mumbai Suburban | Maharashtra | WR | Mumbai
+DGBC | Dhamalgaon Block Cabin | missing: coordinates | Dibrugarh | Assam | NFR | TINSUKIA
+DKJC | Dornakal Cabin | missing: coordinates | Mahabubabad | Telangana | SCR | Secunderabad
+DLBC | Durg Link Block Cabin | missing: coordinates | Durg | Chhatisgarh | SECR | RAIPUR
+GDGB | Gadag Bypass Cabin | missing: coordinates | Gadag | Karnataka | SWR | HUBBALLI
+GRLC | Garhwa Road Link Cabin | missing: coordinates | Garhwa | Jharkhand | ECR | DHANBAD
+GTLB | Guntakal Bypass Cabin | missing: coordinates | Anantapur | Andhra Pradesh | SCR | GUNTAKAL
+HPLX | Loni Yard | missing: coordinates | Pune | Maharashtra | CR | PUNE
+IZNS | Izzatnagar Workshop Siding | missing: coordinates | Bareilly | Uttar Pradesh | NER | IZZATNAGAR
+JMPW | Jamalpur Workshop | missing: coordinates | Munger | Bihar | ER | MALDA
+JSPC | JSPL Cabin | missing: coordinates | Angul | Odisha | ECOR | KHURDA ROAD
+JSWB | JSW Block Cabin | missing: coordinates | Paschim Medinipur | West Bengal | SER | ADRA
+JYGN | Jaynagar Customs Yard | missing: coordinates | Madhubani | Bihar | ECR | SAMASTIPUR
+KANL | Khana Link Cabin | missing: coordinates | Purba Bardhaman | West Bengal | ER | Asansol
+KTTW | Kota Workshop | missing: coordinates | Kota | Rajasthan | WCR | KOTA
+LCA | Latia Cabin | missing: coordinates | Janjgir Champa | Chhatisgarh | SECR | BILASPUR
+LKOY | Lucknow Yard | missing: coordinates | Lucknow | Uttar Pradesh | NR | Lucknow Charbagh NR
+LPNC | Lajpat Nagar Bypass A Cabin | missing: coordinates | South | Delhi | NR | DELHI
+MBBC | MNGT New Bypass | missing: coordinates | Mysuru | Karnataka | SWR | MYSORE
+MRJX | Miraj Junction Yard | missing: coordinates | Sangli | Maharashtra | CR | PUNE
+MSBH | Mewa Nawada Block Hut | missing: coordinates | Bijnor | Uttar Pradesh | NR | MORADABAD
+MTDB | Merta Road Bypass | missing: coordinates | Nagaur | Rajasthan | NWR | JODHPUR
+NGNC | New Guntur Cabin | missing: coordinates | Guntur | Andhra Pradesh | SCR | Guntur
+NHLC | Naihati Link Cabin | missing: coordinates | North 24 Parganas | West Bengal | ER | SEALDAH
+NHS | Naihati South Cabin | missing: coordinates | North 24 Parganas | West Bengal | ER | SEALDAH
+NHYD | Naihati Yard | missing: coordinates | North 24 Parganas | West Bengal | ER | SEALDAH
+NMPY | Nimpura Marshalling Yard | missing: coordinates | Paschim Medinipur | West Bengal | SER | KHARAGPUR
+NMWP | New Majhagawan Phatak | missing: coordinates | Katni | Madhya Pradesh | WCR | JABALPUR
+NPDC | Nishatpura D Cabin | missing: coordinates | Bhopal | Madhya Pradesh | WCR | BHOPAL
+PSPM | Sagardighi Thermal Power Plant | missing: coordinates | Murshidabad | West Bengal | ER | MALDA
+RGSR | Rajkot Goods Shed | missing: coordinates | Rajkot | Gujarat | WR | RAJKOT
+RWF | Rail Wheel Factory Siding | missing: coordinates | Bangalore | Karnataka | SWR | BENGALORE CITY
+SMYD | Sabarmati Yard | missing: coordinates | Ahmadabad | Gujarat | WR | Ahmedabad
+SPBC | Singapur Road B Cabin | missing: coordinates | Rayagada | Odisha | ECOR | WALTAIR
+STDI | Sitafalmandi A Cabin | missing: coordinates | Hyderabad | Telangana | SCR | HYDERABAD
+SURX | Solapur Yard | missing: coordinates | Solapur | Maharashtra | CR | SOLAPUR
+UKEC | Urkura East Cabin | missing: coordinates | Raipur | Chhatisgarh | SECR | Raipur
+UMBY | Ambala Cantt Yard | missing: coordinates | Ambala | Haryana | NR | AMBALA
+VCSV | Virar Carshed | missing: coordinates | Palghar | Maharashtra | WR | Mumbai
+VY | Vatva Yard | missing: coordinates | Ahmadabad | Gujarat | WR | Ahmedabad
+WDC | Wadi Chord Cabin | missing: coordinates | Kalaburagi | Karnataka | SCR | Secunderabad
+WKAC | Wankaner A Cabin | missing: coordinates | Morbi | Gujarat | WR | RAJKOT
+YLSC | Teesta Bridge Cabin | missing: coordinates | Jalpaiguri | West Bengal | NFR | Alipur Duar
+
+--- type=technical missing: coordinates+district+state+division (34) ---
+BCCB | Bilaspur Chord Cabin | missing: coordinates+district+state+division | - | - | SECR | -
+BESY | Belur Scrap Yar | missing: coordinates+district+state+division | - | - | ER | -
+BHCC | Bharuch Cabin | missing: coordinates+district+state+division | - | - | WR | -
+BTWR | Betwa Cabin | missing: coordinates+district+state+division | - | - | WCR | -
+BWDA | Bodwad Cabin A | missing: coordinates+district+state+division | - | - | CR | -
+BWDB | Bodwad Cabin B | missing: coordinates+district+state+division | - | - | CR | -
+BYPW | Baiyyappanahali West Cabin | missing: coordinates+district+state+division | - | - | SWR | -
+DBLC | Dabla Jn Cabin | missing: coordinates+district+state+division | - | - | NWR | -
+DDAC | Daund A Cabin | missing: coordinates+district+state+division | - | - | CR | -
+DDBC | Daund Block Cabin | missing: coordinates+district+state+division | - | - | CR | -
+DDYX | Daund Yard | missing: coordinates+district+state+division | - | - | CR | -
+DLWS | Varanasi Diesel Loco Works | missing: coordinates+district+state+division | - | - | NER | -
+DSRP | Raipur Diesel Loco Shed | missing: coordinates+district+state+division | - | - | SECR | -
+IGPX | Igatpuri Yard | missing: coordinates+district+state+division | - | - | CR | -
+INTY | Andal Inter Yard Cabin | missing: coordinates+district+state+division | - | - | ER | -
+JCO | Jhansi C Cabin | missing: coordinates+district+state+division | - | - | NCR | -
+JMSY | Jamalpur Store Yard | missing: coordinates+district+state+division | - | - | ER | -
+KLNJ | Khulna Jn Cabin | missing: coordinates+district+state+division | - | - | BR | -
+KNCN | Kanalus North Cabin | missing: coordinates+district+state+division | - | - | WR | -
+KNWX | Khandwa Yard | missing: coordinates+district+state+division | - | - | CR | -
+KPGS | Kapa Goods Shed | missing: coordinates+district+state+division | - | - | SECR | -
+NFKS | New Farakka Cabin | missing: coordinates+district+state+division | - | - | ER | -
+NKKH | Nimpura Yard | missing: coordinates+district+state+division | - | - | SER | -
+NWOC | Ambala Cantt New West Outer Cabin | missing: coordinates+district+state+division | - | - | NR | -
+PLWS | Loco Works Per Compl | missing: coordinates+district+state+division | - | - | SR | -
+PRLW | Parel Workshop | missing: coordinates+district+state+division | - | - | CR | -
+RTMC | Ratlam Cabin | missing: coordinates+district+state+division | - | - | WR | -
+URKC | Urkura Chord Cabin | missing: coordinates+district+state+division | - | - | SECR | -
+URKM | Urkura Main Cabin | missing: coordinates+district+state+division | - | - | SECR | -
+VBC | Vijayawada Cabin | missing: coordinates+district+state+division | - | - | SCR | -
+VMC | Villupuram Cabin | missing: coordinates+district+state+division | - | - | SR | -
+WATW | Waltair Wagon S | missing: coordinates+district+state+division | - | - | ECOR | -
+WDY | Wadi Goods Yard | missing: coordinates+district+state+division | - | - | CR | -
+WHPC | Whitefield Panel Cabin | missing: coordinates+district+state+division | - | - | SWR | -
+
+--- type=invalid missing: district+state+division (25) ---
+AMNA | Aman Lodge | missing: district+state+division | - | - | CR | - | 19.001220,73.281603
+BDSR | Bdsr | missing: district+state+division | - | - | ECOR | - | 22.882483,69.834298
+BRDA | Baradiya | missing: district+state+division | - | - | WR | - | 22.197663,69.021525
+CHLD | Chitalda | missing: district+state+division | - | - | WR | - | 21.474065,73.397995
+CRS | Chaurashi | missing: district+state+division | - | - | SER | - | 23.631429,86.791864
+DHCA | Dhaka Cantt | missing: district+state+division | - | - | ER | - | 23.815527,90.410617
+DSNB | Darsana Border | missing: district+state+division | - | - | ER | - | 23.815500,90.410600
+FNG | Faridnagar | missing: district+state+division | - | - | NR | - | 30.670559,74.769412
+GAX | Gaganaposh | missing: district+state+division | - | - | SER | - | 21.928331,85.045450
+GOTD | Gorintada | missing: district+state+division | - | - | SCoR | - | 16.491067,81.707846
+GSY | Ghanshyamgadh | missing: district+state+division | - | - | WR | - | 23.008661,71.422514
+GYT | Gypsum Halt | missing: district+state+division | - | - | NWR | - | 25.849525,71.501569
+HSW | Husainiwala | missing: district+state+division | - | - | NR | - | 30.987892,74.554475
+IKC | Ikarchala | missing: district+state+division | - | - | NFR | - | 26.161040,88.057205
+INDRG | Indra Nagar | missing: district+state+division | - | - | WR | - | 23.169956,70.741325
+JBL | Jabli | missing: district+state+division | - | - | NR | - | 30.882141,76.992035
+KNDX | Khandi Halt | missing: district+state+division | - | - | NWR | - | 25.952806,73.060056
+KQF | Khadeen | missing: district+state+division | - | - | NWR | - | 25.728804,71.128120
+LGB | Lohgarh Abub | missing: district+state+division | - | - | NWR | - | 29.881687,74.581634
+LUN | Lavanpur | missing: district+state+division | - | - | WR | - | 22.948091,70.542260
+MOH | Mohana | missing: district+state+division | - | - | SER | - | 23.662965,86.971657
+MTNC | Mattancheri Halt | missing: district+state+division | - | - | SR | - | 9.936390,76.277730
+PNS | Pillamshat | missing: district+state+division | - | - | NFR | - | 26.870889,88.523300
+SRGD | Saragaon Deori | missing: district+state+division | - | - | SECR | - | 22.020685,82.742372
+STRD | Shitala Road | missing: district+state+division | - | - | NWR | - | 26.647612,75.897733
+
+--- type=technical missing: coordinates+district+state (11) ---
+BSGS | Bhusaval Goods Yard | missing: coordinates+district+state | - | - | CR | Bhusaval
+BSLX | Bhusaval Yard | missing: coordinates+district+state | - | - | CR | Bhusaval
+BVAC | Bhimavaram A Cabin | missing: coordinates+district+state | - | - | SCR | Vijayawada
+BVBC | Bhimavaram B Cabin | missing: coordinates+district+state | - | - | SCR | Vijayawada
+KGPW | Kharagpur Workshop | missing: coordinates+district+state | - | - | SER | Kharagpur
+LKCB | Lakjura Cabin | missing: coordinates+district+state | - | - | SECR | Bilaspur
+LNLX | Lonavala Yard | missing: coordinates+district+state | - | - | CR | Mumbai CSM Terminus
+NFKN | New Farakka Cabin | missing: coordinates+district+state | - | - | ER | Malda Town
+NGNX | Nandgaon Yard | missing: coordinates+district+state | - | - | CR | Bhusaval
+PAC | Paliyard Road | missing: coordinates+district+state | - | - | WR | Bhavnagar Para
+RLJC | Ranital Link Cabin | missing: coordinates+district+state | - | - | SER | Khurda Road
+
+--- type=invalid missing: district+state+zone+division (9) ---
+BGPI | Bogapani | missing: district+state+zone+division | - | - | - | - | 27.433939,95.608392
+MCE | Mochia | missing: district+state+zone+division | - | - | - | - | 24.969252,88.215553
+MNBD | Moinar Bond | missing: district+state+zone+division | - | - | - | - | 24.853872,92.834039
+NBN | Navaron | missing: district+state+zone+division | - | - | - | - | 23.055610,88.994496
+NOD | Na Nadi | missing: district+state+zone+division | - | - | - | - | 27.436457,94.346712
+RNPO | Ranigaon (Ranipur) | missing: district+state+zone+division | - | - | - | - | 24.821869,92.931531
+SIPC | Sribar | missing: district+state+zone+division | - | - | - | - | 24.816814,93.009819
+TQB | Tarangambadi | missing: district+state+zone+division | - | - | - | - | 11.023820,79.846920
+WAT | Waltair | missing: district+state+zone+division | - | - | - | - | 17.722377,83.290081
+
+--- type=invalid missing: coordinates+zone+division (4) ---
+GKJ2 | Gkj2 | missing: coordinates+zone+division | 0 | Assam | - | -
+GUP2 | Gup2 | missing: coordinates+zone+division | 0 | Assam | - | -
+RYSI | Xxx | missing: coordinates+zone+division | Raigad | Maharashtra | - | -
+SSDP | Xxx | missing: coordinates+zone+division | Vikarabad | Telangana | - | -
+
+--- type=technical missing: coordinates+district+state+zone+division (3) ---
+DSNJ | Darsana Jn Cabin | missing: coordinates+district+state+zone+division | - | - | - | -
+PA-DLS | Pune Diesel Loco Shed | missing: coordinates+district+state+zone+division | - | - | - | -
+XXXX | Bpt Station | missing: coordinates+district+state+zone+division | - | - | - | -
+
+--- type=technical missing: coordinates+district (3) ---
+ETYD | Empty Yard | missing: coordinates+district | - | West Bengal | ER | Asansol
+LCAB | Andal Link Cabin | missing: coordinates+district | - | West Bengal | ER | Asansol
+RPBC | Rayanapadu B Cabin | missing: coordinates+district | - | Andhra Pradesh | SCR | Vijayawada
+
+--- type=foreign missing: coordinates+district+state+zone+division (3) ---
+ISD | Ishwardi Jn | missing: coordinates+district+state+zone+division | - | - | - | -
+JS | Jessore Jn | missing: coordinates+district+state+zone+division | - | - | - | -
+KLNB | Khulna Jn | missing: coordinates+district+state+zone+division | - | - | - | -
+
+--- type=invalid missing: coordinates+district (2) ---
+BMVR | Bmvr | missing: coordinates+district | - | Gujarat | WR | VADODARA
+GAMN | Gamani | missing: coordinates+district | - | Assam | NFR | RANGIYA
+
+--- type=invalid missing: division (2) ---
+COAC | Coac | missing: division | East Godavari | Andhra Pradesh | SCR | - | 16.964553,82.238213
+HNZM | Zz Hazrat Nizamuddin | missing: division | South | Delhi | NR | - | 28.587010,77.253929
+
+--- type=foreign missing: district+state+zone+division (2) ---
+DAKA | Dhaka | missing: district+state+zone+division | - | - | - | - | 26.676008,85.177646
+DSN | Darsana | missing: district+state+zone+division | - | - | - | - | 23.523411,88.795843
+
+--- type=invalid missing: coordinates+division (1) ---
+CNJW | Cnjw | missing: coordinates+division | Kanpur Nagar | Uttar Pradesh | NCR | -
+
+--- type=technical missing: district (1) ---
+DDCC | Daund Chord Line | missing: district | - | Maharashtra | CR | SOLAPUR | 18.467100,74.553500
+
+--- type=invalid missing: coordinates+state+zone+division (1) ---
+DMFS | Dimapur Sliding Fs | missing: coordinates+state+zone+division | Dimapur | - | - | -
+
+--- type=foreign missing: coordinates+district+zone+division (1) ---
+JKDN | Janakpur Dham | missing: coordinates+district+zone+division | - | Nepal | - | -
+
+--- type=invalid missing: state+division (1) ---
+TULI | Tuli | missing: state+division | Mokokchung | - | NFR | - | 26.736533,94.613101
+
+--- type=technical missing: coordinates+zone+division (1) ---
+ZZZZ | Bhagalpur | missing: coordinates+zone+division | Bhagalpur | Bihar | - | -
+
